@@ -48,7 +48,7 @@ P:NPC {
         { id = "x8_fel2_1", text = "It aches, as an old wound aches before rain. When we walk past the worst of the rot, I will slow, and I ask you not to hurry me then, for I am only listening for the clean places between the humming, and they are very small now." },
       },
       choices = {
-        { text = "I won't hurry you, Arei.", next = "BACK", reply = "Thank you, little one. Patience is a kind of healing.", fx = { affinity = 1 } },
+        { text = "I won't hurry you, Arei.", next = "BACK", reply = "You are gentle, little one. Patience is a kind of healing.", fx = { affinity = 1 } },
       },
     },
     x8_look = {

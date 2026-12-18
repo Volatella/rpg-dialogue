@@ -68,7 +68,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "If you find him, I'd be grateful, and your {pet} has a fine nose that might find a trail where an apprentice with a map would not. Please be careful, though, because the Syndicate shoot animals for sport." },
       },
       choices = {
-        { text = "If he's alive, I'll bring him home. He comes first.", next = "BACK", reply = "Thank you. He's a good man, and the letters can be rewritten, but he can't.", fx = { align = { honor = 1 } } },
+        { text = "If he's alive, I'll bring him home. He comes first.", next = "BACK", reply = "Light keep you for that. He's a good man, and the letters can be rewritten, but he can't.", fx = { align = { honor = 1 } } },
         { text = "The letters matter more. I'll find those and leave the rest.", next = "BACK", reply = "Pragmatic, and I'll not pretend the council wouldn't agree. But if you find him breathing, I beg you, bring him too.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -86,7 +86,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I'm not permitted to say much, but the city lost a great many of its people when Archimonde came, and not all of them have been laid to rest. The Kirin Tor are proud and won't ask priests for help, so I'm asking quietly on their behalf." } },
       choices = {
-        { text = "Proud or not, they'll have the Light's peace from me.", next = "BACK", reply = "Thank you. Most of them would never ask for it, which is exactly why they need it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Proud or not, they'll have the Light's peace from me.", next = "BACK", reply = "Good. Most of them would never ask for it, which is exactly why they need it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If the Kirin Tor won't ask, the burden is theirs.", next = "BACK", reply = "Perhaps it is, and they carry it badly. I hope one day they'll learn to set it down.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "Dalaran's wards keep out the wrong things.", next = "BACK", reply = "Exactly so, and I'm glad you understand. Keep your arts quiet, and nobody will need to test them.", fx = { align = { order = -1 } } },
-        { text = "Discretion it is. Dalaran's rules are Dalaran's rules.", next = "BACK", reply = "Thank you. You'd be surprised how many of your kind take offence at that.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Discretion it is. Dalaran's rules are Dalaran's rules.", next = "BACK", reply = "You'd be surprised how many of your kind take offence at that.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
   },
@@ -259,9 +259,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite subject! Sit, sit, I've written you up three times now, and every one of them flattering, I promise." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I've added you to my notes, though I'm afraid the latest entries are rather less flattering than the first." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, have you? I've added you to my notes, though I'm afraid the latest entries are rather less flattering than the first." },
     { id = "g_default", text = "Ah, a visitor! Sit, sit, you'll be history someday, and I'd like your side of it first." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I've added you to my notes; nothing flattering yet, but there's time." },
+    { id = "g_back", when = { metBefore = true }, text = "My favourite subject returns! I've added you to my notes; nothing flattering yet, but there's time." },
     { id = "g_strahn", when = { questDone = TODO_QUEST("Strahnbrad Mystery") }, text = "There's my Strahnbrad correspondent! I've been through it all twice, and I'm still writing." },
   },
 
@@ -310,7 +310,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the lions came down out of Alterac after the war, mostly, but would you mind if I wrote down {pet}'s name? A hunter's companion in Southshore during the Forsaken troubles is exactly the sort of detail historians a hundred years from now will thank me for." },
       },
       choices = {
-        { text = "Record it all. Someone should keep the town's memory straight.", next = "BACK", reply = "That's the job, and I'm glad someone sees the use in it. Most folk think I'm wasting ink.", fx = { align = { order = 1 } } },
+        { text = "Record it all. Someone should keep the town's memory straight.", next = "BACK", reply = "It's the job, and I'm glad someone sees the use in it. Most folk think I'm wasting ink.", fx = { align = { order = 1 } } },
         { text = "Let the past go. Southshore needs hunters, not historians.", next = "BACK", reply = "Hunters, aye, and historians to remember them. I'll do my part, and you do yours.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -369,7 +369,7 @@ P:NPC {
         { id = "h_default", text = "Kundric Zanden, historian of Southshore. Everyone else in town fishes, farms or fights, and someone has to write down what happened while they were doing it." },
         { id = "h_strahn_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Strahnbrad Mystery"), days = 7 } },
           text = "What you brought me from Strahnbrad has kept me up two nights running. Alterac's old roads still have stories in them, and the Syndicate would rather they stayed buried." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You have the look of someone who's taken a few things that weren't written down anywhere, and as a historian, I find that both troubling and fascinating." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "I suspect you've taken a few things that weren't written down anywhere, and as a historian, I find that both troubling and fascinating." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "You'll appreciate this, being a mage: I have three accounts of Dalaran's fall, and they disagree on nearly everything except that it was very loud." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "I keep a record of every chapel bell in Hillsbrad and when it last rang, priest, and I'm afraid most of the entries end in the plague year." },
@@ -562,7 +562,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the lions are bolder and the Syndicate hungrier, mostly. And what's {pet} drinking? I'm joking, of course, though the last hunter's cat lapped up half a mug of Bilger's stout and slept under the Lieutenant's chair, which is a story I still tell." },
       },
       choices = {
-        { text = "I'll tell you only what I've seen, not what I've guessed.", next = "BACK", reply = "That's the best kind of rumour to trade, and the rarest. I'll pour you something for it.", fx = { align = { honor = 1 } } },
+        { text = "I'll tell you only what I've seen, not what I've guessed.", next = "BACK", reply = "Only what you've seen? The best kind of rumour to trade, and the rarest. I'll pour you something for it.", fx = { align = { honor = 1 } } },
         { text = "I'll trade you a good rumour, true or not.", next = "BACK", reply = "True or not, I'll take it, but I'll know which is which by the end of the night.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -724,10 +724,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and well met! You've been a true friend to my troublemakers, and I'm glad to see you, as always." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Any news of my troublemakers? No? Then I'll ask you to leave me to my worrying, if you please." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, and welcome back! You've been a true friend to my troublemakers, and I'm glad to see you, as always." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Any news of my troublemakers? No? Then I'll ask you to leave me to my worrying, if you please." },
     { id = "g_default", text = "Hail, and well met. Got a moment for a man who sees plots in dead dogs?" },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Hints of a New Plague?") }, metBefore = true }, text = "Back again. Any news of my troublemakers?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Hints of a New Plague?") }, metBefore = true }, text = "Oh, it's you. Any news of my troublemakers?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Hints of a New Plague?") }, text = "My friends Quae and Kinelory went to Go'Shek Farm in Arathi, and it's been days, so please hurry." },
   },
 
@@ -755,7 +755,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Spiders bigger than they've any right to be in the Alterac foothills, and wolves that hunt by day near Dalaran's walls. My thought is the magic is souring something, but I've no proof, and a druid's eye might settle it." } },
       choices = {
-        { text = "Then we kill the sick beasts before they spread it.", next = "BACK", reply = "That's the grim answer, and maybe the right one. I'd sooner we did it before it spreads to the farms.", fx = { align = { light = -1 } } },
+        { text = "Then we kill the sick beasts before they spread it.", next = "BACK", reply = "A grim answer, and maybe the right one. I'd sooner we did it before it spreads to the farms.", fx = { align = { light = -1 } } },
         { text = "Find the cause first. The beasts are victims too.", next = "BACK", reply = "Exactly what I've been saying to the Marshal for weeks. The beasts didn't ask for this.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's speak of something else, Phin.", next = "BACK" },
       },
@@ -815,7 +815,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "After Dalaran fell, they cared more about rebuilding their towers than about the people who'd lost everything. I wanted to do something useful with what I'd learned, and I'd ask your demon to stop sizing me up while I explain it; it's making me lose my place." },
       },
       choices = {
-        { text = "People matter more than towers. You chose rightly.", next = "BACK", reply = "Thank you. I've wondered more than once whether I was right.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "People matter more than towers. You chose rightly.", next = "BACK", reply = "I'm glad someone thinks so. I've wondered more than once whether I was right.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Kirin Tor's power protects everyone. You abandoned them.", next = "BACK", reply = "Perhaps I did, and perhaps they'd say so too. I'd still rather be here than reading in a tower.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -930,7 +930,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "A fellow mage understands, then. The Kirin Tor wanted me reading in a tower while the plague was being brewed a day's ride from Southshore, and I'd rather be wrong out here than right up there." } },
       choices = {
         { text = "Knowledge matters more than one village.", next = "BACK", reply = "In a tower, perhaps, but people live in villages, and the plague went to them first. I'd make the same choice again.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "You chose right. Theory never stopped a plague.", next = "BACK", reply = "Thank you. You're the first mage who's said that to me since I left.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "You chose right. Theory never stopped a plague.", next = "BACK", reply = "You're the first mage who's said that to me since I left.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "What's being brewed?", next = "plague" },
       },
     },
@@ -1008,7 +1008,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I reckon it would, 'cause my granddaddy always said the Light made every creature that walks, an' a good horse is about the best of 'em. Barley carried refugees down from the north in the bad year, an' he never once threw anybody." } },
       choices = {
         { text = "Every faithful creature has a place in the Light.", next = "BACK", reply = "Granddaddy said the same, an' I'll believe it 'til the day I die.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers are for people, Darren. Barley was a horse.", next = "BACK", reply = "Maybe so, but Barley was a better horse than most men are people. I'll say my prayer anyway.", fx = { align = { light = -1 } } },
+        { text = "Prayers are for people, Darren. Barley was a horse.", next = "BACK", reply = "Horse or not, Barley was a better horse than most men are people. I'll say my prayer anyway.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1244,7 +1244,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He swore he was keeping it fresh for the evening, and I swore back at him for a good long while. The fishermen still call it the coldest meal in Southshore, and they don't mean it kindly." } },
       choices = {
-        { text = "Some things should be left to the cook. I'd never interfere.", next = "BACK", reply = "Thank you! You'd be welcome in my kitchen any day.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Some things should be left to the cook. I'd never interfere.", next = "BACK", reply = "Bless you! You'd be welcome in my kitchen any day.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fresh is fresh. The mage was only being practical.", next = "BACK", reply = "Practical! He froze my sauce solid, and I'll not forget it. You can eat in the yard.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1256,7 +1256,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I cook for anyone who pays and doesn't complain, and you'd be surprised how short that list is in Southshore. Your demon can stand there breathing in my stew all it likes, but it isn't getting a bowl, because a good meal doesn't ask where you learned your trade, only that whoever eats it has a soul." },
       },
       choices = {
-        { text = "Good food for all who pay. That's a fair kitchen.", next = "BACK", reply = "That's the only kind of kitchen I know how to run. Sit down, and I'll find you something hot.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Good food for all who pay. That's a fair kitchen.", next = "BACK", reply = "It's the only kind of kitchen I know how to run. Sit down, and I'll find you something hot.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Forsaken at your table? They'd poison the soup.", next = "BACK", reply = "Not in my kitchen, they wouldn't. I'd taste it first.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Chef.", next = "BACK" },
       },
@@ -1334,7 +1334,7 @@ P:NPC {
       },
       choices = {
         { text = "A good meal is worth fighting for.", next = "BACK", reply = "A comfort to hear someone say so. Sit, and I'll prove it to you.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "Soup's soup. Stay home and stay alive.", next = "BACK", reply = "Maybe so, but stay home and you'll eat my stew every night. There are worse fates.", fx = { align = { light = -1 } } },
+        { text = "Soup's soup. Stay home and stay alive.", next = "BACK", reply = "Stay home, then, and and you'll eat my stew every night. There are worse fates.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1430,7 +1430,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Blessed grain, that was my sin. I said the Light could touch a beast as surely as a knight, and that a horse fed on it might carry its rider past death itself. They laughed at me, and the paladins laughed louder, and now they come to my door with gold and long faces." } },
       choices = {
-        { text = "The Light touches every creature. You were right.", next = "BACK", reply = "Thank you. It's good to hear it from someone who knows the Light.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light touches every creature. You were right.", next = "BACK", reply = "It's good to hear it from someone who knows the Light.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bold claims deserve doubt until they're proven.", next = "BACK", reply = "I've been doubted plenty. One day I'll prove it, and you can tell them you were wrong.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1440,7 +1440,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I've seen it done, by smooth-talking men with Stormwind papers that turned out to be forged by the Syndicate. I check every buyer now, and if that makes me mad, the Silver Hand were right about me after all." } },
       choices = {
         { text = "You're right to be careful. Trust is earned.", next = "BACK", reply = "I've lost a horse or two learning that. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A horse sold is a horse sold. You can't control the rest.", next = "BACK", reply = "Maybe so, but I'll not sell to a man I don't trust. A horse deserves a good master.", fx = { align = { order = -1 } } },
+        { text = "A horse sold is a horse sold. You can't control the rest.", next = "BACK", reply = "Perhaps, but I'll not sell to a man I don't trust. A horse deserves a good master.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Merideth.", next = "BACK" },
       },
     },
@@ -1451,7 +1451,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They offend every horse I've ever bred, and so does the thing at your heel, because half my paddock just bolted for the far fence. A good horse is trained, loved and trusted over years, and a summoned creature is only bound, so keep it well back from my rails while we talk." },
       },
       choices = {
-        { text = "A beast that chooses you won't bolt. I agree.", next = "BACK", reply = "Then we agree, and I'm glad of it. A horse that chooses you is a horse that stays.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A beast that chooses you won't bolt. I agree.", next = "BACK", reply = "We agree, and I'm glad of it. A horse that chooses you is a horse that stays.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A steed is a steed. Mine never tires, and never dies.", next = "BACK", reply = "Never tires or dies, and never loves you either. I'll take my horses, thank you.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1460,7 +1460,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Not mine, because I train them from foals with every sort of noise and flash I can make, and a crackle of frost is nothing to a Carlson horse. The Silver Hand's grooms called that mad as well, but their chargers bolted at the first Scourge bonfire, and mine never did." } },
       choices = {
-        { text = "Patience in the training shows. You were right, Merideth.", next = "BACK", reply = "Thank you. It took me years, and I'd not trade a single one of them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Patience in the training shows. You were right, Merideth.", next = "BACK", reply = "It took me years, and I'd not trade a single one of them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A steady horse is less use than a fast one.", next = "BACK", reply = "A fast horse that bolts gets you killed. I'll take steady, and so will you, once you've ridden one.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Merideth.", next = "BACK" },
       },
@@ -1548,8 +1548,8 @@ P:NPC {
         { id = "sh_default", text = "Wrong? They were cruel, which is worse. Proud men, the lot of them, so sure the Light only spoke through them that they couldn't hear a horse breeder from Southshore." },
       },
       choices = {
-        { text = "They were wrong. You deserve an apology.", next = "BACK", reply = "Thank you. I'll not get one from them, so I'll take yours.", fx = { align = { honor = 1 }, affinity = 2 } },
-        { text = "Grudges are poison. Let this one go.", next = "BACK", reply = "Maybe so, but I've earned the right to keep this one. They called me a heretic, after all.", fx = { align = { honor = -1 }, affinity = -1 } },
+        { text = "They were wrong. You deserve an apology.", next = "BACK", reply = "I'll not get one from them, so I'll take yours.", fx = { align = { honor = 1 }, affinity = 2 } },
+        { text = "Grudges are poison. Let this one go.", next = "BACK", reply = "Perhaps, but I've earned the right to keep this one. They called me a heretic, after all.", fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1586,7 +1586,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend, and you walk the boards so quiet now the fish don't even notice. Let's get you casting." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend, and you walk the boards so quiet now the fish don't even notice. Let's get you casting." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on the docks. Step easy on the boards, because you frightened half the fish last time, and I've not forgotten." },
     { id = "g_default", text = "Easy on the boards, friend, fish can hear you walking." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? The tide's good, so let's get you casting." },
@@ -1607,7 +1607,7 @@ P:NPC {
       choices = {
         { text = "An angler should own up when the big one got away.", next = "BACK", reply = "Aye, the honest ones do, and they're the only ones whose stories I believe on these docks.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Every fish story gets bigger in the telling. That's half the fun.", next = "BACK", reply = "Half the fun, maybe, but none of the skill. I teach the skill, and the lying you'll learn at the inn.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Ask the sea for what you need, and no more.", next = "BACK", reply = "That's the way of it, and the sea always knows when you've taken too much.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Ask the sea for what you need, and no more.", next = "BACK", reply = "No more, aye. The sea always knows when you've taken too much.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The sea's there to be used. Take all it gives.", next = "BACK", reply = "Take all it gives and you'll find it gives less next year. Lindea will tell you, if I don't.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1638,7 +1638,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That most of the work is waiting, and that you don't get to choose what comes up on the line. The Silver Hand rode out to save every town in Lordaeron at once, and I think they'd have done better to watch the water longer before they cast." } },
       choices = {
         { text = "Wise words. Better to wait for sure orders than rush in.", next = "BACK", reply = "If I'd ever been a knight, I'd have been that sort. Lindea says I'm patient enough for three of them.", fx = { align = { order = 1 } } },
-        { text = "Waiting costs lives. A knight must act at once.", next = "BACK", reply = "Maybe so, but a fisherman who jerks the line loses the fish. I'll leave the knights to you.", fx = { align = { order = -1 } } },
+        { text = "Waiting costs lives. A knight must act at once.", next = "BACK", reply = "Perhaps, but a fisherman who jerks the line loses the fish. I'll leave the knights to you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1646,7 +1646,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Boats and men, and once a whole refugee barge that came down from the north overloaded and turned over in a squall within sight of the docks. We pulled out who we could and the bay kept the rest, so I say a word for them every time I cast." } },
       choices = {
-        { text = "Then the Light's blessing on every boat that sails.", next = "BACK", reply = "Thank you. They need it, every one, and so do the men who sail them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the Light's blessing on every boat that sails.", next = "BACK", reply = "Light bless you. They need it, every one, and so do the men who sail them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The bay keeps what it keeps. Prayers won't calm a squall.", next = "BACK", reply = "No, they won't, but they make the waiting easier. I've said a few out on the water.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1654,7 +1654,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Less than it did, with the murlocs crowding the shallows and the town's young men off soldiering instead of fishing. The bay's patient, though, and so am I, and between us we'll outlast the lot of them." } },
       choices = {
-        { text = "Clear the murlocs out so honest folk can fish.", next = "BACK", reply = "That's the hard part, and the Lieutenant hasn't done it yet. You'd have every fisherman's thanks.", fx = { align = { order = 1 } } },
+        { text = "Clear the murlocs out so honest folk can fish.", next = "BACK", reply = "Clearing them is the hard part, and the Lieutenant hasn't done it yet. You'd have every fisherman's thanks.", fx = { align = { order = 1 } } },
         { text = "Take what you need and let the bay keep the rest.", next = "BACK", reply = "That's the old way, and the right one. The bay will thank you, in its own time.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

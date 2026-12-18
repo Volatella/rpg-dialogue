@@ -39,7 +39,7 @@ P:NPC {
         { id = "dw_clan_default", text = "Distant kin, aye, though a Stormpike in Loch Modan an' a Stormpike in Alterac share little more than a name an' a temper. They've gone north tae dig in the valley there, an' I hear the orcs who live in it are none too pleased." },
       },
       choices = {
-        { text = "The Stormpikes have every right to dig there.", next = "BACK", reply = "That's how Ironforge sees it, an' I'm a King's man. Still, I'd want a better reason than a right if I were the one diggin' wi' orcs at my back.", fx = { align = { order = 1 } } },
+        { text = "The Stormpikes have every right to dig there.", next = "BACK", reply = "Ironforge sees it that way, an' I'm a King's man. Still, I'd want a better reason than a right if I were the one diggin' wi' orcs at my back.", fx = { align = { order = 1 } } },
         { text = "If the valley's the orcs' home, Ironforge should let it be.", next = "BACK", reply = "Ye'll no' make friends sayin' that in Ironforge, but ye might be right. I've held a valley against invaders myself, an' I know how it feels from the inside.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I'd like to talk about something else, Mountaineer.", next = "BACK" },
       },
@@ -58,7 +58,7 @@ P:NPC {
         { id = "dw_hist2_default", text = "No' by choice. The Dragonmaw orcs held their queen in chains in Grim Batol an' forced her brood tae fight. Grim Batol was a Wildhammer city once, before the Dark Irons cursed it, an' now nobody sane goes near the place." },
       },
       choices = {
-        { text = "I'd like to see Grim Batol someday.", next = "BACK", reply = "Then go wi' an army, an' leave a will. The Wetlands dwarves at Dun Modr can tell ye more, if ye can get them tae talk about it." },
+        { text = "I'd like to see Grim Batol someday.", next = "BACK", reply = "Aye? Go wi' an army, then, an' leave a will. The Wetlands dwarves at Dun Modr can tell ye more, if ye can get them tae talk about it." },
         { text = "Can we turn to something else, Mountaineer?", next = "BACK" },
       },
     },
@@ -290,7 +290,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at the gate, an' welcome! Ye've thinned more troggs than half my mountaineers, friend, an' I'll no' forget it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Keep yer weapon handy an' yer mouth shut, for the troggs dinnae knock, an' I'd rather hear them comin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep yer weapon handy an' yer mouth shut, for the troggs dinnae knock, an' I'd rather hear them comin'." },
     { id = "g_tower", text = "Welcome to the south gate, friend. Keep yer weapon handy, for the troggs don't knock." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the gate, are ye? Good. The troggs have been busy, and so should you be." },
   },

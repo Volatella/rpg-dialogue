@@ -64,7 +64,7 @@ P:NPC {
       },
       choices = {
         { text = "A captain's word to the crew should outweigh any plunder.", next = "BACK", reply = "Aye, and that's why my lads have never once talked of mutiny, {class}. A crew that trusts ye will row through a Bloodsail broadside.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Promise the crew shares, then pay them what you like.", next = "BACK", reply = "That's the Bloodsail way, and it's why their captains sleep with a knife under the pillow. I'd sooner sleep easy, thank ye.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Promise the crew shares, then pay them what you like.", next = "BACK", reply = "Bloodsail thinking, that, and it's why their captains sleep with a knife under the pillow. I'd sooner sleep easy, thank ye.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who are you, Captain, and what's your ship?", next = "who" },
         { text = "Tell me about your crew.", next = "crew" },
         { text = "You seem to sail with the Blackwater Raiders.", next = "raiders" },
@@ -218,7 +218,7 @@ P:NPC {
       choices = {
         { text = "A captain who won't leave anyone behind is worth following.", next = "BACK", reply = "He is, and that's why I sail under him and not on my own. A captain who'd turn the fleet around for one ship is a captain worth the risk.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Asking for help isn't weakness, Captain.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Fleets are for show. Better to handle things yourself.", next = "BACK", reply = "That's the way of a lone wolf, and lone wolves don't last long on this coast. I'll take Seahorn's fleet over my own pride any day.", fx = { align = { order = -1 } } },
+        { text = "Fleets are for show. Better to handle things yourself.", next = "BACK", reply = "Lone wolf talk, and lone wolves don't last long on this coast. I'll take Seahorn's fleet over my own pride any day.", fx = { align = { order = -1 } } },
       },
     },
     raiders_baron = {
@@ -365,7 +365,7 @@ P:NPC {
       big = true,
       lines = { { id = "kho_default", text = "Coin's coin, and the Baron's peace makes us all merchants on this pier. My crew don't love orcs, I'll grant ye, but they love the Bloodsail even less, and that makes us friends often enough." } },
       choices = {
-        { text = "Then let the peace hold. We share one enemy.", next = "BACK", reply = "That's the hope, and the Bloodsail are a good reason to keep it. They'll not care whose colors they're sinking.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then let the peace hold. We share one enemy.", next = "BACK", reply = "Aye, here's hoping, and the Bloodsail are a good reason to keep it. They'll not care whose colors they're sinking.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Peace lasts only while it pays. We both know it.", next = "BACK", reply = "We do, and the Baron knows it better than any of us. Pay well and keep the peace, that's the whole of Booty Bay.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
@@ -437,7 +437,7 @@ P:NPC {
         { id = "xhunt_pet", when = { pet = { type = "Beast" } }, text = "When we can, for a crew grows sick of salt pork faster than ye'd think. Keep {pet} away from Bilge, mind, because that parrot has opinions about beasts and isn't shy about them." },
       },
       choices = {
-        { text = "I'd hunt for the pot and waste nothing.", next = "BACK", reply = "That's the hunter I want aboard. Wendel will turn whatever ye bring into something the crew will fight over.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'd hunt for the pot and waste nothing.", next = "BACK", reply = "Now there's a hunter I want aboard. Wendel will turn whatever ye bring into something the crew will fight over.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I hunt for the sport, Captain. The pot's an afterthought.", next = "BACK", reply = "Sport's fine, but the crew still have to eat. Bring the meat aboard after, and Wendel will make something of it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
@@ -477,7 +477,7 @@ P:NPC {
       },
       choices = {
         { text = "My demon obeys me, or it suffers. Your powder is safe.", next = "BACK", reply = "Good, because my powder's worth more than yer demon. Keep it fed and quiet, and we'll get on fine.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My demon goes where it pleases, Captain.", next = "BACK", reply = "Then it can go overboard, and ye with it if ye argue. My ship, my rules, {class}, and powder's no place for pets.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "My demon goes where it pleases, Captain.", next = "BACK", reply = "It can go overboard, and ye with it if ye argue. My ship, my rules, {class}, and powder's no place for pets.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I have another question for you, Captain.", next = "BACK" },
       },
     },

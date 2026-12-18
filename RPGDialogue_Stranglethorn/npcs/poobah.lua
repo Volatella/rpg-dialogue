@@ -41,7 +41,7 @@ P:NPC {
     x7_ships2 = {
       lines = { { id = "x7_ships2_l", text = "I suspect, at that distance, I look like a very large and very enthusiastic gorilla, and no sailor in his right mind rows toward one of those. It is a humbling thing for a princess to be mistaken for her own captor." } },
       choices = {
-        { text = "You wave with far more grace than any gorilla.", next = "BACK", reply = "Thank you. I have been practising, and the young ones copy me, which does not help.", fx = { affinity = 1 } },
+        { text = "You wave with far more grace than any gorilla.", next = "BACK", reply = "How kind. I have been practising, and the young ones copy me, which does not help.", fx = { affinity = 1 } },
         { text = "Let me take this another way, Princess.", next = "BACK" },
       },
     },
@@ -51,7 +51,7 @@ P:NPC {
         { id = "x7_free_t", when = { race = "Tauren" }, text = "Bathe, in water no gorilla has sat in, and eat something that is not a banana. Then home to Mulgore, cousin, where I shall tell this story at every fire until the elders beg me to stop." },
       },
       choices = {
-        { text = "It's a story worth telling.", next = "BACK", reply = "It is, and I shall tell it with the gorillas a good deal larger than they were. A princess is allowed a little embroidery." },
+        { text = "It's a story worth telling.", next = "BACK", reply = "Indeed, and I shall tell it with the gorillas a good deal larger than they were. A princess is allowed a little embroidery." },
         { text = "Will you miss anything about the island?", next = "x7_free2" },
         { text = "Let me ask something else.", next = "BACK" },
       },

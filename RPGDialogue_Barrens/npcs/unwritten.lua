@@ -483,7 +483,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Stand where you like, mon. Your ears be safe with me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Don't you be standin' in front of me, mon." },
     { id = "g_default", text = "Hey, mon. Don't stand in front of me if you be wantin' to keep your ears." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, mon? Still got both ears, I see. Good." },
+    { id = "g_back", when = { metBefore = true }, text = "Ey, mon, you made it! Still got both ears, I see. Good." },
   },
   start = "hello",
   nodes = {
@@ -928,7 +928,7 @@ P:NPC {
     third = "{name} met Pizznukle, a goblin leather merchant camped west of the Lushwater Oasis.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Back again, pal. Good. I saved some sturdy leather for you." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, pal, perfect timin'. Good. I saved some sturdy leather for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Leather. Sturdy, cheap. Buy or don't." },
     { id = "g_default", text = "Leather, here. Sturdy, cheap, and it doesn't fall apart in the rain. What more do you want?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Something you bought tear already? No? Then you want more." },
@@ -1071,7 +1071,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Lok'tar, friend! Mogg likes you now. Come, sit." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind Mogg. He thinks you're a harpy." },
     { id = "g_default", text = "Mind Mogg, he thinks every traveller is a harpy. Lok'tar, and welcome." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Mogg will want to show you his new stick." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! Mogg will want to show you his new stick." },
   },
   start = "hello",
   nodes = {
@@ -1169,7 +1169,7 @@ P:NPC {
         { id = "yyafraid_d", text = "I was terrified, and I would do it again tomorrow. Some say a mother should flee and leave the hut, that things can be built again. Some say you hold your ground. I held mine." },
       },
       choices = {
-        { text = "You did right to stand.", next = "BACK", reply = "It is the orc way, my mother would say. I only wanted my son safe.", fx = { align = { honor = 1 } } },
+        { text = "You did right to stand.", next = "BACK", reply = "The orc way, my mother would say. I only wanted my son safe.", fx = { align = { honor = 1 } } },
         { text = "Next time, run. A hut isn't worth your life.", next = "BACK", reply = "Perhaps. But where would we run, out here? The plains are wide.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1278,7 +1278,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     veteran = {
-      lines = { { id = "v_default", text = "You have the look of it, I'll grant you that. Then you know the woods are worse than any field, because the enemy can be standing beside you and you'd never know." } },
+      lines = { { id = "v_default", text = "You carry yourself like a veteran, I'll grant you that, so you know the woods are worse than any field, because the enemy can be standing beside you and you'd never know." } },
       choices = { { text = "I know it well.", next = "BACK" } },
     },
     ymen = {
@@ -1312,7 +1312,7 @@ P:NPC {
         { id = "yywin_d", text = "Won? Perhaps not, as a human general counts winning. But it can be held, and held long enough for Orgrimmar to finish its walls, and that is the only victory the Warchief has asked of me." },
       },
       choices = {
-        { text = "Then hold it, and strike hard when you must.", next = "BACK", reply = "That's the answer of a soldier. Good.", fx = { align = { honor = -1 } } },
+        { text = "Then hold it, and strike hard when you must.", next = "BACK", reply = "A soldier's answer. Good.", fx = { align = { honor = -1 } } },
         { text = "A truce with the elves would save more lives.", next = "BACK", reply = "The Warchief wants one too. The Sentinels don't, and they're the ones with arrows.", fx = { align = { honor = 1 } } },
       },
     },
@@ -1356,7 +1356,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Be swift, mortal; the tide is turning." } },
       choices = {
-        { text = "Water gives life to the Barrens.", next = "BACK", reply = "It does. The deep remembers.", fx = { align = { light = 1 } } },
+        { text = "Water gives life to the Barrens.", next = "BACK", reply = "It gives, and it is given back. The deep remembers.", fx = { align = { light = 1 } } },
         { text = "Water is just water.", next = "BACK", reply = "The deep does not forgive.", fx = { align = { light = -1 } } },
         { text = "What sickness is in the water?", next = "sick" },
         { text = "Is Islen different from the others who call on you?", next = "islen" },
@@ -1487,7 +1487,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's still walking! I'm almost disappointed, kid, you were one of my best repeat customers. What'll it be?" },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ya? Fine, sit down and show me the wound, but the coin comes first with you, and I'm countin' it twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You lot never stay mended, do ya? Fine, sit down and show me the wound, but the coin comes first with you, and I'm countin' it twice." },
     { id = "g_default", text = "Bleeding? Broken? Bitten? Sit down, and keep your coin purse where I can see it." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon? Either you're clumsy or you're brave, and both pay the same." },
   },
@@ -1573,7 +1573,7 @@ P:NPC {
     w5_worst2 = {
       lines = { { id = "w5_worst2_l", text = "Of course I did. Then I charged him triple and kept his boots as a fee. Bleeding is bleeding, whoever's doing it. But I'll admit there was a moment, with the needle, when I thought about sewing his mouth shut instead." } },
       choices = {
-        { text = "Mend anyone who comes to you. Even pirates.", next = "BACK", reply = "That's the trade. A mender who picks her patients is just a gossip with bandages.", fx = { align = { light = 1 } } },
+        { text = "Mend anyone who comes to you. Even pirates.", next = "BACK", reply = "Anyone, aye, even pirates. A mender who picks her patients is just a gossip with bandages.", fx = { align = { light = 1 } } },
         { text = "Some patients should be left to bleed.", next = "BACK", reply = "You'd make a terrible mender and a very popular one. Most of the dock agrees with you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1841,7 +1841,7 @@ P:NPC {
     w5_refund2 = {
       lines = { { id = "w5_refund2_l", text = "All items dispensed by this apparatus are in perfect working order at the moment of dispensing. Subsequent breakage is the responsibility of the customer, the customer's employer, and the laws of physics. Please direct complaints to Wrenix the Wretched, who is not available." } },
       choices = {
-        { text = "Wrenix built a machine to refuse refunds. That's clever.", next = "BACK", reply = "Thank you, valued customer. The apparatus has recorded your compliment. Compliments are also non-refundable." },
+        { text = "Wrenix built a machine to refuse refunds. That's clever.", next = "BACK", reply = "The apparatus has recorded your compliment, valued customer. Compliments are also non-refundable." },
         { text = "I'll pick the lock on your coin box, then.", next = "BACK", when = { class = "ROGUE" }, reply = "Tampering detected. The apparatus remembers your face. The apparatus has no eyes, but it remembers." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2175,7 +2175,7 @@ P:NPC {
     w5_first2 = {
       lines = { { id = "w5_first2_l", text = "Prefer? No. My heart lives under leaves. But I have learned that the goddess is not only in the green places. The tauren who leave grain at my feet would tell you the same of their Mu'sha, and I no longer think we are speaking of different moons." } },
       choices = {
-        { text = "Then the moon belongs to everyone who looks up.", next = "BACK", reply = "That is a kind thought, and a dangerous one in some temples. Keep it close." },
+        { text = "Then the moon belongs to everyone who looks up.", next = "BACK", reply = "A kind thought, and a dangerous one in some temples. Keep it close." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2235,7 +2235,7 @@ P:NPC {
         { id = "yyfriends_d", text = "The tauren and my people share the old ways, the reverence for land and moon. Yet the tauren march with the Horde, and the Sentinels fight the Horde in Ashenvale. Even friends can find their paths divided." },
       },
       choices = {
-        { text = "Then bridge the divide, Elder.", next = "BACK", reply = "That is what the festival is for, in its quiet way.", fx = { align = { light = 1 } } },
+        { text = "Then bridge the divide, Elder.", next = "BACK", reply = "The festival does exactly that, in its quiet way.", fx = { align = { light = 1 } } },
         { text = "Some divides are too wide to cross.", next = "BACK", reply = "Perhaps. But the moon shines on both sides of the river.", fx = { align = { light = -1 } } },
       },
     },
@@ -2269,7 +2269,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The wind brought you back, and it seems unhappy about it. Well, speak your piece, little one, and then let an old woman rest." },
     { id = "g_default", text = "The wind told me someone was coming, though it did not say who. Welcome, traveller." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Smell that sea wind, little one? It blows Moonglade's festival lights all the way here. Stay, and remember the old ones with me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and the wind still at your back. Good, good." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, child, with the wind still at your back. Good, good." },
   },
   start = "hello",
   nodes = {
@@ -2521,7 +2521,7 @@ P:NPC {
         { id = "x_xorcs2", text = "Maybe so, but she isn't the one standing on this wall when the drums start. I'll keep the powder dry and leave the hoping to her." },
       },
       choices = {
-        { text = "Someone has to try for peace first.", next = "BACK", reply = "Then I hope it's someone luckier than me.", fx = { align = { light = 1 } } },
+        { text = "Someone has to try for peace first.", next = "BACK", reply = "Someone luckier than me, I hope.", fx = { align = { light = 1 } } },
         { text = "Keep your powder dry. They'll never change.", next = "BACK", reply = "That's the soldier's faith, and I've kept it a long while.", fx = { align = { light = -1 } } },
       },
     },
@@ -2716,7 +2716,7 @@ P:NPC {
         { id = "yymage_d", text = "Oh dear. You'll know Wizard's Crown isn't really a Dalaran game at all, won't you? Please don't tell Smythe, because I've been winning on the strength of its reputation for months." },
       },
       choices = {
-        { text = "Your secret's safe.", next = "BACK", reply = "Thank you! I'll name my next tortoise after you.", fx = { affinity = 1 } },
+        { text = "Your secret's safe.", next = "BACK", reply = "Oh, bless you! I'll name my next tortoise after you.", fx = { affinity = 1 } },
       },
     },
   },
@@ -2783,7 +2783,7 @@ P:NPC {
       },
       choices = {
         { text = "No. This is tauren land. Leave it.", next = "BACK", reply = "Aye, I think it too, some nights. Then the pay comes, and I stop thinking.", fx = { align = { honor = 1 } } },
-        { text = "Dig where you like. The land belongs to whoever holds it.", next = "BACK", reply = "That's the captain's view, near enough. I'm no' sure I like it from your mouth.", fx = { align = { honor = -1 } } },
+        { text = "Dig where you like. The land belongs to whoever holds it.", next = "BACK", reply = "Ye sound like the captain, near enough. I'm no' sure I like it from your mouth.", fx = { align = { honor = -1 } } },
         { text = "That's for kings to decide.", next = "BACK" },
       },
     },
@@ -2968,7 +2968,7 @@ P:NPC {
       },
       choices = {
         { text = "You owe them answers, foreman. Ask.", next = "BACK", reply = "Easy for ye to say, wi' no ledger to fill. But aye, ye're likely right.", fx = { align = { honor = 1 } } },
-        { text = "The dig comes first. Grieve when it's finished.", next = "BACK", reply = "That's how Ironforge sees it, and it's how I've had to see it too.", fx = { align = { honor = -1 } } },
+        { text = "The dig comes first. Grieve when it's finished.", next = "BACK", reply = "Ironforge sees it that way, and it's how I've had to see it too.", fx = { align = { honor = -1 } } },
       },
     },
     xflood = {
@@ -3322,7 +3322,7 @@ P:NPC {
       },
       choices = {
         { text = "You were right. Never kill without cause.", next = "BACK", reply = "Aye. That's what my grandmother would have said, boot and all.", fx = { align = { light = 1 } } },
-        { text = "Meat is meat. The officer had a point.", next = "BACK", reply = "Maybe so. The lads ate beans that week and they told me so, every night.", fx = { align = { light = -1 } } },
+        { text = "Meat is meat. The officer had a point.", next = "BACK", reply = "Aye, maybe. The lads ate beans that week and they told me so, every night.", fx = { align = { light = -1 } } },
       },
     },
     yhome = {
@@ -3543,7 +3543,7 @@ P:NPC {
     w5_gifts2 = {
       lines = { { id = "w5_gifts2_l", text = "I do not know. I only know that the shrine feels warmer for an evening after, and the wind goes quiet around it. Perhaps that is him. Perhaps it is only me, glad not to be forgotten." } },
       choices = {
-        { text = "Then I'll leave my silence here, for a moment.", next = "BACK", reply = "Thank you. That is the best gift of all. Stand as long as you like." },
+        { text = "Then I'll leave my silence here, for a moment.", next = "BACK", reply = "Silence is the best gift of all. Stand as long as you like." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3619,7 +3619,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the living should seek peace instead.", next = "BACK", reply = "Yes. Carry that with you, and the shrine will be lighter for it.", fx = { align = { light = 1 } } },
-        { text = "Some deaths must be answered with blood.", next = "BACK", reply = "Then go carefully, for the grief you send will find its way back here.", fx = { align = { light = -1 } } },
+        { text = "Some deaths must be answered with blood.", next = "BACK", reply = "Walk carefully, for the grief you send will find its way back here.", fx = { align = { light = -1 } } },
       },
     },
     yhonour = {
@@ -3628,7 +3628,7 @@ P:NPC {
         { id = "yyhonour_d", text = "You may, and gladly. Speak the warrior's name to the wind, though you do not know it, and the wind will carry it where it needs to go. The earth here is grateful for one who listens." },
       },
       choices = {
-        { text = "I will.", next = "BACK", reply = "That is more than most who pass this way have done.", fx = { affinity = 1 } },
+        { text = "I will.", next = "BACK", reply = "More than most who pass this way have done.", fx = { affinity = 1 } },
       },
     },
   },
@@ -3726,7 +3726,7 @@ P:NPC {
       },
       choices = {
         { text = "Loyalty to your old boss would have been honourable.", next = "BACK", reply = "Honour is a fine thing, friend, but it doesn't fill a ledger.", fx = { align = { honor = 1 } } },
-        { text = "Good riddance. Look after yourself first.", next = "BACK", reply = "That's the Cartel way, and I'm a Cartel goblin to the bone.", fx = { align = { honor = -1 } } },
+        { text = "Good riddance. Look after yourself first.", next = "BACK", reply = "Cartel thinkin', and I'm a Cartel goblin to the bone.", fx = { align = { honor = -1 } } },
       },
     },
     xmoney = {
@@ -3868,7 +3868,7 @@ P:NPC {
     w5_tricks2 = {
       lines = { { id = "w5_tricks2_l", text = "I tried, but he brings back the stick and then he eats it. Then he looks at me like I'm the one who did something wrong. I think he'll be a good wolf anyway. He growls at the Kolkar smell, and he never growls at the guards." } },
       choices = {
-        { text = "Put a fish on the stick. He'll learn.", next = "BACK", when = { class = "HUNTER" }, reply = "That's a good idea! He'll still eat it, but he'll eat it closer to me." },
+        { text = "Put a fish on the stick. He'll learn.", next = "BACK", when = { class = "HUNTER" }, reply = "Ooh, good idea! He'll still eat it, but he'll eat it closer to me." },
         { text = "He sounds like a fine wolf already.", next = "BACK", reply = "He is! Did you hear that, Fang? A real adventurer said so." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -4041,7 +4041,7 @@ P:NPC {
         { id = "x_xrazor", text = "The quilboar of the Razormane breed in the thorns to the south and come out in packs. Some say they only defend their land, but they raid caravans and kill peons for sport." },
       },
       choices = {
-        { text = "Crush them before they grow stronger.", next = "BACK", reply = "That is a warrior's answer, and a sound one.", fx = { align = { honor = 1 } } },
+        { text = "Crush them before they grow stronger.", next = "BACK", reply = "A warrior's answer, and a sound one.", fx = { align = { honor = 1 } } },
         { text = "Some of them might be bargained with.", next = "BACK", reply = "Bargain with a quilboar? You'll lose your fingers counting.", fx = { align = { honor = -1 } } },
       },
     },

@@ -290,7 +290,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Poison is only a plant that has learned to defend itself, druid, and I sell it to those who fight the swarm. The Circle knows what I keep, and they have never told me to stop." } },
       choices = {
         { text = "A tool is a tool. The swarm deserves every venom.", next = "BACK", reply = "You speak as a hunter speaks, druid, and I think the Circle would agree with you, though some of them will not say so.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Poison has no place among healers.", next = "BACK", reply = "Then the scorpion is not a healer either, druid, but she keeps her young alive with what she carries, and so do I.", fx = { align = { light = 1 } } },
+        { text = "Poison has no place among healers.", next = "BACK", reply = "Nor has the scorpion, druid, but she keeps her young alive with what she carries, and so do I.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -354,8 +354,8 @@ P:NPC {
         { id = "dd_poison_1", text = "Something for blades, and something meant for the silithid, if Dirk is to be believed. I believe half of what he says, which is generous, because a man who serves a manor full of assassins does not tell a tauren merchant all his business. Still, if it kills the bugs, I will not complain too loudly." },
       },
       choices = {
-        { text = "Poison is a coward's weapon, whoever it's aimed at.", next = "BACK", reply = "Then I sell coward's weapons, and I sleep well enough. Against the silithid, I think even the Earth Mother would forgive a little venom.", fx = { align = { honor = 1 } } },
-        { text = "Whatever kills the silithid is a good weapon.", next = "BACK", reply = "That is what Dirk says, and what my purse says too. I only wish I could trust the hand that holds the vial.", fx = { align = { honor = -1 } } },
+        { text = "Poison is a coward's weapon, whoever it's aimed at.", next = "BACK", reply = "I sell coward's weapons, and I sleep well enough. Against the silithid, I think even the Earth Mother would forgive a little venom.", fx = { align = { honor = 1 } } },
+        { text = "Whatever kills the silithid is a good weapon.", next = "BACK", reply = "Dirk says so, and my purse says so too. I only wish I could trust the hand that holds the vial.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Khur.", next = "BACK" },
       },
     },
@@ -478,7 +478,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not yet, and I hope I never must, though every horse in the stalls is pressed against the far wall now that your demon has come in. A frightened beast in a stall can hurt itself badly, and this is my first post, so I must ask you to take it outside before one of them breaks a leg." },
       },
       choices = {
-        { text = "I understand. I'll keep it well away.", next = "BACK", reply = "Thank you, truly, because they'd panic the moment they smelled it, and I'd be up all night mending stalls.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I understand. I'll keep it well away.", next = "BACK", reply = "Oh, thank goodness, because they'd panic the moment they smelled it, and I'd be up all night mending stalls.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My companion is as worthy as any beast here.", next = "BACK", reply = "Perhaps, but the beasts don't think so, and they'd tell you as much, very loudly, if you brought it inside.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Sorry about that.", next = "BACK" },
       },
@@ -487,7 +487,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Shade, water, and a lot of fanning, and I do most of it myself. A squire serves where he's needed, and right now that's in a stable full of panting cats and wolves." } },
       choices = {
-        { text = "Your dedication is admirable, Squire.", next = "BACK", reply = "Thank you, that's kind of you to say, though I think the cats would say I could fan faster.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your dedication is admirable, Squire.", next = "BACK", reply = "That's kind of you to say, though I think the cats would say I could fan faster.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Seems a waste of effort to me.", next = "BACK", reply = "Perhaps it is, but a beast that dies of the heat isn't much use to its rider, and I'd rather fan than bury.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll leave you to your fanning.", next = "BACK" },
       },
@@ -497,7 +497,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Poorly, and the wolves worst of all. I keep wet cloths over the cages at midday and walk them only at dusk, and still they pine for forests they've never seen, which seems a cruel thing to be born with." } },
       choices = {
         { text = "Send them north. No beast should suffer here.", next = "BACK", reply = "I'd send them all north if I could, truly, but their riders need them here, and so I'll keep them as cool as I can.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're fighting animals. Hardship will make them stronger.", next = "BACK", reply = "Maybe so, but they're still creatures, and I'll not stop caring for them because they're meant for fighting.", fx = { align = { light = -1 } } },
+        { text = "They're fighting animals. Hardship will make them stronger.", next = "BACK", reply = "Perhaps, but they're still creatures, and I'll not stop caring for them because they're meant for fighting.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -543,7 +543,7 @@ P:NPC {
     squire = {
       lines = { { id = "sq_default", text = "Ask anyone in the Hold what they serve, and they will name something greater than themselves. I serve too. A stable master can be a squire, if he keeps the beasts as well as a squire keeps his knight's arms." } },
       choices = {
-        { text = "That's a fine way to see your work.", next = "BACK", reply = "Thank you, it's how my teacher saw it too, and it makes the long afternoons with the shovel a little easier.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's a fine way to see your work.", next = "BACK", reply = "It's how my teacher saw it too, and it makes the long afternoons with the shovel a little easier.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A stable's a stable, whatever you call it.", next = "BACK", reply = "Maybe, but I'd like to think I'm more than the shovel, and some days the beasts seem to agree with me.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

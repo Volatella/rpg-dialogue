@@ -88,7 +88,7 @@ P:NPC {
       },
       choices = {
         { text = "The old warlocks were traitors. Their craft should die with them.", next = "BACK", reply = "Many would agree, and I'll not call them wrong. But a craft left unstudied is a craft the next fool stumbles into blind, and I'd rather he learned it from me.", fx = { align = { light = 1 } } },
-        { text = "Their mistake was trusting demons, not wielding the power.", next = "BACK", reply = "That's the thought that damned them, student, almost word for word. Mind you don't finish the sentence the way they did.", fx = { align = { light = -1 } } },
+        { text = "Their mistake was trusting demons, not wielding the power.", next = "BACK", reply = "The very thought that damned them, student, almost word for word. Mind you don't finish the sentence the way they did.", fx = { align = { light = -1 } } },
         { text = "I'll keep my thoughts on that to myself.", next = "BACK" },
       },
     },
@@ -181,7 +181,7 @@ P:NPC {
       narr = "He turns his hands over on the table, and the knuckles are scarred green-grey.",
       lines = { { id = "xo_default", text = "Badly, some nights. My father's clan drank Mannoroth's blood with all the rest, and I took up the craft that poured it, and I've never found a way to make those two things sit easily together. So tell me, why did you take it up?" } },
       choices = {
-        { text = "To turn the Legion's power back on the Legion.", next = "BACK", reply = "That's the reason Thrall allows us, and it's a good one. Hold on to it when the whispers start, because they'll tell you a better-sounding one.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "To turn the Legion's power back on the Legion.", next = "BACK", reply = "Thrall allows us that reason, and it's a good one. Hold on to it when the whispers start, because they'll tell you a better-sounding one.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Because power is power. The shame is for the weak.", next = "BACK", reply = "Gul'dan said the same at the Altar of Storms, young one, and your grandfather paid for his confidence. Don't make your children pay for yours.", fx = { align = { light = -1 } } },
         { text = "I'm still working that out.", next = "BACK", reply = "So am I, after all these years of it. Keep working it out, and don't let anyone hand you an answer.", fx = { trait = { cautious = 1 } } },
       },
@@ -242,11 +242,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, with mud to the knee and still in one piece. The swamp has been a good teacher, and so have I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Mud to the knee and still in one piece. The swamp has been a good teacher, and so have I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I teach hunters because the Horde needs them, not because I like them, so be grateful for the lesson." },
     { id = "g_default", text = "Don't waste my time, {class}. If you've no bow and no beast, you've no business here." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "You've mud to the knee, hunter, so you've been out in the swamp already. Good, now we can talk." },
-    { id = "g_back", when = { metBefore = true, class = "HUNTER" }, text = "Back again, and still in one piece. The swamp must be teaching you something, too." },
+    { id = "g_back", when = { metBefore = true, class = "HUNTER" }, text = "Still in one piece. The swamp must be teaching you something, too." },
   },
 
   notice = {
@@ -266,8 +266,8 @@ P:NPC {
           text = "Grokor would say you should've tamed one instead of killing it. Grokor would make a pet of an ogre if it sat still long enough." },
       },
       choices = {
-        { text = "A true hunter tracks the quarry and earns the kill.", next = "BACK", reply = "That is the old way, and the swamp still rewards it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Don't bother tracking it. Bait a trap and wait somewhere dry.", next = "BACK", reply = "Then the crocolisks will eat your bait, and after that they will come and eat you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A true hunter tracks the quarry and earns the kill.", next = "BACK", reply = "Hah. The old way, and the swamp still rewards it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Don't bother tracking it. Bait a trap and wait somewhere dry.", next = "BACK", reply = "The crocolisks will eat your bait, and after that they will come and eat you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Killing them is cleaner than taming them.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Grokor's right. A tamed beast is worth ten dead ones.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Ogromm?", next = "BACK" },
@@ -410,7 +410,7 @@ P:NPC {
         { id = "qw_default", text = "For the town, which Dar keeps supplied, and Thultash sells what's left. The old Horde hunted for sport and glory and left nothing standing behind it, and look how well that ended for everyone." },
       },
       choices = {
-        { text = "Take only what the town needs. The swamp has to last.", next = "BACK", reply = "That's the Horde as Thrall would have it, and as I'd have it. The swamp will last if we let it.", fx = { align = { light = 1 } } },
+        { text = "Take only what the town needs. The swamp has to last.", next = "BACK", reply = "The Horde as Thrall would have it, and as I'd have it. The swamp will last if we let it.", fx = { align = { light = 1 } } },
         { text = "The swamp's endless. Take what you like and sell the rest.", next = "BACK", reply = "Endless? It's not, and the old Horde thought the same about Draenor. Take what the town needs.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -467,7 +467,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Let me see your {pet}; it looks well fed, and that tells me you've earned this lesson." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Let me see your {pet}; it looks well fed, and that tells me you've earned this lesson." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Let me see the beast, since it's not the beast's fault who it travels with." },
     { id = "g_default", text = "If you've a beast with you, bring it closer so I can see it. If you haven't, you've come to the wrong orc." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Let me look at your {pet} before you say a word, friend, because the beast tells me more than you will." },
@@ -554,7 +554,7 @@ P:NPC {
     k_spoil = {
       lines = { { id = "ks_default", text = "He says it every morning, and every morning I ask him whose beast came home from the Pool of Tears last week, his or mine. He's a fine hunter and a poor keeper, and he knows it, which is why he complains." } },
       choices = {
-        { text = "A spoiled beast is a loyal one.", next = "k_pens", reply = "That's the whole of my teaching, and you've said it in five words. Don't tell Ogromm.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A spoiled beast is a loyal one.", next = "k_pens", reply = "The whole of my teaching, and you've said it in five words. Don't tell Ogromm.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast should be hard, like the swamp.", next = "k_pens", reply = "That's Ogromm talking, and his beasts don't last. Hard and loved, friend, both.", fx = { align = { light = -1 } } },
         { text = "Back to the keeping.", next = "k_pens" },
       },
@@ -643,7 +643,7 @@ P:NPC {
       },
       choices = {
         { text = "Wild beasts belong to the wild, Grokor, not the pens.", next = "BACK", reply = "I let as many go as I can. But a hurt beast is better here than in a crocolisk's jaws.", fx = { align = { order = -1 } } },
-        { text = "A beast cared for is a beast at peace. You do right.", next = "BACK", reply = "Thank you, druid. That's what I try to give them, peace and a full belly.", fx = { align = { order = 1 } } },
+        { text = "A beast cared for is a beast at peace. You do right.", next = "BACK", reply = "That's what I try to give them, peace and a full belly.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -678,11 +678,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Good, I've three new failures and one thing that might be a success, and I want you to smell it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good timing! I've three new failures and one thing that might be a success, and I want you to smell it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Mind the bench, take your lesson and go, because the green flask is in a mood and so am I." },
     { id = "g_default", text = "Mind the bench, friend, and mind the green flask especially. It's been bubbling since morning and I'm not entirely sure why." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist! Come and smell this, and tell me straight whether it smells like progress or like something died in it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, because I've three new failures to show you and one thing that might be a success." },
+    { id = "g_back", when = { metBefore = true }, text = "Come here, I've three new failures to show you and one thing that might be a success." },
   },
 
   notice = {
@@ -697,7 +697,7 @@ P:NPC {
     w8_prd = {
       lines = { { id = "w8_prd_a", text = "A swamp-fever draught, made from Sungrass and a little blindweed, which has kept half the garrison on its feet through the wet season. Nobody thanks an alchemist for a fever that didn't happen, but I count the grunts on the wall every morning, and there are more than there were." } },
       choices = {
-        { text = "That's real work for the Horde.", next = "BACK", reply = "It is, though nobody thanks an alchemist for a fever that didn't happen. Thrall asked me to understand what grows here, and every root in it is a cure waiting for somebody patient." },
+        { text = "That's real work for the Horde.", next = "BACK", reply = "Real work, though nobody thanks an alchemist for a fever that didn't happen. Thrall asked me to understand what grows here, and every root in it is a cure waiting for somebody patient." },
         { text = "Does it taste as bad as it sounds?", next = "w8_prd2" },
         { text = "I brew too. How do you stop the blindweed curdling?", next = "w8_prd2_g", when = { profession = "Alchemy" } },
         { text = "Let me ask you about something else, Rogvar.", next = "BACK" },
@@ -918,7 +918,7 @@ P:NPC {
     hm_crack = {
       lines = { { id = "hmcrack_default", text = "I once struck the earth totem down in anger, when swamp jaguars had cornered one of our scouts, and I demanded that the earth hold them. It held them, and then it cracked the stone to show me what it thought of being ordered. I have never needed to be told twice." } },
       choices = {
-        { text = "The earth has a long memory.", next = "BACK", reply = "It does. Longer than any orc's, and kinder, if you let it be.", fx = { affinity = 1 } },
+        { text = "The earth has a long memory.", next = "BACK", reply = "That it does. Longer than any orc's, and kinder, if you let it be.", fx = { affinity = 1 } },
         { text = "Let's turn to another matter.", next = "BACK" },
       },
     },
@@ -947,7 +947,7 @@ P:NPC {
       lines = { { id = "w8_came_a", text = "I asked the Warchief where shamans were most needed and least wanted, and he smiled and said Stonard. The orcs here held this fortress through the camps, and many of them still do not trust the spirits, because they remember the warlocks." } },
       choices = {
         { text = "Do they trust you now?", next = "w8_came2" },
-        { text = "That's a hard place to teach.", next = "BACK", reply = "It is, but the children make it easier, for they have never known anything but the water and me. Trust grows slowly in a swamp, like everything else, but it does grow." },
+        { text = "That's a hard place to teach.", next = "BACK", reply = "Hard, but the children make it easier, for they have never known anything but the water and me. Trust grows slowly in a swamp, like everything else, but it does grow." },
         { text = "I'd like to talk about something else, Haromm.", next = "BACK" },
       },
     },
@@ -991,7 +991,7 @@ P:NPC {
       },
       choices = {
         { text = "What kind of thing?", next = "hrm_wat2" },
-        { text = "I feel it too, when I call on the water.", next = "BACK", reply = "Then you feel what I feel, and neither of us knows what it is. The green dragons let no one near the temple, and that is enough to keep me from asking.", when = { class = "SHAMAN" } },
+        { text = "I feel it too, when I call on the water.", next = "BACK", reply = "You feel what I feel, and neither of us knows what it is. The green dragons let no one near the temple, and that is enough to keep me from asking.", when = { class = "SHAMAN" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1047,7 +1047,7 @@ P:NPC {
         { id = "as_default", text = "Always. The elements are not slaves, and a shaman who forgets that soon finds they have stopped answering. I teach my students to whisper, because the ones who shout are the ones the spirits turn from first." },
       },
       choices = {
-        { text = "Respect is the only way. I'll whisper.", next = "BACK", reply = "Good, and the elements will hear you better for it. Whisper, and they'll answer.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Respect is the only way. I'll whisper.", next = "BACK", reply = "The elements will hear you better for it. Whisper, and they'll answer.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Sometimes the elements need a firm hand.", next = "BACK", reply = "A firm hand, aye, until they stop answering. Mind you don't learn that the hard way.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

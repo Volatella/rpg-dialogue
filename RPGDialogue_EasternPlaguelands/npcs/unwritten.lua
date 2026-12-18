@@ -89,7 +89,7 @@ P:NPC {
     w9_off2 = {
       lines = { { id = "w9_off2_d", text = "Rarely, and it's the best part of my day, because a wall I build is a wall the Scourge has to tear down. Sleep comes when it comes, traveller, and out here a mason with a trowel is worth as much as a knight with a sword." } },
       choices = {
-        { text = "Every stone matters.", next = "BACK", reply = "It does. Tell that to the knights, if you see them." },
+        { text = "Every stone matters.", next = "BACK", reply = "Every one. Tell that to the knights, if you see them." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -273,7 +273,7 @@ P:NPC {
       },
       choices = {
         { text = "Ask for volunteers. Don't send anyone who won't go.", next = "BACK", reply = "Noble, and I'd have no army by spring. Still, I wish it were so.", fx = { align = { order = -1 } } },
-        { text = "Orders are orders. Send them, and grieve later.", next = "BACK", reply = "That's the job, and you've the stomach for command, it seems.", fx = { align = { order = 1 } } },
+        { text = "Orders are orders. Send them, and grieve later.", next = "BACK", reply = "Command is exactly that, and you've the stomach for it, it seems.", fx = { align = { order = 1 } } },
       },
     },
     xallies = {
@@ -482,7 +482,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's my best customer, back in one piece! Come see what I've just tempered, {g:lad|lass}; I blessed it with ye in mind." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I'll forge for ye, since the Light bids me, but I'll not be blessin' it any harder than I must." },
     { id = "g_default", text = "Welcome, {g:lad|lass}, tae the finest forge in the Plaguelands! Every piece I make is blessed by the Light an' tempered against the Scourge." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' still in one piece! My armor must be doin' its job." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece! My armor must be doin' its job." },
   },
   notice = {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
@@ -553,7 +553,7 @@ P:NPC {
       lines = { { id = "a_default", text = "The Light, mostly, an' the frozen runes the Scourge's own constructs carry, which hold the cold o' death in them. Turned against the Scourge, that cold protects ye like nothin' else." } },
       choices = {
         { text = "Using the Scourge's own power is dangerous.", next = "BACK", reply = "Aye, it is, an' I pray over every piece. But the Light purifies.", fx = { align = { light = 1 } } },
-        { text = "Use every weapon you can. The Scourge would.", next = "BACK", reply = "That's the thinkin' that keeps us alive out here, {g:lad|lass}.", fx = { align = { light = -1 } } },
+        { text = "Use every weapon you can. The Scourge would.", next = "BACK", reply = "Aye, the thinkin' that keeps us alive out here, {g:lad|lass}.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -575,7 +575,7 @@ P:NPC {
         { id = "xg1", text = "Grim? Aye, it's grim. But a ghoul's bones are just bones once the Light's burned through 'em, an' I'd sooner use the Scourge against itself than let a good bit o' material rot." },
       },
       choices = {
-        { text = "Use whatever works. The Scourge deserves no mercy.", next = "BACK", reply = "That's the spirit! Bring me more.", fx = { align = { light = -1 } } },
+        { text = "Use whatever works. The Scourge deserves no mercy.", next = "BACK", reply = "Good! Bring me more.", fx = { align = { light = -1 } } },
         { text = "Using the dead like that troubles me.", next = "BACK", reply = "It troubled me too, once. Then I saw Darrowshire.", fx = { align = { light = 1 } } },
       },
     },
@@ -616,8 +616,8 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and I am glad. You have seen more of the Scourge than most, and I value your counsel." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I have little time for idle visits, so tell me what you've seen and let me work." },
-    { id = "g_default", text = "You have the look of someone who has fought the Scourge and lived. Good, because I need people who know what it costs." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quickly, please. I have little time for idle visits, so tell me what you've seen and let me work." },
+    { id = "g_default", text = "I can see you've fought the Scourge and lived. Good, because I need people who know what it costs." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The citadel has not moved since you left, and I find that more troubling than if it had." },
     { id = "g_citadel", when = { questDone = TODO_QUEST("The Dread Citadel - Naxxramas") }, text = "You have been inside the citadel. Tell me nothing in passing; sit, and tell me all of it." },
   },
@@ -815,7 +815,7 @@ P:NPC {
     scarlet = {
       lines = { { id = "sc_default", text = "They are zealots, but they hate the Scourge as much as we do, and I have spoken with them here under truce. Whether they will stand with us when the citadel comes down, I cannot promise." } },
       choices = {
-        { text = "We need every sword, even theirs.", next = "BACK", reply = "That is my thinking, and I pray I am right.", fx = { align = { order = 1 } } },
+        { text = "We need every sword, even theirs.", next = "BACK", reply = "My thinking as well, and I pray I am right.", fx = { align = { order = 1 } } },
         { text = "They murder the innocent. I won't fight beside them.", next = "BACK", reply = "Nor would I trust them with my back. But I will talk, while talking serves.", fx = { align = { order = -1 } } },
       },
     },
@@ -952,8 +952,8 @@ P:NPC {
     yregret = {
       lines = { { id = "yregret_x", text = "I regret that I did not stay and fight. But I lived, and those who stayed died. Is it better to die for your people, or live to remember them?" } },
       choices = {
-        { text = "Live. Memory keeps a people alive.", next = "BACK", reply = "That is the druids' teaching. I have come to believe it.", fx = { align = { honor = -1 } } },
-        { text = "Die. Honor demands we stand with our people.", next = "BACK", reply = "Then I have failed honor. But I remember them. That is something.", fx = { align = { honor = 1 } } },
+        { text = "Live. Memory keeps a people alive.", next = "BACK", reply = "The druids teach as much. I have come to believe it.", fx = { align = { honor = -1 } } },
+        { text = "Die. Honor demands we stand with our people.", next = "BACK", reply = "So I have failed honor. But I remember them. That is something.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1369,7 +1369,7 @@ P:NPC {
     w9_others2 = {
       lines = { { id = "w9_others2_d", text = "I don't blame them, and you mustn't either, because pain asks a question that most of us can only answer one way. The dwarf held out longest, and the last thing he said to me was to put everything I knew in the book, so that's what I did." } },
       choices = {
-        { text = "Your book will save lives.", next = "BACK", reply = "Then the dwarf's curses were worth it. Take it, and go." },
+        { text = "Your book will save lives.", next = "BACK", reply = "The dwarf's curses were worth it, then. Take it, and go." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1427,10 +1427,10 @@ P:NPC {
     third = "{name} met Packmaster Stonebruiser, who supplies the Brotherhood of the Light at Light's Hope.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' welcome! Hand over the writ, an' I'll count it twice, but I'll smile while I do it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome! Hand over the writ, an' I'll count it twice, but I'll smile while I do it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the crates. Writ or no writ, I'll count everything twice where ye're concerned." },
     { id = "g_default", text = "Mind the crates! If ye've a writ, hand it over. If ye haven't, find one." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. I hope ye brought something heavy." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again. I hope ye brought something heavy." },
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -1515,8 +1515,8 @@ P:NPC {
     need = {
       lines = { { id = "n_default", text = "Everything, all at once, and yesterday. But mostly people who'll do the boring work without complaint, because wars are won with supplies." } },
       choices = {
-        { text = "Glory's earned on the field, not in a storeroom.", next = "BACK", reply = "Then go get yer glory, and come back when ye need yer armor mended.", fx = { align = { order = -1 } } },
-        { text = "A well-stocked army wins. I'll help.", next = "BACK", reply = "That's the talk I like to hear.", fx = { align = { order = 1 } } },
+        { text = "Glory's earned on the field, not in a storeroom.", next = "BACK", reply = "Off ye go an' get yer glory, and come back when ye need yer armor mended.", fx = { align = { order = -1 } } },
+        { text = "A well-stocked army wins. I'll help.", next = "BACK", reply = "Now that's talk I like to hear.", fx = { align = { order = 1 } } },
       },
     },
     winning = {
@@ -1626,7 +1626,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Harsh, I know. But there's only so much to go round, and the cures go to those who've fought beside us." } },
       choices = {
         { text = "Healing should go to anyone who needs it.", next = "BACK", reply = "In a better world, aye. This one's not.", fx = { align = { light = 1 } } },
-        { text = "Fair. Those who fight should come first.", next = "BACK", reply = "That's how the Dawn sees it.", fx = { align = { light = -1 } } },
+        { text = "Fair. Those who fight should come first.", next = "BACK", reply = "The Dawn sees it the same way.", fx = { align = { light = -1 } } },
       },
     },
     xworst = {
@@ -1897,7 +1897,7 @@ P:NPC {
     w9_words2 = {
       lines = { { id = "w9_words2_d", text = "Thank you. Tell it to the Dawn, or to Carlin Redpath at the chapel, if he's still there, because he'll remember the names. I've forgotten most of them myself now, and I'd hate for them to go with me." } },
       choices = {
-        { text = "They won't be forgotten.", next = "BACK", reply = "Then I can go easier. Thank you, stranger." },
+        { text = "They won't be forgotten.", next = "BACK", reply = "I can go easier now. Thank you, stranger." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2066,7 +2066,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell her the truth. She deserves it.", next = "BACK", reply = "Then tell it gently, please.", fx = { align = { honor = 1 } } },
-        { text = "I'll tell her you were brave. That's enough.", next = "BACK", reply = "Thank you. Let her keep that.", fx = { align = { honor = -1 } } },
+        { text = "I'll tell her you were brave. That's enough.", next = "BACK", reply = "Yes. Let her keep that.", fx = { align = { honor = -1 } } },
       },
     },
     xtown = {

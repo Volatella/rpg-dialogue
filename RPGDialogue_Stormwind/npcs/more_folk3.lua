@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's yerself! I've a pick put by wi' a handle o' good Dun Morogh ash, an' I thought o' ye the moment I set it there." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Picks are on the rack an' flux is in the bin; take what ye need an' leave me be." },
     { id = "g_default", text = "Well met! Picks, lamps and flux, and every handle on that rack's been across my knee and held." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again! Did the pick hold, or did ye find the one bad rock in Elwynn?" },
+    { id = "g_2", when = { metBefore = true }, text = "Did the pick hold, or did ye find the one bad rock in Elwynn?" },
     { id = "g_3", when = { race = "Dwarf" }, text = "Ach, a proper face at last! Come in, come in, and tell me what the mountain's saying." },
   },
   notice = {
@@ -112,7 +112,7 @@ P:NPC {
         { id = "leave_1", text = "That's elf talk, and kindly meant, I'll grant. But every plough and every nail in this city came out of the ground first. The stone's been giving since before there were dwarves to ask. Ye take with care, and ye prop what ye open." },
       },
       choices = {
-        { text = "Take what's needed, and shore up what you leave.", next = "BACK", reply = "That's a miner's creed, that is. Ye'd do well under the mountain.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Take what's needed, and shore up what you leave.", next = "BACK", reply = "Now there's a miner's creed! Ye'd do well under the mountain.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Every mine is a wound that never closes.", next = "BACK", reply = "Then I'm sorry for the world, for it's a great many wounds old, and it's still turning.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -607,7 +607,7 @@ P:NPC {
       },
       choices = {
         { text = "An engineer should test every gadget before selling it.", next = "BACK", reply = "Absolutely, at least four tests, preferably from behind a very thick wall.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell the prototype now; the bugs can be fixed later.", next = "BACK", reply = "That's how half of Gnomeregan's troubles started, and I'd rather not start the other half.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Sell the prototype now; the bugs can be fixed later.", next = "BACK", reply = "Half of Gnomeregan's troubles started exactly that way, and I'd rather not start the other half.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me engineering.", next = "BUSINESS" },
         { text = "What do you start a beginner on?", next = "start" },
         { text = "You came from Gnomeregan?", next = "gnomeregan" },
@@ -969,7 +969,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, back again, an' I'll wager ye're hittin' what ye aim at now! Come here, for ye've earned a proper lesson." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ha, my most middlin' pupil! I'll teach ye, since it's my post, but I'll nae be braggin' about ye in the tavern." },
     { id = "g_default", text = "Ha! Another one come to learn from the finest shot south of Ironforge. Stand there, where I can see ye." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again! Have ye hit anything yet, or are ye still frightening the trees?" },
+    { id = "g_2", when = { metBefore = true }, text = "Have ye hit anything yet, or are ye still frightening the trees?" },
     { id = "g_3", when = { class = "HUNTER" }, text = "Tell me that's a gun on your back and nae one of them bent sticks." },
   },
   notice = {
@@ -1049,7 +1049,7 @@ P:NPC {
     hp_dwarf = {
       lines = { { id = "hpd_default", text = "Aye, an' don't let Einris tell ye different! Our grandfathers made the first ones in Ironforge's forges, an' there's nae sound in the world like a Bronzebeard rifle echoin' off the mountains above Kharanos." } },
       choices = {
-        { text = "Then I'll make the mountains ring.", next = "BACK", reply = "That's the spirit! Mind ye don't start an avalanche, though.", fx = { trait = { brave = 1 } } },
+        { text = "Then I'll make the mountains ring.", next = "BACK", reply = "Ha! Mind ye don't start an avalanche, though.", fx = { trait = { brave = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1244,7 +1244,7 @@ P:NPC {
     hp_mail = {
       lines = { { id = "hpm_default", text = "At forty, the day ye're able, and not a day later. I wore leather too long out of pride, and this scar here's from a troll in the Hinterlands who didnae care how quick I was." } },
       choices = {
-        { text = "I'll be in mail on the day.", next = "BACK", reply = "Good, and have it fitted properly, for loose mail rattles and tells the quarry where ye are.", fx = { trait = { cautious = 1 } } },
+        { text = "I'll be in mail on the day.", next = "BACK", reply = "Have it fitted properly, then, for loose mail rattles and tells the quarry where ye are.", fx = { trait = { cautious = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1509,7 +1509,7 @@ P:NPC {
       },
       choices = {
         { text = "The quiet work matters as much as the loud.", next = "BACK", reply = "So the Circle holds. It is good to hear it from one who walks among the wakeful.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Sleep is a luxury. The living need swords now.", next = "BACK", reply = "That is why I am awake, and here, and teaching the bear to those who will use it. I have not forgotten the cost of being late.", fx = { align = { honor = -1 } } },
+        { text = "Sleep is a luxury. The living need swords now.", next = "BACK", reply = "And so I am awake, and here, and teaching the bear to those who will use it. I have not forgotten the cost of being late.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1561,7 +1561,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You return, and the wild has marked you well since you were last here. Sit with me, and tell me of your path." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I see the wild in you still, but I see your haste as well, and that is a thing I would ask you to slow." },
     { id = "g_default", text = "Ishnu-alah. You have the look of one who is going somewhere, and I should like to know where." },
-    { id = "g_2", when = { metBefore = true }, text = "You have come back, and you are changed a little. The wild does that, between visits." },
+    { id = "g_2", when = { metBefore = true }, text = "You return, and you are changed a little. The wild does that, between visits." },
     { id = "g_3", when = { class = "DRUID" }, text = "Greetings, young druid. Let me look at you, for I can usually tell how far along the path one has come." },
     { id = "g_4", when = { questActive = TODO_QUEST("Heeding the Call") }, text = "You have heard it, then. Good. Moonglade is expecting you, and Dendrite Starblaze does not like to be kept waiting, though he will never say so." },
     { id = "dr_g_young", when = { class = "DRUID", maxLevel = 9 }, text = "Ishnu-alah, young one. There is wildness in you already, though it has no shape yet, so come to me again when it begins to press against your skin." },
@@ -2173,7 +2173,7 @@ P:NPC {
         { id = "waste_1", text = "I've had that said to me by a sergeant, who came back the next day for a wreath. People need to mark things, friend. A flower says what can't be got out in words, and there's more of that about in a war." },
       },
       choices = {
-        { text = "Beauty is a need, most of all in hard times.", next = "BACK", reply = "Thank you. It's what keeps me going when the news is bad and I'm arranging lilies.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Beauty is a need, most of all in hard times.", next = "BACK", reply = "Oh, you understand. It's what keeps me going when the news is bad and I'm arranging lilies.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Coin spent on petals is coin not spent on bread.", next = "BACK", reply = "That's so, and I'll not argue. I do give the day's leavings to the orphanage, for what it's worth.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2277,10 +2277,10 @@ P:NPC {
     third = "{name} met Rebecca Laughlin, who sells guild tabards at the Stormwind Visitor's Center.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've sketched a new device for your guild, and I'd love your opinion before they vote on it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, perfect timing! I've sketched a new device for your guild, and I'd love your opinion before they vote on it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Tabards are on the desk, and Aldwin is at the next one, if you need anything else." },
     { id = "g_default", text = "Good day. If you've a guild, I've a tabard for it, and if you've no guild, Aldwin's at the next desk." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again? Don't tell me they've voted to change the colours, because I warned them." },
+    { id = "g_2", when = { metBefore = true }, text = "Don't tell me they've voted to change the colours, because I warned them." },
     { id = "g_3", when = { guild = true }, text = "Ah, you belong to someone already. Let me see what you've been made to wear." },
   },
   notice = {
@@ -2899,7 +2899,7 @@ P:NPC {
         { id = "treason_1", text = "Is it? I'd have said treason was a lord of the realm selling the king's business to brigands. I've no warrant, I'll admit that. The warrant would have to be signed by people who dine with him." },
       },
       choices = {
-        { text = "When the law is compromised, someone must act outside it.", next = "BACK", reply = "That's the whole of my trade, put in a sentence. I'll remember you said it, if this goes badly.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "When the law is compromised, someone must act outside it.", next = "BACK", reply = "The whole of my trade, put in a sentence. I'll remember you said it, if this goes badly.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Without a warrant, you're only another plotter.", next = "BACK", reply = "I've thought so on bad nights. Then I count the bodies his plotting has made, and mine comes out at none so far.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2994,7 +2994,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "The Light forgives all who truly seek it.", next = "BACK", reply = "Then I pray we're all given the chance to seek it.", fx = { align = { light = 1 } } }, -- dp_stance
+        { text = "The Light forgives all who truly seek it.", next = "BACK", reply = "I pray we're all given the chance to seek it.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "Some deeds are beyond the Light's forgiveness.", next = "BACK", reply = "Careful, friend. That's a judgment best left to the Light itself.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "What's happening in the Stockade?", next = "stockade" },
         { text = "You treat the prisoners as well?", next = "prisoners" },
@@ -3118,7 +3118,7 @@ P:NPC {
         { id = "q7_going_l0", text = "Then go in with linen in your pack and come out with as many as you can, guards first if you must choose. And if you find a fevered boy in the cells, a mason's son, tell him his father is at the gate every single day." },
       },
       choices = {
-        { text = "I'll look for him.", next = "q7_going2", fx = { trait = { kind = 1 } }, reply = "Thank you. His name's on my slate, if you want it, and I'll not forget yours." },
+        { text = "I'll look for him.", next = "q7_going2", fx = { trait = { kind = 1 } }, reply = "His name's on my slate, if you want it, and I'll not forget yours." },
         { text = "I'm going in for Thredd, not to run errands.", next = "q7_going2", fx = { trait = { stern = 1 } }, reply = "Suit yourself, but Thredd won't thank you for coming, and the boy might." },
       },
     },
@@ -3311,7 +3311,7 @@ P:NPC {
       choices = {
         { text = "At the Gilded Rose, in the Trade District.", next = "q7_lodge2", reply = "Oh, la-di-da, with the feather pillows and the dear little soaps! You'll be wanting a proper meal, then." },
         { text = "Wherever I fall down, honestly.", next = "q7_lodge2", fx = { trait = { witty = 1 } }, reply = "You and half our regulars, then. Soldiers, the lot of you." },
-        { text = "Out at the Lion's Pride in Goldshire.", next = "q7_lodge2", reply = "That's a fair walk every morning, love, though I'll grant their stew." },
+        { text = "Out at the Lion's Pride in Goldshire.", next = "q7_lodge2", reply = "A fair walk every morning, love, though I'll grant their stew." },
       },
     },
     q7_lodge2 = {
@@ -3599,7 +3599,7 @@ P:NPC {
         { id = "abandoned_1", text = "We did. Our king judged that the Alliance had cost us much and given us little, and he closed the borders. Then the dead came, and there was nobody to call upon. I was a loyal ranger and I agreed with him then. I do not now." },
       },
       choices = {
-        { text = "Old quarrels shouldn't bar those who come to help.", next = "BACK", reply = "That is more generous than I expected in this hall. I shall remember that it was said.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Old quarrels shouldn't bar those who come to help.", next = "BACK", reply = "More generous than I expected in this hall. I shall remember that it was said.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Stormwind owes nothing to those who left it.", next = "BACK", reply = "No, it does not, and I have not said that it does. I ask for a bow and a post, and I do not ask it as a debt.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -3693,7 +3693,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "The Trade District thrives because the guards keep it orderly.", next = "BACK", reply = "That's the truth, and every stallholder here would tell you the same.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The Trade District thrives because the guards keep it orderly.", next = "BACK", reply = "True, and every stallholder here would tell you the same.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The stalls would do better without the guard poking about.", next = "BACK", reply = "They'd do better right up until the Defias came for the takings.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What's your round like?", next = "round" },
         { text = "You know the merchants well?", next = "merchants" },
@@ -3747,7 +3747,7 @@ P:NPC {
         { id = "friendly_1", text = "I've heard it said. But a guard nobody talks to finds out about the fire when he smells it. They tell me things because I ask after their children. I've stopped more trouble with a cup of tea than I ever have with a halberd." },
       },
       choices = {
-        { text = "A guard should belong to the streets he walks.", next = "BACK", reply = "That's how I was taught, by a sergeant who knew every door in Old Town. It still works.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "A guard should belong to the streets he walks.", next = "BACK", reply = "I was taught it by a sergeant who knew every door in Old Town. It still works.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Friendship is how a guard gets bought.", next = "BACK", reply = "It can be. I've turned down a few gifts that weren't gifts. I'll grant you it's a thing worth watching in yourself.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -3819,7 +3819,7 @@ P:NPC {
       choices = {
         { text = "Supplies, before I head out to Westfall.", next = "q7_new2", reply = "Westfall, is it? Then buy more food than you think, because there's none to be had out there." },
         { text = "Selling what I took off the gnolls.", next = "q7_new2", fx = { trait = { practical = 1 } }, reply = "The Mullbys will haggle you down, but they pay in honest coin." },
-        { text = "The auction house, if I'm honest.", next = "q7_new2", reply = "Then go early, and stand nowhere near anyone bidding at the last breath." },
+        { text = "The auction house, if I'm honest.", next = "q7_new2", reply = "Go early, and stand nowhere near anyone bidding at the last breath." },
         { text = "Just passing through.", next = "q7_new2", fx = { trait = { discreet = 1 } }, reply = "Everyone's just passing through, and somehow the district's always full." },
       },
     },
@@ -4135,7 +4135,7 @@ P:NPC {
       },
       choices = {
         { text = "A watchful guard is comfort enough.", next = "BACK", reply = "That's my view of it. Thank you, citizen.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "People fear a silent guard. That helps no one.", next = "BACK", reply = "Maybe so. I'll try nodding at them more.", fx = { align = { order = -1 } } },
+        { text = "People fear a silent guard. That helps no one.", next = "BACK", reply = "Hm. I'll try nodding at them more.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

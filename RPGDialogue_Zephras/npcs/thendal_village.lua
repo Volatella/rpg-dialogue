@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the grove safe. Cull whatever threatens the village.", next = "BACK", reply = "That's one side of it, and a fair one with children in the village. I'll pass it along.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The wild was here first. Give it room.", next = "BACK", reply = "That's the other side, and it gets louder every night. The wild is listening, I think.", fx = { affinity = 1, align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "The wild was here first. Give it room.", next = "BACK", reply = "The other side, and it gets louder every night. The wild is listening, I think.", fx = { affinity = 1, align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -227,7 +227,7 @@ P:NPC {
           text = "You're with the Windshapers, so Ventaari will tell you all about the High Order's faults, and Falorne of the High Order will tell you all about yours. Both orders have good people and both have done things I'd rather forget, so I'll only say this: the grove is the one place they don't fight." },
       },
       choices = {
-        { text = "Then I'll keep the grove's peace, whatever my order says.", next = "BACK", reply = "Good, and the grove will be grateful. Keep that in mind when your order calls.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Then I'll keep the grove's peace, whatever my order says.", next = "BACK", reply = "The grove will be grateful. Keep that in mind when your order calls.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "My order first. The grove can look after itself.", next = "BACK", reply = "The hard way, I suppose. The grove is the only thing they share.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -405,7 +405,7 @@ P:NPC {
           text = "Your order means well, most of you, and you're clever, which is the trouble. You think the spirits can be replaced by spells, but I've lived beside both, and a spell has never once asked how I was." },
       },
       choices = {
-        { text = "You're right. Spells are tools, and the spirits were kin.", next = "BACK", reply = "Thank you, child. It's good to hear it from someone so young.", fx = { affinity = 2, align = { order = -1 }, learn = { "two_orders" } } },
+        { text = "You're right. Spells are tools, and the spirits were kin.", next = "BACK", reply = "It's good to hear it from someone so young, child.", fx = { affinity = 2, align = { order = -1 }, learn = { "two_orders" } } },
         { text = "Spells answer when called. Your spirits stopped answering.", next = "BACK", reply = "They stopped, aye, but they never once lied to us. Give them time.", fx = { affinity = -2, align = { order = 1 }, learn = { "two_orders" } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
@@ -435,7 +435,7 @@ P:NPC {
         { id = "xa_default", text = "Many did, when the spirits left and fear walked the isle looking for somewhere to live. I won't ask what you did in them, but I will ask whether you came to us because you believe, or only because the cult lost." },
       },
       choices = {
-        { text = "Because I believe. Al'Akir was never going to save us.", next = "BACK", reply = "Good, and the spirits will know it when they come home. Welcome back to the grove.", fx = { affinity = 3, align = { light = 1 }, trait = { pious = 1 } } },
+        { text = "Because I believe. Al'Akir was never going to save us.", next = "BACK", reply = "The spirits will know it when they come home. Welcome back to the grove.", fx = { affinity = 3, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Because the cult lost. I go where I'll live longest.", next = "BACK", reply = "Honest, at least, and that's a start. Prove it to me over time.", fx = { affinity = -2, align = { light = -1 }, trait = { cautious = 1 } } },
       },
     },
@@ -495,7 +495,7 @@ P:NPC {
       lines = { { id = "w8_hab_a", text = "Watching their own blade instead of their enemy's shoulders, because they think a sword is the interesting part. The shoulders tell you everything, and the sword only tells you what you should have seen a heartbeat earlier." } },
       choices = {
         { text = "How do you break them of it?", next = "w8_hab2" },
-        { text = "That sounds like an old soldier's lesson.", next = "BACK", reply = "It is, and I learned it the hard way so they won't have to." },
+        { text = "That sounds like an old soldier's lesson.", next = "BACK", reply = "An old soldier's lesson, and I learned it the hard way so they won't have to." },
         { text = "I'm a warrior. I watch the hips, not the shoulders.", next = "w8_hab2_g", when = { class = "WARRIOR" } },
         { text = "Let me take this another way, Blademaster.", next = "BACK" },
       },
@@ -1042,7 +1042,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, {name}! Come in out of the wind and show me how my stitching's held up." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Look if you must, but keep your hands off the jerkins." },
     { id = "g_default", text = "Gale's greetings! Come in out of the wind and let me look at what you're wearing." },
-    { id = "g_again", when = { metBefore = true }, text = "Back again, {name}? Don't tell me you've torn it already." },
+    { id = "g_again", when = { metBefore = true }, text = "{name}! Don't tell me you've torn it already." },
   },
 
   notice = {
@@ -1129,7 +1129,7 @@ P:NPC {
     },
     feathers3 = {
       lines = { { id = "f3_default", text = "Not the loom, but her shuttle came to me as my heirloom when I came of age, and I use it every morning. Some days I think the cloth comes out better for it, and some days I think I only miss her talking while I work." } },
-      choices = { { text = "Then she's still stitching with you.", next = "BACK", reply = "That's a sweet thing to say. Go on before I get sentimental on the good wool.", fx = { affinity = 1 } }, { text = "I would rather hear about something else.", next = "BACK" } },
+      choices = { { text = "Then she's still stitching with you.", next = "BACK", reply = "Oh, what a sweet thing to say. Go on before I get sentimental on the good wool.", fx = { affinity = 1 } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     heirloom = {
       lines = { { id = "he_default", text = "New clothes, stitched for them, and whatever heirloom their family passes down from someone who's gone. I always leave a little pocket in the sleeve so they can carry it close, and nobody's noticed yet that I do it for every one." } },
@@ -1143,7 +1143,7 @@ P:NPC {
       lines = { { id = "h2_default", text = "More every season, on the skycutters, with my pockets full of their grandparents' rings. Some families say a young one ought to serve Zephras first, and some say the world below needs us more now, and I hear both sides at every fitting." } },
       choices = {
         { text = "Serve the isle first. Zephras is still falling apart.", next = "BACK", reply = "The elders say so, and it sounds right when the pylons flicker. My customers don't always agree.", fx = { align = { order = 1 } } },
-        { text = "Let them go. They can't help anyone if they never leave.", next = "BACK", reply = "Maybe so. I'd only like them to write now and then, so I know the stitching held.", fx = { align = { order = -1 } } },
+        { text = "Let them go. They can't help anyone if they never leave.", next = "BACK", reply = "Perhaps. I'd only like them to write now and then, so I know the stitching held.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1252,7 +1252,7 @@ P:NPC {
       big = true,
       lines = { { id = "bu_default", text = "Rangers, Peacekeepers, and young ones going out after the Al'Aketh with more courage than sense. I'd sooner arm a child than send them out bare, but I'd sooner still nobody needed arming at all." } },
       choices = {
-        { text = "Arm them well. Thendal has to defend itself.", next = "BACK", reply = "That's the sense of it, and I'll keep hammering. I only wish I liked it more.", fx = { align = { order = 1 } } },
+        { text = "Arm them well. Thendal has to defend itself.", next = "BACK", reply = "The sense of it, and I'll keep hammering. I only wish I liked it more.", fx = { align = { order = 1 } } },
         { text = "Then talk them out of going. Fighting isn't the answer.", next = "BACK", reply = "I try, and they nod, and then they buy a shield anyway. Talk to them yourself, if you think you'd do better.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Be silent, and then be gone." },
     { id = "g_default", text = "Be silent a moment. Even over the sea's roar, you can hear the fish men gurgling." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. How many did you kill, and did they die screaming?" },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}. The fish men haven't, so neither have I." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away}, eh? The fish men haven't gone anywhere, so neither have I." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The tide's in, and they come up with it at night. Keep your weapon close." },
   },
 
@@ -72,7 +72,7 @@ P:NPC {
     w8_rest = {
       lines = { { id = "w8_rest_a", text = "I sleep with my back to the hill and my face to the water, and I wake when the tide turns, every time. Rest is for those who trust the sea, and I have never trusted it." } },
       choices = {
-        { text = "That sounds exhausting.", next = "BACK", reply = "It is, but the sea is patient, so I must be more patient. Tok'Kar watches the waves over his stew pot while I sleep, though you will not tell him I said so." },
+        { text = "That sounds exhausting.", next = "BACK", reply = "Very, but the sea is patient, so I must be more patient. Tok'Kar watches the waves over his stew pot while I sleep, though you will not tell him I said so." },
         { text = "Who watches when you sleep?", next = "w8_rest2" },
         { text = "Can we turn to something else, Katar?", next = "BACK" },
       },

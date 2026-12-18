@@ -197,7 +197,7 @@ P:NPC {
     { id = "g_default", text = "Quartermaster's stores. If ye're here tae browse, ye can browse wi' yer eyes, because the Dawn's goods are for the Dawn's friends." },
     { id = "g_stranger", when = { reputation = { faction = "Argent Dawn", max = "neutral" } }, text = "I don't know yer face, an' neither does the Dawn yet. Bring in some scourgestones, help the officers, an' come back when they've heard yer name." },
     { id = "g_honored", when = { reputation = { faction = "Argent Dawn", min = "honored" } }, text = "There's a face the officers speak well of! Come in, come in, an' see what the chapel can spare for ye." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, my ledger likes regular customers. It's the irregular ones that make it twitch." },
+    { id = "g_back", when = { metBefore = true }, text = "A returning face! Good, my ledger likes regular customers. It's the irregular ones that make it twitch." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' still in one piece! Ye'd be amazed how many I stop seein' after a fortnight out there." },
   },
 

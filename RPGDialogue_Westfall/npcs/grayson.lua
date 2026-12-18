@@ -90,7 +90,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "I've no doubt you could try, and I've no doubt it would be a poor trade for both of us. I keep this light burning by my own will, and if you take that from me, it's only a lamp and a dead man." } },
       choices = {
-        { text = "I'd never bind a soul that keeps a light burning.", next = "BACK", reply = "Then we understand each other, and I'm glad of it. I'd not want to find out what I'd be without the flame.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'd never bind a soul that keeps a light burning.", next = "BACK", reply = "We understand each other, then, and I'm glad of it. I'd not want to find out what I'd be without the flame.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A bound spirit keeps a flame lit just as well.", next = "BACK", reply = "Just as well, maybe, but not by my will, and that's the difference that matters to me. Take your hand off my lamp, if you please.", fx = { align = { light = -1 } } },
         { text = "Why do you stay here?", next = "stay" },
       },
@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Ships still come round the point at night, mate, and the rocks below this light haven't gone anywhere. When some living captain knows these waters as well as I do, perhaps I'll let the flame go out." } },
       choices = {
         { text = "The dead must move on, Captain. That's the natural order.", next = "BACK", reply = "Natural order sank my ship and drowned my crew, druid. I'll move on when the rocks do.", fx = { align = { order = 1 } } },
-        { text = "Stay as long as you like. No law binds a willing spirit.", next = "BACK", reply = "That's a kind way to put it, and an old sailor's way too. I'll stay, then, and keep the lamp.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Stay as long as you like. No law binds a willing spirit.", next = "BACK", reply = "Kindly put, and an old sailor's way too. I'll stay, then, and keep the lamp.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
     priest_crew = {
       lines = { { id = "pc_default", text = "Do, by all means. They were rough men and they'd laugh at you for it, but pray anyway; somebody should, and it can't be me." } },
       choices = {
-        { text = "Light keep them, wherever the sea put them.", next = "BACK", reply = "That's a fine thing to say over them, and they'd pretend not to hear it. Thank you, for their sake.", fx = { affinity = 3, align = { light = 2 }, trait = { kind = 1 } } },
+        { text = "Light keep them, wherever the sea put them.", next = "BACK", reply = "Fine words to say over them, and they'd pretend not to hear them. Thank you, for their sake.", fx = { affinity = 3, align = { light = 2 }, trait = { kind = 1 } } },
         { text = "If they'd laugh at prayer, I'll spare them one.", next = "BACK", reply = "Ha, you're right, they'd only make rude remarks. I'll say a word for them myself, then, when nobody's listening.", fx = { align = { light = -1 } } },
       },
     },

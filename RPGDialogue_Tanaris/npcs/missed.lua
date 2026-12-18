@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have crossed over to find me again, {class}, and an old spirit is grateful. Sit a while in the quiet with me." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back across the veil. I am weary, and the desert is quiet, so speak plainly and let me rest." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Across the veil once more, are you? I am weary, and the desert is quiet, so speak plainly and let me rest." },
     { id = "g_default", text = "Please, leave an old spirit to his peace. I have watched this desert a long while, and I have little left to say to it." },
     { id = "g_meet", when = { questActive = TODO_QUEST("Meet at the Grave") }, text = "You have drunk something bitter and crossed over to find me. Very few trouble to do so, {class}, and so I shall hear what you have come to ask." },
     { id = "g_grave", when = { questActive = TODO_QUEST("A Grave Situation") }, text = "You have not yet been to the graveyard, I think. The stone will keep, but the elixir in your veins will not." },
@@ -108,7 +108,7 @@ P:NPC {
     gy_zf = {
       lines = { { id = "gy_zf_d", text = "The Sandfury trolls hold that city as if the desert had raised it for them, and they give back nothing that wanders inside. I have watched the goblins' hired swords march west in good order and come home by ones and twos, when they came home at all." } },
       choices = {
-        { text = "Then I'll go with friends, or not at all.", next = "BACK", reply = "That is the first wise thing a living soul has said on this cliff in a long while." },
+        { text = "Then I'll go with friends, or not at all.", next = "BACK", reply = "The first wise thing a living soul has said on this cliff in a long while." },
         { text = "Let us speak of other things.", next = "BACK" },
       },
     },
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "Go back. Your people need you.", next = "BACK", reply = "Oh, I know, I know. I'll go. Soon. After the tide turns. Or the next one.", fx = { align = { honor = 1 } } },
-        { text = "Rest. You've earned it.", next = "BACK", reply = "Thank you! That's what I keep telling myself. It's lovely to hear it from someone else.", fx = { align = { honor = -1 } } },
+        { text = "Rest. You've earned it.", next = "BACK", reply = "You're sweet! I keep telling myself so. It's lovely to hear it from someone else.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

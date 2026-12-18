@@ -70,7 +70,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Less than I feared, so far, though the deer near their camps have begun to waste and the streams there smell wrong. I can count arrows and Forsaken, but I can't count what a sickness does under the soil, and that is why I need your kind." } },
       choices = {
-        { text = "Heal the woods first. Vengeance on the Forsaken can wait.", next = "BACK", reply = "That's the Circle's view, and I'll not fight it. Heal what you can, and I'll watch the Forsaken.", fx = { align = { honor = 1 } } },
+        { text = "Heal the woods first. Vengeance on the Forsaken can wait.", next = "BACK", reply = "The Circle says the same, and I'll not fight it. Heal what you can, and I'll watch the Forsaken.", fx = { align = { honor = 1 } } },
         { text = "Burn out the sick ground and their camps before it spreads.", next = "BACK", reply = "It may come to that, and I'll not stop you. But be very sure of what you're burning.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -91,7 +91,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I don't know yet, and that's the trouble, because sick beasts wander and I can't tell what they carry. Keep your {pet} away from anything dead in those woods, I beg you, and bring back what you can without touching it." },
       },
       choices = {
-        { text = "I'll investigate carefully and report back.", next = "BACK", reply = "Thank you, hunter. Careful eyes are what I need most.", fx = { align = { order = 1 } } },
+        { text = "I'll investigate carefully and report back.", next = "BACK", reply = "Careful eyes are what I need most, hunter, and I'm grateful for yours.", fx = { align = { order = 1 } } },
         { text = "I'll burn their camps and be done with it.", next = "BACK", reply = "That would be quick, I'll grant, but I'd still want to know what was in them. Bring me something first.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
@@ -109,7 +109,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The druids would rather you didn't try, because the last ones who thought they could master Felwood's sickness were the Shadow Council at Jaedenar, and you can see what it made of them. Help me learn what the Forsaken are brewing, and leave the soil to those who can listen to it." } },
       choices = {
-        { text = "I'll leave it to the druids, as you ask.", next = "BACK", reply = "Thank you, mage. Felwood is warning enough for any of us.", fx = { align = { order = 1 } } },
+        { text = "I'll leave it to the druids, as you ask.", next = "BACK", reply = "Wise, mage. Felwood is warning enough for any of us.", fx = { align = { order = 1 } } },
         { text = "If the druids can't cleanse it, someone else should try.", next = "BACK", reply = "Perhaps, but someone else tried once already, and look at Jaedenar. I'd ask you to be careful.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "It has sickened some beasts, from what I hear, though we haven't yet learned what it does to the people who handle them. If you see the signs, burn what you can and pray, because I don't know what else to tell you." } },
       choices = {
-        { text = "I'll pray, and watch for the signs everywhere.", next = "BACK", reply = "Thank you, and I'll do the same. Prayer and watchfulness both.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll pray, and watch for the signs everywhere.", next = "BACK", reply = "I'll do the same. Prayer and watchfulness both.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burning is surer than prayer. I'll burn it.", next = "BACK", reply = "Burn it, then, and pray after. Either way, don't touch it bare-handed.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -127,7 +127,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "That's my instinct, though I'd rather learn what they're doing first, because a dead spy tells us nothing. If you find one, bring me something to read before you finish them." } },
       choices = {
-        { text = "I'll learn what I can before I strike.", next = "BACK", reply = "Thank you. A dead spy is a closed book, and I want to read it first.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll learn what I can before I strike.", next = "BACK", reply = "Good. A dead spy is a closed book, and I want to read it first.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every one of them dies the moment I see them.", next = "BACK", reply = "They'll be just as dead after I've read them, outsider. Bring me something, at least.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -158,7 +158,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Your order has fought the dead, and you'll know what it means that the Forsaken are walking these woods." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at Forest Song, and welcome. The Forsaken carry their sickness into the eastern woods and the demons foul the canyon, so I'll take every healer of the land the Circle can spare." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Half my watch is spent counting demons in the canyon, and now I've one more to count. Say what you want." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back again. I've mostly stopped counting you with the canyon's lot. What is it?" },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Hello again. I've mostly stopped counting you with the canyon's lot. What is it?" },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've a sulphur smell on you, with Demon Fall Canyon just to the south of us. I'd sooner have you where I can see you than down there among the demons." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = { "Felguard", "Mannoroc", "Infernal" }, min = 30 } },
           text = "You've been down into Demon Fall Canyon, and by the count my lookouts keep, a good many demons didn't come back up with you. That's the best news Forest Song has had in a month." },
@@ -267,7 +267,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Every hunter of the forest needs one, shaman or not. Your spirits might guide you, but a good bow answers truer." } },
       choices = {
         { text = "Then I'll learn the bow properly, Bhaldaran.", next = "BACK", reply = "The first shaman I've taught! I'll make you a good one. Come back in a week.", fx = { align = { honor = 1 } } },
-        { text = "My spirits are enough. Keep your bows.", next = "BACK", reply = "Fair enough, though spirits make poor arrows. Good luck to you.", fx = { align = { honor = -1 } } },
+        { text = "My spirits are enough. Keep your bows.", next = "BACK", reply = "Suit yourself, though spirits make poor arrows. Good luck to you.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -302,7 +302,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Astranaar's Sentinels stare at anyone who smells of the arcane. I don't; I've no opinion on it worth the breath. Sit by the fire if you like, but don't warm it with a spell. My staves season badly near magic." } },
       choices = {
-        { text = "I'll mind your staves and sit by the plain fire.", next = "BACK", reply = "Thank you. The staves are drying, and they're fussy about magic.", fx = { align = { order = 1 } } },
+        { text = "I'll mind your staves and sit by the plain fire.", next = "BACK", reply = "Much appreciated. The staves are drying, and they're fussy about magic.", fx = { align = { order = 1 } } },
         { text = "One small spell won't hurt your precious staves.", next = "BACK", reply = "It will, friend, and I'll know. Sit by the plain fire, please.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -311,7 +311,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not often, but the woods have been louder lately, and I'd not mind a prayer for the trees the Warsong cut down by the river. A bow can't put them back, and neither can I." } },
       choices = {
-        { text = "I'll say a prayer for the fallen trees.", next = "BACK", reply = "Thank you, priest. I'll say one too, quietly, in my own way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll say a prayer for the fallen trees.", next = "BACK", reply = "Do, priest. I'll say one too, quietly, in my own way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Trees don't need prayer. They need guarding.", next = "BACK", reply = "They need both, and I'll do the guarding. But a prayer couldn't hurt.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -320,7 +320,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I'll not hide behind someone else's hammer, though I'll thank you for swinging it. Walls are only as good as the people behind them, and the woods have kept me alive longer." } },
       choices = {
-        { text = "Then I'll swing it for anyone who needs it.", next = "BACK", reply = "Then the woods are lucky to have you, and so am I. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll swing it for anyone who needs it.", next = "BACK", reply = "The woods are lucky to have you, and so am I. I won't forget it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Everyone fights their own battles out here.", next = "BACK", reply = "I prefer it that way. I'll watch my own back.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -332,7 +332,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Wood takes on whatever's near it while it dries, and your servant is standing right beside my drying rack. One stave comes away smelling of the Burning Legion, and I break it over my knee and send you the bill. Walk it downwind." },
       },
       choices = {
-        { text = "I'll keep it well away. Your craft deserves that.", next = "BACK", reply = "Thank you. You'll get a better bow for it, I promise you.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep it well away. Your craft deserves that.", next = "BACK", reply = "You'll get a better bow for it, I promise you.", fx = { align = { honor = 1 } } },
         { text = "Wood is wood. You're superstitious, bowyer.", next = "BACK", reply = "Superstitious, yes, and alive. I'll keep my staves away from that creature.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "A good bow is made from old wood and patience.", next = "BACK", reply = "It is. You know your craft.", fx = { align = { order = 1 } } },
-        { text = "A bow is just a bent stick with string.", next = "BACK", reply = "Then go and bend a stick yourself.", fx = { align = { order = -1 } } },
+        { text = "A bow is just a bent stick with string.", next = "BACK", reply = "Bend one yourself, and see how far it shoots.", fx = { align = { order = -1 } } },
         { text = "Let me see your bows.", next = "BUSINESS" },
         { text = "A good bow must take some making.", next = "bows" },
         { text = "Isn't it lonely out here?", next = "alone" },
@@ -451,7 +451,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The kelp is dying and the fish are leaving, and the naga have been working at something in the bay that they don't want seen. An orc can guard a camp, but he can't read the water, so I'd hear what a druid makes of it." } },
       choices = {
-        { text = "I'll study the water first, then strike the naga where it matters.", next = "BACK", reply = "Good, and the shaman will be glad of you. Know the water, then strike.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll study the water first, then strike the naga where it matters.", next = "BACK", reply = "Smart. The shaman will be glad of you. Know the water, then strike.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Wouldn't killing the naga settle the shore faster than reading the water?", next = "BACK", reply = "Maybe it would, and I'd be glad of the heads. But I'd like to know what they're doing first.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -484,7 +484,7 @@ P:NPC {
         { id = "xhcast_default", text = "Wards on the beach at night, and someone who can tell me what the naga sorceresses are calling up out of the bay. My grunts can kill what crawls ashore, but they can't kill what they don't understand." },
       },
       choices = {
-        { text = "I'll ward your beach. Your grunts deserve to sleep.", next = "BACK", reply = "Thank you. My grunts will be glad of it, and so will I.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll ward your beach. Your grunts deserve to sleep.", next = "BACK", reply = "Lok'tar, I owe you one. My grunts will be glad of it, and so will I.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Spells cost. I'll name my price before I cast anything.", next = "BACK", reply = "Name it, then, and I'll see what I can manage. Zoram'gar isn't rich.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -639,7 +639,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A sickness that comes down from Felwood, carried in the roots and the water. The Thistlefur drank it before they knew it was there. I would see them healed and not killed, though I know that may be too much to ask of this forest." } },
       choices = {
-        { text = "Then I'll spare them when I can, for your sake.", next = "BACK", reply = "Thank you. Every one you spare is one the Earth Mother may yet call back to herself.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll spare them when I can, for your sake.", next = "BACK", reply = "The Earth Mother sees your mercy. Every one you spare is one she may yet call back to herself.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If they're too far gone, kindness means a quick end.", next = "BACK", reply = "Perhaps you are right, and it grieves me. If it must be done, then do it cleanly.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -649,7 +649,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They will, because they think you are stealing their bear. They are not wicked, only sick and frightened. If they come at us, you must fight them, and I will not hold that against you." } },
       choices = {
         { text = "I'll spare any I can, for your sake.", next = "BACK", reply = "My father taught me to fight that way. The herd remembers that kind of warrior.", fx = { align = { honor = 1 } } },
-        { text = "They'll come, and they'll die. That's the way of it.", next = "BACK", reply = "That is the way of it, as you say. I will still ask the Earth Mother to receive them.", fx = { align = { honor = -1 } } },
+        { text = "They'll come, and they'll die. That's the way of it.", next = "BACK", reply = "Perhaps it is, as you say. I will still ask the Earth Mother to receive them.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -681,7 +681,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhrogue_default", text = "Their chieftain keeps the cage key on a cord, and their stores are piled at the back of the hold. I would not have you rob them on my account, but I confess I would like to leave this cage." } },
       choices = {
-        { text = "I'll take only the key. They keep the rest.", next = "BACK", reply = "Thank you. They will need those stores, if they ever wake from this.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll take only the key. They keep the rest.", next = "BACK", reply = "They will need those stores, if they ever wake from this. You are kind to leave them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever they've hoarded is fair game now.", next = "BACK", reply = "I will not argue with you here. Only take what you need, and no more.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -745,7 +745,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_circle", text = "In Moonglade they do, and I have sat at Keeper Remulos's fire beside kaldorei who would not look at me in Ashenvale. Hamuul Runetotem says the Circle is older than our quarrels, and I believe him, though this cage tests that belief a little." } },
       choices = {
-        { text = "The Circle comes before the Horde or the Alliance.", next = "BACK", reply = "That is what Hamuul teaches, and I am glad to hear it from a young druid. Say it gently in Splintertree, though.", fx = { align = { order = -1 }, opinion = { druids = "balance" } } },
+        { text = "The Circle comes before the Horde or the Alliance.", next = "BACK", reply = "Hamuul teaches the same, and I am glad to hear it from a young druid. Say it gently in Splintertree, though.", fx = { align = { order = -1 }, opinion = { druids = "balance" } } },
         { text = "The Horde comes first. The elves chose this war.", next = "BACK", reply = "Some of them did, and some of ours chose it back. I will not argue with you here, but I will ask you to remember Moonglade.", fx = { align = { order = 1 }, opinion = { druids = "wary" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -754,7 +754,7 @@ P:NPC {
       lines = { { id = "dr_sky", text = "You and I listen to different voices on the same plain, and I think the Earth Mother is wise enough not to mind. Tell me, do the winds say anything about this forest? I have not felt a clean breeze since they caged me." } },
       choices = {
         { text = "The winds here taste of ash and old fire.", next = "BACK", reply = "Felwood's breath, then, carried south. I feared as much, and I thank you for telling me plainly." },
-        { text = "They're quiet, Ruul. Too quiet.", next = "BACK", reply = "Then the forest is holding its breath, as I am. Perhaps we will both breathe easier when I am out of here." },
+        { text = "They're quiet, Ruul. Too quiet.", next = "BACK", reply = "The forest is holding its breath, as I am. Perhaps we will both breathe easier when I am out of here." },
       },
     },
     madness = {
@@ -770,7 +770,7 @@ P:NPC {
         { id = "madness2_default", text = "I hope so. Furbolgs were wise once, and friends to my people's druids, and the Timbermaw in the north still are. But the Horde wants this forest's wood, and the elves want the furbolgs gone, and no one asks what the forest wants." },
       },
       choices = {
-        { text = "They should be healed, not hunted.", next = "BACK", reply = "That is what I believe as well. It is good to hear it from someone outside a cage.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "They should be healed, not hunted.", next = "BACK", reply = "I believe it too. It is good to hear it from someone outside a cage.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "If they kill on sight, they're beyond saving.", next = "BACK", reply = "I cannot argue with what you have seen. Still, I will keep hoping, slowly.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },

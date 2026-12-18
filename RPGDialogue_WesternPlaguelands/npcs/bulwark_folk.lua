@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_default", text = "Ey, welcome to de Dawn's stores, mon. Everyting here be for de Dawn's friends, so tell me, be you one?" },
     { id = "g_stranger", when = { reputation = { faction = "Argent Dawn", max = "neutral" } }, text = "De Dawn don't know you yet, mon. Go see Garush, bring him some scourgestones, an' den come back to Hasana." },
     { id = "g_honored", when = { reputation = { faction = "Argent Dawn", min = "honored" } }, text = "Dere be one de officers talk about! Come, come, Hasana got good tings for you." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, mon. De dead still walkin', an' you still breathin', so dat be a good day." },
+    { id = "g_back", when = { metBefore = true }, text = "Ey, mon. De dead still walkin', an' you still breathin', so dat be a good day." },
   },
 
   notice = {
@@ -218,7 +218,7 @@ P:NPC {
       lines = { { id = "bdl2_1", text = "The Earth Mother is patient, and grass comes back to a burned plain in time. But the farms to the east, Felstone and Dalson's and the one they call Gahrron's Withering, are worse than burned, and I think it will take more than rain." } },
       choices = {
         { text = "I'm a shaman. The earth spirits here are silent.", next = "BACK", when = { class = "SHAMAN" }, reply = "You feel it more than I do, and I am sorry for it. Speak to them anyway; silence is not the same as gone." },
-        { text = "The Dawn is cleansing those farms, I hear.", next = "BACK", reply = "Then the Dawn does the Earth Mother's work, whatever they call it. I will tell them so, when I pass." },
+        { text = "The Dawn is cleansing those farms, I hear.", next = "BACK", reply = "The Dawn does the Earth Mother's work, whatever they call it. I will tell them so, when I pass." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
       big = true,
       lines = { { id = "bdr2_1", text = "I have thought of it, walking the wall at night. If the weapons go to her, they go to the Alliance, and if they come to me, they go to the Horde, and either way the Scarlets lose them, which matters more to me than whose hands they end in." } },
       choices = {
-        { text = "Work with her. The Scourge is everyone's enemy.", next = "BACK", reply = "That is a generous thought, and Cairne might share it. I will leave the trail open, and see whether she does the same.", fx = { align = { order = -1 } } },
+        { text = "Work with her. The Scourge is everyone's enemy.", next = "BACK", reply = "A generous thought, and Cairne might share it. I will leave the trail open, and see whether she does the same.", fx = { align = { order = -1 } } },
         { text = "Get there first. Your duty is to the Horde.", next = "BACK", reply = "My duty is to the Horde, yes, and I will not forget it on the road. I will walk faster, then.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -305,7 +305,7 @@ P:NPC {
       big = true,
       lines = { { id = "wy_default", text = "The Earth Mother would rather it were buried, or turned on the Scourge, than left with men who burn the living for being afraid. A weapon that good should not sit in such hands." } },
       choices = {
-        { text = "Use it against the Scourge. That's what it's for.", next = "BACK", reply = "That is my hope as well, and the Earth Mother would want it so. Let it take the Scourge until the old blood is washed from it.", fx = { align = { light = -1 } } },
+        { text = "Use it against the Scourge. That's what it's for.", next = "BACK", reply = "I hope so as well, and the Earth Mother would want it so. Let it take the Scourge until the old blood is washed from it.", fx = { align = { light = -1 } } },
         { text = "Bury it. Weapons made by murderers carry their stain.", next = "BACK", reply = "Perhaps you are right, and it carries their hatred with it. I will think on it on the road to Hearthglen.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
       },
@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "ft_default", text = "Cairne trusts them, and so I give them the trust I'd give a stranger at a fire, which is enough to sit by and not enough to sleep by. Perhaps that will change, if they earn it." } },
       choices = {
         { text = "They're Horde. That should be enough.", next = "BACK", reply = "It should be, and for Cairne it is. I am slower, but I am trying, like the grass in spring.", fx = { align = { order = 1 } } },
-        { text = "Trust is earned, not owed to a banner.", next = "BACK", reply = "That is how my people have always thought of it. Let them earn it, and I will give it freely.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Trust is earned, not owed to a banner.", next = "BACK", reply = "My people have always thought of it so. Let them earn it, and I will give it freely.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -544,10 +544,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Come in, and tell me you've come about the termites, because you're the only one at the Bulwark who listens." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, and tell me you've come about the termites, because you're the only one at the Bulwark who listens." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my rotten little corner. Mind the jars, because my little friends are hungry, and I'm not inclined to stop them today." },
     { id = "g_default", text = "Mind the jars. They're full of very hungry little friends, and they don't care what they eat." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Tell me you've come about the termites, because nobody else at the Bulwark wants to hear about them." },
+    { id = "g_back", when = { metBefore = true }, text = "Please tell me you've come about the termites, because nobody else at the Bulwark wants to hear about them." },
   },
 
   notice = {
@@ -736,7 +736,7 @@ P:NPC {
       big = true,
       lines = { { id = "b3_default", text = "I trust anyone who'll fight the Scourge beside me, which is a short list and getting shorter. Ask me again after they've stood on the wall through a bad night, and I'll tell you then." } },
       choices = {
-        { text = "Light or no Light, they're welcome on the wall.", next = "BACK", reply = "That's the right attitude for a wall, and I'll hold you to it. A bad night doesn't care about the Light.", fx = { align = { light = 1 } } },
+        { text = "Light or no Light, they're welcome on the wall.", next = "BACK", reply = "Right attitude for a wall, and I'll hold you to it. A bad night doesn't care about the Light.", fx = { align = { light = 1 } } },
         { text = "Anyone who wears the Light will turn on us.", next = "BACK", reply = "Perhaps they will, and perhaps they won't. I'll watch them on a bad night and decide then.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

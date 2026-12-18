@@ -40,7 +40,7 @@ P:NPC {
     { id = "g_letters", when = { questActive = TODO_QUEST("Messenger to Westfall") }, text = "Why are you still standing in my hall? Take the letter to Westfall, and go quickly." },
     { id = "g_hero", when = { townStanding = { town = "lakeshire", min = 55 } }, text = "Ah, Lakeshire's champion. Sit, if you like; you're the only visitor I don't mind." },
     { id = "g_distrust", when = { townStanding = { town = "lakeshire", max = -20 } }, text = "The court has heard your name, and not kindly." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and in that time I've written Stormwind four more letters. None has been answered, so do sit down." },
+    { id = "g_away", when = { away = 14 }, text = "I've written Stormwind four more letters since you left {away} ago. None has been answered, so do sit down." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "The court notes you've returned after {away}, and rather more formidable than you left. Lakeshire could use formidable, so you are welcome in this hall." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "It has come to the court's attention that you were caught in a falsehood in this town. I'll have the truth in my hall, or I'll have nothing at all." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The court has heard you've done Lakeshire real service these past days. It is noted, and I note very few things kindly." },
@@ -589,7 +589,7 @@ P:NPC {
       choices = {
         { text = "Hanging gnolls seems excessive.", next = "court_mercy" },
         { text = "Good. The law should have teeth.", next = "BACK", reply = "It should, and in Lakeshire it does, though I'd prefer it bite less often. Conacher will see to the details.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Fighting gnolls is a soldier's job, not a hangman's.", next = "BACK", reply = "Fair enough, though once they're dead, the hangman's job is done for him. Hunt them, and let the court follow.", fx = { align = { order = -1 } } },
+        { text = "Fighting gnolls is a soldier's job, not a hangman's.", next = "BACK", reply = "Granted, though once they're dead, the hangman's job is done for him. Hunt them, and let the court follow.", fx = { align = { order = -1 } } },
       },
     },
     court_mercy = {
@@ -640,7 +640,7 @@ P:NPC {
     noble = {
       lines = { { id = "nb_default", text = "Then perhaps your family has heard my letters read aloud, just before someone says 'next item'. Ask them what Lakeshire must do to become the item." } },
       choices = {
-        { text = "I'll raise it with them.", next = "BACK", reply = "Thank you, though I'll believe it when I see the soldiers. Raise it loudly, if you would.", fx = { affinity = 2, align = { honor = 1 } },
+        { text = "I'll raise it with them.", next = "BACK", reply = "I'll believe it when I see the soldiers. Raise it loudly, if you would.", fx = { affinity = 2, align = { honor = 1 } },
           journal = { first = "Promised Magistrate Solomon I'd raise Lakeshire's letters with my family in the House of Nobles.",
                       third = "{name} promised Magistrate Solomon to raise Lakeshire's plight in the House of Nobles." } },
         { text = "They have bigger concerns than Redridge.", next = "BACK", reply = "They always do, and it's always just before Redridge falls. I'll keep writing anyway.", fx = { align = { honor = -1 }, affinity = -2 } },
@@ -717,7 +717,7 @@ P:NPC {
       choices = {
         { text = "What's the trouble with the east wall?", next = "warrior_east" },
         { text = "A town should fight for itself before it begs for soldiers.", next = "BACK", reply = "We are fighting, friend, with farmers and fishermen. We're begging because we've run out of both.", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "I'll stand where the Marshal puts me.", next = "BACK", reply = "Good, and he'll put you somewhere useful, which is everywhere. Thank you, warrior.", fx = { affinity = 2, align = { order = 1 }, standing = { lakeshire = 1 } } },
+        { text = "I'll stand where the Marshal puts me.", next = "BACK", reply = "He'll put you somewhere useful, which is everywhere. Thank you, warrior.", fx = { affinity = 2, align = { order = 1 }, standing = { lakeshire = 1 } } },
         { text = "Let me take this another way, Magistrate.", next = "BACK" },
       },
     },
@@ -756,7 +756,7 @@ P:NPC {
       choices = {
         { text = "It was. Know your enemy, Magistrate.", next = "warlock_enemy" },
         { text = "Power isn't evil. It's how a man uses it.", next = "BACK", reply = "Morganth would agree with you, which ought to trouble you more than it does. I'll be watching how you use yours.", fx = { affinity = -2, align = { light = -1 } } },
-        { text = "Morganth's arts are a sickness. I mean to end him.", next = "BACK", reply = "Then the court will thank you, and I'll write it in the book myself. Go, and finish it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Morganth's arts are a sickness. I mean to end him.", next = "BACK", reply = "The court will thank you, and I'll write it in the book myself. Go, and finish it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

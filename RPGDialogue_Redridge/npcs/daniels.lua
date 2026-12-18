@@ -76,7 +76,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Boar, if you can get it, and condor if you can't, so take it to Sherman at the inn's block and tell him I sent you. Your {pet} has the look of a beast that eats better than my customers, {class}." },
       },
       choices = {
-        { text = "I'll hunt for the soldiers. They've earned a good meal.", next = "BACK", reply = "That's a good heart, friend, and the soldiers will know who fed them. Tell Sherman I sent you.", fx = { align = { honor = 1 } } },
+        { text = "I'll hunt for the soldiers. They've earned a good meal.", next = "BACK", reply = "Good of you, friend, and the soldiers will know who fed them. Tell Sherman I sent you.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt, but the price goes up when the road's cut.", next = "BACK", reply = "Everything does when the road's cut, I know it well. Sherman will haggle, but he'll pay.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Daniels.", next = "BACK" },
       },
@@ -100,7 +100,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "I didn't think you were, but thanks for saying it out loud, because the regulars were starting to stare. Order something and smile, and they'll forget the glow round your hands quick enough." } },
       choices = {
-        { text = "I'll smile. These folk have seen enough.", next = "BACK", reply = "Good, and they'll take to you, I'm sure of it. A smile goes a long way when the ale's run out.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll smile. These folk have seen enough.", next = "BACK", reply = "They'll take to you, I'm sure of it. A smile goes a long way when the ale's run out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them stare. Fear keeps people careful.", next = "BACK", reply = "Careful, maybe, but nervous and thirsty is a bad combination in a bar. I'll do what I can.", fx = { align = { light = -1 } } },
         { text = "Even the guards look worried about the orcs.", next = "guards" },
       },
@@ -152,7 +152,7 @@ P:NPC {
           text = "Wiley's in the corner, if you're looking for him. Nobody's ever looking for Wiley, except the ones who are." },
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "Do sky folk drink? I'd wager they do, and whatever they pour up there, down here you'll get whatever I've got left." },
-        { id = "h_barrel", when = { metBefore = true }, text = "Back again! Lakeshire's had a hard year, so a familiar face at my bar is worth more than you'd think." },
+        { id = "h_barrel", when = { metBefore = true }, text = "Welcome in! Lakeshire's had a hard year, so a familiar face at my bar is worth more than you'd think." },
         { id = "h_warcl", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "WARRIOR", faction = "Alliance" }, text = "Back from the hills with that blade, you'll be wanting a drink, and I'll be wanting to give you one, and the Blackrock have made sure neither of us gets what we want." },
         { id = "h_huntcl", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "HUNTER", faction = "Alliance" }, text = "I've no drink to sell you, hunter, but I'd gladly buy some meat for the table, because the soldiers are sick of bread." },
         { id = "h_apriest", when = { ["not"] = { questDone = TODO_QUEST("Dry Times") }, class = "PRIEST", faction = "Alliance" }, text = "Bless you for stopping in, priest. I've nothing to pour you, but I've a few regulars who could do with a kind word more than a drink." },
@@ -316,7 +316,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Twice a week, lately, and every time it's gnolls on the south road or orcs on the far shore. The guards do their best, but half of them are farm boys, and they'd stand a little taller with a real warrior beside them." } },
       choices = {
-        { text = "I'll answer the bell while I'm here.", next = "BACK", reply = "Thank you, love, and the guards will be glad of you. The bell's on the corner post, you'll hear it.", fx = { align = { honor = 1 } } },
+        { text = "I'll answer the bell while I'm here.", next = "BACK", reply = "Ta, love, the guards will be glad of you. The bell's on the corner post, you'll hear it.", fx = { align = { honor = 1 } } },
         { text = "I paid for a room, Brianna. The guards can answer it.", next = "BACK", reply = "You did, and I'll not argue with a paying guest. I'll send the stable boy to bang on the guardhouse door instead.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Brianna.", next = "BACK" },
       },
@@ -329,14 +329,14 @@ P:NPC {
       },
       choices = {
         { text = "I'll hunt for Breanna's stew. The soldiers need feeding.", next = "BACK", reply = "That's good of you, love, and Breanna will tell you everything wrong with the cut and pay you anyway.", fx = { align = { honor = 1 } } },
-        { text = "I'll hunt for my own pot first.", next = "BACK", reply = "Fair enough, a hunter's got to eat. Bring the extra to Breanna if you've any.", fx = { align = { honor = -1 } } },
+        { text = "I'll hunt for my own pot first.", next = "BACK", reply = "A hunter's got to eat. Bring the extra to Breanna if you've any.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Brianna.", next = "BACK" },
       },
     },
     xmage = {
       lines = { { id = "xma_default", text = "That's a lovely offer, and the wounded upstairs would thank you for the warmth. Only mind the rafters, because Daniels swears the whole roof is held up by old varnish and good intentions." } },
       choices = {
-        { text = "Carefully, then. One hearth at a time.", next = "BACK", reply = "That's the way, love, gentle and steady. The wounded will thank you, and so will the rafters.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Carefully, then. One hearth at a time.", next = "BACK", reply = "Gentle and steady, love, just so. The wounded will thank you, and so will the rafters.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A roaring fire cheers everyone. Let's go big.", next = "BACK", reply = "Oh, mind the varnish, love, and mind Daniels, he'll faint. Gently, if you please.", fx = { align = { order = -1 } } },
         { text = "How are the wounded?", next = "wounded" },
       },

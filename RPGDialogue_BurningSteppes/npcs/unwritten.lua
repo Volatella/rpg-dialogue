@@ -102,8 +102,8 @@ P:NPC {
     dig = {
       lines = { { id = "d_default", text = "Old things, an' answers about them, the way the Explorers' League is always after. There were dwarves in these lands before Thaurissan's folly set them burnin', an' we'd like to know what's left before the dragons take it all." } },
       choices = {
-        { text = "Some ruins should stay buried.", next = "BACK", reply = "Maybe so, but I'd rather know what's under my feet than guess. Ignorance never saved a dwarf yet.", fx = { align = { order = 1 } } },
-        { text = "Dig it all up. History belongs to Ironforge.", next = "BACK", reply = "That's the League talkin', an' I'll not argue wi' ye. Just mind ye don't dig up a dragon.", fx = { align = { order = -1 } } },
+        { text = "Some ruins should stay buried.", next = "BACK", reply = "Mebbe some should, but I'd rather know what's under my feet than guess. Ignorance never saved a dwarf yet.", fx = { align = { order = 1 } } },
+        { text = "Dig it all up. History belongs to Ironforge.", next = "BACK", reply = "Och, ye sound like the League, an' I'll not argue wi' ye. Just mind ye don't dig up a dragon.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it grieve you, looking at it?", next = "x8_crest2" },
-        { text = "The Horde watches its lost brothers. That's fitting.", next = "BACK", reply = "It is, {class}. Someone must remember what the Blackrock were before the fire took them." },
+        { text = "The Horde watches its lost brothers. That's fitting.", next = "BACK", reply = "Fitting, yes, {class}. Someone must remember what the Blackrock were before the fire took them." },
         { text = "I'll look for myself later. Let me ask another thing.", next = "BACK" },
       },
     },

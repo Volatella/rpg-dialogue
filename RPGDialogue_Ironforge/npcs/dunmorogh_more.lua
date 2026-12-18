@@ -78,7 +78,7 @@ P:NPC {
         { id = "q4_after2_l", text = "Somethin' about the old stone halls down at Uldaman, an' carvin's that show troggs where there ought tae be dwarves. I didnae follow the half of it, an' I'll say plain I don't care where they came from so long as they go back there." },
       },
       choices = {
-        { text = "Wherever they came from, they're not welcome here.", next = "BACK", reply = "That's the spirit, an' the only history I need." },
+        { text = "Wherever they came from, they're not welcome here.", next = "BACK", reply = "Good. Not welcome is the only history I need." },
         { text = "I'd like to see those carvings someday.", next = "BACK", reply = "Then take a lantern an' a strong stomach, an' don't go askin' me tae come along." },
       },
     },

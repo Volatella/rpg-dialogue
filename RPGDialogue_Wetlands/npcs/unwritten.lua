@@ -13,10 +13,10 @@ P:NPC {
     third = "{name} met Einar Stonegrip, a dwarf hunter who camps at the Wetlands crossroads and won't go into Menethil.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' a welcome sight! Sit by the frames a while, friend, for ye're the only one who ever brings my bundles in whole." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If ye're headed tae Menethil, I've a bundle, an' if ye're no', ye can keep walkin' down the road." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Now there's a welcome sight! Sit by the frames a while, friend, for ye're the only one who ever brings my bundles in whole." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ho, traveller. If ye're headed tae Menethil, I've a bundle, an' if ye're no', ye can keep walkin' down the road." },
     { id = "g_default", text = "Hail, traveller. Ye headed to Menethil, by any chance?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, I've another bundle needs deliverin'." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye've come at the right time, I've another bundle needs deliverin'." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Daily Delivery") }, text = "Take that bundle to James Halloran in Menethil, an' don't let him short ye." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("Daily Delivery") }, tags = { "news" }, text = "Halloran paid ye fair? Good, he's a decent sort, for a harbour man." },
   },
@@ -229,7 +229,7 @@ P:NPC {
       again = { { id = "h_again", text = "Say it plain, {g:lad|lass}; the pass doesn't watch itself." } },
       choices = {
         { text = "A pass this important should be held by strict orders.", next = "BACK", reply = "Aye, an' that's how we've held it, though Rharen thinks the orders are optional.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "A good guard trusts his own judgement over any order.", next = "BACK", reply = "That's the sort o' talk Rharen likes, an' ye'll notice he's the one who keeps gettin' in trouble.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "A good guard trusts his own judgement over any order.", next = "BACK", reply = "Rharen likes that sort o' talk, an' ye'll notice he's the one who keeps gettin' in trouble.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Tell me about the Dragonmaw.", next = "dragonmaw" },
         { text = "You and Rharen don't get along?", next = "rharen" },
         { text = "Is this pass really worth guarding?", next = "xpass" },
@@ -534,8 +534,8 @@ P:NPC {
     xhorde = {
       lines = { { id = "xho_default", text = "Not a chance, friend. The Maiden's Virtue's an Alliance ship, and Lady Proudmoore may talk peace with the orcs, but the captain hasn't heard about it." } },
       choices = {
-        { text = "Peace with the orcs is the right course.", next = "BACK", reply = "Maybe so, but tell it to the lads who lost family in the Second War.", fx = { align = { honor = 1 } } },
-        { text = "Good. Orcs shouldn't set foot on our ships.", next = "BACK", reply = "That's how most of the crew sees it, and the captain too.", fx = { align = { honor = -1 } } },
+        { text = "Peace with the orcs is the right course.", next = "BACK", reply = "Perhaps, but tell it to the lads who lost family in the Second War.", fx = { align = { honor = 1 } } },
+        { text = "Good. Orcs shouldn't set foot on our ships.", next = "BACK", reply = "Most of the crew sees it that way, and the captain too.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

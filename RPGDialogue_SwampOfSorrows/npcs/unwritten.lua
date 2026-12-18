@@ -410,7 +410,7 @@ P:NPC {
         { id = "x8_rain_2", when = { class = "SHAMAN" }, text = "That the water is restless, and that someone in the Sorrowmurk is singing who should not be. You walk with the spirits too, so stand with me and listen, and tell me what you hear." },
       },
       choices = {
-        { text = "I hear only rain, shaman.", next = "BACK", reply = "That is an honest answer, and most of what I hear is rain too.", fx = { trait = { skeptical = 1 } } },
+        { text = "I hear only rain, shaman.", next = "BACK", reply = "An honest answer, and most of what I hear is rain too.", fx = { trait = { skeptical = 1 } } },
         { text = "I hear something low, under the rain.", next = "x8_rain2" },
       },
     },
@@ -662,7 +662,7 @@ P:NPC {
       },
       choices = {
         { text = "Help them. That debt is yours to pay.", next = "BACK", reply = "Maybe. Ruag would call it soft, but I would call it right.", fx = { align = { honor = 1 } } },
-        { text = "The past is past. Look after Stonard.", next = "BACK", reply = "That is what the commander says. I am not sure I agree.", fx = { align = { honor = -1 } } },
+        { text = "The past is past. Look after Stonard.", next = "BACK", reply = "The commander says the same. I am not sure I agree.", fx = { align = { honor = -1 } } },
       },
     },
     xwhy = {
@@ -795,7 +795,7 @@ P:NPC {
       },
       choices = {
         { text = "Finish the map. Knowledge saves more lives later.", next = "BACK", reply = "Ruag would agree with you. Grimly, but he would.", fx = { align = { honor = -1 } } },
-        { text = "No map is worth a grunt's life.", next = "BACK", reply = "Thank you. Tell that to the commander, will you?", fx = { align = { honor = 1 } } },
+        { text = "No map is worth a grunt's life.", next = "BACK", reply = "Finally, sense. Tell that to the commander, will you?", fx = { align = { honor = 1 } } },
       },
     },
     xraider = {
@@ -886,7 +886,7 @@ P:NPC {
       lines = { { id = "w8_mark_a", text = "Knots in the reeds, mostly, two for firm ground and three for a turn, and a red rag on a stick where the path goes under water at high tide. The trolls cut my rags down sometimes, and I tie them up again, and that's the whole war between us." } },
       choices = {
         { text = "Why do the trolls cut them?", next = "w8_mark2" },
-        { text = "Two knots firm, three a turn. Got it.", next = "BACK", reply = "Good, and if you see a path with no knots at all, turn back, even if it looks dry. The trolls cut my rags to lead travellers toward the temple." },
+        { text = "Two knots firm, three a turn. Got it.", next = "BACK", reply = "If you see a path with no knots at all, turn back, even if it looks dry. The trolls cut my rags to lead travellers toward the temple." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -904,7 +904,7 @@ P:NPC {
         { id = "ybsosstonardwayfinder2", when = { class = "SHAMAN" }, text = "The spirits might know how it got there. Ask them, if you're braver than me." },
       },
       choices = {
-        { text = "A guide should never lead a traveller astray, whatever they pay.", next = "BACK", reply = "That's the first thing we swear, and the last thing we'd ever break.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A guide should never lead a traveller astray, whatever they pay.", next = "BACK", reply = "The first thing we swear, and the last thing we'd ever break.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Lead a rich fool the long way and charge by the mile.", next = "BACK", reply = "Some do, and then the swamp takes them both. It's not a trade I'd take up.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me take this in another direction.", next = "BACK" },
       },

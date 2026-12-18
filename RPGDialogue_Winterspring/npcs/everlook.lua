@@ -79,7 +79,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Something in their firewater, the trappers say, and it's made 'em nasty all the way up the valley. They used to come and trade pelts at the gate, and good pelts at that, and now nobody goes past the edge of town without a sword." } },
       choices = {
-        { text = "They're sick, not wicked. They can be saved.", next = "BACK", reply = "That's a sweet thought, sugar, and I hope you're right, because they used to bring the softest pelts. If anybody can coax them back to trading, I'll put the kettle on.", fx = { align = { light = 1 } } },
+        { text = "They're sick, not wicked. They can be saved.", next = "BACK", reply = "Sweet thought, sugar, and I hope you're right, because they used to bring the softest pelts. If anybody can coax them back to trading, I'll put the kettle on.", fx = { align = { light = 1 } } },
         { text = "Sick or not, they're dangerous. Keep the door shut.", next = "BACK", reply = "Oh, it's shut, sugar, it's bolted and barred, and I've got a broom by it besides. I just miss the days when a furbolg knocking meant pelts, not claws.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -127,7 +127,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Mostly I see priests when somebody's come down off the mountain half frozen and the Light's the only thing keeping them breathing. So I keep the back room warm for that, and I keep the soup on, and I don't ask what they were doing up there." } },
       choices = {
-        { text = "That's good work, Vizzie. A warm room saves lives.", next = "BACK", reply = "Thank you, sugar, though it's the priests who do the hard part, I just keep the coals going. Still, nobody's died in my back room yet, and I'd like to keep it that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's good work, Vizzie. A warm room saves lives.", next = "BACK", reply = "Aw, sugar, it's the priests who do the hard part, I just keep the coals going. Still, nobody's died in my back room yet, and I'd like to keep it that way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Anyone who climbs Winterspring unprepared has earned their frostbite.", next = "BACK", reply = "Oh, that's a hard thing to say, sugar, and you wouldn't say it if you'd seen them come in. Nobody earns frostbite, they just get unlucky with the weather.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -156,7 +156,7 @@ P:NPC {
         { id = "xalt_vizzie_other", when = { alt = { faction = "other" } }, text = "{alt}, sugar, a {altrace} from the other side, and if you two ever end up in my inn the same night, I'm putting you at opposite ends of the room, related or not. Not because I expect trouble, mind, but because I've seen what a long winter does to tempers." },
       },
       choices = {
-        { text = "Kin or not, I'd share a fire with anyone up here.", next = "BACK", reply = "That's the spirit up here, sugar, because the cold doesn't care what colours you wear. Anybody who shares the fire and doesn't bring bugs is family to me.", fx = { align = { light = 1 } } },
+        { text = "Kin or not, I'd share a fire with anyone up here.", next = "BACK", reply = "You said it, sugar, because the cold doesn't care what colours you wear. Anybody who shares the fire and doesn't bring bugs is family to me.", fx = { align = { light = 1 } } },
         { text = "Opposite ends sounds right. Some lines shouldn't be crossed.", next = "BACK", reply = "Well, it's your business, sugar, and I won't pry, but you'd be surprised how quickly lines blur when you're both freezing. The bowls are the same size either way.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Vizzie.", next = "BACK" },
       },
@@ -434,7 +434,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Trouble them? Oil turns to jelly, springs snap and gears freeze solid if I turn my back for a minute! I've started wrapping my best work in yeti fur, which counts as respecting the local spirits, doesn't it? I'm sure your earth friends would approve, as long as nobody tells the yetis." } },
       choices = {
-        { text = "Build what you like. The spirits can bear a little mischief.", next = "BACK", reply = "Thank you! I knew the spirits had a sense of humour, because something keeps freezing my sprockets and giggling about it. I'll leave a gear out for them as an offering.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Build what you like. The spirits can bear a little mischief.", next = "BACK", reply = "Ha! I knew the spirits had a sense of humour, because something keeps freezing my sprockets and giggling about it. I'll leave a gear out for them as an offering.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Machines don't belong in the wild. Mind what you build.", next = "BACK", reply = "I am minding it, I wrap the joints in fur and everything! Gnomeregan's machines were the trouble, not mine, and mine only go boo, honestly.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -580,7 +580,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and the Light has kept you, I see. Welcome back to Everlook, friend; come warm yourself by the fire." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "May the Light keep you warm, as it keeps all. Say what you need, though; there's work, and I've no time to waste." },
     { id = "g_hello", text = "Good day to you, and may the Light keep you warm. Winterspring could use the help." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the Light has kept you, I see. Welcome back to Everlook, and come warm yourself by the fire." },
+    { id = "g_away", when = { away = 14 }, text = "The Light has kept you these {away}, I see. Welcome back to Everlook, and come warm yourself by the fire." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since we first met, and I can see the Light's work in it, or at least a long stretch of hard road. The Dawn always has need of hands as steady as yours have become." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Everlook has been speaking well of you, and the traders here don't praise anyone for free, so I'd say you've earned it, and I thank you." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I hear someone in town parted from you in anger, and I'd not take sides without hearing both, though I'll say the Dawn's work always goes better when the living aren't quarreling." },
@@ -660,7 +660,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Oh, it has plenty, more than the banners would suggest. The Cult of the Damned keeps agents in the towns, and a cultist rarely confesses to a knight in shining plate, so the Dawn needs people who can listen at doors and follow a man home. I only ask that whatever you learn comes back to the Dawn, and not to the highest bidder." } },
       choices = {
         { text = "What I learn for the Dawn stays with the Dawn.", next = "BACK", reply = "Good, because loose talk has cost us more than any ghoul. I'll remember your face, and so will Lord Maxwell when I tell him.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Everything has a price, Gregor, even secrets about cultists.", next = "BACK", reply = "Then the Dawn will pay what it can, though I'd hoped you'd do it for more than coin. The cultists will certainly pay better, and that's what worries me.", fx = { align = { honor = -1 } } },
+        { text = "Everything has a price, Gregor, even secrets about cultists.", next = "BACK", reply = "The Dawn will pay what it can, though I'd hoped you'd do it for more than coin. The cultists will certainly pay better, and that's what worries me.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -708,7 +708,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not into the snow itself, thank the Light, though plenty come through Everlook with the plague still behind their eyes. Further south the Scourge poisons the earth wherever it walks, and the Dawn needs those who can hear the land tell of it." } },
       choices = {
-        { text = "Then the spirits and I will go and fight the Scourge.", next = "BACK", reply = "Then go with my blessing, and with whatever the spirits give you. I've watched a shaman's fire take down a whole pack of ghouls at Light's Hope, and I'll not say a word against it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then the spirits and I will go and fight the Scourge.", next = "BACK", reply = "Go with my blessing, and with whatever the spirits give you. I've watched a shaman's fire take down a whole pack of ghouls at Light's Hope, and I'll not say a word against it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Lordaeron's ruin is the Alliance's mess. Let them clean it.", next = "BACK", reply = "It was Lordaeron's ruin, and the plague has already crossed into Kalimdor in places, friend. The dead won't stop at any border the Horde draws.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -729,7 +729,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Bad enough that the Dawn sends people like me to every trading post that will have us, looking for help and for reagents. Light's Hope Chapel holds, and Chillwind Camp holds, but Stratholme and Scholomance are still full of the dead, and the dead do not tire." } },
       choices = {
-        { text = "I'll go east and burn them myself.", next = "BACK", reply = "Then the Light go with you, and bring back word of what you see. Burn the bodies too, or they'll be back on their feet by the next moon.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll go east and burn them myself.", next = "BACK", reply = "The Light go with you, and bring back word of what you see. Burn the bodies too, or they'll be back on their feet by the next moon.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the Dawn handle it. It's their fight.", next = "BACK", reply = "It's everyone's fight, whether they choose it or not, and the plague doesn't stop at a choice. I hope you'll think on that as you travel.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll think about it.", next = "BACK" },
       },

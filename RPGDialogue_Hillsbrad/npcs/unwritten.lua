@@ -716,7 +716,7 @@ P:NPC {
         { id = "yymine_d", text = "I've asked my nephew, but he's gone off to the militia, so likely nobody. I've picked my spot under the old yew. If I go first, I hope someone remembers to plant flowers, and not burn me." },
       },
       choices = {
-        { text = "You deserve a proper burial, Smithers.", next = "BACK", reply = "Thank you. That's a kindness I'll remember.", fx = { affinity = 1 } },
+        { text = "You deserve a proper burial, Smithers.", next = "BACK", reply = "That's a kindness I'll remember.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1394,7 +1394,7 @@ P:NPC {
       lines = { { id = "th_default", text = "He came through the snow half dead, a slave's boy with a human's manners, and Drek'Thar saw his father's blood in him. Durotan's son learned the old ways here before he ever led the Horde, and that is why this valley is sacred to us." } },
       choices = {
         { text = "Then it's worth any price to hold.", next = "BACK", reply = "Any price the clan can pay with honour, yes.", fx = { align = { honor = -1 } } },
-        { text = "Then it must be held with honour.", next = "BACK", reply = "That is what Durotan would have said. Good.", fx = { align = { honor = 1 } } },
+        { text = "Then it must be held with honour.", next = "BACK", reply = "Durotan would have said the same. Good.", fx = { align = { honor = 1 } } },
       },
     },
     spirits = {
@@ -1792,7 +1792,7 @@ P:NPC {
       },
       choices = {
         { text = "Blood earns a claim. The valley is yours.", next = "BACK", reply = "Lok'tar! You speak like a Frostwolf.", fx = { align = { honor = 1 } } },
-        { text = "The strongest side will hold it, whatever the claim.", next = "BACK", reply = "Then we will be stronger. It is that simple.", fx = { align = { honor = -1 } } },
+        { text = "The strongest side will hold it, whatever the claim.", next = "BACK", reply = "We will be stronger. It is that simple.", fx = { align = { honor = -1 } } },
       },
     },
     xdrek = {
@@ -2034,7 +2034,7 @@ P:NPC {
       lines = { { id = "x7_wolf2_l", text = "That we buried them, deep, under stone. He said that was good, because the snow would keep them, and then he walked back to his own lines. I still don't know whether he was being kind or telling me how long the war would last." } },
       choices = {
         { text = "Even enemies can share respect for the dead.", next = "BACK", reply = "They can. I'd not say so in front of Vanndar.", fx = { align = { honor = 1 } } },
-        { text = "He was measuring you. Nothing more.", next = "BACK", reply = "Maybe so. If he was, he took the measure well.", fx = { align = { honor = -1 } } },
+        { text = "He was measuring you. Nothing more.", next = "BACK", reply = "Perhaps. If he was, he took the measure well.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
@@ -2044,7 +2044,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they follow your orders?", next = "w3_orders" },
-        { text = "Beanpole suits you.", next = "BACK", reply = "Thank you, I think. Don't let Vanndar hear you say it, though, or I'll be Beanpole in the official dispatches." },
+        { text = "Beanpole suits you.", next = "BACK", reply = "I'll take that as a compliment. Don't let Vanndar hear you say it, though, or I'll be Beanpole in the official dispatches." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2083,7 +2083,7 @@ P:NPC {
     truce = {
       lines = { { id = "t_default", text = "Not that I've heard of. Vanndar wants the mines and Drek'Thar wants his home, and both are stubborn as mules." } },
       choices = {
-        { text = "The orcs were there first. They have a claim.", next = "BACK", reply = "Maybe so, but my orders don't mention claims.", fx = { align = { honor = 1 } } },
+        { text = "The orcs were there first. They have a claim.", next = "BACK", reply = "Perhaps, but my orders don't mention claims.", fx = { align = { honor = 1 } } },
         { text = "The Alliance needs that iron. Take it.", next = "BACK", reply = "That's how Vanndar sees it, and I serve Vanndar.", fx = { align = { honor = -1 } } },
       },
     },

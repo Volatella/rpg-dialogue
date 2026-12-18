@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "he_default", text = "I like Jubie, and Jubie likes it here, so I suppose I like it here. Mostly I count the naga on the beach every morning and hope the number doesn't go up. I'd move to Ratchet tomorrow, but she won't hear of it." } },
       choices = {
         { text = "Tell her you're leaving. Your safety matters too.", next = "BACK", reply = "I couldn't, not really, she'd be all alone with the naga and her powder. But it's kind of you to think of me.", fx = { align = { honor = -1 } } },
-        { text = "Stay with her. That's what marriage is.", next = "BACK", reply = "Thank you. It helps, a little, every morning when I count the naga.", fx = { align = { honor = 1 } } },
+        { text = "Stay with her. That's what marriage is.", next = "BACK", reply = "Appreciate that, pal. It helps, a little, every morning when I count the naga.", fx = { align = { honor = 1 } } },
         { text = "Why Ratchet, of all places?", next = "ratchet" },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -100,7 +100,7 @@ P:NPC {
         { id = "cs_default", text = "I did, and I will not pretend otherwise. You are an adventurer, and I am a potion-maker who would be killed by the first thing that looked at him, and Auberdine needs to know what is in that cave." },
       },
       choices = {
-        { text = "You did right. Someone had to look.", next = "BACK", reply = "Thank you, though it does not make me feel much better about sending you. I am glad you came back to say so.", fx = { align = { honor = -1 } } },
+        { text = "You did right. Someone had to look.", next = "BACK", reply = "Kind words, though they do not make me feel much better about sending you. I am glad you came back to say so.", fx = { align = { honor = -1 } } },
         { text = "You should have warned me plainly first.", next = "BACK", reply = "Perhaps I should have, and I am sorry for it. I was frightened, and I let you walk in there half blind.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Then live, rather than count. That's what short-lived folk do.", next = "BACK", reply = "So Allyndia tells me every morning, across the square. It's easier advice to give when you never had forever to lose.", fx = { align = { order = -1 } } },
-        { text = "Caution is wisdom. Guard the years you have.", next = "BACK", reply = "Thank you; I hear that far less often than the other. I'll keep to the top shelf and the safe paths, then, and let the young laugh.", fx = { align = { order = 1 } } },
+        { text = "Caution is wisdom. Guard the years you have.", next = "BACK", reply = "I hear that far less often than the other, and I am grateful for it. I'll keep to the top shelf and the safe paths, then, and let the young laugh.", fx = { align = { order = 1 } } },
         { text = "Has it changed how you see the humans?", next = "mortal_humans" },
       },
     },

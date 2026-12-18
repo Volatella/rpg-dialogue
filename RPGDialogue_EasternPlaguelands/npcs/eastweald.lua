@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_river", text = "A visitor, out here? Mind Mirador; he's old, and he doesn't like strangers. Neither did I, once, but I've had time to change." },
     { id = "g_back", when = { metBefore = true }, text = "Back by the river? Sit with me; the fish don't bite, but the water's still pleasant to watch." },
     { id = "g_xsquire", when = { origin = "human_paladin_squire" }, text = "You carry yourself like a squire of the Silver Hand, though you can't have been very old when it broke. Sit a while, and let an old man hear that someone still keeps the oaths." },
-    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You've been away {away}, and the river hasn't changed a bit, nor have I. Sit a while, if you've the time." },
+    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "It's been {away}, and the river hasn't changed a bit, nor have I. Sit a while, if you've the time." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd begun to wonder if the Plaguelands had taken you, after {away} away. I'm glad they didn't, and glad you remembered an old man by the river." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown strong since we last talked, I can see it in how you stand. Use it gently, as well as bravely." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Even out here by the river I hear things, and I hear you've done good work for folk who needed it. The Light sees that, whatever any order says." },
@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I do. He was an old warrior hiding from his own Horde, and he saved my life, and when my own people would have killed him for it, I couldn't stand by. They took my lands and my name, and they told my son I was a traitor, and I'd choose the same again, though I'd give much for Taelan to understand." } },
       choices = {
-        { text = "You chose rightly, Tirion. Honour knows no colours.", next = "BACK", reply = "Thank you. Better men than you have told me otherwise, some of them under oath, and I still believe you're right.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You chose rightly, Tirion. Honour knows no colours.", next = "BACK", reply = "Better men than you have told me otherwise, some of them under oath, and I still believe you're right. It is good to hear it said.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your own people came first. You should have remembered that.", next = "BACK", reply = "My own people came to kill a man who saved my life. I remembered them very well, friend.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Tirion.", next = "BACK" },
       },
@@ -173,8 +173,8 @@ P:NPC {
         { text = "Do you remember an orc named Eitrigg, Tirion?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
         { text = "Does a paladin of the old Hand trust a shaman, Tirion?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "My companion is a paladin. What would you tell them?", next = "xpt_pala", when = { party = { class = "PALADIN" } } },
-        { text = "I'll help you, Tirion.", next = "END", reply = "Thank you. The Light, or whatever's left of it in me, will walk with you.", fx = { affinity = 2, align = { light = 1, honor = 1 } } },
-        { text = "You chose an orc over your own people, and I can't respect that.", next = "END", reply = "Then we disagree, and I've had worse said to me by my own son. Go in peace, all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "I'll help you, Tirion.", next = "END", reply = "Then I'm glad of you. The Light, or whatever's left of it in me, will walk with you.", fx = { affinity = 2, align = { light = 1, honor = 1 } } },
+        { text = "You chose an orc over your own people, and I can't respect that.", next = "END", reply = "We disagree, then, and I've had worse said to me by my own son. Go in peace, all the same.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
     xrogue = {
@@ -256,7 +256,7 @@ P:NPC {
       big = true,
       lines = { { id = "p_default", text = "They took my right to call on it, but they couldn't take the habit of listening. Some mornings I think I hear it, and some mornings I'm only an old man by a river." } },
       choices = {
-        { text = "It hears you. I'm sure of it.", next = "BACK", reply = "Thank you. Some mornings I'm sure of it too, usually when the mist lifts off the water early. Those are good mornings.", fx = { affinity = 3, align = { light = 2 } } },
+        { text = "It hears you. I'm sure of it.", next = "BACK", reply = "Some mornings I'm sure of it too, usually when the mist lifts off the water early. Those are good mornings.", fx = { affinity = 3, align = { light = 2 } } },
         { text = "The Light let them strip you, so I'd stop listening for it.", next = "BACK", reply = "Perhaps I should, but I've listened my whole life, and I don't know how to stop.", fx = { affinity = -1, align = { light = -2 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -302,7 +302,7 @@ P:NPC {
       },
       choices = {
         { text = "It burns. I carry it anyway.", next = "BACK", when = { class = "PALADIN" }, fx = { affinity = 3, trait = { brave = 1 } } },
-        { text = "Mercy is all the dead have left, Tirion.", next = "BACK", reply = "Then I hope you'll find some of it on your road. I've tried to keep some by this river.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Mercy is all the dead have left, Tirion.", next = "BACK", reply = "I hope you'll find some of it on your road. I've tried to keep some by this river.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I don't need anyone's mercy, old man.", next = "BACK", reply = "No, perhaps not, but you'll have it all the same. I've never found a way to keep it from anyone, and I stopped trying long ago.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

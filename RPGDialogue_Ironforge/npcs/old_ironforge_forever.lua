@@ -20,7 +20,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, it's you. I've a ledger full o' problems an' you're the one visitor who tends tae solve them instead o' addin' tae them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, you. If ye've a ghost story for me, save it, for I've had my fill o' frightened keepers this week." },
     { id = "g_default", text = "If ye've come tae gawp at the old stair, gawp quickly, for I've ledgers tae finish." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and good; at least you came up the stair, while my keepers wait for the stair to come to them." },
+    { id = "g_back", when = { metBefore = true }, text = "Good; at least you came up the stair, while my keepers wait for the stair to come to them." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Restless Dead") }, text = "I don't have time for ghouls and ghosts, so I'm hopin' you've made some for me. Well?" },
     { id = "g_after", when = { questDone = TODO_QUEST("The Restless Dead") }, text = "There's the one who put my dead back tae bed. The keepers are goin' below again, grumblin', but goin'." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the hall stayed quiet, which I'll take as a compliment tae your work." },
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd be honoured to know where they lie.", next = "BACK", reply = "Then give me the name, an' I'll find the page, an' whatever's written there, I'll read it tae ye properly, the way the dead deserve.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "The dead are dead. I care for the living.", next = "BACK", reply = "Fair enough for the livin', but the dead dinnae have anybody else tae care for them, an' I'd rather ye didnae make that my problem alone.", fx = { align = { light = -1 } } },
+        { text = "The dead are dead. I care for the living.", next = "BACK", reply = "Care for the livin', then, but the dead dinnae have anybody else tae care for them, an' I'd rather ye didnae make that my problem alone.", fx = { align = { light = -1 } } },
       },
     },
     xpriest = {
@@ -428,7 +428,7 @@ P:NPC {
       },
       choices = {
         { text = "You should have stayed with your people.", next = "BACK", reply = "Maybe I should have, and my mother certainly thinks so, but you can't invent anything new in a city where every bench already belongs to a dwarf.", fx = { align = { honor = 1 } } },
-        { text = "Somebody has to make a living. Good for you.", next = "BACK", reply = "Thank you, really, and I'd like that written down somewhere official, because people in Ironforge keep looking at me as if I'd stolen the furniture.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Somebody has to make a living. Good for you.", next = "BACK", reply = "Finally, someone says it! I'd like that written down somewhere official, because people in Ironforge keep looking at me as if I'd stolen the furniture.", fx = { affinity = 1, align = { honor = -1 } } },
       },
     },
   },

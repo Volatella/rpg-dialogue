@@ -14,10 +14,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Have you taken up a trade yet? I'd be as pleased as if I'd learned it myself." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, hello! Have you taken up a trade yet? I'd be as pleased as if I'd learned it myself." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Well, the trainers are where I said they'd be, so I'll not point again, if you don't mind." },
     { id = "g_default", text = "Hello there! Have you thought about taking up a trade yet? I'd be glad to point you toward the trainers." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did you find the trainer I sent you to, or shall I point again?" },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! Did you find the trainer I sent you to, or shall I point again?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, grown strong enough to leave Deathknell well behind! I do hope you took a trade with you when you went." },
   },
 
@@ -206,10 +206,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your hands are clean of torn leaves. Come and learn something new; the herbs deserve someone careful." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your hands are clean of torn leaves, I see. Come and learn something new; the herbs deserve someone careful." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come for a lesson? Show me your hands, and if they're green with torn leaves, I'll not teach you a thing today." },
     { id = "g_default", text = "If you've come to learn herbs, then come and learn them properly." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Show me your hands; I want to see whether you've been tearing leaves." },
+    { id = "g_back", when = { metBefore = true }, text = "Show me your hands; I want to see whether you've been tearing leaves." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist. Then you'll want your herbs whole and not bruised, and for once I'll have a pupil who understands why it matters." },
   },
 
@@ -247,7 +247,7 @@ P:NPC {
         { id = "jr_default", text = "Faruza in Brill will take you further when you've learned what I know, and after her there's Martha Alliestar in the Undercity's Apothecarium. I teach the first steps and no more, and I'm content with that." },
       },
       choices = {
-        { text = "Take only what you need from a patch, and let the rest grow.", next = "BACK", reply = "That's the first thing I teach, and the last thing most learn. You'll go far.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Take only what you need from a patch, and let the rest grow.", next = "BACK", reply = "The first thing I teach, and the last thing most learn. You'll go far.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pick every last leaf. Someone else will only take it otherwise.", next = "BACK", reply = "And then nobody has any next season, including you. I'd thought better of you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "You don't want to teach the rest yourself?", next = "junior2" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -294,7 +294,7 @@ P:NPC {
         { id = "si_default", text = "They are sick, and they're growing anyway, which I find rather admirable. Don't go trying to mend the soil on my account, {class}; better people than either of us have looked at Tirisfal and shaken their heads." },
       },
       choices = {
-        { text = "I'll honor them for growing at all.", next = "BACK", reply = "That's the right spirit. Pick them gently, then, and you'll have honoured them enough.", fx = { affinity = 1 } },
+        { text = "I'll honor them for growing at all.", next = "BACK", reply = "Good. Pick them gently, then, and you'll have honoured them enough.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -363,7 +363,7 @@ P:NPC {
         { id = "b_default", text = "The Royal Apothecary Society buys more than anyone, and they don't say what for. Some of what I teach ends up in poultices, and some of it ends up in things I'd rather not think about, so I've learned to teach the picking and leave the rest to the people who use it." },
       },
       choices = {
-        { text = "Then I'll sell where it does the most harm to our enemies.", next = "BACK", reply = "Then the Society will be glad of you, and I'll try very hard not to ask what you sold them. Pick cleanly, at least, so the roots grow back for next season.", fx = { align = { light = -1 } } },
+        { text = "Then I'll sell where it does the most harm to our enemies.", next = "BACK", reply = "The Society will be glad of you, and I'll try very hard not to ask what you sold them. Pick cleanly, at least, so the roots grow back for next season.", fx = { align = { light = -1 } } },
         { text = "I'd rather my herbs went into poultices, not poisons.", next = "BACK", reply = "So would I, though once a leaf leaves my hands I've no say in where it goes. Sell to the healers in Brill, then, and you'll sleep a little easier.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -539,7 +539,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! You've the dust of a good vein on you, I can see it. Come and tell me all about it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've the dust of a good vein on you, I can see it! Come and tell me all about it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Brought your pick again? If it's about rocks, I'll help you, but I'll not chat about it." },
     { id = "g_default", text = "How can I help you? If it's about rocks, I'm your man." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Found any good veins yet?" },
@@ -563,7 +563,7 @@ P:NPC {
         { id = "h_again", text = "I could talk shop all day, you know." },
       },
       choices = {
-        { text = "A miner should leave a vein for the next one if he's taken enough.", next = "BACK", reply = "That's the old miners' way, and a good one. The rocks always remember a greedy miner.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A miner should leave a vein for the next one if he's taken enough.", next = "BACK", reply = "The old miners' way, and a good one. The rocks always remember a greedy miner.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mine every scrap of copper you find. The next miner can fend for himself.", next = "BACK", reply = "Then the next miner will do it to you, and the hills will be bare. That's no way to treat a vein.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me mining.", next = "BUSINESS" },
         { text = "Where's the ore around here?", next = "ore" },
@@ -888,7 +888,7 @@ P:NPC {
     scarlet = {
       lines = { { id = "s_default", text = "Close enough that I've had their arrows in my shield, and they come burning everything they think is ours. They'd put Deathknell to the torch tomorrow if they thought they could hold it." } },
       choices = {
-        { text = "Let them come. They'll find us ready.", next = "BACK", reply = "That's the spirit the Deathguard likes, so keep it till you're strong enough to back it up.", fx = { align = { order = 1 } } },
+        { text = "Let them come. They'll find us ready.", next = "BACK", reply = "Brave talk, and the Deathguard likes it, so keep it till you're strong enough to back it up.", fx = { align = { order = 1 } } },
         { text = "Then maybe we should strike them first.", next = "BACK", reply = "Bold, and not wrong, but you'll want some flesh on those bones before you try it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1040,7 +1040,7 @@ P:NPC {
       big = true,
       lines = { { id = "at_default", text = "After that priest? I'm not sure, and that's the honest answer. What do you think, should the Forsaken be letting dead men pray?" } },
       choices = {
-        { text = "Any weapon against the Scarlets is a good weapon.", next = "BACK", reply = "That's a practical way of seeing it, and I'm a practical man, or what's left of one.", fx = { align = { light = 1 } } },
+        { text = "Any weapon against the Scarlets is a good weapon.", next = "BACK", reply = "Practical, and I'm a practical man, or what's left of one.", fx = { align = { light = 1 } } },
         { text = "No. The Light has done nothing but burn us.", next = "BACK", reply = "Aye, that's my leg's opinion too. I'll keep it in mind next time I see a tabard.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

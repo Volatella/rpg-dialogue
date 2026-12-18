@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "The way it turns 'em, for one, because drink makes a body foolish, no' cruel. The Winterfall used tae trade wi' Everlook peaceable enough, an' now they'd as soon tear yer arm off, an' I've seen satyr tracks round their stores that have nae business bein' there." } },
       choices = {
         { text = "I'll find who's brewing it and stop them for good.", next = "BACK", reply = "Aye, an' I'll no' weep for whoever it is, but dinnae go cuttin' through half the Winterfall tae reach them. The furbolgs are the ones bein' poisoned here.", fx = { align = { order = -1 } } },
-        { text = "Bring proof to Everlook first. The town should judge it.", next = "BACK", reply = "That's a cautious head on ye, an' I like it, for the goblins hate surprises worse than yetis. Bring them somethin' they can hold in their hands, an' they'll listen.", fx = { align = { order = 1 } } },
+        { text = "Bring proof to Everlook first. The town should judge it.", next = "BACK", reply = "Cautious head on ye, an' I like it, for the goblins hate surprises worse than yetis. Bring them somethin' they can hold in their hands, an' they'll listen.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -52,7 +52,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They were never gentle, but they fought like folk, wi' sense an' a reason. Now they come on like they cannae feel the blade, an' that's the firewater, which makes me think whoever's brewin' it wants an army, no' a tribe." } },
       choices = {
-        { text = "Then I'll fight them hard but cleanly. They're sick, not wicked.", next = "BACK", reply = "That's a warrior's heart wi' a healer's sense in it, an' I'm glad o' both. Clean an' quick is the kindest thing ye can give a sick beast.", fx = { align = { light = 1 } } },
+        { text = "Then I'll fight them hard but cleanly. They're sick, not wicked.", next = "BACK", reply = "A warrior's heart wi' a healer's sense in it, an' I'm glad o' both. Clean an' quick is the kindest thing ye can give a sick beast.", fx = { align = { light = 1 } } },
         { text = "Sick or not, they're dangerous. I'll cut them down without pity.", next = "BACK", reply = "I'll no' argue they're dangerous, but pity costs ye nothin' an' it's all they've got left. Mind yer temper doesnae turn ye into what the firewater turned them into.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Donova.", next = "BACK" },
       },
@@ -216,7 +216,7 @@ P:NPC {
       lines = { { id = "bb_default", text = "If the drink stops, maybe, an' I'd like tae think so. A creature's no' its worst week." } },
       choices = {
         { text = "No creature should be judged by its worst week.", next = "BACK", reply = "Aye, an' I'd want the same mercy for myself after some o' my worse weeks. Ye've a kind way o' lookin' at things, friend.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "A creature's worst week tells you what it's capable of.", next = "BACK", reply = "That's a hard view, an' mebbe a true one, but if we all got judged by our worst weeks, there'd be precious few o' us left standin'. I'll hope for better from them.", fx = { align = { light = -1 } } },
+        { text = "A creature's worst week tells you what it's capable of.", next = "BACK", reply = "A hard view, an' mebbe a true one, but if we all got judged by our worst weeks, there'd be precious few o' us left standin'. I'll hope for better from them.", fx = { align = { light = -1 } } },
       },
     },
     springs = {

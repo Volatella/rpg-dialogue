@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_prej2", when = { race = "Dwarf", prejudiced = true, ["not"] = { origin = { "dwarf_wildhammer_kin", "dwarf_wildhammer_shaman" } } }, text = "Another Bronzebeard come tae see how the wild folk live! Mind the gryphon dung, for we've no royal servants here tae sweep it." },
     { id = "g_prej_over", when = { race = "Dwarf", prejudiced = "overcome", ["not"] = { origin = { "dwarf_wildhammer_kin", "dwarf_wildhammer_shaman" } } }, text = "Ye're a Bronzebeard, an' ye've fought trolls in my hills like a Wildhammer born, so I'll stop teasin' ye. Mostly." },
     { id = "g_keep", text = "Ha! A visitor tae Wildhammer Keep! Come in, come in, an' tell me ye're here tae fight trolls!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, good! I like a face that keeps comin' back, for it means the trolls didnae get it." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye're here, good! I like a face that keeps comin' back, for it means the trolls didnae get it." },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Ha, there ye are, after {away} away! I'd started tae think the trolls had finally got ye, an' I'm glad tae be wrong." },
     { id = "g_away_long", when = { away = 60 }, text = "Well, look what the wind blew back tae the Keep after {away} away! Sit doon an' tell me every fight ye've had, for I'll wager there were plenty." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've come on a fair bit since we last spoke, I can see it in yer shoulders. The Witherbark'll see it too, an' I'd like tae be there watchin'." },
@@ -111,7 +111,7 @@ P:NPC {
     dd_trolls = {
       lines = { { id = "dd_trolls_default", text = "Leave? They were here long before Aerie Peak, an' they'll be here when my grandsons are grey, for this was their empire once. The best we can hope is tae keep them in their ruins, an' ye've been doin' a fine job of it." } },
       choices = {
-        { text = "Then I'll keep them in their ruins as long as I'm here.", next = "BACK", reply = "That's the spirit o' the Wildhammer. My gryphons will spot for ye whenever ye ride out.", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep them in their ruins as long as I'm here.", next = "BACK", reply = "Now that's the Wildhammer talkin'! My gryphons will spot for ye whenever ye ride out.", fx = { align = { order = 1 } } },
         { text = "It was their land first. Maybe that should count for something.", next = "BACK", reply = "Maybe it should, an' I've thought it myself on a long patrol. Then they come for my riders with spears, an' I stop thinkin' it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Falstad.", next = "BACK" },
       },
@@ -222,7 +222,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "A place, aye, though no' the same one Ironforge gives it. We pray tae the sky an' the storm an' the spirits o' the peaks, but I've seen a priest pull a rider back from the edge o' death, an' I'll no' scoff at that." } },
       choices = {
-        { text = "Spirits or Light, whatever heals your riders is holy enough.", next = "BACK", reply = "That's the Wildhammer view exactly, an' ye'd be welcome at any healer's fire in the Peak.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Spirits or Light, whatever heals your riders is holy enough.", next = "BACK", reply = "Och, the Wildhammer view exactly, an' ye'd be welcome at any healer's fire in the Peak.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Light is the one truth, Thane, whatever your clan believes.", next = "BACK", reply = "Ironforge's priests say the same, an' we've agreed tae disagree for three hundred years. Heal my riders an' I'll no' argue.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -241,7 +241,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "falstad_human_soft" } },
           text = "Falstad Wildhammer, High Thane o' Aerie Peak. We flew for yer kings once, an' when yer kingdom fell, not one o' them flew back for us." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "falstad_human_soft" },
-          text = "Back again, an' welcome! I've told the riders there's one human who came up here for our sake an' no' our birds, an' they nearly fell off their perches." },
+          text = "Welcome, welcome! I've told the riders there's one human who came up here for our sake an' no' our birds, an' they nearly fell off their perches." },
         { id = "h_pt_dwarf", tags = { "news" }, when = { party = { race = "Dwarf" }, faction = "Alliance" },
           text = "You've brought {companion} up to the Peak, and a Bronzebeard by the cut of that beard. Magni and I keep the peace well enough these days, but I'll warn you that half my riders still mutter about Grim Batol when one of Ironforge's lot walks in." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Ha! An Ironforge dwarf wi' the storm in yer hands! Magni's lot always called the spirits Wildhammer superstition, {class}, an' here ye are provin' 'em wrong in my own hall!" },
@@ -427,7 +427,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwa_default", text = "That's the spirit! The Vilebranch are at Jintha'Alor an' the Witherbark at Shadra'Alor, an' the Revantusk sit at the coast wi' the Horde. Hit the first two as hard as ye like; the third I'm still makin' my mind up about." } },
       choices = {
-        { text = "A troll's a troll. They'll all fall in the end.", next = "BACK", reply = "That's the spirit! Off ye go, an' mind the spears; the Vilebranch throw them uphill better than ye'd think.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "A troll's a troll. They'll all fall in the end.", next = "BACK", reply = "Ha, good! Off ye go, an' mind the spears; the Vilebranch throw them uphill better than ye'd think.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll leave the Revantusk to you, then.", next = "BACK", reply = "Aye, the Revantusk can wait. They keep tae their beach an' fight the Vilebranch for us, an' I'll no' complain about free help.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Why not the Revantusk?", next = "sa_revantusk" },
       },
@@ -727,7 +727,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_company_default", text = "A grown gryphon can, but it won't thank you, and it'll remember who sat on its tail long after you've forgotten the flight. We fly the Wildhammer way, one rider and one bird bound for life, and anyone who treats a gryphon like a cart horse gets bitten and deserves it." } },
       choices = {
-        { text = "One rider and one bird for life. That's how it should be.", next = "BACK", reply = "That's the Wildhammer way, an' ye'll find my birds respect ye for it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "One rider and one bird for life. That's how it should be.", next = "BACK", reply = "Aye, the Wildhammer way, an' ye'll find my birds respect ye for it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A beast should carry what it's told to carry.", next = "BACK", reply = "Told, is it? Try that wi' a grown gryphon an' see where ye land. My bet's on the river.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1090,7 +1090,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "It cares what the warrior does when he gets where he's goin'. The Vilebranch shed blood on their altars an' the land weeps for it, an' a warrior who sheds blood tae stop them might be forgiven, so long as he doesnae grow tae like it." } },
       choices = {
         { text = "I'd fight only to stop the blood rites, nothing more.", next = "BACK", reply = "That's all the spirits ask. Ye'll find them on yer side.", fx = { align = { light = 1 } } },
-        { text = "Blood is blood. I'll shed what I must and not count it.", next = "BACK", reply = "Then the spirits will count it for ye, an' they're no' kind accountants. Mind yourself.", fx = { align = { light = -1 } } },
+        { text = "Blood is blood. I'll shed what I must and not count it.", next = "BACK", reply = "The spirits will count it for ye, an' they're no' kind accountants. Mind yerself.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Fraggar.", next = "BACK" },
       },
     },
@@ -1189,7 +1189,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "My eyes are failin', but the land isnae, an' it tells me who walks on it. Ye step light, like the Witherbark scouts do, so take care in the forest, for the trolls listen tae the ground the same way I do." } },
       choices = {
         { text = "Respect the land and it keeps your secrets. I'll remember.", next = "BACK", reply = "Aye, it does, an' ye'll find it a loyal friend. I'm glad tae hear it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The land's secrets are mine to use, old man.", next = "BACK", reply = "Then the land'll stop tellin' ye anythin', an' ye'll walk alone. Think on it.", fx = { align = { light = -1 } } },
+        { text = "The land's secrets are mine to use, old man.", next = "BACK", reply = "Use them like that, an' the land'll stop tellin' ye anythin', an' ye'll walk alone. Think on it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -1348,7 +1348,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "In their own way, aye. They don't have the Moon or yer Circle, but they speak tae the winds an' the earth, an' they'd never cut down a tree without a word of thanks. Ironforge thinks it's all superstition, mind." } },
       choices = {
         { text = "Ironforge is wrong. The Wildhammer have the right of it.", next = "BACK", reply = "They'd say so too, aye, an' they'd buy ye a round for it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Each people honours the land in their own way.", next = "BACK", reply = "That's a druid's answer if ever I heard one. The Wildhammer would agree, mostly.", fx = { align = { order = 1 } } },
+        { text = "Each people honours the land in their own way.", next = "BACK", reply = "Ha! A druid's answer if ever I heard one. The Wildhammer would agree, mostly.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1357,7 +1357,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every one o' them, an' they tell the fight three times, each bigger than the last. By the third tellin', a single Witherbark scout has become a whole war party, an' I pour the next round anyway, because they've earned the tale." } },
       choices = {
         { text = "A true warrior tells it straight. There's no need to boast.", next = "BACK", reply = "Straight it is, then, an' I'll pour ye a quiet one. The riders could learn from ye.", fx = { align = { honor = 1 } } },
-        { text = "A good tale's worth stretching. Pour another.", next = "BACK", reply = "That's the Wildhammer way! Pour another an' tell me yer best one.", fx = { align = { honor = -1 } } },
+        { text = "A good tale's worth stretching. Pour another.", next = "BACK", reply = "Ha! Now ye're talkin'! Pour another an' tell me yer best one.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Thulfram.", next = "BACK" },
       },
     },

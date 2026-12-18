@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "hs_default", text = "Ghoulish, maybe, but he was explorin', diggin', or stealin' from da old elf ruins, who knows? Dat forest is full of people who don't belong in it, and da forest takes care of some of dem, and I take care of da rest." } },
       choices = {
         { text = "Intruders get what they deserve out there.", next = "BACK", reply = "Ya, dat's da forest's law, mon, and Uzer'i only helps it along when it needs a little push.", fx = { align = { light = -1 } } },
-        { text = "A lost traveller deserved better than that.", next = "BACK", reply = "Maybe so, mon, but dis one wasn't lost, he was lookin' for somethin' that wasn't his, and da forest knew it.", fx = { align = { light = 1 } } },
+        { text = "A lost traveller deserved better than that.", next = "BACK", reply = "Could be, mon, but dis one wasn't lost, he was lookin' for somethin' that wasn't his, and da forest knew it.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

@@ -209,11 +209,11 @@ P:NPC {
     third = "{name} met Hragran, who sells cloth and leather armour at Grom'gol Base Camp.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your gear is still dry, I see. You listen, and I like customers who listen." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, and your gear is still dry, I see. You listen, and I like customers who listen." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hurry, then. Buy before the rot gets in, and before I lose my patience with you." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Come under the awning, out of the wet. Night rain is the worst here, because nothing dries until noon." },
     { id = "g_default", text = "Cloth and leather, dry as I can keep it. Buy it before the jungle eats it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Did the jungle rot your last jerkin already? It does that." },
+    { id = "g_back", when = { metBefore = true }, text = "Hm, you. Did the jungle rot your last jerkin already? It does that." },
   },
   notice = {
     { id = "n_x1", cat = "kit", when = { class = { "ROGUE", "DRUID", "HUNTER", "SHAMAN" } },
@@ -298,8 +298,8 @@ P:NPC {
         { id = "h_again2", text = "My brushes can wait a moment while you talk." },
       },
       choices = {
-        { text = "Sell only cloth that's dry; damp goods cheat the buyer.", next = "BACK", reply = "That is my whole trade, keeping it dry. Anything that smells of the river goes in the fire, not on the table.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Dry the outside, and the inside's the buyer's problem.", next = "BACK", reply = "Then the buyer's jerkin rots off his back in a week, and he comes looking for me with an axe. I will keep my head, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Sell only cloth that's dry; damp goods cheat the buyer.", next = "BACK", reply = "Keeping it dry is my whole trade. Anything that smells of the river goes in the fire, not on the table.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Dry the outside, and the inside's the buyer's problem.", next = "BACK", reply = "And the buyer's jerkin rots off in a week, and the buyer comes looking for me with an axe. I will keep my head, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armour.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "The jungle rots leather that badly?", next = "rot" },
         { text = "You don't sell mail or plate here?", next = "plate" },
@@ -433,7 +433,7 @@ P:NPC {
         { id = "x7_dead_s", when = { race = "Scourge" }, text = "You would know better than me why your people buy water and salt and never bread. I asked one once, and she said she only wanted to remember what it felt like to buy bread, and then she paid and gave it back." },
       },
       choices = {
-        { text = "That's a sad sort of custom.", next = "BACK", reply = "It is, and I have never sold bread to anyone who looked at it the way she did. I gave it to the next scout going south, and he came back, so perhaps it was lucky bread." },
+        { text = "That's a sad sort of custom.", next = "BACK", reply = "Sad, yes, and I have never sold bread to anyone who looked at it the way she did. I gave it to the next scout going south, and he came back, so perhaps it was lucky bread." },
         { text = "What did you do with the bread?", next = "x7_dead2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -633,7 +633,7 @@ P:NPC {
       lines = { { id = "hpf_default", text = "Meat for the cats and the raptors, fish for the bears and the crocolisks, and nothing that has gone soft in the heat, because a sick beast is useless. The tigers here are good meat, and the stripes make a fine rug if you are a human, which you are not." } },
       choices = {
         { text = "I'll hunt its food fresh every day.", next = "BACK", reply = "Good. A beast fed by its own hunter fights for that hunter.", fx = { align = { light = 1 } } },
-        { text = "It eats what I can spare.", next = "BACK", reply = "Then it will fight with what it can spare, and you will not like the difference.", fx = { align = { light = -1 } } },
+        { text = "It eats what I can spare.", next = "BACK", reply = "It will fight with what it can spare, and you will not like the difference.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -765,7 +765,7 @@ P:NPC {
       },
       choices = {
         { text = "Hunt for food and for the fight, never for trophies.", next = "BACK", reply = "Yes! The humans at Nesingwary's camp shoot tigers to hang on their walls, but an orc hunts to eat and to test himself.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A trophy proves the kill, and that's all that matters.", next = "BACK", reply = "Then go to Nesingwary and his humans, and hang your heads on their walls. You will learn nothing from me that way.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A trophy proves the kill, and that's all that matters.", next = "BACK", reply = "Go to Nesingwary and his humans, and hang your heads on their walls. You will learn nothing from me that way.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER", faction = "Horde" } },
         { text = "The greatest hunting ground? What sets Stranglethorn apart?", next = "ground" },
         { text = "What do you make of Nesingwary's camp?", next = "nesingwary" },
@@ -1061,7 +1061,7 @@ P:NPC {
       },
       choices = {
         { text = "There's wisdom in that. Strength should be protected.", next = "BACK", reply = "Yes. A warrior who lives fights a hundred battles for the Horde, not one.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "A true warrior trusts their fury, not their breastplate.", next = "BACK", reply = "That is the blood-haze speaking. I have heard it before, and from the dead.", fx = { align = { order = -1 } } },
+        { text = "A true warrior trusts their fury, not their breastplate.", next = "BACK", reply = "The blood-haze speaks. I have heard it before, and from the dead.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1522,7 +1522,7 @@ P:NPC {
       lines = { { id = "w8_turn_a", text = "Many, and I'll do it again. A gnome came last season with a breastplate so pretty it belonged on a wall, and when I struck it with my hammer it cracked across the middle, so I sent him home to learn the difference." } },
       choices = {
         { text = "That's harsh for one mistake.", next = "w8_turn2", reply = "Harsh, maybe, but a gnome learns more from a cracked breastplate than from a kind word, and this one did learn.", fx = { align = { order = -1 } } },
-        { text = "Good. Armor that cracks gets people killed.", next = "w8_turn2", reply = "That's the whole of it, and to his credit, the gnome took the lesson to heart.", fx = { align = { order = 1 } } },
+        { text = "Good. Armor that cracks gets people killed.", next = "w8_turn2", reply = "Aye, the whole of it, and to his credit, the gnome took the lesson to heart.", fx = { align = { order = 1 } } },
         { text = "Did he come back?", next = "w8_turn2" },
         { text = "Let me ask you about something else, McGavan.", next = "BACK" },
       },
@@ -1687,7 +1687,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ladies and gentlemen, my favourite angler returns! Come on over, champ, and tell me you've got a tastyfish story for me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Look, pal, there's a contest to run and a line of anglers behind you, so either fish or move aside." },
     { id = "g_default", text = "Step right up, step right up! Riggle Bassbait, Fishmaster, home of the Stranglethorn Fishing Extravaganza, every Sunday, rain or pirates!" },
-    { id = "g_2", when = { metBefore = true }, text = "Back again, champ! You've got the look of somebody who's been practisin' their cast." },
+    { id = "g_2", when = { metBefore = true }, text = "Hey, champ! You've got the look of somebody who's been practisin' their cast." },
     { id = "g_3", when = { questDone = TODO_QUEST("Master Angler") }, text = "Ladies and gentlemen, a Master Angler walks among us! Sorry, pal, force of habit. Good to see ya." },
   },
   notice = {
@@ -2253,7 +2253,7 @@ P:NPC {
     third = "{name} met Corporal Kaleb, the Rebel Camp's cook, in northern Stranglethorn.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Sit down, there's a bowl for you, and I made it with something other than boiled raptor for once." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Supper's on! Sit down, there's a bowl for you, and I made it with something other than boiled raptor for once." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the fire? There's stew if you want it, but I've no time to chat, because the lads are hungry and the pot's still broken." },
     { id = "g_default", text = "Welcome to the Rebel Camp. If you're hungry, there's stew, and if you've eaten army stew before, you'll know not to ask what's in it." },
     { id = "g_2", when = { metBefore = true }, text = "Back again? There's a bowl for you, if you can face it." },

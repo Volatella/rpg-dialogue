@@ -352,7 +352,7 @@ P:NPC {
       lines = { { id = "d6_priests_a", text = "Jeklik of de bat, Venoxis of de snake, Mar'li of de spider, Thekal of de tiger and Arlokk of de panther. Each one bound his own loa to de Soulflayer, and each one must die before de god himself can be reached." } },
       choices = {
         { text = "Which of them is the worst?", next = "d6_priests2" },
-        { text = "Five priests and a god. That's a war.", next = "BACK", reply = "It is a war, outsider, and de worst of it is not de five priests. Jin'do de Hexxer sang Hakkar back, and his is de head de king wants most." },
+        { text = "Five priests and a god. That's a war.", next = "BACK", reply = "A war, outsider, and de worst of it is not de five priests. Jin'do de Hexxer sang Hakkar back, and his is de head de king wants most." },
         { text = "Let me take this another way, Exzhal.", next = "BACK" },
       },
     },

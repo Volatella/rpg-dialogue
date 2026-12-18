@@ -180,7 +180,7 @@ P:NPC {
       big = true,
       lines = { { id = "hs_default", text = "Not out here, where the devilsaurs don't care who fought whom. Out there, in the wider world, I know it's more tangled, and I'd like to hear what you think about it." } },
       choices = {
-        { text = "Old wars should stay buried. Work beside whoever's honest.", next = "BACK", reply = "That's how I feel, most days. When King Mosh is shaking the ferns, nobody asks whose side you fought on.", fx = { align = { order = -1 } } },
+        { text = "Old wars should stay buried. Work beside whoever's honest.", next = "BACK", reply = "I feel the same, most days. When King Mosh is shaking the ferns, nobody asks whose side you fought on.", fx = { align = { order = -1 } } },
         { text = "Loyalty to your own people comes first, Petra.", next = "BACK", reply = "My people are the ones who stood by me, and out here that's the Marshals. Blood's a fine thing, but the herd you choose is a better one.", fx = { align = { order = 1 } } },
         { text = "I'd rather not say.", next = "BACK" },
       },

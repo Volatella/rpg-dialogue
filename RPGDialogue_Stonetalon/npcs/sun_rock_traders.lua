@@ -171,7 +171,7 @@ P:NPC {
         { id = "tw_default", text = "The goblins, because harpies and spiders only want to eat you, and the goblins want to sell the mountain out from under all of us. Still, a goblin pays in coin, and I've taken their coin before, when they came up the road honest." },
       },
       choices = {
-        { text = "Coin is coin. Sell to whoever pays.", next = "BACK", reply = "That's how I see it, though I'd never say it near the tauren. Honest coin is honest coin, whoever's purse it falls out of.", fx = { align = { honor = -1 } } },
+        { text = "Coin is coin. Sell to whoever pays.", next = "BACK", reply = "Between us, I agree, though I'd never say it near the tauren. Honest coin is honest coin, whoever's purse it falls out of.", fx = { align = { honor = -1 } } },
         { text = "I wouldn't sell a single loaf to the Venture Company.", next = "BACK", reply = "Neither would I, not since they cut the Charred Vale down. Some coin isn't worth the smell.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -523,7 +523,7 @@ P:NPC {
       lines = { { id = "lk_default", text = "Pretty, cold and full of fish that bite back. The quail nest in the reeds by the shore, and the Venture Company has started dumping something from their mills into the streams that run toward it. The fish taste of oil now, and I won't sell them." } },
       choices = {
         { text = "Has anyone told Maggran about the streams?", next = "lake2" },
-        { text = "Oil in the water poisons everything downstream.", next = "BACK", reply = "It does, and I told Maggran the day I tasted it. He went very quiet, which with Maggran means he's angry." },
+        { text = "Oil in the water poisons everything downstream.", next = "BACK", reply = "Everything, aye, and I told Maggran the day I tasted it. He went very quiet, which with Maggran means he's angry." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

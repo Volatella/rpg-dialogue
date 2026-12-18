@@ -194,7 +194,7 @@ P:NPC {
         { id = "q4_vivian2_ud", when = { race = "Scourge" }, text = "Goretooth trusts what she learns, which is not the same as trusting her, and you will understand that better than most of your kind. If she ever plots against the Horde, she will meet my block like any orc would, and so would you." },
       },
       choices = {
-        { text = "That's fair. The law should fall on everyone alike.", next = "BACK", reply = "It is the only kind of law worth keeping." },
+        { text = "That's fair. The law should fall on everyone alike.", next = "BACK", reply = "Equal law is the only kind worth keeping." },
         { text = "I'll keep that in mind.", next = "BACK" },
       },
     },
@@ -214,14 +214,14 @@ P:NPC {
       },
       choices = {
         { text = "Keep your bargain and let him go. Your word matters.", next = "BACK", reply = "My word. Yes, it does, even given to a Dark Iron. That is a hard thing to hear from a stranger.", fx = { align = { honor = 1 } } },
-        { text = "He's an enemy. Take his head anyway.", next = "BACK", reply = "That is what most grunts would say, and most grunts never have to look the dwarf in the eye.", fx = { align = { honor = -1 } } },
+        { text = "He's an enemy. Take his head anyway.", next = "BACK", reply = "Most grunts would say so, and most grunts never have to look the dwarf in the eye.", fx = { align = { honor = -1 } } },
         { text = "I'd ask him a few more questions first.", next = "BACK", reply = "So would I. They always remember one more thing when the axe is close." },
       },
     },
     yold = {
       lines = { { id = "yold_x", text = "I was a grunt under Kargath Bladefist himself, in the days of the Second War. He wore a blade where his hand had been. We named this place for him. Some say he went back through the Dark Portal before it closed, and no word has come since. His name on our gate reminds us who we were." } },
       choices = {
-        { text = "The Warlord's justice is harsh, but Kargath needs it.", next = "BACK", reply = "It does. Without the axe, this outpost would be overrun by its own grunts within a season.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The Warlord's justice is harsh, but Kargath needs it.", next = "BACK", reply = "Kargath needs it. Without the axe, this outpost would be overrun by its own grunts within a season.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A true orc settles his quarrels himself, not by your block.", next = "BACK", reply = "So did the old Horde, and we buried half of it. Bring your quarrels to me.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Did any of his warriors stay behind?", next = "ybladefist" },
         { text = "I have another question for you.", next = "BACK" },
@@ -282,7 +282,7 @@ P:NPC {
     w9_names2 = {
       lines = { { id = "w9_names2_d", text = "A traitor is still an orc, and an orc's name should be spoken by someone, even if only by the one who ended him. When I die, another will burn the hafts, and the names will go up with the smoke. That is the old way." } },
       choices = {
-        { text = "That is honourable.", next = "BACK", reply = "It is the only honour my work allows. I keep it close." },
+        { text = "That is honourable.", next = "BACK", reply = "It's all the honour my work allows. I keep it close." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

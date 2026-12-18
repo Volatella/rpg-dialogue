@@ -28,7 +28,7 @@ P:NPC {
     { id = "g_tower", text = "Another one climbs my tower, good! Lok'tar, {class}; I was starting to talk to the vultures, and they have no honor and worse jokes." },
     { id = "g_back", when = { metBefore = true }, text = "Ha! Back again, and with your blood still on the inside! The last three I sent up the road came back on stretchers, or not at all." },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You were gone {away}, and I was back to talking to the vultures. Good, you can take their place." },
-    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been away {away} and come back with more muscle than you left with! The road east will be glad of it, even if the ogres won't." },
+    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Lok'tar! You vanish for {away} and come back with more muscle than you left with! The road east will be glad of it, even if the ogres won't." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, stronger than the last time you climbed my tower, and strength like that is earned in blood! Now I can send you somewhere properly dangerous." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you scared one of my people so badly they're still twitching. That's good work, but save it for the Dark Irons." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Kargath's been talking about you, and it's good talk for once. Keep it up, because the vultures don't sing anyone's praises." },
@@ -156,7 +156,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Not while the Spire stands, I think, for nothing grows within a day's march of it and the orcs inside like it that way. Ask me again when Blackrock has fallen, and I'll give you a better answer." } },
       choices = {
-        { text = "Then we take the Spire, and the land heals after.", next = "BACK", reply = "Then we take it, when the Warchief gives the word. The land will thank us, and so will I.", fx = { align = { honor = 1 } } },
+        { text = "Then we take the Spire, and the land heals after.", next = "BACK", reply = "We take it, when the Warchief gives the word. The land will thank us, and so will I.", fx = { align = { honor = 1 } } },
         { text = "Let them rot inside it. We can wait them out.", next = "BACK", reply = "We can wait, aye, and we are. But a dragon in a general's armour doesn't wait forever.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1159,7 +1159,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "They make reports, and I read them. Some say the Light in you is a trick of the Dark Lady's, and some say you're a Silver Hand spy who forgot to stay alive. I say nothing until I've watched you a while longer." } },
       choices = {
         { text = "Watch me, then. I serve the Dark Lady and the Horde.", next = "BACK", reply = "Good, because I'll be watching regardless. Serve her well, and the reports will say so.", fx = { align = { order = 1 } } },
-        { text = "I answer to the Light and to myself, not to the Dark Lady.", next = "BACK", reply = "Then the reports will say that too, and someone in the Undercity will read it. Mind who you answer to out loud.", fx = { align = { order = -1 } } },
+        { text = "I answer to the Light and to myself, not to the Dark Lady.", next = "BACK", reply = "The reports will say that too, and someone in the Undercity will read it. Mind who you answer to out loud.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1412,7 +1412,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Some do, and they grumble into their bowls, but they grumble about the weather too. A Forsaken who glows is strange, no question, but in Kargath strange is cheap and a good sword arm is dear, so they'll make room." } },
       choices = {
-        { text = "I'll keep the peace here. A guest owes the host that much.", next = "BACK", reply = "That's the spirit, and the grunts will come round. Sit down, and I'll bring you a bowl of something.", fx = { align = { order = 1 } } },
+        { text = "I'll keep the peace here. A guest owes the host that much.", next = "BACK", reply = "Good. A guest who keeps the peace, the grunts will come round to. Sit down, and I'll bring you a bowl of something.", fx = { align = { order = 1 } } },
         { text = "If they want trouble, they can have it.", next = "BACK", reply = "Not in my common room, they can't. Take it outside, and take your glow with you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1472,7 +1472,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Burned it black, pot and all, and then sat on the ladle laughing at me, and yours is eyeing that same ladle now, so I'll be keeping it in my hand. The warlock paid for the pot, I'll grant him that, but Kargath remembers the night there was no stew, and so do I." },
       },
       choices = {
-        { text = "I'll keep mine leashed. Your hearth is safe.", next = "BACK", reply = "Thank you, and my pots thank you too. The hearth's seen enough imps for one lifetime.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep mine leashed. Your hearth is safe.", next = "BACK", reply = "Good. My pots are grateful. The hearth's seen enough imps for one lifetime.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Imps will be imps. Blame the stew, not the imp.", next = "BACK", reply = "Blame the stew? My stew's never burned itself black. Keep it leashed, or keep it outside.", fx = { align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },

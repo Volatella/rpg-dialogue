@@ -247,7 +247,7 @@ P:Pool {
       },
       choices = {
         { text = "That's precisely why I like the voidwalker.", next = "BACK", reply = "Well, that's a hurtful thing to say to a small demon. I'll be quiet now, very quiet, the quietest, you'll see." },
-        { text = "Fine. Talk all you like.", next = "BACK", reply = "Thank you, master! Now, where was I? Oh yes, the trees.", fx = { affinity = 1 } },
+        { text = "Fine. Talk all you like.", next = "BACK", reply = "Oh, generous master! Now, where was I? Oh yes, the trees.", fx = { affinity = 1 } },
       },
     },
     pay = {
@@ -375,7 +375,7 @@ P:Pool {
       },
       choices = {
         { text = "That isn't your true name, and we both know it.", next = "truename_push" },
-        { text = "{npc} will do. Something else.", next = "BACK", reply = "Thank you. It's a lovely name, and I picked it out myself." },
+        { text = "{npc} will do. Something else.", next = "BACK", reply = "It's a lovely name, isn't it? I picked it out myself." },
       },
     },
     truename_push = {
@@ -570,7 +570,7 @@ P:Pool {
       },
       choices = {
         { text = "He hunts mages. You should be honoured he's interested.", next = "BACK", reply = "Honoured? I'm honoured to still have all my fire, that's what I am." },
-        { text = "I'll keep him on a shorter leash.", next = "BACK", reply = "Thank you, master! A short leash, a very short one, with a little muzzle on the end.", fx = { affinity = 1 } },
+        { text = "I'll keep him on a shorter leash.", next = "BACK", reply = "Yes, master! A short leash, a very short one, with a little muzzle on the end.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -692,7 +692,7 @@ P:Pool {
         { id = "bi_eb_1", text = "Those cultists in the hills and the caves with their fel candles and their demon-calling? Amateurs, master, every one of them. They summon things they can't hold and then act surprised when the things eat them, and I always enjoy watching." },
       },
       choices = {
-        { text = "Then we'll show them how it's done properly.", next = "BACK", reply = "That's the spirit! We'll do it the way the old Shadow Council did, only with fewer of us being eaten." },
+        { text = "Then we'll show them how it's done properly.", next = "BACK", reply = "Ooh, yes, master! We'll do it the way the old Shadow Council did, only with fewer of us being eaten." },
         { text = "Back to the road.", next = "BACK" },
       },
     },
@@ -887,7 +887,7 @@ P:Pool {
         { id = "bi_xhw_1", text = "You're clever, master, and the clever ones always want to know what's behind the locked door. Also, the priests were never going to let you near real power, and I handed you some on the very first day. That's a powerful thing to a human. Heh." },
       },
       choices = {
-        { text = "Knowledge shouldn't be forbidden. I'll learn what I please.", next = "BACK", reply = "That's the spirit that made Dalaran ban you, master, and I couldn't be happier about it.", fx = { align = { order = -1 } } },
+        { text = "Knowledge shouldn't be forbidden. I'll learn what I please.", next = "BACK", reply = "Dalaran banned you for that very spirit, master, and I couldn't be happier about it.", fx = { align = { order = -1 } } },
         { text = "I'll respect the law where I can, and hide where I can't.", next = "BACK", reply = "Sensible, very sensible. Cellars it is, then, and I'll fetch the candles.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

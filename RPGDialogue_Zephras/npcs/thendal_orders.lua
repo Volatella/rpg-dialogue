@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect your sacred places. You have my word.", next = "BACK", reply = "Wiser than your order, and I'm grateful. Winds keep you on the highland paths.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I'll go where my order needs me, warning or not.", next = "BACK", reply = "Then go carefully, and know that I warned you. I'd still rather not hear your name.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "I'll go where my order needs me, warning or not.", next = "BACK", reply = "Go carefully, and know that I warned you. I'd still rather not hear your name.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -938,7 +938,7 @@ P:NPC {
       choices = {
         { text = "The village's. Our children come before any beast.", next = "BACK", reply = "Most would say the same, and I can't call it wrong. Only remember the beasts didn't break the isle.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "The beasts'. They never asked the isle to crumble.", next = "BACK", reply = "You've a gentle heart, and Valreaa would sigh at you. I'm glad of you all the same.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "Neither. A druid keeps the balance, not a side.", next = "BACK", reply = "That's the answer I give, and I've the claw marks to show how hard it is to keep.", fx = { affinity = 1, trait = { patient = 1 } } },
+        { text = "Neither. A druid keeps the balance, not a side.", next = "BACK", reply = "I give the same answer, and I've the claw marks to show how hard it is to keep.", fx = { affinity = 1, trait = { patient = 1 } } },
       },
     },
     xcircle = {

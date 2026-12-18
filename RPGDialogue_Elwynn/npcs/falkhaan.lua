@@ -71,7 +71,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_falkhaan_default", text = "Some good, more than anyone gives you credit for, because every gnoll you put down on your way to Goldshire is one that won't trouble a farmer's cart next week. But a company that rides through too fast doesn't see the trouble at all, so slow down now and then." } },
       choices = {
-        { text = "We'll take the time to deal with what we find.", next = "BACK", reply = "That's the spirit, and Goldshire will be the safer for it. The Lion's Pride will have a hot meal waiting.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "We'll take the time to deal with what we find.", next = "BACK", reply = "Goldshire will be the safer for it. The Lion's Pride will have a hot meal waiting.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We've places to be. The guards can clear the roads.", next = "BACK", reply = "They can, if they had enough of them. Ride on, then, and mind the gnolls.", fx = { align = { honor = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -101,7 +101,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Crystal Lake at dusk, when the fishermen have gone home and the deer come down to drink, and I've stood there longer than I'd admit. Keep clear of the murlocs on the far shore, though, because they don't care much for quiet." } },
       choices = {
-        { text = "I'll go quietly and leave the deer in peace.", next = "BACK", reply = "That's the way to see it, and the deer will thank you. Mind the murlocs.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "I'll go quietly and leave the deer in peace.", next = "BACK", reply = "Quietly is best, and the deer will thank you. Mind the murlocs.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Deer that drink at dusk make for easy hunting.", next = "BACK", reply = "Easy hunting, aye, and I'd rather you didn't. Leave them that one quiet hour.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -110,7 +110,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Nobody's told them a wolf can be walked around, that's why. They fight everything between Northshire and Goldshire, the wolves, the kobolds and each other. Rest well, and pick your fights tomorrow." } },
       choices = {
-        { text = "I'll rest tonight and choose my fights more carefully.", next = "BACK", reply = "That's the wisest thing a warrior's said to me this week. Farley will have a bed ready.", fx = { align = { order = 1 } } },
+        { text = "I'll rest tonight and choose my fights more carefully.", next = "BACK", reply = "Wisest thing a warrior's said to me this week. Farley will have a bed ready.", fx = { align = { order = 1 } } },
         { text = "If it's in my way, I'll fight it.", next = "BACK", reply = "That'll have you fighting all the way to Goldshire and sleeping in a ditch. Suit yourself.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -122,7 +122,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More every season, and I can tell them by their boots, since a hunter walks the edges and never the road. Your {pet} looks like it's walked far today, so get it fed before yourself, and you'll both sleep better." },
       },
       choices = {
-        { text = "I'll leave the road wolves be unless they come near.", next = "BACK", reply = "Good, and most of them will learn to leave you be. Mind the ones that don't.", fx = { align = { honor = 1 } } },
+        { text = "I'll leave the road wolves be unless they come near.", next = "BACK", reply = "Most of them will learn to leave you be. Mind the ones that don't.", fx = { align = { honor = 1 } } },
         { text = "I'll take every wolf in those trees, near or not.", next = "BACK", reply = "Back on this road tired and bitten, I expect. Mind yourself.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -131,7 +131,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Slow is the last thing your trade can afford, and a body that sleeps in hedges wakes up stiff and slow. Rest properly at the Lion's Pride and you'll be sharper for it, and Farley won't ask what you do for a living." } },
       choices = {
-        { text = "Then I'll rest at the inn like an honest traveller.", next = "BACK", reply = "Good, and Farley will be glad of you. He keeps a quiet room for folk like you.", fx = { align = { order = 1 } } },
+        { text = "Then I'll rest at the inn like an honest traveller.", next = "BACK", reply = "Farley will be glad of you. He keeps a quiet room for folk like you.", fx = { align = { order = 1 } } },
         { text = "A hedge costs nothing and keeps no ledger. I'll keep my hedge.", next = "BACK", reply = "Suit yourself, but don't come complaining to me about your back. Farley's beds are better.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I try, and they never listen, and some of them come back down this road on a cart. A paladin who won't rest is a paladin who fails when it matters, and I'd tell Brother Sammuel that to his face if he ever sat down long enough." } },
       choices = {
-        { text = "Rest is a duty too. I'll take it when it's due.", next = "BACK", reply = "That's the right way to see it, and I'd like Sammuel to hear you say it one day.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Rest is a duty too. I'll take it when it's due.", next = "BACK", reply = "A duty, yes, and I'd like Sammuel to hear you say it one day.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll rest when the work is done, and not before.", next = "BACK", reply = "The work's never done, paladin, and they'll carry you down this road if you're not careful. Rest a little.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Falkhaan.", next = "BACK" },
       },
@@ -324,7 +324,7 @@ P:NPC {
         { id = "p_default", text = "Do they? Then I've been praying at the side of this road for years and never knew it. Don't tell the Abbey, or they'll want me at vespers." },
       },
       choices = {
-        { text = "Your secret's safe with the Light.", next = "BACK", reply = "Thank you, and I'll keep it there. The road's a good place for prayer.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Your secret's safe with the Light.", next = "BACK", reply = "I'll keep it there. The road's a good place for prayer.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "A prayer by the roadside isn't much of a prayer.", next = "BACK", reply = "Maybe not to the Abbey, but it's done me well enough. I'll keep at it.", fx = { align = { light = -1 } } },
         { text = "Vespers would do you good.", next = "BACK", fx = { trait = { pious = 1 } } },
       },

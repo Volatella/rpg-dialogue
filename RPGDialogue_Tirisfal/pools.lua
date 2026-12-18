@@ -29,7 +29,7 @@ P:Pool {
   },
   choices = {
     { text = "Brill should burn the Scarlet camps before they strike.", next = "END", reply = "Aye, and I'd carry the torch. The Executor says wait. We wait.", fx = { align = { order = -1 } } },
-    { text = "Hold the line. The Executor knows what he's doing.", next = "END", reply = "That's the spirit. Patience is the only thing the dead have plenty of.", fx = { align = { order = 1 } } },
+    { text = "Hold the line. The Executor knows what he's doing.", next = "END", reply = "Good. Patience is the only thing the dead have plenty of.", fx = { align = { order = 1 } } },
     { text = "For the Dark Lady.", next = "END", fx = { standing = { brill = 1 } } },
   },
   topics = {

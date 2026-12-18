@@ -106,7 +106,7 @@ P:NPC {
       },
       choices = {
         { text = "Master them. A bear that loses its temper is only a beast.", next = "BACK", reply = "A fearsome bear, child, and a lonely one. Walk the path you have chosen with care.", fx = { affinity = 1, align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "Let them pass through. Holding them only makes them heavier.", next = "BACK", reply = "That is the way of the old willows in the storm, and it has kept many druids whole. Walk it with care.", fx = { affinity = 1, align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "Let them pass through. Holding them only makes them heavier.", next = "BACK", reply = "So the old willows bend in the storm, and it has kept many druids whole. Walk it with care.", fx = { affinity = 1, align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "End it. Suffering with no way back is no life.", next = "BACK", reply = "You speak as one who has seen suffering, child. Go gently, if you go.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "Wait. Nobody should decide another's life is spent.", next = "BACK", reply = "That is the hope I cling to as well, and it has grown very thin. I will wait a little longer, then.", fx = { affinity = -1, align = { light = -1 }, trait = { cautious = 1 } } },
+        { text = "Wait. Nobody should decide another's life is spent.", next = "BACK", reply = "I cling to that hope as well, and it has grown very thin. I will wait a little longer, then.", fx = { affinity = -1, align = { light = -1 }, trait = { cautious = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -320,7 +320,7 @@ P:NPC {
       },
       choices = {
         { text = "Sell honestly, even out here where nobody's watching.", next = "BACK", reply = "Somebody's always watching out here, friend, usually from the bushes.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Out in the wilds, a price is whatever you can get.", next = "BACK", reply = "That's how I priced the robes, and look how well the cult turned out.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Out in the wilds, a price is whatever you can get.", next = "BACK", reply = "I priced the robes that way, and look how well the cult turned out.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Most cultists try to kill me on sight. Why don't you?", next = "story" },
         { text = "What trade do you ply for the cult?", next = "trade" },
         { text = "What do you make of Lorthuna?", next = "lorthuna" },
@@ -346,7 +346,7 @@ P:NPC {
         { id = "su_default", text = "Most nights, I believe that. The Peacekeepers might call it something else, and so might the families of the people the cult hurt, and I've never quite had the nerve to ask them." },
       },
       choices = {
-        { text = "You survived. Nobody has the right to judge that.", next = "BACK", reply = "Thank you, friend. I'll try to believe you, though some nights I can't.", fx = { affinity = 2, align = { honor = -1 }, trait = { kind = 1 } } },
+        { text = "You survived. Nobody has the right to judge that.", next = "BACK", reply = "I'll try to believe you, friend, though some nights I can't.", fx = { affinity = 2, align = { honor = -1 }, trait = { kind = 1 } } },
         { text = "You clothed them while they killed. That's yours to answer for.", next = "BACK", reply = "I know, and I'll carry it for the rest of my days. Thank you for being honest with me.", fx = { affinity = -2, align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -543,7 +543,7 @@ P:NPC {
       },
       choices = {
         { text = "For the joy of it, mostly. I like the road.", next = "BACK", reply = "I'd like to say the same, and most days I mean it. Sit down, the fire's warm.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "To bring something home. The isle needs us.", next = "BACK", reply = "That's the better reason, I'll admit, and the one I'd like to be true. Come back with something.", fx = { affinity = 1, align = { order = 1 }, trait = { kind = 1 } } },
+        { text = "To bring something home. The isle needs us.", next = "BACK", reply = "The better reason, I'll admit, and the one I'd like to be true. Come back with something.", fx = { affinity = 1, align = { order = 1 }, trait = { kind = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -594,7 +594,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, and welcome back! The galestriders perk up whenever you come round, and so do I." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the young ones and keep your voice down; you've upset them before." },
     { id = "g_default", text = "Gale's greetings, and welcome to Fairweather Stables! Mind the young ones, they nip." },
-    { id = "g_again", when = { metBefore = true }, text = "Back again, {name}! The galestriders remember you, I'm sure of it." },
+    { id = "g_again", when = { metBefore = true }, text = "{name}, you're back with us! The galestriders remember you, I'm sure of it." },
     { id = "g_active", when = { questActive = TODO_QUEST("Learning to Ride") }, text = "Ready for your lesson? Sit tall, and don't grip with your knees." },
   },
 
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "ti_default", text = "Well kept, and it costs me. Feed's dearer every season, and some of the young ones I raise end up carrying riders off the isle for good, which breaks my heart a little each time." } },
       choices = {
         { text = "Then keep the best ones here. Zephras needs them.", next = "BACK", reply = "There speaks an islander. I'll think on it, though my purse won't like it.", fx = { align = { order = 1 } } },
-        { text = "Let them go. They'll carry our people somewhere new.", next = "BACK", reply = "That's a kinder way to see it, and I'll try. Winds carry them.", fx = { align = { order = -1 } } },
+        { text = "Let them go. They'll carry our people somewhere new.", next = "BACK", reply = "A kinder way to see it, and I'll try. Winds carry them.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -791,7 +791,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Something more? Quietly, now." } },
       choices = {
-        { text = "Take only what the water can spare.", next = "BACK", reply = "That's the first rule of the line, and the fish thank you for it, in their way.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Take only what the water can spare.", next = "BACK", reply = "First rule of the line, and the fish thank you for it, in their way.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Net the whole pool while it's full.", next = "BACK", reply = "Do that and there's no pool next year, and you'll be the one going hungry.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "Where do the fish even come from, up here?", next = "fish" },
@@ -820,7 +820,7 @@ P:NPC {
       big = true,
       lines = { { id = "pe_default", text = "Peaceful, and that's why I keep at it. Everyone else is choosing between the orders or chasing cultists, and I'd rather sit by the water and feed my neighbours, though some call that hiding." } },
       choices = {
-        { text = "Feeding people is its own duty. Keep at it.", next = "BACK", reply = "Thank you. I'll tell that to the next Peacekeeper who sneers at my rod.", fx = { align = { order = 1 } } },
+        { text = "Feeding people is its own duty. Keep at it.", next = "BACK", reply = "I'll tell that to the next Peacekeeper who sneers at my rod.", fx = { align = { order = 1 } } },
         { text = "It is hiding, and the isle needs every hand.", next = "BACK", reply = "Maybe so. But hungry hands don't fight well either.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

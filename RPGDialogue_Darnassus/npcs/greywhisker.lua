@@ -149,7 +149,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "greywhisker_human_soft" } },
           text = "Chief Archaeologist Greywhisker, Explorers' League. Welcome, and do keep your papers in a satchel while you're here, there's a good human." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "greywhisker_human_soft" },
-          text = "Back again! You're the only human I've met who files {g:his|her} papers, and I tell everyone so." },
+          text = "Oh, splendid, it's you! You're the only human I've met who files {g:his|her} papers, and I tell everyone so." },
         { id = "h_dd_amethaaran", tags = { "news" }, when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") }, text = "Hollee wrote from Auberdine that you read the tablets at Ameth'Aran for the elves, every last one of them! Do you know how many League scholars would give their beards for a look at those ruins?" },
         { id = "o_explorers_league_wrong", tags = { "news" }, when = { opinion = { topic = "explorers_league", stance = "wrong" } },
           text = "You think the League should leave the ruins alone, I'm told. You're welcome to the opinion, so long as you don't preach it to my crew." },

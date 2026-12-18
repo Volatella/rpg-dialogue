@@ -111,7 +111,7 @@ P:NPC {
         { id = "w7_furs2_l2", when = { race = "Tauren" }, text = "Maybe you? You've done your rites, so you're free to walk the road. I'd tell Wunna they came from me, so my father would still have the credit. Please?" },
       },
       choices = {
-        { text = "Perhaps.", next = "BACK", reply = "Thank you! I'll keep them ready, just in case." },
+        { text = "Perhaps.", next = "BACK", reply = "Perhaps is plenty! I'll keep them ready, just in case." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell him. A daughter's path is her own.", next = "BACK", reply = "Perhaps you are right. I will tell him after the Rite, when I am brave enough.", fx = { align = { honor = 1 } } },
-        { text = "Your father needs you. The trade is family.", next = "BACK", reply = "That is what I tell myself each night. It sounds truer when you say it.", fx = { align = { honor = -1 } } },
+        { text = "Your father needs you. The trade is family.", next = "BACK", reply = "I tell myself so each night. It sounds truer when you say it.", fx = { align = { honor = -1 } } },
       },
     },
     yfriends = {
@@ -350,7 +350,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, there be my favourite shooter! Step up, mon, and show dese tauren what a real good eye looks like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, de shooter come back, mon. De targets be there, de price be the same, so shoot or step aside for somebody else." },
     { id = "g_default", text = "Step up, step up, mon! The Faire be in town, and Rinling wants to see you smile." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, mon! You got a good eye, or you just like losin' to targets?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, mon! You got a good eye, or you just like losin' to targets?" },
   },
   start = "hello",
   nodes = {
@@ -1030,7 +1030,7 @@ P:NPC {
         { id = "yelderd_yforget_d", text = "There are young shaman who say dreams are only dreams, and that the old seers spoke too much of things they could not prove. Others say the dreams are the Earth Mother's own voice." },
       },
       choices = {
-        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "Then I will linger in your waking a little longer, and gladly. You have given an old dreamer a reason to stay.", fx = { align = { light = 1 } } },
+        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "A little longer in your waking, then, and gladly. You have given an old dreamer a reason to stay.", fx = { align = { light = 1 } } },
         { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But every dream the young have was dreamed first by someone older, child, and they do not know whose sleep they borrow.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1067,7 +1067,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned, {class}. The sky is wide enough for both of us, I suppose, but I'll ask you to look up quietly this time." },
     { id = "g_default", text = "The sky is wide tonight, and every star in it is an old friend. Come, look up with me, {class}." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The new moon hangs over the needles tonight, {class}, as bright as I ever saw it from the plains. The festival has brought me back to read one more sky, and I am glad you came to read it with me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again under the same sky. It changes less than the living, which is a comfort." },
+    { id = "g_back", when = { metBefore = true }, text = "We meet again under the same sky. It changes less than the living, which is a comfort." },
     { id = "g_done", when = { questDone = TODO_QUEST("Skyseer the Elder") }, text = "You have honoured me already, and my coin is yours. Look up when you are lost." },
   },
   notice = {
@@ -1219,7 +1219,7 @@ P:NPC {
         { id = "yesk_yforget_d", text = "Some say the sky shows nothing, and the old readers were only guessing. Others say the sky remembers everything that happens beneath it." },
       },
       choices = {
-        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "Then I will watch a few more stars with you, and gladly. A sky is always better shared.", fx = { align = { light = 1 } } },
+        { text = "Remember them. The elders guide the living.", next = "BACK", reply = "A few more stars with you, then, and gladly. A sky is always better shared.", fx = { align = { light = 1 } } },
         { text = "Let the dead go. The young need room to grow.", next = "BACK", reply = "Perhaps. But the young read tomorrow's weather from clouds their grandmothers named, and do not know it.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1671,7 +1671,7 @@ P:NPC {
     duty = {
       lines = { { id = "d_default", text = "I walk the edge of the village and watch the roads to Thunder Bluff and Camp Narache. The elders say I am too eager, but an eager brave is awake when the others are napping." } },
       choices = {
-        { text = "The elders are right. Patience is a warrior's strength.", next = "BACK", reply = "That is what they all say, every one of them. Maybe when I am old and grey I will agree.", fx = { align = { order = 1 } } },
+        { text = "The elders are right. Patience is a warrior's strength.", next = "BACK", reply = "They all say it, every one of them. Maybe when I am old and grey I will agree.", fx = { align = { order = 1 } } },
         { text = "Eagerness wins fights. Keep it.", next = "BACK", reply = "Ha! I knew I liked you. Tell that to old Hulfnar when you see him.", fx = { align = { order = -1 } } },
       },
     },

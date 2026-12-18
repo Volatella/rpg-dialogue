@@ -145,7 +145,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Stolen, stolen? Remy deals in honest goods, honest! But if a paladin wanted to know, purely to know, {g:he|she} might watch who buys red linen at the edge of the road after dark, because it isn't Remy, never Remy." } },
       choices = {
         { text = "Then I'll watch the road, and see the law done.", next = "BACK", reply = "The law, the law, of course, of course! Just don't tell them where you heard it.", fx = { align = { order = 1 } } },
-        { text = "Keep your secrets, Remy. I'm not the Marshal.", next = "BACK", reply = "That's a relief, a relief! Remy likes you better already.", fx = { align = { order = -1 } } },
+        { text = "Keep your secrets, Remy. I'm not the Marshal.", next = "BACK", reply = "Oh, a relief, a relief! Remy likes you better already.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Remy.", next = "BACK" },
       },
     },

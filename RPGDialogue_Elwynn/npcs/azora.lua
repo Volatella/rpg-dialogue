@@ -48,7 +48,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Theocritus would call it superstition with lightning attached, I expect. I keep my opinion on the shelf with the scrolls, tidy and out of reach." } },
       choices = {
-        { text = "Keep your shelves tidy, Dawn. Order serves everyone here.", next = "BACK", reply = "Thank you, I try, though Master Theocritus moves things about to test me. Order is the one spell I'm truly good at.", fx = { align = { order = 1 } } },
+        { text = "Keep your shelves tidy, Dawn. Order serves everyone here.", next = "BACK", reply = "Oh, I try, though Master Theocritus moves things about to test me. Order is the one spell I'm truly good at.", fx = { align = { order = 1 } } },
         { text = "Let the mages scoff. My lightning answers when theirs fizzles.", next = "BACK", reply = "I'll not argue, and I'll not tell him you said so either. Some things are best left on the shelf.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Scrolls, mostly: a little strength or stamina, written into the page and spent in one breath. They're for the moment a gnoll has you pinned, not for showing off at the inn." } },
       choices = {
-        { text = "I'll keep one for the hard moment and fight fair until then.", next = "BACK", reply = "That's the wise way, and the scrolls will last longer for it. Mind the gnolls on the road.", fx = { align = { order = 1 } } },
+        { text = "I'll keep one for the hard moment and fight fair until then.", next = "BACK", reply = "Wise, and the scrolls will last longer for it. Mind the gnolls on the road.", fx = { align = { order = 1 } } },
         { text = "I'll read every one I can afford before a fight.", next = "BACK", reply = "Very strong for a very short time, and very poor after. I'll sell them to you all the same.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Quite a few, whatever Master Theocritus says, because Morganth's gnolls have been creeping about Redridge, and books don't stop spears. He calls your order 'the hammer school', but he says it the way you'd speak of weather you can't argue with." } },
       choices = {
         { text = "I'll stand between his books and those gnolls gladly.", next = "BACK", reply = "That's kind of you, and he'd be grateful, though he'd never say so. Mind the stairs.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "His wards can stand without me. I'm nobody's doorman.", next = "BACK", reply = "Fair enough, and I'll not press you. He'd say the same about himself.", fx = { align = { honor = -1 } } },
+        { text = "His wards can stand without me. I'm nobody's doorman.", next = "BACK", reply = "As you like, and I'll not press you. He'd say the same about himself.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
         { text = "An enchantment's worth comes from patient study, not shortcuts.", next = "BACK", reply = "Yes, exactly! A hundred tests, then a hundred more, and only then do you trust it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Don't study runes when you can copy someone else's work.", next = "BACK", reply = "Oh, don't! A copied rune fails the moment you need it most, and usually loudly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Test it properly, Kitta. Careful work outlasts guesses.", next = "BACK", reply = "Ha, you sound like Theocritus! I'll test it, I promise, at least fifty times.", fx = { align = { order = 1 } } },
-        { text = "Forget the tests. Try it and see what happens.", next = "BACK", reply = "That's how I learned most of what I know, and how I lost an eyebrow. I like you.", fx = { align = { order = -1 } } },
+        { text = "Forget the tests. Try it and see what happens.", next = "BACK", reply = "Ha! I learned most of what I know that way, and lost an eyebrow doing it. I like you.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -267,7 +267,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It can, with the right dust and a steady hand! Though I'll tell you what I tell every warrior: an enchantment can't swing the blade for you, and the gnolls won't wait while you admire the glow." } },
       choices = {
-        { text = "Then I'll train the arm first and enchant the blade after.", next = "BACK", reply = "That's the right order, and you'll be glad of it. Come back when your arm's ready.", fx = { align = { order = 1 } } },
+        { text = "Then I'll train the arm first and enchant the blade after.", next = "BACK", reply = "Right order, and you'll be glad of it. Come back when your arm's ready.", fx = { align = { order = 1 } } },
         { text = "I'll take every glow I can buy, and let the arm catch up.", next = "BACK", reply = "Your arm will thank you less than your purse, I'm afraid. I'll sell you the dust all the same.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Kitta.", next = "BACK" },
       },
@@ -300,7 +300,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It doesn't ruin the craft, but it changes it, and what it changes it into isn't anything the Kirin Tor would put their name to. Your {pet} has been staring at my rods since you walked in, and I'd swear the runes on them have gone a shade dimmer." },
       },
       choices = {
-        { text = "Then I'll keep what I carry well away from your bench.", next = "BACK", reply = "Thank you, I'd be grateful, and so would the dust. It sulks for days after.", fx = { align = { light = 1 } } },
+        { text = "Then I'll keep what I carry well away from your bench.", next = "BACK", reply = "I'd be ever so grateful, and so would the dust. It sulks for days after.", fx = { align = { light = 1 } } },
         { text = "A hungry blade sounds like a better blade to me.", next = "BACK", reply = "It's better at eating its owner, I'd wager. I'll not be enchanting it for you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -310,7 +310,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I've tried, again and again, and the dust goes dull every time, as though it knows it's being asked for something it can't give. Whatever you pray to, the Light or Elune, it seems to want to be asked by a person and not a rune, which I find rather lovely when I'm not finding it maddening." } },
       choices = {
         { text = "Some things should only come from the heart, not the dust.", next = "BACK", reply = "That's lovely, and I think you're right, though I'll keep trying anyway. It's the not knowing that maddens me.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then nobody understands blessings yet. Keep trying, Kitta.", next = "BACK", reply = "Thank you, and I will, if only because it annoys Theocritus. One day I'll crack it.", fx = { align = { light = -1 } } },
+        { text = "Then nobody understands blessings yet. Keep trying, Kitta.", next = "BACK", reply = "I will, if only because it annoys Theocritus. One day I'll crack it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Kitta.", next = "BACK" },
       },
     },

@@ -15,7 +15,7 @@ P:NPC {
     third = "{name} met Hank the Hammer of the Mithril Order, who tests Stormwind's smiths for the armorsmith's road.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Let me see your hands, friend, for I'd wager they've done good work since you left my forge." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend. Let me see your hands, for I'd wager they've done good work since you left my forge." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the sparks, and if you've come to talk instead of work, you'll find I've little time for it." },
     { id = "g_default", text = "Mind the sparks, friend. If you've come to look at the steel, look, and if you've come to talk about making it, pull up a stool." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see your hands; a smith's hands tell me more than a smith's mouth ever does." },
@@ -107,7 +107,7 @@ P:NPC {
     anvil = {
       lines = { { id = "a_default", text = "Galvan's anvil, or near enough; it was his before he went south, and I'll not let anyone else use it. The dwarves in the district tell me it's too old to ring true, but it rings true for me." } },
       choices = {
-        { text = "Old tools keep the memory of the hands.", next = "BACK", reply = "That's a dwarf's saying, near enough, and it's right. You've a smith's heart, whatever your trade." },
+        { text = "Old tools keep the memory of the hands.", next = "BACK", reply = "A dwarf's saying, near enough, and it's right. You've a smith's heart, whatever your trade." },
         { text = "Who are the other smiths in the district?", next = "district" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -618,7 +618,7 @@ P:NPC {
       big = true,
       lines = { { id = "c_default", text = "It isn't charity, friend, it's the city looking after itself, because a guard with a bandage is a guard on the wall tomorrow. But I'll not argue a man into generosity; either he feels it or he doesn't." } },
       choices = {
-        { text = "You're right. I'll give what I can.", next = "BACK", reply = "Thank you, friend. Stormwind remembers who carried cloth in its lean years.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "You're right. I'll give what I can.", next = "BACK", reply = "Stormwind remembers who carried cloth in its lean years, friend.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I'll give when it pays. Not before.", next = "BACK", reply = "It does pay, in respect, if not in coin. Come back when you've decided it's worth it.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -692,7 +692,7 @@ P:NPC {
       big = true,
       lines = { { id = "ans_default", text = "The High Order answers to whom it pleases, I've noticed, and the Kirin Tor answer to no one at all, so we're all very free. While you stand in my Sanctum, though, you'll keep my wards as my own students keep them." } },
       choices = {
-        { text = "Your wards, your rules. I'll keep them.", next = "BACK", reply = "Thank you. Courtesy between orders is rarer than it should be, and I'll remember yours.", fx = { align = { order = 1 } } },
+        { text = "Your wards, your rules. I'll keep them.", next = "BACK", reply = "Courtesy between orders is rarer than it should be, and I'll remember yours.", fx = { align = { order = 1 } } },
         { text = "My people kept older wards than these.", next = "BACK", reply = "I don't doubt it, and older wards have failed before. These ones are mine, and they haven't.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Sorcerer.", next = "BACK" },
       },
@@ -903,7 +903,7 @@ P:NPC {
     reading = {
       lines = { { id = "rd_default", text = "Everyone who uses it leaves something behind and takes something they shouldn't, and the chairs are in a dreadful state. I've asked for help in setting it right, and so far the only one who's answered is you." } },
       choices = {
-        { text = "I'll set it right for you.", next = "BACK", reply = "Thank you, truly. Start with the tables; you'll see what I mean.", fx = { affinity = 1 } },
+        { text = "I'll set it right for you.", next = "BACK", reply = "Would you? Start with the tables; you'll see what I mean.", fx = { affinity = 1 } },
         { text = "Who takes things they shouldn't?", next = "thieves" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1033,7 +1033,7 @@ P:NPC {
       big = true,
       lines = { { id = "d_default", text = "Some are, and those go where the High Sorcerer says, behind wards I'm not permitted to open. But a dangerous book in a library is safer than a dangerous book in a ditch, where anyone might pick it up." } },
       choices = {
-        { text = "Better here than in a ditch. I agree.", next = "BACK", reply = "Thank you! Not everyone does; some of the senior mages think every book should be locked away.", fx = { align = { order = 1 } } },
+        { text = "Better here than in a ditch. I agree.", next = "BACK", reply = "At last! Not everyone does; some of the senior mages think every book should be locked away.", fx = { align = { order = 1 } } },
         { text = "Better burned than sitting anywhere at all.", next = "BACK", reply = "Burned! A librarian's nightmare. I'll pretend I didn't hear you say it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "What was in the bags they lost?", next = "w2post2" },
-        { text = "I'd have done the same in their place.", next = "BACK", reply = "Then I shall take care never to hand you my post bags." },
+        { text = "I'd have done the same in their place.", next = "BACK", reply = "I shall take care never to hand you my post bags." },
         { text = "I'd like to talk about something else, Advisor.", next = "BACK" },
       },
     },
@@ -197,7 +197,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you, mon! Stand easy. I can tell a good fighter by now, and you be one." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand up straight and let me look at you, mon. I can tell trouble, and you smell of it." },
     { id = "g_default", text = "Stand up straight and let me look at you, mon. I can tell what a soldier has earned before they open their mouth." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Let's see if you grew into anything on my racks since the last time." },
+    { id = "g_back", when = { metBefore = true }, text = "Here you be again, eh? Let's see if you grew into anything on my racks since the last time." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
@@ -470,7 +470,7 @@ P:NPC {
       },
       choices = {
         { text = "Duty to the post comes before glory.", next = "BACK", reply = "Lok'tar. You understand it better than most who walk past me.", fx = { align = { order = 1 } } },
-        { text = "An orc should seek his own glory.", next = "BACK", reply = "Then go and seek it, and come back with your name worth carving.", fx = { align = { order = -1 } } },
+        { text = "An orc should seek his own glory.", next = "BACK", reply = "Seek it, and come back with your name worth carving.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -556,7 +556,7 @@ P:NPC {
       lines = { { id = "bk_off_l", text = "I go down to the Valley of Honor and fight anyone who'll have me in the training ring! Then I eat at Borstan's pit in the Drag, and then I sleep like a stone until the horn." } },
       choices = {
         { text = "Do you win in the ring?", next = "bk_off2" },
-        { text = "That's a full day.", next = "BACK", reply = "It is, and I sleep like a felled tree at the end of it." },
+        { text = "That's a full day.", next = "BACK", reply = "Full, aye, and I sleep like a felled tree at the end of it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -791,7 +791,7 @@ P:NPC {
     third = "{name} met Furmund, a tauren troubled by what the goblins have made of Winter Veil.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to the quiet side of the valley, friend. I hoped you would; the old story is better shared than kept." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The quiet side of the valley again, friend. I hoped you would come; the old story is better shared than kept." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I am not one for noise or chatter this Winter Veil, {class}, so speak if you must, but softly." },
     { id = "g_default", text = "Greetings to you this Winter Veil, {class}. Stand with me a moment, away from the noise of the stalls." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to the quiet side of the valley. I am glad of it, friend." },

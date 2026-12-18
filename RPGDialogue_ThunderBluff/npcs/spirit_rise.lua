@@ -157,7 +157,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Mind the shavings, friend, but you can stand close. I trust you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the shavings. Totems don't carve themselves, and they don't like you near them." },
     { id = "g_hi", text = "Mind the shavings. Totems don't carve themselves, though the spirits in the wood would like you to think so." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see your totems; they always tell me how you've been using them." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, shaman. Let me see your totems; they always tell me how you've been using them." },
   },
 
   notice = {
@@ -550,7 +550,7 @@ P:NPC {
       lines = { { id = "mo_default", text = "A fool, no; a risk, certainly. Your people nearly died of reaching for power they didn't understand, and now you've reached again, so I shall watch your hands very closely, orc." } },
       choices = {
         { text = "Watch, then. You'll find nothing fel in them.", next = "BACK", reply = "I hope not. I'd rather be disappointed in my suspicions than proven right.", fx = { align = { honor = 1 } } },
-        { text = "Watch all you like. I'll go my own way.", next = "BACK", reply = "That is exactly what the warlocks said, and I was there to hear some of them say it.", fx = { align = { honor = -1 } } },
+        { text = "Watch all you like. I'll go my own way.", next = "BACK", reply = "The warlocks said exactly that, and I was there to hear some of them say it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -785,7 +785,7 @@ P:NPC {
     m_others = {
       lines = { { id = "mot_default", text = "That they're the reason we're still standing, honestly. A mage alone lasts about as long as a candle in the wind, and every Forsaken mage in this cave owes his second life to a warrior or a hunter who stood in front of him." } },
       choices = {
-        { text = "Then we'll keep standing in front of you.", next = "BACK", reply = "Thank you. I'll keep the frost off your back in return, which is the least I can do.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then we'll keep standing in front of you.", next = "BACK", reply = "Much obliged. I'll keep the frost off your back in return, which is the least I can do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Mages should learn to stand alone.", next = "BACK", reply = "Some do, and they're very impressive right up until the second wolf arrives.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -899,7 +899,7 @@ P:NPC {
       lines = { { id = "mh_default", text = "Home? This cave, I suppose, and the bluff above it, and the calves who leave flowers. I learned the Undercity's rune first like everybody, and I've used it exactly twice, both times by accident." } },
       choices = {
         { text = "Home is the Undercity, under the Dark Lady.", next = "m_road", reply = "Oh, quite right, quite right, and do give her my regards; she won't remember me.", fx = { align = { order = 1 } } },
-        { text = "Home is wherever I choose to be.", next = "m_road", reply = "That's the spirit! I chose a cave full of books and tauren, and I've never been happier, if that's the word.", fx = { align = { order = -1 } } },
+        { text = "Home is wherever I choose to be.", next = "m_road", reply = "Good for you! I chose a cave full of books and tauren, and I've never been happier, if that's the word.", fx = { align = { order = -1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
     },
@@ -919,7 +919,7 @@ P:NPC {
       big = true,
       lines = { { id = "mta_default", text = "Accept it? They'll do better than that, eventually, and be proud of you, though it may take them twenty winters to say so. Your elders are slow, not unkind, and I've watched them come round to stranger things than a tauren with a spellbook, such as me." } },
       choices = {
-        { text = "I'll be patient with them, as they were with me.", next = "BACK", reply = "That's the tauren way, and it'll work, I promise. It worked on me, and I'm much harder to love.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll be patient with them, as they were with me.", next = "BACK", reply = "Patience is the tauren way, and it'll work, I promise. It worked on me, and I'm much harder to love.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I won't wait twenty winters for their blessing.", next = "BACK", reply = "Then don't wait; just keep being yourself where they can see you. They'll catch up.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -988,7 +988,7 @@ P:NPC {
       big = true,
       lines = { { id = "ce_default", text = "Oh, plenty, if I let it. Some of us went bitter and some of us went cold, and I decided to be kind, because it was the one thing the Scourge never made us do." } },
       choices = {
-        { text = "Kindness is a good choice, Thurston.", next = "BACK", reply = "Thank you, that's kind of you to say, and I'll keep choosing it. It's a much nicer view from up here than from the bottom of a grave.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Kindness is a good choice, Thurston.", next = "BACK", reply = "Kind of you to say, and I'll keep choosing it. It's a much nicer view from up here than from the bottom of a grave.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bitterness is more honest, I think.", next = "BACK", reply = "Oh, it's honest enough, but so is a corpse, and look how much fun those are. I'll take kindness, thank you, it suits my complexion.", fx = { align = { light = -1 } } },
       },
     },
@@ -1529,7 +1529,7 @@ P:NPC {
       big = true,
       lines = { { id = "l2_default", text = "It answered the way a cold hearth answers a single spark, slowly and painfully. Every blessing I call down burns my own flesh, and I have decided the burning is a kind of honesty: the Light does not pretend I am what I was, and neither do I." } },
       choices = {
-        { text = "Faith that endures pain is the truest kind.", next = "BACK", reply = "That is the hope I live on, friend. If the Light can still find a use for me, there is very little in this world it would give up on.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Faith that endures pain is the truest kind.", next = "BACK", reply = "I live on that hope, friend. If the Light can still find a use for me, there is very little in this world it would give up on.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pain for a god that left you? That's no faith.", next = "BACK", reply = "Many of my people would say the same, and loudly. I only ask that you watch what I do with it, and judge me by that rather than by what I am.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1607,7 +1607,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "They were my brothers once, some of them, in the same chapels and under the same banners. Now they hold the monastery in Tirisfal and burn anything that has died, and they would burn me first and slowest for daring to pray." } },
       choices = {
         { text = "They should be destroyed, every one.", next = "BACK", reply = "I will not stop you, and I will not cheer you either. I only ask that you do it cleanly, which is more than they would do for you.", fx = { align = { honor = -1 }, learn = { "scarlet_crusade" } } },
-        { text = "Some of them might yet be turned from it.", next = "BACK", reply = "That is the hope I keep for them, and you are the first in a long while to say it back to me.", fx = { affinity = 1, align = { honor = 1 }, learn = { "scarlet_crusade" } } },
+        { text = "Some of them might yet be turned from it.", next = "BACK", reply = "I keep that hope for them, and you are the first in a long while to say it back to me.", fx = { affinity = 1, align = { honor = 1 }, learn = { "scarlet_crusade" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1753,7 +1753,7 @@ P:NPC {
       big = true,
       lines = { { id = "wa2_default", text = "Centaur, most likely, or the Barrens heat, and the braves say I should burn the incense for him and let him go. But a body was never found, and some part of me will not stop looking. Tell me, would you keep hoping, or let him go?" } },
       choices = {
-        { text = "Let him go, and honor him. The living need you.", next = "BACK", reply = "That is what my mother says, and the Skychasers, and now you. Perhaps the wind is trying to tell me the same thing.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Let him go, and honor him. The living need you.", next = "BACK", reply = "My mother says so, and the Skychasers, and now you. Perhaps the wind is trying to tell me the same thing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep looking. Until there's a body, there's a chance.", next = "BACK", reply = "You may be the only one on this bluff who would say so. I will keep looking south a while longer, then.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1772,7 +1772,7 @@ P:NPC {
     shaman = {
       lines = { { id = "sh_default", text = "Once, as a calf, I begged the elders to test me. The spirits did not answer, and I was angry for a whole season, until I learned that someone has to carry water to the ones who listen." } },
       choices = {
-        { text = "That's a humble way to see it.", next = "BACK", reply = "It is only the true way, friend. A herd needs every kind of tauren." },
+        { text = "That's a humble way to see it.", next = "BACK", reply = "Only the true way, friend. A herd needs every kind of tauren." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

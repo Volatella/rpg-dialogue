@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "k2_default", text = "Some of us knew, and most of us chose not to see. I was one who chose not to see. That is my shame, and it has outlasted my flesh by ten thousand years." } },
       choices = {
         { text = "Choosing not to see is still a crime.", next = "BACK", reply = "Yes. It is. I know that now.", fx = { align = { light = 1 } } },
-        { text = "You were only following your queen.", next = "BACK", reply = "That is what we told ourselves. It was never enough.", fx = { align = { light = -1 } } },
+        { text = "You were only following your queen.", next = "BACK", reply = "We told ourselves so. It was never enough.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -461,7 +461,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have found me again in the snow, friend, and that pleases me. Stand with me a while, and remember the wells as they were." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back to Kel'Theril. The snow is cold, and I am in no mood to be warmed by you today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Kel'Theril again. The snow is cold, and I am in no mood to be warmed by you today." },
     { id = "g_default", text = "Peace, traveler. The snow is cold, but the memory of this place is colder." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come, and you found me even here. That pleases me." },
     { id = "g_honored", when = { questDone = TODO_QUEST("Brightspear the Elder") }, text = "You have honored me once. Carry it well, and keep warm." },
@@ -643,7 +643,7 @@ P:NPC {
     xhope = {
       lines = { { id = "xhope_default", text = "Perhaps. But Elune does not ask that a task be finished, only that it be done with love. Some sisters say I should return to Darnassus where I am needed. Should I?" } },
       choices = {
-        { text = "Stay. The old places deserve someone faithful.", next = "BACK", reply = "Then I will stay, and clear another stone tomorrow.", fx = { align = { light = 1 } } },
+        { text = "Stay. The old places deserve someone faithful.", next = "BACK", reply = "I will stay, and clear another stone tomorrow.", fx = { align = { light = 1 } } },
         { text = "Go home. The living need you more.", next = "BACK", reply = "Perhaps you are right. But not before spring.", fx = { align = { light = -1 } } },
       },
     },
@@ -734,7 +734,7 @@ P:NPC {
     w9_pray2 = {
       lines = { { id = "w9_pray2_d", text = "Elune's light falls on the wicked and the good alike, friend, and it is not mine to decide who stands outside it. The Winterfall did not choose their madness, and the Highborne have suffered ten thousand years for theirs." } },
       choices = {
-        { text = "Mercy for all is Elune's way.", next = "BACK", fx = { align = { light = 1 } }, reply = "It is the only way I know. The moon does not choose." },
+        { text = "Mercy for all is Elune's way.", next = "BACK", fx = { align = { light = 1 } }, reply = "Her way, and the only way I know. The moon does not choose." },
         { text = "Some don't deserve her light.", next = "BACK", fx = { align = { light = -1 } }, reply = "Then pray they find it anyway. That is when it matters most." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

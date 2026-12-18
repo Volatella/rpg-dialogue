@@ -15,10 +15,10 @@ P:NPC {
     third = "{name} met Gerik Koen of Heavy Handed Weapons in Old Town.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, soldier! I've a new greatsword in that's just your weight, and I'd love to see you swing it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Soldier! I've a new greatsword in that's just your weight, and I'd love to see you swing it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Lift what you like, pay for what you take, and don't swing it near the window." },
     { id = "g_default", text = "Welcome! If you can lift it, I'll sell it to you, and if you can't, I'll sell it to you anyway." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Still swinging that blade with both hands, I hope." },
+    { id = "g_back", when = { metBefore = true }, text = "Still swinging that blade with both hands, I hope." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } }, place = "before",
@@ -36,7 +36,7 @@ P:NPC {
       choices = {
         { text = "A weapon merchant should tell the buyer if a blade's too heavy.", next = "BACK", reply = "Course I tell them, friend, though I'll still sell it to them if they insist.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the heaviest sword to the weakest recruit; it costs more.", next = "BACK", reply = "And then he drops it in the first fight, and some orc picks it up and uses it on him.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A good weapon earns its place in battle. I'll look.", next = "BACK", reply = "That's the spirit! I've a two-hander in the back that'd look grand next to your totems.", fx = { align = { honor = 1 } } },
+        { text = "A good weapon earns its place in battle. I'll look.", next = "BACK", reply = "Good! I've a two-hander in the back that'd look grand next to your totems.", fx = { align = { honor = 1 } } },
         { text = "Greatswords are slow. I'll stick with my axe.", next = "BACK", reply = "Slow, aye, but when it lands, nobody's getting up. Still, a good axe is a fine choice.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -57,7 +57,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Only as something for your demon to stand behind, I'd think, though looking at yours, it doesn't seem the sort to need one. I've no wish to meet the warlock who taught a thing like that to swing an axe, so keep it away from my racks, in case it learns by watching." },
       },
       choices = {
-        { text = "I'll keep my large, quiet friend away from your axes.", next = "BACK", reply = "Thank you kindly. I've seen what one of those does to a display rack.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my large, quiet friend away from your axes.", next = "BACK", reply = "Kindly done. I've seen what one of those does to a display rack.", fx = { align = { light = 1 } } },
         { text = "My friend with an axe would be something to see, Gerik.", next = "BACK", reply = "It would, and I'd sell it the axe, and then I'd lock the door behind it.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -66,7 +66,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A greatsword ends an argument before it starts, and a maul ends it before the other fellow's even finished thinking. A shield's a fine thing, but some days you need to hit something harder than it can bear." } },
       choices = {
-        { text = "A shield protects others. I'll keep mine.", next = "BACK", reply = "Fair enough, and good on you. Somebody has to stand in front of the others.", fx = { align = { order = 1 } } },
+        { text = "A shield protects others. I'll keep mine.", next = "BACK", reply = "Good on you. Somebody has to stand in front of the others.", fx = { align = { order = 1 } } },
         { text = "Give me the biggest maul you've got.", next = "BACK", reply = "Now we're talking! I've a maul in the back that would flatten a gnoll's whole family.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "If you like, though most of my customers would rather have them sharpened than blessed. Still, a blessing can't hurt, and a soldier going into Westfall needs all the help he can get." } },
       choices = {
-        { text = "Every blade that protects the innocent deserves a blessing.", next = "BACK", reply = "That's a fine thought, and I'll ask a priest to bless the next lot. Good for business, too.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every blade that protects the innocent deserves a blessing.", next = "BACK", reply = "A fine thought, and I'll ask a priest to bless the next lot. Good for business, too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A sharp edge does more than any blessing, Gerik.", next = "BACK", reply = "You sound like my customers, and I agree with you. Still, I'll take a blessing if it's free.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -96,7 +96,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Strength, mostly, and the sense to know when not to swing. I've sold greatswords to fools who cut down their own banners, so I look for buyers who think first." } },
       choices = {
-        { text = "Strength without restraint is no strength at all.", next = "BACK", reply = "That's the wisest thing anyone's said in this shop all week. Pick something heavy.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Strength without restraint is no strength at all.", next = "BACK", reply = "Wisest thing anyone's said in this shop all week. Pick something heavy.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "In battle there's no time to think. Swing hard and true.", next = "BACK", reply = "Greatsword talk, that. Swing hard all you like, but mind your own banner.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -228,7 +228,7 @@ P:NPC {
       big = true,
       lines = { { id = "os_default", text = "The crown's own eyes and ears, they say, though nobody says it loudly. They keep the city safe, I'm sure, and they know what every man on this street had for breakfast, and I can't decide whether that comforts me or not." } },
       choices = {
-        { text = "A kingdom needs its spies. Better they watch than we burn.", next = "BACK", reply = "That's how I see it, most days. I'd rather they knew my business than the Defias did.", fx = { align = { order = 1 } } },
+        { text = "A kingdom needs its spies. Better they watch than we burn.", next = "BACK", reply = "I see it the same way, most days. I'd rather they knew my business than the Defias did.", fx = { align = { order = 1 } } },
         { text = "Honest folk shouldn't be watched by their own crown.", next = "BACK", reply = "They shouldn't, but they are, and I keep my books clean for it. Mind your voice on this street.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -253,7 +253,7 @@ P:NPC {
       lines = { { id = "hw_default", text = "That's the whole of it, and I know it's not fair to every shield in the world. The orcs who lived were penned in camps after the war, and now they've broken out and gone over the sea, and I never know what I think of it." } },
       choices = {
         { text = "After what they did, they should have stayed caged.", next = "BACK", reply = "Maybe they should have. I walk past the guards and I still remember what the orcs did.", fx = { align = { light = -1 } } },
-        { text = "The war was over. Caging them forever was never justice.", next = "BACK", reply = "That's a brave thing to say in Old Town, and maybe a true one. I've no answer to it.", fx = { align = { light = 1 } } },
+        { text = "The war was over. Caging them forever was never justice.", next = "BACK", reply = "Brave words for Old Town, and maybe true ones. I've no answer to them.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -327,7 +327,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some do, I'd guess. The spirits might object, but the leather won't skin itself." } },
       choices = {
-        { text = "A skinner learns by working every hide, clean and proper.", next = "BACK", reply = "That's the only way, and I'll not teach any other, so don't ask.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A skinner learns by working every hide, clean and proper.", next = "BACK", reply = "The only way, and I'll not teach any other, so don't ask.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hack the hide off any way you can; it sells the same.", next = "BACK", reply = "It sells for half, and the tanner curses you for it, and so do I.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Take only what you need, Maris. Respect the beast.", next = "BACK", reply = "Always, love. Nothing's wasted in my shop, and nothing's taken for sport.", fx = { align = { honor = 1 } } },
         { text = "Leather's leather. The spirits can deal with it.", next = "BACK", reply = "I say the same, though I'd mind the spirits when you say it.", fx = { align = { honor = -1 } } },
@@ -342,7 +342,7 @@ P:NPC {
       },
       choices = {
         { text = "My companion stays outside, then. Teach me properly.", next = "BACK", reply = "Good. Pick up a knife, and let's see what you've got.", fx = { align = { order = 1 } } },
-        { text = "What follows me goes where I go, Maris.", next = "BACK", reply = "Then it can sit in the street, and you can learn from the doorway. My hides, my rules.", fx = { align = { order = -1 } } },
+        { text = "What follows me goes where I go, Maris.", next = "BACK", reply = "It can sit in the street, and you can learn from the doorway. My hides, my rules.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Maris.", next = "BACK" },
       },
     },
@@ -377,8 +377,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every warrior who travels should, because a hide's worth coin and a carcass is worth nothing but flies. You'll be killing wolves and bears whether you mean to or not, so you may as well get something for it." } },
       choices = {
-        { text = "Waste nothing. I'll learn the trade.", next = "BACK", reply = "That's the way. A warrior who skins comes home from Redridge with coin in the pocket as well as scars.", fx = { align = { honor = 1 } } },
-        { text = "I fight, I don't skin. Leave the hides for someone else.", next = "BACK", reply = "Then the flies will thank you, and so will I, for leaving the leather to my students.", fx = { align = { honor = -1 } } },
+        { text = "Waste nothing. I'll learn the trade.", next = "BACK", reply = "Good. A warrior who skins comes home from Redridge with coin in the pocket as well as scars.", fx = { align = { honor = 1 } } },
+        { text = "I fight, I don't skin. Leave the hides for someone else.", next = "BACK", reply = "The flies will thank you, and so will I, for leaving the leather to my students.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -407,7 +407,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The road doesn't care about your oath, and a knight who can't feed himself is a burden on everyone around him. Learn to skin, and you'll never have to beg a farmer for supper." } },
       choices = {
-        { text = "Discipline means being ready for anything. I'll learn.", next = "BACK", reply = "That's the kind of knight I'd like to see more of. Pick up a knife.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Discipline means being ready for anything. I'll learn.", next = "BACK", reply = "The kind of knight I'd like to see more of. Pick up a knife.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll manage as I go. Skinning can wait.", next = "BACK", reply = "It can, until you're hungry in the Redridge hills. Come back then.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -457,7 +457,7 @@ P:NPC {
     why2 = {
       lines = { { id = "w2_default", text = "Then they shouldn't wear it so proudly. Someone has to do the dirty part of every trade, and I'd like a little respect for it." } },
       choices = {
-        { text = "You're right, and honest work deserves respect.", next = "BACK", reply = "Thank you, love. That's more than most of my customers have said in a year.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "You're right, and honest work deserves respect.", next = "BACK", reply = "That's more than most of my customers have said in a year, love.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "People pay so they don't have to see it.", next = "BACK", reply = "Never think twice about it, either. I'd still like a nod now and then.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -487,7 +487,7 @@ P:NPC {
     third = "{name} met Jillian Tanner, who sells leatherworking supplies at the Protective Hide.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again. Prices haven't changed, but I've kept a bundle of the good thread back, and it's yours if you want it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Prices haven't changed, but I've kept a bundle of the good thread back, and it's yours if you want it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come to haggle? The prices are set, and my patience with you is set lower still." },
     { id = "g_default", text = "Only the best supplies, tested and true, and the prices are set. If you want to haggle, go and find a goblin." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Prices haven't changed, in case you were hoping." },
@@ -518,7 +518,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pay the price you set, Jillian.", next = "BACK", reply = "Good. You'll find it's fair, and you'll find it's the same tomorrow.", fx = { align = { honor = 1 } } },
-        { text = "The goblins would have given me a better deal.", next = "BACK", reply = "Then go to the goblins, and come back when their thread snaps. It always does.", fx = { align = { honor = -1 } } },
+        { text = "The goblins would have given me a better deal.", next = "BACK", reply = "Off to the goblins with you, and come back when their thread snaps. It always does.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Jillian.", next = "BACK" },
       },
     },
@@ -777,10 +777,10 @@ P:NPC {
     third = "{name} met Alyssa Griffith, who sells bags at the Protective Hide in Old Town.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and full up already, I'll bet! I've a new bag in with a double stitch, and it's just your sort." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Full up already, I'll bet! I've a new bag in with a double stitch, and it's just your sort." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The bags are on the shelf, and the prices are set, so don't try your luck." },
     { id = "g_default", text = "Bags! Sturdy, tested and true, and the prices are set, so don't try your luck." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Full up already, I'll bet." },
+    { id = "g_back", when = { metBefore = true }, text = "Let me guess: full up already." },
   },
   notice = {
     { id = "n_green", cat = "greenness", when = { maxLevel = 12 }, place = "before",
@@ -835,7 +835,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "If you could, I'd be out of business and so would the Sanctum's tailors, because they sew the enchanted bags. Until someone conjures a pocket that holds its shape, you'll carry your things like everyone else." } },
       choices = {
-        { text = "Then I'll pack carefully and plan ahead.", next = "BACK", reply = "That's the spirit. A spare waterskin, a spare bowstring and dry socks, and you'll outlast half the heroes in Goldshire.", fx = { align = { order = 1 } } },
+        { text = "Then I'll pack carefully and plan ahead.", next = "BACK", reply = "Smart. A spare waterskin, a spare bowstring and dry socks, and you'll outlast half the heroes in Goldshire.", fx = { align = { order = 1 } } },
         { text = "I travel light and trust my wits on the road.", next = "BACK", reply = "Wits are lovely, love, but they don't carry spare socks.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -957,7 +957,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back up the stairs again! I've a new recipe from a kitchen in Lakeshire, and I've been saving it for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The recipes are on the shelf, and you can read them yourself without my help." },
     { id = "g_default", text = "Up the stairs and you've found me! Recipes, friend, from every kitchen between here and Westfall." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did you cook the last one, or are you still working up the courage?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hungry again? Did you cook the last one, or are you still working up the courage?" },
   },
   notice = {
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" }, place = "before",
@@ -972,7 +972,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Very nearly, my friend! I've dishes from Westfall, Lakeshire and Darkshire, but never a shaman's dish, so come back with one." } },
       choices = {
         { text = "A recipe should be credited to the kitchen it came from.", next = "BACK", reply = "Always, friend, because every cook deserves their due, even the grumpy ones.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Swap a few herbs and claim the recipe as your own.", next = "BACK", reply = "Then the cook it came from will come up these stairs with a cleaver, I promise you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Swap a few herbs and claim the recipe as your own.", next = "BACK", reply = "The cook it came from will come up these stairs with a cleaver, I promise you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll share one gladly, Kendor. Food is meant for sharing.", next = "BACK", reply = "Splendid, my friend! I'll put it in the book with your name on the page.", fx = { align = { light = 1 } } },
         { text = "Recipes are secrets. You'll have to pay.", next = "BACK", reply = "Then I'll pay what I must, my friend, and gladly. A good recipe's worth the coin.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1053,7 +1053,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Plain stew, dark bread and whatever the local farmers gave them, which was usually more than they asked for. A good knight eats humbly, they say, though I've met a few who'd argue the point." } },
       choices = {
-        { text = "A knight should eat humbly and leave the best for others.", next = "BACK", reply = "That's the old knightly way, my friend, and the farmers loved them for it.", fx = { align = { honor = 1 } } },
+        { text = "A knight should eat humbly and leave the best for others.", next = "BACK", reply = "The old knightly way, my friend, and the farmers loved them for it.", fx = { align = { honor = 1 } } },
         { text = "A knight fights hard and should eat well for it.", next = "BACK", reply = "Ha! A knight after my own heart. I'll cook you something hearty, my friend.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

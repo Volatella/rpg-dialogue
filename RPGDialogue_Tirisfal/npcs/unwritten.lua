@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's listening. Always.", next = "BACK", when = { class = "ROGUE" }, reply = "Then we're in the same trade, more or less, and I'll mind my tongue around you.", fx = { trait = { cautious = 1 } } },
-        { text = "What's said. I take people at their word.", next = "BACK", reply = "Then I hope the people you meet deserve it, because in Brill that's a short list.", fx = { trait = { honest = 1 } } },
+        { text = "What's said. I take people at their word.", next = "BACK", reply = "I hope the people you meet deserve it, because in Brill that's a short list.", fx = { trait = { honest = 1 } } },
         { text = "Does it matter which?", next = "x3_method2" },
       },
     },
@@ -566,7 +566,7 @@ P:NPC {
       lines = { { id = "fr_default", text = "If she were, she'd have come home, and she hasn't. So I keep walking past an empty grave, and one day either she'll be standing beside it or I'll stop expecting her to." } },
       choices = {
         { text = "Hope is worth keeping, even now.", next = "BACK", reply = "Perhaps. It's the only thing I've kept, so I'll take your word for it.", fx = { align = { light = 1 } } },
-        { text = "Let her go. The past is rot.", next = "BACK", reply = "That's the Forsaken creed, near enough, and I've never managed to believe it.", fx = { align = { light = -1 } } },
+        { text = "Let her go. The past is rot.", next = "BACK", reply = "The Forsaken creed, near enough, and I've never managed to believe it.", fx = { align = { light = -1 } } },
       },
     },
     walk = {
@@ -587,7 +587,7 @@ P:NPC {
         { id = "xt1", text = "She's in the Plaguelands, I'd wager, in some rotting army under a banner of bone, and one day I'll find her. What I'll do then, I haven't decided." },
       },
       choices = {
-        { text = "Set her free. Put her down yourself.", next = "BACK", reply = "That's the kindness I've been telling myself I'm brave enough for.", fx = { align = { light = 1 } } },
+        { text = "Set her free. Put her down yourself.", next = "BACK", reply = "The kindness I've been telling myself I'm brave enough for.", fx = { align = { light = 1 } } },
         { text = "She's Scourge now. Leave her to rot with them.", next = "BACK", reply = "Cold. And maybe wise. I'll think on it, while I walk.", fx = { align = { light = -1 } } },
       },
     },
@@ -1042,7 +1042,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friend returns. Stand by the effigy with me tonight, and we'll watch the Wicker Man burn together." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Keep back from the effigy, and don't touch a torch until the Dark Lady gives the word." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep back from the effigy, and don't touch a torch until the Dark Lady gives the word." },
     { id = "g_default", text = "Keep back from the effigy until the burning. The Dark Lady wants it lit properly, not by some fool with a torch." },
     { id = "g_hallows", when = { holiday = "hallowsend" }, text = "Hallow's End, at last. Tonight the Wicker Man burns, and every one of us remembers the day we broke our chains." },
     { id = "g_living", when = { race = "Orc" }, text = "An orc at our festival. Watch and learn what freedom looks like to the dead." },
@@ -1087,7 +1087,7 @@ P:NPC {
       lines = { { id = "yalliance_x", text = "A pair of dwarves came last year, with buckets. I caught them before they could douse it. They said it was a prank. Should I have let them go, or sent them to the Executor?" } },
       choices = {
         { text = "Let them go. It's a festival, after all.", next = "BACK", reply = "Aye, that's what I did. They left me a bottle of stout.", fx = { align = { order = -1 } } },
-        { text = "Send them to the Executor. Rules are rules.", next = "BACK", reply = "That's the right answer, I suppose. I'll do better this year.", fx = { align = { order = 1 } } },
+        { text = "Send them to the Executor. Rules are rules.", next = "BACK", reply = "Rules are rules, I suppose. I'll do better this year.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

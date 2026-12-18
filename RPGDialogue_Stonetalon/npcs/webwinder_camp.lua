@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_lomac", when = { questActive = TODO_QUEST("An Old Colleague") }, text = "Lomac's in Tinker Town, in Ironforge. Be charming! He hates charming, but try anyway." },
     { id = "g_alpha", when = { questActive = TODO_QUEST("Covert Ops - Alpha") }, text = "The plans, the plans, the plans! The explosions are a lovely bonus, but it's the plans we need." },
     { id = "g_done", when = { questDone = TODO_QUEST("Covert Ops - Alpha") }, text = "I've been reading the Venture Company's own engineering plans every night since you brought them. Shoddy welding, all of it! I'm thrilled." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}! I've built two things and blown up one of them, so you've not missed much." },
+    { id = "g_away", when = { away = 14 }, text = "Oh, hello again! In {away} I've built two things and blown up one of them, so you've not missed much." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You look sturdier than when you first ran errands for me! Sturdier is good, in my line of work." },
   },
 
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "Blow them all off the mountain.", next = "BACK", reply = "Well, I did say carefully placed, and I meant it, mostly. A goblin who flies off a cliff makes his own choices, I suppose.", fx = { align = { light = -1 } } },
-        { text = "Scare them off, but don't kill if you can help it.", next = "BACK", reply = "That's the plan exactly, a big bang and a lot of running goblins. Kaela will be so relieved you said that.", fx = { align = { light = 1 } } },
+        { text = "Scare them off, but don't kill if you can help it.", next = "BACK", reply = "You read my mind, a big bang and a lot of running goblins. Kaela will be so relieved you said that.", fx = { align = { light = 1 } } },
         { text = "How dangerous are they, exactly?", next = "boom_how" },
       },
     },

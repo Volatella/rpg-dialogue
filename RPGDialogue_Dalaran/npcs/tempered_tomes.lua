@@ -475,7 +475,7 @@ P:NPC {
         { id = "hb_default", text = "Some were, the magisters the High Order descends from, and some were ordinary folk of the city. I came here hoping to read that the Highborne were wise and good, and so far I've read about the Well of Eternity and a queen who called demons into the world." },
       },
       choices = {
-        { text = "Your ancestors fled a tyrant. Be proud of that.", next = "BACK", reply = "That's a gentle way to read it, and I'd like to believe it, so perhaps I'll go back to the passage about the ones who left and read it again more slowly.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Your ancestors fled a tyrant. Be proud of that.", next = "BACK", reply = "A gentle way to read it, and I'd like to believe it, so perhaps I'll go back to the passage about the ones who left and read it again more slowly.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Highborne blood carries Highborne hunger. Watch for it.", next = "BACK", reply = "I know, and that's the part I'm afraid of finding in the books, but I'd rather know it was there and watch for it than pretend we're different.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "highborne" } } },
       },

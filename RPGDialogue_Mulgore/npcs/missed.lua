@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You walk here with respect, friend, and the old ones notice that. Be welcome in this place." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Walk softly here, {class}. The old ones are watching you, and I am watching you too." },
     { id = "g_default", text = "Walk softly here, {class}, for you stand in the shadow of something older than our camp." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the bones, and they have not moved, which is all I ask of them." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are again, come to see the bones. They have not moved, which is all I ask of them." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Mu'sha is bright on the bones tonight, and the cougars hunt by her light, so keep to the path." },
   },
   notice = {
@@ -158,7 +158,7 @@ P:NPC {
         { id = "ygreath_yfault_d", text = "The elders say a brave is responsible for everything on his watch. Her mother says the same. But I cannot hold every calf by the hand, and a calf who never climbs will never learn to fall." },
       },
       choices = {
-        { text = "The watch is yours. Keep them off the bones.", next = "BACK", reply = "Then I will be harder, though they will like me less for it.", fx = { align = { order = 1 } } },
+        { text = "The watch is yours. Keep them off the bones.", next = "BACK", reply = "Harder it is, though they will like me less for it.", fx = { align = { order = 1 } } },
         { text = "Let them climb. Falling is how they learn.", next = "BACK", reply = "So my own father taught me. I will tell her mother you said so, if she asks again.", fx = { align = { order = -1 } } },
       },
     },
@@ -598,7 +598,7 @@ P:NPC {
     x7_others2 = {
       lines = { { id = "x7_others2_l", text = "No, they are not wrong. But my father was a hothead too, and he held the ravine for a whole season before the Bristleback took him, and nobody called him a fool for it while he lived." } },
       choices = {
-        { text = "A warrior's fire is nothing to be ashamed of.", next = "BACK", reply = "Thank you. I will try to keep it banked until it is needed.", fx = { align = { order = -1 } } },
+        { text = "A warrior's fire is nothing to be ashamed of.", next = "BACK", reply = "You see it rightly. I will try to keep it banked until it is needed.", fx = { align = { order = -1 } } },
         { text = "Your father would want you to listen to the chief.", next = "BACK", reply = "Perhaps he would. He listened to nobody, but he would want me to.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
@@ -642,7 +642,7 @@ P:NPC {
         { id = "w7_fight2_l2", when = { class = "WARRIOR" }, text = "Me, a little. You fight, so you know: one victory does not end a war, but it changes the one who wins it. I want to stand at this post knowing I did what my father would have done." },
       },
       choices = {
-        { text = "I understand.", next = "BACK", reply = "Thank you. Few do, here." },
+        { text = "I understand.", next = "BACK", reply = "Few do, here." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -670,7 +670,7 @@ P:NPC {
       lines = { { id = "w_default", text = "I would, and I have said so to the chief more than once. He tells me that a brave who leaves his post to hunt glory leaves a gap, and that the gap is what the enemy is waiting for." } },
       choices = {
         { text = "The chief is right. The post matters more.", next = "BACK", reply = "I know that he is, and I stand here because I know it. I only wish knowing it made the standing easier.", fx = { align = { order = 1 } } },
-        { text = "Better to strike them first than to wait.", next = "BACK", reply = "That is what my blood says as well, every single morning. Do not say it too loudly near the chief's tent.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Better to strike them first than to wait.", next = "BACK", reply = "My blood says the same, every single morning. Do not say it too loudly near the chief's tent.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -693,7 +693,7 @@ P:NPC {
         { id = "yrunnin_yvengeance_d", text = "I tell myself it is justice. The chief says it is vengeance, and that vengeance is a fire that burns the one who carries it. I do not know which of us is right, and I am tired of asking." },
       },
       choices = {
-        { text = "Justice for your father is honourable.", next = "BACK", reply = "Thank you. It is good to hear someone say it.", fx = { align = { honor = 1 } } },
+        { text = "Justice for your father is honourable.", next = "BACK", reply = "It is good to hear someone say it.", fx = { align = { honor = 1 } } },
         { text = "The chief is right. Let go of vengeance.", next = "BACK", reply = "Perhaps. But letting go feels too much like forgetting him.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1090,7 +1090,7 @@ P:NPC {
       },
       choices = {
         { text = "A long watch kept faithfully deserves respect.", next = "BACK", reply = "You understand the Bloodhoof, and you are welcome among us.", fx = { align = { order = 1 } } },
-        { text = "Watches are for those with nothing better to do.", next = "BACK", reply = "Then go and do better things, child, and I will keep the watch for you.", fx = { align = { order = -1 } } },
+        { text = "Watches are for those with nothing better to do.", next = "BACK", reply = "Off you go to do better things, child, and I will keep the watch for you.", fx = { align = { order = -1 } } },
         { text = "What was it like before the village?", next = "before" },
         { text = "Where can I find things here?", next = "find" },
         { text = "The other braves look to you.", next = "others" },
@@ -1117,7 +1117,7 @@ P:NPC {
         { id = "w7_leave2_l2", when = { race = "Tauren" }, text = "Never, child. You'll learn this as you grow: some places need you more than you need them. Bloodhoof is mine, and I will stand here until the Earth Mother calls me home." },
       },
       choices = {
-        { text = "That's loyal.", next = "BACK", reply = "It is only love, with a spear in its hand." },
+        { text = "That's loyal.", next = "BACK", reply = "Loyal? It is only love, with a spear in its hand." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1228,7 +1228,7 @@ P:NPC {
       lines = { { id = "x7_east_l", text = "Whenever I can, because the east side looks toward the Venture Company's camp, and their lights burn all night. Some nights I can hear their saws over the hills, and I count the hours by them." } },
       choices = {
         { text = "Have they ever come close to the village?", next = "x7_east2" },
-        { text = "That must wear on you.", next = "BACK", reply = "It does, but a brave who listens to saws knows where the goblins are." },
+        { text = "That must wear on you.", next = "BACK", reply = "Some days, but a brave who listens to saws knows where the goblins are." },
         { text = "Let's speak of something else, Ironhorn.", next = "BACK" },
       },
     },
@@ -2030,7 +2030,7 @@ P:NPC {
         { id = "ystrong_yfight_d", text = "Some in the village say so, that a quarrel is better ended with fists than carried home in silence. Kauth says no fight in his inn, ever. I keep Kauth's rule, but I sometimes wonder if the others are wiser." },
       },
       choices = {
-        { text = "Kauth's rule is right. The inn is for peace.", next = "BACK", reply = "Then I will keep it, and gladly. It is easier to stand than to fight.", fx = { align = { order = 1 } } },
+        { text = "Kauth's rule is right. The inn is for peace.", next = "BACK", reply = "I will keep it, and gladly. It is easier to stand than to fight.", fx = { align = { order = 1 } } },
         { text = "Let them settle it. A fair fight clears the air.", next = "BACK", reply = "A fair fight, maybe. But firewater makes few fights fair.", fx = { align = { order = -1 } } },
       },
     },
@@ -2187,7 +2187,7 @@ P:NPC {
     news_who = {
       lines = { { id = "nw_default", text = "There are folk enough who would, between the gnolls, the goblins' hired blades and worse things that leave fewer tracks. I report what I find to Baine and leave the judging to him, for a guard who guesses aloud starts fights." } },
       choices = {
-        { text = "I'll look the wagons over myself.", next = "BACK", reply = "Then go carefully, and bring me whatever you learn, for I would rather know than wonder.", fx = { affinity = 1 } },
+        { text = "I'll look the wagons over myself.", next = "BACK", reply = "Go carefully, and bring me whatever you learn, for I would rather know than wonder.", fx = { affinity = 1 } },
         { text = "A wise habit. Something else.", next = "BACK" },
       },
     },

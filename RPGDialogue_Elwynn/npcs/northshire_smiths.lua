@@ -16,7 +16,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! Still in one piece, I see, and I'll take a little of the credit for that." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look, don't touch, and pay before you go. I'd as soon you bought your armor elsewhere." },
     { id = "g_default", text = "Mail, shields and a few good helms. Nothing fancy, but it'll stop a kobold's pick." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, I see. That's the armor doing its job." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. That's the armor doing its job." },
   },
   notice = {
     { id = "n_lock_soulstone", cat = "lock_soulstone", when = { carrying = { 5232, 16892, 16893, 16895, 16896 } },
@@ -40,7 +40,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not much, because my armor's meant to be heard and seen, and yours is meant to be neither. Jorik Kerridan sends his students to me for a buckler now and then, and I tell them a shield is no shame, even for a sneak." } },
       choices = {
-        { text = "A shield is no shame. I'll carry one.", next = "BACK", reply = "Good, and you'll thank me the first time a kobold spots you before you spot him. Pride's a poor thing to bleed for.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A shield is no shame. I'll carry one.", next = "BACK", reply = "You'll thank me the first time a kobold spots you before you spot him. Pride's a poor thing to bleed for.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A shield's for those who get caught.", next = "BACK", reply = "Everybody gets caught once, friend, and the ones with a buckler get caught twice. The ones without don't get a second go.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -58,7 +58,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "What good is a sword to a man lying on his back? The shield is what keeps you standing to swing it. Every recruit who comes back from the kobold camps with a split shield and no split skull agrees with me." } },
       choices = {
-        { text = "Shield first, then. I'll learn to trust it.", next = "BACK", reply = "That's the most sense a recruit's spoken in this yard all month. Keep it high and keep it close, and it'll repay you.", fx = { align = { order = 1 } } },
+        { text = "Shield first, then. I'll learn to trust it.", next = "BACK", reply = "Most sense a recruit's spoken in this yard all month. Keep it high and keep it close, and it'll repay you.", fx = { align = { order = 1 } } },
         { text = "A good sword ends the fight before I need a shield.", next = "BACK", reply = "Every lad says that until the first kobold gets inside his swing. Come back after Echo Ridge and tell me if you still believe it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -70,7 +70,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I can, and I do, with the rings set loose under the arm, because a hunter who can't draw is just a target wearing my work. That {pet} of yours takes the knocks in your place, I see, so bring it round, and I'll check it for thorns." },
       },
       choices = {
-        { text = "I'll trade a little protection for a clean draw.", next = "BACK", reply = "That's a hunter who's thought about it, and I'll set the rings for you myself. Keep the arm moving and the rest of you behind the shot.", fx = { align = { order = 1 } } },
+        { text = "I'll trade a little protection for a clean draw.", next = "BACK", reply = "Now there's a hunter who's thought about it, and I'll set the rings for you myself. Keep the arm moving and the rest of you behind the shot.", fx = { align = { order = 1 } } },
         { text = "Make it heavy. I'll learn to draw around it.", next = "BACK", reply = "Stubborn, and you'll be sore for it, but I'll not argue with a customer who wants more iron. Practise the draw till your shoulder stops complaining.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Over every shield, before it leaves the forge, because each one goes on the arm of some lad who's never been hit. Brother Paxton says the Light doesn't care about iron, but I've seen what comes back, and I'll keep praying." } },
       choices = {
         { text = "Then your prayers are in every shield. Keep at it.", next = "BACK", reply = "I will, every one, and it's good to hear somebody believes it does some good. Paxton can laugh if he likes.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Good iron matters more than prayers, Godric.", next = "BACK", reply = "Maybe so, but I'd sooner have both on a lad's arm than either one alone. I'll keep praying and keep hammering, and you can keep your opinion.", fx = { align = { light = -1 } } },
+        { text = "Good iron matters more than prayers, Godric.", next = "BACK", reply = "Iron matters, aye, but I'd sooner have both on a lad's arm than either one alone. I'll keep praying and keep hammering, and you can keep your opinion.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Godric.", next = "BACK" },
       },
     },
@@ -109,7 +109,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "That it's heavy for a reason, and the reason's the lad behind you who isn't wearing any. Brother Sammuel's students always want it polished, and I tell them polish is for parades, and parades are for kings." } },
       choices = {
-        { text = "I'll wear it for the lad behind me, not for show.", next = "BACK", reply = "That's the whole lesson, and you've learned it faster than most of Sammuel's lot. Keep that in mind when the plate gets heavy.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll wear it for the lad behind me, not for show.", next = "BACK", reply = "The whole lesson, and you've learned it faster than most of Sammuel's lot. Keep that in mind when the plate gets heavy.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A paladin should look the part. Polish matters.", next = "BACK", reply = "Very fine you'll look, too, while the Defias take aim at the shine. Polish it if you must, but keep the straps oiled first.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -413,7 +413,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "We love what's under it, mostly, the ore an' the stone, though I'll admit Dun Morogh's pines smell better than any forge. Ye keep the trees an' I'll keep the iron, an' we'll get on fine." } },
       choices = {
         { text = "The earth gives you ore. A little thanks wouldn't hurt.", next = "BACK", reply = "Thanks, is it? I suppose I could raise a mug tae the mountain now an' then. Ye've a strange way o' seein' things, but it's no' a wicked one.", fx = { align = { honor = 1 } } },
-        { text = "Ore's there for whoever digs. The earth won't miss it.", next = "BACK", reply = "That's the dwarven view, near enough, an' ye'd get on fine in Ironforge. Mind ye, dinnae say it too loud near the druids.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Ore's there for whoever digs. The earth won't miss it.", next = "BACK", reply = "Ha! The dwarven view, near enough, an' ye'd get on fine in Ironforge. Mind ye, dinnae say it too loud near the druids.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -599,7 +599,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every time, it seems, because you're always the first one in. I don't mind it; the Light gives me something to give, and you give the kobolds something to hit besides the priests." } },
       choices = {
-        { text = "I'll stand in front, so others don't have to.", next = "BACK", reply = "That's a good heart, and I'll pray it keeps you standing. I'll be right behind you with my hands ready.", fx = { align = { light = 1 } } },
+        { text = "I'll stand in front, so others don't have to.", next = "BACK", reply = "Bless your good heart, and I'll pray it keeps you standing. I'll be right behind you with my hands ready.", fx = { align = { light = 1 } } },
         { text = "I'll take the hits because I like the fight.", next = "BACK", reply = "I'll not complain, though I wish you liked it a little less. Come and see me when the fight's done, and we'll count the bruises together.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

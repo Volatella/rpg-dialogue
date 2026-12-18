@@ -29,7 +29,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've walked this grove a good while, and not one of the young has come to harm by you. I'm still watching, mind, but I'll stop calling the rangers." },
     { id = "g_child", when = { race = "Skyborne" }, text = "Speak, child of Zephras, and tell me what you need. The grove is never quiet for long." },
     { id = "g_guest", when = { ["not"] = { race = "Skyborne" } }, text = "A guest in Thendal Grove. Gale's greetings to you, and mind the edges of the paths." },
-    { id = "g_again", when = { metBefore = true }, text = "Back again. Good; I'd rather see you twice than hear of you once from a ranger." },
+    { id = "g_again", when = { metBefore = true }, text = "Good; I'd rather see you twice than hear of you once from a ranger." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'm glad to see you rather than hear of you from a ranger, though you'll want to mind the paths, because some edges have crumbled since you left." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much stronger since I last saw you, and I'm glad of it, though I'll ask you to remember that strength is held in trust, the same as any relic." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "A ranger tells me you were caught in a lie in the grove, and I'll not pretend I didn't hear it, because the young watch what their guests do, so mind what you teach them." },
@@ -49,7 +49,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know what you call on, stranger. Our forebears ran from Eldre'Thalas to be free of it, and I'll not see it brought into Thendal Village where the young can watch." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back again, and the rangers didn't send for me first this time. Speak, then, and keep it short." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "The rangers didn't send for me first this time. Speak, then, and keep it short." },
         { id = "h_default", key = true, text = "I am Rorian, and Thendal Village is in my keeping, which mostly means the young are. Our people have come through ten thousand years of hardship, and I mean to see this generation come through it as well." },
         { id = "h_coming", tags = { "news" }, when = { questActive = TODO_QUEST("Coming of Age") },
           text = "So you've come for your relic. Stand straight, child; this happens only once in a life, and I'd like you to remember it kindly." },
@@ -182,7 +182,7 @@ P:NPC {
         { id = "cw_default", text = "It's a hard thing to draw a blade on your own cousins. They are shen'dorei, child, the same as you and I, and many of them only joined out of fright. I'd hoped the fear would pass before the blades were needed." },
       },
       choices = {
-        { text = "They're still our people. Turn them back where you can.", next = "BACK", reply = "That is my hope as well, child, and I'll be glad to see you try. Mercy first, blade last.", fx = { opinion = { zep_alaketh = "redeemable" }, affinity = 1, align = { light = 1 } } },
+        { text = "They're still our people. Turn them back where you can.", next = "BACK", reply = "My hope as well, child, and I'll be glad to see you try. Mercy first, blade last.", fx = { opinion = { zep_alaketh = "redeemable" }, affinity = 1, align = { light = 1 } } },
         { text = "They chose the grey robes. Cut them down.", next = "BACK", reply = "Some of them did choose, and I'll not argue that. But some are children, and I'd ask you to remember it.", fx = { opinion = { zep_alaketh = "hate" }, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -273,7 +273,7 @@ P:NPC {
       lines = { { id = "xl_default", text = "Prince Tortheldrin wished to drink from a demon world, and our ancestors died in the streets of Eldre'Thalas to stop him. I won't turn you out of the grove for your craft, guest, but I'd thank you not to practise it near the children." },
       },
       choices = {
-        { text = "That's fair. What I practise stays out of sight.", next = "BACK", reply = "Thank you, guest. The children will be none the wiser.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's fair. What I practise stays out of sight.", next = "BACK", reply = "Our thanks, guest. The children will be none the wiser.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your ancestors feared what they didn't understand.", next = "BACK", reply = "They understood it perfectly well, guest, and they paid for that understanding in blood. Mind your words in this grove.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -294,7 +294,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light asks only that we protect the weak.", next = "BACK", reply = "That I can respect, and I'll remember it. It sounds a great deal like a Ranger's oath.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The Light is strength. It asks me to crush my enemies.", next = "BACK", reply = "Then it is louder, and I'll keep my distance. We have enough of crushing on this island.", fx = { align = { light = -1 } } },
+        { text = "The Light is strength. It asks me to crush my enemies.", next = "BACK", reply = "It is louder, and I'll keep my distance. We have enough of crushing on this island.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -813,7 +813,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Pardon me if I keep my eyes on the pylon; I find it more agreeable company." },
     { id = "g_watch", text = "Greetings, and pardon me for keeping my eyes on the pylon while we talk." },
     { id = "g_again", when = { metBefore = true }, text = "Good day once more. The pylon hasn't moved, I'm pleased to say." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the pylon hasn't moved in all that time, I'm pleased to say, and I mean to keep it that way, so I'll go on watching it while we talk." },
+    { id = "g_away", when = { away = 14 }, text = "The pylon hasn't moved in the {away} you were gone, I'm pleased to say, and I mean to keep it that way, so I'll go on watching it while we talk." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "I'm told you said something that lifted someone's spirits in the grove, and I'm grateful for small gifts like that, even when they're given to somebody else." },
   },
 
@@ -833,7 +833,7 @@ P:NPC {
       lines = { { id = "df_default", text = "They seldom do, whatever Myriaal claims. Our gifts thin as the pylons fade, and what our grandparents did without thinking, we must now do with care. I would rather the young learned that from me than from the rocks." } },
       choices = {
         { text = "Myriaal's right to teach courage. I'll jump again.", next = "BACK", reply = "Of course you will; every one of her students does. Look down first, at least, and know what you are jumping into.", fx = { align = { order = -1 } } },
-        { text = "You're right. I'll mind the edge from now on.", next = "BACK", reply = "Thank you. Don't tell Myriaal I said so, but she'd be glad of it too; she buries students no more happily than I do.", fx = { align = { order = 1 } } },
+        { text = "You're right. I'll mind the edge from now on.", next = "BACK", reply = "Good. Don't tell Myriaal I said so, but she'd be glad of it too; she buries students no more happily than I do.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -897,7 +897,7 @@ P:NPC {
       },
       choices = {
         { text = "The spirits made the pylons. Only they can mend them.", next = "BACK", reply = "That's the Windshapers' view, and they may be right. I only watch, and hope.", fx = { affinity = 1, align = { order = -1 }, learn = { "two_orders" } } },
-        { text = "We shouldn't depend on spirits. Our own magic must hold it.", next = "BACK", reply = "That's the High Order's view, and they may be right too. I'll keep watching the pylon.", fx = { align = { order = 1 }, learn = { "two_orders" } } },
+        { text = "We shouldn't depend on spirits. Our own magic must hold it.", next = "BACK", reply = "The High Order's view, and they may be right too. I'll keep watching the pylon.", fx = { align = { order = 1 }, learn = { "two_orders" } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
@@ -934,7 +934,7 @@ P:NPC {
         { id = "gw_default", text = "I used to, when I was young and restless. I've come to think that being thankful for what you have is the root of contentment, and that pining for what you might have, or what you've lost, leads only to despair." },
       },
       choices = {
-        { text = "That's wise. I'd rather count what we kept.", next = "BACK", reply = "Thank you. It took me many years to learn it, and I'm still learning.", fx = { affinity = 2, align = { order = 1 }, trait = { patient = 1 } } },
+        { text = "That's wise. I'd rather count what we kept.", next = "BACK", reply = "It took me many years to learn that, and I'm still learning.", fx = { affinity = 2, align = { order = 1 }, trait = { patient = 1 } } },
         { text = "Without yearning, nobody would ever bring the spirits home.", next = "BACK", reply = "Perhaps you're right, and I'd not stop you from yearning. Only don't let it eat you.", fx = { align = { order = -1 }, trait = { ambitious = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

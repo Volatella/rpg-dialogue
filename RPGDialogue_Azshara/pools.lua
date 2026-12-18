@@ -30,7 +30,7 @@ P:Pool {
   },
   choices = {
     { text = "The Highborne ruins should be destroyed, stone by stone.", next = "END", reply = "Many of my sisters would agree. Others say we must remember what pride costs.", fx = { align = { order = -1 } } },
-    { text = "Guard the ruins. The past should be kept, not erased.", next = "END", reply = "That is the Sentinels' charge, and the burden we carry. Well spoken.", fx = { align = { order = 1 } } },
+    { text = "Guard the ruins. The past should be kept, not erased.", next = "END", reply = "The Sentinels' charge exactly, and the burden we carry. Well spoken.", fx = { align = { order = 1 } } },
     { text = "Elune keep you on watch.", next = "END", fx = { standing = { talrendis_point = 1 } } },
   },
   topics = {

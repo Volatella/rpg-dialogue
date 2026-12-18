@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "The Refuge needs to stop leaving supplies in the mud.", next = "BACK", reply = "Williden's heard as much from me, politely. The camps fell fast, though, and nobody stops to pack when a devilsaur's coming through the tents.", fx = { align = { order = 1 } } },
-        { text = "Out here, you take what the crater leaves you.", next = "BACK", reply = "That's the truth of it. Plan all you like, and Un'Goro will still eat half your plans before supper.", fx = { align = { order = -1 } } },
+        { text = "Out here, you take what the crater leaves you.", next = "BACK", reply = "True enough. Plan all you like, and Un'Goro will still eat half your plans before supper.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Nergal.", next = "BACK" },
       },
     },
@@ -306,7 +306,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Only the pterrordax, chum. And keep {pet} from eyein' my flyers' legs before takeoff, will you? A bird that's been stared at all morning flies sulky and lands worse." },
       },
       choices = {
-        { text = "Pterrordax hunt to live. Thinning them isn't my place.", next = "BACK", reply = "That's a hunter with a big heart, chum, and I respect it. My flyers will just keep flyin' faster.", fx = { align = { light = 1 } } },
+        { text = "Pterrordax hunt to live. Thinning them isn't my place.", next = "BACK", reply = "Big heart, chum, and I respect it. My flyers will just keep flyin' faster.", fx = { align = { light = 1 } } },
         { text = "Clear the roosts. Your flyers matter more than they do.", next = "BACK", reply = "Music to my ears, chum! Clear a roost and I'll fly you anywhere for the cost of the bird's feed. Kidding, kidding, the price is the price.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

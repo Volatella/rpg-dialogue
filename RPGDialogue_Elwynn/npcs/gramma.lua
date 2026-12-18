@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "It's for Tommy Joe, though he thinks it's for the men mending the east fence, and he'll carry half of it across the river to someone he thinks I don't know about. I don't mind a little sneaking when it's for love, but I mind it very much when it's for pie." } },
       choices = {
-        { text = "Your pie's safe, Gramma. I'd sooner help the boy than rob him.", next = "BACK", reply = "That's a dear thing to say, and I'll cut you a slice for it. Just don't tell the boy I know.", fx = { align = { honor = 1 } } },
+        { text = "Your pie's safe, Gramma. I'd sooner help the boy than rob him.", next = "BACK", reply = "Aren't you a dear, and I'll cut you a slice for it. Just don't tell the boy I know.", fx = { align = { honor = 1 } } },
         { text = "Sneaking's sneaking, Gramma. Love doesn't make it honest.", next = "BACK", reply = "No, it doesn't, but it makes it forgivable, which is the next best thing. You'll understand when you're old.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

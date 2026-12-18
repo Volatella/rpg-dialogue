@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the quiet ones hum?", next = "w3_hum" },
-        { text = "Counting lights sounds peaceful.", next = "BACK", reply = "It is peaceful, until the farmer in us says there is a fox in the field, and then Gordo has to go and look, and there is never a fox." },
+        { text = "Counting lights sounds peaceful.", next = "BACK", reply = "Peaceful, yes, until the farmer in us says there is a fox in the field, and then Gordo has to go and look, and there is never a fox." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

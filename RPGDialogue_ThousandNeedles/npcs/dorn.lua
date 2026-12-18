@@ -58,7 +58,7 @@ P:NPC {
         { id = "x8_facet_1", text = "Worry is too strong a word, but I will answer the question you meant to ask. Every traveller trusts one part of themselves more than the others, so tell me: which do you trust least, your spirit, your body or your mind?" },
       },
       choices = {
-        { text = "My spirit. I'm never sure what I believe.", next = "BACK", reply = "Then the leap will teach you more than the other tests. Step lightly.", fx = { trait = { skeptical = 1 } } },
+        { text = "My spirit. I'm never sure what I believe.", next = "BACK", reply = "The leap will teach you more than the other tests. Step lightly.", fx = { trait = { skeptical = 1 } } },
         { text = "My mind. I act before I think.", next = "BACK", reply = "Then lore will be your hardest trial, and your most useful.", fx = { trait = { brave = 1 } } },
         { text = "I trust all three equally.", next = "x8_facet2" },
       },

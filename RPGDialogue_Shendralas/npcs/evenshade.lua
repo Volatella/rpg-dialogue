@@ -24,12 +24,12 @@ P:NPC {
     { id = "g_prej2", when = { prejudiced = true }, text = "Ah, a druid, come to look at the ruins. Look, by all means; my people built them while yours were learning to talk to bears." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Child of the kaldorei, you return. I owe you an apology, I think, for blaming you for a quarrel ten thousand years older than you are." },
     { id = "g_default", text = "You stand in Shen'dralas, or in what little the ages have left of it." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the overlook. Few do, and fewer come back twice." },
+    { id = "g_back", when = { metBefore = true }, text = "You climb to the overlook once more. Few do, and fewer come back twice." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The temple stones still catch the moonlight, even now. Come and see, if you like." },
     { id = "g_tome", when = { carrying = 282404 }, text = "You carry a book that is very much older than it looks. Bring it here, please." },
     { id = "g_star", when = { carrying = 282548 }, text = "Is that light in your pack what I think it is? Elune's own star, still whole?" },
     { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, which to one of my years is scarcely the turning of a page, and yet I find I noticed your absence. Come, the overlook has kept your place." },
-    { id = "g_away_long", when = { away = 60 }, text = "You have been away {away}, and you climb back to the overlook as though the world had been kind to you in the meantime. I hope it was, for it rarely troubles to be kind to those who visit ruins." },
+    { id = "g_away_long", when = { away = 60 }, text = "Away {away}, and now you climb back to the overlook as though the world had been kind to you in the meantime. I hope it was, for it rarely troubles to be kind to those who visit ruins." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown since we last spoke, and I can feel the change in you as my people once felt the tides of the Well. Power suits some and ruins others, and I am curious which you will be." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I am told you talked someone of this valley round to your view, which is a rarer art here than sorcery, and my people valued it once, before we came to value power more." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word reaches even this overlook that you were caught in a falsehood, and I confess I am sorry to hear it, for my people told many lies to themselves, and you can see from here where they led." },
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "prej_default", text = "I resent it, and I know they had every reason after the Sundering. Your people never trusted mine. The Highborne who stayed here were scholars, not demon-worshippers, and the kaldorei never once troubled to learn the difference." } },
       choices = {
         { text = "The Highborne nearly ended the world. Caution was wise.", next = "BACK", reply = "I will not argue it, but caution that lasts ten thousand years begins to look a great deal like an old grudge dressed in its best robes.", fx = { align = { order = 1 } } },
-        { text = "They should have learned the difference. You were wronged.", next = "BACK", reply = "That is kinder than I expected from anyone wearing Elune's colours, and I will remember it the next time a Sentinel spits at my door.", fx = { align = { order = -1 } } },
+        { text = "They should have learned the difference. You were wronged.", next = "BACK", reply = "Kinder than I expected from anyone wearing Elune's colours, and I will remember it the next time a Sentinel spits at my door.", fx = { align = { order = -1 } } },
         { text = "I'm not my ancestors. Judge me by my own deeds.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "What was Shen'dralas like, before?", next = "prej_why" },
         { text = "Let me ask you about something else, archmage.", next = "BACK" },
@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "di_default", text = "Then the Shen'dralar who remain will feel their years come back to them, all of them at once, and some will not survive it. We drank from a chained demon to keep from fading, as we once drank from the Well, and I suppose we never truly learned the lesson the first time." } },
       choices = {
         { text = "Feeding on a demon was a sin. Better it ended.", next = "BACK", reply = "Spoken plainly, and I cannot argue with it, though you will forgive me if I do not thank you for it today.", fx = { align = { light = 1 } } },
-        { text = "Your people did what they must to survive.", next = "BACK", reply = "That is what we told ourselves for ten thousand years. It is a comfort to hear it from someone else, and a dangerous one.", fx = { align = { light = -1 } } },
+        { text = "Your people did what they must to survive.", next = "BACK", reply = "We told ourselves so for ten thousand years. It is a comfort to hear it from someone else, and a dangerous one.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -183,7 +183,7 @@ P:NPC {
         { id = "nm_default", text = "Among my own, but there are so few of them now. Sometimes I wonder whether I do the city a disservice by keeping its name alive so long after it has fallen, like dressing a corpse in its wedding clothes." },
       },
       choices = {
-        { text = "Eldre'Thalas, then. A name is worth keeping.", next = "BACK", reply = "Then I will keep saying it, Eldre'Thalas, for your sake as much as mine, and perhaps it will mean a little more now that two of us say it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Eldre'Thalas, then. A name is worth keeping.", next = "BACK", reply = "I will keep saying it, Eldre'Thalas, for your sake as much as mine, and perhaps it will mean a little more now that two of us say it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let it go. Dire Maul is what it is now.", next = "BACK", reply = "Dire Maul, yes, as the ogres and the treasure-hunters call it, and accurate enough I suppose, but I will not say it myself while I still have breath.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Something worse must have come after it.", next = "prince" },
-        { text = "Surviving is a victory. You should honor that.", next = "BACK", reply = "That is generous of you, and I will try to see it so, though it is hard to feel victorious standing in a library with no one left to read.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Surviving is a victory. You should honor that.", next = "BACK", reply = "Generous of you, and I will try to see it so, though it is hard to feel victorious standing in a library with no one left to read.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some cities deserve to fall.", next = "BACK", reply = "Perhaps some do, and I have wondered whether ours was one, but you will forgive me if I do not enjoy hearing it from a stranger.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
@@ -262,7 +262,7 @@ P:NPC {
         { id = "hk_default", text = "I ask, and I stay, which I suppose makes me no better than they are, only unhappier. Tell me, {class}, what would you do in my place?" },
       },
       choices = {
-        { text = "Leave. No library is worth that bargain.", next = "BACK", reply = "That is what my heart says on the bad nights, and I listen to it, and then I wake up and I am still here among the books.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Leave. No library is worth that bargain.", next = "BACK", reply = "My heart says so on the bad nights, and I listen to it, and then I wake up and I am still here among the books.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Stay, and keep the knowledge safe until it's needed.", next = "BACK", reply = "As foolish as I am, {class}, and I find that a strange comfort, because a fool with company is only half a fool.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I couldn't say. It isn't my choice to make.", next = "BACK" },
       },
@@ -520,7 +520,7 @@ P:NPC {
       },
       choices = {
         { text = "He doomed your people. Don't mourn him.", next = "BACK", reply = "You are right, and I know it, but I knew him when he was young and brilliant, and that boy is harder to stop mourning than the Prince.", fx = { align = { light = 1 } } },
-        { text = "Mourn him. He was still your Prince.", next = "BACK", reply = "Thank you for that, because I think I needed someone to say it aloud, and I could never have said it myself without feeling a traitor.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "Mourn him. He was still your Prince.", next = "BACK", reply = "I think I needed someone to say that aloud, because I could never have said it myself without feeling a traitor.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -542,7 +542,7 @@ P:NPC {
         { id = "xn2_default", text = "You should not, not on my word alone. But the Prince below still makes the old mistake, and I stand up here instead of beside him, and perhaps that is a beginning, if a small and late one." },
       },
       choices = {
-        { text = "The past is the past. I'll judge you as I find you.", next = "BACK", reply = "That is more than I had hoped for from a kaldorei, and I will try to deserve it, though I suspect I will find it harder than you expect.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "The past is the past. I'll judge you as I find you.", next = "BACK", reply = "More than I had hoped for from a kaldorei, and I will try to deserve it, though I suspect I will find it harder than you expect.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "The law against the arcane exists for good reason.", next = "BACK", reply = "I am the proof of it, so I will not argue, though I hope one day your law learns to tell a scholar from a demon-worshipper.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -599,7 +599,7 @@ P:NPC {
         { id = "xm_sky", when = { race = "Skyborne" }, text = "Gladly, child of Eldre'Thalas, though the first lesson is the one our people forgot. Power drawn from something you do not understand will one day draw something from you, and the Prince below is proof enough of that." },
       },
       choices = {
-        { text = "Power belongs to those with the will to use it.", next = "BACK", reply = "That is what my Queen believed, and look where her will has left the world, so be careful whose footsteps you follow, {class}.", fx = { align = { light = -1 } } },
+        { text = "Power belongs to those with the will to use it.", next = "BACK", reply = "My Queen believed the same, and look where her will has left the world, so be careful whose footsteps you follow, {class}.", fx = { align = { light = -1 } } },
         { text = "Then I'll understand it before I use it.", next = "BACK", reply = "In an afternoon you have learned what my people could not learn in a thousand years, and I would gladly teach you more.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "What did Dalaran's magi learn that you didn't?", next = "xmage_dal" },
       },
@@ -667,7 +667,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light welcomes anyone who comes to it honestly.", next = "BACK", reply = "Then perhaps I will try, with you beside me, and if the Light finds nothing in me worth answering, at least it will not be for want of asking.", fx = { affinity = 2, align = { light = 2 } } },
-        { text = "Faith can't be borrowed. Find your own again first.", next = "BACK", reply = "That is fair, and probably true, and I will try to find it, though I suspect I left it somewhere in these halls a very long time ago.", fx = { align = { light = -1, order = 1 } } },
+        { text = "Faith can't be borrowed. Find your own again first.", next = "BACK", reply = "Fair, and probably true, and I will try to find it, though I suspect I left it somewhere in these halls a very long time ago.", fx = { align = { light = -1, order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -688,7 +688,7 @@ P:NPC {
         { id = "xl_default", text = "Everything. Our Queen opened the way for the Legion, and the Prince below keeps a demon in chains to hold his throne, so when I look at a warlock I see the next chapter of a very old book." },
       },
       choices = {
-        { text = "What I summon kneels to me. Your Prince never made his kneel.", next = "BACK", reply = "That is what they all say, and the Prince said it once too, before the chains he forged began to bind him as well.", fx = { align = { order = 1 } } },
+        { text = "What I summon kneels to me. Your Prince never made his kneel.", next = "BACK", reply = "They all say so, and the Prince said it once too, before the chains he forged began to bind him as well.", fx = { align = { order = 1 } } },
         { text = "Power always costs something. I pay willingly, and I would pay more.", next = "BACK", reply = "Willingly, yes, and that is what frightens me, because my people paid willingly too, and the bill came due for everyone.", fx = { align = { order = -1, light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -700,7 +700,7 @@ P:NPC {
       },
       choices = {
         { text = "The wilds don't destroy the world. Magic did.", next = "BACK", reply = "Perhaps not, but they have their own hungers, druid, and I have seen what an angry forest can do to those who wander into it.", fx = { align = { order = -1 } } },
-        { text = "There's room for both, if both are kept in check.", next = "BACK", reply = "That is wisdom, and rarer than you know, and if Malfurion had said it to us ten thousand years ago, perhaps we would not be strangers now.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "There's room for both, if both are kept in check.", next = "BACK", reply = "Wisdom, and rarer than you know, and if Malfurion had said it to us ten thousand years ago, perhaps we would not be strangers now.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -719,8 +719,8 @@ P:NPC {
         { id = "xf2_default", text = "No, I don't suppose they did. Then perhaps you understand the dead below better than I ever will, and I should ask you how to speak to them, instead of the other way around." },
       },
       choices = {
-        { text = "Leave them be. The dead have earned their peace.", next = "BACK", reply = "Then I will leave them be, and gladly. They have walked those colonnades for ten thousand years, and they have earned a little quiet.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "The dead belong to whoever has the will to use them.", next = "BACK", reply = "That is what the Prince believes, and you see where it has led him, so I will keep my own will and the dead their rest, if I can.", fx = { align = { light = -2 } } },
+        { text = "Leave them be. The dead have earned their peace.", next = "BACK", reply = "I will leave them be, and gladly. They have walked those colonnades for ten thousand years, and they have earned a little quiet.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The dead belong to whoever has the will to use them.", next = "BACK", reply = "The Prince believes the same, and you see where it has led him, so I will keep my own will and the dead their rest, if I can.", fx = { align = { light = -2 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

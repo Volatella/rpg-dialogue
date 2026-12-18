@@ -16,9 +16,9 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Do come in and stand by the door, where the draught can carry your manners away with it." },
     { id = "o_sylv_admire", when = { opinion = { sylvanas = "admire" } }, text = "I'm told you'd die for the Dark Lady. How refreshing, among all these cattle who only ever stare." },
     { id = "g_hi", text = "Do come in, and don't mind the smell. The tauren tell me it's an acquired tolerance." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still breathing. How refreshing, and how very temporary." },
+    { id = "g_back", when = { metBefore = true }, text = "Still breathing, I see. How refreshing, and how very temporary." },
     { id = "g_rise", when = { origin = "tauren_spirit_rise" }, text = "Ah, the water-carrier! You used to haul jugs past my door for the seers every morning, and now I'm told the elements speak to you. Do tell them the smell from my workshop is entirely deliberate." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and you're still breathing, which puts you well ahead of my samples. Do come in." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away} and still breathing, which puts you well ahead of my samples. Do come in." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "The tauren are whispering that one of them believed a tale of yours, and I find that terribly amusing. They're such trusting creatures, aren't they?" },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear one of your fibs was seen through up on the rises. A pity, really, because a lie should be handled with the same care as any other poison." },
   },
@@ -413,7 +413,7 @@ P:NPC {
       },
       choices = {
         { text = "Tradition has its strength. I'll respect it.", next = "BACK", reply = "It's given my family many good seasons. I'll not ask you to learn a bow, mage, only to let me keep mine.", fx = { align = { order = 1 } } },
-        { text = "A truer arrow is a truer arrow, whatever moves it.", next = "BACK", reply = "Maybe so, but it's a different arrow, and the kodo deserves the one I loosed. We'll not agree on this, I think, and that's no harm between us.", fx = { align = { order = -1 } } },
+        { text = "A truer arrow is a truer arrow, whatever moves it.", next = "BACK", reply = "Truer, perhaps, but it's a different arrow, and the kodo deserves the one I loosed. We'll not agree on this, I think, and that's no harm between us.", fx = { align = { order = -1 } } },
         { text = "Are there other Thunderhorns besides you?", next = "kin" },
       },
     },
@@ -620,7 +620,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Stand firm, friend. You always do. Come, let's train." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand firm, young one. The bluffs are high, and you could fall." },
     { id = "g_hi", text = "Stand firm, young one. The bluffs are high, and the wind is not kind to the unsteady." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, young one, and I hope you kept your stance while you were gone. Show me." },
+    { id = "g_away", when = { away = 14 }, text = "It has been {away}, young one, and I hope you kept your stance while you were gone. Show me." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown strong since you first stood in my ring, and you hold yourself steadier on the bluffs now. Remember that strength is for protecting the herd." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone in the city back down. Strength that frightens our own people protects no one, so be careful with it." },
   },
@@ -672,7 +672,7 @@ P:NPC {
       },
       choices = {
         { text = "Standing in front takes courage. I respect that.", next = "BACK", reply = "My warriors will be glad to hear that from someone who fights from behind. Do your work in the shadows, and we'll keep the enemy looking at us.", fx = { align = { honor = 1 } } },
-        { text = "The enemy you can't see is the one who wins.", next = "BACK", reply = "Maybe so, and I'll not pretend I've never been glad of a knife in the dark. But the herd needs someone it can see standing between it and the storm.", fx = { align = { honor = -1 } } },
+        { text = "The enemy you can't see is the one who wins.", next = "BACK", reply = "Perhaps, and I'll not pretend I've never been glad of a knife in the dark. But the herd needs someone it can see standing between it and the storm.", fx = { align = { honor = -1 } } },
         { text = "Must strength always be careful?", next = "careful" },
       },
     },
@@ -795,7 +795,7 @@ P:NPC {
     w_sixty = {
       lines = { { id = "ws_default", text = "Now you go where the true dangers are, into the Spire of Blackrock and the poisoned lands of the east, and you come home to guard the bluffs between. And when you're tired of that, you come back here and teach, because that's what the Ragetotem have always done." } },
       choices = {
-        { text = "I'll come back and teach the young ones.", next = "w_road", reply = "Then the herd will be safe long after both of us are gone.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll come back and teach the young ones.", next = "w_road", reply = "The herd will be safe long after both of us are gone.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I've earned the right to wander. I'll go where I please.", next = "w_road", reply = "You have earned it, and I won't argue. Come home now and then, at least.", fx = { align = { order = -1 } } },
         { text = "Back to the road.", next = "w_road" },
       },

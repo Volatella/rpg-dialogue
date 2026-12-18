@@ -333,7 +333,7 @@ P:NPC {
       lines = { { id = "lc_default", text = "Eats like three grunts, lives as long as one. Every pup that dies in training is gold gone, and I'd rather turn away ten riders than give a wolf to one fool who'll ride him into the ground." } },
       choices = {
         { text = "Good, the wolves deserve careful riders.", next = "BACK", reply = "They do. Ride him gently, and he'll carry you from here to the Thousand Needles without a whimper.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A wolf is a mount, so sell it to whoever can pay.", next = "BACK", reply = "Then go buy one from a goblin, and see how long it lasts. My wolves go to riders, not purses.", fx = { align = { order = -1 } } },
+        { text = "A wolf is a mount, so sell it to whoever can pay.", next = "BACK", reply = "Go buy one from a goblin, and see how long it lasts. My wolves go to riders, not purses.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -467,7 +467,7 @@ P:NPC {
     stance_ber = {
       lines = { { id = "sb_default", text = "It costs you your guard, because you'll take more from every blow while you deal more with every swing. That's why I don't like it much, and why I make sure every warrior I send to Fray Island knows how to step back out of it." } },
       choices = {
-        { text = "Then I'll step out of it before the rage owns me.", next = "BACK", reply = "Good, and do it early, because it never feels like the right time.", fx = { align = { order = 1 } } },
+        { text = "Then I'll step out of it before the rage owns me.", next = "BACK", reply = "Do it early, because it never feels like the right time.", fx = { align = { order = 1 } } },
         { text = "If the rage owns me, so much the worse for them.", next = "BACK", reply = "The Legion loved to hear orcs talk like that. Think on why.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

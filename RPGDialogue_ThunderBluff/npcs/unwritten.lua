@@ -369,7 +369,7 @@ P:NPC {
       lines = { { id = "w5_bridges2_l", text = "That the tauren survived for a thousand years before the Horde. We did not need orcs to teach us war, or the dead to teach us magic. Magatha remembers. When the city is full of strangers and the tauren are guests in their own lodges, the others will remember too." } },
       choices = {
         { text = "The tauren should look to themselves first.", next = "BACK", reply = "So you listen. That is more than most. Speak with Magatha, if you have the courage.", fx = { align = { order = -1 } } },
-        { text = "Cairne is right. The Horde is the tauren's strength.", next = "BACK", reply = "Then go and walk on his bridges, and see how long the orcs remember they owe us.", fx = { align = { order = 1 } } },
+        { text = "Cairne is right. The Horde is the tauren's strength.", next = "BACK", reply = "Walk on his bridges, then, and see how long the orcs remember they owe us.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -471,7 +471,7 @@ P:NPC {
       lines = { { id = "yhate_x", text = "They tore down the trees my grandfather prayed beneath. The Bloodhoof traded with them anyway. Should a tribe make peace with those who wounded the land, or fight them always?" } },
       choices = {
         { text = "Fight them. The land must be defended.", next = "BACK", reply = "Hmph. You are not as soft as you look.", fx = { align = { honor = 1 } } },
-        { text = "Trade. Peace serves the tribe better.", next = "BACK", reply = "That is Cairne's answer. It is not mine.", fx = { align = { honor = -1 } } },
+        { text = "Trade. Peace serves the tribe better.", next = "BACK", reply = "Cairne would say so. It is not mine.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -737,7 +737,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome, friend. Have you brought cloth for the Horde? You always do your part." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Have you brought cloth for the Horde? Or have you come empty-handed again?" },
     { id = "g_default", text = "Welcome, friend. Have you brought cloth for the Horde's need?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and with full packs, I hope." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, traveller, with full packs, I hope." },
   },
   start = "hello",
   nodes = {
@@ -766,7 +766,7 @@ P:NPC {
     x7_where2 = {
       lines = { { id = "x7_where2_l", text = "I wash every bolt in the lake below the bluff before it goes anywhere, three times, so whatever it was, it is the Horde's now. A brave's cloak should carry no memory but the brave's own." } },
       choices = {
-        { text = "Cloth taken from enemies serves the Horde best.", next = "BACK", reply = "It does. The Horde makes good use of what its enemies leave behind.", fx = { align = { honor = -1 } } },
+        { text = "Cloth taken from enemies serves the Horde best.", next = "BACK", reply = "The Horde makes good use of what its enemies leave behind.", fx = { align = { honor = -1 } } },
         { text = "I'd sooner give cloth I came by honestly.", next = "BACK", reply = "A good thought, and the tribe will remember it. Cloth that is bought or woven counts double in my heart, if not on the ledger.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
@@ -885,7 +885,7 @@ P:NPC {
     third = "{name} met Senior Sergeant Taiga, who recruits for the war effort in Thunder Bluff.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, soldier, and standing tall! The Horde needs more like you, and Thunder Bluff is proud to call you one of its own." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "At ease, soldier, and stand tall! The Horde needs more like you, and Thunder Bluff is proud to call you one of its own." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At the banner again? If you've come to help the war effort, do it, and if you haven't, stop blocking it." },
     { id = "g_default", text = "You there! The Horde needs strong arms and full wagons. Will you answer?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, soldier. Ready to do your part?" },
@@ -1076,7 +1076,7 @@ P:NPC {
     ygrim = {
       lines = { { id = "ygrim_x", text = "I named no one, traveller. But Magatha's people come and go at strange hours, and I see it. Should I tell the High Chieftain, or trust his judgement and say nothing?" } },
       choices = {
-        { text = "Tell him. A watcher's duty is to report.", next = "BACK", reply = "Then I will, at the next council, and he may laugh at me if he wishes.", fx = { align = { order = 1 } } },
+        { text = "Tell him. A watcher's duty is to report.", next = "BACK", reply = "Very well; I will, at the next council, and he may laugh at me if he wishes.", fx = { align = { order = 1 } } },
         { text = "Say nothing yet. Watch until you're sure.", next = "BACK", reply = "Patience. Yes. A Bluffwatcher has plenty of that.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1214,7 +1214,7 @@ P:NPC {
     yson = {
       lines = { { id = "yson_x", text = "He asks me every season. Should a father forbid the path he chose himself, or let his son walk it?" } },
       choices = {
-        { text = "Let him walk it. It's his choice to make.", next = "BACK", reply = "Then I will. The Earth Mother will watch over him, as she watched over me.", fx = { align = { order = -1 } } },
+        { text = "Let him walk it. It's his choice to make.", next = "BACK", reply = "So be it, and the Earth Mother will watch over him, as she watched over me.", fx = { align = { order = -1 } } },
         { text = "Forbid it. A father's word should guide him.", next = "BACK", reply = "Perhaps. But he is stubborn, as I was. We shall see.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

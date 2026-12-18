@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_overheard", when = { overheard = "ex_garthok_orgnil" }, text = "You heard Orgnil and me. Kul Tiras or the Burning Blade, Razor Hill will need strong arms either way, so keep yours ready." },
     { id = "g_barracks", text = "Speak quickly, {class}. Razor Hill has work, and an orc proves himself with his axe, not his mouth." },
     { id = "g_back", when = { metBefore = true }, text = "Report, grunt, and keep it short." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and Razor Hill kept its watch without you, as the Horde always does. Now you're back, so make yourself useful." },
+    { id = "g_away", when = { away = 14 }, text = "Razor Hill kept its watch without you for {away}, as the Horde always does. Now you're back, so make yourself useful." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You left here a recruit and came back looking like a warrior of the Horde. Good, because I have harder work for you now, and harder blood to spill." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word is you put the fear into somebody around here without spilling blood. Durotar respects that, and so do I." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The grunts tell me you've been doing work for Razor Hill, and doing it properly. Keep that up and you'll have a name here." },
@@ -57,7 +57,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I'll take anyone's report if it's accurate. The Silver Hand guarded the camps my people were penned in, and I swore I'd never take an order from that glow again. I won't have to, since you take orders from me. Keep it that way." } },
       choices = {
-        { text = "I take your orders, commander. For the Horde.", next = "BACK", reply = "That's the only answer that keeps you in my barracks. Lok'tar, paladin.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I take your orders, commander. For the Horde.", next = "BACK", reply = "Good. It's the only answer that keeps you in my barracks. Lok'tar, paladin.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I follow the Light first, commander, then your orders.", next = "BACK", reply = "Then make sure the Light points the same way I do, because if it ever doesn't, we'll have words. Dismissed.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -77,7 +77,7 @@ P:NPC {
         { id = "xmage_default", text = "On the walls at Tiragarde Keep, where the humans think stone will save them. Burn their banners and their supply carts, and leave the peasants on the road alone, because the Warchief wants Durotar held, not salted." },
       },
       choices = {
-        { text = "Soldiers and supplies only. The peasants I'll leave be.", next = "BACK", reply = "That's the Warchief's will, and it's mine too. Burn the barracks, break the cannons, and let the farmers go home and tell their lords what Razor Hill can do.", fx = { align = { honor = 1 } } },
+        { text = "Soldiers and supplies only. The peasants I'll leave be.", next = "BACK", reply = "The Warchief wills it, and so do I. Burn the barracks, break the cannons, and let the farmers go home and tell their lords what Razor Hill can do.", fx = { align = { honor = 1 } } },
         { text = "Fire doesn't choose sides on the road. Neither will I.", next = "BACK", reply = "Every peasant you burn, you answer for, because Thrall won't have Durotar salted. Choose your fire carefully, mage.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -269,7 +269,7 @@ P:NPC {
         { id = "ha_default", text = "Cold, and they didn't pretend otherwise. Their priestess kept her word to Thrall for as long as the demons lived, and when Archimonde fell she sent us out of her forest, and a truce made for one war is only good for that war." },
       },
       choices = {
-        { text = "A truce kept is honor enough. They owe us nothing.", next = "BACK", reply = "That's how I see it, and how Thrall sees it. They kept their word, and an orc can respect that in an enemy.", fx = { align = { honor = 1 }, opinion = { night_elves = "respect" } } },
+        { text = "A truce kept is honor enough. They owe us nothing.", next = "BACK", reply = "Thrall sees it the same way. They kept their word, and an orc can respect that in an enemy.", fx = { align = { honor = 1 }, opinion = { night_elves = "respect" } } },
         { text = "We bled on their mountain. They owe us timber for it.", next = "BACK", reply = "Plenty of my grunts say the same, and I don't stop them. But blood sold by the barrel isn't a warrior's, it's a merchant's, so don't say it in my barracks too loudly.", fx = { align = { honor = -1 }, opinion = { night_elves = "distrust" } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -477,7 +477,7 @@ P:NPC {
     { id = "g_zelk_soured", when = { class = "WARLOCK", thread = { id = "lock_zelk", state = "soured" } }, text = "Zelk's admirer, in daylight at least. Say what you've come to say and be on the road before the sun goes down." },
     { id = "g_bb_resolved", when = { thread = { id = "burning_blade", state = "resolved" } }, text = "Word came down from Orgrimmar that the Warchief has heard the whole tale of the Blade from you, from the valley caves to the Cleft of Shadow. Good; I'll keep watching the hills, and he can watch the smiling ones in his own city." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. Any word from the canyons, or any blood on your blade?" },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the Blade hasn't rested in that time, so neither have I, and my back has the knots to prove it. Tell me what you saw out there." },
+    { id = "g_away", when = { away = 14 }, text = "The Blade hasn't rested in the {away} you've been out there, so neither have I, and my back has the knots to prove it. Tell me what you saw." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told one of your stories didn't hold up in Razor Hill. The Blade lie for a living, and I've learned to listen hardest to the ones who smile." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked somebody round recently, which is a useful talent. Use it on the right people and you'll make a fine hunter of cultists." },
   },
@@ -496,7 +496,7 @@ P:NPC {
         { id = "dd_gz_default", text = "Good, though the Blade will raise another like him, because there's always some fool who thinks a demon will make him strong. Neeru Fireblade will want to hear it from you himself, so tell him in Orgrimmar." },
       },
       choices = {
-        { text = "Then I'll kill the next one too, and the one after.", next = "BACK", reply = "That's the only answer that works with them, and I've been giving it for years. Welcome to the hunt.", fx = { align = { order = 1 } } },
+        { text = "Then I'll kill the next one too, and the one after.", next = "BACK", reply = "It's the only answer they understand, and I've been giving it for years. Welcome to the hunt.", fx = { align = { order = 1 } } },
         { text = "Killing the summoners won't end it. Something feeds them.", next = "BACK", reply = "Something does, and I mean to find out what, but until I do, a dead warlock is a warlock who isn't summoning. Keep your eyes open.", fx = { align = { order = -1 } } },
         { text = "Who is Neeru Fireblade to you?", next = "dd_gazzuz2" },
       },
@@ -576,7 +576,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Patiently, the same way I do. They hide among us and smile, so you'll mend some of them without knowing it, but sooner or later one will ask you for a prayer you won't give, and then you'll know who to send to me." } },
       choices = {
-        { text = "I'll heal anyone, and send you the ones who refuse mercy.", next = "BACK", reply = "That's a priest who understands the work. Heal them, and send me the liars.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll heal anyone, and send you the ones who refuse mercy.", next = "BACK", reply = "Now there's a priest who understands the work. Heal them, and send me the liars.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll find them myself and end them, same as you.", next = "BACK", reply = "Then we're of one mind, priest. Find them, and I'll help you end them.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -625,7 +625,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Slower than they'd like. Where they work their demon magic the scrub dies and the scorpids go mad, and I've seen the ground around their caves gone black." } },
       choices = {
-        { text = "Even cultists can be turned back to the Horde.", next = "BACK", reply = "Maybe some, if they're caught early. I've seen it happen once, and I'll hope for more.", fx = { align = { light = 1 } } },
+        { text = "Even cultists can be turned back to the Horde.", next = "BACK", reply = "Some, if they're caught early. I've seen it happen once, and I'll hope for more.", fx = { align = { light = 1 } } },
         { text = "Root them out, every last one of them.", next = "BACK", reply = "Every last one, and I'll lead the way myself. Skull Rock will be empty by the time we're done.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -764,7 +764,7 @@ P:NPC {
     { id = "g_word_angered", when = { word = "angered" }, text = "Somebody came through here grumbling about you, and they drank a good deal while they did it. Whatever you said to them, keep it outside my door." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk say you've been doing good work around Razor Hill, and that's worth a free mug. Only the one, mind." },
     { id = "g_fl", when = { flirt = true, chance = 0.4, ["not"] = { npcFlagBefore = "grosk_fl_no" } }, text = "Sit down. You're the best thing that's come in off the rocks all day, which isn't much of a compliment in Durotar, but it's the best one I've got." },
-    { id = "g_fl_yes", when = { flirt = true, chance = 0.5, npcFlagBefore = "grosk_fl_yes" }, text = "Back again, and I shook your blanket out twice for scorpids this time. Don't read anything into that, though you're welcome to." },
+    { id = "g_fl_yes", when = { flirt = true, chance = 0.5, npcFlagBefore = "grosk_fl_yes" }, text = "Welcome in, and I shook your blanket out twice for scorpids this time. Don't read anything into that, though you're welcome to." },
     { id = "g_fl_no", when = { flirt = true, chance = 0.3, npcFlagBefore = "grosk_fl_no" }, text = "Bed and ale and nothing else, I remember. I've kept my mouth shut about the rest, which is harder than it looks." },
   },
 
@@ -785,7 +785,7 @@ P:NPC {
         { id = "dd_tir_benedict", when = { killed = { name = "Benedict" } }, text = "He has, and Benedict's head is the reason. The grunts have been loud ever since you came back from Tiragarde, and loud grunts drink, which suits me better than any medal." },
       },
       choices = {
-        { text = "They built a fort on our coast. They earned every arrow.", next = "BACK", reply = "That's how the barracks sees it too, and I won't argue with paying customers. Durotar was empty rock when we came, and it's ours now.", fx = { align = { light = -1 } } },
+        { text = "They built a fort on our coast. They earned every arrow.", next = "BACK", reply = "The barracks sees it that way too, and I won't argue with paying customers. Durotar was empty rock when we came, and it's ours now.", fx = { align = { light = -1 } } },
         { text = "Some of them were only sailors. I take no joy in it.", next = "BACK", reply = "Softer than the grunts, but I don't hold it against you. I've buried enough of my own to know a dead sailor leaves someone waiting too.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else, Grosk.", next = "BACK" },
       },
@@ -794,7 +794,7 @@ P:NPC {
       lines = { { id = "fl_default", text = "I can, but I save it, because Durotar doesn't give a man much to smile about. Then you walk in with the red dust on your boots, and I find I've spent a whole day's ration of it on you." } },
       choices = {
         { text = "Razor Hill is safe because of good folk.", next = "BACK", reply = "It is. Gar'Thok sees to it.", fx = { align = { order = 1 } } },
-        { text = "Razor Hill's only safe because nobody bothers with it.", next = "BACK", reply = "Then go somewhere more exciting.", fx = { align = { order = -1 } } },
+        { text = "Razor Hill's only safe because nobody bothers with it.", next = "BACK", reply = "Go somewhere more exciting.", fx = { align = { order = -1 } } },
         { text = "Then I'll come by often and use them all up.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "grosk_fl_yes" }, clear = { "grosk_fl_no" } } } },
         { text = "Is that an orc's idea of sweet talk?", next = "fl_sweet" },
         { text = "In the camps, nobody had time for this, Grosk.", next = "fl_camps", when = { race = "Orc" } },
@@ -813,7 +813,7 @@ P:NPC {
       lines = { { id = "flc_default", text = "No, we didn't, and plenty of us walked out of those gates knowing nothing but how to fight and how to work. The Warchief gave us our freedom, so I'm spending a little of it to tell you you've a fine, fierce look about you, and I'll stop there before I make a fool of myself." } },
       choices = {
         { text = "Don't stop, Grosk. You're doing fine.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "grosk_fl_yes" }, clear = { "grosk_fl_no" } } } },
-        { text = "Keep your freedom for the ale, Grosk.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "grosk_fl_no" }, clear = { "grosk_fl_yes" } } }, reply = "Fair enough. The ale never complains about how I spend my evenings." },
+        { text = "Keep your freedom for the ale, Grosk.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "grosk_fl_no" }, clear = { "grosk_fl_yes" } } }, reply = "Ha. The ale never complains about how I spend my evenings." },
       },
     },
     fl_yes = {
@@ -827,7 +827,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The old ones mind. They saw that light on the Silver Hand's knights at the camps and they don't forget. The young ones only stare. Pay for your bed, keep the glow down after dark, and nobody will start anything in my inn." } },
       choices = {
-        { text = "I'll keep it down. They've reason to remember.", next = "BACK", reply = "Good, and they'll thank you for it in their own way, probably with a grunt. Pay for the bed, and sleep well.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep it down. They've reason to remember.", next = "BACK", reply = "They'll thank you for it in their own way, probably with a grunt. Pay for the bed, and sleep well.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll not hide what I am for anyone's comfort.", next = "BACK", reply = "Then don't, but don't expect them to like it. I'll keep the peace, and you keep the bed.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -845,7 +845,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The Kul Tirans at Tiragarde Keep, with their muskets and their sour faces, and the quilboar of Razormane Grounds, who smell worse but shoot less. Gar'Thok keeps the grunts busy against both, so the warriors who sleep here come in bruised and leave before dawn." } },
       choices = {
-        { text = "I'll take the fight to Tiragarde Keep, Grosk.", next = "BACK", reply = "Good, and bring back their muskets if you can. The grunts love showing them off.", fx = { align = { honor = 1 } } },
+        { text = "I'll take the fight to Tiragarde Keep, Grosk.", next = "BACK", reply = "Then bring back their muskets if you can. The grunts love showing them off.", fx = { align = { honor = 1 } } },
         { text = "I'll fight whoever pays best, Kul Tiran or quilboar.", next = "BACK", reply = "Whoever pays best is usually Gar'Thok, so you'll be busy. Come back hungry.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -857,8 +857,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Boar ribs, mostly, and scorpid tails when they've been clever enough to cut the sting out first. Your {pet} can have the bones. Every beast that comes through my door gets the bones, and I've never had one bite the hand that throws them." },
       },
       choices = {
-        { text = "I'll bring you game, Grosk. Razor Hill should eat well.", next = "BACK", reply = "That's a good grunt, and I'll make you a fine stew for it. Razor Hill thanks you.", fx = { align = { honor = 1 } } },
-        { text = "My game goes to whoever pays the most.", next = "BACK", reply = "Then the inn eats boar ribs again. Suit yourself, but my stew will miss you.", fx = { align = { honor = -1 } } },
+        { text = "I'll bring you game, Grosk. Razor Hill should eat well.", next = "BACK", reply = "Good on you, grunt, and I'll make you a fine stew for it. Razor Hill thanks you.", fx = { align = { honor = 1 } } },
+        { text = "My game goes to whoever pays the most.", next = "BACK", reply = "The inn eats boar ribs again, then. Suit yourself, but my stew will miss you.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -881,7 +881,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair rules. My little friend sleeps outside.", next = "BACK", reply = "Fair indeed. You're welcome here, and so is it, as long as it's outside. Sleep well.", fx = { align = { order = 1 } } },
-        { text = "What's mine goes where I go, innkeeper.", next = "BACK", reply = "Then the bucket stays by the door, and you'll be paying for any scorch marks. Mind it.", fx = { align = { order = -1 } } },
+        { text = "What's mine goes where I go, innkeeper.", next = "BACK", reply = "The bucket stays by the door, and you'll be paying for any scorch marks. Mind it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -990,7 +990,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, friend! Sit down, and I mean it this time, because the fire's been waiting for you and so have I." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Throm-ka. Sit if you like, or go if you'd rather. The road doesn't care, and today, neither do I." },
     { id = "g_fire", text = "Throm-ka. Sit, if you're not in a hurry. If you are, sit anyway; the road will keep." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are you? Sit down; the fire remembers you." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again, are you? Sit down; the fire remembers you." },
   },
 
   notice = {
@@ -1007,7 +1007,7 @@ P:NPC {
         { id = "dd_kt_default", text = "More than I like to admit. The marines march the same way the camp guards did, and they shout the same orders, so when I see their banner I'm a slave again for a breath. Then I remember the keys are gone, and that some of them fell to people like you." },
       },
       choices = {
-        { text = "Every one I put down is one less hand on a key.", next = "BACK", reply = "That's how it feels, though I know it isn't quite true. Still, I'll write it down that way tonight, because I'd like to sleep.", fx = { align = { honor = -1 } } },
+        { text = "Every one I put down is one less hand on a key.", next = "BACK", reply = "It feels that way, though I know it isn't quite true. Still, I'll write it down that way tonight, because I'd like to sleep.", fx = { align = { honor = -1 } } },
         { text = "They aren't the camp guards, Brakk. Those men are gone.", next = "BACK", reply = "You're right, and I know it with my head, if not with my gut. Thank you for saying it plainly; I'll try to remember it.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else, Brakk.", next = "BACK" },
       },
@@ -1056,7 +1056,7 @@ P:NPC {
         { id = "xmage_default", text = "Every night in Durotar, when the wind comes off the sea and my flint won't strike. But I've noticed the mages who travel by spell never see much of the land, and a camp fire you work for is one you remember." },
       },
       choices = {
-        { text = "Then I'll walk the road, and learn it properly.", next = "BACK", reply = "That's the way, and you'll be glad of it. Walk from here to Sen'jin and back, and you'll know more of Durotar than most grunts ever will.", fx = { align = { order = 1 } } },
+        { text = "Then I'll walk the road, and learn it properly.", next = "BACK", reply = "Good, you'll be glad of it. Walk from here to Sen'jin and back, and you'll know more of Durotar than most grunts ever will.", fx = { align = { order = 1 } } },
         { text = "I'd sooner be warm than wise.", next = "BACK", reply = "Ha! Honest, and I respect that. Sit closer to the fire, then, and I'll do the wandering for both of us.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1064,7 +1064,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "That it's never as empty as it looks, because there's always a raptor in the scrub or a quilboar behind the rock. The orcs call it barren, but I've filled three journals with what lives here." } },
       choices = {
-        { text = "Then somebody should protect it, instead of just enduring it.", next = "BACK", reply = "Maybe someone should, and maybe you're the one. I just write it down, and leave the protecting to braver folk.", fx = { align = { light = 1 } } },
+        { text = "Then somebody should protect it, instead of just enduring it.", next = "BACK", reply = "Somebody should, and maybe you're the one. I just write it down, and leave the protecting to braver folk.", fx = { align = { light = 1 } } },
         { text = "Whatever lives here had better learn to fight.", next = "BACK", reply = "Everything here fights, every day, and that's what makes it worth writing about. Durotar breeds fighters.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

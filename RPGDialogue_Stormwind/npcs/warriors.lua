@@ -235,7 +235,7 @@ P:NPC {
       lines = { { id = "an_default", text = "They should, and they don't, and saying so in Old Town costs nothing, which is exactly what it buys. Train hard instead; you're cheaper than a regiment." } },
       choices = {
         { text = "The crown should make them pay.", next = "BACK", reply = "They should, and it will be a long day before they do. Until then, every recruit I train is one less soldier the crown has to pay for.", fx = { align = { order = 1 } } },
-        { text = "Then the people should stop waiting on nobles.", next = "BACK", reply = "That is the bravest kind of thinking, and the most tiring. Train hard, and you will be part of what the people do instead.", fx = { align = { order = -1 } } },
+        { text = "Then the people should stop waiting on nobles.", next = "BACK", reply = "The bravest kind of thinking, and the most tiring. Train hard, and you will be part of what the people do instead.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -275,7 +275,7 @@ P:NPC {
     empyrean_guard = {
       lines = { { id = "eg_default", text = "Then they were guards first and fighters second, which is the right order. You've no one to guard now, I take it; Stormwind has more people needing it than it has guards, if you're looking." } },
       choices = {
-        { text = "Then I'll guard what I can here.", next = "BACK", reply = "That is the right answer, and Stormwind has more than enough to keep your blade busy. Welcome.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Then I'll guard what I can here.", next = "BACK", reply = "The right answer, and Stormwind has more than enough to keep your blade busy. Welcome.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I'll choose what I guard, not Stormwind.", next = "BACK", reply = "Then choose carefully, because the choosing is the guard's whole duty. I've known sellswords who guarded whoever paid last, and none of them grew old.", fx = { align = { order = -1 } } },
       },
     },
@@ -391,7 +391,7 @@ P:NPC {
       },
       choices = {
         { text = "A spirit of the Horde, asking for Alliance warriors?", next = "ws_spirit_why" },
-        { text = "You taught me well enough to outgrow you.", next = "BACK", reply = "That is the only praise a trainer really wants. Thank you, though I'll pretend I didn't hear it.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "You taught me well enough to outgrow you.", next = "BACK", reply = "The only praise a trainer really wants. Thank you, though I'll pretend I didn't hear it.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I taught myself the rest out there.", next = "BACK", reply = "You did, and the field is a harsher teacher than I am. I only hope it didn't teach you to stop listening.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -412,7 +412,7 @@ P:NPC {
     ws_gnome = {
       lines = { { id = "wsg_default", text = "They are wrong, and they tell you because they have never fought something that wanted to bite their knees. A gnome's stance is low and hard to topple, and Corbin will tell you the same at greater volume, so don't let them talk you out of the front rank." } },
       choices = {
-        { text = "Then I'll take the front rank and hold it.", next = "BACK", reply = "Good, and the tall ones behind you will learn to duck.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Then I'll take the front rank and hold it.", next = "BACK", reply = "The tall ones behind you will learn to duck.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'd rather fight from the flanks where I'm clever.", next = "BACK", reply = "That's sensible, and a little sad. The front rank needs clever people more than anywhere.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -849,7 +849,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I trust the ones who tell me before they cast, and I don't stand in front of the others twice. A line is only as strong as the trust behind it, and that goes for the ones throwing fire as well as the ones holding shields." } },
       choices = {
         { text = "I'll always warn the line before I cast.", next = "BACK", reply = "Then I'll stand in front of you without a second thought. The last mage who trained here set my cloak alight twice.", fx = { align = { honor = 1 } } },
-        { text = "The line can watch out for itself, Ander.", next = "BACK", reply = "Then the line won't stand in front of you twice. Remember that the next time you need it.", fx = { align = { honor = -1 } } },
+        { text = "The line can watch out for itself, Ander.", next = "BACK", reply = "The line won't stand in front of you twice. Remember that the next time you need it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -857,7 +857,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "By staying behind it and keeping it standing, and by never stepping forward when you're needed back. The line holds because everyone knows their place in it." } },
       choices = {
-        { text = "Then I'll keep my place and keep them standing.", next = "BACK", reply = "That's the right answer, and the hardest to keep when someone's screaming. Keep it anyway.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll keep my place and keep them standing.", next = "BACK", reply = "Right answer, and the hardest to keep when someone's screaming. Keep it anyway.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If someone's falling, I'll step forward. Lines can bend.", next = "BACK", reply = "Lines can bend, aye, but they break more easily than you'd think. Step forward if you must, but know who's behind you.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -962,7 +962,7 @@ P:NPC {
       lines = { { id = "lw_default", text = "Especially them. Stoutmantle holds Westfall with men the crown forgot, and I think about that every time I see the House of Nobles' carriages roll past.", fx = { learn = { "westfall" } } } },
       choices = {
         { text = "The crown should send soldiers.", next = "BACK", reply = "They should, and they won't, not until the nobles feel it in their own purses. Until then, Stoutmantle holds.", fx = { align = { order = 1 } } },
-        { text = "The farmers are better off without the crown.", next = "BACK", reply = "That's a dangerous thing to say in Old Town, and maybe a true one. Gryan Stoutmantle certainly seems to think so.", fx = { align = { order = -1 } } },
+        { text = "The farmers are better off without the crown.", next = "BACK", reply = "Dangerous words in Old Town, and maybe true ones. Gryan Stoutmantle certainly seems to think so.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -1017,7 +1017,7 @@ P:NPC {
       big = true,
       lines = { { id = "agb_default", text = "She would, and she'd mean it, and she's got the scars to show what it costs. A warrior in Berserker Stance has stopped thinking about who's behind them, and I'll teach you to use it, because you should know every stance, but I'll not pretend I like it." } },
       choices = {
-        { text = "I'll keep it for when nobody is behind me.", next = "BACK", reply = "That's the right use for it, and the rarest. I'd trust you with the line, then.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep it for when nobody is behind me.", next = "BACK", reply = "The right use for it, and the rarest. I'd trust you with the line, then.", fx = { align = { honor = 1 } } },
         { text = "Corbin's right. Sometimes the fight is all that matters.", next = "BACK", reply = "Sometimes, aye, and then you'll find out who was standing behind you after all. I hope it's no one.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Ander.", next = "BACK" },
       },
@@ -1032,7 +1032,7 @@ P:NPC {
     ag_nelf = {
       lines = { { id = "agn_default", text = "You do, and beautifully, and then the satyrs come out of the trees all at once and someone has to stand still. I'm not asking you to fight like a human, only to know where the line is when it's needed, even if it's only you and a tree." } },
       choices = {
-        { text = "Then I'll be the one who stands still.", next = "BACK", reply = "Good, and the trees will thank you, in whatever way trees do.", fx = { align = { order = 1 } } },
+        { text = "Then I'll be the one who stands still.", next = "BACK", reply = "Then the trees will be grateful, in whatever way trees are.", fx = { align = { order = 1 } } },
         { text = "Moving is how my people survive, Ander.", next = "BACK", reply = "It's how they've survived for ten thousand years, so I'll not argue. Just don't leave a gap.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

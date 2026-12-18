@@ -31,7 +31,7 @@ P:NPC {
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You've been in and out of Refuge Pointe and nothing's gone missing from the stores, and I can't say that of the last three sellswords Stromgarde sent me. Come in, then." },
     { id = "g_tent", text = "Captain Nials. Make it quick; the highlands don't wait, and neither do I." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the hills, are you? What did you find?" },
-    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You've been gone {away}, and the highlands haven't got any quieter. Tell me you're back to stay a while." },
+    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Not a word from you in {away}, and the highlands haven't got any quieter. Tell me you're back to stay a while." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd stopped expecting you after {away} away, and I'm glad I was wrong. The Pointe needs everyone it can get, so get your kit squared away." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened up since we last spoke, I can see it. Good, because the Syndicate and the ogres haven't softened any." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you leaned on someone here at the Pointe. Do that to the Syndicate all you like, but my people are on your side." },
@@ -453,7 +453,7 @@ P:NPC {
     priest_badges = {
       lines = { { id = "pba_default", text = "The families need their dead back, and a blessing is the next best thing. Bless them, and I'll write in every letter that a priest stood over each one." } },
       choices = {
-        { text = "Every one.", next = "BACK", reply = "Thank you. The families will know their sons were blessed, and that will mean more than you think.", fx = { affinity = 3, align = { light = 2 }, standing = { refuge_pointe = 2 } } },
+        { text = "Every one.", next = "BACK", reply = "Every one? Then the families will know their sons were blessed, and that will mean more than you think.", fx = { affinity = 3, align = { light = 2 }, standing = { refuge_pointe = 2 } } },
         { text = "The dead are past blessing, Captain. Your words are for the living.", next = "BACK", reply = "For the living, then, which is who I'm writing to. Say the words anyway, if only for their mothers.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -753,7 +753,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "On the wall, when the ogres come, and in the yard after, when the young ones come back from the Witherbark with poisoned cuts. Tor'gan, our shaman, does what he can, but he's one troll and he spends half his days on old Gor'mul, and I won't lose a warrior because the shaman was busy elsewhere." } },
       choices = {
         { text = "Then I'll stand on the wall with your warriors.", next = "BACK", reply = "Good. I'd sooner have one priest on the wall beside my grunts than three of them waiting in the infirmary.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Gor'mul is past saving. Tor'gan should spend himself on the living.", next = "BACK", reply = "Maybe so, but Gor'mul is ours, and we don't give up on our own. Tor'gan will tend him, and you'll tend the rest.", fx = { align = { honor = -1 } } },
+        { text = "Gor'mul is past saving. Tor'gan should spend himself on the living.", next = "BACK", reply = "He's past saving, aye, but Gor'mul is ours, and we don't give up on our own. Tor'gan will tend him, and you'll tend the rest.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, chieftain.", next = "BACK" },
       },
     },
@@ -1125,7 +1125,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend come back! Sit, sit, mon, Zengu always be glad to see a hunter with patience, and you be one of de best." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, mon. Zengu be patient, like a good hunter, but Zengu's patience be gettin' thin with you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ya come creepin' round again, mon. Zengu be patient, like a good hunter, but Zengu's patience be gettin' thin with you." },
     { id = "g_hunt", text = "Sit, sit. Zengu be patient, mon, like a good hunter always be." },
   },
 
@@ -1422,8 +1422,8 @@ P:NPC {
     dd_arms = {
       lines = { { id = "dd_arms_default", text = "Some nights they come home whole, and some nights they don't. My people sing for the hunt and for the rain, but the orcs sing for the ones who fought beside them, and I have come to think it is the same song in a different hide." } },
       choices = {
-        { text = "A warrior's deeds should be sung. It keeps them honest.", next = "BACK", reply = "Then I hope they sing yours for a long time, and truly. Walk with the Earth Mother.", fx = { align = { honor = 1 } } },
-        { text = "Songs are for the living. I fight for what it gets me.", next = "BACK", reply = "That is an honest answer, and a lonely one. The fire is here when you change your mind.", fx = { align = { honor = -1 } } },
+        { text = "A warrior's deeds should be sung. It keeps them honest.", next = "BACK", reply = "May they sing yours for a long time, and truly. Walk with the Earth Mother.", fx = { align = { honor = 1 } } },
+        { text = "Songs are for the living. I fight for what it gets me.", next = "BACK", reply = "An honest answer, and a lonely one. The fire is here when you change your mind.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Adegwa?", next = "BACK" },
       },
     },
@@ -1462,7 +1462,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The Witherbark, mostly, because their witch doctors chant from the hills at night and the grunts swear the chanting gives them nightmares. If you could quiet those voices, I'd sleep better, and so would every soldier in this fort." } },
       choices = {
-        { text = "I'll face those witch doctors and drive them off.", next = "BACK", reply = "Then go with my blessing, and come back to rest. The grunts will sleep easier for it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll face those witch doctors and drive them off.", next = "BACK", reply = "Go with my blessing, and come back to rest. The grunts will sleep easier for it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll turn their own curses back on them, quietly.", next = "BACK", reply = "Quietly, then, and the grunts will never know what saved them. Come to me after, and I will burn sage over you before you sleep.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

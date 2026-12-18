@@ -25,7 +25,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and stronger, I see. You're one of the very few I'm pleased to see on these stairs." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Stronger, I see. You're one of the very few I'm pleased to see on these stairs." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Speak quickly, because the candles are dear and my patience with you is dearer." },
     { id = "g_default", text = "Speak, if you have something worth the breath; the candles down here are dear, and so is my patience." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Still in one piece, I see, which pleases me, because the weak ones rarely stay that way for long." },
@@ -329,7 +329,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep what I saw to myself.", next = "BACK", reply = "The cellar remembers its friends, and its enemies longer.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "I think the guard should know about this.", next = "END", reply = "Then go and tell them, and see how quickly the guard forgets they ever heard it. Mind the stairs on your way out.", fx = { affinity = -2, align = { order = 1 } } },
+        { text = "I think the guard should know about this.", next = "END", reply = "Tell them, by all means, and see how quickly the guard forgets they ever heard it. Mind the stairs on your way out.", fx = { affinity = -2, align = { order = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -475,7 +475,7 @@ P:NPC {
       },
       choices = {
         { text = "Some knowledge is better left alone.", next = "BACK", reply = "You may be right, and you'll certainly sleep better for it. I envy you a little.", fx = { align = { light = 1 } } },
-        { text = "Then I'll look closer than anyone.", next = "BACK", reply = "Good, and write down what you see, because I'd like to read it someday.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then I'll look closer than anyone.", next = "BACK", reply = "Do, and write down what you see, because I'd like to read it someday.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -683,11 +683,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and you found your way without a lantern. You've a gift for the dark, and I'm glad of you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found your way without a lantern. You've a gift for the dark, and I'm glad of you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Watch where you step, and take your lesson quickly, because the bolts don't like you either." },
     { id = "g_default", text = "Mind the bolt by your foot; it doesn't like to be trodden on, and neither do I." },
     { id = "g_tailor", when = { profession = { name = "Tailoring", min = 200 } }, text = "A tailor with steady hands, come down at last. Sit, and I'll show you what the shadow does to a thread." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and you've found your way in the dark without a lantern. You're learning." },
+    { id = "g_back", when = { metBefore = true }, text = "No lantern again, and you still found your way in the dark. You're learning." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Night upstairs, is it? It's always night down here, which is very good for the work." },
   },
 
@@ -822,7 +822,7 @@ P:NPC {
         { id = "cf_default", text = "Shadow is quiet, and fel is not; it hums against your fingers like something hungry, and the thread wants to go its own way. Some of my old pupils work it gladly, and I wish them luck and very clean hands." },
       },
       choices = {
-        { text = "Fel's too far. You're right to refuse it.", next = "BACK", reply = "Thank you. Some of my old pupils didn't agree, and they're not pupils anymore.", fx = { align = { light = 1 } } },
+        { text = "Fel's too far. You're right to refuse it.", next = "BACK", reply = "Some of my old pupils didn't agree, and they're not pupils anymore.", fx = { align = { light = 1 } } },
         { text = "Cloth is cloth. A master works whatever comes.", next = "BACK", reply = "A master works what's safe to work. Fel isn't, not for me.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -949,7 +949,7 @@ P:NPC {
         { id = "dd_jarel_m_a", text = "That he was a fool who reached too far, and that's from people who reach a long way themselves. They didn't sound sorry, but they didn't sound pleased either; they sounded like people taking notes." },
       },
       choices = {
-        { text = "A barkeep should keep what he sees to himself, out of honour.", next = "BACK", reply = "That's how I've kept this bar so long, friend, and how I'll keep it longer.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A barkeep should keep what he sees to himself, out of honour.", next = "BACK", reply = "It's how I've kept this bar so long, friend, and how I'll keep it longer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell what you know about the cellar to whoever pays most.", next = "BACK", reply = "Then I'd be found floating in the canal by morning, and rightly too.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then maybe someone should take notes on them.", next = "dd_jarel_m2", fx = { align = { order = 1 } } },
         { text = "Their business is their own. I'll leave them be.", next = "dd_jarel_m2", reply = "Wise of you, and wiser still to say nothing at all about them.", fx = { align = { order = -1 } } },
@@ -1013,7 +1013,7 @@ P:NPC {
           reply = "I've no doubt you do, and I find I don't mind nearly as much as I ought to.",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "fl_warm" } } } },
         { text = "Watch the door instead. It's safer for us both.", next = "BACK",
-          reply = "Fair enough. The door's never once disappointed me, though I'll grant it's never once smiled at me either.",
+          reply = "As you like. The door's never once disappointed me, though I'll grant it's never once smiled at me either.",
           fx = { trait = { reserved = 1 }, npcFlag = { set = { "fl_cool" } } } },
         { text = "Save it for the next lass at the bar.", next = "BACK",
           reply = "There isn't one, which was rather my point, but I'll take the hint along with the empty cup.",
@@ -1275,7 +1275,7 @@ P:NPC {
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1 } },
         { text = "You ought to tell her the truth.", next = "BACK", reply = "Maybe I ought to, but she'd never visit again. I'll keep my respectable inn.", fx = { align = { order = 1 } } },
-        { text = "Some lies are kindness. Keep it.", next = "BACK", reply = "Thank you for agreeing, friend. I tell myself the same most nights, over the last glass.", fx = { align = { order = -1 } } },
+        { text = "Some lies are kindness. Keep it.", next = "BACK", reply = "Glad you agree, friend. I tell myself the same most nights, over the last glass.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -1316,8 +1316,8 @@ P:NPC {
         { id = "xc_default", text = "I know you have, friend, and I've never said a word about it, and I'll not start now. Just tell me one thing: is it worth it, whatever it is they do down there?" },
       },
       choices = {
-        { text = "It's worth it. Power has a price.", next = "BACK", reply = "Then I hope it's worth it to you. It never seemed worth it to the ones who didn't come back.", fx = { align = { light = -1 } } },
-        { text = "I don't know anymore. Sometimes I wonder.", next = "BACK", reply = "That's the most honest thing anyone's said in here this year. Have a drink.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It's worth it. Power has a price.", next = "BACK", reply = "I hope it's worth it to you. It never seemed worth it to the ones who didn't come back.", fx = { align = { light = -1 } } },
+        { text = "I don't know anymore. Sometimes I wonder.", next = "BACK", reply = "Most honest thing anyone's said in here this year. Have a drink.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     xguard = {
@@ -1549,7 +1549,7 @@ P:NPC {
         { id = "xt_default", text = "You've read what the first paladins wrote, and done what they asked of you, which is more than reading. Tell me, what did you take from it?" },
       },
       choices = {
-        { text = "That the Light asks for service, not glory.", next = "BACK", reply = "That's the heart of it, and you've understood it well. Kneel and rise a paladin.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That the Light asks for service, not glory.", next = "BACK", reply = "The heart of it, and you've understood it well. Kneel and rise a paladin.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "That results matter more than the rules.", next = "BACK", reply = "Results matter, but the rules are how we get there without losing ourselves. Read it again.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1804,7 +1804,7 @@ P:NPC {
         { id = "xa_default", text = "I hope you never do, and I'll sell you one all the same, and pray over it twice. Would you truly give your life for another's, if it came to it?" },
       },
       choices = {
-        { text = "Without a second thought. That's the oath.", next = "BACK", reply = "Then the Light will honour it, and I'll pray you never have to. Bless you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Without a second thought. That's the oath.", next = "BACK", reply = "The Light will honour it, and I'll pray you never have to. Bless you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Only if it wins the fight. A dead paladin heals no one.", next = "BACK", reply = "That's sensible, and very sad. I'll pray over your Symbol twice, as promised.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1838,11 +1838,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I never heard you on the stairs. Come in, my friend; you're turning into something worth teaching." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I never heard you on the stairs. Come in, my friend; you're turning into something worth teaching." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I heard you on the stairs from the street, so shut the door and keep this short." },
     { id = "g_default", text = "Well, look who found the door. Most people walk past it three times first." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of mine. Come in and shut that; the draught carries voices, and we've a lot of voices in Old Town." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I didn't hear you on the stairs. You're learning, or I'm getting old." },
+    { id = "g_back", when = { metBefore = true }, text = "I didn't hear you on the stairs. You're learning, or I'm getting old." },
     { id = "g_stealth", when = { stealthed = true }, text = "Nice try, friend. The third board from the door creaks, and I put it there on purpose." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Heard you leaned on someone this week. Lean softer next time; it carries further." },
   },
@@ -2070,10 +2070,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad of it! You're one of the few hunters who brings my bows back still in one piece." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'm glad of it! You're one of the few hunters who brings my bows back still in one piece." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bows on the left and guns on the right; take your pick and don't point either at me." },
     { id = "g_default", text = "Welcome to the Empty Quiver! Bows on the left, guns on the right, and don't point either at my brother, however tempting." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did the last one shoot straight, or have you come to complain?" },
+    { id = "g_back", when = { metBefore = true }, text = "Did the last one shoot straight, or have you come to complain?" },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "You've the look of someone who's been sleeping in ditches. What are you shooting with these days?" },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Come and tell me my Ironforge stock is rubbish, because every dwarf does, and then buy it anyway." },
   },
@@ -2296,10 +2296,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' I'll wager ye've learned tae love a proper axe by now! Come here, for I've one that'll sing for ye." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I'll wager ye've learned tae love a proper axe by now! Come here, for I've one that'll sing for ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, it's yerself. Axes are on the wall; take one or don't, but I'll nae be makin' small talk." },
     { id = "g_default", text = "Axes, axes and more axes. If ye want a sword, the humans have plenty, and they'll bend on ye too." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Either that axe broke, or ye've finally learned to appreciate a proper blade." },
+    { id = "g_back", when = { metBefore = true }, text = "Either that axe broke, or ye've finally learned to appreciate a proper blade." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "Come here, {g:lad|lass}, and lift this one; tell me it doesn't sing in yer hands." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well met, cousin, Ironforge or no. Mind ye don't stare at the tattoos; it's rude, even among our kind." },
   },
@@ -2527,7 +2527,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your shield's still in one piece! Let me see the dents; you've been fighting well." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your shield's still in one piece! Let me see the dents; you've been fighting well." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need a shield? Mind the rack, take one, and be on your way." },
     { id = "g_default", text = "Shields, friend. Wood, iron and steel, and I've rapped on each one to be sure it'll take a hit you couldn't." },
     { id = "g_back", when = { metBefore = true }, text = "Back already? Let's see the shield; I can tell a lot about a fighter from the dents." },
@@ -2631,7 +2631,7 @@ P:NPC {
         { id = "os_default", text = "Aye, right in the middle of the canals, and fuller than it's ever been since the Defias started up. Some say the city should hang the lot and be done, and some say half of them were only masons who wanted their wages." },
       },
       choices = {
-        { text = "Hang them. Mercy's wasted on traitors.", next = "BACK", reply = "That's the city's view, mostly. I'd still hear them out first.", fx = { align = { light = -1 } } },
+        { text = "Hang them. Mercy's wasted on traitors.", next = "BACK", reply = "The city's view, mostly. I'd still hear them out first.", fx = { align = { light = -1 } } },
         { text = "Pay the masons. Most of them were wronged.", next = "BACK", reply = "They were, and the city knows it. That's why the Stockade's so full.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3214,7 +3214,7 @@ P:NPC {
         { id = "hs_default", text = "It'll stay as long as the Highlord orders, and then it'll rot, as heads do. The question is whether we hang trophies to warn our enemies or to comfort ourselves, and I've never been sure." },
       },
       choices = {
-        { text = "To warn them. Let the dragons see it.", next = "BACK", reply = "That's the Highlord's thinking, and I'll not argue. Let them see.", fx = { align = { light = -1 } } },
+        { text = "To warn them. Let the dragons see it.", next = "BACK", reply = "The Highlord thinks the same, and I'll not argue. Let them see.", fx = { align = { light = -1 } } },
         { text = "Take it down soon. Victory needs no gloating.", next = "BACK", reply = "I'd agree, privately. But it's not mine to take down.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -3428,7 +3428,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the army should march on him.", next = "BACK", reply = "It should, and it won't. The Highlord says the army can't spare it.", fx = { align = { honor = 1 } } },
-        { text = "Then send a small band to kill him quietly.", next = "BACK", reply = "That's the most practical thing anyone's said to me this month. I'll draft it.", fx = { align = { honor = -1 } } },
+        { text = "Then send a small band to kill him quietly.", next = "BACK", reply = "The most practical thing anyone's said to me this month. I'll draft it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3487,7 +3487,7 @@ P:NPC {
       },
       choices = {
         { text = "Wait, then. A careless strike wastes the victory.", next = "BACK", reply = "Wise. I'll draft a plan for when the time's right.", fx = { align = { light = 1 } } },
-        { text = "Strike anyway. Show them no rest and no mercy.", next = "BACK", reply = "That's the fire I'd want in an officer. I'll pass it along.", fx = { align = { light = -1 } } },
+        { text = "Strike anyway. Show them no rest and no mercy.", next = "BACK", reply = "Now there's the fire I'd want in an officer. I'll pass it along.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -3550,7 +3550,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your rank's climbed, I see! I've a fine war mount waiting that suits it perfectly." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your rank's climbed, I see! I've a fine war mount waiting that suits it perfectly." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come about a mount again? They're for officers, and I'll check your rank twice before I hand one over." },
     { id = "g_default", text = "Champions' Hall is behind me, and the war mounts are beside me, and both are for officers. What can I do for you?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Let's see if that rank has moved since last time." },
@@ -3659,7 +3659,7 @@ P:NPC {
         { id = "fs_default", text = "Some say they did and some say we did, and the Frostwolves will tell you they were there first. I sell war mounts, soldier; I don't settle quarrels between the Stormpikes and the orcs." },
       },
       choices = {
-        { text = "Then let's finish it. No quarter to the Horde.", next = "BACK", reply = "That's the spirit the battlegrounds need. Report to the Hall.", fx = { align = { honor = -1 } } },
+        { text = "Then let's finish it. No quarter to the Horde.", next = "BACK", reply = "The battlegrounds need more of that fire. Report to the Hall.", fx = { align = { honor = -1 } } },
         { text = "There might be peace, if anyone tried.", next = "BACK", reply = "There might, but nobody's tried yet. I'll leave that to the diplomats.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -3751,7 +3751,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light's charger answers to no one but me.", next = "BACK", reply = "And it'll answer to you right up until the Frostwolves charge. Then we'll see.", fx = { align = { light = 1 } } },
-        { text = "Fair point. I'd ride whichever wins.", next = "BACK", reply = "That's a soldier's answer. I'll have one ready for you.", fx = { align = { light = -1 } } },
+        { text = "Fair point. I'd ride whichever wins.", next = "BACK", reply = "A soldier's answer. I'll have one ready for you.", fx = { align = { light = -1 } } },
       },
     },
   },

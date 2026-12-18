@@ -244,7 +244,7 @@ P:NPC {
         { id = "hxwf_default", text = "I feel the tides pull, and the cold of the deep, and the heat of fire against me like a wound. That last one most of all. Every flame that burns in the Molten Core is an insult I feel in my depths." },
       },
       choices = {
-        { text = "Then let's put those flames out.", next = "BACK", reply = "That is precisely why I speak with you at all, small one.", fx = { affinity = 1 } },
+        { text = "Then let's put those flames out.", next = "BACK", reply = "Precisely why I speak with you at all, small one.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1026,7 +1026,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The hydra that slew the one's sons was quiet too, until it was not. A small thing that strikes from the dark could strike the hydra where it sleeps. The one would not care how it died, only that it did." } },
       choices = {
-        { text = "I'll strike it in its sleep, and gladly.", next = "BACK", reply = "Then the one will remember you, small thing, and sing your name in the deep. Strike it where it sleeps.", fx = { align = { honor = -1 } } },
+        { text = "I'll strike it in its sleep, and gladly.", next = "BACK", reply = "The one will remember you, small thing, and sing your name in the deep. Strike it where it sleeps.", fx = { align = { honor = -1 } } },
         { text = "I'll face it awake. Your sons deserve an honest vengeance.", next = "BACK", reply = "Honest, and brave, and foolish, and the one's sons were all three. The one will mourn you if you fall.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1036,7 +1036,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The makrura pray, and the one answers, and that is what a god is, small thing. The one does not ask whether your god is real; the one asks only whether it would have saved the one's sons from the hydra, and it did not, and so the one has no use for it." } },
       choices = {
         { text = "A god isn't measured by favours. Faith asks nothing back.", next = "BACK", reply = "Faith that asks nothing is strange to the one, small thing. The one will think on it.", fx = { align = { light = 1 } } },
-        { text = "Then I'll do what no god did, and avenge your sons.", next = "BACK", reply = "Then the one will call you friend, small thing, and the deep folk will sing it. Avenge them.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then I'll do what no god did, and avenge your sons.", next = "BACK", reply = "A friend, then. The one will call you so, small thing, and the deep folk will sing it. Avenge them.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1083,7 +1083,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They sing of the night the waters closed over Zin-Azshari, and the one has heard that song more times than there are shells on this shore. The makrura say the drowned city still lies beneath the waves, and the one would not have mortals with magic in their hands disturbing what sleeps there." } },
       choices = {
-        { text = "Then I'll leave the drowned city in peace.", next = "BACK", reply = "Then the one is glad, small thing, and the drowned dead are too. Some songs should not be answered.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll leave the drowned city in peace.", next = "BACK", reply = "The one is glad, small thing, and the drowned dead are too. Some songs should not be answered.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Its secrets should be found, not left to rot.", next = "BACK", reply = "The ones who left it went looking for its secrets too, small thing, and they drowned. The one will sing of you, too.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll keep my spells away from the sea.", next = "BACK" },
       },
@@ -1095,7 +1095,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They poisoned the land above, and the rivers carried their poison down into the one's waters, and the deep folk sickened for it. You were told to bring no demon to this temple, small one, and yet here it stands, so take it out before the one's grief for his sons finds a new target." },
       },
       choices = {
-        { text = "I'll bring no demon here. You've suffered enough.", next = "BACK", reply = "Then the one thanks you, small thing. The deep folk remember who spared them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll bring no demon here. You've suffered enough.", next = "BACK", reply = "The one thanks you, small thing. The deep folk remember who spared them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My demons go where I choose, god or no god.", next = "BACK", reply = "No god, and no temple either, small thing. The one does not argue twice.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll keep it away.", next = "BACK" },
       },
@@ -1113,7 +1113,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The deep folk welcome nothing that walks on land and pretends to swim. Yet the hydra that took the one's sons is no creature of the sea, druid; it is a wrong thing, and if your kind would hunt it beside the makrura, the one would call that a fair shape to wear." } },
       choices = {
-        { text = "I'll hunt it. A wrong thing has no place in the sea.", next = "BACK", reply = "Then the one will remember you, druid, and the deep folk will too. Hunt it well.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll hunt it. A wrong thing has no place in the sea.", next = "BACK", reply = "Hunt it well, druid. The one will remember you, and the deep folk will too.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your sons are your affair. I keep to my own waters.", next = "BACK", reply = "Then keep to them, druid, and the one will keep to the one's. The tide remembers who stayed.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Lord Arkkoroc.", next = "BACK" },
       },
@@ -1174,7 +1174,7 @@ P:NPC {
     god_insult = {
       lines = { { id = "gi_default", text = "Bold, for something the one could crush in one hand. The one will let it pass, this once, because the one is gracious; say it again and learn how gracious the sea can be." } },
       choices = {
-        { text = "I speak the truth, whatever it costs.", next = "BACK", reply = "Then the one will remember it, and the one will be watching. Truth is a dangerous gift to give a god.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "I speak the truth, whatever it costs.", next = "BACK", reply = "The one will remember it, and the one will be watching. Truth is a dangerous gift to give a god.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Forgive me, great one.", next = "BACK", reply = "Forgiven, small thing, this once. The one is gracious, as the one said.", fx = { affinity = 1, align = { honor = -1 } } },
       },
     },

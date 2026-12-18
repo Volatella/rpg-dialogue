@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to Thalanaar, friend, and I am truly glad. Rest here; you have earned it many times over." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune smiles on Thalanaar today, friend, for you have returned, and I am truly glad. Rest here; you have earned it many times over." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Thalanaar keeps its gates open, but I keep my own counsel, so tell me what you need." },
     { id = "g_hello", text = "Welcome to Thalanaar, traveler. Rest, if you can; the road east is long and dry." },
     { id = "g_crone", when = { questActive = TODO_QUEST("The Crone of the Kraul") }, text = "The crone still lives, then. Gather your companions, and be careful in the Kraul." },
@@ -90,7 +90,7 @@ P:NPC {
       big = true,
       lines = { { id = "ls_default", text = "No, it shouldn't. There isn't time to send word to Darnassus and wait, but some here say we should, rather than send more brave souls after the first two." } },
       choices = {
-        { text = "Don't wait. Strike the crone now.", next = "BACK", reply = "That is my heart's answer too, and I will find the arrows for whoever is willing, though I fear for them.", fx = { align = { order = -1 } } },
+        { text = "Don't wait. Strike the crone now.", next = "BACK", reply = "My heart answers the same, and I will find the arrows for whoever is willing, though I fear for them.", fx = { align = { order = -1 } } },
         { text = "Send word to Darnassus first. Do it properly.", next = "BACK", reply = "You are right, and it is the proper way, but the crone will not wait for a reply from Darnassus.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see that Ironforge hears his name.", next = "BACK", fx = { affinity = 1 } },
-        { text = "He'd have asked for an ale, not a speech.", next = "BACK", reply = "Then I owe him an ale as well, and Thalanaar has none. I will have to settle that debt some other way." },
+        { text = "He'd have asked for an ale, not a speech.", next = "BACK", reply = "I owe him an ale as well, then, and Thalanaar has none. I will have to settle that debt some other way." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -67,7 +67,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Any means? I've lain awake thinking about that, I'll not lie to you, and with that thing of yours watching me now I can almost feel what it would offer. But Verna would know, and she'd never look at me the same, so the farm stays lost until somebody honest fetches it." },
       },
       choices = {
-        { text = "Then I'll leave it to honest hands, Theodore.", next = "BACK", reply = "That's the right of it, and Verna would thank you for saying so. Somebody honest will come along, I keep telling myself.", fx = { align = { light = 1 } } },
+        { text = "Then I'll leave it to honest hands, Theodore.", next = "BACK", reply = "Right you are, and Verna would thank you for saying so. Somebody honest will come along, I keep telling myself.", fx = { align = { light = 1 } } },
         { text = "Honest hands lost it. Mine could bring it back.", next = "BACK", reply = "Maybe so, maybe so, and I'll not ask how. Just don't tell Verna it was me who said yes.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Theodore.", next = "BACK" },
       },
@@ -88,7 +88,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "He chased the first of them off the porch and never came back, and I like to think he's out there somewhere, chasing gnolls. That {pet} has the look of a loyal beast too, so keep it close, because the Defias don't spare animals." },
       },
       choices = {
-        { text = "I'll keep watch for him, Theodore.", next = "BACK", reply = "Thank you, friend, that's more than anyone else has offered. He's a brown dog with one floppy ear, if you see him.", fx = { align = { light = 1 } } },
+        { text = "I'll keep watch for him, Theodore.", next = "BACK", reply = "That's more than anyone else has offered, friend. He's a brown dog with one floppy ear, if you see him.", fx = { align = { light = 1 } } },
         { text = "He's gone. Best not to hope.", next = "BACK", reply = "Verna says the same, and you're both right, and I'll hope anyway. A man needs something to whistle for.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

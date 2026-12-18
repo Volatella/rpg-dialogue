@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye'll get a bird, since that's my job, but I'll nae pretend I'm glad to see ye." },
     { id = "g_default", text = "Need a bird out of the Gorge, {g:lad|lass}? Wise, because there's more ash than air in this place, and the gryphons cough all night and spit black on my boots in the morning." },
     { id = "g_horde", when = { faction = "Horde" }, text = "My birds fly for the Alliance, friend, and nae other. Your orc is just over there with the wind riders, and she'll see ye right." },
-    { id = "g_away", when = { away = 14, faction = "Alliance" }, text = "You've been gone {away}, and the gryphons have been coughing ash the whole time. They'll be glad of a flight out with you." },
+    { id = "g_away", when = { away = 14, faction = "Alliance" }, text = "The gryphons have been coughing ash for {away} without you. They'll be glad of a flight out with you." },
   },
 
   notice = {
@@ -73,7 +73,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Can your spell take you to Morgan's Vigil? My gryphons can. A teleport takes you home and nowhere else. Besides, the birds like a passenger who doesn't smell of slag, and you smell of library." } },
       choices = {
-        { text = "Old ways are good ways. I'll fly.", next = "BACK", reply = "Good, and the birds will be glad of the company. Morgan's Vigil it is, then.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Old ways are good ways. I'll fly.", next = "BACK", reply = "Glad to hear it; the birds like the company. Morgan's Vigil it is, then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Spells are faster. Your birds are a luxury.", next = "BACK", reply = "A luxury that'll carry you over the Burning Steppes, which your spell won't. Suit yourself, friend.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -100,7 +100,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They're polite to everyone, which isn't the same as trust, and a knight of the Light reminds them of every Bronzebeard who ever marched on Blackrock. Be civil, mind your tongue around Oilfist, and remember that each of them walked away from Thaurissan with nothing but their hands." } },
       choices = {
-        { text = "They broke free. That earns my respect, Lanie.", next = "BACK", reply = "Good, and they'll notice it, even if they never say so. Mind Oilfist, all the same.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They broke free. That earns my respect, Lanie.", next = "BACK", reply = "They'll notice, even if they never say so. Mind Oilfist, all the same.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Broken chains or not, I'll keep an eye on them.", next = "BACK", reply = "Keep watch, then, but keep your hammer down. These ones have done nothing to earn it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep what travels with me away from the young ones.", next = "BACK", reply = "They'll thank you for it, though they'll not say so. Mind their feathers.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If the old birds don't mind, then neither do I.", next = "BACK", reply = "That's the sad and useful part, aye. Up you get, then.", fx = { align = { order = -1 } } },
+        { text = "If the old birds don't mind, then neither do I.", next = "BACK", reply = "The sad and useful part, aye. Up you get, then.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

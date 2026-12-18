@@ -233,7 +233,7 @@ P:NPC {
       choices = {
         { text = "What last fight do you have in mind?", next = "choice2" },
         { text = "Live, Dogran. Let her decide what she can bear.", next = "BACK", reply = "She'd decide to keep me, that's the trouble, and she'd wear herself down to bone doing it. Still, you speak like someone who's lost people, and I'll think on what you've said.", fx = { align = { honor = -1 } } },
-        { text = "A warrior's death is your right. I'll honour it.", next = "BACK", reply = "Thank you, {class}, because that's more than most would give a broken grunt. Carry that pendant to her, and let her remember me as I was before this camp.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A warrior's death is your right. I'll honour it.", next = "BACK", reply = "That's more than most would give a broken grunt, {class}. Carry that pendant to her, and let her remember me as I was before this camp.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

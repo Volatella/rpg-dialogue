@@ -56,7 +56,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Some come only to look at us, as the Highborne once looked at everything. The Timbermaw remember the old elves, and Grazle tests every outsider before they are let near his people, so if you wish to help, prove it against the Deadwood, not with spells over our tunnels." } },
       choices = {
-        { text = "I'll prove myself against the Deadwood, Grazle.", next = "BACK", reply = "Good, and the Timbermaw will watch how you do it. Grazle will count the feathers you bring.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll prove myself against the Deadwood, Grazle.", next = "BACK", reply = "Grazle will watch, and the Timbermaw will watch how you do it. Grazle will count the feathers you bring.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help you, but I'll study what I like.", next = "BACK", reply = "Grazle hears you, and Grazle will remember it. Study what you like, but not the Timbermaw.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -107,7 +107,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The Deadwood have tried, and one or two outsiders who thought furbolgs were stupid. None of them tried twice, because the Timbermaw remember a face for a very long time, and we remember a broken trust even longer." } },
       choices = {
-        { text = "Trust earned openly is worth more. I'll earn it.", next = "BACK", reply = "Good, and Grazle will remember your face for that reason instead. Grazle has a long memory for faces.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Trust earned openly is worth more. I'll earn it.", next = "BACK", reply = "Hm. Grazle will remember your face for that reason instead. Grazle has a long memory for faces.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Any door can be opened by someone patient enough.", next = "BACK", reply = "Perhaps, but the Timbermaw are very patient too. Grazle would not try it.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll keep that in mind.", next = "BACK" },
       },

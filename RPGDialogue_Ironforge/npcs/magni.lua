@@ -620,7 +620,7 @@ P:NPC {
       },
       choices = {
         { text = "Power is a tool. I hold the chain.", next = "BACK", reply = "A tool, is it? Well, the orcs thought the same, an' the Dark Iron too, so mind ye keep yer grip, because I'll be watchin' who holds who.", fx = { align = { light = -1 }, affinity = -2 } },
-        { text = "I use it against the things that made it, Your Majesty.", next = "BACK", reply = "That's a better answer than most, an' it'll do for now, but if ye bring anythin' through that I dinnae like, I'll be the one dealin' wi' it.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "I use it against the things that made it, Your Majesty.", next = "BACK", reply = "Better than most, an' it'll do for now, but if ye bring anythin' through that I dinnae like, I'll be the one dealin' wi' it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Who in your hall would watch me?", next = "warlock_watch" },
       },
     },
@@ -660,7 +660,7 @@ P:NPC {
         { id = "kd_default", text = "I've heard, an' I've heard why. Ye've had your share o' things comin' up out o' the ground ye wish had stayed down, an' so have we, so I'll tell High Explorer Magellas tae ask twice before he digs once." },
       },
       choices = {
-        { text = "Some things should stay buried, Your Majesty.", next = "BACK", reply = "Maybe some should, an' I've lost a few dwarves tae things they woke, but the League will dig carefully, an' Magellas will ask twice.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Some things should stay buried, Your Majesty.", next = "BACK", reply = "Aye, some should, an' I've lost a few dwarves tae things they woke, but the League will dig carefully, an' Magellas will ask twice.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Better to know what's down there, Your Majesty.", next = "BACK", reply = "Aye, that's the Explorers' League creed, an' I've lived by it, but I'll hear yer kin's fears before we dig any deeper.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
       },
     },

@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at the lodge, an' welcome! Pull up a stool by the fire, friend, for I've a new croc story an' ye're the first tae hear it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Wipe yer boots, an' if ye've nothin' worth talkin' about, I'd rather ye kept yer seat warm quietly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wipe yer boots, an' if ye've nothin' worth talkin' about, I'd rather ye kept yer seat warm quietly." },
     { id = "g_default", text = "Welcome tae the Farstrider Lodge. Wipe yer boots, an' if ye've killed somethin' worth talkin' about, I'm listenin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the lodge, eh? Pull up a stool by the fire an' tell me what ye've hunted." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away} an' come back in one piece, which is more than some o' my lodgers manage. Sit down an' tell me where ye've been." },
@@ -168,7 +168,7 @@ P:NPC {
     mk_tame = {
       lines = { { id = "mkt_default", text = "Aye, an' some do, for a croc'll take a beatin' an' come back for more, an' it eats near anythin' ye throw at it. It's slow on land, mind, an' ugly as sin, but there's nae beast more loyal once it's decided ye're no' dinner." } },
       choices = {
-        { text = "Loyal and tough. That's all I need.", next = "BACK", reply = "Then go an' find one on the islands, an' bring it here so Claude can look it over.", fx = { trait = { stern = 1 } } },
+        { text = "Loyal and tough. That's all I need.", next = "BACK", reply = "Go an' find one on the islands, an' bring it here so Claude can look it over.", fx = { trait = { stern = 1 } } },
         { text = "I'd rather have something faster.", next = "BACK", reply = "Then take a cat from the hills, but dinnae come cryin' tae me when it sulks.", fx = { trait = { brave = 1 } } },
       },
     },
@@ -176,7 +176,7 @@ P:NPC {
       lines = { { id = "mkh_default", text = "The Lodge takes anyone who can hunt, an' it's named for elven rangers, so we're no' fussy about where ye were born. I'll admit ye're the first human hunter I've seen wi' a proper beast at heel, but if ye shoot straight, the wall will have room for yer trophy." } },
       choices = {
         { text = "Then I'll earn my place on the wall.", next = "BACK", reply = "Aye, an' I'll be watchin' how ye earn it.", fx = { align = { honor = 1 } } },
-        { text = "I don't hunt for walls. I hunt to eat.", next = "BACK", reply = "Fair enough, an' honest, which the wall doesnae always get.", fx = { align = { honor = -1 } } },
+        { text = "I don't hunt for walls. I hunt to eat.", next = "BACK", reply = "Honest, at least, which the wall doesnae always get.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

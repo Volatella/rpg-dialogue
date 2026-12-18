@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge always carries risk. He's right to press on.", next = "BACK", reply = "That's exactly what he says, and I'm sure he'll be delighted to have someone agree with him. I'll be the one sweeping up afterward, as usual.", fx = { align = { order = -1 } } },
-        { text = "Some powers shouldn't be bound at all.", next = "BACK", reply = "Thank you! I'll tell him you said so, and he'll write it down as entry number twelve, and then he'll carry on regardless.", fx = { align = { order = 1 } } },
+        { text = "Some powers shouldn't be bound at all.", next = "BACK", reply = "Ha! I'll tell him you said so, and he'll write it down as entry number twelve, and then he'll carry on regardless.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -402,7 +402,7 @@ P:NPC {
         { id = "sc_default", text = "I gave my word, and some things are safer the fewer people go looking for them. I know how that sounds. In your boots, I'd distrust me too." },
       },
       choices = {
-        { text = "A promise kept is worth respecting.", next = "BACK", reply = "Thank you, that means more than you know. My word is one of the few things I have left that's entirely mine.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A promise kept is worth respecting.", next = "BACK", reply = "That means more than you know. My word is one of the few things I have left that's entirely mine.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Secrets like that get people killed.", next = "BACK", reply = "I've seen it happen. I'm sorry I can't say more, and I'll understand if you think less of me for it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

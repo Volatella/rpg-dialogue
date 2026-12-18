@@ -390,7 +390,7 @@ P:NPC {
     stay = {
       lines = { { id = "s_default", text = "Have you seen the rent in Ironforge? Outrageous! And the dwarves keep asking me to stop testing things indoors. Besides, this is home, and somebody has to be here when we take it back!" } },
       choices = {
-        { text = "Gnomeregan will be yours again someday.", next = "BACK", reply = "That's the spirit! I've already drawn up the plans for the new storefront.", fx = { align = { order = 1 } } },
+        { text = "Gnomeregan will be yours again someday.", next = "BACK", reply = "Oh, I knew it! I've already drawn up the plans for the new storefront.", fx = { align = { order = 1 } } },
         { text = "It's a tomb now. You should leave.", next = "BACK", reply = "A tomb with excellent ventilation, I'll have you know. Well, adequate ventilation.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -737,7 +737,7 @@ P:NPC {
       lines = { { id = "yfi_default", text = "Medic says a leper that far gone can't come back, and the kindest thing is a quick end. Part of me wants to drag him up to Ironforge anyway and make the alchemists try. I don't know which part is right." } },
       choices = {
         { text = "Give him peace. A quick end is mercy.", next = "BACK", reply = "Yeah. Yeah, I know. I just needed somebody else to say it.", fx = { align = { light = 1 } } },
-        { text = "Drag him out. Never stop trying.", next = "BACK", reply = "That's the gnome in me talking too. Thanks.", fx = { align = { light = -1 } } },
+        { text = "Drag him out. Never stop trying.", next = "BACK", reply = "The gnome in me says the same. Thanks.", fx = { align = { light = -1 } } },
       },
     },
   },

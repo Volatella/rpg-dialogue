@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Ask, then, but they will find nothing in me worth answering. The Warchief says the spirits forgave our people for the demon blood, but I have not forgiven myself for standing in chains while a hero died, and I doubt the spirits can do what I cannot." } },
       choices = {
         { text = "Honor him by living, Gor'mul. The spirits would tell you the same.", next = "BACK", reply = "The spirits are quiet with me. Maybe one day I will hear them.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Then keep your grief. I won't trouble the spirits over it.", next = "BACK", reply = "Thank you. The spirits have enough to listen to without an old orc whining at them.", fx = { align = { honor = -1 } } },
+        { text = "Then keep your grief. I won't trouble the spirits over it.", next = "BACK", reply = "Hm. Kinder than I'd expected. The spirits have enough to listen to without an old orc whining at them.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -226,7 +226,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He freed us from both, and you would know it if you had seen orcs in the camps, sick for the demon blood they had lost. Now you stand before me with a demon at your heel, and I can smell the old sickness on it, so take it away from me before the nightmares come again tonight." },
       },
       choices = {
-        { text = "I'll keep it from you. You've suffered enough.", next = "BACK", reply = "Thank you. I saw enough of it in the camps, in the guards' eyes and then in my own.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep it from you. You've suffered enough.", next = "BACK", reply = "You're kind to spare me. I saw enough of it in the camps, in the guards' eyes and then in my own.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "That fire was strength, and the Horde was a fool to throw it away.", next = "BACK", reply = "Strength, and slavery. You did not see the camps, or you would not say it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -572,7 +572,7 @@ P:NPC {
       },
       choices = {
         { text = "Drum Fel should know. Secrets between mates protect no one.", next = "BACK", reply = "You may be right, but Drum would charge into the dark and die there. I need more before I tell him.", fx = { align = { honor = 1 } } },
-        { text = "Keep your secret, Korin. I'll watch, and tell only you.", next = "BACK", reply = "Thank you. Bring what you see to me, not to Drum, and I will know what to do with it.", fx = { align = { honor = -1 } } },
+        { text = "Keep your secret, Korin. I'll watch, and tell only you.", next = "BACK", reply = "Good. We understand each other. Bring what you see to me, not to Drum, and I will know what to do with it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Korin.", next = "BACK" },
       },
     },
@@ -690,7 +690,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "Better than I expected, frankly. The orcs remember the camps and the Forsaken remember dying, and Stromgarde gave both of them reasons to fight, so they stand together well enough." } },
       choices = {
         { text = "Then I'll stand with them, whatever we once were.", next = "BACK", reply = "They'll welcome you, and me with you. We were all broken once.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Alliances last until they don't. I'll watch my back.", next = "BACK", reply = "That is wise in Hammerfall. Half the orcs on this wall once fought the other half's clans, and some of them have not forgotten.", fx = { align = { order = -1 } } },
+        { text = "Alliances last until they don't. I'll watch my back.", next = "BACK", reply = "Wise thinking in Hammerfall. Half the orcs on this wall once fought the other half's clans, and some of them have not forgotten.", fx = { align = { order = -1 } } },
       },
     },
     auguries = {
@@ -766,7 +766,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "They smell the Light on you, the way they smell clean air before a storm, and they like it better than the smell of the grave. The Highlands' winds respect nothing, but my beasts respect you, and that counts for something here." } },
       choices = {
         { text = "Then I'll try to be worthy of their trust, Urda.", next = "BACK", reply = "They'll trust you already, so you'll only need to keep it. That's the easy part.", fx = { align = { honor = 1 } } },
-        { text = "Beasts trust anything that feeds them. I won't read into it.", next = "BACK", reply = "Maybe so, but they don't trust everyone who feeds them. They trust you.", fx = { align = { honor = -1 } } },
+        { text = "Beasts trust anything that feeds them. I won't read into it.", next = "BACK", reply = "Some of them, aye, but they don't trust everyone who feeds them. They trust you.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

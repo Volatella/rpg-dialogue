@@ -548,7 +548,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend. I'd never touch your lock. Not yours." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "That's a sturdy lock. I'd keep it locked." },
     { id = "g_default", text = "Well met. That is a sturdy lock on your pack, and I mean that only as a compliment." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back, and you have changed the clasp, which is wise of you if a little hurtful." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, and I see you have changed the clasp, which is wise of you if a little hurtful." },
   },
   notice = {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
@@ -662,7 +662,7 @@ P:NPC {
         { id = "xs1", text = "They protect people who think they are honest, which is not the same thing. A lock tells a thief exactly where the good things are. Do you truly believe it keeps anything safe?" },
       },
       choices = {
-        { text = "Doors keep honest folk honest. That is enough.", next = "BACK", reply = "Then we will never agree, and I like you a little better for it.", fx = { align = { order = 1 } } },
+        { text = "Doors keep honest folk honest. That is enough.", next = "BACK", reply = "We will never agree, and I like you a little better for it.", fx = { align = { order = 1 } } },
         { text = "Locks only keep out the timid. You're right.", next = "BACK", reply = "At last, someone who understands why I stay bored.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -724,7 +724,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "There you are! I saved you a real meal. Sit and eat it all." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Have you eaten? Then pay and eat elsewhere." },
     { id = "g_default", text = "Well met, {class}. Have you eaten today? I mean a real meal, and not whatever you chewed on the road." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and looking thinner than when you left. Sit down, and I will find you something." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at you, thinner than when you left. Sit down, and I will find you something." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -839,7 +839,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right. Feed them well and bring them home.", next = "BACK", reply = "At last, someone with sense. Take a moonberry tart for that.", fx = { align = { light = 1 } } },
-        { text = "Hardship makes better soldiers than tarts do.", next = "BACK", reply = "Then go and tell my grandmother that, and see what happens to you.", fx = { align = { light = -1 } } },
+        { text = "Hardship makes better soldiers than tarts do.", next = "BACK", reply = "Go and tell my grandmother that, and see what happens to you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -917,7 +917,7 @@ P:NPC {
         { id = "h_again2", text = "I am still riding, so keep pace." },
       },
       choices = {
-        { text = "The patrol keeps Darnassus safe.", next = "BACK", reply = "It does. We ride day and night.", fx = { align = { order = 1 } } },
+        { text = "The patrol keeps Darnassus safe.", next = "BACK", reply = "Day and night, and gladly. We ride until the forest is quiet.", fx = { align = { order = 1 } } },
         { text = "Darnassus doesn't need patrols.", next = "BACK", reply = "You have never seen the furbolgs, then.", fx = { align = { order = -1 } } },
         { text = "What do you watch for, inside the city?", next = "watch" },
         { text = "Darnassus seems peaceful enough.", next = "peace" },
@@ -1129,7 +1129,7 @@ P:NPC {
       },
       choices = {
         { text = "Forgive me. They're comrades, not tools.", next = "BACK", reply = "Better. She heard you, and I think she forgives you.", fx = { align = { light = 1 } } },
-        { text = "I'd say it to anyone. War has no room for sentiment.", next = "BACK", reply = "Then I hope you never fight beside a nightsaber, for its sake.", fx = { align = { light = -1 } } },
+        { text = "I'd say it to anyone. War has no room for sentiment.", next = "BACK", reply = "I hope you never fight beside a nightsaber, for its sake.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1245,7 +1245,7 @@ P:NPC {
       },
       choices = {
         { text = "Exploring the world is a fine calling.", next = "BACK", reply = "It is! I'd go myself, if I could.", fx = { align = { light = 1 } } },
-        { text = "Darnassus is all anyone needs.", next = "BACK", reply = "Then you haven't left it much, have you?", fx = { align = { light = -1 } } },
+        { text = "Darnassus is all anyone needs.", next = "BACK", reply = "You haven't left it much, have you?", fx = { align = { light = -1 } } },
         { text = "Then what keeps you from leaving for the forest?", next = "leave" },
         { text = "Darnassus is in a tree. Isn't that enough?", next = "tree" },
         { text = "Who keeps you here?", next = "x_who" },
@@ -1308,7 +1308,7 @@ P:NPC {
       },
       choices = {
         { text = "Your elders have lived longer. Listen to them.", next = "BACK", reply = "I have been listening for two hundred years, and I am still here.", fx = { align = { order = 1 } } },
-        { text = "Your life is yours. Choose your road.", next = "BACK", reply = "That is the best thing anyone has said to me all season.", fx = { align = { order = -1 } } },
+        { text = "Your life is yours. Choose your road.", next = "BACK", reply = "Best thing anyone has said to me all season, that.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1343,7 +1343,7 @@ P:NPC {
         { id = "w_first2_w1", when = { race = "NightElf" }, text = "You left, didn't you? You are kaldorei and you are out in the world. How did you tell your family?" },
       },
       choices = {
-        { text = "Go, but come back to her.", next = "BACK", fx = { align = { order = -1 } }, reply = "That is what I hope to do. I shall bring her something from every port." },
+        { text = "Go, but come back to her.", next = "BACK", fx = { align = { order = -1 } }, reply = "I mean to, I promise. I shall bring her something from every port." },
         { text = "Stay. She's lost enough already.", next = "BACK", fx = { align = { order = 1 } }, reply = "You sound like her. Perhaps you are both right, and I am only young." },
         { text = "That's for you to decide.", next = "BACK" },
       },

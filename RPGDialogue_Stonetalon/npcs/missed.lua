@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Can't the druids drive the goblins out?", next = "x8_talon2" },
-        { text = "Watching from above must be its own kind of torment.", next = "BACK", reply = "It is, and the druids send what they see to the council, and the council counsels patience while the trees go down." },
+        { text = "Watching from above must be its own kind of torment.", next = "BACK", reply = "A torment, yes, and the druids send what they see to the council, and the council counsels patience while the trees go down." },
       },
     },
     x8_talon2 = {
@@ -256,7 +256,7 @@ P:NPC {
       lines = { { id = "w5_druids2_l", text = "I argue for nothing. I keep the gate. But if you asked me in the quiet of the evening, I would tell you that patience is a word for those whose roots are not being cut. The trees on the lower slopes have no time left to wait." } },
       choices = {
         { text = "The Circle must strike before the mountain is lost.", next = "BACK", reply = "Speak softly. Some within would agree with you, and some would not forgive you for it.", fx = { align = { order = -1 } } },
-        { text = "The Keeper is wise. Rash war would only burn more.", next = "BACK", reply = "That is the Keeper's answer. I hope it is the true one.", fx = { align = { order = 1 } } },
+        { text = "The Keeper is wise. Rash war would only burn more.", next = "BACK", reply = "The Keeper says the same. I hope it is the true one.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "Drive the goblins out by force.", next = "BACK", reply = "There is truth in that. I have felt it in my hooves.", fx = { align = { order = -1 } } },
-        { text = "Patience. A war would burn what's left.", next = "BACK", reply = "That is the druids' counsel. I hope it is wise.", fx = { align = { order = 1 } } },
+        { text = "Patience. A war would burn what's left.", next = "BACK", reply = "The druids counsel the same. I hope it is wise.", fx = { align = { order = 1 } } },
       },
     },
     ydruid = {

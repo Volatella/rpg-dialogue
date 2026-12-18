@@ -36,7 +36,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some of them are, which is why I warn people away from my bottles. Gramma Stonefield calls me slow, but I'm careful, and I'm alive." } },
       choices = {
-        { text = "Careful is wise, William. Slow and alive beats quick and dead.", next = "BACK", reply = "Thank you, and I'll tell Gramma Stonefield you said so, though she'll only snort at me. Slow has kept all my fingers on.", fx = { align = { order = 1 } } },
+        { text = "Careful is wise, William. Slow and alive beats quick and dead.", next = "BACK", reply = "I'll tell Gramma Stonefield you said so, though she'll only snort at me. Slow has kept all my fingers on.", fx = { align = { order = 1 } } },
         { text = "A little danger never hurt anyone.", next = "BACK", reply = "Tell that to the last fellow who uncorked one of my bottles to sniff it. He's fine now, mostly.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -96,7 +96,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Honest enough, and kind, which matters more to me than honest. It's for two young people in love whose families are at war, and if a little potion helps one of them cross a river unseen, I'll answer for it to whoever asks." } },
       choices = {
         { text = "Kindness doesn't excuse deceit, William.", next = "BACK", reply = "It doesn't, I know, and I'll answer for that too. But I'd rather be kind and wrong than right and cold.", fx = { align = { honor = 1 } } },
-        { text = "Then you've done right. Love deserves the help.", next = "BACK", reply = "Thank you, it's good to hear somebody say so. I'll keep brewing for them.", fx = { align = { honor = -1 } } },
+        { text = "Then you've done right. Love deserves the help.", next = "BACK", reply = "It's good to hear somebody say so. I'll keep brewing for them.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

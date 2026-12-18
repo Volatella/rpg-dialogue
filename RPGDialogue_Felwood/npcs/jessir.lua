@@ -135,7 +135,7 @@ P:NPC {
         { id = "fs_default", text = "I've gone over that conversation a hundred times. Someone had to be waiting with water and bandages when they came out, and they agreed it should be me. Every time, I wish I'd said no." },
       },
       choices = {
-        { text = "You kept your word. That's what friends do.", next = "BACK", reply = "Thank you, I needed to hear someone say it. Some nights I think waiting is the hardest thing I've ever done.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You kept your word. That's what friends do.", next = "BACK", reply = "I needed to hear someone say it. Some nights I think waiting is the hardest thing I've ever done.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Waiting got you nothing. You should have followed them.", next = "BACK", reply = "I've told myself the same a hundred times, and it doesn't help. Maybe you're right, and maybe I'd be down there with them now.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Darnassus should root them out, whatever it costs.", next = "BACK", reply = "It will cost, and I'll be the one asking for it, but I can't see another way. Tyrande won't thank me for the letter.", fx = { align = { order = 1 } } },
-        { text = "Sentinels won't fix this. A few good blades will.", next = "BACK", reply = "Maybe so, and I'd be glad of yours among them. But a few blades can't hold Jaedenar once they've cleared it.", fx = { align = { order = -1 } } },
+        { text = "Sentinels won't fix this. A few good blades will.", next = "BACK", reply = "Perhaps, and I'd be glad of yours among them. But a few blades can't hold Jaedenar once they've cleared it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -280,7 +280,7 @@ P:NPC {
         { id = "xp_default", text = "A paladin would understand him better than I ever could, because he never once spoke of the Light as if it were a weapon. He spoke of it as a promise, and he'd want whoever avenges him to remember that." },
       },
       choices = {
-        { text = "I'll avenge him as he lived, with the Light.", next = "BACK", reply = "Thank you, and I think he'd be glad of it. He'd say the Light owes Rakaiah a reckoning anyway.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll avenge him as he lived, with the Light.", next = "BACK", reply = "I think he'd be glad of it. He'd say the Light owes Rakaiah a reckoning anyway.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Promises didn't save him. Steel will answer for him.", next = "BACK", reply = "Perhaps, but I hope you'll carry his promise with you anyway. He'd have hated to be avenged in anger.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

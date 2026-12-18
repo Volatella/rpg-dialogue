@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_watch", text = "Keep your eyes east, friend; with the Blackrock it's always the east." },
     { id = "g_menace", when = { questActive = TODO_QUEST("Blackrock Menace") }, text = "Back from the valley already? Good, now tell me how many." },
     { id = "g_keeshan", when = { questDone = TODO_QUEST("Missing In Action") }, text = "You're the one who brought Keeshan home, and I won't forget it." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Blackrock haven't let up for one of them. Good to have another blade back on the lake." },
+    { id = "g_away", when = { away = 14 }, text = "The Blackrock haven't let up for a single day since you left {away} ago. Good to have another blade back on the lake." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come on a good deal since I first sent you east. I'd count you as two guards now, and I need every one I can count." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "I hear you've been putting the fear into folk in town. Save it for the orcs, because Lakeshire's frightened enough already." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The guards tell me you've been pulling your weight around Lakeshire. That's one fewer thing on my list, and I thank you for it." },
@@ -122,8 +122,8 @@ P:NPC {
     druid_talk = {
       lines = { { id = "dt_default", text = "Hungry or not, they burn farms and carry off livestock. If there's something pushing them, it'll be the Blackrock orcs, and that only makes it worse. Find out for me, and don't come back with a story about poor misunderstood gnolls." } },
       choices = {
-        { text = "Then I'll find what drives them and end it.", next = "BACK", reply = "Good, and don't come back with a sad tale, come back with facts. The farms need it ended.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then they'll answer for the farms, hungry or not.", next = "BACK", reply = "That's the soldier's answer, and it's the one I want. Any gnoll near a farm answers for it, whatever's pushing it.", fx = { align = { light = -1 } } },
+        { text = "Then I'll find what drives them and end it.", next = "BACK", reply = "Don't come back with a sad tale, come back with facts. The farms need it ended.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then they'll answer for the farms, hungry or not.", next = "BACK", reply = "A soldier's answer, and the one I want. Any gnoll near a farm answers for it, whatever's pushing it.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

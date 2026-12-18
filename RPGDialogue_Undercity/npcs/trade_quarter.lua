@@ -982,7 +982,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the shop? Hides on the left, tools on the right, and your hands in your pockets, if you please." },
     { id = "g_default", text = "Hides on the left, tools on the right, and don't touch either without asking." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Bring me anything worth tanning?" },
-    { id = "g_skinner", when = { metBefore = true, profession = "Skinning" }, text = "Back again, and with a skinning knife on your belt. Let's hope you've been using it properly this time." },
+    { id = "g_skinner", when = { metBefore = true, profession = "Skinning" }, text = "A skinning knife on your belt, I see. Let's hope you've been using it properly this time." },
   },
 
   notice = {

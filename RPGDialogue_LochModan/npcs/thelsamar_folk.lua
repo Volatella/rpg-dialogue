@@ -17,10 +17,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' still in one piece, which pleases me no end. Sit down, friend, an' let me see ye properly." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, which pleases me no end. Sit down, friend, an' let me see ye properly." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sit down before ye fall down. I'll treat ye, as I treat everyone, but I'll no' be gentle about it today." },
     { id = "g_default", text = "Sit down before ye fall down. I'm Ghak Healtouch, an' if ye're bleedin', bleed on the floor an' no' the bandages, for they're clean." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' still in one piece, I see. That's more than I can say for most o' my regulars." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are, an' still in one piece, I see. That's more than I can say for most o' my regulars." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away} an' there's no' a scratch on ye that I can see. Either ye're careful or ye've been seein' another healer, an' I'll no' ask which." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've toughened up since last time, I can see it in how ye stand. Good, for the Badlands take soft folk apart." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Half my patients this month mentioned ye kindly, which is rare, for my patients mostly complain." },
@@ -242,7 +242,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back! I've been savin' up questions for ye, so pull up a crate an' tell me where ye've been." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. I'll find my stories elsewhere today, thank ye." },
     { id = "g_default", text = "I'm Torren Squarejaw o' the Explorers' League! If ye've come from anywhere interestin', I want tae hear all about it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Seen any ruins since last time? Any carvin's? Even a wee bit o' broken pot?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ho there! Seen any ruins since last time? Any carvin's? Even a wee bit o' broken pot?" },
     { id = "g_league", when = { origin = "dwarf_explorers_league" }, text = "One o' the League's own! Tell me ye're headed tae the dig, for I'd give my beard tae go with ye." },
   },
 

@@ -87,7 +87,7 @@ P:NPC {
         { id = "yghokkah2", text = "I did. Theramore is close, and they keep Thrall's peace. Some here say we should trade with them, and some say spit at them." },
       },
       choices = {
-        { text = "Trade with them. A Horde that keeps its word is strong.", next = "BACK", reply = "That is what Thrall would say. I will think on it, and sew either way.", fx = { align = { honor = 1 } } },
+        { text = "Trade with them. A Horde that keeps its word is strong.", next = "BACK", reply = "Thrall would say the same. I will think on it, and sew either way.", fx = { align = { honor = 1 } } },
         { text = "Remember the camps. Trust is for fools.", next = "BACK", reply = "I remember them every night. You are not wrong, and that troubles me.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -267,7 +267,7 @@ P:NPC {
         { id = "yoggmarr2", text = "Ogg'marr is not supposed to say. Mok'Morokk eats the best meat and does not fight the dragons, and some ogres whisper about Tharg instead. What would you do, little friend?" },
       },
       choices = {
-        { text = "Follow your boss. A village needs one chief.", next = "BACK", reply = "That is what Ogg'marr does. Ogg'marr is very good at following, and at chopping.", fx = { align = { order = 1 } } },
+        { text = "Follow your boss. A village needs one chief.", next = "BACK", reply = "Ogg'marr do that already! Ogg'marr is very good at following, and at chopping.", fx = { align = { order = 1 } } },
         { text = "Follow the one who fights the dragons.", next = "BACK", reply = "Shh! Not so loud. But Ogg'marr is thinking it too.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -446,8 +446,8 @@ P:NPC {
         { id = "ykagoro2", text = "Those who want the peace broken. There are some in Theramore, and some in Brackenwall, and some under the mountains to the south. When I find the trail's end, I must decide whom to tell." },
       },
       choices = {
-        { text = "Tell both Krog and the humans. Truth belongs to all.", next = "BACK", reply = "That is dangerous honesty. Thrall would approve, and Krog may not.", fx = { align = { honor = 1 } } },
-        { text = "Tell Krog alone. Protect the Horde first.", next = "BACK", reply = "That is what a scout should do. I will think on it as I walk.", fx = { align = { honor = -1 } } },
+        { text = "Tell both Krog and the humans. Truth belongs to all.", next = "BACK", reply = "Dangerous honesty. Thrall would approve, and Krog may not.", fx = { align = { honor = 1 } } },
+        { text = "Tell Krog alone. Protect the Horde first.", next = "BACK", reply = "A scout's answer. I will think on it as I walk.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

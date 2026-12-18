@@ -21,8 +21,8 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back from the mountain in one piece, I see. Pull up a crate; it's the only furniture we have." },
     { id = "g_deputy", when = { questDone = TODO_QUEST("The True Masters") }, text = "Deputy. Sit down and tell me what the Steppes did to you today." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The mountain glows brighter after dark, and so do the orcs' fires. Keep your voice down." },
-    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You've been gone {away}, and I'd begun to fear the mountain had you. Pull up a crate, not the one with the nails in it, and tell me where you've been." },
-    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been away {away} and come back looking like you could take Blackrock on your own. Sit down, because I've work worthy of that." },
+    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "There you are! I'd marked you gone {away} and begun to fear the mountain had you. Pull up a crate, not the one with the nails in it, and tell me where you've been." },
+    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Look at you, gone {away} and come back looking like you could take Blackrock on your own. Sit down, because I've work worthy of that." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown into a real fighter since we last spoke. The Steppes need that more than another crate of hardtack, and Light knows we've plenty of those, all of it gone soft." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into someone on the ridge. We're few enough up here, so save it for the Blackrock orcs." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The Vigil's been singing your praises, quietly, since the orcs can hear us. You've my thanks as well." },
@@ -109,8 +109,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd put a kobold on my line if it could hold a sword, and your demon's clearly ready to do more than that. Just keep it pointed at the mountain, deputy, because my soldiers are watching it instead of the ridge, and they've seen enough fire to last them." },
       },
       choices = {
-        { text = "Every weapon against the Blackrock is a good one.", next = "BACK", reply = "That's how I've had to see it. I've had warlocks on the north wall and paladins on the south, and the orcs died the same either way.", fx = { align = { light = -1 } } },
-        { text = "I'll fight with care, Marshal. Your soldiers come first.", next = "BACK", reply = "Good, and they'll notice, even if they never say so. Welcome to the Vigil, deputy.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every weapon against the Blackrock is a good one.", next = "BACK", reply = "I've had to see it that way. I've had warlocks on the north wall and paladins on the south, and the orcs died the same either way.", fx = { align = { light = -1 } } },
+        { text = "I'll fight with care, Marshal. Your soldiers come first.", next = "BACK", reply = "See that you do, and they'll notice, even if they never say so. Welcome to the Vigil, deputy.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },
     },
@@ -335,7 +335,7 @@ P:NPC {
     priest = {
       lines = { { id = "pr_default", text = "Badly, and they'd never say so. Half of them haven't seen a priest since they marched out of Stormwind; a word and a blessing would do more for this camp than another crate of arrows." } },
       choices = {
-        { text = "I'll walk the camp before I go.", next = "BACK", reply = "Thank you, and they'll be the better for it. Start with the ones by the north fire.", fx = { affinity = 3, align = { light = 2 }, standing = { morgans_vigil = 2 } },
+        { text = "I'll walk the camp before I go.", next = "BACK", reply = "Do that, and they'll be the better for it. Start with the ones by the north fire.", fx = { affinity = 3, align = { light = 2 }, standing = { morgans_vigil = 2 } },
           journal = { first = "Marshal Maxwell's soldiers hadn't seen a priest in months. I walked the camp at Morgan's Vigil and blessed them.",
                       third = "{name} walked the camp at Morgan's Vigil, blessing soldiers who hadn't seen a priest in months." } },
         { text = "They're soldiers. They'll pray when they're ready, not when I say.", next = "BACK", reply = "That's true, and some of them never will. I only thought a word might help.", fx = { align = { light = -1 } } },
@@ -631,7 +631,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the humans here treat you well?", next = "hu_view2" },
-        { text = "That's a sad thing to admit, Helendis.", next = "BACK", reply = "It is, and I mean to do better. I have begun learning their names again, one at a time." },
+        { text = "That's a sad thing to admit, Helendis.", next = "BACK", reply = "A sad thing, yes, and I mean to do better. I have begun learning their names again, one at a time." },
         { text = "Can we turn to something else, Helendis?", next = "BACK" },
       },
     },
@@ -718,7 +718,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_kaldorei_default", text = "The black dragonflight is old, older than the humans can easily imagine. My people remember what its master did in the War of the Ancients, and someone who remembers ought to be watching from this ridge." } },
       choices = {
-        { text = "Old wars are best watched by those who remember them. Stay.", next = "BACK", reply = "That is my thought as well, and I am glad you share it. I will stay as long as I am needed.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Old wars are best watched by those who remember them. Stay.", next = "BACK", reply = "My thought as well, and I am glad you share it. I will stay as long as I am needed.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The past is past. Your people should tend their own forests.", next = "BACK", reply = "The past is never past for my people, and the dragons are old enough to prove it. I will tend this forest of ash a while longer.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -737,7 +737,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Watched, until we know who arms them, because the Blackrock clan answers to Rend in the Spire and Rend answers to something older that I don't yet understand. To strike blindly at an enemy you don't understand is how wars are lost, and I have lived long enough to see it happen more than once." } },
       choices = {
         { text = "Patience, then. We strike when we understand them.", next = "BACK", reply = "Patience is what I have. I have watched this mountain through many seasons now, and I have learned more from its smoke than the Marshal's scouts have learned from the roads.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Every day we watch, they raid. Strike now.", next = "BACK", reply = "That is the grief of it. Strike if you must, but strike at what you understand.", fx = { align = { order = -1 } } },
+        { text = "Every day we watch, they raid. Strike now.", next = "BACK", reply = "There lies the grief of it. Strike if you must, but strike at what you understand.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -757,7 +757,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It saddens me more than it frightens me, though with your demon this near I feel my people's long memory of the Legion stirring. I have read what the fel made of the satyrs and seen what it made of the orcs, and I hope you're the first warlock who truly holds the leash." },
       },
       choices = {
-        { text = "I hold the leash, Helendis. I'll prove it.", next = "BACK", reply = "Then I will watch, and hope, and be glad if you do. Prove it slowly; I have time.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I hold the leash, Helendis. I'll prove it.", next = "BACK", reply = "I will watch, and hope, and be glad if you do. Prove it slowly; I have time.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Leashes are for the timid. I'll do as I please.", next = "BACK", reply = "The same as all the others, and I will grieve for you when it turns on you. I have done it before, more often than I would like.", fx = { align = { order = -1 } } },
         { text = "Let's speak of other things.", next = "BACK" },
       },
@@ -959,7 +959,7 @@ P:NPC {
     druid = {
       lines = { { id = "dr_default", text = "So you understand why I can't sleep here. Do what you can for it, druid, even if it's only to walk lightly, because no one else will." } },
       choices = {
-        { text = "I'll walk lightly here, Helendis.", next = "BACK", reply = "That is all I ask, druid, and more than most will give. Elune keep you.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "I'll walk lightly here, Helendis.", next = "BACK", reply = "I ask nothing more, druid, and it is more than most will give. Elune keep you.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Let the Steppes burn. The people at the Vigil matter more to me.", next = "BACK", reply = "They matter more to me as well, but the land is what they stand on. Remember that.", fx = { align = { order = 1 } } },
       },
     },
@@ -1201,7 +1201,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Phase one, soldier: set fire to Dreadmaul Rock. Phase two: set fire to it again, harder, because the ogres don't seem to have noticed the first time, and Winky says they're slow learners." } },
       choices = {
-        { text = "Yes, sir! Fire at will, sir!", next = "BACK", reply = "That's the spirit! Winky, did you hear that? Finally, a soldier with some enthusiasm!", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Yes, sir! Fire at will, sir!", next = "BACK", reply = "Ha! Winky, did you hear that? Finally, a soldier with some enthusiasm!", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll pick my own targets, Oralius, thank you.", next = "BACK", reply = "Your own targets? Insubordination, soldier, though I'll overlook it if you set fire to something big.", fx = { align = { order = -1 } } },
         { text = "Next item, sir.", next = "BACK" },
       },
@@ -1232,7 +1232,7 @@ P:NPC {
         { id = "dd_or_br1", text = "Enough? There are thousands of them up in the Spire, soldier, under Rend Blackhand, and they breed faster than we can bury them. Seventy-five is a fine start, and if you keep the pace, I'll have your name painted on the wall beside mine." },
       },
       choices = {
-        { text = "Then I'll keep the pace. Paint the wall.", next = "BACK", reply = "That's the spirit! I'll mix the paint myself, and Winky can watch.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then I'll keep the pace. Paint the wall.", next = "BACK", reply = "Excellent! I'll mix the paint myself, and Winky can watch.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Killing them alone won't end this, Oralius.", next = "BACK", reply = "Maybe not, but it stops them killing us, and I'll take that over any clever plan.", fx = { align = { light = 1 } } },
         { text = "I have another question for you, Oralius.", next = "BACK" },
       },
@@ -1582,7 +1582,7 @@ P:NPC {
     priest = {
       lines = { { id = "pr_default", text = "Would you? Oh, thank you; they're in the end tent, pretending not to be in pain. Tell them Jalinda sent you, and they'll let you look, though they'll grumble about it." } },
       choices = {
-        { text = "I'll see to them now.", next = "BACK", reply = "Thank you, oh, thank you. Be gentle with the tall one; he cries.", fx = { affinity = 3, align = { light = 1 }, standing = { morgans_vigil = 1 } } },
+        { text = "I'll see to them now.", next = "BACK", reply = "Oh, bless you, bless you. Be gentle with the tall one; he cries.", fx = { affinity = 3, align = { light = 1 }, standing = { morgans_vigil = 1 } } },
         { text = "If they'd rather pretend, let them. Pain teaches its own lessons.", next = "BACK", reply = "Oh, that's rather harsh, but they'll learn it anyway. I'll tell them you stopped by.", fx = { align = { light = -1 } } },
       },
     },
@@ -1681,7 +1681,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Only when they come up, and they come up often, since the plague left so many fine things with no one to claim them. The Count pays well for a Silver Hand tabard, and I tell myself it's better in a museum than in a ghoul's hands." } },
       choices = {
-        { text = "Those relics belong to the order, not to some count.", next = "BACK", reply = "Then the order should come and claim them, darling, before the ghouls do. Until then, they're mine.", fx = { align = { honor = 1 } } },
+        { text = "Those relics belong to the order, not to some count.", next = "BACK", reply = "The order is welcome to come and claim them, darling, before the ghouls do. Until then, they're mine.", fx = { align = { honor = 1 } } },
         { text = "Better a museum than a ghoul's hands. You're right.", next = "BACK", reply = "Exactly, darling, and the Count's museum is very well lit. You understand perfectly.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1997,7 +1997,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll put it away. The birds come first.", next = "BACK", reply = "Thank ye, an' they'll calm down soon enough. Good o' ye.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "What I keep is none of your birds' business, Borgus.", next = "BACK", reply = "It is when it's sittin' on their perch, an' I'll thank ye tae remember that. Away wi' it.", fx = { align = { order = -1 } } },
+        { text = "What I keep is none of your birds' business, Borgus.", next = "BACK", reply = "Their perch, their business, an' I'll thank ye tae remember that. Away wi' it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Borgus.", next = "BACK" },
       },
     },

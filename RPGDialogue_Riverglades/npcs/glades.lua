@@ -389,7 +389,7 @@ P:NPC {
     jj_best2 = {
       lines = { { id = "jjb2_1", text = "He retired rich, kid, which nobody in this business ever does, and I'm still a little sore about it. Took his purse back to the jungle and never fought again, and I've been lookin' for the next one ever since, which is why I'm standin' in a swamp." } },
       choices = {
-        { text = "Maybe the next one's standing in front of you.", next = "BACK", reply = "That's the confidence I like, kid! Win a few more out there and we'll talk about your poster.", fx = { affinity = 1 } },
+        { text = "Maybe the next one's standing in front of you.", next = "BACK", reply = "Ha, confidence, kid! I like it! Win a few more out there and we'll talk about your poster.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -500,7 +500,7 @@ P:NPC {
         { id = "jr_default", text = "Rivals is a big word, kid. He's a guy with an empty arena and I'm a guy with a full schedule, so if you're any good, come fight for me before he gets his act together and his prices down." },
       },
       choices = {
-        { text = "I'll fight for whoever pays more.", next = "BACK", reply = "That's the spirit! Highest bidder, and the bidder's usually me. Come see me after the fight.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "I'll fight for whoever pays more.", next = "BACK", reply = "Music to my ears! Highest bidder, and the bidder's usually me. Come see me after the fight.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I'd sooner keep faith with Jazzle.", next = "BACK", reply = "Loyalty, huh? That's sweet, kid, and it'll get you a lot of empty seats. Suit yourself.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -626,7 +626,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we cut them out, root and branch.", next = "BACK", reply = "Root and branch! Clubtoe likes that, it sounds like hitting.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Some of those ogres might be turned, like Bolder'ok.", next = "BACK", reply = "Maybe some, if they are not too far gone. Clubtoe hopes so, but Clubtoe does not count on it.", fx = { align = { light = 1 } } },
+        { text = "Some of those ogres might be turned, like Bolder'ok.", next = "BACK", reply = "Clubtoe thinks maybe some, if they are not too far gone. Clubtoe hopes so, but Clubtoe does not count on it.", fx = { align = { light = 1 } } },
         { text = "Not my fight. I'm only passing through.", next = "BACK", reply = "Nobody passes through the glades, little one. The purple ones will make it your fight soon enough.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

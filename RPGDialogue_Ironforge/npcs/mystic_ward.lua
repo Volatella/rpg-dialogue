@@ -22,7 +22,7 @@ P:NPC {
   greetings = {
     { id = "g_walk", text = "Walk wi' me, if ye want a word; I think better on my feet, an' the floor's warm." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Ah, one o' the Light's own. Come along, then, an' tell me how the road's treatin' ye." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Fall in beside me; I've done six laps o' the Hall waitin' for someone sensible tae talk tae." },
+    { id = "g_back", when = { metBefore = true }, text = "Fall in beside me, friend! I've done six laps o' the Hall waitin' for someone sensible tae talk tae." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been away {away}, by my count, an' I've done a great many laps o' this Hall missin' a sensible voice. Walk wi' me an' tell me where ye've been." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit since last we walked together, an' it's in yer step as much as yer shoulders. The Light's been wi' ye on the road, I think." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Word's reached the Hall that ye've given somebody in the city cause fer anger. Walk wi' me a while, an' then go an' set it right." },
@@ -107,8 +107,8 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_rohan_default", text = "The Light does, if ye let it, an' a pint an' a good night's sleep do the rest. I've seen healers pour themselves out for their friends till there was nothin' left, an' the Light never asked that o' them; they asked it o' themselves." } },
       choices = {
-        { text = "I'll rest when I must, and trust the Light for the rest.", next = "BACK", reply = "That's the right answer, an' a rare one. Most healers I know have tae fall over twice before they learn it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll lean on my own strength. Faith doesn't turn a blade.", next = "BACK", reply = "It doesnae, aye, but it steadies the hand that holds one, an' I'll pray for ye anyway, whether ye lean on it or no'.", fx = { align = { light = -1 } } },
+        { text = "I'll rest when I must, and trust the Light for the rest.", next = "BACK", reply = "Right answer, an' a rare one. Most healers I know have tae fall over twice before they learn it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll lean on my own strength. Faith doesn't turn a blade.", next = "BACK", reply = "Nae, it doesnae, but it steadies the hand that holds one, an' I'll pray for ye anyway, whether ye lean on it or no'.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -456,7 +456,7 @@ P:NPC {
       },
       choices = {
         { text = "I've always felt it, even in Gnomeregan.", next = "BACK", reply = "Even down there? Then ye've likely taught it a thing or two, for the Light could use a few gnomish ideas.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "I trust wrenches more than prayers.", next = "BACK", reply = "Fair enough, an' I'll no' argue wi' a gnome about wrenches, but the Light's here when the wrench slips, an' it always does.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
+        { text = "I trust wrenches more than prayers.", next = "BACK", reply = "I'll no' argue wi' a gnome about wrenches, but the Light's here when the wrench slips, an' it always does.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -489,7 +489,7 @@ P:NPC {
       },
       choices = {
         { text = "Judgment is part of the oath, High Priest.", next = "BACK", reply = "It is. But judgement wi'out mercy is just a hammer, an' Brandur's got plenty o' those already.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Mercy comes first. The hammer waits.", next = "BACK", reply = "That's the heart o' it. Tell that tae Brandur sometime, would ye? He might listen tae a paladin sooner than an old priest.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "Mercy comes first. The hammer waits.", next = "BACK", reply = "The heart o' it. Tell that tae Brandur sometime, would ye? He might listen tae a paladin sooner than an old priest.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "When should the hammer stay down?", next = "paladin_when" },
       },
     },
@@ -843,7 +843,7 @@ P:NPC {
       },
       choices = {
         { text = "Discipline first, then service.", next = "BACK", reply = "That's it exactly! I'll make a priest o' ye yet, for most o' them learn that one far too late.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "I'd rather run dry than leave someone hurt.", next = "BACK", reply = "That's a noble thing tae say, an' a foolish one, for a priest who runs dry leaves everyone hurt, himself included.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "I'd rather run dry than leave someone hurt.", next = "BACK", reply = "Noble, an' foolish, for a priest who runs dry leaves everyone hurt, himself included.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -916,7 +916,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The same way I'd help anyone, by listenin' first an' fussin' second. Ye kaldorei carry long memories, an' sometimes a long memory needs somewhere tae set itself down." } },
       choices = {
         { text = "Kindness offered should be accepted with grace. I'll sit.", next = "BACK", reply = "Sit as long as ye like. My chair's been empty all mornin', an' so has my teapot.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I keep my burdens to myself, as a druid must.", next = "BACK", reply = "Fair enough, an' I'll no' push, but if ye ever need tae set one down, ye know where my chair is.", fx = { align = { honor = -1 } } },
+        { text = "I keep my burdens to myself, as a druid must.", next = "BACK", reply = "I'll no' push, but if ye ever need tae set one down, ye know where my chair is.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -925,7 +925,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Oftener than they'd admit, for warriors come in sayin' it's only a scratch an' leave wi' twelve stitches. I don't mind, for every one I mend goes back out tae stand in front o' someone else, an' that's worth a bit o' thread." } },
       choices = {
         { text = "I'll go back out and stand in front, as they did.", next = "BACK", reply = "Bless ye. I'll be here when ye come back, an' I'd like ye tae come back walkin' this time.", fx = { align = { light = 1 } } },
-        { text = "I'll go back out for my own reasons, Toldren.", next = "BACK", reply = "Fair enough, an' I'll no' ask what they are, but I'll mend ye just the same, whatever's drivin' ye.", fx = { align = { light = -1 } } },
+        { text = "I'll go back out for my own reasons, Toldren.", next = "BACK", reply = "I'll no' ask what they are, but I'll mend ye just the same, whatever's drivin' ye.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -957,7 +957,7 @@ P:NPC {
       },
       choices = {
         { text = "Your prayers are welcome, Toldren. Thank you.", next = "BACK", reply = "Then ye'll have them every night. There's a quiet chair here whenever ye need one.", fx = { align = { light = 1 } } },
-        { text = "Keep your prayers. I don't need them.", next = "BACK", reply = "Fair enough, but I'll say them anyway, quietly, for the Light doesnae need yer permission tae care what becomes o' ye.", fx = { align = { light = -1 } } },
+        { text = "Keep your prayers. I don't need them.", next = "BACK", reply = "I'll say them anyway, quietly, for the Light doesnae need yer permission tae care what becomes o' ye.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -965,7 +965,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Aye, though they come at night when nobody's watchin', for a paladin's no' supposed tae need anythin'. I listen, an' I tell them the Light doesnae ask them tae carry everythin' alone, an' some o' them believe me." } },
       choices = {
-        { text = "Then I'll remember it. Even a paladin needs help sometimes.", next = "BACK", reply = "That's the wisest thing a paladin's ever said tae me, an' I'll be here whenever ye need tae set somethin' down.", fx = { align = { light = 1 } } },
+        { text = "Then I'll remember it. Even a paladin needs help sometimes.", next = "BACK", reply = "Wisest thing a paladin's ever said tae me, an' I'll be here whenever ye need tae set somethin' down.", fx = { align = { light = 1 } } },
         { text = "A paladin carries their own burdens. That's part of the oath.", next = "BACK", reply = "It is. But even the oath was never meant tae be carried alone, so mind ye remember my door.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Toldren.", next = "BACK" },
       },
@@ -1127,7 +1127,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Mostly tae Glorin Steelbrow, the priest at Menethil Harbor, for the Dragonmaw cut the road half the time an' he's the worst correspondent in the Alliance. A warrior's a fine courier, for the letters arrive, an' so does the warrior, usually." } },
       choices = {
         { text = "I'll carry your letters, and gladly.", next = "BACK", reply = "Bless ye! Glorin will be glad o' them, though he'll probably no' write back, the stubborn old goat.", fx = { align = { honor = 1 } } },
-        { text = "I'm a soldier, not a courier. Find someone else.", next = "BACK", reply = "Fair enough, an' I'll no' push, but if ye're passin' Menethil anyway, a letter in yer pack weighs very little.", fx = { align = { honor = -1 } } },
+        { text = "I'm a soldier, not a courier. Find someone else.", next = "BACK", reply = "Ach, fine, but if ye're passin' Menethil anyway, a letter in yer pack weighs very little.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1247,7 +1247,7 @@ P:NPC {
         { id = "el_default", text = "Not quite. They pray tae Elune, an' we tae the Light, an' Alathea an' I agree tae disagree in very polite letters. Both kinds o' priest can set a broken leg, an' neither kind enjoys the screamin'." },
       },
       choices = {
-        { text = "The Light is the only true source.", next = "BACK", reply = "That's the Cathedral's view, an' I'll no' argue in front o' ye, but Alathea's letters are kind enough that I find it hard tae believe.", fx = { align = { light = 1 }, trait = { stern = 1 } } },
+        { text = "The Light is the only true source.", next = "BACK", reply = "The Cathedral's view, an' I'll no' argue in front o' ye, but Alathea's letters are kind enough that I find it hard tae believe.", fx = { align = { light = 1 }, trait = { stern = 1 } } },
         { text = "Elune and the Light can both be true.", next = "BACK", reply = "That's my thinkin' too, though I'd never say so in front o' the Cathedral, for they'd have my desk by supper.", fx = { align = { light = -1 }, affinity = 1, learn = { "teldrassil" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1312,7 +1312,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "The Silver Hand trusts deeds. Ye'll have the same chance as any, an' the same judgment if ye fail it. Mind ye, when I see a dwarf callin' fire up out o' the ground, I think o' Thaurissan, an' I have tae remind myself it's no' the same thing." } },
       choices = {
         { text = "It's not the same. I'll prove it by my deeds, Tiza.", next = "BACK", reply = "The Silver Hand doesnae trust words, so I'll be watchin' yer deeds very closely. Make them good ones.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Judge me by your fears if you like. I'll not plead.", next = "BACK", reply = "Fair enough, an' I'll respect it, but ye'll find my fears are only half o' what ye'll need tae overcome in this Hall.", fx = { align = { honor = -1 } } },
+        { text = "Judge me by your fears if you like. I'll not plead.", next = "BACK", reply = "Plead or no', I'll respect it, but ye'll find my fears are only half o' what ye'll need tae overcome in this Hall.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1320,7 +1320,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It is if ye serve somethin' bigger than yerself an' ask nothin' back, which is the only test I use. I've known kaldorei who'd give their lives for a grove, an' I'd call that virtue in any tongue." } },
       choices = {
-        { text = "Serving without reward is the truest duty there is.", next = "BACK", reply = "That's the whole o' what I teach. It's harder than it sounds, as my young ones keep findin' out.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Serving without reward is the truest duty there is.", next = "BACK", reply = "The whole o' what I teach. It's harder than it sounds, as my young ones keep findin' out.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A druid who's never rewarded doesn't last long.", next = "BACK", reply = "No, they dinnae, an' neither do paladins, but the ones who last are the ones who never needed it, an' that's the test.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1333,7 +1333,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep doing it, and ask nothing back.", next = "BACK", reply = "I'll tell my young ones about ye. A hunter who asks nothin' is worth a dozen paladins who ask too much.", fx = { align = { light = 1 } } },
-        { text = "A meal's not enough. I hunt for coin.", next = "BACK", reply = "Fair enough, an' I'll no' scold ye, but coin makes a poor companion on a cold night, an' a farmer's thanks lasts longer.", fx = { align = { light = -1 } } },
+        { text = "A meal's not enough. I hunt for coin.", next = "BACK", reply = "I'll no' scold ye, but coin makes a poor companion on a cold night, an' a farmer's thanks lasts longer.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1341,7 +1341,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I've seen rogues drag wounded paladins off a field when nobody else would go, so I'll keep my opinions gentle. Still, we fight in the open an' ye fight in the dark, an' the Light prefers the open." } },
       choices = {
-        { text = "Then I'll work in the dark so others can live.", next = "BACK", reply = "That's a noble thing tae say, an' I'll remember it, for I've seen it done, an' it's braver than most fightin' in the open.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll work in the dark so others can live.", next = "BACK", reply = "Noble words, an' I'll remember them, for I've seen it done, an' it's braver than most fightin' in the open.", fx = { align = { honor = 1 } } },
         { text = "Fighting in the open is a good way to die, Tiza.", next = "BACK", reply = "I've buried a good many paladins who did it, but I'd still rather die in the open than live in the dark.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1560,7 +1560,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at ye, back again! *cough* I'm still mendin', an' ye're the best medicine I've had since this priest got his needle out." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "*cough* Oh, it's you. I'm in nae shape for long talks, so say what ye need an' let a wounded dwarf rest." },
     { id = "g_cough", text = "*cough* Well met, friend! Pay nae heed tae the holes in me; this priest 'ere's patchin' ol' Muiredon up a stitch at a time." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? I'm mendin', thank ya, slower than I'd like an' a great deal slower than Tiza'd like." },
+    { id = "g_back", when = { metBefore = true }, text = "Come tae check on me? I'm mendin', thank ya, slower than I'd like an' a great deal slower than Tiza'd like." },
     { id = "g_away", when = { away = 14 }, text = "*cough* Ye've been gone {away}, an' I'm still lyin' here gettin' stitched! Tiza says I'm mendin', but she says that every day." },
     { id = "g_grown", when = { ["not"] = { questDone = TODO_QUEST("The Symbol of Life") }, metBefore = true, levelsSince = 8 }, text = "Look at ye, all grown fierce since ye last came by! Narm would've liked ye, an' I mean that as the highest praise I've got." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The priests say ye've been doin' good turns about the city, friend. That's the stuff, an' it's better medicine than half Tiza's poultices." },
@@ -1621,7 +1621,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Narm an' I went spyin' on the Dark Irons there, an' we werenae quiet enough, so Narm held them off while I ran. A proper scout might have brought us both home walkin', an' I think about that every night." } },
       choices = {
         { text = "I'll scout for any patrol that needs me. Count on it.", next = "BACK", reply = "Bless ye, an' if ye'd been wi' us, Narm might be home now, so I'll be countin' on ye next time we go south.", fx = { align = { honor = 1 } } },
-        { text = "I'll scout for whoever pays best, Muiredon.", next = "BACK", reply = "Fair enough, but there's no' much coin in a wounded paladin's purse, so ye'll have tae settle for my thanks an' a pint.", fx = { align = { honor = -1 } } },
+        { text = "I'll scout for whoever pays best, Muiredon.", next = "BACK", reply = "Whoever pays best, eh? There's no' much coin in a wounded paladin's purse, so ye'll have tae settle for my thanks an' a pint.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1809,8 +1809,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Come in, come in, mind the frost, and I'll say it plainly: you're one of my favourite people to teach." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Mind the frost on the floor, and mind your step, because I'm not in a teaching mood today." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, mind the frost, and I'll say it plainly: you're one of my favourite people to teach." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the frost on the floor, and mind your step, since I'm not in a teaching mood today." },
     { id = "g_advice", text = "Well met! Here's free advice, and I've run the numbers on it: make friends with a mage, because our sleeves are absolutely full of tricks, and roughly a third of them work as intended." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Ah, one of us! Come in, come in, mind the frost on the floor; that was a demonstration." },
   },
@@ -2057,7 +2057,7 @@ P:NPC {
       },
       choices = {
         { text = "A stove is too slow for what's coming.", next = "BACK", reply = "Too slow, perhaps, but a stove doesn't burn the house down, and I'd rather be warm than right, if it comes to that.", fx = { align = { light = -1 } } },
-        { text = "I'll take care not to burn the house.", next = "BACK", reply = "Thank you! And if you ever want to learn a little stove magic, my door's always open, and so is the biscuit tin.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "I'll take care not to burn the house.", next = "BACK", reply = "Oh, good! And if you ever want to learn a little stove magic, my door's always open, and so is the biscuit tin.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2182,7 +2182,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Considerably, since yours was given to you and mine had to be calculated. I don't mean that as an insult, only as a fact, and facts are rarely polite." } },
       choices = {
-        { text = "What is earned through study deserves respect.", next = "BACK", reply = "Thank you, and I'll grant that yours deserves respect too, even if I find the method maddeningly imprecise.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "What is earned through study deserves respect.", next = "BACK", reply = "Graciously said, and I'll grant that yours deserves respect too, even if I find the method maddeningly imprecise.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Calculation isn't wisdom. The wild teaches what books cannot.", next = "BACK", reply = "Perhaps not, but it has the advantage of being repeatable, which the wild has never once managed in my presence.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2223,7 +2223,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Close enough to worry me, for both tear a hole in the world, and the proof is standing at your heel, which asked nobody's permission to come through. I've studied the geometry of it longer than you've been alive, so please don't argue it, and please tell your demon to stop examining my runes." },
       },
       choices = {
-        { text = "Then I'll respect the difference and keep my circles small.", next = "BACK", reply = "Thank you. I'll still check the geometry of any circle you draw near my tower, of course.", fx = { align = { light = 1 } } },
+        { text = "Then I'll respect the difference and keep my circles small.", next = "BACK", reply = "Most considerate. I'll still check the geometry of any circle you draw near my tower, of course.", fx = { align = { light = 1 } } },
         { text = "Permission is for the weak. I take what I need.", next = "BACK", reply = "Then I'll take my leave of the conversation, because a mage who talks like that is usually halfway to a very bad end.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

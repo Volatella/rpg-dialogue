@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "threats_d", text = "The Palemane gnolls in the west, who steal what they cannot hunt, and the goblins of the Venture Company in the east, who take what they cannot buy. And in the north, the dwarves have opened a dig at Bael'dun, and they treat our land as if it had no owner." } },
       choices = {
         { text = "The dwarves are digging in Mulgore?", next = "threats_dwarves" },
-        { text = "Enemies on every side.", next = "BACK", reply = "That is the way of the plains, and we have always lived it. The difference now is that we have a city to come home to." },
+        { text = "Enemies on every side.", next = "BACK", reply = "The way of the plains, and we have always lived it. The difference now is that we have a city to come home to." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

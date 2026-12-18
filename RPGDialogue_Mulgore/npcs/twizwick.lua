@@ -73,7 +73,7 @@ P:NPC {
         { id = "w7_buy2_l2", when = { profession = "Engineering" }, text = "On my mother's ledger, pal. You build, so you'll appreciate this: I didn't design it to attract kodo, it just does. I'm callin' it an unexpected market feature and chargin' in hay." },
       },
       choices = {
-        { text = "Hay's a fine currency.", next = "BACK", reply = "It is when you've got a kodo-brush business, pal." },
+        { text = "Hay's a fine currency.", next = "BACK", reply = "Finest there is when you've got a kodo-brush business, pal!" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

@@ -349,7 +349,7 @@ P:NPC {
         { id = "x4_vial2_1", text = "Violet, yes, and I wrote down every step that made it so. The Society only remembers successes, and so it repeats the same failures forever. You know alchemy yourself, I suspect, so you understand that a mistake recorded is worth more than one forgotten." },
       },
       choices = {
-        { text = "I'm an alchemist. I keep a book of my disasters too.", when = { profession = "Alchemy" }, next = "BACK", reply = "Then we are colleagues of a kind. Mine runs to four volumes, the latest in very small handwriting.", fx = { affinity = 1 } },
+        { text = "I'm an alchemist. I keep a book of my disasters too.", when = { profession = "Alchemy" }, next = "BACK", reply = "We are colleagues of a kind. Mine runs to four volumes, the latest in very small handwriting.", fx = { affinity = 1 } },
         { text = "A wise habit for any craft.", next = "BACK", reply = "For any craft that wishes to improve. Most do not." },
         { text = "Your Society sounds tiresome.", next = "BACK", reply = "It is a society of the dead who still compete for praise. Tiresome is a kind word." },
       },
@@ -369,7 +369,7 @@ P:NPC {
         { id = "x4_troll2_1", text = "A paste of swamp moss that closes a wound faster than any linen, and a way of drying peacebloom that keeps it strong for a season. They gave me both freely, and I would like to send them to the Undercity, but they asked me not to. Should I honour that?" },
       },
       choices = {
-        { text = "Honour it. A gift freely given has its terms.", next = "BACK", reply = "That is what I told myself. It is pleasant to hear someone else say it.", fx = { align = { honor = 1 } } },
+        { text = "Honour it. A gift freely given has its terms.", next = "BACK", reply = "I told myself as much. It is pleasant to hear someone else say it.", fx = { align = { honor = 1 } } },
         { text = "Send it. Knowledge should belong to everyone.", next = "BACK", reply = "The Society would agree, and the trolls would never speak to me again.", fx = { align = { honor = -1 } } },
         { text = "That's for you to decide.", next = "BACK" },
       },
@@ -607,7 +607,7 @@ P:NPC {
     gromdeath = {
       lines = { { id = "gd_default", text = "He died the only way he could have forgiven himself, with Mannoroth dead at his feet. I limp because of that battle, and I would limp twice over to have stood near him again." } },
       choices = {
-        { text = "Then honor him by feeding his warriors.", next = "BACK", reply = "That is exactly what I mean to do, {class}.", fx = { align = { honor = 1 } } },
+        { text = "Then honor him by feeding his warriors.", next = "BACK", reply = "Exactly what I mean to do, {class}.", fx = { align = { honor = 1 } } },
         { text = "He should never have drunk the blood again.", next = "BACK", reply = "Hm. You are not wrong, but say it softly in this city.", fx = { align = { honor = -1 } } },
       },
     },
@@ -635,7 +635,7 @@ P:NPC {
     third = "{name} met Chief Sharpclaw, a tauren collecting baked salmon for the war effort.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to the old fisherman, {class}. The river is kind to those who return to it, and so am I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The old fisherman sees you've returned, {class}. The river is kind to those who return to it, and so am I." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, young one. Bring salmon if you have it, and spare me the rest; even my patience has a bottom to it." },
     { id = "g_default", text = "May the Earth Mother guide your steps, {class}. If she guides them toward a river, all the better." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Baked Salmon!") }, text = "The salmon swim where they will, young one. Take your time, but do not take too much of it." },
@@ -985,8 +985,8 @@ P:NPC {
     y_march = {
       lines = { { id = "y_march_d", text = "I have asked to, and they have not answered. Some say a young healer is more use in the city, rolling bandages, than dead in the sand. Should I go, or should I stay?" } },
       choices = {
-        { text = "Go. The wounded need you there.", next = "BACK", reply = "Then I will ask again tomorrow, and louder.", fx = { align = { honor = 1 } } },
-        { text = "Stay. A live healer saves more lives.", next = "BACK", reply = "That is wise, though it sits badly with me.", fx = { align = { honor = -1 } } },
+        { text = "Go. The wounded need you there.", next = "BACK", reply = "Tomorrow I will ask again, and louder.", fx = { align = { honor = 1 } } },
+        { text = "Stay. A live healer saves more lives.", next = "BACK", reply = "Wise, though it sits badly with me.", fx = { align = { honor = -1 } } },
       },
     },
   },
@@ -1023,7 +1023,7 @@ P:NPC {
       lines = { { id = "w2fw_default", text = "The little white ones that grow on the mesa tops above Bloodhoof, too small and too bitter to be any use to an alchemist. Nobody gathers them, and so they cover the stone every spring like a fall of snow." } },
       choices = {
         { text = "What do you love about a flower that's no use?", next = "w2flower2" },
-        { text = "I'd like to see that.", next = "BACK", reply = "Then go to Mulgore in the spring, friend. The mesa tops look as if it has snowed." },
+        { text = "I'd like to see that.", next = "BACK", reply = "Go to Mulgore in the spring, friend. The mesa tops look as if it has snowed." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1082,8 +1082,8 @@ P:NPC {
     after = {
       lines = { { id = "af_default", text = "And then they bring me flowers, crushed in their great fists, as thanks. I keep every one of them pressed in a book, even the ones that are mostly weeds." } },
       choices = {
-        { text = "Every warrior owes the healers a debt.", next = "BACK", reply = "That is kind, though I would settle for them watching where they step.", fx = { align = { order = -1 } } },
-        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "That is an orc talking, friend, but I will keep my pressed flowers all the same.", fx = { align = { order = 1 } } },
+        { text = "Every warrior owes the healers a debt.", next = "BACK", reply = "Kindly said, though I would settle for them watching where they step.", fx = { align = { order = -1 } } },
+        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "You sound like an orc, friend, but I will keep my pressed flowers all the same.", fx = { align = { order = 1 } } },
       },
     },
     herbs = {
@@ -1110,7 +1110,7 @@ P:NPC {
       lines = { { id = "y_blame_d", text = "Some nights. The shaman said the land gives what she gives, and the rest is not ours to carry. Do you think a healer should carry her failures, or set them down?" } },
       choices = {
         { text = "Carry them. They make you better.", next = "BACK", reply = "Perhaps. They are heavy, but they teach.", fx = { align = { order = 1 } } },
-        { text = "Set them down. The land decides.", next = "BACK", reply = "That is what the shaman said. I am trying.", fx = { align = { order = -1 } } },
+        { text = "Set them down. The land decides.", next = "BACK", reply = "The shaman said the same. I am trying.", fx = { align = { order = -1 } } },
       },
     },
   },
@@ -1257,7 +1257,7 @@ P:NPC {
     third = "{name} met Miner Cromwell, a Forsaken collecting copper bars for the war effort.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and with your pick still on your shoulder. Good. Few of the living ever impress me, but you come close." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your pick's still on your shoulder, I see. Good. Few of the living ever impress me, but you come close." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you've copper, set it down. If you haven't, I've no interest in your conversation, and I suspect you know why." },
     { id = "g_default", text = "Copper, {class}. That is what I want, and I expect you know where to find it." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Copper Bars!") }, text = "No copper yet? The hills are full of it, so go and dig." },
@@ -1381,7 +1381,7 @@ P:NPC {
     third = "{name} met Sergeant Umala, an orc collecting thick leather for the war effort.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and standing straight this time! That's more like it, {class}. Bring me your thick hides, and I'll be glad of them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Standing straight this time, I see! That's more like it, {class}. Bring me your thick hides, and I'll be glad of them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Eyes front. Stand straight, speak quickly, and don't bring me anything thin, because I'm in no mood for it today." },
     { id = "g_default", text = "Stand straight when you speak to me, {class}. I have no time for slouches or thin hides." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Thick Leather!") }, text = "Thick leather, I said, and I meant thick. Bring it soon." },
@@ -1433,7 +1433,7 @@ P:NPC {
       lines = { { id = "al_default", text = "They gather their own supplies in Ironforge, and there is even a dwarf ambassador here to count ours. I do not like it, but I like the bugs even less." } },
       choices = {
         { text = "Fighting beside them is necessary.", next = "BACK", reply = "Necessary, aye, but I will keep my back to a wall.", fx = { align = { order = 1 } } },
-        { text = "The Horde needs no help from them.", next = "BACK", reply = "That is the Horde's pride talking, and I agree with it.", fx = { align = { order = -1 } } },
+        { text = "The Horde needs no help from them.", next = "BACK", reply = "Horde pride, and I agree with it.", fx = { align = { order = -1 } } },
       },
     },
     where = {
@@ -1478,7 +1478,7 @@ P:NPC {
       lines = { { id = "y_thank_d", text = "I never did. He fell soon after, and I told myself that a sergeant should not thank her recruits. Was I wrong?" } },
       choices = {
         { text = "Yes. Thanks costs nothing.", next = "BACK", reply = "Hm. I will thank the next one, then, before it is too late.", fx = { align = { order = -1 } } },
-        { text = "No. A sergeant must stay apart.", next = "BACK", reply = "That is what I told myself. Thank you.", fx = { align = { order = 1 } } },
+        { text = "No. A sergeant must stay apart.", next = "BACK", reply = "I told myself so. Thank you.", fx = { align = { order = 1 } } },
       },
     },
     y_tribe = {
@@ -1596,7 +1596,7 @@ P:NPC {
       },
       choices = {
         { text = "You did right to save the child.", next = "BACK", reply = "I would do it again. The spears were replaced. She was not.", fx = { align = { order = -1 } } },
-        { text = "A guard must never leave her post.", next = "BACK", reply = "That is the stoneguard oath. I broke it, and I would break it again.", fx = { align = { order = 1 } } },
+        { text = "A guard must never leave her post.", next = "BACK", reply = "So says the stoneguard oath. I broke it, and I would break it again.", fx = { align = { order = 1 } } },
       },
     },
     y_fear = {
@@ -1990,7 +1990,7 @@ P:NPC {
     y_trouble = {
       lines = { { id = "y_trouble_d", text = "Sometimes. But the Faire took me from a camp when no one else would. Should a debt like that keep me loyal, or should I ask the questions nobody asks?" } },
       choices = {
-        { text = "Loyalty. Silas earned it.", next = "BACK", reply = "That is what my heart says. Thank you, friend.", fx = { align = { honor = 1 } } },
+        { text = "Loyalty. Silas earned it.", next = "BACK", reply = "My heart agrees! Thank you, friend.", fx = { align = { honor = 1 } } },
         { text = "Ask. A debt doesn't buy silence.", next = "BACK", reply = "Hm. Perhaps one question, quietly, after the next show.", fx = { align = { honor = -1 } } },
       },
     },
@@ -2827,7 +2827,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde should embrace all its people.", next = "BACK", reply = "How very warm of you, dear. I shall try to remember warm.", fx = { align = { light = 1 } } },
-        { text = "Trust must be earned. The Forsaken haven't yet.", next = "BACK", reply = "Then we shall keep earning it, dear, one sweet at a time.", fx = { align = { light = -1 } } },
+        { text = "Trust must be earned. The Forsaken haven't yet.", next = "BACK", reply = "We shall keep earning it, dear, one sweet at a time.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -3207,7 +3207,7 @@ P:NPC {
     wood = {
       lines = { { id = "w_default", text = "Mulgore's wood is strong but slow to carve, and Ashenvale's is fine and sings when the spirits pass through it. The elves do not like us taking it, of course." } },
       choices = {
-        { text = "The Horde must take what it needs.", next = "BACK", reply = "That is how the Warsong see it, and their axes agree.", fx = { align = { honor = -1 } } },
+        { text = "The Horde must take what it needs.", next = "BACK", reply = "The Warsong say so, and their axes agree.", fx = { align = { honor = -1 } } },
         { text = "We should honor the elves' claim.", next = "BACK", reply = "A gentle thought, but my staves do not carve themselves.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -3278,7 +3278,7 @@ P:NPC {
       lines = { { id = "y_stop_d", text = "And sell only Mulgore wood, that cracks in the Durotar heat? The shamans want Ashenvale oak. Should a carver serve his customers, or his conscience?" } },
       choices = {
         { text = "His conscience. Use Mulgore wood.", next = "BACK", reply = "Mulgore wood, then. It grew under kinder skies. I will try.", fx = { align = { light = 1 } } },
-        { text = "His customers. The Horde needs staves.", next = "BACK", reply = "That is what I tell myself each morning.", fx = { align = { light = -1 } } },
+        { text = "His customers. The Horde needs staves.", next = "BACK", reply = "I tell myself so each morning.", fx = { align = { light = -1 } } },
       },
     },
     y_skyfury = {
@@ -3749,7 +3749,7 @@ P:NPC {
         { id = "xkodo_default", text = "A great white kodo, as big as the inn! I held him by the horns for an hour, and then he fell asleep from exhaustion. Sarok says it was a cow, but Sarok wasn't there." },
       },
       choices = {
-        { text = "Strength like that deserves a song.", next = "BACK", reply = "It does! Somebody write it down!", fx = { align = { honor = 1 } } },
+        { text = "Strength like that deserves a song.", next = "BACK", reply = "Ha, yes! Somebody write it down!", fx = { align = { honor = 1 } } },
         { text = "Tall tales do no honour to real warriors.", next = "BACK", reply = "Bah! Real warriors know a good story when they hear one.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -3794,7 +3794,7 @@ P:NPC {
     y_guard = {
       lines = { { id = "y_guard_d", text = "When Thrall broke the camp, I found him hiding in the grain store. I let him run. Sarok knows, and nobody else. Tell me, was that weak, or was it honour?" } },
       choices = {
-        { text = "Honour. He showed you mercy first.", next = "BACK", reply = "That is what I tell myself. Good. Drink with me.", fx = { align = { honor = 1 } } },
+        { text = "Honour. He showed you mercy first.", next = "BACK", reply = "Ha, so I tell myself! Good. Drink with me.", fx = { align = { honor = 1 } } },
         { text = "Weak. He was still a jailer.", next = "BACK", reply = "Maybe. Then keep it quiet, and I will keep boasting.", fx = { align = { honor = -1 } } },
       },
     },
@@ -4278,7 +4278,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone wakes it on purpose? Who would do that?", next = "x4_omen2" },
-        { text = "So the festival has teeth.", next = "BACK", reply = "It does, friend, though only for those who go looking for them." },
+        { text = "So the festival has teeth.", next = "BACK", reply = "Teeth, yes, friend, though only for those who go looking for them." },
         { text = "I'll keep my fireworks dry. Something else.", next = "BACK" },
       },
     },
@@ -4287,7 +4287,7 @@ P:NPC {
         { id = "x4_omen2_1", text = "The young ones would rather fight a legend than honour an elder, and the druids say it must be put back to sleep each year in any case. I think the Earth Mother allows it so that even the reckless have a place at the festival." },
       },
       choices = {
-        { text = "I'll gather friends and go face it.", next = "BACK", reply = "Then go with a full moon and a full band, and come back to tell me of it.", fx = { trait = { brave = 1 } } },
+        { text = "I'll gather friends and go face it.", next = "BACK", reply = "Go with a full moon and a full band, and come back to tell me of it.", fx = { trait = { brave = 1 } } },
         { text = "Some legends should be left asleep.", next = "BACK", reply = "The elders would agree with you. They have seen enough of legends.", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -4350,8 +4350,8 @@ P:NPC {
     where = {
       lines = { { id = "w_default", text = "One stands right here in Orgrimmar, Elder Darkhorn, beside Grommash Hold. Others wait in Thunder Bluff, the Undercity and across both continents." } },
       choices = {
-        { text = "I'll find every one of them.", next = "BACK", reply = "That is the spirit! The ancestors will smile on you.", fx = { align = { order = 1 } } },
-        { text = "Chasing ghosts for coins seems pointless.", next = "BACK", reply = "Then go for the feasting, friend. The elders will forgive you.", fx = { align = { order = -1 } } },
+        { text = "I'll find every one of them.", next = "BACK", reply = "Wonderful! The ancestors will smile on you.", fx = { align = { order = 1 } } },
+        { text = "Chasing ghosts for coins seems pointless.", next = "BACK", reply = "Go for the feasting, friend. The elders will forgive you.", fx = { align = { order = -1 } } },
       },
     },
     moonglade = {
@@ -4509,7 +4509,7 @@ P:NPC {
     flames = {
       lines = { { id = "fl_default", text = "Burning proudly in Stormwind, Ironforge and Darnassus. A daring Horde hero might slip in and bring a little of that flame home to Orgrimmar." } },
       choices = {
-        { text = "Stealing their flame would shame them. I'll do it.", next = "BACK", reply = "That's the spirit! Come back with fire in your hands.", fx = { align = { honor = 1 } } },
+        { text = "Stealing their flame would shame them. I'll do it.", next = "BACK", reply = "Bravo! Come back with fire in your hands.", fx = { align = { honor = 1 } } },
         { text = "Let them keep their fire. It's a holiday.", next = "BACK", reply = "How generous of you. The Alliance would never return the favour.", fx = { align = { honor = -1 } } },
       },
     },
@@ -4695,7 +4695,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You stand before the Hall of Legends, warrior, and you belong here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You stand before the Hall of Legends. Only the worthy enter. I'm not sure that's you." },
     { id = "g_default", text = "You stand before the Hall of Legends, warrior. Only those who have proven themselves in battle may buy from me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Have you earned a better rank since we last spoke?" },
+    { id = "g_back", when = { metBefore = true }, text = "Stand straight, {class}. Have you earned a better rank since we last spoke?" },
   },
   start = "hello",
   nodes = {
@@ -4928,7 +4928,7 @@ P:NPC {
     y_ranks = {
       lines = { { id = "y_ranks_d", text = "The ranks reward those who kill the most, and that troubles me. Taruk saved six of ours that day and killed no one. The ranks did not count him. Should they reward the killing, or the saving?" } },
       choices = {
-        { text = "The saving. Protecting the herd matters most.", next = "BACK", reply = "That is the tauren way. Thank you for saying it.", fx = { align = { light = 1 } } },
+        { text = "The saving. Protecting the herd matters most.", next = "BACK", reply = "The herd first, always. Thank you for saying it.", fx = { align = { light = 1 } } },
         { text = "The killing. That's how wars are won.", next = "BACK", reply = "Perhaps. But wars are survived another way.", fx = { align = { light = -1 } } },
       },
     },
@@ -4988,7 +4988,7 @@ P:NPC {
         { text = "And your own scars, grunt?", next = "x4_scar2" },
         { text = "Against the Alliance, in the north.", next = "BACK", reply = "Good. Every scar from the Alliance is one they don't get to give the Warchief.", fx = { trait = { brave = 1 } } },
         { text = "From a boar, honestly.", next = "BACK", reply = "Ha! Don't tell anyone else that, and they'll think it was a centaur.", fx = { trait = { witty = 1 } } },
-        { text = "That's my business, grunt.", next = "BACK", reply = "Fair enough. A closed mouth keeps its own scars.", fx = { trait = { reserved = 1 } } },
+        { text = "That's my business, grunt.", next = "BACK", reply = "Keep it, then. A closed mouth keeps its own scars.", fx = { trait = { reserved = 1 } } },
       },
     },
     x4_scar2 = {

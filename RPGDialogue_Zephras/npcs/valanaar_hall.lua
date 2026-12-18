@@ -334,7 +334,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever flinch, Seena?", next = "fear" },
-        { text = "Keep the people behind me alive, whatever it costs.", next = "BACK", reply = "Good, and that's the harder answer, so remember it on the bad days. They'll come.", fx = { affinity = 2, align = { honor = 1 }, trait = { brave = 1 } } },
+        { text = "Keep the people behind me alive, whatever it costs.", next = "BACK", reply = "That's the harder answer, so remember it on the bad days. They'll come.", fx = { affinity = 2, align = { honor = 1 }, trait = { brave = 1 } } },
         { text = "Win the fight. The dead can't be protected.", next = "BACK", reply = "The dead can't be protected, no, but neither can anyone behind a warrior who's chasing a win. Think on it.", fx = { affinity = -1, align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -538,7 +538,7 @@ P:NPC {
         { id = "c2_default", text = "My order says yes, and most days I agree. But the High Order are shen'dorei too, and their magisters know things about the arcane that we don't, and I sometimes wonder whether a construct would rather be studied than rust." },
       },
       choices = {
-        { text = "Keep them out. Your oath comes first.", next = "BACK", reply = "Thank you, and I'll tell the others you said so. The oath is all we have left of them.", fx = { affinity = 1, align = { honor = 1 }, learn = { "two_orders" } } },
+        { text = "Keep them out. Your oath comes first.", next = "BACK", reply = "I'll tell the others you said so. The oath is all we have left of them.", fx = { affinity = 1, align = { honor = 1 }, learn = { "two_orders" } } },
         { text = "Share them. Pride won't mend a single bolt.", next = "BACK", reply = "Pride, is it? Perhaps, and perhaps not, but I'll think on it. Winds know the one by the east stair could use the help.", fx = { affinity = 1, align = { honor = -1 }, learn = { "two_orders" } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
@@ -1215,7 +1215,7 @@ P:NPC {
       big = true,
       lines = { { id = "w2_default", text = "That's the argument of the season. Some say whoever digs it keeps it, as it's always been, and some say every stone found should go to the Council of Elders for the pylons, and a few of my apprentices have come to blows over it." } },
       choices = {
-        { text = "Every stone should go to the Council. The pylons come first.", next = "BACK", reply = "That's the dutiful answer. I'll note that you gave it before you'd found one.", fx = { align = { order = 1 }, learn = { "windstones" } } },
+        { text = "Every stone should go to the Council. The pylons come first.", next = "BACK", reply = "The dutiful answer. I'll note that you gave it before you'd found one.", fx = { align = { order = 1 }, learn = { "windstones" } } },
         { text = "Whoever does the digging earns the stone.", next = "BACK", reply = "That's been the rule as long as I've held a pick. Whether it should stay the rule, I couldn't tell you.", fx = { align = { order = -1 }, learn = { "windstones" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1572,7 +1572,7 @@ P:NPC {
       lines = { { id = "n2_default", text = "They're both too proud to share a table, and the rest of us pay for it. My husband sides with the High Order and I side with the Windshapers, and we've managed to stay married, so it can be done." } },
       choices = {
         { text = "The High Order. We have to stand on our own.", next = "BACK", reply = "You and my husband would get on. Don't tell him I said so.", fx = { align = { order = 1 } } },
-        { text = "The Windshapers. We owe the spirits more respect.", next = "BACK", reply = "Thank you! I'll quote you at supper.", fx = { align = { order = -1 } } },
+        { text = "The Windshapers. We owe the spirits more respect.", next = "BACK", reply = "Oh, good! I'll quote you at supper.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1692,7 +1692,7 @@ P:NPC {
       again = { { id = "h_again", text = "Something else? Mind the racks." } },
       choices = {
         { text = "Good leather takes weeks, and the price should honour that.", next = "BACK", reply = "Finally, someone who understands that tanning isn't just soaking things in a bucket.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Hide's hide; I'd pay the same for a raw pelt.", next = "BACK", reply = "Then go and wear a raw pelt, and see how you smell in a week.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Hide's hide; I'd pay the same for a raw pelt.", next = "BACK", reply = "Wear a raw pelt, then, and see how you smell in a week.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What's the secret to good leather?", next = "secret" },
         { text = "Jolee Brightmeadows buys from you, doesn't she?", next = "jolee" },

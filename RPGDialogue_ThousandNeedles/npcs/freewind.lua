@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "The canyon gave you back, good. Last week it kept a kodo and half a cart of hides." },
     { id = "g_walk", when = { origin = "tauren_long_migration" }, text = "You were a calf on the long walk, I'd guess, with the centaur at our backs the whole way. Their Galak cousins hold these canyons now, so from this mesa I mean to see them first for once." },
     { id = "g_grim", when = { origin = "tauren_grimtotem_born" }, text = "Grimtotem by birth, the post says, and Bloodhoof by choice. Your old kin camp in these canyons and throw spears at Freewind when it suits them, so if they come for you up here, they'll come through me first." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the canyon gave you back, which is more than it does for most. I watched for you from up here more than once." },
+    { id = "g_away", when = { away = 14 }, text = "The canyon gave you back after {away}, which is more than it does for most. I watched for you from up here more than once." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You came up to Freewind a youngster, and now you look like someone the centaur ought to worry about. The canyon has made you hard, and I'm glad of it." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone on the mesas back down with a look. Save it for the centaur, because they're the ones who need to learn it." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I watch the cliffs for centaur, and I watch you as well. Do not give me a reason to choose between the two." },
@@ -46,7 +46,7 @@ P:NPC {
         { id = "dd_ft_default", text = "Too many to count. Dorn is strange, and he talks of the Nether as if it were a neighbor, but his tests find out what a warrior really is. A brave who won't trust a step won't trust his chieftain either, and Freewind can't use that kind." },
       },
       choices = {
-        { text = "Trust matters. A warrior must follow when called.", next = "BACK", reply = "That's how I see it, and that's what keeps Freewind standing while the Galak circle us. You'd do well here.", fx = { align = { order = 1 } } },
+        { text = "Trust matters. A warrior must follow when called.", next = "BACK", reply = "You speak as a Freewind brave would, and that is what keeps us standing while the Galak circle us. You'd do well here.", fx = { align = { order = 1 } } },
         { text = "I stepped for myself, not for any chieftain.", next = "BACK", reply = "That's an answer Dorn might like, though I don't. Still, you stepped, and that's what counts.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Longhorn.", next = "BACK" },
       },
@@ -111,7 +111,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Back to their camps at Splithoof Crag, north of us, by paths that change with every raid. Keep {pet} close down there, because the Galak shoot at anything that moves and won't stop to ask whether it's wild." },
       },
       choices = {
-        { text = "I'll find their camps, and Freewind can strike them openly.", next = "BACK", reply = "That is the tauren way, and the braves will be glad to ride behind your word when the time comes.", fx = { align = { honor = 1 } } },
+        { text = "I'll find their camps, and Freewind can strike them openly.", next = "BACK", reply = "Openly, as tauren fight, and the braves will be glad to ride behind your word when the time comes.", fx = { align = { honor = 1 } } },
         { text = "I'll find their camps and burn them while they sleep.", next = "BACK", reply = "That is not how Freewind fights, but I have buried too many of my people to argue with you tonight.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -119,7 +119,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "The grass will come back, the elders say, once the hooves stop coming. Whether the hooves stop depends on us, and on how hard we are willing to strike." } },
       choices = {
-        { text = "Strike their raiders, but leave their families be.", next = "BACK", reply = "That is the old way, and the better one, and I will see that the braves remember it when their blood is up.", fx = { align = { honor = 1 } } },
+        { text = "Strike their raiders, but leave their families be.", next = "BACK", reply = "The old way, and the better one, and I will see that the braves remember it when their blood is up.", fx = { align = { honor = 1 } } },
         { text = "Strike until no Galak rides the Needles.", next = "BACK", reply = "You speak as I spoke when I was young, and I have learned since that the canyon does not end its wars so easily.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -128,7 +128,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A rogue could walk into their camps below and count their spears before they ride, which is more than my scouts manage from up here. The centaur see a tauren coming from a mile off, but they might never see you." } },
       choices = {
-        { text = "Knowing the enemy wins wars. I'll scout for you.", next = "BACK", reply = "Then go quietly, and come back with numbers. Count the tents, not the riders; riders come and go, but a centaur never moves his tent without a reason.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Knowing the enemy wins wars. I'll scout for you.", next = "BACK", reply = "Go quietly, and come back with numbers. Count the tents, not the riders; riders come and go, but a centaur never moves his tent without a reason.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Scouting is slow. Better to cut down their chiefs.", next = "BACK", reply = "Cut down a chief and another rises angrier, but I will not refuse you if you find one alone.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Cliffwatcher.", next = "BACK" },
       },
@@ -148,7 +148,7 @@ P:NPC {
         { id = "xcl_rfd_default", text = "Then the quilboar have lost the master they sold themselves to, and the Scourge have lost a foothold in Kalimdor I never thought they could take. A lich among the quilboar at the edge of my canyons is the worst thing I have seen from this mesa, and I have watched the Galak burn a caravan." },
       },
       choices = {
-        { text = "Freewind should keep a watch on the Downs from now on.", next = "BACK", reply = "That is wise, and I will send riders to watch the south, because a lich does not leave a place without leaving something behind.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Freewind should keep a watch on the Downs from now on.", next = "BACK", reply = "Wisely said, and I will send riders to watch the south, because a lich does not leave a place without leaving something behind.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the quilboar deal with what's left. It's their mess.", next = "BACK", reply = "Perhaps, but the quilboar have never once kept a mess at home. The Coldbringer's plague came halfway to Camp Taurajo before anyone noticed it, and I will not be caught that way again.", fx = { align = { order = -1 } } },
         { text = "How did the Scourge reach the quilboar at all?", next = "xcl_rfd2" },
       },
@@ -326,7 +326,7 @@ P:NPC {
         { id = "sp_default", text = "North of us, at Splithoof Crag, hard against the cliffs, with their scouts, wranglers and windchasers all about. Go there with wrath to guide your hand, and come back to tell me of it." },
       },
       choices = {
-        { text = "I will, Cliffwatcher.", next = "BACK", reply = "Good, and may the winds carry you swiftly to them. Come back with your tale, and the elders of Freewind will hear it beside the fire.", fx = { affinity = 2, standing = { freewind = 1 }, align = { honor = 1 } } },
+        { text = "I will, Cliffwatcher.", next = "BACK", reply = "May the winds carry you swiftly to them. Come back with your tale, and the elders of Freewind will hear it beside the fire.", fx = { affinity = 2, standing = { freewind = 1 }, align = { honor = 1 } } },
         { text = "I'll pick them off quietly, and leave the wrath out of it.", next = "BACK", reply = "Then do it quietly, and come back to tell me, because the result matters more than the anger behind it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -360,7 +360,7 @@ P:NPC {
       choices = {
         { text = "Thalia's friend is free, too.", next = "BACK", when = { questDone = TODO_QUEST("Free at Last") }, fx = { affinity = 2, standing = { freewind = 1 } } },
         { text = "Justice was owed, Cliffwatcher.", next = "BACK", reply = "Owed and paid. Lakota's brother will rest easier now, and so will I, for the first time in many moons.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Justice had little to do with it. He was in my way.", next = "BACK", reply = "Then I will thank you for the deed and not ask about the reasons, because Freewind needed it done.", fx = { align = { honor = -1 } } },
+        { text = "Justice had little to do with it. He was in my way.", next = "BACK", reply = "You have my thanks for the deed, and I will not ask about the reasons, because Freewind needed it done.", fx = { align = { honor = -1 } } },
       },
     },
     notes = {
@@ -431,7 +431,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "They have something, and their windchasers call on the elements as if the canyon owed them blood, because the centaur believe it does. The Needles remember every raid, and I want them to remember that Freewind answered." } },
       choices = {
         { text = "Then we answer them in the open, raid for raid.", next = "BACK", reply = "Then we answer them, and the braves will be glad, though I fear the canyon will remember both our raids alike.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Then we strike their camps at night, before they call anything.", next = "BACK", reply = "That is harder counsel, and perhaps wiser, and I will think on it when the next storm rises from below.", fx = { align = { honor = -1 } } },
+        { text = "Then we strike their camps at night, before they call anything.", next = "BACK", reply = "Harder counsel, and perhaps wiser, and I will think on it when the next storm rises from below.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -567,7 +567,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Forgive me if I don't stop my work; the carvings won't read themselves, and you've interrupted before." },
     { id = "g_study", text = "Ah, a visitor. Forgive the mess; I've been staring at centaur carvings since An'she rose." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned! I hoped you might, because I've had questions piling up." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and my questions have been piling up the entire time! Sit down, please, I've a dozen carvings to ask you about." },
+    { id = "g_away", when = { away = 14 }, text = "My questions have been piling up for {away}! Sit down, please, I've a dozen carvings to ask you about." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I heard you talked someone round to your way of thinking, which is a fine scholarly skill. I wish you could persuade the centaur to let me see their carvings up close." },
   },
 
@@ -589,7 +589,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "The centaur keep a flame that never goes out, and you seem to carry one too, in a body that ought to have gone out long ago. I'd very much like to know why, though I suspect you're as curious as I am." } },
       choices = {
         { text = "The Light chose to stay with me. That's reason enough.", next = "BACK", reply = "Then perhaps the Light has its own reasons, and I would dearly like to know them, though I suspect you would too.", fx = { align = { light = 1 } } },
-        { text = "It's power, Rau. Study it like anything else.", next = "BACK", reply = "Then I would study you, if you would allow it, though I suspect you would rather I studied the centaur.", fx = { align = { light = -1 } } },
+        { text = "It's power, Rau. Study it like anything else.", next = "BACK", reply = "I would study you, if you would allow it, though I suspect you would rather I studied the centaur.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -597,7 +597,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Great battles, mostly, centaur against centaur and clan against clan, and very few of them seem to end with anyone winning. The Galak carve their heroes trampling their enemies, and I've begun to wonder if they've ever carved anything else." } },
       choices = {
-        { text = "War without honour is just slaughter. The carvings prove it.", next = "BACK", reply = "That is my fear too, and I have filled three journals with carvings that say the same thing in different ways.", fx = { align = { honor = 1 } } },
+        { text = "War without honour is just slaughter. The carvings prove it.", next = "BACK", reply = "I fear the same, and I have filled three journals with carvings that say the same thing in different ways.", fx = { align = { honor = 1 } } },
         { text = "Victory is victory. The Galak simply remember theirs.", next = "BACK", reply = "Perhaps so, but if every victory is remembered and every cost forgotten, I wonder how the Galak ever stop.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -609,7 +609,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "{pet} would make a fine carving, you know. The centaur only ever drew beasts being hunted, and I'd like to see one drawn standing proudly beside its hunter." },
       },
       choices = {
-        { text = "Trust the bones and the evidence, not painted boasts.", next = "BACK", reply = "That is good counsel, and I keep both close, though the bones have told me fewer stories than the carvings.", fx = { align = { order = 1 } } },
+        { text = "Trust the bones and the evidence, not painted boasts.", next = "BACK", reply = "Good counsel, and I keep both close, though the bones have told me fewer stories than the carvings.", fx = { align = { order = 1 } } },
         { text = "Trust the carvings. Old tales hold truths that bones don't.", next = "BACK", reply = "Some nights I trust them more than the bones, though I would not say so to the elders.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -629,7 +629,7 @@ P:NPC {
         { id = "xlock_default", text = "Honestly, I don't know, and that bothers me more than any answer would. You'd know the feel of a summoned thing better than I would, so if you ever walk near their hold, I'd value your opinion." },
       },
       choices = {
-        { text = "I'll look. Knowledge serves us all.", next = "BACK", reply = "Thank you, and I will write down whatever you tell me, with your name beside it, if you like.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "I'll look. Knowledge serves us all.", next = "BACK", reply = "The Earth Mother smiles on a curious heart. I will write down whatever you tell me, with your name beside it, if you like.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Some questions are better left unasked, Rau.", next = "BACK", reply = "Perhaps, but I have never been good at leaving questions alone. My mother says I asked the lift operator why the rope was brown before I could walk.", fx = { align = { light = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -638,7 +638,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Only to see the Cloven Hoof up close, and to learn why the centaur keep it behind a flame that never dies. I don't want it stolen, because a relic taken by force stops telling you anything, and I've waited too long to learn its story." } },
       choices = {
-        { text = "Then I'll look, and leave it where it lies.", next = "BACK", reply = "Thank you, that is all I ask, because a relic that stays where it belongs keeps telling its story.", fx = { align = { order = 1 } } },
+        { text = "Then I'll look, and leave it where it lies.", next = "BACK", reply = "That is all I ask, because a relic that stays where it belongs keeps telling its story.", fx = { align = { order = 1 } } },
         { text = "Easier to take it and study it here, Rau.", next = "BACK", reply = "Easier, yes, but a relic stolen is a relic silenced, and I would rather it spoke to me where it lies.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -830,7 +830,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Nearly! An egg no wind serpent ever laid and one of the dead the Light never let go of are both things nobody expected, and I came all this way to see the unexpected. I'd write you down in my notes, if you'd hold still." } },
       choices = {
         { text = "Write that the Light holds what it chooses.", next = "BACK", reply = "I will write exactly that, and I will underline it, because it sounds like something the elders would say.", fx = { align = { light = 1 } } },
-        { text = "Write that I made my own way back.", next = "BACK", reply = "Then I will write that, and add that you said it proudly, because I think that is the truest part.", fx = { align = { light = -1 } } },
+        { text = "Write that I made my own way back.", next = "BACK", reply = "So it shall be written, and I will add that you said it proudly, because I think that is the truest part.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -851,7 +851,7 @@ P:NPC {
       },
       choices = {
         { text = "Some eggs should stay in their nests, Hagar.", next = "BACK", reply = "Perhaps, but if no one watches the nest, the Galak or the goblins will, and I trust them less than myself.", fx = { align = { honor = 1 } } },
-        { text = "Find it before the Galak do, whatever hatches.", next = "BACK", reply = "That is my fear exactly, and if you find it first, I will be glad, whatever it turns out to be.", fx = { align = { honor = -1 } } },
+        { text = "Find it before the Galak do, whatever hatches.", next = "BACK", reply = "My worry exactly, and if you find it first, I will be glad, whatever it turns out to be.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -859,7 +859,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "A fair question, and I asked it myself, briefly. But if something like that hatches out there with no one watching, it will be the Needles that pay, so it had better hatch where I can see it." } },
       choices = {
         { text = "You're right to take it. It has to be watched.", next = "BACK", reply = "I agree, and I will watch it as carefully as I would watch a newborn calf.", fx = { align = { order = 1 } } },
-        { text = "Leave it be. Some things are meant to sleep.", next = "BACK", reply = "That is a gentle thought, and I respect it, though I worry what will happen when it wakes on its own.", fx = { align = { order = -1 } } },
+        { text = "Leave it be. Some things are meant to sleep.", next = "BACK", reply = "A gentle thought, and I respect it, though I worry what will happen when it wakes on its own.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -867,7 +867,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I've been telling everyone so, and they all laugh at me! If you find it before I do, don't break it, and don't sell it to a goblin, because I think whatever's inside it deserves to hatch." } },
       choices = {
-        { text = "Let it hatch in peace. Nature knows best.", next = "BACK", reply = "Then I will let it hatch, and I will watch from far away, and write down everything I see.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Let it hatch in peace. Nature knows best.", next = "BACK", reply = "Very well. I will let it hatch, and I will watch from far away, and write down everything I see.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Something that rare should be studied, not left.", next = "BACK", reply = "Studied gently, then, because whatever is inside it deserves better than a scholar's knife.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Hagar?", next = "BACK" },
       },
@@ -876,7 +876,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "No, no, I only want to see it, and maybe draw it. But the wind serpents guard their nests fiercely, and a quiet climber could get close enough to look without ending up as dinner." } },
       choices = {
-        { text = "Looking's harmless. I'll climb up for you.", next = "BACK", reply = "Thank you, and I will draw it twice, once for me and once for you, so you can show the elders.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Looking's harmless. I'll climb up for you.", next = "BACK", reply = "Wonderful! I will draw it twice, once for me and once for you, so you can show the elders.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If it's worth seeing, it's worth taking.", next = "BACK", reply = "Taking it would anger the mother, and I would rather not be the one she remembers when she comes looking.", fx = { align = { honor = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -988,7 +988,7 @@ P:NPC {
       big = true,
       lines = { { id = "hs2_default", text = "I'm the last tauren who should say it, chasing an egg myself, but the Freewind elders say a serpent that hatches in a hunter's hand never learns the wind, and grows up strange. What do you think a hunter owes the nest?" } },
       choices = {
-        { text = "A hunter takes grown beasts and leaves the young.", next = "BACK", reply = "That is the old way, and I believe it, mostly, even while I go egg hunting. I'll try to be a better tauren tomorrow.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A hunter takes grown beasts and leaves the young.", next = "BACK", reply = "The old way, and I believe it, mostly, even while I go egg hunting. I'll try to be a better tauren tomorrow.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A beast raised from the egg is the most loyal of all.", next = "BACK", reply = "The Darkspear would agree with you, with their raptors. I suppose the wind serpents haven't been asked.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1015,7 +1015,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "That's the very question I've been asking myself! If an egg that size had anything special in it, a spellcaster might feel it from a pinnacle away, so if you feel anything at all out on the Needles, please come and tell me." } },
       choices = {
-        { text = "I'll keep my senses open for your egg, Hagar.", next = "BACK", reply = "Thank you, and if you feel anything at all, even a little warmth, please tell me where you were standing.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep my senses open for your egg, Hagar.", next = "BACK", reply = "You are kind, and if you feel anything at all, even a little warmth, please tell me where you were standing.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "An egg that rare is worth gold. I'd sell it.", next = "BACK", reply = "You could, but then I would never know what hatched, and that would trouble me far more than the gold.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1025,7 +1025,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "If the spirits would only tell me which pinnacle, I'd stop asking travelers, though I'd probably keep asking anyway! The wind serpents nest high on the Needles, and the wind goes everywhere, so it must have passed the egg at some point." } },
       choices = {
         { text = "The spirits deserve respect, not questions about eggs.", next = "BACK", reply = "You are right, and I know it, and I try to ask politely, but they never seem to answer an egg question.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Ask them anyway. Curiosity is a gift from the Earth Mother too.", next = "BACK", reply = "Then I will ask, and if the wind laughs at me, I will write that down too, because it might be important.", fx = { align = { order = -1 } } },
+        { text = "Ask them anyway. Curiosity is a gift from the Earth Mother too.", next = "BACK", reply = "Very well, I will ask, and if the wind laughs at me, I will write that down too, because it might be important.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1109,7 +1109,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I don't know. Arnak Grimtotem took her and killed her brother, and I've prayed to the Earth Mother until my voice gave out. If the Light can walk into that pinnacle in one of the dead, then perhaps it can bring her out." } },
       choices = {
-        { text = "The Light abandons no one, Thalia. I'll look for her.", next = "BACK", reply = "Thank you, and if you find her, tell her that I waited, and that I never stopped praying.", fx = { align = { light = 1 } } },
+        { text = "The Light abandons no one, Thalia. I'll look for her.", next = "BACK", reply = "Go with my blessing, and if you find her, tell her that I waited, and that I never stopped praying.", fx = { align = { light = 1 } } },
         { text = "Prayer won't bring her back. A blade might.", next = "BACK", reply = "Perhaps, and part of me wants it to be so, though I am afraid of what that wanting says about me.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1279,7 +1279,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "I've wondered, every night, but the elders say Arnak's people have shamans of their own guarding the pinnacle. If you could get close enough to feel where she's being held, I'd owe you more than I could ever say." } },
       choices = {
         { text = "I'll go up tonight, alone if I have to.", next = "BACK", reply = "Then may the Earth Mother walk with you, and may you come back down before the braves pull up the ropes.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Wait for the braves. A rescue needs planning.", next = "BACK", reply = "That is the wiser way, and I know it, though every night I wait is one more night she spends up there.", fx = { align = { order = 1 } } },
+        { text = "Wait for the braves. A rescue needs planning.", next = "BACK", reply = "Wiser, yes, and I know it, though every night I wait is one more night she spends up there.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1326,7 +1326,7 @@ P:NPC {
     { id = "g_inn", text = "Rest here, traveller. The wind sings over the mesa at night, and most guests find it soothing once they stop listening for centaur in it." },
     { id = "g_home", when = { homeInn = { "Freewind Post" } }, text = "Back to your own bed above the canyons. I kept the blankets dry." },
     { id = "g_away", when = { away = 14 }, text = "Back above the canyons after {away}, traveler! I kept your blankets dry, and the wind's been singing every night." },
-    { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, and I'd started to wonder if the canyon had kept you. Rest now, and don't look down on your way to bed." },
+    { id = "g_away_long", when = { away = 60 }, text = "I'd started to wonder if the canyon had kept you, after {away}. Rest now, and don't look down on your way to bed." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Everyone at Freewind is talking about the help you've given us. Your bed's the one nearest the wind tonight, because it sings the sweetest there." },
   },
 
@@ -1353,7 +1353,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The wind sings for anything new, little one, and you're the newest thing these mesas have seen in a long time. One of the dead with the Light in them is a song the wind hasn't learned yet, and I'd like to hear how it goes." } },
       choices = {
-        { text = "Then let it be a hopeful song.", next = "BACK", reply = "Then I will listen for it, and if it is hopeful, I will tell everyone who comes up the lift.", fx = { align = { light = 1 } } },
+        { text = "Then let it be a hopeful song.", next = "BACK", reply = "I'll be listening for it, and if it is hopeful, I will tell everyone who comes up the lift.", fx = { align = { light = 1 } } },
         { text = "Let the wind keep its songs. I'm here to fight.", next = "BACK", reply = "Then fight well, and come back to rest, and the wind can sing about that instead.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1374,7 +1374,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Only their lunches, and {pet} had better guard its own, because the hawks have learned that anyone eating on the ledge isn't watching the sky." },
       },
       choices = {
-        { text = "The hawks were here first. Let them have their share.", next = "BACK", reply = "That is kind, and the hawks will thank you by stealing a little less, perhaps.", fx = { align = { light = 1 } } },
+        { text = "The hawks were here first. Let them have their share.", next = "BACK", reply = "Kindly said, and the hawks will thank you by stealing a little less, perhaps.", fx = { align = { light = 1 } } },
         { text = "A mesa's no place for thieves, even feathered ones.", next = "BACK", reply = "You may try to chase them off, but they have been here longer than Freewind, and they are very patient.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1382,7 +1382,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "My grandmother said it carries the voices of those who fell from the mesas, and so I tell guests not to look down. Most nights I think it's only the wind, and some nights I'm not so sure." } },
       choices = {
-        { text = "Honour the old tales. They keep people careful.", next = "BACK", reply = "That is why I tell them, because a careful guest is a guest who lives to come back.", fx = { align = { order = 1 } } },
+        { text = "Honour the old tales. They keep people careful.", next = "BACK", reply = "Exactly why I tell them, because a careful guest is a guest who lives to come back.", fx = { align = { order = 1 } } },
         { text = "It's only wind. Old tales just make people afraid.", next = "BACK", reply = "Perhaps, but a little fear on a high ledge has saved more guests than I can count.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1391,7 +1391,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "No, but everyone who sleeps here is a guest, and I treat my guests kindly. If you'd rather not, I'll understand, but you'd make a cold traveler very happy, and that's worth something, even to a mage." } },
       choices = {
-        { text = "A small kindness costs me nothing. I'll help.", next = "BACK", reply = "Thank you, and the traveller by the fire will thank you more, because he has been shivering since dusk.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A small kindness costs me nothing. I'll help.", next = "BACK", reply = "The Earth Mother sees your kindness, and the traveller by the fire will see it too, because he has been shivering since dusk.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My magic isn't a servant's tool.", next = "BACK", reply = "I meant no insult, and I will not ask again, though the cold traveller may look at you sadly.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1400,7 +1400,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "It's the safest way down, and I'd ask you to use it, because I've had to tell more than one family their child fell climbing. The canyon doesn't forgive a slip, however quiet the feet." } },
       choices = {
-        { text = "I'll take the lift. Safety first.", next = "BACK", reply = "Thank you, and your family will thank you too, because the canyon floor is a long way down.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll take the lift. Safety first.", next = "BACK", reply = "Wise, and your family will be glad of it, because the canyon floor is a long way down.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll climb. I trust my own hands.", next = "BACK", reply = "Then may the Earth Mother hold your hands steady, and if you fall, I will be the one to tell your people.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1504,7 +1504,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "A shaman who stayed here once told me the air on the mesa is restless and spells feel lighter for it, whatever that means. All I know is that candles go out the moment you light them, so I keep lanterns instead." } },
       choices = {
-        { text = "I'll keep my spells tame while I'm your guest.", next = "BACK", reply = "Thank you, and my lanterns will thank you too, because they are the only ones left that I trust.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my spells tame while I'm your guest.", next = "BACK", reply = "My lanterns will be grateful, because they are the only ones left that I trust.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Lighter spells? I'll test that from the edge.", next = "BACK", reply = "From the edge, then, and very carefully, because I would rather not lose a guest to a curious spell.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

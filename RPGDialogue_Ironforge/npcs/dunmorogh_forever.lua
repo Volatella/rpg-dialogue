@@ -20,7 +20,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a friend o' Gozwin's, an' o' mine too! Come in by the fire, for ye're always welcome in this wee hall." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the draught an' keep yer voice low, for I've a patient here, an' I'll no' have him disturbed." },
     { id = "g_default", text = "Mind the draught, an' shut the door behind ye if ye've come in. I've a patient here." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Gozwin's colour's better today, an' he asked after ye, near enough." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are! Gozwin's colour's better today, an' he asked after ye, near enough." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Grund and Gozwin") }, text = "Any luck fetchin' what Gozwin needs? The lad's not gettin' warmer on wishes alone." },
     { id = "g_after", when = { questDone = TODO_QUEST("Grund and Gozwin") }, text = "There's the friend o' Gozwin's! Come in by the fire an' see what yer help's done." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "Look at ye, filled out like a proper mountaineer since ye first came through Anvilmar." },
@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you know anyone down there?", next = "q4_tinker2" },
-        { text = "A spare chair is better than a workbench.", next = "BACK", reply = "It is, and I feel guilty about every night I sleep in it. Grund says I'm only frightened of going down there, and Grund is usually right." },
+        { text = "A spare chair is better than a workbench.", next = "BACK", reply = "Much better, and I feel guilty about every night I sleep in it. Grund says I'm only frightened of going down there, and Grund is usually right." },
         { text = "Grund's chair it is. Something else, then.", next = "BACK" },
       },
     },

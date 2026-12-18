@@ -183,7 +183,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come and watch me seal these, if you like; you're better company than the carters, and they're not bad company." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my bench? Stand clear of the staves and speak while I work, because I've casks to seal and no time to stop." },
     { id = "g_default", text = "Stand clear of the staves, if you please, they're green and they spring when you least want them to." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? I've three casks to seal before the carts go up to Brill, so talk while I work." },
+    { id = "g_back", when = { metBefore = true }, text = "Mind the hoops. I've three casks to seal before the carts go up to Brill, so talk while I work." },
   },
 
   notice = {

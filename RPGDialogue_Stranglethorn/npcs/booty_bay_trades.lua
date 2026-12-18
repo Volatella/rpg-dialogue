@@ -264,7 +264,7 @@ P:NPC {
       lines = { { id = "kd_default", text = "The finest? Maybe, pal, but also the slowest, because a dwarf will spend a week on a blade I'd finish by lunch and sell by supper. Tell me which of us has more blades out in the world, and then tell me who's the better smith." } },
       choices = {
         { text = "Slow work is honest work. Ironforge has it right.", next = "BACK", reply = "Honest, slow and broke, pal, that's Ironforge. I'll stick to finishing by lunch, but I'll admit I can't make 'em quite as pretty.", fx = { align = { honor = 1 } } },
-        { text = "Speed sells. Ironforge could learn something from you.", next = "BACK", reply = "Thank you! Tell that to the next dwarf who sniffs at my anvil, chum, because I've been sayin' it for years and nobody with a beard ever listens.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Speed sells. Ironforge could learn something from you.", next = "BACK", reply = "Ha! Tell that to the next dwarf who sniffs at my anvil, chum, because I've been sayin' it for years and nobody with a beard ever listens.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me ask you about something else, Brikk.", next = "BACK" },
       },
     },
@@ -346,7 +346,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Hurklor will see to you, because I've no patience today for straps you've let rot." },
     { id = "g_shop", text = "Welcome to the Plate-n-Chain, and yes, I know what the sign says, because the landlord's a goblin and he chose it. I'm Fargon Mortalak, the armorer, so stand still and let me look at the fit of you." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Kargath, and still breathing, which I'll take as a compliment to whoever made your armor. Come in out of the sun, soldier." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the jungle has been at your straps the whole time, by the look of them. Come in and let me see the damage." },
+    { id = "g_away", when = { away = 14 }, text = "Look at those straps! The jungle's been chewing on them for {away}, by the look of it. Come in and let me see the damage." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, is it? Come in, then, because the Baron's peace holds in this shop the same as anywhere on the boardwalk, and I fit every customer the same way." },
   },
 
@@ -421,7 +421,7 @@ P:NPC {
       lines = { { id = "pad_default", text = "I walked away, and you can call it deserting if you like, soldier, because I've called it worse on bad nights. I swore to fit the King's soldiers, not to arm a madman, and I've never found a better answer than the one my feet gave me." } },
       choices = {
         { text = "An oath to a madman binds nobody. You chose right.", next = "past_looking", reply = "Kind of you, soldier, and it's what I tell myself on the good nights. For a long while I waited for Stormwind to come and argue the point.", fx = { align = { order = -1 } } },
-        { text = "A soldier stays with his column, mad colonel or not.", next = "past_looking", reply = "Maybe so, soldier, and for a long while I waited for Stormwind to come and tell me the same.", fx = { align = { order = 1 } } },
+        { text = "A soldier stays with his column, mad colonel or not.", next = "past_looking", reply = "Stays, does he, soldier? For a long while I waited for Stormwind to come and tell me the same.", fx = { align = { order = 1 } } },
         { text = "Did anyone ever come looking for you?", next = "past_looking" },
       },
     },
@@ -695,7 +695,7 @@ P:NPC {
       big = true,
       lines = { { id = "bru_default", text = "I asked them once, and the captain laughed and said I was too gentle to be a Bruiser, because I told him I would rather walk a drunk sailor home than throw him off the pier. Maybe he was right, but I still think talking is better than throwing, most of the time." } },
       choices = {
-        { text = "You were right. Gentleness is a strength, not a flaw.", next = "bruisers_still", reply = "Thank you, that's kind. Some days I still wonder whether I should have asked them again.", fx = { align = { light = 1 } } },
+        { text = "You were right. Gentleness is a strength, not a flaw.", next = "bruisers_still", reply = "That's kind. Some days I still wonder whether I should have asked them again.", fx = { align = { light = 1 } } },
         { text = "A guard has to hit hard. The captain was right.", next = "bruisers_still", reply = "Maybe he was. Some days I still wonder whether I should have asked them again.", fx = { align = { light = -1 } } },
         { text = "Do you still want to join them?", next = "bruisers_still" },
       },
@@ -906,7 +906,7 @@ P:NPC {
       big = true,
       lines = { { id = "fd_default", text = "Qixdi sells a robe for less than the lessons it takes to make one, and soon nobody learns to make it, and then where's the family in twenty years? I say hold the line and charge what it's worth. Qixdi says a sale today beats a lesson tomorrow, and the whole cove takes sides at supper." } },
       choices = {
-        { text = "Hold the line. The family's trade depends on it.", next = "BACK", reply = "That's the spirit, sweetheart, and it's what Grandpa Goodstitch would've said. Cheap robes today mean no tailors tomorrow, and then who's gettin' paid?", fx = { align = { order = 1 } } },
+        { text = "Hold the line. The family's trade depends on it.", next = "BACK", reply = "You said it, sweetheart, and it's what Grandpa Goodstitch would've said. Cheap robes today mean no tailors tomorrow, and then who's gettin' paid?", fx = { align = { order = 1 } } },
         { text = "Qixdi's right. Customers come before family rules.", next = "BACK", reply = "Qixdi's right? Kid, you just broke my heart and my margins in one go. Customers come and go, but a family's forever, or at least till the inheritance.", fx = { align = { order = -1 } } },
         { text = "Whose side does Xizk take?", next = "feud_xizk" },
       },
@@ -1055,10 +1055,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, chum, and you didn't even wrinkle your nose this time! That's how I know you're a real regular." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey hey, chum, and you didn't even wrinkle your nose this time! That's how I know you're a real regular." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The stink's still free, chum, and for you it's the only thing in here that is." },
     { id = "g_shop", text = "Welcome to Tan-Your-Hide Leatherworks, pal, and don't make that face, because the smell's free and everything else costs money. Blixrez Goodstitch, the Goodstitch who isn't ashamed of a little stink." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Either you've got the nose of a crocolisk or you just can't stay away, and either way I'm glad of the custom, chum." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who it is! Either you've got the nose of a crocolisk or you just can't stay away, and either way I'm glad of the custom, chum." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away} and back with all your own hide still on you, I see. Good, because I'd hate to have to buy it off a hunter." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, Alliance, it's all the same to the vats, pal, and the vats are the only thing in here with any opinions." },
   },
@@ -1092,7 +1092,7 @@ P:NPC {
         { id = "h_again2", text = "Still here? You're tougher than most, chum. Ask away." },
       },
       choices = {
-        { text = "Tan the hides properly, even if it takes twice as long.", next = "BACK", reply = "That's the only way, chum, and it's why my leather stops a raptor bite and the cheap stuff doesn't. The stink's the proof it's done right.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Tan the hides properly, even if it takes twice as long.", next = "BACK", reply = "Only way to do it, chum, and it's why my leather stops a raptor bite and the cheap stuff doesn't. The stink's the proof it's done right.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Skip the curing; most buyers never wear it long enough to notice.", next = "BACK", reply = "Most of 'em don't, 'cause a cheap jerkin gets 'em eaten. I'd rather a customer who lives to come back, pal, it's better margins.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "Why call it Tan-Your-Hide?", next = "name" },
@@ -1157,7 +1157,7 @@ P:NPC {
       lines = { { id = "hij_default", text = "Emptying it? Pal, there's a tiger behind every second tree up there and a raptor behind the rest. Though I'll admit the big cats come down rarer than they used to, and the hunters walk farther for 'em every season." } },
       choices = {
         { text = "The jungle needs its tigers. The hunting should slow.", next = "BACK", reply = "Slow? Pal, you're talkin' about my supply line here! Still, I'll grant you, if the cats run out, so do the hides, and then I'm out of business.", fx = { align = { light = 1 } } },
-        { text = "The jungle's endless. Let them hunt, and you profit.", next = "BACK", reply = "That's the spirit, buddy, and it's what every hunter tells me too. Bring me the hides and leave the worrying to the trees.", fx = { align = { light = -1 } } },
+        { text = "The jungle's endless. Let them hunt, and you profit.", next = "BACK", reply = "Ha! Right you are, buddy, and it's what every hunter tells me too. Bring me the hides and leave the worrying to the trees.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1251,7 +1251,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my visitor returns! Mind the workbench, and don't touch anything, because I've been blamed for enough explosions that weren't my fault." },
     { id = "g_bench", text = "Oglethorpe Obnoticus, master of gnomish engineering and the only sane engineer in this entire cove. Mind the wires, please, because they're live, and so, thank goodness, am I." },
     { id = "g_back", when = { metBefore = true }, text = "My friend, back again! Nothing has exploded since your last visit, which by my count is eleven days and a record for this boardwalk." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I've built and lost three prototypes in the meantime. Come and admire the pieces." },
+    { id = "g_away", when = { away = 14 }, text = "Splendid timing! In {away} I've built and lost three prototypes. Come and admire the pieces." },
     { id = "g_horde", when = { faction = "Horde" }, text = "The Horde! Splendid, because unlike certain councils I could name, I don't care who you are as long as you can hold a wrench the right way up." },
   },
 

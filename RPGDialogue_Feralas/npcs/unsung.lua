@@ -57,7 +57,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They judge it by its stillness, mostly, for a beast that waits calmly beneath the roost is no threat. Your {pet} has the right manner, I think; it does not look up at them, and so they have stopped looking down at it." },
       },
       choices = {
-        { text = "Every creature deserves a chance to earn trust.", next = "BACK", reply = "That is the way of Cenarius, and the hippogryphs would agree, for they gave us their trust slowly too.", fx = { align = { light = 1 } } },
+        { text = "Every creature deserves a chance to earn trust.", next = "BACK", reply = "Cenarius taught the same, and the hippogryphs would agree, for they gave us their trust slowly too.", fx = { align = { light = 1 } } },
         { text = "Wild beasts are wild. Trusting them is foolish.", next = "BACK", reply = "Perhaps, but the birds were wild once, and they trusted us in the end, so I would not call it foolish.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -95,7 +95,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Not the Light, I think, but the clank of plate and the smell of the forge on it. They were raised for silent Sentinels in soft boots, and a paladin in full armor walks like a storm coming up the path." } },
       choices = {
-        { text = "Then I'll walk softly. Their ways come first here.", next = "BACK", reply = "Thank you. I would also ask you to take off your helm near the roost; it shines, and they remember what shining metal meant in the old wars.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll walk softly. Their ways come first here.", next = "BACK", reply = "I would also ask you to take off your helm near the roost; it shines, and they remember what shining metal meant in the old wars.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They'll learn. The Alliance is more than Sentinels now.", next = "BACK", reply = "They will, slowly, as they learned the Sentinels, but I would ask you to be patient while they do.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -113,7 +113,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They were Cenarius's own creatures, raised wild in the forests, and they remember the Sundering in their blood if not in their minds. The old Highborne ruins across the water make them restless even now, and they never fly over Eldre'Thalas if I let them choose." } },
       choices = {
-        { text = "I'll keep my magic away from them, then.", next = "BACK", reply = "Thank you, and the birds will be grateful, though they will still flinch a little when you pass.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my magic away from them, then.", next = "BACK", reply = "The birds will be grateful, though they will still flinch a little when you pass.", fx = { align = { order = 1 } } },
         { text = "They'll have to get used to it. Magic isn't going anywhere.", next = "BACK", reply = "Perhaps not, but they remember the Sundering in their bones, and I will not ask them to forget it for you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -251,7 +251,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I hope not, because everything I sell has been through the ground or the sea before it reaches my shelves. If the spirits have objections, they've kept them from me so far." } },
       choices = {
-        { text = "Use what the land gives, but count it and waste nothing.", next = "BACK", reply = "That is how I have always worked. My mother kept the stores at Auberdine the same way, and she never once ran short of thread.", fx = { align = { order = 1 } } },
+        { text = "Use what the land gives, but count it and waste nothing.", next = "BACK", reply = "I have always worked so. My mother kept the stores at Auberdine the same way, and she never once ran short of thread.", fx = { align = { order = 1 } } },
         { text = "The land's gifts are free. Take what you need.", next = "BACK", reply = "Free from the land, perhaps, but never free from the boatmen who bring them, so I will keep counting.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -308,8 +308,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The scouts who return from the mainland, always. The Sentinels come back from the ruins with wounds that close slowly, and the priestesses ask me for more linen than the boats can bring, so I ration it, though I hate to." } },
       choices = {
-        { text = "Ration it to the worst hurt first. That's only fair.", next = "BACK", reply = "That is how I do it, and it is harder than it sounds, because every wound looks worst to the one who bears it.", fx = { align = { light = 1 } } },
-        { text = "Give it to those who'll fight again soonest.", next = "BACK", reply = "That is the Sentinels' counsel, and perhaps it is wiser, but I cannot look at a wounded scout and turn away.", fx = { align = { light = -1 } } },
+        { text = "Ration it to the worst hurt first. That's only fair.", next = "BACK", reply = "I do it so, and it is harder than it sounds, because every wound looks worst to the one who bears it.", fx = { align = { light = 1 } } },
+        { text = "Give it to those who'll fight again soonest.", next = "BACK", reply = "The Sentinels counsel the same, and perhaps it is wiser, but I cannot look at a wounded scout and turn away.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -357,7 +357,7 @@ P:NPC {
         { id = "h_again2", text = "A few centuries of keeping stores teaches patience, so I'll answer as best I can." },
       },
       choices = {
-        { text = "Mending keeps the Sentinels ready.", next = "BACK", reply = "It does. Thank you for noticing.", fx = { align = { order = 1 } } },
+        { text = "Mending keeps the Sentinels ready.", next = "BACK", reply = "It does, and it is kind of you to notice. Most never do.", fx = { align = { order = 1 } } },
         { text = "A torn cloak never stopped a Sentinel.", next = "BACK", reply = "It has stopped more than one. Pay, please.", fx = { align = { order = -1 } } },
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "How do goods reach the isle?", next = "boats" },
@@ -444,7 +444,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come, little one. The Earth Mother's gardens are glad to see you. Let me show you a new one." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The gardens are wide. Learn their names, or leave them be." },
     { id = "g_camp", text = "The Earth Mother's gardens are wide here, little one. Come and learn their names." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to learn more. The plants are glad of it, and so am I." },
+    { id = "g_back", when = { metBefore = true }, text = "Here to learn more again, I see. The plants are glad of it, and so am I." },
   },
 
   notice = {
@@ -503,7 +503,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The fel is a sickness, and the land knows it the way a body knows a fever, and the leaves near your demon are curling already. You are of the Horde, and so you are welcome at Mojache, but I would ask that it wait outside my gardens, and let the roots keep their health." },
       },
       choices = {
-        { text = "I'll walk gently. The land deserves that much.", next = "BACK", reply = "Thank you. Stay to the deer paths; they know where the roots run shallow.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll walk gently. The land deserves that much.", next = "BACK", reply = "Stay to the deer paths, then; they know where the roots run shallow.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The plants will just have to endure it.", next = "BACK", reply = "They will, because they must, but you will find my gardens less generous to you than to others.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -541,7 +541,7 @@ P:NPC {
       },
       choices = {
         { text = "The Earth Mother's gifts should be gathered with care.", next = "BACK", reply = "Yes. Take only what you need, and give thanks.", fx = { align = { light = 1 } } },
-        { text = "Herbs are just plants. Pick them and sell them.", next = "BACK", reply = "Then the Earth Mother will not grow them for you.", fx = { align = { light = -1 } } },
+        { text = "Herbs are just plants. Pick them and sell them.", next = "BACK", reply = "The Earth Mother will not grow them for you, then.", fx = { align = { light = -1 } } },
         { text = "Does the forest here still give freely, Ruw?", next = "druid_q", when = { class = "DRUID" } },
         { text = "I've heard there are spirits older than ours here, Ruw.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do the herbs here hold any magic of their own?", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },
@@ -602,7 +602,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Some do, near the old ruins especially, where the night elves' magic soaked into the soil long ago. I gather those slowly and with a prayer, because I do not know what they remember." } },
       choices = {
-        { text = "Then I'll gather them with care, as you do.", next = "BACK", reply = "Then the land will thank you, and those herbs will remember you kindly, whatever they remember of the elves.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll gather them with care, as you do.", next = "BACK", reply = "The land will thank you, and those herbs will remember you kindly, whatever they remember of the elves.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Magic in the soil is power. I'd take all I can.", next = "BACK", reply = "Take all you can, and you will find there is less each year, and one year there will be nothing at all.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -611,8 +611,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhrogue_default", text = "The ogres trample, the gnolls burn, and some traders come through who pull whole plants up by the roots to sell them. I cannot stop them all, but I tell the elders, and the elders tell the braves." } },
       choices = {
-        { text = "I'll watch for them and bring word to the elders.", next = "BACK", reply = "Thank you, and the elders will be glad, because they cannot watch every grove in Feralas.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll deal with them myself. The elders are too slow.", next = "BACK", reply = "Then go gently, because the elders are slow for a reason, and anger leaves its own marks on the land.", fx = { align = { order = -1 } } },
+        { text = "I'll watch for them and bring word to the elders.", next = "BACK", reply = "The elders will be glad, because they cannot watch every grove in Feralas.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll deal with them myself. The elders are too slow.", next = "BACK", reply = "Go gently, because the elders are slow for a reason, and anger leaves its own marks on the land.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -620,7 +620,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The night elves walked these forests long before the tauren came, and their old cities lie broken among the trees, at Dire Maul and elsewhere. The spirits there remember them, and I think some remember them unkindly, so I gather carefully." } },
       choices = {
-        { text = "Then we tread with respect and take only what's needed.", next = "BACK", reply = "That is the right way, and the spirits will know you for it, and perhaps they will forgive us.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then we tread with respect and take only what's needed.", next = "BACK", reply = "With respect, yes, and the spirits will know you for it, and perhaps they will forgive us.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Old grudges aren't ours. We take what the forest offers.", next = "BACK", reply = "They are not ours, but they are the forest's, and the forest remembers who walks in it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -798,8 +798,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Some do, because fire takes the hide and frost spoils the meat, and they never stop to look at what they've ruined. A careful caster wastes less than a careless warrior, though, so it's the hand I judge and not the spell." } },
       choices = {
-        { text = "Then I'll kill cleanly, and take only what I use.", next = "BACK", reply = "Then you hunt as a tauren hunts, whatever your race, and you will always be welcome at my rack.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A kill is a kill. I don't stop to skin.", next = "BACK", reply = "Then the hide rots, and the kill is wasted, and I hope you are the last to hunt that way in Feralas.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll kill cleanly, and take only what I use.", next = "BACK", reply = "You hunt as a tauren hunts, whatever your race, and you will always be welcome at my rack.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A kill is a kill. I don't stop to skin.", next = "BACK", reply = "And so the hide rots, and the kill is wasted, and I hope you are the last to hunt that way in Feralas.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -857,7 +857,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I trade with anyone who pays, and I count their coin twice, whatever they pray to. You're stranger than most who come down the kodo road, but your coin spends the same, so let's not make more of it than that." } },
       choices = {
-        { text = "Count it twice. I'll pay fairly.", next = "BACK", reply = "Then we will get along very well, because a customer who pays fairly is worth twice what one who haggles is.", fx = { align = { honor = 1 } } },
+        { text = "Count it twice. I'll pay fairly.", next = "BACK", reply = "We will get along very well, because a customer who pays fairly is worth twice what one who haggles is.", fx = { align = { honor = 1 } } },
         { text = "I'll haggle hard. Your prices are robbery.", next = "BACK", reply = "Robbery is the road from Thunder Bluff, friend, not my prices, but haggle if you like and I will listen.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -878,7 +878,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Badly, and every lame kodo means a caravan delayed. Your {pet} looks well kept, which tells me you know what a beast needs on a long trail, so I'd trust your eye over my drovers' to tell me which kodos will make the road." },
       },
       choices = {
-        { text = "Work the beasts fairly. A broken kodo serves no one.", next = "BACK", reply = "That is how I see it too. Old Thunderhide has pulled my wagons from Thunder Bluff for eleven years, and she has never once been driven to lameness.", fx = { align = { honor = 1 } } },
+        { text = "Work the beasts fairly. A broken kodo serves no one.", next = "BACK", reply = "I see it so too. Old Thunderhide has pulled my wagons from Thunder Bluff for eleven years, and she has never once been driven to lameness.", fx = { align = { honor = 1 } } },
         { text = "Kodos are cargo. Drive them hard and replace the lame.", next = "BACK", reply = "New kodos every season would cost more than good feed and careful drivers, so I'll pay for those.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -887,7 +887,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "No, I can't, and I don't blame them, but I count anyway. The caravans from Thunder Bluff come the long way through the Needles, and every missing spool is one that some kodo walked a hundred miles to bring me." } },
       choices = {
-        { text = "Count away. I respect a careful trader.", next = "BACK", reply = "Thank you, and I will count your coin with a little less suspicion than the others.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Count away. I respect a careful trader.", next = "BACK", reply = "For that, I will count your coin with a little less suspicion than the others.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your caution insults honest customers.", next = "BACK", reply = "Perhaps it does, but honest customers rarely mind, and the dishonest ones mind very much.", fx = { align = { order = -1 } } },
         { text = "Never mind that.", next = "BACK" },
       },
@@ -896,7 +896,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I like to hear it, though the price is the price, and I'll not pretend otherwise. The road from Thunder Bluff is long, and the Grimtotem and the Galak make it longer, so every bolt here has earned its cost." } },
       choices = {
-        { text = "A fair price for a hard road. I'll pay it.", next = "BACK", reply = "Thank you, and the kodo that carried it will thank you too, in its own slow way.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A fair price for a hard road. I'll pay it.", next = "BACK", reply = "The kodo that carried it will thank you too, in its own slow way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You'd charge a starving man for water.", next = "BACK", reply = "I would charge him what the water cost me to bring here, and then I would give him the second cup free.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
@@ -905,7 +905,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They think they do, and then I have three of them sick in their tents with purple tongues. The plants here aren't like the ones in Mulgore, and the caravans only bring so much food, so we have to learn the forest or go hungry." } },
       choices = {
-        { text = "I'll teach them which plants to trust. The forest provides.", next = "BACK", reply = "Thank you, they would be very grateful, though they would never say so, because they are braves.", fx = { align = { light = 1 } } },
+        { text = "I'll teach them which plants to trust. The forest provides.", next = "BACK", reply = "They would be very grateful, though they would never say so, because they are braves.", fx = { align = { light = 1 } } },
         { text = "Let them get bitten. It's how I learned.", next = "BACK", reply = "Perhaps that is how you learned, but my braves are worth more to me than a lesson in purple tongues.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -994,7 +994,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Centaur in the Needles, the Grimtotem watching from their pinnacle, and ogres once the road reaches Feralas. A spellcaster riding alongside would do more good than another spear, and the drivers would sleep easier for it." } },
       choices = {
-        { text = "I'll ride with the next caravan, then.", next = "BACK", reply = "Then the drivers will be glad of you, and so will I, because a caravan with a caster comes home whole.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll ride with the next caravan, then.", next = "BACK", reply = "The drivers will be glad of you, and so will I, because a caravan with a caster comes home whole.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Caravans are traders' business. I've my own.", next = "BACK", reply = "That is your choice, and I will not argue, but the road is long and a little help goes a long way.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

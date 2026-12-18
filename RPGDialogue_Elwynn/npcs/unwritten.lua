@@ -56,7 +56,7 @@ P:NPC {
     taxes = {
       lines = { { id = "t_default", text = "They come round like the seasons, and they've gone up every year since the city wall started going back up. I don't grudge the king his walls, but I've a roof here that leaks just the same." } },
       choices = {
-        { text = "The crown keeps the roads safe. It's fair enough.", next = "BACK", reply = "Maybe so, when the guards are on them. I'll pay, and I'll say my piece about it at the inn like everyone else.", fx = { align = { order = 1 } } },
+        { text = "The crown keeps the roads safe. It's fair enough.", next = "BACK", reply = "When the guards are on them, perhaps. I'll pay, and I'll say my piece about it at the inn like everyone else.", fx = { align = { order = 1 } } },
         { text = "A man should keep what he grows.", next = "BACK", reply = "Say that a bit quieter near Goldshire, friend. There's men gone to Westfall for saying it louder.", fx = { align = { order = -1 } } },
       },
     },
@@ -149,7 +149,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Sit a moment, mind the hens, and I'll keep working while we talk." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Say what you need; I've hens to feed and no time for you." },
     { id = "g_default", text = "Hello there. Mind the hens, they've no sense, and the children have less, so watch your feet." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Sit a moment if you like, though I can't stop working while you do." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! Sit a moment if you like, though I can't stop working while you do." },
   },
   notice = {
     { id = "n_hurt", cat = "kit", when = { health = { max = 0.5 } },
@@ -887,7 +887,7 @@ P:NPC {
         { text = "Bread, stew and a little ale.", next = "q7_home2", when = { race = "Human" }, reply = "Plain and warm, like the people of this forest. I would eat it gladly." },
         { text = "Roast boar and a great deal of ale.", next = "q7_home2", when = { race = "Dwarf" }, reply = "Your people and mine would get along, at least until the ale ran out." },
         { text = "Fruit and fish, under the moon.", next = "q7_home2", when = { race = "NightElf" }, reply = "That sounds like a meal for a quiet heart, and I envy it." },
-        { text = "Mushrooms and machine oil, honestly.", next = "q7_home2", when = { race = "Gnome" }, reply = "Then I will not ask for the recipe, little one, but I am glad you are fed now." },
+        { text = "Mushrooms and machine oil, honestly.", next = "q7_home2", when = { race = "Gnome" }, reply = "I will not ask for the recipe, little one, but I am glad you are fed now." },
         { text = "Whatever's in my pack.", next = "q7_home2", fx = { trait = { practical = 1 } }, reply = "The traveller's meal, and the Earth Mother blesses that one too." },
       },
     },
@@ -1002,7 +1002,7 @@ P:NPC {
     ywish = {
       lines = { { id = "yw_default", text = "Every night, if the dead may be said to have nights. Some of my kind drink the Apothecaries' draughts to dull it. I could, and the ledgers would suffer for it. Should I keep the memories, or be free of them?" } },
       choices = {
-        { text = "Keep them. Someone must remember.", next = "BACK", reply = "Then I shall, and I'll curse you a little for it.", fx = { align = { light = 1 } } },
+        { text = "Keep them. Someone must remember.", next = "BACK", reply = "I shall, and I'll curse you a little for it.", fx = { align = { light = 1 } } },
         { text = "Be free. You owe the dead nothing.", next = "BACK", reply = "A cold comfort, but comfort nonetheless. I'll think on it.", fx = { align = { light = -1 } } },
       },
     },
@@ -1111,7 +1111,7 @@ P:NPC {
     master = {
       lines = { { id = "m_default", text = "A great archmage of the Kirin Tor's tradition, who studies far too much and sleeps far too little. He keeps an eye on the Defias and their doings in Elwynn too, though he'd prefer I didn't mention that to strangers." } },
       choices = {
-        { text = "Then I'll keep it quiet.", next = "BACK", reply = "Thank you! I'm terrible at secrets, it's one of my documented flaws.", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep it quiet.", next = "BACK", reply = "Phew! I'm terrible at secrets, it's one of my documented flaws.", fx = { align = { order = 1 } } },
         { text = "Secrets kept from strangers rarely stay kept.", next = "BACK", reply = "Oh dear, you're probably right, and now I'm worried.", fx = { align = { order = -1 } } },
       },
     },
@@ -1148,7 +1148,7 @@ P:NPC {
         { id = "xxmage_0", text = "The archmage says I'm better suited to engineering, which is what every gnome is told eventually. Should I keep studying magic, or go back to what my people know?" },
       },
       choices = {
-        { text = "Keep studying. Your path is your own.", next = "BACK", reply = "Thank you! I'll practise my frost bolt tonight, very carefully.", fx = { align = { order = -1 } } },
+        { text = "Keep studying. Your path is your own.", next = "BACK", reply = "Oh, I will! I'll practise my frost bolt tonight, very carefully.", fx = { align = { order = -1 } } },
         { text = "Engineering suits gnomes. Take the archmage's advice.", next = "BACK", reply = "Hm. You may be right, though it seems a bit unfair.", fx = { align = { order = 1 } } },
       },
     },

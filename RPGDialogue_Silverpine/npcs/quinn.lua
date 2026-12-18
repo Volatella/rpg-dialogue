@@ -58,7 +58,7 @@ P:NPC {
       choices = {
         { text = "Renee at the Gallows' End still serves ale nobody can taste.", next = "BACK", reply = "Ha! Renee would sell ale to a gravestone if it paid, and I miss that common room more than I miss my leg.", fx = { affinity = 1 } },
         { text = "There's not much to tell. What do you miss most?", next = "x3_cheer2" },
-        { text = "Ivar's still out there, hoeing nothing.", next = "BACK", reply = "Thank you for that, I'd nearly forgotten him for a whole minute." },
+        { text = "Ivar's still out there, hoeing nothing.", next = "BACK", reply = "How kind. I'd nearly forgotten him for a whole minute." },
       },
     },
     x3_cheer2 = {

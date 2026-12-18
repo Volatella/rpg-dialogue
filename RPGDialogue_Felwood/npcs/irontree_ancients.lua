@@ -489,7 +489,7 @@ P:NPC {
     },
     outsider = {
       lines = { { id = "o_d", text = "Hrm. The Legion did not ask whom it burned at Hyjal, so we do not ask whom we arm against it." } },
-      choices = { { text = "That's a generous answer.", next = "BACK", reply = "It is a true one. Generous is Hastat's work.", fx = { affinity = 1 } } },
+      choices = { { text = "That's a generous answer.", next = "BACK", reply = "A true one. Generous is Hastat's work.", fx = { affinity = 1 } } },
     },
     w_before = {
       lines = {

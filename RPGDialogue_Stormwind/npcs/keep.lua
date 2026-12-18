@@ -226,7 +226,7 @@ P:NPC {
       lines = { { id = "pc_default", text = "Most of us would, and the Cathedral needs healers far more than it needs another bishop at court. But if you ever find the people you heal keep coming back with the same wounds, come and see me, and we'll talk about why." } },
       choices = {
         { text = "The court should hear about those wounds.", next = "BACK", reply = "It should, and I'll make sure it does, if you bring them to me. Come back with names and places.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
-        { text = "I'll trust the court to know its business.", next = "BACK", reply = "Then I hope it does, for both our sakes. I've seen it make mistakes enough to keep me in this room.", fx = { align = { order = 1 } } },
+        { text = "I'll trust the court to know its business.", next = "BACK", reply = "May it, for both our sakes. I've seen it make mistakes enough to keep me in this room.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -627,7 +627,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Cured? I'd sooner cure a wolf of its teeth! No, they want dragging before the House in irons, and if your people have some way of sniffing out fel, I'd gladly hear of it." } },
       choices = {
         { text = "Drag them before the House, then. The law should judge them.", next = "BACK", reply = "Splendid, and in irons, I insist. The House has been far too soft about this for far too long.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The House can't judge what it doesn't understand, my lord.", next = "BACK", reply = "Then the House will learn, my good {g:fellow|woman}, and quickly, at the end of a rope if need be.", fx = { align = { order = -1 } } },
+        { text = "The House can't judge what it doesn't understand, my lord.", next = "BACK", reply = "The House will learn, my good {g:fellow|woman}, and quickly, at the end of a rope if need be.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

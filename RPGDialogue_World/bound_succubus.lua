@@ -17,7 +17,7 @@ P:Pool {
     { id = "g_default", text = "You called, and here I am, as obedient as a cat and every bit as fond of you. What does my keeper want?" },
     { id = "g_default2", text = "Mm, you want to talk? How lovely. I was beginning to think you only kept me around for the screaming." },
     { id = "g_first", when = { metBefore = false }, narr = "She stretches slowly inside the last of the summoning smoke, testing the length of her invisible chain.", text = "So you're the one who drew the circle. Well, master, you've caught yourself something rare, and I do hope you know what to do with it." },
-    { id = "g_often", when = { timesTalked = { min = 10 } }, text = "Back again so soon? You can't stay away from me, and I hardly blame you, though I do wonder what excuse you gave yourself this time." },
+    { id = "g_often", when = { timesTalked = { min = 10 } }, text = "Here so soon, darling? You can't stay away from me, and I hardly blame you, though I do wonder what excuse you gave yourself this time." },
     { id = "g_dawn", when = { timeOfDay = "dawn" }, text = "Up with the sun? It's a dreadful habit, all that light and birdsong, but I suppose one of us has to be terribly diligent." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Night at last. Everything is more honest in the dark, and more interesting, and you look so much less sure of yourself in it." },
     { id = "g_dusk", when = { timeOfDay = "dusk" }, text = "The shadows are getting long, master, and this is my favourite hour, when every mortal starts glancing over their shoulder and only you and I know why." },
@@ -287,7 +287,7 @@ P:Pool {
       },
       choices = {
         { text = "On this world's side. I bind demons to fight them.", next = "past", reply = "How noble. Some of the greatest warlocks I ever served said exactly that, right up until they didn't.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
-        { text = "On whichever side gives me more power.", next = "past", reply = "That's the most honest thing you've ever said to me, master, and I'll treasure it.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "On whichever side gives me more power.", next = "past", reply = "How refreshingly honest, master, and I'll treasure it.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "I'd rather not think about it.", next = "past" },
       },
     },
@@ -415,7 +415,7 @@ P:Pool {
       choices = {
         { text = "How would you do it?", next = "betray_how" },
         { text = "At least you're honest about it.", next = "betray_honest" },
-        { text = "Then I'll never give you the chance.", next = "binding", reply = "That's the spirit. Keep that, and you'll keep me.", fx = { trait = { stern = 1 } } },
+        { text = "Then I'll never give you the chance.", next = "binding", reply = "Mm, good. Keep that, and you'll keep me.", fx = { trait = { stern = 1 } } },
       },
     },
     betray_how = {
@@ -433,7 +433,7 @@ P:Pool {
         { id = "bf_default", text = "Free me? Please don't, master. A demon set free doesn't go home and knit; she goes looking for whoever's nearest and softest, and then she goes looking for whoever set her free, to thank them properly." },
       },
       choices = {
-        { text = "You're right. A demon stays bound, always.", next = "binding", reply = "That's the proper warlock in you, though part of me hoped you'd say the other thing.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "You're right. A demon stays bound, always.", next = "binding", reply = "There's the proper warlock in you, though part of me hoped you'd say the other thing.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "Even you deserve a choice, someday.", next = "binding", reply = "That's the most dangerous thing anyone has ever said to me, and the loveliest. Never say it in front of the imp.", fx = { affinity = 2, align = { order = -1 } } },
       },
     },

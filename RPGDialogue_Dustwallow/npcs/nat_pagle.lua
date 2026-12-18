@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_default", text = "Sit down if you're stayin', and hush if you're sittin'. The fish can hear you." },
     { id = "g_active", when = { questActive = TODO_QUEST("Nat Pagle, Angler Extreme") }, text = "Anything bitin' today? No rush, there never is." },
     { id = "g_done", when = { questDone = TODO_QUEST("Nat Pagle, Angler Extreme") }, text = "Well, if it ain't my best student. Don't tell the others I said so; there ain't any others." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Pull up a crate, there's one with fewer splinters on the left." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello there. Pull up a crate, there's one with fewer splinters on the left." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've been busy, I can tell by the stitches and the swamp mud to your knees. Me, I've been sittin' right here, and I reckon I'm the happier of us two." },
   },
 

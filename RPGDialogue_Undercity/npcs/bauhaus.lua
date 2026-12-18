@@ -40,7 +40,7 @@ P:NPC {
       lines = { { id = "prej_bauhaus_default", text = "The living are careless with what matters. You have names and lose them, family trees you can't recite, and you die and leave no record of where you were buried. My work is remembering the dead of Lordaeron by name, and the living make it very hard to do." } },
       choices = {
         { text = "Records are for the dead. The living have better things to do.", next = "BACK", reply = "Better things, they say, and then they die without anyone writing down where. You'll forgive me if I keep my ledgers.", fx = { align = { order = -1 }, affinity = -1 } },
-        { text = "You're right. Names matter, and I'll keep mine straight.", next = "BACK", reply = "Good, and spell it properly when you sign my register. You'd be astonished how many corpses misspell their own names.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "You're right. Names matter, and I'll keep mine straight.", next = "BACK", reply = "Then spell it properly when you sign my register. You'd be astonished how many corpses misspell their own names.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Then let me help. Whose names are missing?", next = "prej_bauhaus_calm", fx = { affinity = 1 } },
         { text = "How many names are in the census now?", next = "prej_bauhaus_why" },
       },

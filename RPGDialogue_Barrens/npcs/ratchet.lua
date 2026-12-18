@@ -69,7 +69,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_gazlowe_default", text = "Ratchet loves crews, pal, as long as they pay their tabs and keep their quarrels off my docks. Crews from both sides come through here, and the only rule I care about is that nobody starts a war where my boats can see it, because wars do terrible things to the insurance." } },
       choices = {
-        { text = "Neutral ground is worth protecting. We'll keep the peace.", next = "BACK", reply = "That's the spirit, pal, and it's the kind of crew I like seein' on my docks. Pay your tabs and I'll even let you drink at the good end of the bar.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Neutral ground is worth protecting. We'll keep the peace.", next = "BACK", reply = "Music to my ears, pal, and you're the kind of crew I like seein' on my docks. Pay your tabs and I'll even let you drink at the good end of the bar.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If trouble starts, we'll finish it, docks or not.", next = "BACK", reply = "Whoa, whoa, finish it on somebody else's beach, pal. A war on my docks costs me boats, and boats cost a fortune, so take it inland.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Gazlowe.", next = "BACK" },
       },
@@ -164,7 +164,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The bruisers care about whether you start trouble on my docks, pal, and right now they care about that thing sniffing at my crates. It can stand around looking scary all it likes, but one scorch mark and you're paying for the crate, the fire, the bruiser and the paperwork after." },
       },
       choices = {
-        { text = "Fair rules. My demon won't touch a crate.", next = "BACK", reply = "Then we get along fine, pal, and your demon can loiter wherever it likes. Scary's good for business, as long as it don't touch the merchandise.", fx = { align = { order = 1 } } },
+        { text = "Fair rules. My demon won't touch a crate.", next = "BACK", reply = "We get along fine, pal, and your demon can loiter wherever it likes. Scary's good for business, as long as it don't touch the merchandise.", fx = { align = { order = 1 } } },
         { text = "If your docks burn, they burn. I'm not paying.", next = "BACK", reply = "Oh, you'll pay, pal, one way or another, because the bruisers don't take promissory notes. Mind the crates, or mind your back.", fx = { align = { order = -1 } } },
         { text = "How does a goblin town stay neutral?", next = "neutral" },
       },
@@ -861,7 +861,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I've got rage tonic, courage brew and something I call Mebok's Battle Breakfast, though you'll want to drink that one standing up. They're mostly harmless and occasionally helpful, which is more than you can say for most of what the Southsea pirates sell." } },
       choices = {
         { text = "I'll fight on my own strength, Mebok, not your tonics.", next = "BACK", reply = "Your loss, pal, but I respect the pride. Come back when your strength's had a rough day, and I'll have a brew ready.", fx = { align = { order = 1 } } },
-        { text = "If it helps me fight harder, I'll drink anything.", next = "BACK", reply = "That's the spirit, my friend, and the Battle Breakfast thanks you. Stand somewhere sturdy before you drink it.", fx = { align = { order = -1 } } },
+        { text = "If it helps me fight harder, I'll drink anything.", next = "BACK", reply = "A customer after my own heart, and the Battle Breakfast thanks you. Stand somewhere sturdy before you drink it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

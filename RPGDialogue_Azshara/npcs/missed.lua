@@ -207,7 +207,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens on the tenth try?", next = "x8_ward2" },
-        { text = "Smoking chalk sounds like a lesson in waiting.", next = "BACK", reply = "It is, and a lesson in sweeping up, too. I've become very good with a broom." },
+        { text = "Smoking chalk sounds like a lesson in waiting.", next = "BACK", reply = "Waiting, and sweeping up, too. I've become very good with a broom." },
       },
     },
     x8_ward2 = {
@@ -215,7 +215,7 @@ P:NPC {
         { id = "x8_ward2_1", text = "If it holds, the Archmage nods at me, which is worth more than a month of praise from anyone else. If it doesn't, I sweep up, write down what went wrong, and try again tomorrow, which is most of what an apprenticeship turns out to be." },
       },
       choices = {
-        { text = "Good luck with the tenth.", next = "BACK", reply = "Thank you. I'll need it, and probably a new stick of chalk as well." },
+        { text = "Good luck with the tenth.", next = "BACK", reply = "Luck's welcome. I'll need it, and probably a new stick of chalk as well." },
       },
     },
 

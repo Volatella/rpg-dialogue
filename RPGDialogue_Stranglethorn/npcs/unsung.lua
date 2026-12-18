@@ -195,7 +195,7 @@ P:NPC {
       choices = {
         { text = "It's about not shedding blood needlessly.", next = "BACK", reply = "Needlessly, huh? Well, I've got a mace that sheds blood very sparingly, friend, mostly from the inside. Holy-approved, practically.", fx = { align = { light = 1 }, trait = { pious = 1 } } },
         { text = "A rule's a rule; I don't need a reason.", next = "BACK", reply = "Ha! Now there's a customer I understand. No reasons needed here either, just coin.", fx = { align = { order = 1 } } },
-        { text = "Mostly I just like how it swings.", next = "BACK", reply = "That's the best reason there is, friend, and it's the one I give my mother. A good swing is its own reward.", fx = { align = { order = -1 }, trait = { witty = 1 }, affinity = 1 } },
+        { text = "Mostly I just like how it swings.", next = "BACK", reply = "Best reason there is, friend, and it's the one I give my mother. A good swing is its own reward.", fx = { align = { order = -1 }, trait = { witty = 1 }, affinity = 1 } },
       },
     },
     dwarf = {
@@ -261,7 +261,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Basilisk scales for mages who want to know why basilisks turn people to stone, and black panther hide for priests of the darker sort. The strangest was a warlock who wanted a hide that had never seen sunlight, and I didn't ask how he planned to check, I just charged him double." } },
       choices = {
-        { text = "If they pay, sell it to them. That's trade.", next = "BACK", reply = "That's how I see it, pal, and that's how I stay in business. Scales are scales, and questions cost extra.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "If they pay, sell it to them. That's trade.", next = "BACK", reply = "Now you're talkin', pal, and that's how I stay in business. Scales are scales, and questions cost extra.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Some requests ought to be refused, whatever they pay.", next = "BACK", reply = "Maybe, but I've got rent to pay, friend, and the Baron doesn't take sermons. I'll refuse the ones who look shifty, at least.", fx = { align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -270,7 +270,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Once, when a tauren told me a white panther hide was sacred to something, and he looked big enough to make me believe it. I sold it to a human the next day for a very sacred price, so the respect lasted about as long as he was in the shop." } },
       choices = {
-        { text = "Some things should stay sacred, even in Booty Bay.", next = "BACK", reply = "Maybe so, friend, and the big tauren certainly thought so. I knocked a copper off his salt for a month, which for me is a holy act.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Some things should stay sacred, even in Booty Bay.", next = "BACK", reply = "Sacred, huh? The big tauren certainly thought so. I knocked a copper off his salt for a month, which for me is a holy act.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sacred doesn't pay rent. You were right to sell it.", next = "BACK", reply = "Ha! That's the Booty Bay answer, and it's the one I wanted to give him. He was very big, though.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -298,7 +298,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It's completely different, friend, because I've never once had to look a tiger in the eye. Besides, half my customers are druids themselves, tanning hides from beasts that died of old age, or so they tell me, and I believe every word." } },
       choices = {
         { text = "Every hide has a cost, and you're part of it. Own that.", next = "BACK", reply = "Own it? Pal, I own the salt and the shop and a very large debt to the Cartel, and that's all I'm ownin' today. The hunters can carry the rest.", fx = { align = { honor = 1 } } },
-        { text = "Selling salt is honest work. The hunters carry their own guilt.", next = "BACK", reply = "Thank you, friend, that's exactly what I tell myself every morning. Salt's salt, and guilt's somebody else's department.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Selling salt is honest work. The hunters carry their own guilt.", next = "BACK", reply = "Exactly what I tell myself every morning, friend. Salt's salt, and guilt's somebody else's department.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -456,7 +456,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The jungle spiders and the basilisks, and the river snakes are worse than both, so check yourself after every hunt. Nobody listens until they turn green, and then they come running to my shop. And check {pet} as well, because beasts don't complain until it's too late, and nobody's ever brewed a potion just for them." },
       },
       choices = {
-        { text = "I prepare for the worst. That's how a hunter survives.", next = "BACK", reply = "That's the hunter who comes back, friend, and buys more potions. Check your boots before you put 'em on, every morning.", fx = { align = { order = 1 } } },
+        { text = "I prepare for the worst. That's how a hunter survives.", next = "BACK", reply = "Smart, friend, that's the hunter who comes back, and buys more potions. Check your boots before you put 'em on, every morning.", fx = { align = { order = 1 } } },
         { text = "I trust my instincts. Potions are for the careless.", next = "BACK", reply = "Instincts are lovely, pal, right up until a river snake bites your ankle. I'll keep a bottle with your name on it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -513,7 +513,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "All the time, friend, especially when the fever's going round the docks, and I have to tell them I sell vials, not miracles, and miracles would cost more anyway. The ones with the Stranglethorn Fever need a proper healer, and in this town they mostly end up sweating it out on a cot." } },
       choices = {
-        { text = "Send the fevered to me. I'll tend whoever I can.", next = "BACK", reply = "That's a kind heart, friend, and the docks could use it. I'll send them your way, and sell them a potion for the walk.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Send the fevered to me. I'll tend whoever I can.", next = "BACK", reply = "Kind heart, friend, and the docks could use it. I'll send them your way, and sell them a potion for the walk.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Sell them what they ask for. Their health is their business.", next = "BACK", reply = "Their health, their coin, pal, and I'm not a priest. Still, I tell them to go see one when I can.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -595,7 +595,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good principle.", next = "BACK", reply = "The only one I've got, friend. Clean vials keep customers alive, and alive customers come back.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Sounds like a sales pitch to me.", next = "BACK", reply = "It is a sales pitch, pal, and it's also true, which is the best kind. Clean costs more, but dirty costs you.", fx = { align = { honor = -1 }, trait = { skeptical = 1 } } },
+        { text = "Sounds like a sales pitch to me.", next = "BACK", reply = "Sure it's a sales pitch, pal, and it's also true, which is the best kind. Clean costs more, but dirty costs you.", fx = { align = { honor = -1 }, trait = { skeptical = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -727,7 +727,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Every day, though I don't say it to the goblins, because they'd think I was angling for more pay. I came south when the work up north dried up, and I still say a prayer for home whenever a ship brings word from Stormwind." } },
       choices = {
-        { text = "Keep praying for home. The Light hears it.", next = "BACK", reply = "Thank you, friend, I will. Maybe one day the Light will send a ship with my name on it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Keep praying for home. The Light hears it.", next = "BACK", reply = "I will, friend. Maybe one day the Light will send a ship with my name on it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't buy passage. Save your coin instead.", next = "BACK", reply = "You're right, and I'm saving every copper. But a prayer costs nothing, and I can spare that.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -900,7 +900,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A beast doesn't care about locks, friend. I heard of a hunter's cat squeezing through gaps a goblin couldn't. Your {pet} looks well behaved, but I've written its name down all the same, and I'll be checking the vault floor tonight." },
       },
       choices = {
-        { text = "Your doors, your rules. My cat waits outside.", next = "BACK", reply = "Thank you, friend, the vault thanks you, and so do my fingers. Your cat can admire the door from a distance.", fx = { align = { order = 1 } } },
+        { text = "Your doors, your rules. My cat waits outside.", next = "BACK", reply = "The vault appreciates it, friend, and so do my fingers. Your cat can admire the door from a distance.", fx = { align = { order = 1 } } },
         { text = "My beast goes where it likes. It's earned the right.", next = "BACK", reply = "Earned it, sure, but the vault hasn't, friend. Leave the beast outside or pay the cleaning fee.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -954,7 +954,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Not hard, exactly, just heavy, since your lot store armor and hammers where other folk store coin, and every piece gets counted twice like everything else, at the heavy-goods rate. And I'll say this, pal: a paladin has never once argued with my totals, while the sailors argue with every line." } },
       choices = {
-        { text = "Careful counting is a virtue, Rickle.", next = "BACK", reply = "Thank you, friend, at last someone appreciates it. Every coin counted twice is a coin that stays put.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Careful counting is a virtue, Rickle.", next = "BACK", reply = "At last someone appreciates it, friend! Every coin counted twice is a coin that stays put.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Counting everything twice sounds exhausting, Rickle.", next = "BACK", reply = "Exhausting beats robbed, friend, and it's the only way I sleep.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1058,7 +1058,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best-dressed customer, sweetie! Not a woolen thread on you, I see, and I'm takin' full credit for it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, dear. The robes are on the rack, and today they're priced to move away from you, quickly." },
     { id = "g_shop", text = "Robes, gloves, sashes and slippers, sweetie, all in cloth that breathes and all priced to move! You'll thank me in this heat." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did the last robe hold up? Of course it did, dear; I sold it to you, and I don't sell rubbish, whatever my cousin says." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, dear! Did the last robe hold up? Of course it did, dear; I sold it to you, and I don't sell rubbish, whatever my cousin says." },
   },
 
   notice = {
@@ -1117,7 +1117,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "More every year, since Thrall's people built Orgrimmar and the zeppelins started running, and they're the politest customers I've got, and they pay on time. They say thank you to the elements and thank you to me, and I don't hear that second one much." } },
       choices = {
-        { text = "Courtesy costs nothing. Every shaman should show it.", next = "BACK", reply = "It doesn't, dear, and the shamans who say thank you are my favorites. Manners go a long way in this town.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Courtesy costs nothing. Every shaman should show it.", next = "BACK", reply = "Not a copper, dear, and the shamans who say thank you are my favorites. Manners go a long way in this town.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Thanks are cheap. Coin's the only courtesy that matters here.", next = "BACK", reply = "Coin's lovely, sweetie, but a thank you is worth a little discount on kindness. Not on the robes, mind.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1311,7 +1311,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "A troll came through last month and dropped a panther with a bolt of lightning before the hunters had nocked an arrow. Nesingwary called it unsporting and bought him a drink anyway, which is about as close to praise as he gets." } },
       choices = {
         { text = "A quick, clean kill is the honorable kind.", next = "BACK", reply = "That it is, and I'll grant the troll did it cleanly. Hemet grumbled, but even he couldn't fault the kill.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Whatever brings the beast down fastest is good enough for me.", next = "BACK", reply = "That's the jungle's rule too, and the panthers would agree. Just mind the hunters' tempers if you beat them to it.", fx = { align = { honor = -1 } } },
+        { text = "Whatever brings the beast down fastest is good enough for me.", next = "BACK", reply = "The jungle plays by the same rule, and the panthers would agree. Just mind the hunters' tempers if you beat them to it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1320,7 +1320,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Show me your grip and I'll tell you whether you've ever used one. The jungle doesn't forgive a fumble. Hemet's hunters all carry bows, but in close quarters I've seen a good axe save more lives than any arrow." } },
       choices = {
         { text = "I'll learn to hold it right. Teach me.", next = "BACK", reply = "Good, then pay attention, because I won't say it twice. Hands apart, thumb over, and let the weight do the work.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll hold it however I like.", next = "BACK", reply = "Then the jungle will teach you, and it's a harder teacher than me. I'll be here when you're ready to listen.", fx = { align = { order = -1 } } },
+        { text = "I'll hold it however I like.", next = "BACK", reply = "The jungle will teach you, and it's a harder teacher than me. I'll be here when you're ready to listen.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Jaquilina.", next = "BACK" },
       },
     },
@@ -1331,7 +1331,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Mind? He'd be furious, and he'd let you know it for an hour. Every cat within a mile has already caught the brimstone off that thing of yours, so if he comes back empty-handed tonight, I'm telling him whose fault it was." },
       },
       choices = {
-        { text = "I'll keep my demon well away from the game.", next = "BACK", reply = "Good, and Hemet will thank you, though he'll never say so. The cats are his whole life.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my demon well away from the game.", next = "BACK", reply = "Hemet will be grateful, though he'll never say so. The cats are his whole life.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The cats will come back. They always do.", next = "BACK", reply = "They come back, sure, after a week of Hemet shouting at everyone. Do us all a favor and keep it away.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1340,7 +1340,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not much, it's true, but a spell takes time to say, and a panther doesn't wait for anyone to finish. I've seen priests come back from the jungle with a hatchet on their belt and a look on their face that said they'd rather not discuss it." } },
       choices = {
-        { text = "The Light is my weapon. I'll trust it over steel.", next = "BACK", reply = "Then I hope the Light's quick, because the panthers are quicker. I'll keep an axe aside for you, just in case.", fx = { align = { light = 1 } } },
+        { text = "The Light is my weapon. I'll trust it over steel.", next = "BACK", reply = "The panthers are quicker than prayers, {class}. I'll keep an axe aside for you, just in case.", fx = { align = { light = 1 } } },
         { text = "Fair point. I'll carry something sharp, just in case.", next = "BACK", reply = "Good, a sensible priest, and those are rare. Something sharp in your belt never hurt anyone's faith.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1349,8 +1349,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The grip tells you who taught them and whether they listened, which is more than they'd ever admit aloud. A soldier grips tight, a hunter grips loose, and a paladin grips like the weapon belongs to someone else. I've always found that curious." } },
       choices = {
-        { text = "It does. The Light lends me the strength to swing it.", next = "BACK", reply = "Then the Light chose well, and your grip says you listened. I'd sell you an axe any day.", fx = { align = { light = 1 } } },
-        { text = "It's mine, and I swing it for my own reasons.", next = "BACK", reply = "Fair enough, as long as you swing it well. Your reasons are your own business.", fx = { align = { light = -1 } } },
+        { text = "It does. The Light lends me the strength to swing it.", next = "BACK", reply = "The Light chose well, and your grip says you listened. I'd sell you an axe any day.", fx = { align = { light = 1 } } },
+        { text = "It's mine, and I swing it for my own reasons.", next = "BACK", reply = "Swing it well, then. Your reasons are your own business.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1466,7 +1466,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Tell me you tried the recipe and it went well, because you're one of the few who ever does." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, love! Tell me you tried the recipe and it went well, because you're one of the few who ever does." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The spices are on the shelf, and you can keep your opinion of my cooking to yourself." },
     { id = "g_shop", text = "Spices, recipes and the odd bit of advice about what not to eat in the jungle. Come in!" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Did you try the recipe? Don't tell me if it went badly; I'd rather not know." },
@@ -1678,10 +1678,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again with both eyebrows, my favourite survivor! Come in; you're officially in the ninety-eight percent I'm not worried about." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Both eyebrows intact, my favourite survivor! Come in; you're officially in the ninety-eight percent I'm not worried about." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Everything's rated ninety-eight percent safe, pal, and today you're the two percent I'm worried about." },
     { id = "g_shop", text = "Gears, bolts, blasting powder and tubes, all of it rated at ninety-eight percent not to explode unless you want it to! The other two percent are a learning opportunity." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and with both your eyebrows! You're doing better than I am." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at you, both eyebrows still on! You're doing better than I am." },
   },
 
   notice = {
@@ -1714,7 +1714,7 @@ P:NPC {
       },
       choices = {
         { text = "I trust my own eye and skill, not a gadget.", next = "BACK", reply = "Your eye's good, pal, but a gadget's better, mostly. I'll be here when your eye gets tired.", fx = { align = { honor = 1 } } },
-        { text = "If it helps me hit the beast, I'll strap it on.", next = "BACK", reply = "That's the spirit, pal! Strap it on, point it at the beast, and hope it doesn't point back.", fx = { align = { honor = -1 } } },
+        { text = "If it helps me hit the beast, I'll strap it on.", next = "BACK", reply = "Love it, pal! Strap it on, point it at the beast, and hope it doesn't point back.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

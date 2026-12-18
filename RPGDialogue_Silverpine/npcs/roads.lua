@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. Every tree here has ears, and I'd rather they heard nothing of you, frankly." },
     { id = "g_road", text = "Quietly, please. Every tree in this forest has ears, and some of them have teeth as well." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember the Scourge years, don't you? Then you'll remember how quietly the dead moved through these pines, so move like that again, please, because the worgen hear everything else." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I've walked these roads alone the whole time, which I didn't enjoy one bit. Quietly now, though; the trees are listening." },
+    { id = "g_away", when = { away = 14 }, text = "For {away} I've walked these roads alone, which I didn't enjoy one bit. Quietly now, though; the trees are listening." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone back down at the Sepulcher. I wish you'd come along at night and do the same to the worgen." },
   },
 
@@ -91,7 +91,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Use one? I'd beg for one, if deathstalkers were allowed to beg. Walk in front where the worgen can see you, and I'll stay behind where they can't, and between us we might reach Yorick with all our limbs." } },
       choices = {
-        { text = "I'll walk in front. Someone has to take the first blow.", next = "BACK", reply = "Then the worgen will see you first, and I'll see them second, and we'll both get home. Thank you.", fx = { align = { honor = 1 } } },
+        { text = "I'll walk in front. Someone has to take the first blow.", next = "BACK", reply = "The worgen will see you first, and I'll see them second, and we'll both get home. I'm obliged to you.", fx = { align = { honor = 1 } } },
         { text = "You walk in front, Erland. I'll watch from behind.", next = "BACK", reply = "Charming. I'll walk in front, then, and try not to take it personally when they eat me.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -179,7 +179,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They don't fear much, but they don't like loud things they can't bite, and thunder is louder than I am, at least. Walk with me to Yorick's farm, would you, and if you hear howling, call down something bright before they reach us." } },
       choices = {
-        { text = "I'll stay at your side all the way to Yorick.", next = "BACK", reply = "Thank you. Between your thunder and my blade, Yorick will hear us long before he sees us.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll stay at your side all the way to Yorick.", next = "BACK", reply = "Good. Between your thunder and my blade, Yorick will hear us long before he sees us.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go where the worgen are and draw them off.", next = "BACK", reply = "Brave, and probably foolish, but I'll not argue if it keeps them off my back.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -189,7 +189,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Worse, because a beast hunts when it's hungry, and they hunt when they're bored. The old foresters say Arugal didn't make them so much as call them from somewhere, and I'd like to know where, so I can avoid it." } },
       choices = {
         { text = "Whatever they are, theirs is a curse to be broken.", next = "BACK", reply = "Broken, yes, if anyone knew how. Until then, I'll put them down as I find them.", fx = { align = { light = 1 } } },
-        { text = "Cursed or not, I'll kill them like any beast.", next = "BACK", reply = "That's how I see it too. Whatever they were, they're beasts now, and beasts bleed.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Cursed or not, I'll kill them like any beast.", next = "BACK", reply = "My view as well. Whatever they were, they're beasts now, and beasts bleed.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll set it loose at night, when it hunts best.", next = "BACK", reply = "At night, then, and I'll be indoors. Do let me know which of them won.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Then I'll try it in daylight, openly, and far from you.", next = "BACK", reply = "Thank you. I'd rather see your demon coming than hear it in the dark.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll try it in daylight, openly, and far from you.", next = "BACK", reply = "How considerate. I'd rather see your demon coming than hear it in the dark.", fx = { align = { honor = 1 } } },
         { text = "You seem afraid of the dark, for a deathstalker.", next = "afraid" },
       },
     },
@@ -357,8 +357,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhwar_default", text = "Alone is the job, warrior, and I'm good at it. Shadowfang Keep sits on that ridge full of horrors, and somebody has to count them so the Sepulcher knows when to worry." } },
       choices = {
-        { text = "Then I'll stand with you a while.", next = "BACK", reply = "Thank you. The ridge is a long, quiet watch, and company makes it shorter.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Better you than me. I'd rather go where the fighting is.", next = "BACK", reply = "Fair enough. Go and find your fight, and I'll keep my eyes on the ridge.", fx = { align = { order = -1 } } },
+        { text = "Then I'll stand with you a while.", next = "BACK", reply = "The ridge is a long, quiet watch, and company makes it shorter. Stay as long as you like.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Better you than me. I'd rather go where the fighting is.", next = "BACK", reply = "As you like. Go and find your fight, and I'll keep my eyes on the ridge.", fx = { align = { order = -1 } } },
       },
     },
     gnolls = {
@@ -470,7 +470,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They can, and they will, though they'll sulk about it for a day afterward, and a sulking bat is no fun to feed. Strap your shield down and keep still, and you'll be in Tarren Mill before the worgen notice you've gone." } },
       choices = {
         { text = "I'll strap it down and keep still, Karos.", next = "BACK", reply = "Good. The bats hate a rattling rider, and they'll take the long way round to punish one.", fx = { align = { order = 1 } } },
-        { text = "My shield stays on my arm, sulking bat or not.", next = "BACK", reply = "Then the bat will sulk, and you'll pay for it over Lordamere. Your choice.", fx = { align = { order = -1 } } },
+        { text = "My shield stays on my arm, sulking bat or not.", next = "BACK", reply = "The bat will sulk, and you'll pay for it over Lordamere. Your choice.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -622,7 +622,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They'd tolerate it about as long as it takes to throw you both off, and I'd not blame them, because I feel the old shame in my own blood just looking at that thing. Dismiss it before you mount, and the bat will carry you as gently as any of the dead." },
       },
       choices = {
-        { text = "I'll dismiss it first. The bats deserve that much.", next = "BACK", reply = "Thank you. Bats can't stand the smell of brimstone, and neither, frankly, can I.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll dismiss it first. The bats deserve that much.", next = "BACK", reply = "Considerate of you. Bats can't stand the smell of brimstone, and neither, frankly, can I.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The demon stays with me, Karos. Always.", next = "BACK", reply = "Both of you walk, then. I'll not risk my bats.", fx = { align = { order = -1 } } },
         { text = "These bats must come from somewhere dark.", next = "bats" },
       },

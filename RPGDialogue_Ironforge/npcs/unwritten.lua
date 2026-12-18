@@ -54,7 +54,7 @@ P:NPC {
         { id = "q4_north2_l", text = "You know, or you will, that the dead there outnumber the living by a hundred to one, and that every stone we bring back is one less of them on the road south. If you go, go to Light's Hope Chapel in the east, and tell them Gavin of Misty Pine still keeps his watch." },
       },
       choices = {
-        { text = "I'll tell them, Father.", next = "BACK", reply = "Thank you. They will be glad to hear one of us is still sane.", fx = { affinity = 1 } },
+        { text = "I'll tell them, Father.", next = "BACK", reply = "They will be glad to hear one of us is still sane.", fx = { affinity = 1 } },
         { text = "I'll go when I'm ready.", next = "BACK", reply = "Wisely said. The dead will wait. They always do." },
       },
     },
@@ -175,8 +175,8 @@ P:NPC {
     third = "{name} met Prospector Gehn of the Explorers' League at Gol'Bolar Quarry.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {g:lad|lass}! The stone hasnae moved, but ye've the look o' a proper League prospector now, an' I'm glad o' it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Mind the edge, as always, an' mind yer business while ye're about it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hullo, {g:lad|lass}! The stone hasnae moved, but ye've the look o' a proper League prospector now, an' I'm glad o' it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the edge, as always, an' mind yer business while ye're about it." },
     { id = "g_default", text = "Mind the edge, {g:lad|lass}, the quarry's deeper than it looks." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? The stone hasn't moved since ye left, more's the pity." },
   },
@@ -459,7 +459,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn the nests. Strike before they strike us.", next = "BACK", reply = "Aye, there's sense in that, though the Light weeps at slaughter.", fx = { align = { light = -1 } } },
-        { text = "Guard the miners. Don't go seeking blood.", next = "BACK", reply = "That's the path of a protector. I think I'll take it.", fx = { align = { light = 1 } } },
+        { text = "Guard the miners. Don't go seeking blood.", next = "BACK", reply = "The path of a protector. I think I'll take it.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -785,10 +785,10 @@ P:NPC {
     third = "{name} met Miner Grumnal, Grothor's talkative partner on a seam north of Gol'Bolar Quarry.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm so glad! Grothor's been quiet for days, and ye're the best conversation I've had all season." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Grothor's quiet, and I think I'll be quiet too, if it's all the same to ye." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, I'm so glad tae see ye! Grothor's been quiet for days, and ye're the best conversation I've had all season." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Grothor's quiet, and I think I'll be quiet too, if it's all the same to ye." },
     { id = "g_default", text = "Oh, a visitor! Grothor, look, somebody new to talk to." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, Grothor's run out of things to say, as usual." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh good, company! Grothor's run out of things to say, as usual." },
   },
   start = "hello",
   nodes = {
@@ -1282,7 +1282,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a kind way to keep a ledger.", next = "BACK", reply = "Every ledger is a kind of kindness, if you keep it honestly.", fx = { affinity = 1 } },
-        { text = "I'll bring what I find.", next = "BACK", reply = "Thank you. I'll have the ink ready." },
+        { text = "I'll bring what I find.", next = "BACK", reply = "Splendid. I'll have the ink ready." },
       },
     },
     q4_life = {
@@ -1292,7 +1292,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone sleep down there?", next = "q4_life2" },
-        { text = "It sounds like a hard place to live.", next = "BACK", reply = "It is hard, but it's ours, and the dwarves have never once asked us to leave. I've written that in the ledger too, in a special column." },
+        { text = "It sounds like a hard place to live.", next = "BACK", reply = "Hard, yes, but it's ours, and the dwarves have never once asked us to leave. I've written that in the ledger too, in a special column." },
       },
     },
     q4_life2 = {
@@ -1401,7 +1401,7 @@ P:NPC {
         { id = "ybubulo_yargue_d", text = "I say an engineer who'll take a child's blanket isn't worth the cogs he'd build with. They say a city never rebuilt is worth fewer blankets in the end. We are both very polite and very angry about it." },
       },
       choices = {
-        { text = "Children first. You're right to hold that line.", next = "BACK", reply = "Thank you. I'll quote you, anonymously, at the next guild meeting.", fx = { align = { light = 1 } } },
+        { text = "Children first. You're right to hold that line.", next = "BACK", reply = "Exactly. I'll quote you, anonymously, at the next guild meeting.", fx = { align = { light = 1 } } },
         { text = "The engineers are right. Rebuilding saves more in the end.", next = "BACK", reply = "Perhaps in the end. But I have to get everyone through this winter first.", fx = { align = { light = -1 } } },
       },
     },
@@ -1509,7 +1509,7 @@ P:NPC {
         { id = "xzc_default", text = "The guards ask me that every Midsummer. They'd like everything sold in a field outside Kharanos. I say a celebration belongs where the people are, and I keep a bucket of water handy." },
       },
       choices = {
-        { text = "The guards have a point. Safety comes first.", next = "BACK", reply = "Fair enough. I'll buy a second bucket, just for you.", fx = { align = { order = 1 } } },
+        { text = "The guards have a point. Safety comes first.", next = "BACK", reply = "As you say. I'll buy a second bucket, just for you.", fx = { align = { order = 1 } } },
         { text = "Folk can choose their own fun. Light them up.", next = "BACK", reply = "A kindred spirit! Have a rocket, half off.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1934,7 +1934,7 @@ P:NPC {
         { id = "q4_aq2_l", text = "The Cenarion Circle's dispatches, read aloud at the Field Marshal's briefing, which I took notes on. The Circle says the wall can be opened again, but only once an army is ready to meet what comes out, which is why my board exists and why I've stopped sleeping." },
       },
       choices = {
-        { text = "Then the board matters more than anything.", next = "BACK", reply = "Thank you! I've been saying that to everyone, and very few listen." },
+        { text = "Then the board matters more than anything.", next = "BACK", reply = "Precisely! I've been saying that to everyone, and very few listen." },
         { text = "Sleep, Fizzlebolt. The numbers will keep.", next = "BACK", reply = "They won't, that's precisely the problem, but it's kind of you to say." },
       },
     },
@@ -2028,7 +2028,7 @@ P:NPC {
       },
       choices = {
         { text = "Share the work. Two careful eyes beat one tired pair.", next = "BACK", reply = "Hm. Statistically you're right, and I resent it. I'll speak to the clerk.", fx = { align = { order = 1 } } },
-        { text = "Keep it yourself. Responsibility shouldn't be split.", next = "BACK", reply = "Thank you! Finally, someone who understands the importance of a single point of failure. That's me.", fx = { align = { order = -1 } } },
+        { text = "Keep it yourself. Responsibility shouldn't be split.", next = "BACK", reply = "Finally, someone who understands the importance of a single point of failure. That's me.", fx = { align = { order = -1 } } },
       },
     },
     ylog = {
@@ -2059,10 +2059,10 @@ P:NPC {
     third = "{name} met Macey Jinglepocket of Smokywood Pastures, selling Winter Veil goods in Ironforge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, sweetheart, my favourite customer of the season! For you, the deluxe selection comes with my best smile, no extra charge." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, pal. The deluxe selection's still for sale, but my smile's on a strict cash-only basis today." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Sweetheart, my favourite customer of the season! For you, the deluxe selection comes with my best smile, no extra charge." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The deluxe selection's still for sale, pal, but my smile's on a strict cash-only basis today." },
     { id = "g_default", text = "Happy Winter Veil, sweetheart! Everything's festive, and everything's for sale!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, pal? I knew you'd come round to the deluxe selection." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey there, pal! I knew you'd come round to the deluxe selection." },
   },
   start = "hello",
   nodes = {
@@ -2468,7 +2468,7 @@ P:NPC {
         { id = "ylyland_ybear_d", text = "By keeping the two wars separate in my heart. In Silithus, I will stand with him. In Ashenvale, I will not. Some say this is foolish, that you cannot be both ally and enemy. I think it is simply the world as it is." },
       },
       choices = {
-        { text = "An ally is an ally. Honour the truce everywhere.", next = "BACK", reply = "That is a high standard, and perhaps you are right. I will think on it.", fx = { align = { honor = 1 } } },
+        { text = "An ally is an ally. Honour the truce everywhere.", next = "BACK", reply = "A high standard, and perhaps you are right. I will think on it.", fx = { align = { honor = 1 } } },
         { text = "Separate wars, separate rules. That's wise.", next = "BACK", reply = "I am glad you understand. Few do, on either side.", fx = { align = { honor = -1 } } },
       },
     },
@@ -2709,7 +2709,7 @@ P:NPC {
       },
       choices = {
         { text = "That would be something to see.", next = "BACK", reply = "An elf learning from a gnome. Perhaps the war will change more than we know." },
-        { text = "I'll bring you what I find.", next = "BACK", reply = "Thank you. Handle it gently.", fx = { affinity = 1 } },
+        { text = "I'll bring you what I find.", next = "BACK", reply = "Good. Handle it gently.", fx = { affinity = 1 } },
       },
     },
     q4_brewers2_g = {
@@ -2718,7 +2718,7 @@ P:NPC {
       },
       choices = {
         { text = "That would be something to see.", next = "BACK", reply = "An elf learning from a gnome. Perhaps the war will change more than we know." },
-        { text = "I'll bring you what I find.", next = "BACK", reply = "Thank you. Handle it gently.", fx = { affinity = 1 } },
+        { text = "I'll bring you what I find.", next = "BACK", reply = "Please do, and handle it gently.", fx = { affinity = 1 } },
       },
     },
     w2_matter = {
@@ -2772,7 +2772,7 @@ P:NPC {
     alchemy = {
       lines = { { id = "alchemy_default", text = "I have had many centuries to learn it, and I am still a student. The dwarves think me slow, but I have never once ruined a batch." } },
       choices = {
-        { text = "Patience is the greatest skill of all.", next = "BACK", reply = "Then you have the root of herbalism already. You will make a fine one someday.", fx = { align = { order = 1 } } },
+        { text = "Patience is the greatest skill of all.", next = "BACK", reply = "You have the root of herbalism already, then. You will make a fine one someday.", fx = { align = { order = 1 } } },
         { text = "Some things need doing quickly, not perfectly.", next = "BACK", reply = "Some things, yes, but never potions.", fx = { align = { order = -1 } } },
         { text = "One more thing, then.", next = "BACK" },
       },
@@ -2954,7 +2954,7 @@ P:NPC {
       },
       choices = {
         { text = "Go and look for her. You'd never forgive yourself.", next = "BACK", reply = "Perhaps you're right. When the basin is ours, I'll go. I'll swear it.", fx = { align = { honor = 1 } } },
-        { text = "You're doing more good here than you would there.", next = "BACK", reply = "Thank you. I tell myself that every night, and it helps a little.", fx = { align = { honor = -1 } } },
+        { text = "You're doing more good here than you would there.", next = "BACK", reply = "I tell myself that every night, and it helps a little.", fx = { align = { honor = -1 } } },
       },
     },
     ygoes = {
@@ -2989,7 +2989,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's back! You're the only friend I've got this far north, and the only one who ever brings leather without being asked twice." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Leather on the stack, if you've any, and then you can go and be cold somewhere else, same as me." },
     { id = "g_default", text = "Leather, friend? I'm told the army can't march barefoot." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, my stack's looking thin." },
+    { id = "g_back", when = { metBefore = true }, text = "Good timing, my stack's looking thin." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Medium Leather!") }, text = "Still looking for leather? Hides from Arathi or the Wetlands are best." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("The Alliance Needs Medium Leather!") }, tags = { "news" }, text = "That leather's already gone to the saddlers. Some cavalry horse will thank you." },
   },
@@ -3403,7 +3403,7 @@ P:NPC {
       },
       choices = {
         { text = "A holiday is a holiday. Enjoy it.", next = "BACK", reply = "Exactly! Here, have a piece of candy corn.", fx = { align = { order = -1 } } },
-        { text = "Better to keep our own traditions.", next = "BACK", reply = "Fair enough, but you'll miss out on a very good pumpkin pie.", fx = { align = { order = 1 } } },
+        { text = "Better to keep our own traditions.", next = "BACK", reply = "Your choice, but you'll miss out on a very good pumpkin pie.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -3431,7 +3431,7 @@ P:NPC {
       },
       choices = {
         { text = "The guards are right. Some rules keep people alive.", next = "BACK", reply = "Fine, fine, I'll put up a bigger sign. Two signs, even.", fx = { align = { order = 1 } } },
-        { text = "A little mischief never hurt anyone. Keep selling them.", next = "BACK", reply = "That's the spirit! Though I'll still keep the sign, just in case.", fx = { align = { order = -1 } } },
+        { text = "A little mischief never hurt anyone. Keep selling them.", next = "BACK", reply = "Ha! Though I'll still keep the sign, just in case.", fx = { align = { order = -1 } } },
       },
     },
     ycandy = {
@@ -3463,7 +3463,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's one I'm glad tae see! Ye've done more for the war effort than most o' my sergeants, {class}, an' I'll say so tae anyone." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, {class}. State yer business quickly, for the war effort has nae time for hangers-on." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "{class}. State yer business quickly, for the war effort has nae time for hangers-on." },
     { id = "g_default", text = "State yer business, {class}. The war effort waits for no one." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Good. We'll need every pair of hands." },
   },
@@ -3484,7 +3484,7 @@ P:NPC {
       },
       choices = {
         { text = "A fine reason to keep it.", next = "BACK", reply = "Aye. The twelfth ring will be for Silithus, if we get it right." },
-        { text = "Then let's earn you a twelfth.", next = "BACK", reply = "That's the spirit, soldier. Get tae the collectors.", fx = { affinity = 1 } },
+        { text = "Then let's earn you a twelfth.", next = "BACK", reply = "A twelfth it is, soldier. Get tae the collectors.", fx = { affinity = 1 } },
       },
     },
     q4_help = {
@@ -3627,10 +3627,10 @@ P:NPC {
     third = "{name} met Glordrum Steelbeard, who recruits for the Stormpike Guard in Ironforge's Hall of Arms.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome! The Frostwolves fear ye, and I'm proud to have ye marchin' with the Stormpike Guard." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The Guard needs every fighter, and that includes ye, though I'll not say I'm thrilled about it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome! The Frostwolves fear ye, and I'm proud to have ye marchin' with the Stormpike Guard." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Guard needs every fighter, and that includes ye, though I'll not say I'm thrilled about it." },
     { id = "g_default", text = "Ho there! Ready to march on Alterac?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, the Frostwolves aren't givin' up, and neither are we." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, ye're here. The Frostwolves aren't givin' up, and neither are we." },
   },
   start = "hello",
   nodes = {
@@ -3774,7 +3774,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I measured a bolt twice this mornin' and thought of ye both times, for ye're the one donor I never have tae chase." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ye've cloth, set it on the table, and if ye haven't, the Forge has others waitin' for my attention." },
     { id = "g_default", text = "Good day, {g:lad|lass}! Any wool or silk to spare for the city?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Ye're becomin' one of my best donors." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again? Ye're becomin' one of my best donors." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Still gatherin' wool? It keeps comin' off every gnoll and bandit in the Eastern Kingdoms, so ye'll find plenty." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("A Donation of Wool") }, tags = { "news" }, text = "Yer wool's gone to the tailors, and there'll be a few warmer miners this winter." },
   },
@@ -3786,7 +3786,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you go back?", next = "q4_thel2" },
-        { text = "That's good news, at last.", next = "BACK", reply = "It is, at last, an' I've thought about goin' back every spring. But a seamstress who goes home leaves a lot o' cold miners behind her." },
+        { text = "That's good news, at last.", next = "BACK", reply = "Good news indeed, an' I've thought about goin' back every spring. But a seamstress who goes home leaves a lot o' cold miners behind her." },
       },
     },
     q4_thel2 = {
@@ -3941,7 +3941,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best digger! Look at that pile, would ye, an' a good half o' it's yer copper, so stand by it proud!" },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Copper on the pile if ye've got it, an' if no', stop starin' at it an' get back tae diggin'." },
     { id = "g_default", text = "Copper! Bring me copper, and plenty of it!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Look at that pile, would ye, just look at it!" },
+    { id = "g_back", when = { metBefore = true }, text = "Look at that pile, would ye, just look at it!" },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Copper Bars!") }, text = "Still diggin'? Good, there's copper in every hill from here to Loch Modan." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("The Alliance Needs Copper Bars!") }, tags = { "news" }, text = "Yer bars are on the pile, and the pile's the tallest in the ward, as I knew it would be." },
   },
@@ -4081,7 +4081,7 @@ P:NPC {
       },
       choices = {
         { text = "Every post matters. The rivets win wars too.", next = "BACK", reply = "Aye. I'll tell myself that tonight, with a pint of Thunderbrew.", fx = { align = { order = 1 } } },
-        { text = "A soldier belongs where the fighting is.", next = "BACK", reply = "Maybe so, but my knees disagree. I'll go if the Marshal calls.", fx = { align = { order = -1 } } },
+        { text = "A soldier belongs where the fighting is.", next = "BACK", reply = "Aye, but my knees disagree. I'll go if the Marshal calls.", fx = { align = { order = -1 } } },
       },
     },
   },
@@ -4106,7 +4106,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, dear. You're always so careful with your bandages, and the soldiers will be grateful for every one you've folded." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Set your bandages on the table, if you have any, and do try not to muddle my piles this time." },
     { id = "g_default", text = "Hello, dear. Have you any silk bandages for me?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Thank you, the soldiers will need every one." },
+    { id = "g_back", when = { metBefore = true }, text = "More bandages? Thank you, the soldiers will need every one." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("The Alliance Needs Silk Bandages!") }, text = "Still wrapping? Silk bandages hold better than linen, and they'll be needed in the desert." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("The Alliance Needs Silk Bandages!") }, tags = { "news" }, text = "Your bandages are folded and packed. I hope they're never needed, but they will be." },
   },
@@ -4238,7 +4238,7 @@ P:NPC {
         { id = "ynurses_ylost_d", text = "Some weeks I lost more than I saved. There was a boy I couldn't save, and his father begged me to try something, anything. I had a potion I wasn't sure of. I gave it to him, and he died anyway." },
       },
       choices = {
-        { text = "You tried. That's all mercy can ask.", next = "BACK", reply = "Thank you, dear. Some nights I believe that.", fx = { align = { light = 1 } } },
+        { text = "You tried. That's all mercy can ask.", next = "BACK", reply = "Bless you, dear. Some nights I believe that.", fx = { align = { light = 1 } } },
         { text = "You shouldn't risk what you don't understand.", next = "BACK", reply = "No. I know that now. I didn't then, and I've carried it ever since.", fx = { align = { light = -1 } } },
       },
     },
@@ -4678,7 +4678,7 @@ P:NPC {
       lines = { { id = "peace_default", text = "Not in my lifetime, perhaps, but my sons may see it. The war against the Legion showed us both what is possible." } },
       choices = {
         { text = "Our peoples should work toward peace.", next = "BACK", reply = "Wiser words than many of your kind would speak.", fx = { align = { honor = 1 } } },
-        { text = "The Horde can never be trusted.", next = "BACK", reply = "Then we understand each other, at least.", fx = { align = { honor = -1 } } },
+        { text = "The Horde can never be trusted.", next = "BACK", reply = "On that much, at least, we agree.", fx = { align = { honor = -1 } } },
         { text = "One more thing, then.", next = "BACK" },
       },
     },
@@ -4921,11 +4921,11 @@ P:NPC {
     third = "{name} met Greatfather Winter's goblin helper in the Commons of Ironforge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, pal! The big fella remembers you, and I've got your name on the nice list, which is very good paperwork." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, pal. Your name's on a list, and I'm afraid it's not the nice one, so let's keep this quick." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my pal! The big fella remembers you, and I've got your name on the nice list, which is very good paperwork." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your name's on a list, pal, and I'm afraid it's not the nice one, so let's keep this quick." },
     { id = "g_default", text = "Happy Winter Veil, pal! Step right up, the big fella's taking requests and I'm handling the paperwork." },
     { id = "g_festival", when = { holiday = "winterveil" }, text = "Happy Winter Veil! Greatfather Winter's handing out gifts, and Smokywood Pastures has everything else you need." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, ya valued customer? Greatfather Winter never forgets a face, and I never forget a ledger." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who it is, my valued customer! Greatfather Winter never forgets a face, and I never forget a ledger." },
   },
   notice = {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" }, text = "A gnome! Listen, if you know anything about toy springs, I've got a crate of them that keep going off sideways." },
@@ -5102,7 +5102,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes the gnomes' lights hum?", next = "q4_tree2" },
-        { text = "It's a long way to drag a tree.", next = "BACK", reply = "It is, and the dwarves argue every step of the way. But on the morning of the Feast there are gifts beneath it for everyone, and that makes the dragging worth it." },
+        { text = "It's a long way to drag a tree.", next = "BACK", reply = "A long way, and the dwarves argue every step of the way. But on the morning of the Feast there are gifts beneath it for everyone, and that makes the dragging worth it." },
       },
     },
     q4_tree2 = {
@@ -5675,7 +5675,7 @@ P:NPC {
       lines = { { id = "c_default", text = "It was Thermaplugg's advice, and the High Tinker took it, and I've run the numbers a hundred times since and I still can't find a better answer. That's the worst part, really." } },
       narr = "He stops tightening the bolt and stares at the wrench for a long moment.",
       choices = {
-        { text = "Sometimes there's no good choice, only a necessary one.", next = "BACK", reply = "Thank you. I tell myself that, but it helps to hear it.", fx = { align = { order = 1 } } },
+        { text = "Sometimes there's no good choice, only a necessary one.", next = "BACK", reply = "I tell myself that, but it helps to hear it.", fx = { align = { order = 1 } } },
         { text = "Mekkatorque should answer for what happened.", next = "BACK", reply = "Hm. A few of us have thought so, quietly, very quietly.", fx = { align = { order = -1 } } },
       },
     },

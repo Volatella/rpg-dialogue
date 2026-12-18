@@ -292,7 +292,7 @@ P:NPC {
     late = {
       lines = { { id = "la_default", text = "More often lately. The captains say the sea's rougher along the coast, and there are naga in the waters off the north, though no one likes to say so in front of the passengers." } },
       choices = {
-        { text = "Then you should stock up while you can.", next = "BACK", reply = "Then the bins fill up with mice. There's no winning with flour.", fx = { align = { order = 1 } } },
+        { text = "Then you should stock up while you can.", next = "BACK", reply = "Stock up, and the bins fill up with mice. There's no winning with flour.", fx = { align = { order = 1 } } },
         { text = "Worry about it when it happens.", next = "BACK", reply = "Have you ever run out of flour with a full inn waiting? Still, you're right, I fret too much.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -574,8 +574,8 @@ P:NPC {
     wearers = {
       lines = { { id = "we_default", text = "Thundris Windweaver has worn the same grey of mine for longer than I care to say, and will not hear of another. The priestesses who come up from Darnassus take the silver, and Grondal Moonbreeze, who teaches the tailors here, buys my offcuts for his students and tells them what I did wrong." } },
       choices = {
-        { text = "Fine cloth deserves careful hands.", next = "BACK", reply = "It does. Thank you; so few people notice.", fx = { align = { order = 1 } } },
-        { text = "Cloth is cloth. I'd rather have mail.", next = "BACK", reply = "Then the smith is over there. Please mind the hems on your way out.", fx = { align = { order = -1 } } },
+        { text = "Fine cloth deserves careful hands.", next = "BACK", reply = "So few people notice, and I am grateful that you do. Fine cloth forgives nothing.", fx = { align = { order = 1 } } },
+        { text = "Cloth is cloth. I'd rather have mail.", next = "BACK", reply = "The smith is over there, then. Please mind the hems on your way out.", fx = { align = { order = -1 } } },
         { text = "That must sting a little.", next = "wearers2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -828,7 +828,7 @@ P:NPC {
       lines = { { id = "sk_default", text = "Good skinning leaves the hide whole and the cuts straight; bad skinning looks as if a murloc did it with its teeth. I'll buy either, but I'll pay very differently." } },
       choices = {
         { text = "Fair. Quality should be paid for.", next = "BACK", reply = "Exactly. And a skinner who learns that soon earns well.", fx = { align = { honor = 1 } } },
-        { text = "A hide's a hide. Pay the same.", next = "BACK", reply = "Then go and sell your murloc-chewed hides elsewhere, friend. I'll be here.", fx = { align = { honor = -1 } } },
+        { text = "A hide's a hide. Pay the same.", next = "BACK", reply = "Sell your murloc-chewed hides elsewhere, friend. I'll be here.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -944,7 +944,7 @@ P:NPC {
       },
       choices = {
         { text = "The druids have known this land for ages. Heed them.", next = "BACK", reply = "Oh, I do! They know what and where. I only want the how much, and they will not give me a number.", fx = { align = { order = 1 } } },
-        { text = "Numbers beat robes. Trust your instruments.", next = "BACK", reply = "Thank you! Though don't say so to Tharnariun, he's been very decent about the bears.", fx = { align = { order = -1 } } },
+        { text = "Numbers beat robes. Trust your instruments.", next = "BACK", reply = "Ha, finally someone who appreciates a good gauge! Though don't say so to Tharnariun, he's been very decent about the bears.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },
@@ -1026,7 +1026,7 @@ P:NPC {
           reply = "Perhaps, perhaps, though a buzzbox has never once burned a forest, and I can't say the same of their old enemies. Still, I've turned the hum down by a third, as a gesture.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
         { text = "They're superstitious. Your boxes will prove them wrong.", next = "BACK",
-          reply = "That's the hope, that's the whole hope! Though I'd rather prove them wrong politely, because they have very good bows.",
+          reply = "It's the hope, the whole hope! Though I'd rather prove them wrong politely, because they have very good bows.",
           fx = { align = { light = -1 }, opinion = { night_elves = "superstitious" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1078,7 +1078,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back down the road. I'm still standing, and I'm glad it was you who came; you shoot well, friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have little breath to spare, so speak plainly, and then let me watch the trees." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("One Shot. One Kill.") } }, text = "You, traveler. Stop there, and listen. I have little time and less breath." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back down the road. I am still standing, as you see." },
+    { id = "g_back", when = { metBefore = true }, text = "So the road brings you here again. I am still standing, as you see." },
     { id = "g_active", when = { questActive = TODO_QUEST("One Shot. One Kill.") }, text = "They are coming. Stand where I can see you, and do not let them reach me until this string is on." },
     { id = "g_done", when = { questDone = TODO_QUEST("One Shot. One Kill.") }, text = "Onaeya has my report, and you carried it. I owe you more than I have had the chance to say." },
   },
@@ -1169,7 +1169,7 @@ P:NPC {
         { id = "caught2_default", text = "Past knowing. I hunted beside the Blackwood as a girl. They shared honey with us, and they laughed. What came out of those trees had the same faces and nothing behind them. I shot three whose names I think I once knew." },
       },
       choices = {
-        { text = "That's a grief, and no shame to you.", next = "BACK", reply = "It is both, to me. But I thank you for saying it.", fx = { align = { light = 1 } } },
+        { text = "That's a grief, and no shame to you.", next = "BACK", reply = "To me it is both. But I thank you for saying it.", fx = { align = { light = 1 } } },
         { text = "They chose to attack. Waste no pity on them.", next = "BACK", reply = "I waste nothing, traveler. I have four arrows. The pity I will see to afterward.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
@@ -1392,7 +1392,7 @@ P:NPC {
       },
       choices = {
         { text = "Curiosity that ignores orders is no virtue.", next = "BACK", reply = "No. I have had some days to reflect on that, with my hands tied.", fx = { align = { order = 1 } } },
-        { text = "You nearly had it. I'd have stayed too.", next = "BACK", reply = "Then we are both fools, and one of us is still free. Let us make use of that one.", fx = { align = { order = -1 } } },
+        { text = "You nearly had it. I'd have stayed too.", next = "BACK", reply = "We are both fools, then, and one of us is still free. Let us make use of that one.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1926,7 +1926,7 @@ P:NPC {
       },
       choices = {
         { text = "Trade should wait until the sea is safe.", next = "BACK", reply = "Aye, and my family should eat what while it waits? But ye're no' wrong about the danger.", fx = { align = { order = 1 } } },
-        { text = "Keep the ships coming. Fortune favors the bold.", next = "BACK", reply = "That's the spirit! I'll put ye on the next manifest as ballast.", fx = { align = { order = -1 } } },
+        { text = "Keep the ships coming. Fortune favors the bold.", next = "BACK", reply = "Ha! Bold it is! I'll put ye on the next manifest as ballast.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2036,7 +2036,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, there ye are! Picks, shovels, lamp oil, an' the friendliest dwarf this side o' the sea. What'll it be?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Picks, shovels, oil, sacks. Pay up an' be off." },
     { id = "g_hello", text = "Picks, shovels, lamp oil and a good stout sack. If ye're diggin', I'm your dwarf." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Broke the pick, or lost it? It's aye one or the other." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye're here again. Broke the pick, or lost it? It's aye one or the other." },
     { id = "g_miner", when = { profession = "Mining" }, text = "A miner, at long last! Tell me ye've found somethin' on this coast besides copper and wet sand." },
   },
 
@@ -2066,7 +2066,7 @@ P:NPC {
       },
       choices = {
         { text = "Every rock might be alive. Respect it.", next = "BACK", reply = "Ye sound like an elf, but aye, I'll tap it gentle.", fx = { align = { light = 1 } } },
-        { text = "Stone is stone. Dig it up.", next = "BACK", reply = "That's the spirit, {g:lad|lass}! Ye'd make a fine Stonehammer.", fx = { align = { light = -1 } } },
+        { text = "Stone is stone. Dig it up.", next = "BACK", reply = "Hah, stone is stone, {g:lad|lass}! Ye'd make a fine Stonehammer.", fx = { align = { light = -1 } } },
         { text = "Somethin' else, Thelgrum.", next = "BACK" },
       },
     },
@@ -2098,7 +2098,7 @@ P:NPC {
       },
       choices = {
         { text = "A good tool makes a good miner.", next = "BACK", reply = "Aye! Ye've the right idea. Kurdram'll be pleased.", fx = { align = { order = 1 } } },
-        { text = "Any old pick will do for digging.", next = "BACK", reply = "Then go dig wi' any old pick, an' see how long it lasts.", fx = { align = { order = -1 } } },
+        { text = "Any old pick will do for digging.", next = "BACK", reply = "Go on an' dig wi' any old pick, an' see how long it lasts.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "Is there much worth mining in Darkshore?", next = "ore" },
         { text = "The elves never mined at all?", next = "elves" },

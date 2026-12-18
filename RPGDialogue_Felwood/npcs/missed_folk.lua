@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back out of the wood, and safely, too. Good; I worry less with you walking north, and I'm glad to see you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Breathe while you can, but I'd ask you to keep your business short; I've seedlings to tend." },
     { id = "g_default", text = "Welcome to the Sanctuary. Breathe while you can, for the air is cleaner here than anywhere north of us." },
-    { id = "g_2", when = { metBefore = true }, text = "You have come back out of the wood. Good, for I worry over everyone who walks north from here." },
+    { id = "g_2", when = { metBefore = true }, text = "Out of the wood again, and whole. Good, for I worry over everyone who walks north from here." },
     { id = "g_3", when = { questActive = TODO_QUEST("To Winterspring!") }, text = "The road to Winterspring runs through Timbermaw Hold. Go carefully, and give Wynd Nightchaser my greeting when you reach Starfall." },
     { id = "g_4", when = { questDone = TODO_QUEST("To Winterspring!") }, text = "So you reached Starfall, and came back to tell me. Was the snow as clean as they say?" },
   },
@@ -64,7 +64,7 @@ P:NPC {
         { id = "x8_ten2_1", text = "That is what our mother used to say: one of us to plant and one of us to watch the fence. She would be glad, I think, that we came to Felwood together, though she would scold us both for coming at all." },
       },
       choices = {
-        { text = "She raised you well, both of you.", next = "BACK", reply = "Thank you. I will tell Tenell you said so, and he will pretend not to be pleased.", fx = { affinity = 1 } },
+        { text = "She raised you well, both of you.", next = "BACK", reply = "She did, didn't she? I will tell Tenell you said so, and he will pretend not to be pleased.", fx = { affinity = 1 } },
       },
     },
 
@@ -124,7 +124,7 @@ P:NPC {
         { id = "saving_default", text = "Many say so. They see the green slime and the withered boughs, and they say that it would be kinder to burn it all and to plant anew." },
       },
       choices = {
-        { text = "Don't burn it. What lives can still be healed.", next = "BACK", reply = "That is what we are here to prove. Thank you, for I needed to hear someone else say it today.", fx = { align = { light = 1 } } },
+        { text = "Don't burn it. What lives can still be healed.", next = "BACK", reply = "We are here to prove exactly that. Thank you, for I needed to hear someone else say it today.", fx = { align = { light = 1 } } },
         { text = "Burn it. Some rot is too deep to cure.", next = "BACK", reply = "I have thought so myself, on the bad days. But I have seen one cleansed sapling put out a true leaf, and I cannot unsee it.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll come back. I always know when to retreat.", next = "BACK", reply = "Good. That is the only answer that keeps my count honest.", fx = { trait = { cautious = 1 } } },
-        { text = "I don't turn around. Whatever's out there, I'll face it.", next = "BACK", reply = "Then I will watch the road a little longer for you than for most.", fx = { trait = { brave = 1 } } },
+        { text = "I don't turn around. Whatever's out there, I'll face it.", next = "BACK", reply = "For you, I'll watch the road a little longer than for most.", fx = { trait = { brave = 1 } } },
         { text = "What happens to the ones who don't come back?", next = "x8_count2" },
       },
     },
@@ -433,7 +433,7 @@ P:NPC {
       },
       choices = {
         { text = "A companion is owed the same care as a friend.", next = "BACK", reply = "It is. Most hunters know it, but few say it so plainly.", fx = { align = { light = 1 } } },
-        { text = "A beast is a beast. If it's sick, get another.", next = "BACK", reply = "Then you should not keep one. I will look after it, and you may wait outside.", fx = { align = { light = -1 } } },
+        { text = "A beast is a beast. If it's sick, get another.", next = "BACK", reply = "You should not keep one. I will look after it, and you may wait outside.", fx = { align = { light = -1 } } },
         { text = "My companion needs training.", next = "BUSINESS", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "What does Felwood do to a beast?", next = "felwood" },
         { text = "Who else keeps the Glade running?", next = "glade" },
@@ -495,7 +495,7 @@ P:NPC {
         { id = "kinder_default", text = "Sometimes it is, and I have done it with my own hands. But too many reach for the knife at the first dull eye, when a week of clean water would have brought the creature back." },
       },
       choices = {
-        { text = "Try to heal first. Every life deserves the chance.", next = "BACK", reply = "That is my rule. It costs me my sleep, and I would not change it.", fx = { align = { light = 1 } } },
+        { text = "Try to heal first. Every life deserves the chance.", next = "BACK", reply = "My own rule. It costs me my sleep, and I would not change it.", fx = { align = { light = 1 } } },
         { text = "A quick end spares it suffering. Don't prolong it.", next = "BACK", reply = "I understand why you say so. I shall still give each of them the week.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

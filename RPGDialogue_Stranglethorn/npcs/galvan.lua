@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "HAH! My favourite smith! Come, come, and I'll show you a mithril piece that'll make you weep!" },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. You. The anvil's busy, and so am I." },
     { id = "g_default", text = "HAH! A visitor, at Galvan's anvil, in the middle of the troll jungle! Either you're lost or you're a smith, and you don't look lost." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Galvan hopes you've brought bars, because Galvan has brought lessons." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, welcome! Galvan hopes you've brought bars, because Galvan has brought lessons." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the forge hasn't cooled a moment. Galvan doesn't wait for anyone, but he's glad you came back." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "You're stronger than you were, Galvan can see it in your shoulders. A smith needs good shoulders, and so does anyone who walks this jungle." },
   },

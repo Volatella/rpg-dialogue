@@ -169,7 +169,7 @@ P:NPC {
         { id = "xt_default", text = "Slowly, with a cold needle and a colder temper, and you must spin it while it's still a little warm from the rock, or it frays. I'll not tell you more than that for free, since a tailor's secrets are her living." },
       },
       choices = {
-        { text = "Then I'll earn them, a stitch at a time.", next = "BACK", reply = "That's the only way it's ever learned, and I'll respect you for trying. Come back when your fingers bleed.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then I'll earn them, a stitch at a time.", next = "BACK", reply = "The only way it's ever learned, and I'll respect you for trying. Come back when your fingers bleed.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Craft should be shared, not hoarded.", next = "BACK", reply = "Shared with whom, the poachers? My craft keeps me alive, and I'll keep it close.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

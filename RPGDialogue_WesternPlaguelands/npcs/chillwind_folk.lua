@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll gather my arrows and keep an honest count of what I take.", next = "BACK", reply = "An honest count is all I ask, and you'd be astonished how rarely I get one. Thank you.", fx = { align = { honor = 1 } } },
-        { text = "I'll take what I need off the dead and say nothing.", next = "BACK", reply = "Then the fletchers will work a little harder and the dead will be a little lighter. I'll pretend I didn't hear.", fx = { align = { honor = -1 } } },
+        { text = "I'll take what I need off the dead and say nothing.", next = "BACK", reply = "The fletchers will work a little harder and the dead will be a little lighter. I'll pretend I didn't hear.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Quartermaster.", next = "BACK" },
       },
     },
@@ -185,7 +185,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Whatever the Dawn decides you've earned and not a copper more, for I don't make the rules, I only write them down. Keep fighting at Andorhal and Caer Darrow, and you'll find my shelves get more interesting." } },
       choices = {
-        { text = "Fair rules, fairly kept. I respect that.", next = "BACK", reply = "Thank you. Fairness is the one thing I can keep in stock no matter how thin the shelves get.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fair rules, fairly kept. I respect that.", next = "BACK", reply = "Fairness is the one thing I can keep in stock no matter how thin the shelves get.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rules like that keep good fighters ill-equipped.", next = "BACK", reply = "Perhaps, but the alternative is no rules at all, and then the shelves empty in a week. Fight on, and the shelves will open up.", fx = { align = { order = -1 } } },
         { text = "Understood. Something else.", next = "BACK" },
       },
@@ -281,7 +281,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Up in the hills toward Alterac, where the wind carries the cauldron stink the other way. There are fewer of them every season, mind, and the ones that come down to the farms have usually caught mange or worse. That's a fine coat on {pet}, {class}, and I'm a leatherworker, so I'll say that once and never again." },
       },
       choices = {
-        { text = "Then I'll leave the last clean packs alone to breed.", next = "BACK", reply = "That's a hunter with sense. There'll be pelts next year, if we're careful.", fx = { align = { light = 1 } } },
+        { text = "Then I'll leave the last clean packs alone to breed.", next = "BACK", reply = "A hunter with sense. There'll be pelts next year, if we're careful.", fx = { align = { light = 1 } } },
         { text = "Clean pelts fetch the best price. I'll take them while they last.", next = "BACK", reply = "I'll buy them, but leave a few for next season, eh? There won't be any left otherwise.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Leonard?", next = "BACK" },
       },
@@ -300,7 +300,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "One of the chaplains tried, and it did some good, I'll grant him, but I still wouldn't make boots out of it. I burn what's tainted and say a word over the smoke, which is the closest I come to praying these days." } },
       choices = {
         { text = "Prayer and fire together. That's the right way here.", next = "BACK", reply = "I'm glad a priest agrees. The smoke goes up either way.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Burn it all and save the prayers for people.", next = "BACK", reply = "Fair enough, and practical. I'll keep saying my word anyway.", fx = { align = { light = -1 } } },
+        { text = "Burn it all and save the prayers for people.", next = "BACK", reply = "Practical, I'll give you that. I'll keep saying my word anyway.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -384,7 +384,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "With that thing standing at your heel, I half expected it to ask on your behalf. I'll tan anything that walked on this earth, but not a thing that came through a crack in the sky, so tell your demon to stop eyeing my hides." },
       },
       choices = {
-        { text = "Fair rule. Nothing from beyond belongs on your racks.", next = "BACK", reply = "Thank you. My racks have enough trouble as it is.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fair rule. Nothing from beyond belongs on your racks.", next = "BACK", reply = "Much obliged. My racks have enough trouble as it is.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Leather from beyond the sky would be the toughest there is.", next = "BACK", reply = "It might, and it might bite you in the night as well. I'll stick to wolves.", fx = { align = { light = -1 } } },
         { text = "Let's change the subject.", next = "BACK" },
       },

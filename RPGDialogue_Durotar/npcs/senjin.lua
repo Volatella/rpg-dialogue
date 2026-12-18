@@ -111,7 +111,7 @@ P:NPC {
         { id = "xrogue_default", text = "Maybe, though Zalazane hides on the Echo Isles behind his voodoo and his hexed Darkspear, and they be our own people under the spell. Cut the witch doctor if you can reach him, but spare the hexed ones, because they be family still." },
       },
       choices = {
-        { text = "I'll spare the hexed. They're Darkspear, after all.", next = "BACK", reply = "Thank you, child, and the loa see your kindness. Cut the witch doctor, and let the rest of them wake.", fx = { align = { light = 1 } } },
+        { text = "I'll spare the hexed. They're Darkspear, after all.", next = "BACK", reply = "De loa see your kindness, child. Cut the witch doctor, and let the rest of them wake.", fx = { align = { light = 1 } } },
         { text = "In a fight, I can't stop to ask who's hexed.", next = "BACK", reply = "No, you can't, and Gadrin know it. Strike as you must, but strike the witch doctor first, and the rest might be saved.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "The spirits, yes, once Zalazane be dead and his voodoo with him. The trolls he twisted, I don't know, and I pray to the loa every night that I find out." } },
       choices = {
         { text = "Then save every troll you can.", next = "BACK", reply = "Gadrin will try, child, every one he can reach. The loa willing, some of them come home to Sen'jin.", fx = { align = { light = 1 } } },
-        { text = "His slaves are lost. End them cleanly.", next = "BACK", reply = "Maybe some be lost, child, but Gadrin will not give up on them yet. End them cleanly if you must, and pray for their spirits.", fx = { align = { light = -1 } } },
+        { text = "His slaves are lost. End them cleanly.", next = "BACK", reply = "Some be lost, child, but Gadrin will not give up on them yet. End them cleanly if you must, and pray for their spirits.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -284,7 +284,7 @@ P:NPC {
     },
     headhunter = {
       lines = { { id = "hd_default", text = "The old way, eh? That be good to hear, child, so bring the tribe's enemies down clean and give their spirits to the loa proper, and never take a head for pride, because that be how a hunter turns into something else." } },
-      choices = { { text = "Clean, and never for pride.", next = "BACK", reply = "Then the loa will be pleased with you, child. Go out clean, and come home clean to Sen'jin.", fx = { affinity = 2, align = { honor = 1 } } },
+      choices = { { text = "Clean, and never for pride.", next = "BACK", reply = "The loa will be pleased with you, child. Go out clean, and come home clean to Sen'jin.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A head taken for pride still scares the enemy.", next = "BACK", reply = "It scares them, ya, but it scares the hunter's spirit too, after a while. Be careful, child, because pride be a hungry loa.", fx = { align = { honor = -1 } } } },
     },
     isles = {

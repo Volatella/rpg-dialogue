@@ -40,7 +40,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "There are murlocs and gnolls and too few men to face them, so I'll take any help, spirits included. You're welcome here." } },
       choices = {
-        { text = "I'll hold the line with you, Deputy. Westbrook won't fall.", next = "BACK", reply = "That's the spirit, and I'll hold you to it when the gnolls come up out of the river. We could use a few more like you.", fx = { align = { order = 1 } } },
+        { text = "I'll hold the line with you, Deputy. Westbrook won't fall.", next = "BACK", reply = "I'll hold you to that when the gnolls come up out of the river. We could use a few more like you.", fx = { align = { order = 1 } } },
         { text = "Ask for more men. One shaman won't save you.", next = "BACK", reply = "I've asked, and I've asked again, and the letters come back thanking me for my patience, so I'll take one shaman and be glad of it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -91,7 +91,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Welcome isn't the word I'd use, but I'd take it, because Westbrook can't spare men and the gnolls can smell weakness. They'll smell that thing at your heel too, I expect, so keep it pointed at them and not at my lads, or Marshal Dughan will have my badge." },
       },
       choices = {
-        { text = "Nothing of mine will touch your lads. They'll be safe.", next = "BACK", reply = "Good, and I'll hold you to it. Dughan's fond of my badge, and so am I.", fx = { align = { light = 1 } } },
+        { text = "Nothing of mine will touch your lads. They'll be safe.", next = "BACK", reply = "I'll hold you to it. Dughan's fond of my badge, and so am I.", fx = { align = { light = 1 } } },
         { text = "Your lads should learn to fear me as much as Hogger.", next = "BACK", reply = "My lads already fear plenty, friend, and they don't need more. Keep it on the gnolls.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_default", text = "We're here to make a profit, pal, and having our goods stolen is no way to make one. What do you want, and is it going to cost me?" },
     { id = "g_shake", when = { questActive = TODO_QUEST("Southsea Shakedown") }, text = "Back so soon? I hope you taught those Southsea hoodlums something they won't forget, like the price of crossing the Cartel." },
     { id = "g_shake_done", when = { questDone = TODO_QUEST("Southsea Shakedown") }, text = "My favourite deputy! The Cartel's been off my back for days, and I've been sleeping like a baby, a baby with a cudgel under the pillow." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the pirates haven't, and every day they're here costs me a crate. Glad you're back, deputy." },
+    { id = "g_away", when = { away = 14 }, text = "The pirates haven't gone anywhere in {away}, and every day they're here costs me a crate. Glad you're back, deputy." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word on the dock is you've been helpful, pal. I like helpful; it's cheaper than hiring, and you don't need a pension." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Folks on the dock say you've been leaning on people around the port. Leaning is my job, so leave some for me." },
   },

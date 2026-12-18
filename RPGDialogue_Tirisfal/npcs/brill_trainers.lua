@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_priest", when = { class = "PRIEST" }, text = "A priest. Good; come closer, and let me see how much of the Light still answers you." },
     { id = "g_active", when = { questActive = TODO_QUEST("Garments of Darkness") }, text = "Deathguard Kel is north of the cemetery, waiting on a healer. Mend him, shield him, and come back to me." },
     { id = "g_done", when = { questDone = TODO_QUEST("Garments of Darkness") }, text = "You passed my little test easily enough. Wear the robe as though you meant it, because others will be watching." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}. I hope you've been practising, because the shadow doesn't wait for anyone who stops." },
+    { id = "g_away", when = { away = 14 }, text = "You left {away} ago. I hope you've been practising, because the shadow doesn't wait for anyone who stops." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You carry more power than when I first tested you. Be careful with it, because power is the easy part." },
   },
 
@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "ts_default", text = "It's a power, and powers don't care who uses them. That troubles some of my students, who want the Light to have hated them, because then their anger would have somewhere to go." } },
       choices = {
         { text = "The Light abandoned us. I'll not forgive it.", next = "BACK", reply = "Then don't forgive it, and see whether the anger makes a good priest of you. Shadow will take that anger gladly, though it won't thank you for it.", fx = { align = { light = -1 } } },
-        { text = "The Light didn't abandon us. People did.", next = "BACK", reply = "That's the wiser view, and the harder one to live with, because people can still be punished. Keep that thought and you'll understand the shadow better than most.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light didn't abandon us. People did.", next = "BACK", reply = "The wiser view, and the harder one to live with, because people can still be punished. Keep that thought and you'll understand the shadow better than most.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -462,7 +462,7 @@ P:NPC {
       lines = { { id = "co_default", text = "I chose it with care. From here I can see the door, the stairs and the cellar hatch, and Renee's lamp doesn't reach me unless she trims the wick, which she does on purpose when she thinks I've been listening too long." } },
       choices = {
         { text = "A rogue's word to the guild should hold, whatever else happens.", next = "BACK", reply = "Good. The trade only works because we trust each other a little, and the little matters.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A rogue lies to everyone, the guild most of all.", next = "BACK", reply = "Then the guild will find out, and we're very good at finding out. Think on it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A rogue lies to everyone, the guild most of all.", next = "BACK", reply = "The guild will find out, and we're very good at finding out. Think on it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The innkeeper keeps an eye on you, then.", next = "corner2" },
         { text = "I have another question for you.", next = "BACK" },
       },

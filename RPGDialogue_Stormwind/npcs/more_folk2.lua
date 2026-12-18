@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's yerself. I'll train the beast, since it's done nothin' wrong, but I'll nae pretend I'm fond o' the hunter." },
     { id = "g_x1", when = { class = "HUNTER", race = "Dwarf" }, text = "Well met, cousin! And who's this fine beast? Let it have a sniff of my hand, and we'll get acquainted." },
     { id = "g_default", text = "Well, look at ye! Bring yer beast over here, {g:lad|lass}, and let me have a look at the both of ye." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! And how's the wee beastie keeping? Better than you, by the look of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Och, hello! And how's the wee beastie keeping? Better than you, by the look of it." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Oh, would ye look at {pet}! Come here, come here, ye handsome thing. Yer owner can wait." },
   },
   notice = {
@@ -191,7 +191,7 @@ P:NPC {
     third = "{name} met Thulman Flintcrag, the dwarf gun seller in Stormwind's Dwarven District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' carryin' one o' mine, I see! Come in, {g:lad|lass}, an' let's hear what it's brought down." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Carryin' one o' mine, I see! Come in, {g:lad|lass}, an' let's hear what it's brought down." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's yerself. I'll sell ye a gun, since that's my trade, but I'll nae be wishin' ye good huntin' with it." },
     { id = "g_x1", when = { class = "HUNTER" }, text = "Now there's a body who appreciates a good barrel! Come in, come in, and tell me what ye've been shooting with, so I can tell ye what's wrong with it." },
     { id = "g_default", text = "Come in, come in! Every gun on this wall was made by a dwarf or checked by one, and that's the only promise worth making." },
@@ -739,7 +739,7 @@ P:NPC {
     { id = "g_x1", when = { class = { "WARRIOR", "PALADIN" } }, text = "There's a hand that knows a hilt. Try anything on the rack, and tell me if the balance offends you." },
     { id = "g_x2", when = { timeOfDay = "night" }, text = "Late for buying steel, friend. I'll sell it, but I'll ask what the hurry is." },
     { id = "g_default", text = "Swords, friend, long and short, and every one of them sharp. Have a look, and don't touch the edges unless you're buying." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Your blade's chipped, I'd wager, or you'd not be here." },
+    { id = "g_back", when = { metBefore = true }, text = "Your blade's chipped, I'd wager, or you'd not be here." },
   },
   notice = {
     { id = "n_x1", cat = "soldier", when = { origin = "human_city_guard" },
@@ -1108,7 +1108,7 @@ P:NPC {
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Evenin', friend. Mind how you go round the back of the barracks at this hour, there's folk about who don't beg for their coin." },
     { id = "g_x2", when = { money = { min = 500000 } }, text = "That's a heavy purse you're walking with, friend. I'd not ask for much of it, only that you tie it tighter in Old Town." },
     { id = "g_default", text = "Spare a copper for an old man, friend? I'll not ask twice, and I'll thank you either way." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I remember your face. Not many do come back, you know." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember your face. Not many do come back, you know." },
   },
   notice = {
     { id = "n_x1", cat = "purse", when = { class = { "PRIEST", "PALADIN" } },
@@ -1585,7 +1585,7 @@ P:NPC {
         { id = "judge_1", text = "I can't swing most of them, that's true. But I can tell you the point of balance, the flex under load and how many strikes before the edge turns, and no amount of arm tells you that. Measurement is how you know a thing, and strength is only how you use it." },
       },
       choices = {
-        { text = "Knowing a weapon matters more than swinging it.", next = "BACK", reply = "Thank you! I shall quote you to the Sergeant Major, with attribution.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Knowing a weapon matters more than swinging it.", next = "BACK", reply = "Hear, hear! I shall quote you to the Sergeant Major, with attribution.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Only someone who's bled with a blade should judge one.", next = "BACK", reply = "I've bled, {g:sir|ma'am}. Gnomeregan wasn't lost quietly. But I take the point as intended.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2025,7 +2025,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, good. Pull up a chair; you're one of the few who asks a battle-mage sensible questions." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? I've maps to study and little time for you, so if it's the quartermasters you want, they're by the racks." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again? I've maps to study and little time for you, so if it's the quartermasters you want, they're by the racks." },
     { id = "g_default", text = "Good day to you. If you've come for the quartermasters, they're by the racks, and if you've come to ask a mage about war, I'd sit down first." },
     { id = "g_2", when = { metBefore = true }, text = "Ah, the sensible one, and good. You're one of the few who doesn't ask me to set something on fire." },
     { id = "g_3", when = { class = "MAGE" }, text = "A colleague, in this hall of swordsmen. Pull up a chair, and tell me they're still teaching the fundamentals at the Sanctum." },
@@ -2264,7 +2264,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes? I'm glad of the company, truthfully." },
       },
       choices = {
-        { text = "A guard's duty is to keep order, whoever stands at the door.", next = "BACK", reply = "That's the oath, and I've no quarrel with it.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A guard's duty is to keep order, whoever stands at the door.", next = "BACK", reply = "So says the oath, and I've no quarrel with it.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The rules at this door bend for the right friends.", next = "BACK", reply = "Not while I'm standing at it, they don't, and you'd do well to remember that.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What do you write in those notes?", next = "notes" },
         { text = "What's it like, guarding heroes?", next = "heroes" },
@@ -2384,7 +2384,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening, {g:lad|lass}. Boots, manners, and no trouble, and I'll be watching for all three." },
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Evening. Night watch on this door is the easy one; it's the officers who can't sleep, and they only want a nod." },
     { id = "g_default", text = "Good day to you. Champions' Hall. Wipe your boots, mind your manners, and you'll have no trouble from me." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again, good. Boots, please, the same as before." },
+    { id = "g_2", when = { metBefore = true }, text = "Good, you're here. Boots, please, the same as before." },
     { id = "g_3", when = { pvpRank = { min = 6 } }, text = "{g:Sir|Ma'am}. Welcome to the hall. Quine will want to ask you a question, and I'd take it as a kindness if you'd answer him." },
   },
   notice = {
@@ -2495,7 +2495,7 @@ P:NPC {
         { id = "nolife_1", text = "I've heard that from men half my age. But the officers in there go out to the worst places there are, and when they come back, the first thing they see is the same bald fool at the same door. I think that's worth doing." },
       },
       choices = {
-        { text = "Somebody has to be what they come home to.", next = "BACK", reply = "That's how I've always seen it. Kind of you to put it better than I do.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Somebody has to be what they come home to.", next = "BACK", reply = "I've always seen it that way. Kind of you to put it better than I do.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "You've wasted good years holding a door for better men.", next = "BACK", reply = "Maybe. They're good men, though, and I'd hold it again.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -3052,7 +3052,7 @@ P:NPC {
         { id = "discipline_1", text = "So a captain told me once, in here, over his third. A soldier's got to set it down somewhere, friend. Better here, among his own, with me counting his mugs, than alone in a barracks bunk with whatever he saw." },
       },
       choices = {
-        { text = "A tavern like this does the army more good than harm.", next = "BACK", reply = "That's how I've always seen it. I'll drink to that, on my side of the bar.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "A tavern like this does the army more good than harm.", next = "BACK", reply = "I'll drink to that, on my side of the bar. Always have said so.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "You profit from men drowning what they should face.", next = "BACK", reply = "I've thought about that, on slow nights. Then one of them laughs, and I pour.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -3124,7 +3124,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best customer! I've a coat of rings in your size, and I've hidden it where Lara won't drape a jerkin over it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mail's on this end of the counter, and so am I, but I'd sooner you asked Lara." },
     { id = "g_default", text = "Good day to you! If it's rings and rivets you're after, you've come to the right end of the counter." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again, and still in one piece, which I'll take as praise for the mail." },
+    { id = "g_2", when = { metBefore = true }, text = "Still in one piece, which I'll take as praise for the mail." },
     { id = "g_3", when = { class = { "PALADIN", "WARRIOR" } }, text = "Now here's someone who knows what a coat of rings is for. Step up, {class}, and let's find you a fit." },
     { id = "g_4", when = { timeOfDay = "night" }, text = "We're near closing, friend, but I've never yet sent anyone out into the dark underdressed." },
   },
@@ -3345,7 +3345,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "Good leather should be sold at a price that honours the work.", next = "BACK", reply = "That's the truth, and it's why my jerkins outlast Aldric's mail by years.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Good leather should be sold at a price that honours the work.", next = "BACK", reply = "True enough, and it's why my jerkins outlast Aldric's mail by years.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Dye cheap hide dark, and call it Elwynn deerskin.", next = "BACK", reply = "People try it at the market every week, and every week somebody gets caught.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the leather.", next = "BUSINESS" },
         { text = "What's good leather, to your eye?", next = "good" },
@@ -3701,7 +3701,7 @@ P:NPC {
     third = "{name} met Edna Mullby, who sells trade supplies at Everyday Merchandise in Stormwind's Trade District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've kept a spool of the good thread behind the counter, since you crafters always want more than you buy." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, dear! I've kept a spool of the good thread behind the counter, since you crafters always want more than you buy." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Everything's in its drawer and priced, so you can help yourself without me." },
     { id = "g_default", text = "Good day! Thread, flux, vials, salt, dye; if a craft needs it, I've a drawer for it." },
     { id = "g_2", when = { metBefore = true }, text = "Back for more? You crafters never buy enough the first time, and I've stopped saying so." },
@@ -3791,7 +3791,7 @@ P:NPC {
       },
       choices = {
         { text = "Each to their trade. That's how a city works.", next = "BACK", reply = "Just so. I sell the hour back to them, and they've the sense to buy it.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "A crafter who depends on shops is half a crafter.", next = "BACK", reply = "Then the city is full of half crafters with whole purses. I'll keep serving them.", fx = { align = { order = -1 } } },
+        { text = "A crafter who depends on shops is half a crafter.", next = "BACK", reply = "The city is full of half crafters with whole purses, then. I'll keep serving them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -3986,7 +3986,7 @@ P:NPC {
         { id = "talked_1", text = "Talked into it? Mate, I tell them what it pays, what it costs, and where they'll sleep, and I've never lied about any of the three. The ones I sign up know what they're signing." },
       },
       choices = {
-        { text = "An honest call to arms is a service to the realm.", next = "BACK", reply = "That's how I see it. Somebody has to stand on the wall, and it's better they chose it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "An honest call to arms is a service to the realm.", next = "BACK", reply = "Somebody has to stand on the wall, and it's better they chose it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A recruiter's honesty is still a sales pitch.", next = "BACK", reply = "Maybe so. But I marched before I recruited, and I'd not sell anyone a road I haven't walked.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -4340,7 +4340,7 @@ P:NPC {
         { id = "weapon_1", text = "I've thought so myself, on the nights after I've sold a hammer to a boy of sixteen. But a mace in a healer's hand is there to bring the healer home. I have to believe the hand matters more than the iron." },
       },
       choices = {
-        { text = "The Light judges the hand, not the weapon.", next = "BACK", reply = "Thank you, friend. I shall hold onto that the next time a novice comes in.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The Light judges the hand, not the weapon.", next = "BACK", reply = "A comfort, friend. I shall hold onto that the next time a novice comes in.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "You arm children and call it piety.", next = "BACK", reply = "That is a hard thing to hear, and I'll not pretend I've never said it to myself.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -4427,7 +4427,7 @@ P:NPC {
       },
       choices = {
         { text = "A fixed price on the slate is fair to everyone who buys.", next = "BACK", reply = "That's why I keep it, friend, and nobody in the tavern can say I've cheated them.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Change the slate when a rich customer walks in.", next = "BACK", reply = "Then the slate's a liar, and so am I, and the Langstons would throw me out on my ear.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Change the slate when a rich customer walks in.", next = "BACK", reply = "And the slate's a liar, and so am I, and the Langstons would throw me out on my ear.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see the cooking supplies.", next = "BUSINESS" },
         { text = "They say you never haggle.", next = "haggle" },
         { text = "Stephen says his ribs need your spices.", next = "ribs" },
@@ -4675,7 +4675,7 @@ P:NPC {
         { id = "slow_1", text = "It does. The Lionheart sells three jerkins while I finish one, and there are mornings I count that up. But somebody is going to trust their ribs to it, and I can't hurry past that." },
       },
       choices = {
-        { text = "Good work takes the time it takes.", next = "BACK", reply = "Thank you. I'd rather be late than be the reason somebody didn't come home.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Good work takes the time it takes.", next = "BACK", reply = "It does. I'd rather be late than be the reason somebody didn't come home.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A soldier unarmoured today is worse off than one armoured cheaply.", next = "BACK", reply = "There's truth in it. I've wondered who went without while I fussed over a hem.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -5079,7 +5079,7 @@ P:NPC {
       },
       choices = {
         { text = "A quiet death that saves twenty is no shame.", next = "BACK", reply = "No. It isn't glory either, and I'd distrust anyone who thought it was.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Stormwind should face its enemies openly, or not at all.", next = "BACK", reply = "That's a handsome thought. Take it upstairs to Shaw and see how long he lets you finish.", fx = { align = { light = 1 } } },
+        { text = "Stormwind should face its enemies openly, or not at all.", next = "BACK", reply = "Handsome thought. Take it upstairs to Shaw and see how long he lets you finish.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -5424,7 +5424,7 @@ P:NPC {
       },
       choices = {
         { text = "A tool that knows its master deserves respect.", next = "BACK", reply = "There, you see it. I sell to people like you with a lighter heart.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Power is in the caster. The rest is merchandise.", next = "BACK", reply = "Then the cheapest one by the door is yours, and it will serve you exactly as well as you expect.", fx = { align = { light = -1 } } },
+        { text = "Power is in the caster. The rest is merchandise.", next = "BACK", reply = "The cheapest one by the door is yours, and it will serve you exactly as well as you expect.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -5494,7 +5494,7 @@ P:NPC {
         { id = "q7_tap_l0", text = "You may, if you hold it by the middle and strike the foot square on the flagstone, so. Now listen, and tell me what you hear." },
       },
       choices = {
-        { text = "A low hum, fading slowly.", next = "q7_tap2", fx = { trait = { curious = 1 } }, reply = "That's a good one, then, and you've a good ear." },
+        { text = "A low hum, fading slowly.", next = "q7_tap2", fx = { trait = { curious = 1 } }, reply = "A good one, then, and you've a good ear." },
         { text = "Nothing. It sounds like a stick.", next = "q7_tap2", reply = "Everyone says that the first time, and some say it for life." },
         { text = "It sounds as if it's waiting for something.", next = "q7_tap2", when = { class = "MAGE" }, reply = "Yes, quite so, and that's the best description I've ever heard of it." },
       },

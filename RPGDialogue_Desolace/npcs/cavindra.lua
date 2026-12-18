@@ -190,7 +190,7 @@ P:NPC {
         { id = "zk_default", text = "They did, and so the centaur are my cousins, which I've never been able to make sense of. Some of the keepers say the centaur should all be driven out of Desolace for it, and some say they never chose to be what they are." },
       },
       choices = {
-        { text = "They're your kin. They deserve a chance.", next = "BACK", reply = "Thank you, I've always thought so, though it's not a popular opinion among the keepers.", fx = { align = { order = -1 } } },
+        { text = "They're your kin. They deserve a chance.", next = "BACK", reply = "I've always thought so, though it's not a popular opinion among the keepers.", fx = { align = { order = -1 } } },
         { text = "Kin or not, they must answer for it.", next = "BACK", reply = "Perhaps they must, but I'm not sure who would judge them, or whether the judge would be any better.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

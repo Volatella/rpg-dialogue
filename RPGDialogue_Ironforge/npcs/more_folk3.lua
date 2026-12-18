@@ -71,7 +71,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll mind the door.", next = "BACK", reply = "Mind the roof as well. It's the Depot's, an' Beldin counts the beams." },
-        { text = "Ten fingers, Loslor. I'll keep them.", next = "BACK", reply = "That's the spirit. Count them every mornin'.", fx = { affinity = 1 } },
+        { text = "Ten fingers, Loslor. I'll keep them.", next = "BACK", reply = "Good. Count them every mornin'.", fx = { affinity = 1 } },
       },
     },
     q4_adv2_g = {
@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll mind the door.", next = "BACK", reply = "Mind the roof as well. It's the Depot's, an' Beldin counts the beams." },
-        { text = "Ten fingers, Loslor. I'll keep them.", next = "BACK", reply = "That's the spirit. Count them every mornin'.", fx = { affinity = 1 } },
+        { text = "Ten fingers, Loslor. I'll keep them.", next = "BACK", reply = "Good. Count them every mornin', mind.", fx = { affinity = 1 } },
       },
     },
     w2_danger = {
@@ -148,7 +148,7 @@ P:NPC {
       lines = { { id = "ck_default", text = "I havenae decided. He lost me a crate an' near lost me Hegnar's custom. But he's young, an' he came back an' told me the truth instead o' sayin' he was robbed. What would ye do wi' him?" } },
       choices = {
         { text = "Keep him. He told the truth, and he'll not do it twice.", next = "BACK", reply = "Aye. That's what I keep comin' round tae. He can sweep till spring an' then we'll see.", fx = { align = { light = 1 } } },
-        { text = "Let him go. A courier who abandons cargo is no courier.", next = "BACK", reply = "That's the hard truth of it. I'll give him a week's pay an' a reference for somethin' wi' nae wendigo in it.", fx = { align = { light = -1 } } },
+        { text = "Let him go. A courier who abandons cargo is no courier.", next = "BACK", reply = "Hard truth, that. I'll give him a week's pay an' a reference for somethin' wi' nae wendigo in it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -866,10 +866,10 @@ P:NPC {
     third = "{name} met Branstock Khalder, the priest trainer in Anvilmar in Coldridge Valley.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' I've saved my worst joke for ye! Brace yerself, friend, for it's a terrible one an' ye deserve it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I'll train ye, but I'll no' be tellin' ye any jokes today, an' that's the worst punishment I have." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I've saved my worst joke for ye, friend! Brace yerself, for it's a terrible one an' ye deserve it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll train ye, but I'll no' be tellin' ye any jokes today, an' that's the worst punishment I have." },
     { id = "g_hi", text = "Come in out o' the snow! Ye look frozen. D'ye ken why the trogg crossed the valley? Neither does he, that's the trouble wi' troggs." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I've a new joke, an' it's worse than the last, so brace yerself." },
+    { id = "g_back", when = { metBefore = true }, text = "Here's my audience! I've a new joke, an' it's worse than the last, so brace yerself." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Ah, ye'll be the one wi' the rune from Sten Stoutarm. Welcome, {g:lad|lass}. Sit by the fire an' we'll talk about the Light, an' I'll try no' tae jest. Much." },
   },
   notice = {
@@ -2107,7 +2107,7 @@ P:NPC {
     hp_sulk = {
       lines = { { id = "hps_default", text = "It would, for it's been waitin' on ye. Feed it somethin' it likes an' sit wi' it a while, an' it'll forgive ye, but dinnae make a habit o' it, for a beast's patience runs out like anyone's, an' one day it simply willnae be there." } },
       choices = {
-        { text = "It's right to sulk. I'll make it up to it.", next = "BACK", reply = "That's the answer o' somebody worth bein' sulked at.", fx = { align = { light = 1 } } },
+        { text = "It's right to sulk. I'll make it up to it.", next = "BACK", reply = "Spoken by somebody worth bein' sulked at.", fx = { align = { light = 1 } } },
         { text = "A beast ought to wait without complaint.", next = "BACK", reply = "Would ye? Nobody waits forever wi'out complaint, an' a beast's honest enough tae show it.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2256,7 +2256,7 @@ P:NPC {
       big = true,
       lines = { { id = "rule_severe_default", text = "I had a student, a clever one, who grew fond of her imp and loosened its binding by one clause, as a kindness. It burned her workshop and two neighbours' besides, and she lived, and I have refused to teach her since, though she asks each month." } },
       choices = {
-        { text = "You're right to refuse. Some mistakes should close the door.", next = "BACK", reply = "That is my position, because control once surrendered is surrendered more easily the second time.", fx = { align = { order = 1 } } },
+        { text = "You're right to refuse. Some mistakes should close the door.", next = "BACK", reply = "My position exactly, for control once surrendered is surrendered more easily the second time.", fx = { align = { order = 1 } } },
         { text = "Teach her again. Nobody knows the rule better now.", next = "BACK", reply = "Hm, that is not without logic. I had dismissed it as sentiment, which may have been premature.", fx = { align = { order = -1 } } },
         { text = "Does she still keep the imp?", next = "BACK", reply = "No. Dannie sent it back herself, and it went without a word, which I found more troubling than if it had screamed." },
       },
@@ -2433,7 +2433,7 @@ P:NPC {
       lines = { { id = "talk_default", text = "Constantly, and Gimrizz hates it, because he says a demon is an engine and one doesn't chat with an engine. But they answer, you see, and they lie mostly, but a lie tells you what the liar wants, and I've learned more about the Burning Legion from one bored imp than from any book." } },
       choices = {
         { text = "Gimrizz is right. Listen long enough and it will own you.", next = "BACK", reply = "He says it word for word, so I keep a clock running and stop when it rings.", fx = { align = { order = 1 } } },
-        { text = "Keep talking. Knowledge is worth the risk.", next = "BACK", reply = "That's the spirit! I go carefully, though, because I'm cheerful, not stupid.", fx = { align = { order = -1 } } },
+        { text = "Keep talking. Knowledge is worth the risk.", next = "BACK", reply = "Yes! I go carefully, though, since I'm cheerful, not stupid.", fx = { align = { order = -1 } } },
         { text = "What has the imp told you?", next = "BACK", reply = "That the Legion is very large and very old and doesn't think about us at all, which I found oddly comforting." },
       },
     },
@@ -2476,10 +2476,10 @@ P:NPC {
     third = "{name} met Tognus Flintfire, the blacksmithing trainer at Kharanos in Dun Morogh.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' I've found the ball-peen hammer at last! I was hopin' ye'd come so I could show ye, for ye helped me look." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Mind the tongs on the floor, for I'll no' be warnin' ye twice today." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I've found the ball-peen hammer at last! I was hopin' ye'd come so I could show ye, for ye helped me look." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the tongs on the floor, for I'll no' be warnin' ye twice today." },
     { id = "g_hi", text = "Welcome tae the forge! Mind yer feet, there's a pair o' tongs on the floor somewhere, an' they may still be hot." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Ye havenae seen a wee ball-peen hammer on yer travels, have ye? I had it a minute ago." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye havenae seen a wee ball-peen hammer on yer travels, have ye? I had it a minute ago." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith, grand! Grab that bar an' hold it steady, I've three jobs on an' two hands." },
   },
   notice = {
@@ -3086,8 +3086,8 @@ P:NPC {
       big = true,
       lines = { { id = "mka_default", text = "It is a snowbank, a small one, and it'll slow anything that hits you, which out here means wolves and troggs, mostly. Keep it on whenever you're out of doors, and you'll find the cold stops minding you, which is the nicest thing frost ever does for anyone." } },
       choices = {
-        { text = "I'll wear it always, then. Caution first.", next = "BACK", reply = "Good, and you'll thank me the first time a wolf gets close and then gets very slow.", fx = { align = { order = 1 } } },
-        { text = "I'd rather save the mana for frostbolts.", next = "BACK", reply = "That's a fair sum, and a wrong one, but a fair one, so try it my way for a week.", fx = { align = { order = -1 } } },
+        { text = "I'll wear it always, then. Caution first.", next = "BACK", reply = "Wise, and you'll thank me the first time a wolf gets close and then gets very slow.", fx = { align = { order = 1 } } },
+        { text = "I'd rather save the mana for frostbolts.", next = "BACK", reply = "A fair sum, and a wrong one, but a fair one, so try it my way for a week.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Marryk.", next = "BACK" },
       },
     },
@@ -3095,7 +3095,7 @@ P:NPC {
       big = true,
       lines = { { id = "mkd_default", text = "Belong? You're the first dwarf in this valley who's ever asked me a question I couldn't answer with ale, so you belong more than I do. Your folk at Anvilmar will rib you, I expect, because they think magic is something gnomes do instead of mining, so throw a frostbolt at the icicle and let it answer for you." } },
       choices = {
-        { text = "I'll show them it's honest work, like mining.", next = "BACK", reply = "That's the spirit, and Thran Khorman will back you, because he's seen what a frostbolt does to a trogg.", fx = { align = { order = 1 } } },
+        { text = "I'll show them it's honest work, like mining.", next = "BACK", reply = "Honest work, exactly, and Thran Khorman will back you, since he's seen what a frostbolt does to a trogg.", fx = { align = { order = 1 } } },
         { text = "Let them rib me. I don't need their approval.", next = "BACK", reply = "No, you don't, and a dwarf who knows it is a dangerous thing. I'll drink to that, naturally.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Marryk.", next = "BACK" },
       },
@@ -3148,7 +3148,7 @@ P:NPC {
       lines = { { id = "ale_grief_default", text = "Hm, well, yes, I lost a workshop, a library and a brother, and I've found that I can teach perfectly well so long as I don't think about any of the three. The priest says I ought to face it sober, and the barrel has never said anything of the kind." } },
       choices = {
         { text = "The priest is right. The ale only puts off the day of reckoning.", next = "BACK", reply = "He is, I expect, because he usually is, under the jokes. Perhaps tomorrow, though I've said that before, of course.", fx = { align = { light = 1 } } },
-        { text = "Drink, if it lets you work. You owe no one your sorrow.", next = "BACK", reply = "That's the kindest bad advice I've had all week. I'll take it, naturally.", fx = { align = { light = -1 } } },
+        { text = "Drink, if it lets you work. You owe no one your sorrow.", next = "BACK", reply = "Kindest bad advice I've had all week. I'll take it, naturally.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -3733,7 +3733,7 @@ P:NPC {
       lines = { { id = "business_cost_default", text = "Kazan thinks I dinnae ken that he kens. My master wrote that I'm a fool, an' that a smith who doesnae charge for his labour will no' be a smith long. He says charge full, an' put the profit by tae open my own forge." } },
       choices = {
         { text = "Keep selling at cost. You don't grow rich off neighbours fighting for their home.", next = "BACK", reply = "That's how it feels tae me. I couldnae look the Foreman in the eye otherwise.", fx = { align = { honor = 1 } } },
-        { text = "Your master's right. Charge full price, your labour has worth.", next = "BACK", reply = "Maybe so. He's been a smith forty years, an' he's never been hungry. I'll think on it.", fx = { align = { honor = -1 } } },
+        { text = "Your master's right. Charge full price, your labour has worth.", next = "BACK", reply = "Mebbe he is. He's been a smith forty years, an' he's never been hungry. I'll think on it.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

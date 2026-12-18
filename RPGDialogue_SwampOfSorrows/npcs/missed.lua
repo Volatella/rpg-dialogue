@@ -179,7 +179,7 @@ P:NPC {
         { id = "x8_speak2_1", text = "That his family lives in Darkshire, and that he has not seen them in two winters, and that he counts the days. A man who counts the days expects a rescue, so now I watch the west road even more closely than before." },
       },
       choices = {
-        { text = "Sharp thinking.", next = "BACK", reply = "It is only watching. Anyone could do it, if they kept their mouth shut long enough." },
+        { text = "Sharp thinking.", next = "BACK", reply = "Only watching. Anyone could do it, if they kept their mouth shut long enough." },
       },
     },
     x8_quest = {
@@ -222,8 +222,8 @@ P:NPC {
         { id = "ygruntzuul1", text = "Nowhere. I was born in this swamp, to orcs who hid from the humans' camps. My mother taught me to sit in the reeds for a day without moving, so the patrols would pass. That is why I watch so well." },
       },
       choices = {
-        { text = "Stonard stands because its grunts keep the watch without complaint.", next = "BACK", reply = "It does. A wall of orcs is only as strong as the one who stays awake.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "A real warrior follows his own judgment, not a watch rota.", next = "BACK", reply = "Then go and judge things out in the swamp, {class}, far from my post.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Stonard stands because its grunts keep the watch without complaint.", next = "BACK", reply = "True. A wall of orcs is only as strong as the one who stays awake.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A real warrior follows his own judgment, not a watch rota.", next = "BACK", reply = "Out in the swamp, then, {class}, and judge things far from my post.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you miss anything of that life?", next = "ymiss" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -241,8 +241,8 @@ P:NPC {
         { id = "ygruntzuul3", text = "The questioners will take what he knows and decide. Some say a spy should be killed, and some say he should be traded back for our own captives. Tharlak wants him dead. I have not decided." },
       },
       choices = {
-        { text = "Trade him back. Our own captives matter more.", next = "BACK", reply = "That is a fair thought. I will say it to the questioners, if they ask a grunt.", fx = { align = { honor = 1 } } },
-        { text = "Kill him. Spies get no mercy.", next = "BACK", reply = "That is Tharlak's answer, and the swamp's. Perhaps it is right.", fx = { align = { honor = -1 } } },
+        { text = "Trade him back. Our own captives matter more.", next = "BACK", reply = "A fair thought. I will say it to the questioners, if they ask a grunt.", fx = { align = { honor = 1 } } },
+        { text = "Kill him. Spies get no mercy.", next = "BACK", reply = "Hmph. Tharlak's answer, and the swamp's. Perhaps it is right.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

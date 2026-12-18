@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Mind the tails, but they know you by now. Choose your rider and fly well." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the tails, {class}. The riders sting first and think later, and so might I." },
     { id = "g_default", text = "Mind the tails, {class}, for the riders on this rock sting first and think about it afterward. Where do the winds carry you today?" },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the rock in one piece, and the riders remember you, so they will only hiss a little." },
+    { id = "g_back", when = { metBefore = true }, text = "The rock has you again, and in one piece, and the riders remember you, so they will only hiss a little." },
     { id = "g_word_brave", when = { word = "brave" }, text = "The braves say you went where most would not. That is good, because a wind rider can smell fear on a passenger, and you will give them none." },
   },
 
@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd rather climb my own way. Falling's part of it.", next = "BACK", reply = "As stubborn as the mountain, and the mountain is older than you. I suppose the spirit healer will see you again.", fx = { align = { order = -1 } } },
-        { text = "Next time I'll pay for a wind rider.", next = "BACK", reply = "That is wise, and the riders will be glad of the work. They will only try to bite you once, as I said.", fx = { align = { order = 1 } } },
+        { text = "Next time I'll pay for a wind rider.", next = "BACK", reply = "Wise, and the riders will be glad of the work. They will only try to bite you once, as I said.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Tharm.", next = "BACK" },
       },
     },
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "The goblins must be driven out before the wind will settle.", next = "BACK", reply = "Clear the goblins, and perhaps the wind will settle back into the trees. The riders are ready to try.", fx = { align = { light = -1 } } },
-        { text = "Give the land time and care, and the wind will follow.", next = "BACK", reply = "That is the old way of my people, and the land usually proves it true. I hope you are right, for my riders are tired of fighting the air.", fx = { align = { light = 1 } } },
+        { text = "Give the land time and care, and the wind will follow.", next = "BACK", reply = "My people have always believed so, and the land usually proves it true. I hope you are right, for my riders are tired of fighting the air.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

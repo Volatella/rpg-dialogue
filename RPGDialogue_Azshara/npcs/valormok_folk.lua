@@ -34,7 +34,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Not much, which suits me fine, since everything I sell comes a long way. Sharp eyes and full bellies keep this camp alive, and you've got the eyes and the Light does the rest, so I'll save my fruit for the grunts." } },
       choices = {
-        { text = "Save it for them. The camp comes first.", next = "BACK", reply = "Good, and the grunts will eat better for it. You've got sense, for one of the dead.", fx = { align = { order = 1 } } },
+        { text = "Save it for them. The camp comes first.", next = "BACK", reply = "The grunts will eat better for it. You've got sense, for one of the dead.", fx = { align = { order = 1 } } },
         { text = "I'll take my share like anyone else.", next = "BACK", reply = "Your share, then, and not a crumb more. Everyone eats the same in Valormok.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The naga come up the shore at night, and they don't wait for a warrior to sober up. Ag'tor has buried enough of us already. He wants this camp sharp, and so do I, so drink your milk and keep your head." } },
       choices = {
-        { text = "Then milk it is. A clear head keeps a warrior alive.", next = "BACK", reply = "That's the answer, and Ag'tor would say the same. Keep your head clear and your axe sharp.", fx = { align = { order = 1 } } },
+        { text = "Then milk it is. A clear head keeps a warrior alive.", next = "BACK", reply = "Good answer, and Ag'tor would say the same. Keep your head clear and your axe sharp.", fx = { align = { order = 1 } } },
         { text = "A warrior fights better with a little fire in the belly.", next = "BACK", reply = "Fire in the belly, and naga in the bedroll. Not in my camp, warrior.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Kurll.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Hard enough, with naga on the shore and elves in the woods. Every supply run from Orgrimmar risks lives, so I make sure nothing goes to waste, and I'd thank you not to conjure anything that makes my stock look poor." } },
       choices = {
-        { text = "I'll respect your stores. Every scrap counts.", next = "BACK", reply = "Good, and the riders who bring them will thank you. Every crate costs a life, near enough.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll respect your stores. Every scrap counts.", next = "BACK", reply = "The riders who bring them would thank you. Every crate costs a life, near enough.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Conjured food is better anyway.", next = "BACK", reply = "Better? Maybe, but I'll not trust anything I didn't see made. Keep your conjuring to yourself.", fx = { align = { light = -1 } } },
         { text = "I'll take some water.", next = "BACK" },
       },
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "Feeding the camp well keeps it fighting well.", next = "BACK", reply = "I tell Ag'tor as much, and he listens, for once.", fx = { align = { order = 1 } } },
-        { text = "A real warrior eats what he kills.", next = "BACK", reply = "Then go and kill something, and stop bothering my cooking.", fx = { align = { order = -1 } } },
+        { text = "A real warrior eats what he kills.", next = "BACK", reply = "Kill something, then, and stop bothering my cooking.", fx = { align = { order = -1 } } },
         { text = "Ag'tor hadn't been eating?", next = "dd_betrayed", when = { questDone = TODO_QUEST("Betrayed") } },
         { text = "They say the land around Valormok is cursed.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -288,7 +288,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not many, and they don't take care of what they buy. A demon's fire ruins an edge faster than anything, so if you want my blades to last, keep that one away from them, and keep it away from my whetstone while you're choosing." },
       },
       choices = {
-        { text = "I'll take care of my weapons.", next = "BACK", reply = "Good, and they'll last you. I'll not sharpen anything your pet's breathed on.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll take care of my weapons.", next = "BACK", reply = "Do that and they'll last you. I'll not sharpen anything your pet's breathed on.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A blade's a tool. It'll break eventually.", next = "BACK", reply = "Everything does, eventually, but not my blades, not if you care for them. Do better.", fx = { align = { order = -1 } } },
         { text = "I'll see what you've got.", next = "BACK" },
       },
@@ -297,7 +297,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Curse them, burn them, wither them with that shadow of yours, I don't much care how, so long as they stop. They came here with a mage and a smile, and they left with a camp full of our dead." } },
       choices = {
-        { text = "I'll defend this camp, but I won't torment anyone.", next = "BACK", reply = "Fair enough, priest, and I'll not ask more. Defending this camp is all I need.", fx = { align = { light = 1 } } },
+        { text = "I'll defend this camp, but I won't torment anyone.", next = "BACK", reply = "I'll not ask more than that, priest. Defending this camp is all I need.", fx = { align = { light = 1 } } },
         { text = "Shadow suits them. I'll make them suffer.", next = "BACK", reply = "They've earned it, and I'll not stop you. Make them remember Valormok.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

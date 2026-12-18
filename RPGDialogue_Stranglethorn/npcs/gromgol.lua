@@ -89,7 +89,7 @@ P:NPC {
         { id = "xhcast_default", text = "Fire on the walls when the Bloodscalp come at night, and healing in the tents when they leave. Spells win fights I'd otherwise pay for in grunts, so I value them, but I don't trust anyone who loves their power more than their duty." },
       },
       choices = {
-        { text = "Duty first. Point me at the wall.", next = "BACK", reply = "That is what I like to hear. Take the wall at dusk, and make the Bloodscalp remember the colour of Horde fire.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Duty first. Point me at the wall.", next = "BACK", reply = "Good. Take the wall at dusk, and make the Bloodscalp remember the colour of Horde fire.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll fight my own way, Commander, not by your orders.", next = "BACK", reply = "Then fight your way, but fight on my side of the wall. A caster who wanders off alone in this jungle feeds the headhunters.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
         { id = "hum_s_default", text = "Not yet, because they're as busy with the raptors and the trolls as we are. The goblins keep the peace in their bay, and outside it every human and every orc in this jungle pretends the other isn't there, so long as the caravans keep moving." },
       },
       choices = {
-        { text = "Then let them pretend. The caravans matter more.", next = "BACK", reply = "That's a quartermaster's thinking, and I like it. Every caravan to Stonard counts for more than a dead hunter.", fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
+        { text = "Then let them pretend. The caravans matter more.", next = "BACK", reply = "Quartermaster's thinking, and I like it. Every caravan to Stonard counts for more than a dead hunter.", fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
         { text = "Let me hunt the hunters. Nesingwary's camp is close.", next = "BACK", reply = "Close and well armed, and those dwarves with him can shoot. Start that war on your own time, {class}, and don't bring it back to my walls.", fx = { align = { order = -1 }, opinion = { humans = "hate" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -540,7 +540,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, mon, and good. You be de only one who come back for Yenniku's sake, and Nimboya be grateful." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Say what you come for, and say it quick, because Nimboya not be in de mood for you." },
     { id = "g_wary", text = "Nimboya don't know you, mon. Say what you come for, and say it quick." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, good. You keep coming back like this, maybe you be useful." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, mon, good. You keep coming back like this, maybe you be useful." },
   },
 
   notice = {
@@ -702,7 +702,7 @@ P:NPC {
         { text = "Would the Light help you find Yenniku, Nimboya?", next = "xfpala", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") }, class = "PALADIN", faction = "Horde" } },
         { text = "I was born Gurubashi, Nimboya. I ran from Hakkar's priests.", next = "xorig_guru", when = { origin = "troll_gurubashi_runaway" } },
         { text = "Yenniku is free. I'm glad I could help.", next = "END", when = { questDone = TODO_QUEST("Saving Yenniku") }, reply = "Nimboya be glad too, mon, more than he can say. The Darkspear remember who stand with them.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I did it for the reward, not for the boy.", next = "END", when = { questDone = TODO_QUEST("Saving Yenniku") }, reply = "Then the reward be yours, mon, and the boy be free anyway. Nimboya don't care why, only that he be home.", fx = { align = { honor = -1 } } },
+        { text = "I did it for the reward, not for the boy.", next = "END", when = { questDone = TODO_QUEST("Saving Yenniku") }, reply = "De reward be yours, mon, and de boy be free anyway. Nimboya don't care why, only that he be home.", fx = { align = { honor = -1 } } },
         { text = "Good hunting, but the chief's son is no business of mine.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Saving Yenniku") } }, reply = "Then Nimboya wish you good hunting, mon, and maybe the loa change your mind. The boy still be out there waiting.", fx = { align = { honor = -1 } } },
       },
     },
@@ -925,7 +925,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The spirits notice everyone, mon, but they be paying special attention to the quiet ones, because quiet ones go where they shouldn't. Bring Kin'weelay something from the Bloodscalp shrines, and the spirits might start liking you." } },
       choices = {
         { text = "I'll respect the spirits and their shrines.", next = "BACK", reply = "Good, mon, dat be the right respect. The spirits be watching, and they remember who mind their manners.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The shrines are fair game. Spirits or no spirits.", next = "BACK", reply = "Then the spirits be watching you real close, mon, and Kin'weelay not want to be you when they get angry.", fx = { align = { light = -1 } } },
+        { text = "The shrines are fair game. Spirits or no spirits.", next = "BACK", reply = "De spirits be watching you real close, mon, and Kin'weelay not want to be you when they get angry.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Kin'weelay.", next = "BACK" },
       },
     },
@@ -934,7 +934,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Manners, mon! De spirits be very touchy about dem, and a mage take power from de air without askin'. Kin'weelay ask before he take. Dat be why de spirits still talk to him, even when dey be rude about it." } },
       choices = {
         { text = "Then I'll ask before I take. Manners matter.", next = "BACK", reply = "Dat be the right way, mon, and the spirits will like you better. A please and a thank you go a long way with the loa.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Power belongs to those who can take it.", next = "BACK", reply = "Then the spirits take it back, mon, and with interest. Power not belong to anybody, it just visit.", fx = { align = { order = -1 } } },
+        { text = "Power belongs to those who can take it.", next = "BACK", reply = "De spirits take it back, mon, and with interest. Power not belong to anybody, it just visit.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -1098,7 +1098,7 @@ P:NPC {
       choices = {
         { text = "I chain demons, not spirits.", next = "troll_warlock_chain", fx = { trait = { proud = 1 } } },
         { text = "Then teach me to bargain.", next = "BACK", reply = "Gladly, mon, gladly! A bargain be better than a chain, because the spirits come back for more.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Chains work well enough, and I'll keep using them.", next = "BACK", reply = "Then the spirits flinch from you forever, mon, and one day they bite. Kin'weelay warn you, dat be all.", fx = { align = { light = -1 } } },
+        { text = "Chains work well enough, and I'll keep using them.", next = "BACK", reply = "De spirits flinch from you forever, mon, and one day they bite. Kin'weelay warn you, dat be all.", fx = { align = { light = -1 } } },
       },
     },
     troll_warlock_chain = {
@@ -1234,8 +1234,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The elements answer the shaman and the Light answers the paladin, and I have never needed to choose between them. What I wonder is what it asks of you in return, for a power that crosses death must ask a heavy price." } },
       choices = {
-        { text = "It asks that I serve, and I serve gladly.", next = "BACK", reply = "Then the Light chose well when it woke in you. Service given gladly is a blessing the elements would recognise too.", fx = { align = { light = 1 } } },
-        { text = "It asks nothing. I take what it gives.", next = "BACK", reply = "That is how the young speak before the storm teaches them manners. The Light may give freely, but even a gift remembers the hand that grabbed it.", fx = { align = { light = -1 } } },
+        { text = "It asks that I serve, and I serve gladly.", next = "BACK", reply = "The Light chose well when it woke in you. Service given gladly is a blessing the elements would recognise too.", fx = { align = { light = 1 } } },
+        { text = "It asks nothing. I take what it gives.", next = "BACK", reply = "The young speak so before the storm teaches them manners. The Light may give freely, but even a gift remembers the hand that grabbed it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1255,7 +1255,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Not my power, hunter, but an old one from when the jungle trolls worshipped the beast gods, and it still runs in the blood of the strongest tigers and panthers. I need their fangs and hearts, and I ask the hunters who bring them to kill cleanly. Your {pet} feels it too, which is why it watches the trees." },
       },
       choices = {
-        { text = "Clean kills only. The beasts deserve that much.", next = "BACK", reply = "That is the hunter's debt, and you pay it well. The beasts give us their strength, and the least we owe them is a clean end.", fx = { align = { light = 1 } } },
+        { text = "Clean kills only. The beasts deserve that much.", next = "BACK", reply = "The hunter's debt, and you pay it well. The beasts give us their strength, and the least we owe them is a clean end.", fx = { align = { light = 1 } } },
         { text = "Power's power. How the beast dies doesn't matter.", next = "BACK", reply = "Power taken without respect sours in the blood, hunter, and the jungle trolls are proof of it. The earth remembers how every beast died.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1496,7 +1496,7 @@ P:NPC {
       },
       choices = {
         { text = "That the fel can be mastered, not served.", next = "BACK", reply = "Mastered, you say. Every warlock believes that, so I will watch you, and you will prove it to me with years, not words.", fx = { align = { light = -1 }, affinity = -1 } },
-        { text = "That it must never rule us again. I watch it.", next = "BACK", reply = "That is the only answer I would accept from you. Watch it as a sentry watches the dark, and never let it see you blink.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "That it must never rule us again. I watch it.", next = "BACK", reply = "I would accept no other answer from you. Watch it as a sentry watches the dark, and never let it see you blink.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "What do you make of the trolls' magic?", next = "trolls" },
       },
     },
@@ -1559,7 +1559,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The one where you stood your ground when everybody else ran, because that's the only story worth a bed in Grom'gol. Every grunt on that wall has one, and I've heard them all twice, so make yours new." } },
       choices = {
-        { text = "I held my ground when it mattered. That's my only story.", next = "BACK", reply = "That is the only story worth a bed in Grom'gol, and the grunts will cheer it. Sit down by the fire, warrior, and tell it slowly.", fx = { align = { honor = 1 } } },
+        { text = "I held my ground when it mattered. That's my only story.", next = "BACK", reply = "The only story worth a bed in Grom'gol, and the grunts will cheer it. Sit down by the fire, warrior, and tell it slowly.", fx = { align = { honor = 1 } } },
         { text = "My best story is the one where I ran and lived.", next = "BACK", reply = "Ha! That is the most honest answer I've had all season, and there's no shame in it. A warrior who lives to fight again has a story the dead never will.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1704,7 +1704,7 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Always, hunter, and by the look of {pet}'s muzzle it's been doing some of the hunting already. Bring meat back for the grunts, save a bone for your friend, and I'll be your friend for a week." },
       },
       choices = {
-        { text = "I'll hunt for the camp, then.", next = "BACK", reply = "Then the grunts will sing your name, hunter, or at least chew it. Bring me the meat and I'll have it in the pot before the sun's down.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll hunt for the camp, then.", next = "BACK", reply = "The grunts will sing your name, hunter, or at least chew it. Bring me the meat and I'll have it in the pot before the sun's down.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll hunt for my own needs first.", next = "BACK", reply = "A hunter has to eat first, I'll not argue with that. But bring the camp a haunch when you can, because the grunts eat like three armies.", fx = { align = { order = -1 } } },
       },
     },

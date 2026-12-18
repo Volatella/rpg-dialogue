@@ -162,7 +162,7 @@ P:NPC {
       lines = { { id = "xcl_brd_default", text = "Good, an' I'll no' pretend otherwise. His Dark Iron hold Dun Modr up north an' they've been sniffin' at Thandol Span for years, an' every one o' them took orders from that throne. A headless army still bites, mind, but it bites in the wrong direction more often." } },
       choices = {
         { text = "Now's the time to push north and take Dun Modr back.", next = "BACK", reply = "Push north wi' what army? I'd like nothin' better, but Ironforge cannae spare the dwarves, an' neither can I.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Hold the walls, Captain, and let the Dark Irons tear each other apart.", next = "BACK", reply = "That's a captain's thinkin', an' I've half a mind tae agree. Let the Dark Irons feud, an' we'll pick up the pieces after.", fx = { align = { honor = -1 } } },
+        { text = "Hold the walls, Captain, and let the Dark Irons tear each other apart.", next = "BACK", reply = "Captain's thinkin', an' I've half a mind tae agree. Let the Dark Irons feud, an' we'll pick up the pieces after.", fx = { align = { honor = -1 } } },
         { text = "Who holds Dun Modr for them now?", next = "xcl_brd2" },
       },
     },
@@ -691,7 +691,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every night, friend, calling the watch the way they did aboard the Wave Mistress, and I answer them when I've had enough to drink. That's why I drink, if you were wondering, and you weren't, but there it is." } },
       choices = {
         { text = "Answer them sober once. They deserve a clear-headed shipmate.", next = "BACK", reply = "Sober? I've not been sober since the Wave Mistress, friend, and I'm not sure I'd know how. But I'll try, for them.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Drink, then. Nobody owes the dead a sober ear.", next = "BACK", reply = "That's the kindest thing anyone's said to me in a month. Here's to you, friend, and to whatever ear you lend me.", fx = { align = { honor = -1 } } },
+        { text = "Drink, then. Nobody owes the dead a sober ear.", next = "BACK", reply = "Kindest thing anyone's said to me in a month. Here's to you, friend, and to whatever ear you lend me.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -739,7 +739,7 @@ P:NPC {
       choices = {
         { text = "What murloc? Tell me.", next = "fz_nelf_2" },
         { text = "I'd rather not be stared at, Fitzsimmons.", next = "BACK",
-          reply = "Fair enough, and I'll look at my cup instead, which is a sadder sight but a safer one." },
+          reply = "As you like, and I'll look at my cup instead, which is a sadder sight but a safer one." },
       },
     },
     hello = {
@@ -1408,7 +1408,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It might, if ye're quick about it before the healer sees, for she's jealous o' her patients. Mostly I want tae be on my feet an' on the road north, an' I'll take healin' from anyone who'll hurry it." } },
       choices = {
         { text = "Healing takes the time it takes. Rest, as she says.", next = "BACK", reply = "Aye, aye, I'll rest, though it's drivin' me mad. Maybe ye could sneak me in a pint while she's no' lookin'.", fx = { align = { order = 1 } } },
-        { text = "If you're fit to walk, walk. Hang the healer's rules.", next = "BACK", reply = "That's the spirit! I like ye already, though the healer willnae. Help me up, would ye?", fx = { align = { order = -1 } } },
+        { text = "If you're fit to walk, walk. Hang the healer's rules.", next = "BACK", reply = "Ha! I like ye already, though the healer willnae. Help me up, would ye?", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1630,7 +1630,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Crocolisk hide, mostly, and the odd raptor skin. Keep {pet} off the cargo, mind, for I had a wolf sit on a crate of eggs last month and I'm still explaining it to the buyer." },
       },
       choices = {
-        { text = "I'll take only what the harbour needs.", next = "BACK", reply = "That's a decent way to work, and there's plenty of hunters who'd not bother. Bring what you've got and I'll ship it fair.", fx = { align = { honor = 1 } } },
+        { text = "I'll take only what the harbour needs.", next = "BACK", reply = "A decent way to work, and there's plenty of hunters who'd not bother. Bring what you've got and I'll ship it fair.", fx = { align = { honor = 1 } } },
         { text = "I'll take every hide I can sell.", next = "BACK", reply = "Every hide? Then you'd strip the marsh bare in a season, and I'd have nothing to ship next year. Take what you need, friend.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1701,7 +1701,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the name. Terenas earned it, whatever his son did.", next = "BACK",
-          reply = "That's how I see it, and I'll say so to anyone on this dock. One bad son doesn't undo a good king.",
+          reply = "I'll say as much to anyone on this dock. One bad son doesn't undo a good king.",
           fx = { align = { order = 1 }, opinion = { lordaeron = "remember" } } },
         { text = "Take it down. That name belongs to a murderer now.", next = "BACK",
           reply = "I've heard that said on these docks, and I can't fault the folk who said it, not after what they'd seen. It stays up for now, all the same.",
@@ -2211,7 +2211,7 @@ P:NPC {
         { id = "dw_origin_gnome", when = { race = "Gnome" }, text = "Where dwarves came from, an' gnomes too, if Uldaman's walls are tellin' the truth. The old songs say the titans made us from stone, an' every vault in Khaz Modan has their marks, so I'd like tae know before I die whether the songs are right." },
       },
       choices = {
-        { text = "The past should be dug up, whatever it says.", next = "BACK", reply = "That's the League's motto, near enough, an' Magni's too. The King himself wants tae know, so the League never wants for picks.", fx = { align = { order = -1 } } },
+        { text = "The past should be dug up, whatever it says.", next = "BACK", reply = "Near enough the League's motto, an' Magni's too. The King himself wants tae know, so the League never wants for picks.", fx = { align = { order = -1 } } },
         { text = "Some answers might be better left buried.", next = "BACK", reply = "Ye sound like Ironband's mother. Still, I'll admit I've opened a door or two I'd rather have left shut, Uldaman's no' least among them.", fx = { align = { order = 1 } } },
         { text = "Where does the League dig besides here?", next = "dw_origin2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -2239,7 +2239,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "The earth remembers what it buried, an' we're forever guessin'! A shaman could tell us where a hall stood or which wall hides a chamber, an' that's worth a hundred shovels. The old guard calls it cheatin' history. History's been cheatin' us for centuries, so I call it fair." } },
       choices = {
         { text = "I'll ask the earth's leave before I help you dig.", next = "BACK", reply = "Then ye're a better dwarf than most o' the League, an' I'll stand back while ye ask. Tell me if it says no, though, for I'll want it in my notes.", fx = { align = { honor = 1 } } },
-        { text = "The earth owes us its secrets. I'll help you take them.", next = "BACK", reply = "That's the spirit! The League would hire ye on the spot, an' I'd sign the papers maself.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "The earth owes us its secrets. I'll help you take them.", next = "BACK", reply = "Now ye're talkin'! The League would hire ye on the spot, an' I'd sign the papers maself.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2309,7 +2309,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "All the time, an' I'll no' pretend otherwise, though I put them back as gently as I can once the drawin's are done. Whelgar's diggin' at somethin' old an' big out east, an' I'd sooner a priest looked at it before it looks back." } },
       choices = {
         { text = "Study them if you must, but the dead deserve their rest.", next = "BACK", reply = "Rest, aye, an' I give it them, as gentle as I can. But a drawin' first, an' a name, so they're no' forgotten.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead don't mind. The past belongs to the living.", next = "BACK", reply = "That's the League's own creed, near enough, though I'd say it more kindly. These ones have waited long enough under the mud.", fx = { align = { light = -1 } } },
+        { text = "The dead don't mind. The past belongs to the living.", next = "BACK", reply = "Ye've near enough quoted the League's own creed, though I'd say it more kindly. These ones have waited long enough under the mud.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Flagongut?", next = "BACK" },
       },
     },
@@ -2527,8 +2527,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A few, and most of them are in the ground now, or in the Stockade, or out in Westfall wearing a red mask. I left the city to get away from all that, and Menethil's been kind to me, mostly because nothing happens here." } },
       choices = {
-        { text = "Then I'll help keep it that way while I'm here.", next = "BACK", reply = "Thank you, that's what I came here for. Keep the peace, and I'll keep the bar.", fx = { align = { order = 1 } } },
-        { text = "Something always happens, Mikhail. You just haven't seen it yet.", next = "BACK", reply = "Maybe so, and maybe I'd rather not see it. Let me enjoy the quiet while it lasts, friend.", fx = { align = { order = -1 } } },
+        { text = "Then I'll help keep it that way while I'm here.", next = "BACK", reply = "I came here for exactly that. Keep the peace, and I'll keep the bar.", fx = { align = { order = 1 } } },
+        { text = "Something always happens, Mikhail. You just haven't seen it yet.", next = "BACK", reply = "Perhaps, and perhaps I'd rather not see it. Let me enjoy the quiet while it lasts, friend.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

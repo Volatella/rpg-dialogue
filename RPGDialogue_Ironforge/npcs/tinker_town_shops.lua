@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "Spare parts should be sold as they are, flaws and all.", next = "BACK", reply = "Of course, which is why every part here has a little tag listing its tolerances.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix the faulty parts in with the good ones. Nobody checks.", next = "BACK", reply = "Everybody checks, especially when the faulty part explodes, and then they check very loudly.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The storm isn't a battery. I'll not misuse it.", next = "BACK", reply = "That's a pity for my readings but probably a kindness to my workshop, which has survived four lightning tests already and would like to retire.", fx = { align = { honor = 1 } } },
+        { text = "The storm isn't a battery. I'll not misuse it.", next = "BACK", reply = "A pity for my readings but probably a kindness to my workshop, which has survived four lightning tests already and would like to retire.", fx = { align = { honor = 1 } } },
         { text = "I'll test it for you. Forgiving eyebrows and all.", next = "BACK", reply = "Splendid, and I'll put the insulated gloves on the counter for you, though I'll warn you the last volunteer still smells faintly of burnt pudding.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -89,7 +89,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Once, and the smell lingered for a month, and I'm sorry to say it's lingering again since your demon came through the door. I've no objection to your craft, mind, but I'd like my parts used for engineering, so please keep it away from the gear trays, because it's counting my sprockets and I don't like it." },
       },
       choices = {
-        { text = "I'll use your parts for engineering, Gearcutter, on my word.", next = "BACK", reply = "Thank you, truly, because I've only just got the last smell out of the curtains, and I'd like the next month to smell of oil and brass.", fx = { align = { light = 1 } } },
+        { text = "I'll use your parts for engineering, Gearcutter, on my word.", next = "BACK", reply = "A relief, truly, because I've only just got the last smell out of the curtains, and I'd like the next month to smell of oil and brass.", fx = { align = { light = 1 } } },
         { text = "What I do in the dark is my own business.", next = "BACK", reply = "Of course it is, and the smell is my business, so we'll both keep to our own affairs, and you'll kindly open the window before you leave.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
         { id = "xmage_default", text = "Once, and only a little, though it took me a week to find every washer! Most explosions in Tinker Town come from cheap flux, but the rest come from mages who think a little frost won't hurt anything, and it always does." },
       },
       choices = {
-        { text = "Fair. I'll cast nothing near your stock.", next = "BACK", reply = "Thank you, and I'll mark it down as a confirmed safe customer, which puts you in a very small and very select category in this shop.", fx = { align = { order = 1 } } },
+        { text = "Fair. I'll cast nothing near your stock.", next = "BACK", reply = "Marvellous, and I'll mark it down as a confirmed safe customer, which puts you in a very small and very select category in this shop.", fx = { align = { order = 1 } } },
         { text = "A little frost never hurt anyone.", next = "BACK", reply = "It hurt my entire stock of copper tubing, which shattered like sugar glass, so please keep your frost in your pockets while you browse.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -249,7 +249,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Your people ride great cats and walk everywhere else, which makes you the most advanced civilisation I've met, technically. I'm not sure that's what you were aiming for, but I admire the result." } },
       choices = {
         { text = "Change for its own sake is wasted effort.", next = "BACK", reply = "Wasted? Only in the short term, and only if you don't count the data, which is the part everybody forgets when they're laughing at me.", fx = { align = { order = 1 } } },
-        { text = "Keep inventing. Someone has to replace the wheel.", next = "BACK", reply = "Thank you, at last, someone with vision, and I'll name the first prototype after you if it survives the first test, which most don't.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Keep inventing. Someone has to replace the wheel.", next = "BACK", reply = "At last, someone with vision, and I'll name the first prototype after you if it survives the first test, which most don't.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -290,7 +290,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Mostly on its own, though there was an imp nearby at the time, and your demon is standing in exactly the spot it stood, which I find statistically alarming. I'm a scientist, so I can't prove anything, but I've stopped inviting warlocks to my demonstrations, and I'm reconsidering this conversation." },
       },
       choices = {
-        { text = "I'll keep my little companion well clear of your demonstrations.", next = "BACK", reply = "Thank you, very thoughtful, and I'll mark your companion down as cleared of suspicion until the next unexplained explosion, at least.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my little companion well clear of your demonstrations.", next = "BACK", reply = "Most considerate, and I'll mark your companion down as cleared of suspicion until the next unexplained explosion, at least.", fx = { align = { light = 1 } } },
         { text = "My little friend probably improved it, Springspindle.", next = "BACK", reply = "Improved it? It turned it into a crater, which I suppose is an improvement in depth, but not in any of the directions I was hoping for.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -299,7 +299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Every day, so I test them on myself first, and I've lost roughly forty percent of my hair to it. A good engineer worries about the people at the other end of the invention, and a great one does something about it." } },
       choices = {
-        { text = "Then you're a good engineer. You think about who's standing nearby.", next = "BACK", reply = "Thank you, that's very kind, and I'll tell my last test subject you said so, though he's still not speaking to me about the eyebrows.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then you're a good engineer. You think about who's standing nearby.", next = "BACK", reply = "Oh, kindly said, and I'll tell my last test subject you said so, though he's still not speaking to me about the eyebrows.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Inventors who worry too much never invent anything great.", next = "BACK", reply = "My old mentor said so, and he invented a great many marvellous things, and he also blew up three workshops and one very large goat.", fx = { align = { light = -1 } } },
         { text = "Tell me about the wheel instead.", next = "BACK" },
       },
@@ -308,7 +308,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Better in some ways, worse in others, for it'll never tire, but it'll never love you either, and I've heard paladins and their chargers are very close. I'll keep working on it, but I'll leave the loving to the real ones." } },
       choices = {
-        { text = "A living charger is a companion. Nothing should replace that.", next = "BACK", reply = "That's a lovely way to see it, and I'll keep the living chargers well in mind, though I may put a little spring in the saddle for comfort.", fx = { align = { order = 1 } } },
+        { text = "A living charger is a companion. Nothing should replace that.", next = "BACK", reply = "Oh, a lovely way to see it, and I'll keep the living chargers well in mind, though I may put a little spring in the saddle for comfort.", fx = { align = { order = 1 } } },
         { text = "A machine that never tires would serve better. Build it.", next = "BACK", reply = "I will, I will, and you'll be the first to ride it, though I'd advise against taking it into battle until it stops hopping sideways.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Springspindle.", next = "BACK" },
       },
@@ -439,10 +439,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Your last potion agreed with you, I can tell, and you're one of the few customers who always reports back." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The potions are on the left, as always, and I'll measure yours precisely, but I'll not chat about it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! Your last potion agreed with you, I can tell, and you're one of the few customers who always reports back." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The potions are on the left, as always, and I'll measure yours precisely, but I'll not chat about it." },
     { id = "g_default", text = "Welcome to Berryfizz's Potions and Mixed Drinks! Potions on the left, drinks on the right, a precise three feet between them, and please don't mix them up." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did that last potion agree with you? I hope so, because I measured it to the drop, and it was meant to." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello! Did that last potion agree with you? I hope so, for I measured it to the drop, and it was meant to." },
     { id = "g_fl_spill", when = { flirt = true, metBefore = true, chance = 0.4 },
       text = "Oh! It's you, and I've just spilled a measured dram of peacebloom tincture down my sleeve, which I almost never do. That's the third time this month, and each time you've been standing exactly where you are now." },
     { id = "g_fl_back", when = { flirt = true, npcFlagBefore = "fl_yes" }, cooldown = "3d",
@@ -496,7 +496,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The guards would ask questions, for one, and I'd rather my students saved lives than ended them. The Forlorn Cavern has others who teach your sort of brewing, and I'd prefer not to know the details." } },
       choices = {
-        { text = "Healing's the better art, Tally. I respect your choice.", next = "BACK", reply = "Thank you, really, and I'll tell my students a rogue said so, which might make them pay a bit more attention in class.", fx = { align = { honor = 1 } } },
+        { text = "Healing's the better art, Tally. I respect your choice.", next = "BACK", reply = "How lovely, and I'll tell my students a rogue said so, which might make them pay a bit more attention in class.", fx = { align = { honor = 1 } } },
         { text = "A poison and a potion are the same art, Tally.", next = "BACK", reply = "They might be, technically, but I'd rather my reagents ended up in someone's healing than someone's soup, so I'll keep my shelves as they are.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -535,7 +535,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Half my potions need sulfur, and your servant smells like it's made of the stuff, so the mixed drinks sit on a very separate shelf! It's already sniffing at the green bottles. Please call it back to the door; if it touches them, I won't be held responsible." },
       },
       choices = {
-        { text = "I'll keep it by the door.", next = "BACK", reply = "Thank you, and I'll keep the cider well away from it, because the last little horror that wandered in here drank half a shelf and started singing.", fx = { align = { order = 1 } } },
+        { text = "I'll keep it by the door.", next = "BACK", reply = "Good, and I'll keep the cider well away from it, because the last little horror that wandered in here drank half a shelf and started singing.", fx = { align = { order = 1 } } },
         { text = "It'll touch what it likes. Fair warning.", next = "BACK", reply = "Fair warning taken, and I'll move the mixed drinks out of reach, because I'd rather lose a potion than explain to a customer what happened to their cider.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },

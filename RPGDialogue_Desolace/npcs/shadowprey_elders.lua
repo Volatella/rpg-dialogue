@@ -79,7 +79,7 @@ P:NPC {
         { id = "ba_default", text = "The Warchief does not allow them; he hunts them, but they are many and they hide well. Some in the Horde say they should be given a chance to repent, and I've seen their altars, so I don't agree." },
       },
       choices = {
-        { text = "Root them out. No mercy for demon-callers.", next = "BACK", reply = "That is my heart's answer too, and I have seen enough of their altars to know it is the right one.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
+        { text = "Root them out. No mercy for demon-callers.", next = "BACK", reply = "My heart answers the same, and I have seen enough of their altars to know it is the right one.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
         { text = "Some might turn back, if they're offered a way.", next = "BACK", reply = "Perhaps, and I would not stand in the way if one truly turned, but I have not yet met that one.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
@@ -109,7 +109,7 @@ P:NPC {
         { id = "hu_default", text = "Yes, and that troubles me more than I can tell you. Using a demon's tool to undo a demon's work feels like borrowing from a thief to pay back what he stole." },
       },
       choices = {
-        { text = "Use whatever works against demons.", next = "BACK", reply = "That is what the braves say, and perhaps they are right, but I still feel the thief's hand on my shoulder.", fx = { align = { order = -1 } } },
+        { text = "Use whatever works against demons.", next = "BACK", reply = "The braves say so, and perhaps they are right, but I still feel the thief's hand on my shoulder.", fx = { align = { order = -1 } } },
         { text = "Use it once, then bury it deep.", next = "BACK", reply = "That is my thinking too, and when it is done, I will bury it so deep the earth itself forgets.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "The trolls were right. Cultists earn no mercy.", next = "BACK", reply = "Perhaps they were, and the trolls will tell you so at length, but I still sleep better for what I chose.", fx = { align = { honor = -1 } } },
-        { text = "You were right. Let him face the Warchief's justice.", next = "BACK", reply = "Thank you, I needed to hear it, though I still do not know if he will reach Orgrimmar at all.", fx = { align = { honor = 1 } } },
+        { text = "You were right. Let him face the Warchief's justice.", next = "BACK", reply = "I needed to hear that, though I still do not know if he will reach Orgrimmar at all.", fx = { align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -230,7 +230,7 @@ P:NPC {
         { id = "dd_de_default", text = "Enough to stop counting, and enough to know each one takes something from you. The spirit healers send you back, but they don't send all of you, and what they keep you never get back. Fight carefully, young one, because the Earth Mother doesn't give endless chances." },
       },
       choices = {
-        { text = "Then I'll fight harder and die less.", next = "BACK", reply = "That's the spirit of a brave, though it's easier said than done. May you keep more of yourself than I did.", fx = { align = { order = -1 } } },
+        { text = "Then I'll fight harder and die less.", next = "BACK", reply = "Brave words, though easier said than done. May you keep more of yourself than I did.", fx = { align = { order = -1 } } },
         { text = "I'll fight smarter, and pick my battles.", next = "BACK", reply = "Wise, and rarer than it should be. An old warrior's best weapon is knowing which fights to walk away from.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Vark.", next = "BACK" },
       },
@@ -346,7 +346,7 @@ P:NPC {
         { id = "ve_default", text = "They send their own into the caverns from Nijel's Point with the same kind of vial, I'm told, and for the same reason. I'd sooner work beside them than against them down there, though I'd never say so to the braves who fought them at Ashenvale." },
       },
       choices = {
-        { text = "Against a satyr, any ally will do.", next = "BACK", reply = "That is how I see it too, though I'd never say so where the braves could hear me.", fx = { align = { order = -1 } } },
+        { text = "Against a satyr, any ally will do.", next = "BACK", reply = "I see it so too, though I'd never say so where the braves could hear me.", fx = { align = { order = -1 } } },
         { text = "The Horde should heal its own caverns.", next = "BACK", reply = "Perhaps it should, but the satyr does not care whose caverns they are, and the vines are dying either way.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -368,7 +368,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn them. Fire is cleaner than poison.", next = "BACK", reply = "I have seen what fire does to a cave, and I would not want to be in Maraudon when the flames reached the deep roots.", fx = { align = { order = -1 } } },
-        { text = "Heal them. The old ways are slower but surer.", next = "BACK", reply = "That is the path I chose, and it is slow, but I have seen it work, and I will keep walking it.", fx = { align = { order = 1 } } },
+        { text = "Heal them. The old ways are slower but surer.", next = "BACK", reply = "I chose that path, and it is slow, but I have seen it work, and I will keep walking it.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -572,7 +572,7 @@ P:NPC {
         { id = "ww_default", text = "He said a beast like that deserved to die where it chose, and I've never respected anyone more. Some of my clan said we were fools to let the finest hide in Desolace walk away, and I say we were wise." },
       },
       choices = {
-        { text = "You were right to let it go.", next = "BACK", reply = "Thank you, it was the finest hunt of my life, and I never even drew my bow.", fx = { align = { order = 1 } } },
+        { text = "You were right to let it go.", next = "BACK", reply = "It was the finest hunt of my life, and I never even drew my bow.", fx = { align = { order = 1 } } },
         { text = "A hunt should end with the kill.", next = "BACK", reply = "Most hunts should, yes, but not that one, and I have never regretted it for a single day.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

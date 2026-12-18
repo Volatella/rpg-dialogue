@@ -226,11 +226,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! What did ye kill, an' how big was it? Come in, {name}, an' let's see the hide." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hunter! What did ye kill, an' how big was it? Come in, {name}, an' let's see the hide." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Train if ye must, an' keep yer tall tales tae yerself, for I'll no' be listenin' tae them." },
     { id = "g_default", text = "There's beasts in these hills that would make a Bronzebeard drop his pint! Go an' have a crack at one, {name}, an' bring me back the hide an' a tall tale tae go wi' it." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "A leatherworker! Let me see yer hands. Aye, there's the calluses; ye're one o' us." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! What did ye kill, an' how big was it, an' how much bigger will it be by the time ye've told me?" },
+    { id = "g_back", when = { metBefore = true }, text = "Here comes a story! What did ye kill, an' how big was it, an' how much bigger will it be by the time ye've told me?" },
   },
 
   notice = {
@@ -643,11 +643,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Yer beast's got the back stall, away from the gryphons, an' it's settled in nicely." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Yer beast's got the back stall, away from the gryphons, an' it's settled in nicely." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Make it quick. I'll stable yer beast, since it's done nothin' wrong, but I've nae time for you." },
     { id = "g_default", text = "Stables are this way. Keep yer beast calm, because the gryphons can smell it, an' they're hungry." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "That's {pet}, is it? A fine animal. It'll want tae hide from the gryphons, so I'll give it the back stall." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Yer beast remembers me, I'd wager, an' it's no' sure how it feels about it." },
+    { id = "g_back", when = { metBefore = true }, text = "Yer beast remembers me, I'd wager, an' it's no' sure how it feels about it." },
   },
 
   notice = {

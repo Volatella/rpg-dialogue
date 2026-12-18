@@ -48,7 +48,7 @@ P:NPC {
     hb_bx_what = {
       lines = { { id = "hb_bx_what_l", text = "A scrap of something that fed on fear, I think, a small demon's hunger caught in steel. When the wind drops on this ledge, I can hear it scratching at the iron. It has not grown louder in twenty years, and I mean to keep it that way." } },
       choices = {
-        { text = "Then keep the box shut, Hgarth.", next = "BACK", reply = "It is shut. It was shut before you climbed, and it will be shut after you leave." },
+        { text = "Then keep the box shut, Hgarth.", next = "BACK", reply = "Shut it is. It was shut before you climbed, and it will be shut after you leave." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -117,7 +117,7 @@ P:NPC {
         { id = "le_default", text = "The path sorts them for me. Those who want the art badly enough will find it, and those who don't would only waste my rods. Kulwia, who sells supplies below, thinks I'm unfriendly, and she's right, but my students finish what they start." },
       },
       choices = {
-        { text = "Knowledge should be open to anyone who asks.", next = "BACK", reply = "Then go and teach it in the valley yourself, and see how many of your students are still enchanting a year from now. The ledge stays.", fx = { align = { order = -1 } } },
+        { text = "Knowledge should be open to anyone who asks.", next = "BACK", reply = "Go and teach it in the valley yourself, and see how many of your students are still enchanting a year from now. The ledge stays.", fx = { align = { order = -1 } } },
         { text = "Hard paths make good students. Keep the ledge.", next = "BACK", reply = "Good, you understand it. Climb when you're ready, and bring your own rods.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -157,7 +157,7 @@ P:NPC {
         { id = "lt_default", text = "I did, and I paid for it in the camps like everyone else, but my hands are clean of that work. Some say the knowledge itself was tainted, and I say the hand that uses it decides, and we'll never agree." },
       },
       choices = {
-        { text = "Knowledge is only a tool. The hand decides.", next = "BACK", reply = "Then we agree, and you're welcome on my ledge. Sit down out of the wind and show me your rod.", fx = { align = { light = -1 } } },
+        { text = "Knowledge is only a tool. The hand decides.", next = "BACK", reply = "We agree, and you're welcome on my ledge. Sit down out of the wind and show me your rod.", fx = { align = { light = -1 } } },
         { text = "Some knowledge stains whoever learns it.", next = "BACK", reply = "Never from me, then, and that's your choice to make. I won't argue it again; I've had that argument for twenty years.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -180,7 +180,7 @@ P:NPC {
       lines = { { id = "sd_default", text = "Some go to Orgrimmar, to the enchanters in the Drag, once they've outgrown what a ledge can teach. Some go to war and enchant their friends' weapons in tents. And one or two stay on the mountain and mend cloaks for the braves, which is the least glorious and most useful of the three." } },
       choices = {
         { text = "Which do you hope for?", next = "students2" },
-        { text = "Useful matters more than glorious.", next = "BACK", reply = "It does. I hope only that they bind carefully, and I have trained thirty students on this ledge without one reaching for more." },
+        { text = "Useful matters more than glorious.", next = "BACK", reply = "Always, here. I hope only that they bind carefully, and I have trained thirty students on this ledge without one reaching for more." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

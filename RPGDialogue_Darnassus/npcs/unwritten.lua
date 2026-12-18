@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. The forest is safer with you defending it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Defend the forest, or leave." },
     { id = "g_default", text = "Ishnu-alah. If you've come to defend the forest, you've come to the right Sentinel." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, {name}. The orcs are still cutting in Warsong Gulch, so there is still work for you." },
+    { id = "g_back", when = { metBefore = true }, text = "Well met, {name}. The orcs are still cutting in Warsong Gulch, so there is still work for you." },
   },
   start = "hello",
   nodes = {
@@ -253,7 +253,7 @@ P:NPC {
       choices = {
         { text = "Do you have kin fighting in Alterac?", next = "bs_kin" },
         { text = "The Stormpike Guard fights for Ironforge.", next = "BACK", reply = "Aye, we do! Join us!", fx = { align = { order = 1 } } },
-        { text = "Alterac Valley isn't worth fighting for.", next = "BACK", reply = "It is to us, and to every dwarf buried in that snow.", fx = { align = { order = -1 } } },
+        { text = "Alterac Valley isn't worth fighting for.", next = "BACK", reply = "Not worth it? Tell that tae every dwarf buried in that snow.", fx = { align = { order = -1 } } },
         { text = "What started the fight between the Stormpike and the Frostwolves?", next = "why" },
         { text = "You don't look happy among the trees.", next = "trees" },
         { text = "Send me to Alterac Valley.", next = "BUSINESS" },
@@ -396,7 +396,7 @@ P:NPC {
         { id = "x5_trollbane2_default", text = "To the land, friend, more than to the throne. We'd follow a Trollbane who led us, and since none has, we follow Field Marshal Oslight's officers at Refuge Pointe, and we try not to say it too loudly." },
       },
       choices = {
-        { text = "Land comes before kings.", next = "BACK", reply = "That's how a farmer sees it, and I'm a farmer first.", fx = { align = { order = -1 } } },
+        { text = "Land comes before kings.", next = "BACK", reply = "A farmer sees it that way, and I'm a farmer first.", fx = { align = { order = -1 } } },
         { text = "A soldier should follow his rightful lord.", next = "BACK", reply = "Then tell Galen to lead, and I'll be the first to cheer.", fx = { align = { order = 1 } } },
         { text = "Fair enough. Let's talk of other things.", next = "BACK" },
       },
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "The League fights for Arathor's honor.", next = "BACK", reply = "We do! Join us!", fx = { align = { honor = 1 } } },
-        { text = "Arathi Basin isn't worth the blood.", next = "BACK", reply = "It is to us. Those are our fathers' fields.", fx = { align = { honor = -1 } } },
+        { text = "Arathi Basin isn't worth the blood.", next = "BACK", reply = "Worth every drop to us. Those are our fathers' fields.", fx = { align = { honor = -1 } } },
         { text = "Who are the Defilers?", next = "defilers" },
         { text = "You recruit in Darnassus, so far from Arathi?", next = "far" },
         { text = "Send me to Arathi Basin.", next = "BUSINESS" },
@@ -524,7 +524,7 @@ P:NPC {
         { id = "w_before2_w1", when = { race = "Human" }, text = "You're from the Eastern Kingdoms too, so you'll know what it is to see the old farms empty. Come and help us fill them again." },
       },
       choices = {
-        { text = "Land should go back to its people.", next = "BACK", fx = { align = { honor = 1 } }, reply = "That's the whole of what we fight for, friend. Say it to the next one who doubts us." },
+        { text = "Land should go back to its people.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Aye, friend, that's the whole of what we fight for. Say it to the next one who doubts us." },
         { text = "Soldiers shouldn't dream of farms.", next = "BACK", fx = { align = { honor = -1 } }, reply = "You've never stood in a burnt field, then. Every soldier dreams of something." },
         { text = "I have another question for you, Keras.", next = "BACK" },
       },
@@ -1125,8 +1125,8 @@ P:NPC {
         { id = "x5_ask_default", text = "Only this: that you remember us once a year, and then live your lives without looking back too often. The dead do not need you to grieve forever, only to guard what we gave you. Will you do that, {class}?" },
       },
       choices = {
-        { text = "I will. Your watch is mine now.", next = "BACK", reply = "Then I can stand a little easier. Thank you, {class}.", fx = { align = { honor = 1 } } },
-        { text = "I'll live my own life, not yours.", next = "BACK", reply = "That is what I asked, though you may not know it yet. Go well.", fx = { align = { honor = -1 } } },
+        { text = "I will. Your watch is mine now.", next = "BACK", reply = "I can stand a little easier, {class}. My thanks.", fx = { align = { honor = 1 } } },
+        { text = "I'll live my own life, not yours.", next = "BACK", reply = "I asked exactly that, though you may not know it yet. Go well.", fx = { align = { honor = -1 } } },
         { text = "What did you guard, when you lived?", next = "x5_ask2" },
       },
     },
@@ -1577,7 +1577,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Walk in peace. Keep your voice low." },
     { id = "g_default", text = "Ishnu-alah. Walk in peace in Darnassus, and keep your voice low near the Temple." },
     { id = "g_human", when = { race = "Human" }, text = "Welcome, human. The city is larger than it looks, so ask if you lose your way." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The city treats you well, I hope." },
+    { id = "g_back", when = { metBefore = true }, text = "Ishnu-alah, traveller. The city treats you well, I hope." },
   },
   start = "hello",
   nodes = {
@@ -1623,7 +1623,7 @@ P:NPC {
       again = { { id = "h_again_x", text = "Is there something you need, traveller?" }, { id = "h_again", text = "Anything more? I am on watch, but I can spare a moment." } },
       choices = {
         { text = "The Sentinels keep Darnassus safe.", next = "BACK", reply = "We do, every hour of every night. It is kind of you to notice.", fx = { align = { order = 1 } } },
-        { text = "Darnassus is safe enough without guards.", next = "BACK", reply = "It is not. It is safe because we stand here.", fx = { align = { order = -1 } } },
+        { text = "Darnassus is safe enough without guards.", next = "BACK", reply = "Safe enough? It is safe because we stand here.", fx = { align = { order = -1 } } },
         { text = "Who leads the kaldorei?", next = "leaders" },
         { text = "Is it true the Sentinels are all women?", next = "women" },
         { text = "How does one become a Sentinel?", next = "x_bec" },

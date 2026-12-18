@@ -29,7 +29,7 @@ P:NPC {
     { id = "g_plans", text = "Careful of the plans. Those are the Mage Quarter's new drains." },
     { id = "g_letter", when = { questActive = TODO_QUEST("The Unsent Letter") }, text = "A letter, for me, and from whom? Let me sit down before I open it." },
     { id = "g_after", when = { questDone = TODO_QUEST("The Unsent Letter") }, text = "You, yes. I've thought about that letter every day since." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and in that time I've redrawn the Mage Quarter's drains twice. This city never stops needing mending." },
+    { id = "g_away", when = { away = 14 }, text = "Off for {away}, were you? I've redrawn the Mage Quarter's drains twice in that time. This city never stops needing mending." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown harder since we last spoke, and I know the look. I've seen it on men who built walls and then had to stand on them." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been doing honest work for the city these past days. Honest work goes unpaid more often than not in Stormwind, so you'll at least have my thanks." },
   },
@@ -146,7 +146,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not often, though I drew half its buttresses myself. Every stone in it was set by a man still waiting for his wages, and I find it hard to kneel on something that was never paid for." } },
       choices = {
-        { text = "The faith in those stones is real, whoever paid for them.", next = "BACK", reply = "That's a kinder thought than I can manage, and maybe a truer one. I'll think on it, though I still won't kneel there.", fx = { align = { light = 1 } } },
+        { text = "The faith in those stones is real, whoever paid for them.", next = "BACK", reply = "A kinder thought than I can manage, and maybe a truer one. I'll think on it, though I still won't kneel there.", fx = { align = { light = 1 } } },
         { text = "Then it's a monument to a lie, and I won't pray there either.", next = "BACK", reply = "I didn't say it was a lie, only that it's unpaid. The masons' work was honest, even if the House wasn't. Still, I take your meaning.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -443,7 +443,7 @@ P:NPC {
       lines = { { id = "n_default", text = "Your family's House voted not to pay mine. Don't apologise; you weren't there. Just remember it, next time they vote." } },
       choices = {
         { text = "I'll remember.", next = "BACK", reply = "Thank you. That's all I ask of anyone, and more than most will give.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My family's votes are their business, not my debt.", next = "BACK", reply = "Maybe so. But a House that never feels its debts is how we got Westfall, and I'd hoped for better from you.", fx = { align = { honor = -1 } } },
+        { text = "My family's votes are their business, not my debt.", next = "BACK", reply = "Perhaps. But a House that never feels its debts is how we got Westfall, and I'd hoped for better from you.", fx = { align = { honor = -1 } } },
       },
     },
     dwarf_stone = {

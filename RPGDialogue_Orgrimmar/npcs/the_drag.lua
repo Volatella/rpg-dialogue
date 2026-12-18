@@ -506,7 +506,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend! Close the door, but stay as long as you like. The fumes are worth it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Close the door behind you, quick. And stay by it, please." },
     { id = "g_hi", text = "Close the door behind you, quick, the fumes need to stay in." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I've got a new mixture I'm dying to explain to someone." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, excellent! Good, I've got a new mixture I'm dying to explain to someone." },
     { id = "g_sniff", text = "Hold still, let me smell you, and yes, Barrens dust and sweat and a little peacebloom, so you've been working. Come in, come in!" },
     { id = "g_scourge", when = { race = "Scourge" }, text = "Oh, a Forsaken, and you smell of the Undercity's vats, which I mean as a compliment. Do the apothecaries down there ever let anyone watch them work?" },
   },

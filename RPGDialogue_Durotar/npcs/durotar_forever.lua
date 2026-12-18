@@ -79,7 +79,7 @@ P:NPC {
     kg_gornek2 = {
       lines = { { id = "kg_gornek2_l", text = "Not to my knives, but the scorpids take a few, and so do the Vile Familiars up in the coven cave. Gornek is hard because the valley is hard, and he'd rather send a recruit to Razor Hill bruised than bury one at the foot of the cliffs." } },
       choices = {
-        { text = "A hard teacher is a kind one, in the end.", next = "BACK", reply = "That's how the old ones say it, and I've come round to it myself. Soft lessons don't keep anyone alive out here.", fx = { align = { order = 1 } } },
+        { text = "A hard teacher is a kind one, in the end.", next = "BACK", reply = "The old ones say it so, and I've come round to it myself. Soft lessons don't keep anyone alive out here.", fx = { align = { order = 1 } } },
         { text = "Recruits learn more from their own mistakes than his rules.", next = "BACK", reply = "Some do, and some don't get to make a second one. Still, I'll not pretend I listened to my own elders much.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -130,7 +130,7 @@ P:NPC {
         { id = "sc_default", text = "No leather, but the plates come off whole if you're patient, and leatherworkers pay for them. Mind the tail, though, because it can still sting a careless hand after the beast is dead." },
       },
       choices = {
-        { text = "Waste nothing. Every part of the kill has a use.", next = "BACK", reply = "That's the skinner's creed, and I'm glad to hear it from a beginner. Take the plates and the meat, and the beast is honored.", fx = { align = { order = 1 } } },
+        { text = "Waste nothing. Every part of the kill has a use.", next = "BACK", reply = "Now there's the skinner's creed, and I'm glad to hear it from a beginner. Take the plates and the meat, and the beast is honored.", fx = { align = { order = 1 } } },
         { text = "Take what sells and leave the rest for the vultures.", next = "BACK", reply = "The vultures will thank you, but the leatherworkers won't. Take a little more next time, and you'll earn a little more.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -194,7 +194,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You think you've got the arms? Doubt it. Pay and learn." },
     { id = "g_default", text = "You think you've got the arms for a pick? We'll see about that." },
     { id = "g_mine", when = { profession = "Mining" }, text = "There's rock dust in your hair, so you've been working. Good, keep at it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The hills haven't moved, recruit, and neither has the copper in them." },
+    { id = "g_back", when = { metBefore = true }, text = "Pick in hand? The hills haven't moved, recruit, and neither has the copper in them." },
   },
   notice = {
     { id = "n_mine", cat = "craft", when = { profession = { name = "Mining", min = 50 } },
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Mining builds the Horde, one ore at a time.", next = "BACK", reply = "It does. Orgrimmar's walls came from rocks like these.", fx = { align = { order = 1 } } },
-        { text = "Mining's work for peons, not warriors.", next = "BACK", reply = "Then go swing an axe and leave the ore to me.", fx = { align = { order = -1 } } },
+        { text = "Mining's work for peons, not warriors.", next = "BACK", reply = "Go swing an axe and leave the ore to me.", fx = { align = { order = -1 } } },
         { text = "Anything better than copper nearby?", next = "better" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -355,7 +355,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hello, {name}, my friend! I've been thinking about which trade would suit you best. Shall I tell you?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hello. If you want to know about a trade, ask, and I'll answer." },
     { id = "g_default", text = "Hello, {name}! Have you thought about taking up a trade? I can tell you about any of them." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Still deciding? That's no shame, because a trade is a long road and you should pick the right one." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, friend! Still deciding? That's no shame, because a trade is a long road and you should pick the right one." },
     { id = "g_two", when = { any = { { profession = "Mining" }, { profession = "Skinning" }, { profession = "Herbalism" } } }, text = "You've started gathering, I see, and good for you. Do you know what you'll make with it yet?" },
   },
   notice = {
@@ -435,7 +435,7 @@ P:NPC {
         { id = "w_default", text = "They're the skills of making, gathering and getting by: forging a blade, sewing a bag, cooking a meal for the road. Learn a recipe once and you can make it again whenever you have the materials, which saves you coin on the road." },
       },
       choices = {
-        { text = "Learning a trade makes the Horde stronger.", next = "BACK", reply = "It does! Every crafter is a gift to Durotar.", fx = { align = { order = 1 } } },
+        { text = "Learning a trade makes the Horde stronger.", next = "BACK", reply = "Stronger with every hand! Every crafter is a gift to Durotar.", fx = { align = { order = 1 } } },
         { text = "A warrior doesn't need a trade.", next = "BACK", reply = "Then a warrior will buy everything at twice the price.", fx = { align = { order = -1 } } },
         { text = "And what's the difference between them?", next = "how_many" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -456,7 +456,7 @@ P:NPC {
       },
       choices = {
         { text = "Pick what pays. Coin keeps a warrior alive.", next = "BACK", reply = "Coin's a fair reason, and I won't argue with it. Just make sure it's a craft you can stand to do every day.", fx = { align = { honor = -1 } } },
-        { text = "Pick what serves the Horde best, and coin follows.", next = "BACK", reply = "That's a fine way to choose, and the Horde will be glad of it. Find the trainer for whatever you pick, and work hard enough that they remember your name.", fx = { align = { honor = 1 } } },
+        { text = "Pick what serves the Horde best, and coin follows.", next = "BACK", reply = "A fine way to choose, and the Horde will be glad of it. Find the trainer for whatever you pick, and work hard enough that they remember your name.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -789,7 +789,7 @@ P:NPC {
         { id = "k_default", text = "They're not my people now, mon, not while he holds them. They'll kill you without a thought, and the only mercy left to give them is to cut the binding after, so the spirit goes free instead of serving him in death too." },
       },
       choices = {
-        { text = "Then I'll give them that mercy, and quickly.", next = "BACK", reply = "Thank you, mon, from me and from them. Cut the binding quick, and their spirits go home to the loa.", fx = { align = { light = 1 } } },
+        { text = "Then I'll give them that mercy, and quickly.", next = "BACK", reply = "Dat be a kindness, mon, from me and from dem. Cut the binding quick, and their spirits go home to the loa.", fx = { align = { light = 1 } } },
         { text = "A hexed troll is an enemy. Mercy doesn't come into it.", next = "BACK", reply = "An enemy now, ya, but they were family once. Do what you must, but I'll grieve them anyway, mon.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1092,7 +1092,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. The little beast likes you, so you can come closer." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch your step. Stay away from the beast." },
     { id = "g_default", text = "Watch your step. This little beast has been through enough." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, pal? Morok'ra's eating now, so mind your fingers." },
+    { id = "g_back", when = { metBefore = true }, text = "Hiya, pal! Morok'ra's eating now, so mind your fingers." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
@@ -1261,7 +1261,7 @@ P:NPC {
     { id = "g_default", text = "Speak plainly, {class}. I've no patience left for anything else." },
     { id = "g_active", when = { questActive = QTU }, text = "Have you done what I asked? The bow, the axe and the shield, and not one of them left in human hands." },
     { id = "g_done", when = { questDone = QTU }, text = "Look at the wall, {name}. Those warriors will always be remembered, and you made sure of it." },
-    { id = "g_away", when = { away = 14, questDone = QTU }, text = "You've been away {away}. The weapons are still on the wall, and the grunts still touch the shield before they march." },
+    { id = "g_away", when = { away = 14, questDone = QTU }, text = "Nothing's moved in {away}. The weapons are still on the wall, and the grunts still touch the shield before they march." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -1316,7 +1316,7 @@ P:NPC {
       },
       choices = {
         { text = "Obey the Warchief. A quiet Durotar is a strong one.", next = "BACK", reply = "It chafes, but the Warchief knows best, and I'll trust him.", fx = { align = { order = 1 } } },
-        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "That's the fire I've had to swallow. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
+        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "I've had to swallow that same fire. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

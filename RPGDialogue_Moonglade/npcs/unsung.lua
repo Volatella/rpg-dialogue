@@ -76,7 +76,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Warm clothes for Winterspring, clean water for Felwood, and something for {pet}, of course! I keep dried meat for travellers' beasts, and they always look at me as if I'm the kindest person in Kalimdor." },
       },
       choices = {
-        { text = "I'll go through the tunnels and keep the Timbermaw's trust.", next = "BACK", reply = "That's the wise road, and the Timbermaw will remember your manners. They don't forget a polite guest.", fx = { align = { honor = 1 } } },
+        { text = "I'll go through the tunnels and keep the Timbermaw's trust.", next = "BACK", reply = "The tunnels are the wise road, and the Timbermaw will remember your manners. They don't forget a polite guest.", fx = { align = { honor = 1 } } },
         { text = "I'll slip through the tunnels whether the furbolgs like it or not.", next = "BACK", reply = "Oh, please don't, for they're friends to Moonglade and their memories are very long. The tunnels are safer for everyone when we're polite.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -85,7 +85,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "On most of them, if they stay long enough, and priests seem to catch it quickest of all. I sold a Forsaken priest a bag last spring, and he sat by the lake for three days and left without a word, but he was smiling, or near enough." } },
       choices = {
-        { text = "Then I'll stay a while, and let the peace take hold.", next = "BACK", reply = "Then the lake will be glad of you, and so will I. That Forsaken priest took the bench by the willow, if you'd like to try his luck.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll stay a while, and let the peace take hold.", next = "BACK", reply = "The lake will be glad of you, and so will I. That Forsaken priest took the bench by the willow, if you'd like to try his luck.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Peace is a luxury. I'll keep my edge, thank you.", next = "BACK", reply = "That's your choice, and I'll not argue with it. But the edge will still be there when you leave, I promise.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Then judge me by my peace. I'll keep it here.", next = "BACK", reply = "I will, and gladly. Just leave your companion outside, if you would, because it still frightens the moths.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Judge me how you like. What serves me, serves me well.", next = "BACK", reply = "Then I hope it serves you outside the grove, and never inside it. The Keeper watches very closely.", fx = { align = { light = -1 } } },
+        { text = "Judge me how you like. What serves me, serves me well.", next = "BACK", reply = "Let it serve you outside the grove, and never inside it. The Keeper watches very closely.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -251,7 +251,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Plants notice, I'd say, though I've no proof but a feeling. The silverleaf droops when the guards march past and lifts again when the druids walk by, and I've always wondered what a plant would make of the Light, which is a different sort of brightness than the moon's." } },
       choices = {
-        { text = "I'll walk lightly among them, then, and not disturb them.", next = "BACK", reply = "Thank you. Watch the silverleaf as you pass and see if it doesn't lift a little behind you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll walk lightly among them, then, and not disturb them.", next = "BACK", reply = "Do. Watch the silverleaf as you pass and see if it doesn't lift a little behind you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Plants don't notice anything. They're just plants.", next = "BACK", reply = "Perhaps, but you'd be surprised what a plant can notice, if you watch it long enough. I've spent years watching.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -272,7 +272,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Only the ones they need, and {pet} sniffs only at the peacebloom, I see, the most wakeful of them all. Your beast has good taste, friend." },
       },
       choices = {
-        { text = "Then the beasts should be left to their grazing. I'll respect that.", next = "BACK", reply = "Thank you, that's a kind thought. The old doe by the lake would bow to you if she knew, though she bows to no one.", fx = { align = { light = 1 } } },
+        { text = "Then the beasts should be left to their grazing. I'll respect that.", next = "BACK", reply = "That's a kind thought. The old doe by the lake would bow to you if she knew, though she bows to no one.", fx = { align = { light = 1 } } },
         { text = "If the beasts can eat them, so can I. Herbs are herbs.", next = "BACK", reply = "You're welcome to some, but pick the way the deer do, just one leaf. Take a whole plant, and I'll be standing behind you looking sorrowful.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -299,7 +299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Wake it, I suspect, and not gently. The Emerald Dream is a quiet place by all accounts and the arcane is a very loud magic, so I like to keep the two well apart, the way you'd keep a lantern away from straw." } },
       choices = {
-        { text = "Then I'll keep my magic far from the herbs.", next = "BACK", reply = "Thank you, and I think the Dream thanks you too. The silverleaf certainly will.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll keep my magic far from the herbs.", next = "BACK", reply = "The Dream thanks you, I think. The silverleaf certainly will.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some things ought to be woken, Malvor.", next = "BACK", reply = "Perhaps, but I'd rather the druids did the waking, and gently. I've seen what a startled sleeper does, and the druids sleep very deep.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -311,7 +311,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, as surely as a hand pulls back from a flame, and you can watch them curl away from your demon this very moment. The plants of Felwood didn't have the choice, and look at them now, all twisted and glowing, which I think is why these ones remember to flinch." },
       },
       choices = {
-        { text = "Then I'll stand back and let them grow.", next = "BACK", reply = "Thank you. I'll tell them it was your idea, and they'll grow a little straighter for it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll stand back and let them grow.", next = "BACK", reply = "Patience, yes. I'll tell them it was your idea, and they'll grow a little straighter for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Plants that flinch from power won't survive the world.", next = "BACK", reply = "They've survived ten thousand years, so I think they'll manage. Felwood didn't survive power, after all.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -416,7 +416,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Back again? Good. I've a yew stave I've been saving for someone who knows what they're doing, and you might." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows are on the wall. Prices are on the bows. That's the whole of the conversation, I think." },
     { id = "g_default", text = "Yes, a bowyer in a sanctuary. You aren't the first to look surprised, and you won't be the last." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Run out of arrows in Winterspring, did you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, archer. Run out of arrows in Winterspring, did you?" },
   },
 
   notice = {
@@ -441,7 +441,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I'd rather sell a bow to someone who never uses it than bury someone who needed one, and I've done more of the second than I'd like. It's peaceful here and nowhere else, and the travellers who leave have to cross Felwood to get home." } },
       choices = {
-        { text = "A sensible choice. Peace needs protecting too.", next = "BACK", reply = "It does. The best bow I ever sold came back to me unstrung after a year, with a note saying it had never once been needed.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A sensible choice. Peace needs protecting too.", next = "BACK", reply = "Truly. The best bow I ever sold came back to me unstrung after a year, with a note saying it had never once been needed.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Weapons in a sanctuary? It seems a betrayal of the place.", next = "BACK", reply = "I'd agree, if the grove were all there was. But every traveller has to leave, and Felwood is waiting.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -471,7 +471,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "A good prayer can mend the hole an arrow leaves, but it's a poor shield before it lands. Every traveller who leaves this grove meets furbolgs and worse on the road, so take a friend with a bow, if you won't take one yourself." } },
       choices = {
-        { text = "I'll travel with friends and watch their backs.", next = "BACK", reply = "That's the wisest thing a priest has said to me all year. Keep them close, and keep your head below the ferns in Felwood.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll travel with friends and watch their backs.", next = "BACK", reply = "Wisest thing a priest has said to me all year. Keep them close, and keep your head below the ferns in Felwood.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll let others take the arrows first.", next = "BACK", reply = "Practical, I suppose, though your friends might not thank you for it. Still, I'd rather bury none of you.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -489,7 +489,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Better is a strong word, and cheaper and quieter is fairer. The druids don't love the arcane flying around these hills, so a spell on the road out is fine, but in the grove you'll find a bow draws far fewer frowns." } },
       choices = {
-        { text = "I'll respect the grove's ways while I'm here.", next = "BACK", reply = "Thank you. The druids will notice, and they'll take about a century to tell you so.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll respect the grove's ways while I'm here.", next = "BACK", reply = "The druids will notice, and they'll take about a century to tell you so.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Frowns don't trouble me. I'll cast as I need.", next = "BACK", reply = "They might, though they won't say so to your face. Just keep it out of the grove.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -510,7 +510,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Some do, and not a few. The Sentinels taught many of us before the Circle took us in, and a druid on the Felwood road who can shoot a satyr from a distance lives longer than one who can't. Your claws are good, but an arrow reaches further." } },
       choices = {
-        { text = "A druid should fight with the land's gifts, not with bows.", next = "BACK", reply = "That's the Circle's view, and I've heard it from wiser druids than you. But the satyrs don't care about the land's gifts.", fx = { align = { order = 1 } } },
+        { text = "A druid should fight with the land's gifts, not with bows.", next = "BACK", reply = "The Circle would agree with you, and I've heard it from wiser druids than you. But the satyrs don't care about the land's gifts.", fx = { align = { order = 1 } } },
         { text = "Use whatever keeps you alive. The satyrs won't fight fair.", next = "BACK", reply = "Exactly, and that's why I keep the shop open. Take the yew; it's light enough for a cat to carry, if you ever wonder.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind, Narianna.", next = "BACK" },
       },
@@ -717,7 +717,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Be welcome, friend. Sit near me tonight, if you like. The room has no sides, but it does have good company." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Sit where you like. No one here has a side of the room, though some folk make themselves hard to sit beside." },
     { id = "g_hello", text = "Be welcome in Nighthaven. Sit where you like; nobody here has a side of the room." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the Glade. The same table is free, if you were fond of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome to the Glade once more. The same table is free, if you were fond of it." },
     { id = "g_druid", when = { class = "DRUID" }, text = "A druid of the Circle. You will be hungry, then; the walk from the barrow dens always does it." },
   },
 
@@ -757,7 +757,7 @@ P:NPC {
       },
       choices = {
         { text = "Bread and smoke. Simple food, eaten together.", next = "BACK", reply = "You shall have the same here, and someone to eat it with. That is the best dish I know.", fx = { trait = { kind = 1 }, affinity = 1 } },
-        { text = "Whatever's fastest. I don't have time for a table.", next = "BACK", reply = "Then I shall wrap something, and you may eat it running. But I shall hope you sit one day.", fx = { trait = { practical = 1 } } },
+        { text = "Whatever's fastest. I don't have time for a table.", next = "BACK", reply = "I shall wrap something, and you may eat it running. But I shall hope you sit one day.", fx = { trait = { practical = 1 } } },
         { text = "I'm not sure anymore. Is that strange?", next = "x8_serve2" },
       },
     },

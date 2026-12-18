@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Need to fly? The wind riders like you. Where to, friend?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Need to fly? Pay and go." },
     { id = "g_fly", text = "Need to fly, {class}? The wind riders are rested, and the sky over the Barrens is clear enough for an orc to see the Kolkar from the clouds." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? The beasts remember you, so they won't bite. Probably." },
+    { id = "g_back", when = { metBefore = true }, text = "Smell of the roost still on you, I see. The beasts remember you, so they won't bite. Probably." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER", pet = { type = "Beast" } },
@@ -86,7 +86,7 @@ P:NPC {
         { id = "xrogue_default", text = "Somebody tried it last spring, and the wind rider took two of his fingers before he got anywhere near a saddle. The beasts know their riders by smell, so if you want to sneak past them, you'd best smell like an honest orc." },
       },
       choices = {
-        { text = "Then I'll fly honestly, with your blessing.", next = "BACK", reply = "That's the only way to fly from my roost. The beasts will know you by your smell soon enough, and they'll be glad of it.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll fly honestly, with your blessing.", next = "BACK", reply = "Honest is the only way to fly from my roost. The beasts will know you by your smell soon enough, and they'll be glad of it.", fx = { align = { honor = 1 } } },
         { text = "I'd find a way past them, if it came to it.", next = "BACK", reply = "You'd lose more than two fingers trying, and I'd let them have them. Try it, and you'll find out how a wind rider deals with a thief.", fx = { align = { honor = -1 } } },
         { text = "What are the wind riders like?", next = "riders" },
       },
@@ -118,7 +118,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They fear anything that smells of the Twisting Nether, and you've brought it right up to their perches, so look how they're pulling at their tethers. Send your demon away before you climb up, and they'll carry you anywhere, from Ratchet to Orgrimmar." },
       },
       choices = {
-        { text = "I'll dismiss it before I fly. They've earned that.", next = "BACK", reply = "Thank you for that. You'll find them gentle as lambs, and they'll carry you anywhere you like.", fx = { align = { light = 1 } } },
+        { text = "I'll dismiss it before I fly. They've earned that.", next = "BACK", reply = "The wyverns will know it. You'll find them gentle as lambs, and they'll carry you anywhere you like.", fx = { align = { light = 1 } } },
         { text = "They'll learn to carry whatever I bring.", next = "BACK", reply = "They won't, and they'll throw you in the grass to prove it. Send the thing away, or walk.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -160,7 +160,7 @@ P:NPC {
     riders_train = {
       lines = { { id = "rt_default", text = "With patience and a lot of meat, and by never letting them see you scared. A wind rider follows a rider it trusts, and it will throw anyone it doesn't straight into the grass." } },
       choices = {
-        { text = "Respect is better than fear with beasts.", next = "BACK", reply = "That's the truth of it, and the best riders know it from the start. You'd make a fine handler, if you ever wanted the work.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Respect is better than fear with beasts.", next = "BACK", reply = "True words, and the best riders know them from the start. You'd make a fine handler, if you ever wanted the work.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Beasts should know who is master.", next = "BACK", reply = "Try being master to a wind rider, and see how long you stay in the saddle. They choose their riders, and they don't choose the ones who shout.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -193,7 +193,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Thirsty traveller. Good. I saved a waterskin for you, though you don't need it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Water, food, bags. Buy and go." },
     { id = "g_shop", text = "Water, food and bags, and you'll want all three out here. An orc who learned thirst in the camps doesn't forget it. What do you need?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, so you didn't buy enough water last time. Nobody ever does." },
+    { id = "g_back", when = { metBefore = true }, text = "Ran dry already, did you? You didn't buy enough water last time. Nobody ever does." },
   },
   notice = {
     { id = "n_broke", cat = "purse", when = { money = { max = 100 } },
@@ -225,7 +225,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Twice the water you think, and bandages enough for three bad days, because that's how long it takes to walk to the next well. The centaur fight hard and the sun fights harder, so don't leave the Crossroads short of either." } },
       choices = {
-        { text = "I'll carry enough for the grunts beside me too.", next = "BACK", reply = "That's a good grunt, and you'll be the one they follow home. Take an extra skin, then, for the road.", fx = { align = { light = 1 } } },
+        { text = "I'll carry enough for the grunts beside me too.", next = "BACK", reply = "A good grunt, then, and you'll be the one they follow home. Take an extra skin, then, for the road.", fx = { align = { light = 1 } } },
         { text = "I'll carry for myself. The others can manage.", next = "BACK", reply = "Then carry for yourself, and hope the others carry for you when you need it. I've seen grunts carried in with their tongues swollen black, and every one of them thought he'd brought enough.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -289,7 +289,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know and I don't want to know, but I see it's already got its nose in my sacks. Buy your own water and bread and call that thing off, because the last demon in here got into the flour and I'm still finding sooty handprints." },
       },
       choices = {
-        { text = "I'll keep it out of your sacks.", next = "BACK", reply = "Thank you, because I'm still sweeping flour out of the corners. Keep it out, and you'll always be welcome here.", fx = { align = { order = 1 } } },
+        { text = "I'll keep it out of your sacks.", next = "BACK", reply = "Appreciated, because I'm still sweeping flour out of the corners. Keep it out, and you'll always be welcome here.", fx = { align = { order = 1 } } },
         { text = "What's mine goes where it likes, Barg.", next = "BACK", reply = "Then it'll go where my broom goes, and it won't like that much. Keep it leashed or keep it outside.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -308,7 +308,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Whatever's behind you doesn't drink, I hope, because I'm not selling it water." },
       },
       choices = {
-        { text = "Preparation keeps you alive in the Barrens.", next = "BACK", reply = "It does. Thirst kills.", fx = { align = { order = 1 } } },
+        { text = "Preparation keeps you alive in the Barrens.", next = "BACK", reply = "Thirst kills faster than any centaur. Fill your skins.", fx = { align = { order = 1 } } },
         { text = "The Barrens aren't that dangerous.", next = "BACK", reply = "They are. Buy and go.", fx = { align = { order = -1 } } },
         { text = "I've heard a shaman can find water out here.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The water seems to be running out, Barg.", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
@@ -495,7 +495,7 @@ P:NPC {
       },
       choices = {
         { text = "My blades are for the Horde's enemies, nobody else.", next = "BACK", reply = "Good, mon, then we have no trouble between us. Buy your powder and hunt our enemies.", fx = { align = { honor = 1 } } },
-        { text = "Who it's for is between me and my blade.", next = "BACK", reply = "Then I don't ask, mon, and you don't tell me. Just keep it away from the tauren.", fx = { align = { honor = -1 } } },
+        { text = "Who it's for is between me and my blade.", next = "BACK", reply = "Fine by Hula'mahi, mon. I don't ask, and you don't tell me. Just keep it away from the tauren.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -589,7 +589,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "A good gun, every time, because a gun stops the centaur before anyone needs healing. I'll admit a priest dragged me out of the Stagnant Oasis when a crocolisk got my leg, though, so I keep a little room in my heart for your kind." } },
       choices = {
         { text = "Healing is the better gift. Anyone can pull a trigger.", next = "BACK", reply = "Maybe it is, and that priest would agree with you. But I'll still sell you a gun, just in case.", fx = { align = { light = 1 } } },
-        { text = "Can't argue. Dead centaur need no priest at all.", next = "BACK", reply = "That's the truth, and I'm glad you see it. Buy the gun, and leave the priest a quiet day.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Can't argue. Dead centaur need no priest at all.", next = "BACK", reply = "Glad you see it my way. Buy the gun, and leave the priest a quiet day.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else, Uthrok?", next = "BACK" },
       },
     },
@@ -609,7 +609,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A string of zhevra gut, because it holds in the heat. And let your {pet} run on the plains while you practise, because a restless beast spoils your aim." },
       },
       choices = {
-        { text = "I'll keep my weapon clean every night.", next = "BACK", reply = "That's the spirit, hunter, and your weapon will thank you. Run a rag through the barrel every night, and the dust never gets its chance.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my weapon clean every night.", next = "BACK", reply = "Good habit, hunter, and your weapon will thank you. Run a rag through the barrel every night, and the dust never gets its chance.", fx = { align = { order = 1 } } },
         { text = "I'll clean it when it jams. That's soon enough.", next = "BACK", reply = "Then it'll jam at the worst time, and you'll be cleaning it while a raptor eats you. Every night, hunter, every night.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -628,7 +628,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Some do, and the zhevra herds are thinner than they were when I first came to the Crossroads. I sell them the bows, and what they do after that is their own business, though I'd rather they left something for next year." } },
       choices = {
         { text = "The Crossroads should set limits on the hunting.", next = "BACK", reply = "Maybe they should, but Thork has more to worry about than zhevra. I'll mention it, for all the good it'll do.", fx = { align = { order = 1 } } },
-        { text = "A trader's job is trade. The hunters can answer for themselves.", next = "BACK", reply = "That's how I see it, though I'm not proud of it. I sell the bows, and the hunters answer to the land.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "A trader's job is trade. The hunters can answer for themselves.", next = "BACK", reply = "Aye, though I'm not proud of it. I sell the bows, and the hunters answer to the land.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -758,8 +758,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "No, but we do not know it. The Earth Mother gave us what we needed long before we met the orcs and their memories of the Silver Hand. I am curious what the Light asks of you, since nothing in this world gives without asking." } },
       choices = {
-        { text = "It asks me to protect the living. I do.", next = "BACK", reply = "Then the Earth Mother will smile on you, I think. Protecting the living is a good thing to be asked.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "It asks nothing. I take what I need.", next = "BACK", reply = "Then the Light is a generous master, or a careless one. I'd be wary of anything that gives without asking.", fx = { align = { light = -1 } } },
+        { text = "It asks me to protect the living. I do.", next = "BACK", reply = "The Earth Mother will smile on you, I think. Protecting the living is a good thing to be asked.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It asks nothing. I take what I need.", next = "BACK", reply = "The Light is a generous master, then, or a careless one. I'd be wary of anything that gives without asking.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -776,7 +776,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Digging, and blasting, and pulling things from the earth that should have stayed buried. The elders at Thunder Bluff want to know what they've found, and the dwarves want no one to see it, so any warrior who goes there will be met with more than words." } },
       choices = {
-        { text = "I'll go there and drive them out.", next = "BACK", reply = "Then go carefully, because the dwarves have guns and they dig deep. The elders will be glad to hear of it.", fx = { align = { order = 1 } } },
+        { text = "I'll go there and drive them out.", next = "BACK", reply = "Mind yourself, because the dwarves have guns and they dig deep. The elders will be glad to hear of it.", fx = { align = { order = 1 } } },
         { text = "Let them dig. It's not my business.", next = "BACK", reply = "Perhaps not, but the land will make it your business soon enough. The earth there groans louder every night.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -788,8 +788,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The quilboar and the dwarves have driven off the zhevra, so the lions have little to eat, and your {pet} should stay close to you out there. My wind riders spot a hungry lion long before you would." },
       },
       choices = {
-        { text = "I'll thin them carefully and leave the rest.", next = "BACK", reply = "That's the way of the hunter, and the Earth Mother will thank you. The plains need their lions as much as their zhevra.", fx = { align = { honor = 1 } } },
-        { text = "Lions are a threat. I'll clear the plains of them.", next = "BACK", reply = "Then the quilboar will have the plains to themselves, and that's worse. Thin them, hunter, but don't clear them.", fx = { align = { honor = -1 } } },
+        { text = "I'll thin them carefully and leave the rest.", next = "BACK", reply = "You hunt as a tauren hunts, and the Earth Mother will thank you. The plains need their lions as much as their zhevra.", fx = { align = { honor = 1 } } },
+        { text = "Lions are a threat. I'll clear the plains of them.", next = "BACK", reply = "And leave the plains to the quilboar? That's worse. Thin them, hunter, but don't clear them.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -808,7 +808,7 @@ P:NPC {
         { id = "xrogue_default", text = "That would be a kindness, because the dwarves dig deeper every season and they post guards who watch the sky for my riders. Count their guns and see what they carry out of the ground, and the elders at Thunder Bluff will hear of it on the next wind rider north." },
       },
       choices = {
-        { text = "They'll never know I was there. That's the point.", next = "BACK", reply = "That's the way, and the elders will be grateful. Count their guns, and come back unseen.", fx = { align = { honor = -1 } } },
+        { text = "They'll never know I was there. That's the point.", next = "BACK", reply = "Unseen is best, and the elders will be grateful. Count their guns, and come back unseen.", fx = { align = { honor = -1 } } },
         { text = "I'll watch, but if it comes to blows, I'll fight openly.", next = "BACK", reply = "If it comes to that, fight well and come home. The elders want answers, not more graves.", fx = { align = { honor = 1 } } },
         { text = "What troubles Camp Taurajo most?", next = "trouble" },
       },
@@ -956,7 +956,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They'd say no, and then hire you anyway. The Southsea pirates come up the beach often enough, and the bruisers can't be everywhere, so a warrior who stops by Ratchet can always find a fight, and usually some coin with it." } },
       choices = {
-        { text = "I'll fight for the town, Bragok, not just the coin.", next = "BACK", reply = "That's a warrior I can respect. Ratchet's goblins will pay you anyway, so you might as well feel good about it.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight for the town, Bragok, not just the coin.", next = "BACK", reply = "Now there's a warrior I can respect. Ratchet's goblins will pay you anyway, so you might as well feel good about it.", fx = { align = { honor = 1 } } },
         { text = "The coin's the only reason I'd fight for goblins.", next = "BACK", reply = "Honest, at least, and the goblins would agree with you. They don't fight for anything but coin either.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -974,7 +974,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I like the wind riders, and they like the sea air. The Horde needs a roost by the sea, and the goblins want our coin more than they want us gone. I don't like their prices or their smoke." } },
       choices = {
-        { text = "The Horde's needs come first. Your duty is here.", next = "BACK", reply = "That's how I see it, and that's why I'm still here. The smoke is a small price for the sea air.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Horde's needs come first. Your duty is here.", next = "BACK", reply = "First and always, and that's why I'm still here. The smoke is a small price for the sea air.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No roost is worth breathing goblin smoke. Move it.", next = "BACK", reply = "Move it where, the middle of the ocean? The Horde needs a roost here, and I'll stay until it doesn't.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -986,7 +986,7 @@ P:NPC {
       },
       choices = {
         { text = "Thieves are thieves, whoever they rob. I'll stop them.", next = "BACK", reply = "Ratchet's full of thieves of every stripe, so you'll be busy. Start with the pirates, and work your way down.", fx = { align = { honor = 1 } } },
-        { text = "I'd rather learn where it goes and take a share.", next = "BACK", reply = "That's a pirate's trade, and the bruisers would treat you like one. Mind yourself in this town.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather learn where it goes and take a share.", next = "BACK", reply = "Sounds like a pirate's trade to me, and the bruisers would treat you like one. Mind yourself in this town.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -996,7 +996,7 @@ P:NPC {
         { id = "xmage_default", text = "Home, and nowhere else: that's where a teleport takes you. My wind riders go wherever the Horde keeps a perch. You'll see the Barrens from above, too, and that view's cheaper than anything the goblins sell in this town." },
       },
       choices = {
-        { text = "Then I'll fly the Horde's way, and mind the droppings.", next = "BACK", reply = "Good, and you'll thank me when you see the view. The droppings are part of the ride, I'm afraid.", fx = { align = { order = 1 } } },
+        { text = "Then I'll fly the Horde's way, and mind the droppings.", next = "BACK", reply = "You'll thank me when you see the view. The droppings are part of the ride, I'm afraid.", fx = { align = { order = 1 } } },
         { text = "My way is faster, and I've no time for scenery.", next = "BACK", reply = "Then take your shortcut, mage, and miss the best part of the journey. The wind riders won't mind.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1008,7 +1008,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They've more sense than most orcs had when the Horde drank what the Legion poured for it, and that thing beside you is the reminder. I see the shame of it every time it looks at me. Dismiss it before you fly, and I'll not ask what you do with it on the ground." },
       },
       choices = {
-        { text = "I'll dismiss it. The beasts deserve that much.", next = "BACK", reply = "Good, and they'll carry you for it. That's all I ask of anyone.", fx = { align = { light = 1 } } },
+        { text = "I'll dismiss it. The beasts deserve that much.", next = "BACK", reply = "They'll carry you all the better for it. That's all I ask of anyone.", fx = { align = { light = 1 } } },
         { text = "What's mine stays. Your beasts can learn.", next = "BACK", reply = "They won't learn, and you'll fall. Dismiss it, or walk to Orgrimmar.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1098,7 +1098,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "It belonged to a knight of the Silver Hand, back before the plague, or so the seller told me. Now it can belong to a dead knight with the Light, which is poetic, and poetry costs extra. Interested?" } },
       choices = {
-        { text = "No. A dead knight's hammer belongs in his grave.", next = "BACK", reply = "That's a noble thought, pal, and a terrible business plan. I'll keep it on the rack for someone less sentimental.", fx = { align = { honor = 1 } } },
+        { text = "No. A dead knight's hammer belongs in his grave.", next = "BACK", reply = "Noble thought, pal, and a terrible business plan. I'll keep it on the rack for someone less sentimental.", fx = { align = { honor = 1 } } },
         { text = "I'll take it, but I'm not paying for the poetry.", next = "BACK", reply = "No poetry, huh? Fine, pal, I'll knock a little off, but only because you've got good taste.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

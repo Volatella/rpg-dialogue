@@ -22,7 +22,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Limited Immunity, best plate in Old Town. Mind the stand by the door; it falls over if you look at it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are you? Good steel brings folk back, or so I tell myself." },
+    { id = "g_back", when = { metBefore = true }, text = "Good steel brings folk back, or so I tell myself." },
     { id = "g_nelf", when = { race = "NightElf" }, text = "Something you need? Say it plainly, if you please, and spare me the moonlight." },
     { id = "g_nelf_soft", when = { race = "NightElf", heardLine = "osric_strang.xh_listen" },
       text = "Ah, it's you. Come in, then. I've not changed my mind about much, but I've stopped scowling at the door." },

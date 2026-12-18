@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They mind everythin' about the marsh, an' the spirits most of all, I'd wager. Gryphons are mountain birds, same as us, an' a swamp's no place for either." } },
       choices = {
         { text = "Mountain or marsh, every land has spirits worth respecting.", next = "BACK", reply = "Aye, ye'd know better than me, bein' a shaman. I'll leave a wee bit o' fish out for them tonight, if it'll keep the birds calmer.", fx = { align = { order = -1 } } },
-        { text = "Aye. A dwarf belongs in stone, not this mud.", next = "BACK", reply = "That's the truest thing anyone's said tae me since I landed on this island. Stone, an' a cold wind, an' no mud at all, that's where we belong.", fx = { align = { order = 1 } } },
+        { text = "Aye. A dwarf belongs in stone, not this mud.", next = "BACK", reply = "Truest thing anyone's said tae me since I landed on this island! Stone, an' a cold wind, an' no mud at all, that's where we belong.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -55,7 +55,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They'd like to, and they'd come back stinking of crocolisk, so I feed them fish off the boats instead. A gryphon that learns to hunt the shallows starts diving at every log, and some of those logs bite back. {pet} had better keep its head down near the roost, because my old hen has snatched hares from men's arms." },
       },
       choices = {
-        { text = "Keep them fed and disciplined. That's how a roost runs.", next = "BACK", reply = "That's how my father ran his roost, an' his father before him. Three generations, an' nae bird ever flew off on us.", fx = { align = { order = 1 } } },
+        { text = "Keep them fed and disciplined. That's how a roost runs.", next = "BACK", reply = "My father ran his roost that way, an' his father before him. Three generations, an' nae bird ever flew off on us.", fx = { align = { order = 1 } } },
         { text = "Let them hunt. A gryphon ought to be wild.", next = "BACK", reply = "They ought tae be, in the mountains, aye. But the marsh is full o' things that bite back, an' I'd rather they were wild somewhere else.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -252,7 +252,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Ask any sergeant in Theramore whether he'd rather have a full company or a fed one, and he'll tell you they're the same thing. A man on hard bread fights for an hour, but a man on tortoise soup fights till supper, and then he wants seconds." } },
       choices = {
-        { text = "Feed the line and it holds. You're right, Morgan.", next = "BACK", reply = "That's the whole of it, and I'll have it carved over my door someday. Ask any sergeant which he'd rather lose, his cook or his whetstone.", fx = { align = { order = 1 } } },
+        { text = "Feed the line and it holds. You're right, Morgan.", next = "BACK", reply = "There's the whole of it, and I'll have it carved over my door someday. Ask any sergeant which he'd rather lose, his cook or his whetstone.", fx = { align = { order = 1 } } },
         { text = "A real warrior fights the same hungry or full.", next = "BACK", reply = "You've never stood a double watch on hard bread, friend. Try my soup first, and tell me if you still believe it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -264,7 +264,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Along the shore south of the island, where the mudrocks haul out to sun themselves, though they've grown wise to the soldiers I send. It takes a hunter's patience, because a tortoise with its head in its shell can wait you out till nightfall. Keep {pet} away from the shell pile out back, or it'll crack a tooth." },
       },
       choices = {
-        { text = "Take only what the kitchen needs. Leave the rest be.", next = "BACK", reply = "That's the way to do it, and the mudrocks will thank you, if tortoises thank anyone. There'll be soup enough either way.", fx = { align = { light = 1 } } },
+        { text = "Take only what the kitchen needs. Leave the rest be.", next = "BACK", reply = "The mudrocks will thank you, if tortoises thank anyone. There'll be soup enough either way.", fx = { align = { light = 1 } } },
         { text = "Hunt them out. There are plenty more where those came from.", next = "BACK", reply = "There are, and they've grown wise, as I said. Hunt them out, and you'll find the beach empty by summer.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -300,7 +300,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Crab and crocolisk, mostly, and tubers from the wet ground north of the city that taste like dirt until you boil them twice. When the boats are late, it's the marsh that feeds this island, and I don't let anyone forget it." } },
       choices = {
-        { text = "Take only what you need. The marsh must last.", next = "BACK", reply = "That's the rule in my kitchen, and I'll not break it. A basket of crabs a day and not a claw more, whatever the quartermaster says.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Take only what you need. The marsh must last.", next = "BACK", reply = "My kitchen keeps the same rule, and I'll not break it. A basket of crabs a day and not a claw more, whatever the quartermaster says.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Feed the city first. The marsh has plenty.", next = "BACK", reply = "Plenty, but not endless, and I've seen the crabs grow scarce. The city first, yes, but the marsh second.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -321,7 +321,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Once, and it ate a whole wheel of cheese before its master noticed, and then it tried to blame the cat. Your {pet} is looking at my cheese right now, so I'll tell you what I told him, which is that you'll pay for anything it touches and you'll wash every pot." },
       },
       choices = {
-        { text = "I'll keep my little one out of your kitchen, Morgan.", next = "BACK", reply = "Thank you, the cheese and I both appreciate it. The cat's still not forgiven anyone.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my little one out of your kitchen, Morgan.", next = "BACK", reply = "The cheese and I both appreciate it. The cat's still not forgiven anyone.", fx = { align = { order = 1 } } },
         { text = "If he's hungry, he eats. That's how it works.", next = "BACK", reply = "Then he can pay for the cheese and wash the pots, same as the last one. That's how it works in my kitchen.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -533,7 +533,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Spider bites from the marsh, mostly, and a few arrows that came back from the Bloodfen tipped with something nasty. I treat them in order of how soon they'll kill, and I write down every one, because a poison you've seen twice is half beaten." } },
       choices = {
-        { text = "I'll bring you what I learn about the Bloodfen poisons.", next = "BACK", reply = "Thank you, that would help more than you'd know. A poison you've seen twice is half beaten, as I said.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll bring you what I learn about the Bloodfen poisons.", next = "BACK", reply = "That would help more than you'd know. A poison you've seen twice is half beaten, as I said.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Knowing poison is knowing how to use it. I keep mine.", next = "BACK", reply = "Then I'll have to learn it from the patients, as usual. Keep yours, but don't make me treat it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Doctor.", next = "BACK" },
       },
@@ -630,7 +630,7 @@ P:NPC {
         { id = "th_default", text = "Hard, and it should be. The day it stops being hard is the day you should put the needle down, because you've stopped seeing them as men." },
       },
       choices = {
-        { text = "Every life should be fought for, whatever the odds.", next = "BACK", reply = "That's how I was trained, and how I try to work. Some days the odds win, but I'll not stop fighting them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every life should be fought for, whatever the odds.", next = "BACK", reply = "I was trained that way, and I try to work that way. Some days the odds win, but I'll not stop fighting them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some can't be saved, and wasting time kills others.", next = "BACK", reply = "That's the hardest truth in my trade, and it's true. I hope you never have to make that choice yourself.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

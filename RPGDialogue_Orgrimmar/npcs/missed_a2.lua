@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "Honour belongs to the one who swings the axe.", next = "BACK", reply = "Hmph. Then I will keep forging, and you can keep the honour.", fx = { align = { honor = 1 } } },
-        { text = "Honour is in the work, whatever the work is.", next = "BACK", reply = "That is the truest thing anyone has said at this fire in a month.", fx = { align = { honor = -1 } } },
+        { text = "Honour is in the work, whatever the work is.", next = "BACK", reply = "Truer words haven't been said at this fire in a month.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -331,7 +331,7 @@ P:NPC {
         { id = "x4_under2_1", text = "There is ore everywhere fire has run, and that chasm is full of fire. But no vein is worth a cultist's knife in your back, {class}, and I sell picks to the living, not the dead." },
       },
       choices = {
-        { text = "A good vein is worth any risk.", next = "BACK", reply = "That is what every buried miner thought. Buy a spare pick at least.", fx = { trait = { brave = 1 } } },
+        { text = "A good vein is worth any risk.", next = "BACK", reply = "Every buried miner thought so. Buy a spare pick at least.", fx = { trait = { brave = 1 } } },
         { text = "I'll leave it to the warriors to clear first.", next = "BACK", reply = "Wise. Let them bleed for it, and then you can dig.", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -691,8 +691,8 @@ P:NPC {
         { id = "x4_warsong2_1", text = "Shoulder straps with an extra loop for a horn, so the camps can call each other when the Sentinels come. Some of the grunts say we have no right to that forest, and some say every tree is Horde timber now, and I make harnesses for both." },
       },
       choices = {
-        { text = "The Horde needs that timber to survive.", next = "BACK", reply = "That is what Grom's people say, and they are the ones bleeding for it.", fx = { align = { order = 1 } } },
-        { text = "We took that forest by force. That's no right.", next = "BACK", reply = "Maybe so, but the grunts cutting it still need straps, and I will not let them go without.", fx = { align = { order = -1 } } },
+        { text = "The Horde needs that timber to survive.", next = "BACK", reply = "Grom's people say so, and they are the ones bleeding for it.", fx = { align = { order = 1 } } },
+        { text = "We took that forest by force. That's no right.", next = "BACK", reply = "Perhaps, but the grunts cutting it still need straps, and I will not let them go without.", fx = { align = { order = -1 } } },
         { text = "I make no judgment on it.", next = "BACK" },
       },
     },

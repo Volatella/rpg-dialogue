@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_op_light", when = { gossip = { topic = "the_light", stance = "doubt" } }, text = "Brother Nimetz says you don't put much stock in prayer. I don't either, some days, but don't tell him I agreed with you; he takes it hard." },
     { id = "g_halt", text = "Stop there and state your business. If you're one of the Colonel's, you won't be walking out of this camp." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned. We've few enough friends this far from Stormwind." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'd wondered if Kurzen had you. We've few enough friends out here, so I'm glad to be wrong." },
+    { id = "g_away", when = { away = 14 }, text = "I'd wondered if Kurzen had you, after {away} without word. We've few enough friends out here, so I'm glad to be wrong." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown harder since we last spoke, and it shows. That's what this jungle does to the ones it doesn't kill." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "My men say you were caught in a lie in this camp. We left the Colonel because of lies, so you'll understand why I'm asking you not to." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into one of my men. They had enough of that from Kurzen, so ease off." },
@@ -81,7 +81,7 @@ P:NPC {
       lines = { { id = "xcl_zg_default", text = "Safer, maybe, but this jungle never forgets anything, and a troll empire doesn't go quiet because one god dies. Kurzen came here to fight trolls, remember, and somewhere along the way the jungle turned him into something I had to walk away from." } },
       choices = {
         { text = "Then strike the trolls while they're reeling. Stormwind should march now.", next = "BACK", reply = "Bury the men who marched first, then tell me that. Stormwind can't spare an army for this jungle, and I won't ask it to.", fx = { align = { honor = -1 } } },
-        { text = "Let them bury their dead. We came here for Kurzen, not a slaughter.", next = "BACK", reply = "Thank you, because that's what I've been trying to tell my own men. Kurzen first, and let the trolls mourn in peace.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Let them bury their dead. We came here for Kurzen, not a slaughter.", next = "BACK", reply = "Finally, someone says what I've been trying to tell my own men. Kurzen first, and let the trolls mourn in peace.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Do you think the trolls had a hand in Kurzen's madness?", next = "xcl_zg2" },
       },
     },
@@ -282,7 +282,7 @@ P:NPC {
         { id = "lw_default", text = "That's kind of you, but wait until it's over. I'd rather they read one report than two." },
       },
       choices = {
-        { text = "Understood.", next = "BACK", reply = "Thank you, I'll keep the list and the letters close. When it's done, they'll get one report and a proper account of how their sons fought.", fx = { align = { order = 1 } } },
+        { text = "Understood.", next = "BACK", reply = "I'll keep the list and the letters close. When it's done, they'll get one report and a proper account of how their sons fought.", fx = { align = { order = 1 } } },
         { text = "Their families shouldn't have to wait for word.", next = "BACK", reply = "No, they shouldn't, and you're right to say it. Still, I'd rather send them a whole truth than half of one and a promise.", fx = { align = { order = -1 } } },
       },
     },
@@ -318,7 +318,7 @@ P:NPC {
         { id = "ia_default", text = "Whatever a lieutenant does in a jungle with no court and no captain. I'd rather not decide that tonight." },
       },
       choices = {
-        { text = "Hand him to Stormwind's justice.", next = "BACK", reply = "That's the right answer, and the one I'll give if I'm still standing when it's over. Stormwind's courts are slow, but they're better than a rope in the jungle.", fx = { align = { order = 2 } } },
+        { text = "Hand him to Stormwind's justice.", next = "BACK", reply = "The right answer, and the one I'll give if I'm still standing when it's over. Stormwind's courts are slow, but they're better than a rope in the jungle.", fx = { align = { order = 2 } } },
         { text = "Thorsen nearly died. Let him decide.", next = "BACK", reply = "Thorsen's earned that right, and I'll ask him when he's fit to answer. He's a better man than I am, so he may surprise us both.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
       },
     },
@@ -400,7 +400,7 @@ P:NPC {
     priest_dead = {
       lines = { { id = "pd_default", text = "We buried them without a priest; Nimetz was busy with the living, and I said what words I could remember. Would you? The graves are past the tents, and the men would like to see it done properly." } },
       choices = {
-        { text = "I'll go tonight.", next = "BACK", reply = "Thank you, truly. The men won't say it, but they'll sleep better knowing someone did it properly.", fx = { affinity = 3, align = { light = 2 }, standing = { rebel_camp = 2 }, trait = { pious = 1 } } },
+        { text = "I'll go tonight.", next = "BACK", reply = "The men won't say it, but they'll sleep better knowing someone did it properly. I won't forget this.", fx = { affinity = 3, align = { light = 2 }, standing = { rebel_camp = 2 }, trait = { pious = 1 } } },
         { text = "Words over graves won't help anyone now.", next = "BACK", reply = "They might help the living who stand over them. I'll not ask again, but I'll say the words myself if no one else will.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -433,7 +433,7 @@ P:NPC {
       choices = {
         { text = "Then let me find your informant.", next = "informant" },
         { text = "Watch me all you like. I'm on your side.", next = "BACK", reply = "I appreciate that, and I hope it's true. Forgive me if I'm still careful, because careful is all that's kept us alive.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Trust no one, Lieutenant. Me included.", next = "BACK", reply = "That's the most honest thing anyone's said to me in weeks. I'll take your advice, and I'll be watching you too.", fx = { align = { honor = -1 }, trait = { skeptical = 1 } } },
+        { text = "Trust no one, Lieutenant. Me included.", next = "BACK", reply = "Most honest thing anyone's said to me in weeks. I'll take your advice, and I'll be watching you too.", fx = { align = { honor = -1 }, trait = { skeptical = 1 } } },
       },
     },
     k_hunter = {
@@ -690,7 +690,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Anything Kurzen's men might have eaten or brewed, because I wonder whether some of the madness came out of a pot rather than a curse. The trolls know which leaves turn a man's mind, and somebody may have learned it from them. And watch what {pet} eats out there, because the beasts may know those leaves before we do." },
       },
       choices = {
-        { text = "If it's poison, it can be cured. I'll help you find it.", next = "BACK", reply = "Thank you, friend, I'll take any help I can get. A poison has a cure, but madness has only prayers.", fx = { align = { light = 1 } } },
+        { text = "If it's poison, it can be cured. I'll help you find it.", next = "BACK", reply = "Bless you, friend, I'll take any help I can get. A poison has a cure, but madness has only prayers.", fx = { align = { light = 1 } } },
         { text = "Mad soldiers are dangerous. Better to put them down than cure them.", next = "BACK", reply = "Dangerous, yes, and I'd not ask you to risk your life for them. But every soldier I can bring back is one less we have to bury.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -720,7 +720,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Traces of the elixir Kurzen's medicine men hand out to their soldiers, which makes a frightened man brave and a brave man reckless. A rogue might think it a fine thing to carry into a fight, but I watched one of Kurzen's men on it wade out to fight a river crocolisk bare-handed, and we buried what the crocolisk left." } },
       choices = {
-        { text = "I'll leave it alone, Brother. It's your study.", next = "BACK", reply = "Thank you, friend, I'd rather it stayed in the flask than in someone's belly. Courage that comes from a bottle never lasts.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll leave it alone, Brother. It's your study.", next = "BACK", reply = "Better it stays in the flask than in someone's belly, friend. Courage that comes from a bottle never lasts.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little courage in a bottle might be useful, Brother.", next = "BACK", reply = "Kurzen's medicine men said so too, and look what came of it. I'll keep it under lock, if it's all the same to you.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
@@ -848,7 +848,7 @@ P:NPC {
     men_doren = {
       lines = { { id = "md_default", text = "He carries every man in this camp on his back and won't let any of us carry a scrap of him, though you didn't hear that from me." } },
       choices = {
-        { text = "I won't.", next = "BACK", reply = "Thank you, friend, he has enough to carry without my worrying added to it. He'll be all right, I think, if we get him home.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I won't.", next = "BACK", reply = "Light keep you, friend, he has enough to carry without my worrying added to it. He'll be all right, I think, if we get him home.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He ought to hear it, and I'll tell him myself.", next = "BACK", reply = "Please don't, he'd only shoulder it with the rest and say nothing. Let him think nobody's noticed, it's kinder.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1018,7 +1018,7 @@ P:NPC {
         { text = "How were you found out?", next = "betrayed" },
         { text = "You can talk to me. I'm good at going unseen too.", next = "rogue", when = { class = { "ROGUE", "HUNTER" } } },
         { text = "What did you see inside Kurzen's camp, Thorsen?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
-        { text = "I'll help you.", next = "END", reply = "Thank you, I'll take any help I can get. Keep your voice low and your eyes on the trees, and the Light keep you.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "I'll help you.", next = "END", reply = "Any help is welcome out here. Keep your voice low and your eyes on the trees, and the Light keep you.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Kurzen's war isn't mine, Private, and I'll stay out of it.", next = "END", reply = "I don't blame you, it's no war anyone should want. Keep your voice down on your way out, and stay clear of the Colonel's men.", fx = { align = { order = -1 } } },
         { text = "I'm a soldier, Private. What did they do to you?", next = "k_warrior", when = { class = { "WARRIOR", "PALADIN" } } },
         { text = "Why did Kurzen's men fear magic so much, Thorsen?", next = "xmage", when = { class = "MAGE" } },

@@ -61,7 +61,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I never have enough, and they're never fast enough. Your spirits won't carry timber, so I'll count you as one more pair of hands." } },
       choices = {
-        { text = "Count me as one more pair, Raelen. I'll keep the pace.", next = "BACK", reply = "Good, and I'll hold you to it. The axes are by the shed.", fx = { align = { order = 1 } } },
+        { text = "Count me as one more pair, Raelen. I'll keep the pace.", next = "BACK", reply = "I'll hold you to it. The axes are by the shed.", fx = { align = { order = 1 } } },
         { text = "Deadlines can wait. Workers need rest.", next = "BACK", reply = "Tell that to Stormwind, friend, because they don't wait. My lads rest when the order's in.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Fewer orders, and Stormwind isn't sending fewer, because the city's still rebuilding everything the orcs burned. Bring me a royal decree and I'll cut half as many, but I'm not holding my breath." } },
       choices = {
         { text = "Then I'll take it to Stormwind properly, through the right hands.", next = "BACK", reply = "If you can manage that, I'll eat my own hat. Go on, then, and tell me how it goes.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Decrees take too long. The forest can't wait on kings.", next = "BACK", reply = "Then the forest will keep waiting, and so will I. Until then the order stands.", fx = { align = { order = -1 } } },
+        { text = "Decrees take too long. The forest can't wait on kings.", next = "BACK", reply = "The forest will keep waiting, and so will I. Until then the order stands.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -91,8 +91,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Fight the bears, and then cut the wood, if you've an arm left, because the order's due and my lads are scared. I'd pay you for one and thank you for the other." } },
       choices = {
-        { text = "I'll clear the bears and help with the wood.", next = "BACK", reply = "Good, and I'll pay you for the first and thank you for the second. The bears are north of the camp.", fx = { align = { honor = 1 } } },
-        { text = "I'll fight the bears. Your lads can cut their own wood.", next = "BACK", reply = "Fair enough, and I'll pay you for that much. My lads will cut once the bears are gone.", fx = { align = { honor = -1 } } },
+        { text = "I'll clear the bears and help with the wood.", next = "BACK", reply = "Then I'll pay you for the first and be grateful for the second. The bears are north of the camp.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight the bears. Your lads can cut their own wood.", next = "BACK", reply = "Suits me, and I'll pay you for that much. My lads will cut once the bears are gone.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -198,7 +198,7 @@ P:NPC {
         { id = "rw_default", text = "Tell him the bears are east of him, east! And ask whether the army owns a map, because I'd buy them one if they'd use it." },
       },
       choices = {
-        { text = "East, and a map. I'll tell him both, word for word.", next = "BACK", reply = "Thank you. If he still marches west after that, I'll go and turn him round myself.", fx = { affinity = 1 } },
+        { text = "East, and a map. I'll tell him both, word for word.", next = "BACK", reply = "Much obliged. If he still marches west after that, I'll go and turn him round myself.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -259,7 +259,7 @@ P:NPC {
         { id = "p_default", text = "Can you do it without stopping them? No? Then be quick about it at the midday break, and bless the axes while you're there, because they need it more." },
       },
       choices = {
-        { text = "Axes and men, both.", next = "BACK", reply = "Good, and quick about it. The axes are by the shed.", fx = { affinity = 2, align = { light = 1 }, standing = { eastvale = 1 } } },
+        { text = "Axes and men, both.", next = "BACK", reply = "Both, and quick about it. The axes are by the shed.", fx = { affinity = 2, align = { light = 1 }, standing = { eastvale = 1 } } },
         { text = "The men first, and then your deadline.", next = "BACK", reply = "The men first, aye, and I'll not argue with a priest. Be quick about it, though.", fx = { align = { light = 1 }, affinity = -1 } },
       },
     },

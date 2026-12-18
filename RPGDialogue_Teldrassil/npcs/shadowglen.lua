@@ -22,7 +22,7 @@ P:NPC {
       text = "My human friend! The orchard you asked about is in bloom, and I thought of you when the first petals opened." },
     { id = "g_glade", text = "Look at the light through the leaves. Every morning it's new, and after more centuries than I can count, I am still glad of it." },
     { id = "g_back", when = { metBefore = true }, text = "In the glade again. Does it still take your breath? It still takes mine." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away from the glade {away}, and the cubs have grown in that time, just as you have. Come and look at the light with me." },
+    { id = "g_away", when = { away = 14 }, text = "Away from the glade {away}, and the cubs have grown in that time, just as you have. Come and look at the light with me." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You were so new when you first stood in this glade, and look at you now! It does my heart good to see one of Shadowglen's young grown so strong." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk in the glade these past days. That pleases me more than I can say, and the cubs would agree if they could." },
   },
@@ -48,7 +48,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do your sisters disagree?", next = "hu_view2" },
-        { text = "That sounds like admiration and pity in one breath.", next = "BACK", reply = "It is both, and I have stopped trying to separate them. Something that brave and that brief deserves both." },
+        { text = "That sounds like admiration and pity in one breath.", next = "BACK", reply = "Both, and I have stopped trying to separate them. Something that brave and that brief deserves both." },
         { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Every season, because I ask the young ones to cull grells and nightsabers that only want to live as we do. I pray over the glade each evening and ask Elune to forgive what the balance requires of us." } },
       choices = {
-        { text = "Then I'll pray for the glade's creatures as well.", next = "BACK", reply = "Thank you, {class}, for they deserve it as much as anyone. I pray for them too, every night.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll pray for the glade's creatures as well.", next = "BACK", reply = "They deserve it as much as anyone, {class}. I pray for them too, every night.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Beasts don't need prayers, Conservator, and the balance is enough.", next = "BACK", reply = "Perhaps they do not, but I need them, after the cull. The balance does not ease my conscience.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Conservator.", next = "BACK" },
       },
@@ -123,7 +123,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Evil is a big word for a small glade, and I won't spend it here. The grells are a nuisance and the Webwood spiders are worse, but they're only creatures out of balance, so cull them cleanly and don't make a crusade of it." } },
       choices = {
-        { text = "I'll do what the balance needs and nothing more.", next = "BACK", reply = "That is exactly the help the glade needs. I am grateful for it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll do what the balance needs and nothing more.", next = "BACK", reply = "The glade needs exactly that help. I am grateful for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If it threatens your young ones, I'll judge it myself.", next = "BACK", reply = "Then judge carefully, and come to me first if you are unsure. The young ones are my charge as well as yours.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
@@ -153,7 +153,7 @@ P:NPC {
         { id = "xro_nightelf", when = { race = "NightElf" }, text = "You have the stillness of a hunter, child, and Shadowglen's creatures are not your enemies, only the glade's overflow. Thin them as much as the balance needs, and no more." },
       },
       choices = {
-        { text = "Only as many as you ask, Conservator.", next = "BACK", reply = "That is all I ask of anyone who hunts here, and more than most young ones manage. Bring me a count when you are done.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Only as many as you ask, Conservator.", next = "BACK", reply = "I ask no more of anyone who hunts here, and more than most young ones manage. Bring me a count when you are done.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever I hunt, I'll hunt my own way.", next = "BACK", reply = "Then hunt as I ask, at least, even if you do it your own way. The glade does not care how, only how many.", fx = { align = { honor = -1 } } },
         { text = "I'm not sure what the balance asks of me.", next = "balance" },
       },
@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "Forbid the cave outright. Rules would have spared him.", next = "BACK", reply = "A conservator's word carries weight here, and I may yet give it. You think like one who has seen what disorder costs.", fx = { align = { order = 1 } } },
-        { text = "He'll learn more from the scare than from any rule.", next = "BACK", reply = "That is the druid's view, and I hold it more often than not. Iverron will not wander there again, of that I am sure.", fx = { align = { order = -1 } } },
+        { text = "He'll learn more from the scare than from any rule.", next = "BACK", reply = "A druid's view, and I hold it more often than not. Iverron will not wander there again, of that I am sure.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that.", next = "BACK", reply = "Do, and teach it to others when you can. It is the oldest lesson of the kaldorei.", fx = { affinity = 2, align = { light = 1 }, learn = { "cenarion_circle" } } },
-        { text = "The strong take what they can, and that's the forest's way too.", next = "BACK", reply = "It is the forest's way, and it is how forests die. Ask any druid who walked Hyjal after the burning.", fx = { align = { light = -1 } } },
+        { text = "The strong take what they can, and that's the forest's way too.", next = "BACK", reply = "The forest's way, yes, and it is how forests die. Ask any druid who walked Hyjal after the burning.", fx = { align = { light = -1 } } },
         { text = "Even if it means killing?", next = "balance_kill" },
       },
     },
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "bk_default", text = "Even then. Killing for balance is a sorrow, but killing for pleasure is where corruption begins, so learn the difference here while it's easy to see." } },
       choices = {
         { text = "A necessary sorrow, then.", next = "BACK", reply = "A necessary sorrow, yes, and you have learned it faster than most. Keep it close.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Hunting needs no excuse, since it's the oldest thing in the forest.", next = "BACK", reply = "It is the oldest thing, and it still needs a reason. Without one, it is only killing.", fx = { align = { order = -1 } } },
+        { text = "Hunting needs no excuse, since it's the oldest thing in the forest.", next = "BACK", reply = "The oldest thing, yes, and it still needs a reason. Without one, it is only killing.", fx = { align = { order = -1 } } },
         { text = "I'll try to tell them apart.", next = "BACK", fx = { trait = { kind = 1 } } },
       },
     },
@@ -369,7 +369,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I believe so, with all my heart. The old tree is wiser than we know. Your spirits might hear its answer." } },
       choices = {
-        { text = "Then I will speak with respect, Melithar.", next = "BACK", reply = "Thank you, and Aldrassil will be glad of it, I think. It has been listening for a very long time.", fx = { align = { order = 1 } } },
+        { text = "Then I will speak with respect, Melithar.", next = "BACK", reply = "Aldrassil will be glad of it, I think. It has been listening for a very long time.", fx = { align = { order = 1 } } },
         { text = "A tree is a tree. It does not listen.", next = "BACK", reply = "You have not sat with it long enough. Come back in a few hundred years and tell me so again.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -408,7 +408,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the beasts of the glade are neighbours rather than targets, until the Conservator asks for them to be thinned. Your {pet} has the look of something that grew up beneath good roots, so bring it past Aldrassil now and then." },
       },
       choices = {
-        { text = "Only what the Conservator asks, and no more.", next = "BACK", reply = "Then the Conservator will be glad of you, and so will I. The balance is a delicate thing.", fx = { align = { order = 1 } } },
+        { text = "Only what the Conservator asks, and no more.", next = "BACK", reply = "The Conservator will be glad of you, and so will I. The balance is a delicate thing.", fx = { align = { order = 1 } } },
         { text = "The forest has plenty. I'll take what I need.", next = "BACK", reply = "There is plenty, for now, but plenty does not last. The boars stripped the eastern slope bare last spring, and it has not grown back.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -571,7 +571,7 @@ P:NPC {
   greetings = {
     { id = "g_aldrassil", text = "Welcome to the top of Aldrassil. From here you can see most of Shadowglen, and it looks small from up here, though it isn't." },
     { id = "g_back", when = { metBefore = true }, text = "You've made the climb again. I always have time for those who climb." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I watched the path for you more than once. Come, the view from Aldrassil hasn't changed, though you may have." },
+    { id = "g_away", when = { away = 14 }, text = "More than once in {away} I watched the path for you. Come, the view from Aldrassil hasn't changed, though you may have." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "It has been {away} since you walked down this tree, and you've climbed back up as something more than you were. This is what I hope for, every time one of you leaves." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much since you first made this climb, young one. Shadowglen looks smaller from up here, and so, I suspect, does the world to you now." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the glade has spoken warmly of you, and those words climb all the way up Aldrassil. I'm glad to hear them." },
@@ -632,7 +632,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Brighter, and kinder, as though Elune leaned a little closer to the young ones beneath her. Whatever you pray to, {class}, I think you'll find it easier up here, where the wind carries the words away gently." } },
       choices = {
-        { text = "Then I'll say a prayer here before I go down.", next = "BACK", reply = "Thank you, {class}, and Elune will hear it, wherever you go. The young ones will be glad of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll say a prayer here before I go down.", next = "BACK", reply = "Elune will hear it, {class}, wherever you go. The young ones will be glad of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The moon's the same from anywhere, and height won't help a prayer.", next = "BACK", reply = "Perhaps it does not, but the young ones believe it does, and that is enough for me. Pray anyway.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -663,7 +663,7 @@ P:NPC {
         { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "Once, and longer and harder than your people can imagine, at the foot of Hyjal and in the ruins of our own cities. And you bring one of them here, to stand before me in Shadowglen and look at me with the same eyes I saw then, so there is no welcome for you while it lingers." },
       },
       choices = {
-        { text = "Then I'll turn it against the Legion, never for it.", next = "BACK", reply = "Then the Legion will learn to fear you, and I will be glad of it. Never forget which side you stand on.", fx = { align = { light = 1 } } },
+        { text = "Then I'll turn it against the Legion, never for it.", next = "BACK", reply = "The Legion will learn to fear you, and I will be glad of it. Never forget which side you stand on.", fx = { align = { light = 1 } } },
         { text = "Your war is over. Mine is only beginning.", next = "BACK", reply = "Mine will never be over, not while I remember Hyjal. I hope yours ends better than it began.", fx = { align = { light = -1 } } },
         { text = "What happened at Hyjal?", next = "hyjal" },
       },
@@ -693,8 +693,8 @@ P:NPC {
           text = "Whatever the glade has too much of, as Ilthalaine will tell you, and I've seen the sabers in the paddock let you close, which is a good start. When you're grown into that bow, Jocaste in the Enclave will teach you to keep a companion of your own." },
       },
       choices = {
-        { text = "I'll take only what's needed.", next = "BACK", reply = "Then the Conservator will be glad of you. Start near the moonwell, where the young sabers have grown too bold.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "The strong eat. That's the forest's way too.", next = "BACK", reply = "It is the forest's way, until the forest runs out. Take less, and the strong will eat for longer.", fx = { align = { order = -1 } } },
+        { text = "I'll take only what's needed.", next = "BACK", reply = "That is all the Conservator asks. Start near the moonwell, where the young sabers have grown too bold.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The strong eat. That's the forest's way too.", next = "BACK", reply = "Until the forest runs out. Take less, and the strong will eat for longer.", fx = { align = { order = -1 } } },
       },
     },
     rogue_tn = {
@@ -780,7 +780,7 @@ P:NPC {
         { id = "tnmr_default", text = "Never. The Legion would have taken the world. A few centuries of life in exchange for the whole of Azeroth is a bargain any of us would make again. But the young ones who never knew the old way do not always understand what was given." },
       },
       choices = {
-        { text = "Then tell them.", next = "BACK", reply = "That is why I sit on this branch and talk to everyone who climbs it.", fx = { affinity = 1 } },
+        { text = "Then tell them.", next = "BACK", reply = "Why else would I sit on this branch and talk to everyone who climbs it.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -818,7 +818,7 @@ P:NPC {
       },
       choices = {
         { text = "Thank you.", next = "BACK", reply = "You are welcome, and may Elune walk with you down the tree. Come back and tell us what you find.", fx = { affinity = 2, align = { light = 1 }, standing = { shadowglen = 1 } } },
-        { text = "I'll go, but I'll make my own way, blessing or not.", next = "BACK", reply = "Then go with it anyway, whether you want it or not. Elune does not ask permission.", fx = { align = { order = -1 } } },
+        { text = "I'll go, but I'll make my own way, blessing or not.", next = "BACK", reply = "Go with it anyway, whether you want it or not. Elune does not ask permission.", fx = { align = { order = -1 } } },
         { text = "You make it sound as if parts of the tree are sick.", next = "sick" },
       },
     },
@@ -1066,7 +1066,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Iverron gets into trouble every time he goes near that cave, the fool, and I worry. Perhaps your spirits could watch over him." } },
       choices = {
-        { text = "I'll help him, Dirania. He's lucky to have a friend like you.", next = "BACK", reply = "Thank you, and he will be glad of it, though he will not say so. He never does.", fx = { align = { honor = 1 } } },
+        { text = "I'll help him, Dirania. He's lucky to have a friend like you.", next = "BACK", reply = "He will be glad of it, though he will not say so. He never does.", fx = { align = { honor = 1 } } },
         { text = "Let him learn his lesson.", next = "BACK", reply = "He has learned it a dozen times already, and he never remembers. Please help him anyway.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1146,7 +1146,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd rather you went yourself, if you don't mind my saying, because Iverron would faint clean away if that thing came to fetch him. It's already been eyeing my herb basket, so take it with you and bring back what he needs for the antidote, and I'll not ask what helped you do it." },
       },
       choices = {
-        { text = "I'll go myself. Iverron's had enough fright.", next = "BACK", reply = "Thank you, and he will be so glad of it. He has had a very bad week.", fx = { align = { honor = 1 } } },
+        { text = "I'll go myself. Iverron's had enough fright.", next = "BACK", reply = "Oh, he will be so glad of it. He has had a very bad week.", fx = { align = { honor = 1 } } },
         { text = "My companion will go. Iverron can faint.", next = "BACK", reply = "He will, and then he will tell the whole of Shadowglen about it. Please go yourself.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1281,7 +1281,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Distance, mostly, since the cubs bite. I prefer to keep it. Your spirits might not mind the bites." } },
       choices = {
-        { text = "Study them carefully, Gilshalan. Caution is wise.", next = "BACK", reply = "Thank you, and I will be careful, I promise. The bites are very unpleasant.", fx = { align = { honor = 1 } } },
+        { text = "Study them carefully, Gilshalan. Caution is wise.", next = "BACK", reply = "I will be careful, I promise. The bites are very unpleasant.", fx = { align = { honor = 1 } } },
         { text = "Get closer. You will learn more.", next = "BACK", reply = "Easy for you to say, but I would rather learn from a distance than from a bite. Perhaps you could go closer for me.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1300,7 +1300,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Every step, I should think, through the stone and the webs both. If you mean to go in, go in openly and let them come to you, because trying to creep about in that armor would only end with you hanging in a web." } },
       choices = {
         { text = "I'll walk in openly and let them come.", next = "BACK", reply = "Then they will come, and quickly. Be ready.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'd rather draw them out one by one, from the dark.", next = "BACK", reply = "That is wiser, I think, and the spiders may not notice. Be careful in the dark.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather draw them out one by one, from the dark.", next = "BACK", reply = "Wiser, I think, and the spiders may not notice. Be careful in the dark.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1309,7 +1309,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Quickly, and with your mouth closed, because the venom is in the bite and the webs are in everything else. I can tell you how they hunt, from a safe distance, and none of it will help you once you're inside." } },
       choices = {
         { text = "I'll learn what you know first, then go in.", next = "BACK", reply = "I will tell you everything I know, warrior, though it is not much, and most of it is about how much the bites hurt. Listen well, then go.", fx = { align = { order = 1 } } },
-        { text = "I'll go in. The studying can come after.", next = "BACK", reply = "Then go quickly, and keep your mouth closed. I will be here when you come back.", fx = { align = { order = -1 } } },
+        { text = "I'll go in. The studying can come after.", next = "BACK", reply = "Go quickly, and keep your mouth closed. I will be here when you come back.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
@@ -1359,7 +1359,7 @@ P:NPC {
       },
       choices = {
         { text = "It wants what I tell it to want. Nothing more.", next = "BACK", reply = "I hope so, for both our sakes. The spiders at least are honest about it.", fx = { align = { order = 1 } } },
-        { text = "You're wise to fear it, scholar.", next = "BACK", reply = "Thank you, and I will go on fearing it, from a respectful distance. The spiders are quite enough.", fx = { align = { order = -1 } } },
+        { text = "You're wise to fear it, scholar.", next = "BACK", reply = "I will go on fearing it, from a respectful distance. The spiders are quite enough.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },

@@ -172,7 +172,7 @@ P:NPC {
     { id = "g_default", text = "Hail, {class}. Keep your torch high on this road; the woods don't like light, but they respect it." },
     { id = "g_back", when = { metBefore = true }, text = "You made it back. I count every face that comes back down this road, and yours is a welcome one." },
     { id = "g_spiders", when = { questActive = TODO_QUEST("Eight-Legged Menaces") }, text = "The spiders on the western border, the pygmy venom webs. Mind their bite; it softens a man up for the webs." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'd half put you on the list of the missing. Glad I didn't have to write it in ink." },
+    { id = "g_away", when = { away = 14 }, text = "There's a face I'd half put on the list of the missing, after {away} without a word. Glad I didn't have to write it in ink." },
   },
 
   notice = {
@@ -253,7 +253,7 @@ P:NPC {
       lines = { { id = "ma_default", text = "The commander hasn't enough men to spare so far from Darkshire, and Stormwind sends us letters instead of soldiers. I hate to ask strangers to fight our battles, but I'd hate it more to leave the battles unfought." } },
       choices = {
         { text = "Stormwind owes you better. They should send help.", next = "ma_more", reply = "I've written to them, friend, and they wrote back about the cost of it.", fx = { align = { order = -1 } } },
-        { text = "Stormwind has its reasons. Hold the line.", next = "ma_more", reply = "That's the plan, friend, with what I've got.", fx = { align = { order = 1 } } },
+        { text = "Stormwind has its reasons. Hold the line.", next = "ma_more", reply = "Holding it, friend, with what I've got.", fx = { align = { order = 1 } } },
         { text = "How many men do you have?", next = "ma_more" },
       },
     },

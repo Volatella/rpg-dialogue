@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I've tucked the bits ye always forget under the counter, for I knew ye'd be back." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy what ye need an' dinnae dawdle, for there's folk waitin'." },
     { id = "g_default", text = "I'm Yanni Stoutheart, an' I sell general supplies, so if ye need it on the road, I've likely got it under this counter somewhere." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Let me guess: ye ran out o' somethin' ye swore ye had plenty of." },
+    { id = "g_back", when = { metBefore = true }, text = "Let me guess: ye ran out o' somethin' ye swore ye had plenty of." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? Then yer pack's half empty, an' I'm glad tae see ye." },
   },
 
@@ -409,7 +409,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' still wi' all yer fingers! That's my favourite kind o' customer." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still wi' all yer fingers, I see! That's my favourite kind o' customer." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy yer shot, an' dinnae point anythin' at me on the way out." },
     { id = "g_default", text = "I'm Vrok Blunderblast, an' I sell guns an' shot, an' aye, the name's earned. Come in, an' don't touch anythin' that's pointed at ye." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more shot already? Ye've been busy, an' I like a busy customer." },
@@ -635,7 +635,7 @@ P:NPC {
     { id = "g_night", when = { timeOfDay = "night" }, text = "Ye're late, but come in. I cannae match colours by candle, mind, so dinnae ask me tae." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "I'm Rann Flamespinner. Come in, wee friend, an' I'll show ye where I keep the short-cut patterns, for I had a gnome customer who taught me tae stock them." },
     { id = "g_default", text = "I'm Rann Flamespinner, an' I sell thread an' dye an' patterns. Come in, friend, an' mind ye don't tread on the bolts." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Is that the shirt I sold ye the pattern for? It's come out better than I'd hoped." },
+    { id = "g_back", when = { metBefore = true }, text = "Is that the shirt I sold ye the pattern for? It's come out better than I'd hoped." },
   },
 
   notice = {

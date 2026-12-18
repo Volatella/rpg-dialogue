@@ -264,7 +264,7 @@ P:NPC {
         { id = "h_again2", text = "Innkeepers hear everything, so I've plenty to tell." },
       },
       choices = {
-        { text = "An inn is a shelter for all, friend or stranger.", next = "BACK", reply = "That is how I run it. Most nights, at least.", fx = { align = { light = 1 } } },
+        { text = "An inn is a shelter for all, friend or stranger.", next = "BACK", reply = "I run it that way. Most nights, at least.", fx = { align = { light = 1 } } },
         { text = "An inn's a business. Shelter's what you pay for.", next = "BACK", reply = "Then pay for it, and we will both be happy.", fx = { align = { light = -1 } } },
         { text = "Did Taiga say what he'll do with the hand?", next = "dd_iruxos", when = { questDone = TODO_QUEST("Hand of Iruxos") } },
         { text = "A tauren innkeeper in a troll village?", next = "trolls" },
@@ -505,7 +505,7 @@ P:NPC {
       },
       choices = {
         { text = "Move them inland. Safety first.", next = "BACK", reply = "Perhaps you are right, and the trolls would thank you, but the riders would miss the sea wind.", fx = { align = { honor = -1 } } },
-        { text = "Keep them on the dock. Fear can't rule you.", next = "BACK", reply = "That is what I tell myself, and the riders seem to agree, because they sleep soundly on the dock now.", fx = { align = { honor = 1 } } },
+        { text = "Keep them on the dock. Fear can't rule you.", next = "BACK", reply = "I tell myself the same, and the riders seem to agree, because they sleep soundly on the dock now.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -571,7 +571,7 @@ P:NPC {
         { id = "watch_horn_d", text = "That is the question I ask myself every night. Sound it too often and the village stops rising for it, and hold it too long and someone's child is taken off the sand." },
       },
       choices = {
-        { text = "Sound it every time. Better tired than taken.", next = "BACK", reply = "That is what I do, and the fishermen curse me for it at dawn. I would rather be cursed.", fx = { align = { order = 1 } } },
+        { text = "Sound it every time. Better tired than taken.", next = "BACK", reply = "I do just that, and the fishermen curse me for it at dawn. I would rather be cursed.", fx = { align = { order = 1 } } },
         { text = "Trust your judgement. A horn loses its meaning.", next = "BACK", reply = "So Lui'Mala says, usually when I have woken her. Perhaps you are both right, and I will go on not listening.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

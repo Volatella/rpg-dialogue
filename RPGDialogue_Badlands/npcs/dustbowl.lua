@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the hunter just leave?", next = "hu_view2" },
-        { text = "He went in first. That counts for something.", next = "BACK", reply = "It does, an' I'll no' forget it. But he had a family in Redridge, an' he went back tae them." },
+        { text = "He went in first. That counts for something.", next = "BACK", reply = "Aye, it does, an' I'll no' forget it. But he had a family in Redridge, an' he went back tae them." },
         { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },
@@ -149,7 +149,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "No' always, if the old ruins are anythin' tae go by, for nobody builds that grand in a desert. Somethin' dried it out long ago, an' the stones are the only ones left who remember what." } },
       choices = {
-        { text = "Then dig it up and learn, Prospector.", next = "BACK", reply = "That's the League's whole creed, an' I'll keep diggin'. The land can hang on tae whatever it's stubborn about.", fx = { align = { order = 1 } } },
+        { text = "Then dig it up and learn, Prospector.", next = "BACK", reply = "Aye, that's the League's whole creed, an' I'll keep diggin'. The land can hang on tae whatever it's stubborn about.", fx = { align = { order = 1 } } },
         { text = "Let the land keep its own secrets.", next = "BACK", reply = "Maybe it should, but the troggs are diggin' them up anyway. Better us than them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "Some doors should stay shut, Ryedol.", next = "BACK", reply = "Maybe. But the League never met a door it didnae want tae open, an' I'm League tae the bone.", fx = { align = { order = 1 } } },
-        { text = "Then we keep digging and kill whatever comes up.", next = "BACK", reply = "That's the spirit, an' that's Hammertoe talkin' through ye, I swear it.", fx = { align = { order = -1 } } },
+        { text = "Then we keep digging and kill whatever comes up.", next = "BACK", reply = "Aye, kill whatever comes up! That's Hammertoe talkin' through ye, I swear it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Prospector.", next = "BACK" },
       },
     },
@@ -223,7 +223,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "ryedol_human_soft" } },
           text = "Prospector Ryedol. The last human who came out here went intae the digsite after my partner, an' then went home before we'd buried the matter, so forgive me if I wonder how long ye'll last." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "ryedol_human_soft" },
-          text = "Back again. Ye stayed when ye said ye would, an' that's more than I've had from most, human or dwarf." },
+          text = "There ye are again. Ye stayed when ye said ye would, an' that's more than I've had from most, human or dwarf." },
         { id = "h_pt_gnome", tags = { "news" }, when = { party = { race = "Gnome" }, faction = "Alliance" },
           text = "Is that a gnome with you? Grand, because {companion} might be able to tell me what the carved lock on the old vault door wants, and I've been staring at it for three days." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Shadowforge", min = 30 } }, text = "Word from the dig road is ye've been thinnin' out the Shadowforge, an' I'll drink tae that tonight, though no' too much, for Hammertoe's sake." },

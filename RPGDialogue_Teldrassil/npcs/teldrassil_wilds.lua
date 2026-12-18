@@ -41,7 +41,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not by any prayer I know, because whatever twists them comes from the soil and the seeds rather than from a wound. But I've come to think all living things deserve some pity, even the ones that attack me, so a prayer for them would not be wasted." } },
       choices = {
-        { text = "Every living thing deserves pity, so I'll pray for them.", next = "BACK", reply = "Thank you, priest, and Elune bless you for it. They did not choose what they have become.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every living thing deserves pity, so I'll pray for them.", next = "BACK", reply = "Elune bless you for it, priest. They did not choose what they have become.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They're walking trees, and I'll save my prayers for people.", next = "BACK", reply = "They were gentle growing things once, and they may be again. I will pray for them myself, then.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -50,7 +50,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Twisted, I'm almost certain, for they were born from Teldrassil like everything else here and something in the soil has gone wrong. Fight them if they come for you, but bring me their seeds as well, and perhaps one day we'll have fewer of them to fight." } },
       choices = {
-        { text = "Then I'll fight them only when I must.", next = "BACK", reply = "That is all I ask, paladin, and more mercy than most travellers show. Every timberling saved is a seed I can study.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll fight them only when I must.", next = "BACK", reply = "I ask no more, paladin, and more mercy than most travellers show. Every timberling saved is a seed I can study.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Twisted or not, they attack travelers, and I'll cut them down.", next = "BACK", reply = "I cannot ask you to bleed for my studies. Only bring me their seeds when you have done it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -59,7 +59,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They should be gentle growing things, but something in Teldrassil's soil has made them savage, and they attack anyone who comes near the lake. I need them thinned so that I can study their seeds, so please swing carefully, because I want what's left of them and not splinters." } },
       choices = {
-        { text = "I'll cut carefully and bring you what's left.", next = "BACK", reply = "Thank you, warrior, for that is more care than I expected from a blade. Every seed matters.", fx = { align = { order = 1 } } },
+        { text = "I'll cut carefully and bring you what's left.", next = "BACK", reply = "That is more care than I expected from a blade, warrior. Every seed matters.", fx = { align = { order = 1 } } },
         { text = "Splinters are what happens. Study those.", next = "BACK", reply = "Splinters will tell me nothing, I am afraid. Try, at least, to leave me something whole.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -81,7 +81,7 @@ P:NPC {
         { id = "xma_default", text = "Arcane? I hope not, for that would mean someone brought it here, and I would rather it were only a young tree's growing pains. If you sense something, tell me, but do not go casting at my timberlings to find out." },
       },
       choices = {
-        { text = "I'll watch, and cast nothing near them.", next = "BACK", reply = "Thank you, mage, for the young tree has enough troubles without a spell gone astray. Watch closely and tell me what you see.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll watch, and cast nothing near them.", next = "BACK", reply = "The young tree has enough troubles without a spell gone astray, mage. Watch closely and tell me what you see.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If magic did this, magic can find it.", next = "BACK", reply = "Perhaps it could, but I would rather it were not magic at all. Look carefully, and I will pray you find nothing.", fx = { align = { order = -1 } } },
         { text = "What's wrong with the timberlings?", next = "timber" },
       },
@@ -91,7 +91,7 @@ P:NPC {
         { id = "xro_default", text = "Then watch them, and tell me how they behave when they think no one is near, for they are wary of me now. Their seeds may tell us what is wrong, so bring me those if you can." },
       },
       choices = {
-        { text = "I'll watch them, and harm none needlessly.", next = "BACK", reply = "Thank you, and they will be grateful even if they do not know it. Watch the seeds most of all.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll watch them, and harm none needlessly.", next = "BACK", reply = "They will be grateful even if they do not know it. Watch the seeds most of all.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Easier to cut a few open and look inside.", next = "BACK", reply = "You could, and I would learn something, but the timberlings would learn to fear us all the more. Watch first, please.", fx = { align = { light = -1 } } },
         { text = "What is this lake like?", next = "lake" },
       },
@@ -103,7 +103,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I've wondered, I confess, because the seeds I've taken from them are wrong in ways the soil alone can't explain. Your servant went to them the moment you arrived and hasn't looked away since, which tells me more than I'd hoped to learn, though I'd still want to hear what you sense." },
       },
       choices = {
-        { text = "I'll tell you whatever I sense, good or ill.", next = "BACK", reply = "Thank you, and I will listen, whatever it is. I would rather know than wonder.", fx = { align = { honor = 1 } } },
+        { text = "I'll tell you whatever I sense, good or ill.", next = "BACK", reply = "I will listen, whatever it is. I would rather know than wonder.", fx = { align = { honor = 1 } } },
         { text = "What I sense is my own affair.", next = "BACK", reply = "Then keep it, but know that I will keep wondering. If it is fel, I would rather know before the forest does.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Archdruid should have waited.", next = "BACK", reply = "Perhaps, though I would never say so in the Enclave. I only study what the tree tells me.", fx = { align = { order = 1 }, opinion = { teldrassil_tree = "wrong" } } },
-        { text = "It will grow strong. It just needs our help.", next = "BACK", reply = "That is my hope as well, and the reason I spend my days at this lake. Help me, then.", fx = { align = { order = -1 }, opinion = { teldrassil_tree = "hope" } } },
+        { text = "It will grow strong. It just needs our help.", next = "BACK", reply = "I hope so too; it is the reason I spend my days at this lake. Help me, then.", fx = { align = { order = -1 }, opinion = { teldrassil_tree = "hope" } } },
       },
     },
   },
@@ -276,8 +276,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I'd rather you didn't do it for my sake, because I was the one who wandered too near their cave. But the young ones of Shadowglen walk that way every day, so if you go, go for them, and I'll be grateful all the same." } },
       choices = {
-        { text = "No one should face that cave alone, so I'll go.", next = "BACK", reply = "Thank you, and the young ones of Shadowglen will thank you too, even if they never know it. Go carefully.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Spiders are spiders, and I'll go when it suits me.", next = "BACK", reply = "Then I hope it suits you soon, for the spiders grow bolder every day. Dirania will be waiting.", fx = { align = { honor = -1 } } },
+        { text = "No one should face that cave alone, so I'll go.", next = "BACK", reply = "The young ones of Shadowglen will thank you, even if they never know it. Go carefully.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Spiders are spiders, and I'll go when it suits me.", next = "BACK", reply = "I hope it suits you soon, for the spiders grow bolder every day. Dirania will be waiting.", fx = { align = { honor = -1 } } },
         { text = "Rest easy a moment.", next = "BACK" },
       },
     },
@@ -285,7 +285,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Keep them off the path, if you can, because they've grown bolder every day since I was bitten. Dirania worries that they'll take the next fool who wanders by, and I'd hate to be only the first of many." } },
       choices = {
-        { text = "I'll keep the path clear for whoever comes next.", next = "BACK", reply = "Thank you, for there will be a next one, and I would rather it were not me again. The spiders do not forget.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep the path clear for whoever comes next.", next = "BACK", reply = "There will be a next one, and I would rather it were not me again. The spiders do not forget.", fx = { align = { honor = 1 } } },
         { text = "Fools who wander near spider caves learn quickly.", next = "BACK", reply = "As you can see, I am living proof. Please, at least keep the path clear for the ones who are not fools.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -297,7 +297,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Dirania, my friend in Shadowglen, can brew one from mushrooms, moonpetal lilies and ichor from the great spider in the cave. Keep your {pet} away from the cave mouth, though, because the venom works on beasts just as it works on fools like me." },
       },
       choices = {
-        { text = "I'll gather what Dirania needs and bring it back.", next = "BACK", reply = "Thank you, hunter, and Dirania will be so relieved. The great spider is deep in the cave, so be careful.", fx = { align = { honor = 1 } } },
+        { text = "I'll gather what Dirania needs and bring it back.", next = "BACK", reply = "Dirania will be so relieved, hunter. The great spider is deep in the cave, so be careful.", fx = { align = { honor = 1 } } },
         { text = "I'll take some venom for my own arrows first.", next = "BACK", reply = "Please, the antidote first, and your arrows after. I would like to stop seeing two of everything.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
@@ -307,8 +307,8 @@ P:NPC {
         { id = "xro_default", text = "You know poisons? Then you know how slow this one is, and I would rather not hear how it ends. Dirania has gone for a cure, but if you can tell me how long I have, perhaps I could stop counting." },
       },
       choices = {
-        { text = "The truth is it's serious, but slow. You have time.", next = "BACK", reply = "Thank you for being honest with me, and kind about it too. I will try to be patient.", fx = { align = { honor = 1 } } },
-        { text = "You'll be fine. Don't think on it.", next = "BACK", reply = "That is kind of you, though I can tell you are only being kind. I will try not to think on it.", fx = { align = { honor = -1 } } },
+        { text = "The truth is it's serious, but slow. You have time.", next = "BACK", reply = "You are honest with me, and kind about it too. I will try to be patient.", fx = { align = { honor = 1 } } },
+        { text = "You'll be fine. Don't think on it.", next = "BACK", reply = "Kind of you, though I can tell you are only being kind. I will try not to think on it.", fx = { align = { honor = -1 } } },
         { text = "Who is Dirania to you?", next = "dirania" },
       },
     },
@@ -317,7 +317,7 @@ P:NPC {
         { id = "xma_default", text = "A spell? I would not know, and forgive me, I am not sure I want to learn it from a stranger's magic. Dirania is bringing a remedy of herbs, and our people trust herbs more than spells." },
       },
       choices = {
-        { text = "Herbs it is. I won't interfere.", next = "BACK", reply = "Thank you, and I am sorry to be so wary of your magic. Dirania knows these herbs better than anyone.", fx = { align = { order = 1 } } },
+        { text = "Herbs it is. I won't interfere.", next = "BACK", reply = "I am sorry to be so wary of your magic. Dirania knows these herbs better than anyone.", fx = { align = { order = 1 } } },
         { text = "If she's late, I'm trying the spell.", next = "BACK", reply = "Please do not, for I would rather be poisoned by a spider than by a spell. She will not be late, I hope.", fx = { align = { order = -1 } } },
         { text = "What happened in the cave?", next = "cave" },
       },
@@ -326,7 +326,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Try if you like, and thank you, though I think Dirania is right that it wants the antidote. What I'd really like is for someone of the Circle to tell me why the spiders have grown so large." } },
       choices = {
-        { text = "Rest easy, and I'll help Dirania finish the antidote.", next = "BACK", reply = "Thank you, and I will try to rest, though the trees will not stop spinning. Dirania will be so glad of your help.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Rest easy, and I'll help Dirania finish the antidote.", next = "BACK", reply = "I will try to rest, though the trees will not stop spinning. Dirania will be so glad of your help.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Wandering near that cave was your own fault, Iverron.", next = "BACK", reply = "Dirania has already told me so a dozen times. I would rather not hear it from a druid as well.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -338,7 +338,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Terribly, and I'd be braver if the venom weren't making the trees spin, and if your friend weren't staring at me like that. Dirania will have the antidote ready if someone brings her what she needs, so please go, and please take it with you." },
       },
       choices = {
-        { text = "It'll wait. Rest, and I'll fetch what Dirania needs.", next = "BACK", reply = "Thank you, and I would be grateful if it waited a long way off. The trees spin enough already.", fx = { align = { light = 1 } } },
+        { text = "It'll wait. Rest, and I'll fetch what Dirania needs.", next = "BACK", reply = "I would be grateful if it waited a long way off. The trees spin enough already.", fx = { align = { light = 1 } } },
         { text = "It goes where I go. You'll manage.", next = "BACK", reply = "I will manage, I suppose, though it is not making the trees spin any slower. Please do hurry.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -537,7 +537,7 @@ P:NPC {
         { id = "xma_default", text = "Conjured bread! A human traveler offered me some once, and it tasted of nothing but its own cleverness. Sit and eat a proper meal, and tell me afterwards which you prefer." },
       },
       choices = {
-        { text = "Your cooking, of course. I'll stay.", next = "BACK", reply = "Good, and you will taste what ten thousand years of cooking can do. Sit, and I will bring you a bowl.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your cooking, of course. I'll stay.", next = "BACK", reply = "A wise choice, for you will taste what ten thousand years of cooking can do. Sit, and I will bring you a bowl.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Conjured bread keeps me fed, and it never goes stale.", next = "BACK", reply = "It never goes stale because it was never fresh, mage. Come back when you remember what food tastes like.", fx = { align = { order = -1 } } },
         { text = "What is the oldest recipe you keep?", next = "recipe" },
       },

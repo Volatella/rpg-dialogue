@@ -17,10 +17,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! The birds are fond o' ye now, an' that's high praise from a gryphon." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome! The birds are fond o' ye now, an' that's high praise from a gryphon." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll saddle yer bird, but I'll no' be wishin' ye a smooth flight." },
     { id = "g_default", text = "Need a gryphon? The wind's fair over the loch today, so ye'll have a smooth ride." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! The birds remember ye, for they've stopped hissin'." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at that, the birds remember ye, for they've stopped hissin'." },
   },
 
   notice = {
@@ -225,10 +225,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've a new coat o' fine-linked mail on the stand, an' it's yer size, as luck would have it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good timin'! I've a new coat o' fine-linked mail on the stand, an' it's yer size, as luck would have it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The mail's for sale, an' that's the whole o' the conversation." },
     { id = "g_default", text = "I sell mail, friend, the finest in Loch Modan, an' I'll tell ye why if ye've a minute." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I knew ye'd come back for the heavier coat." },
+    { id = "g_back", when = { metBefore = true }, text = "Hah! I knew ye'd come back for the heavier coat." },
   },
 
   notice = {
@@ -273,7 +273,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Riveted rings, doubled at the shoulders, for a trogg swings his club overhead like he's choppin' wood, an' he hits like it too. Ye'll curse the weight on the road an' bless it in the fight, an' that's my whole trade in a sentence." } },
       choices = {
-        { text = "Heavier mail, then. I'll stand and take the blows.", next = "BACK", reply = "That's the spirit, an' ye'll thank me the first time a trogg's club bounces off. Try this one on, an' mind the buckle.", fx = { align = { order = 1 } } },
+        { text = "Heavier mail, then. I'll stand and take the blows.", next = "BACK", reply = "Now ye're talkin', an' ye'll thank me the first time a trogg's club bounces off. Try this one on, an' mind the buckle.", fx = { align = { order = 1 } } },
         { text = "I'd sooner be quick and not get hit at all.", next = "BACK", reply = "Quick, aye, until ye're no'. I'll sell ye the light coat, but I'll be sad when it comes back torn.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -427,7 +427,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I've been bakin' since dawn, an' I set aside a wee honey loaf just for ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The bread's for sale, the same as it is for anyone else." },
     { id = "g_default", text = "Fresh bread, still warm from the oven! Ye'll no' find better on this side o' the mountains." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I saved ye a loaf, or I would have if I'd known ye were comin'." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! I saved ye a loaf, or I would have if I'd known ye were comin'." },
   },
 
   notice = {
@@ -463,7 +463,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Most of it comes by cart from Ironforge, an' some by ship tae Menethil an' down the Wetlands road when it's clear. I'll no' waste a single crumb, for I know what it cost tae get here." } },
       choices = {
-        { text = "Never waste what the land gives. That's wisdom.", next = "BACK", reply = "That's how I was raised, an' how I'll die. My mam made soup from the crusts, an' bread pudding from the soup.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Never waste what the land gives. That's wisdom.", next = "BACK", reply = "Aye, I was raised so, an' I'll die so. My mam made soup from the crusts, an' bread pudding from the soup.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Bread is bread. A crumb won't matter to anyone.", next = "BACK", reply = "Tae somebody it will, an' maybe tae you, on a long road. I'll no' waste one, an' that's flat.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -621,7 +621,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' still wi' both hands. I've a new pick that'll take ye through granite like butter." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still wi' both hands, I see. I've a new pick that'll take ye through granite like butter." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Picks, flux an' powder, an' nae talk, so choose." },
     { id = "g_default", text = "Picks, flux an' blastin' powder, an' that's all I sell, so don't ask for bread." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? Still diggin' in those hills, I suppose." },

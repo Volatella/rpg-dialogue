@@ -64,7 +64,7 @@ P:NPC {
       },
       choices = {
         { text = "Let them come. Ironforge's gates have never fallen.", next = "BACK", reply = "Aye, that's what the guards say, an' I want tae believe them. It's no' the gates I worry about, it's the gullies in between.", fx = { align = { honor = 1 } } },
-        { text = "Saean sold you out for coin. Watch your own first.", next = "BACK", reply = "That's the hard truth o' it, an' it's what keeps me up. A dwarf sellin' dwarves tae the Dark Irons, an' I trusted him wi' my lunch.", fx = { align = { honor = -1 } } },
+        { text = "Saean sold you out for coin. Watch your own first.", next = "BACK", reply = "Aye, the hard truth o' it, an' it's what keeps me up. A dwarf sellin' dwarves tae the Dark Irons, an' I trusted him wi' my lunch.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Miran.", next = "BACK" },
       },
     },
@@ -203,7 +203,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! Yer stall's swept, an' the rams have been askin' after ye in their way, which is mostly chewin' my apron." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Leave yer beast if ye must, but I'll be checkin' it's been treated kindly." },
     { id = "g_stable", text = "Come in, come in, an' shut the gate behind ye, for the rams think every open gate is an invitation tae the loch." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I've a stall swept an' a bucket full, so whoever ye're leavin' wi' me will eat better than ye do." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, welcome! I've a stall swept an' a bucket full, so whoever ye're leavin' wi' me will eat better than ye do." },
   },
 
   notice = {

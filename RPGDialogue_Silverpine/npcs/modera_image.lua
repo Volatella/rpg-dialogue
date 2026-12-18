@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "We'll keep it. You have my word.", next = "BACK", reply = "Your word, from a Horde adventurer in my ruins. Strange times, but I'll take it, and I'll remember it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "We'll keep it as long as it serves us.", next = "BACK", reply = "Then we understand each other perfectly, and I'll keep it for exactly as long as it serves me too.", fx = { align = { honor = -1 } } },
+        { text = "We'll keep it as long as it serves us.", next = "BACK", reply = "We understand each other perfectly, and I'll keep it for exactly as long as it serves me too.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

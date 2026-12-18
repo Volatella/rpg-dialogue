@@ -20,10 +20,10 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've brought back more supplies than trouble, and the ledger doesn't lie. I'll smile at you, then, but I'll count the crates after." },
     { id = "g_op_arcane", when = { gossip = { topic = "arcane_magic", stance = "dangerous" } }, text = "Mahar Ba's been muttering that you think the mages should lock their books away. He's taken it as a challenge, and I've had three requisitions for new shelves since." },
     { id = "g_default", text = "Mind the crates, friend, and don't mind the shouting; the sergeant lost at dice again, and the recruits are paying for it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still breathing? Come in, come in, and tell me you've brought something I can write down." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it, then? Come in, come in, and tell me you've brought something I can write down." },
     { id = "g_supplies", when = { questDone = TODO_QUEST("Supplies for Nethergarde") }, text = "My powerstone runner! The mages still talk about the day that crate came in glowing." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Cold enough to freeze the ink tonight. Shut the door behind you, would you?" },
-    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You've been gone {away}, and I've written down every crate that came through that gate in the meantime. Come in and give me something new to write." },
+    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "That's {away} of crates through that gate, and I've written down every one of them. Come in and give me something new to write." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd half filed you under the missing after {away} away, and I'm glad to cross it out. Welcome back to Nethergarde." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal tougher since we last spoke. I'll put that in the ledger, under assets." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone in the Keep caught you in a lie. Ledgers only work when people tell the truth, so keep yours honest while you're here." },
@@ -576,7 +576,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Keep {pet} out of the Tainted Scar, I beg you. I've seen what that ground does to a creature that drinks from its pools, and I'd hate to have to write it in my ledger." },
       },
       choices = {
-        { text = "I'll tell you what I see. Your records matter.", next = "BACK", reply = "Thank you, every report helps. The records are the only way we'll know what the Portal's doing.", fx = { align = { order = 1 } } },
+        { text = "I'll tell you what I see. Your records matter.", next = "BACK", reply = "Every report helps, and I'm grateful for yours. The records are the only way we'll know what the Portal's doing.", fx = { align = { order = 1 } } },
         { text = "Twisted beasts get an arrow, Watcher, not a ledger entry.", next = "BACK", reply = "An arrow's quicker, I'll grant you, but the record lasts longer. Shoot if you must, but tell me what you shot.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -799,7 +799,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "Wasted? It's kept out, which is the only thing to be done with it. I've read what that power did to the orcs and to their world, and I don't intend to see it do the same to ours." } },
       choices = {
         { text = "Power is only as wicked as its master.", next = "BACK", reply = "Perhaps, but I've read too many histories of masters who thought they had it leashed. I'll keep it out, thank you.", fx = { align = { light = -1 }, affinity = -1 } },
-        { text = "Keep it out, then. I'll respect the wards.", next = "BACK", reply = "Thank you. You'd be surprised how few people who carry it can say that without arguing first.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Keep it out, then. I'll respect the wards.", next = "BACK", reply = "That's more than most will say. You'd be surprised how few people who carry it can say that without arguing first.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
     k_sky = {
@@ -970,7 +970,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Mind the circle on the floor, would ye? It took me all mornin' tae chalk." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Ye've the look o' someone wi' a question, an' I've the look o' someone who'll charge for the answer." },
+    { id = "g_back", when = { metBefore = true }, text = "Och, it's you. Ye've the look o' someone wi' a question, an' I've the look o' someone who'll charge for the answer." },
     { id = "g_sharpbeak", when = { questDone = TODO_QUEST("Return to the Hinterlands") }, text = "The one who went lookin' for Sharpbeak. Did Talonaxe get his wee beast back, then?" },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' I've chalked the circle three times since. Mind it now, would ye?" },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear somebody in the Keep was talked intae somethin' by a clever tongue. I charge for my answers, friend, an' I check the payment twice." },
@@ -1400,7 +1400,7 @@ P:NPC {
     { id = "g_default", text = "Ah, a fresh face, and one that isn't scowling at me yet. How refreshing." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Have you come to argue, or have you finally come to listen?" },
     { id = "g_hero", when = { questDone = TODO_QUEST("Petty Squabbles") }, text = "You went and spoke with the orc. I knew there was more sense in you than in this whole garrison." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the garrison has scowled at me the whole time. It's good to see a face that doesn't." },
+    { id = "g_away", when = { away = 14 }, text = "A face that doesn't scowl at me, after {away}! The garrison has glowered the whole time you were away, so it's good to see you." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone in the Keep is furious with you, I'm told. Take it from a man everyone here is furious with, and go and speak to them while it's still only words." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "I hear you left someone in the Keep in a fine mood. That's diplomacy, you see, and it works better than the garrison believes." },
   },
@@ -1477,7 +1477,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} keeps its eyes on the south too, I notice. Animals are honest about demons in a way that diplomats are not, myself included." },
       },
       choices = {
-        { text = "Then I'll scout the Scar and tell the keep what I find.", next = "BACK", reply = "Thank you, the keep needs all the eyes it can get. Watch the altars, and keep your distance.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll scout the Scar and tell the keep what I find.", next = "BACK", reply = "The keep needs all the eyes it can get, and yours are welcome. Watch the altars, and keep your distance.", fx = { align = { honor = 1 } } },
         { text = "I hunt for coin, Ambassador, not for warnings.", next = "BACK", reply = "Coin, then, and I'll pay it if I must. But warnings are worth more than coin, out here.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1842,7 +1842,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ho. You again. I'm no' sharin' my mug today, an' I'm no' in the mood for talk, so be quick." },
     { id = "g_op_wildhammer", when = { gossip = { topic = "wildhammer", stance = "admire" } }, text = "Thadius says ye've a soft spot for the Wildhammer. Well, they brew a fair ale, I'll grant ye, for folk who live up trees an' talk tae birds." },
     { id = "g_default", text = "Ho there! Pull up a crate, an' don't tell the Quartermaster what's in my mug." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, I was runnin' out o' people tae drink with." },
+    { id = "g_back", when = { metBefore = true }, text = "Pull up a stool! Good, I was runnin' out o' people tae drink with." },
     { id = "g_ragnar", when = { questDone = TODO_QUEST("Ragnar Thunderbrew") }, text = "Ye went tae see Ragnar! Was he still red in the face, or had he simmered down a bit?" },
     { id = "g_away", when = { away = 14 }, text = "Ho, ye're back after {away} away! I've been drinkin' alone the whole time, an' it's no' the same." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear ye gave somebody in the Keep a proper scare. Good for ye, but no' me, for I'm only a wee bit brave, an' only when I've had a few." },
@@ -2105,7 +2105,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite rider! The birds woke from their nap the moment they heard your voice, and that's a rare honour in this heat." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You'll get a gryphon, since I'm paid to give you one, but don't expect me to pick the gentle one." },
     { id = "g_default", text = "Need a gryphon? Keep your voice down near the roost; they're napping off the heat." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The birds remember you, which is more than they do for most." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome to the roost. The birds remember you, which is more than they do for most." },
   },
 
   notice = {
@@ -2169,7 +2169,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They mind the wards on the tower more, because the air hums when the Watchers are working and the birds hate a humming sky. They've all learned to land on the far side of the keep, the clever things." } },
       choices = {
-        { text = "Then I'll keep my spells quiet near your birds.", next = "BACK", reply = "Thank you. They put up with the Watchers' humming because they have to, and they'll be grateful for one less thing.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll keep my spells quiet near your birds.", next = "BACK", reply = "Bless you for that. They put up with the Watchers' humming because they have to, and they'll be grateful for one less thing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Birds can learn to put up with a little noise.", next = "BACK", reply = "They can, but they shouldn't have to, not on top of everything else. A little consideration goes a long way.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -2181,7 +2181,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "This whole land smells of them, and now one's standing at the foot of their roost. You can hear them shifting from here. Send it away before I bring one down; I'd take a nervous bird over a brave one, but not a frantic one." },
       },
       choices = {
-        { text = "Wise birds. What I keep can wait outside.", next = "BACK", reply = "Thank you. The young male bolted clean over the wall the last time someone walked in with a little horned thing at their heel, and it took me two days to coax him down.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Wise birds. What I keep can wait outside.", next = "BACK", reply = "You've no idea how much that helps. The young male bolted clean over the wall the last time someone walked in with a little horned thing at their heel, and it took me two days to coax him down.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fear makes them weak. They'll get used to it.", next = "BACK", reply = "They won't, and I'd not want them to. Fear keeps them alive here.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Alexandra.", next = "BACK" },
       },
@@ -2199,7 +2199,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "All of them do, and I'd think less of them if they didn't, because in this land anything that creeps up on you usually means to eat you. Walk up to them openly and let them see your hands, and they'll carry you anywhere you need to go, even a rogue." } },
       choices = {
-        { text = "Hands showing, then. I'll walk up openly.", next = "BACK", reply = "Thank you, they'll settle faster for it. Let the big one smell your palm before you touch her.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Hands showing, then. I'll walk up openly.", next = "BACK", reply = "Much appreciated, they'll settle faster for it. Let the big one smell your palm before you touch her.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep creeping. It's good practice, birds or not.", next = "BACK", reply = "Then don't be surprised when you get a beak in the shoulder. They don't like surprises.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2307,7 +2307,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? You'll get stew like everyone else, but I'd keep quiet at my counter, if I were you." },
     { id = "g_op_defias", when = { gossip = { topic = "defias", stance = "nobles_to_blame" } }, text = "The Quartermaster says you've a soft spot for the Defias' side of things. Don't say it too loud at my counter, friend, because half the stew in this pot came up the Westfall road." },
     { id = "g_default", text = "Hungry? Course you are; everyone who comes up that road is. Have a look." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Sit down, the stew's hot, and it's the only warm thing this side of the Keep." },
+    { id = "g_back", when = { metBefore = true }, text = "You look half frozen. Sit down, the stew's hot, and it's the only warm thing this side of the Keep." },
   },
 
   notice = {
@@ -2323,9 +2323,9 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They talk about everything, and you'd be news for a week, I'd guess. Some say it's orc magic and some say the dwarves always did talk to rocks, and I just say pass the cheese." } },
       choices = {
-        { text = "A soldier on the Portal wall deserves stew he can pay for.", next = "BACK", reply = "That's how I see it, friend. The stew's thin out here, but I keep the price thinner.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A soldier on the Portal wall deserves stew he can pay for.", next = "BACK", reply = "My thinking exactly, friend. The stew's thin out here, but I keep the price thinner.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge what you like. They can't walk to Stormwind for dinner.", next = "BACK", reply = "They can't, which is exactly why I won't do it. A cheated soldier fights like a sulking one.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Let them talk. I serve Ironforge, same as them.", next = "BACK", reply = "That's the spirit, and the lads will come round. Ironforge is big enough for spirits too.", fx = { align = { order = 1 } } },
+        { text = "Let them talk. I serve Ironforge, same as them.", next = "BACK", reply = "Good on you, and the lads will come round. Ironforge is big enough for spirits too.", fx = { align = { order = 1 } } },
         { text = "Let them call it orc magic. The spirits don't mind.", next = "BACK", reply = "Ha! Let them call it what they like, then. The spirits and the stew both, I'd say.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2334,7 +2334,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That they're big and stupid and very hard to kill, mostly, and that there's always more of them coming down from Dreadmaul Hold. One of the lads swears an ogre ate his shield, which I don't believe, though I'll admit I never saw the shield again." } },
       choices = {
-        { text = "Ogres or not, I'd stand that watch beside them.", next = "BACK", reply = "That's the spirit the keep needs, and the lads will thank you. Big and stupid is still big.", fx = { align = { honor = 1 } } },
+        { text = "Ogres or not, I'd stand that watch beside them.", next = "BACK", reply = "The keep needs more like you, and the lads will thank you. Big and stupid is still big.", fx = { align = { honor = 1 } } },
         { text = "Let the ogres have the watch. I'll take the cheese.", next = "BACK", reply = "Ha! The cheese is yours, then, though the ogres might want some too. Take a wedge and keep watch from the kitchen.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2364,7 +2364,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Nothing, if they can help it, and they change the subject if anyone else brings it up. A few of the old ones fought there in the Second War, and they eat their supper with their backs to the window, every night." } },
       choices = {
-        { text = "They need comfort. I'll sit with the old ones.", next = "BACK", reply = "Thank you, they'll be glad of it, though they won't say so. The old ones are by the fire most nights.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "They need comfort. I'll sit with the old ones.", next = "BACK", reply = "They'll be glad of it, though they won't say so. The old ones are by the fire most nights.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Leave them be. Old soldiers heal in their own way.", next = "BACK", reply = "I suppose, and I'll not push them. But a kind word never hurt anyone.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2403,7 +2403,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not much, and I can't blame them, because each of them has stood a watch facing the Dark Portal. Now they're looking at the thing you've brought into my mess hall, and the spoons have all stopped moving, so dismiss it, sit with your back to the wall and eat what you're given." },
       },
       choices = {
-        { text = "I'll keep my head down and earn their trust.", next = "BACK", reply = "That's the way of it, and they'll come round, given time. Keep your head down and that companion of yours quieter.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my head down and earn their trust.", next = "BACK", reply = "Patience works, and they'll come round, given time. Keep your head down and that companion of yours quieter.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them stare. I don't need their trust.", next = "BACK", reply = "It's a lonely place already, without making it lonelier. Think on it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2512,7 +2512,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's ye, an' I've a dent waitin' to be hammered out by the look o' ye. Set it down, friend, I'll do it right." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I'll mend yer armor, since I'm the only honest hammer for leagues, but I'll nae be chattin' while I do it." },
     { id = "g_default", text = "Armor, mended or sold. Either way it costs patience, mine an' yers." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and dented again, by the sound of ye." },
+    { id = "g_back", when = { metBefore = true }, text = "Clankin' in here dented again, by the sound o' ye." },
   },
 
   notice = {
@@ -2549,7 +2549,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Some days. When the wind comes off the Portal at night they sleep badly an' dream worse, an' I can mend a dent but I cannae mend that. Ye can try, if ye've the stomach for it." } },
       choices = {
-        { text = "I'll try. That's the work the Light gave me.", next = "BACK", reply = "That's the work, aye, an' it's harder than mine. Thank ye for it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll try. That's the work the Light gave me.", next = "BACK", reply = "Aye, the Light's work, an' it's harder than mine. Thank ye for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mend their armour first. Courage follows good steel.", next = "BACK", reply = "Always, an' I will, but steel doesnae mend a nightmare. Ye'll still need yer prayers.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

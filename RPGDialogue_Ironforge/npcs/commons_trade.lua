@@ -45,7 +45,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Peacebloom an' silverleaf sell everywhere, for every alchemist needs them an' dwarves cannae grow a thing under a mountain. What sells best is what's scarce, so a druid who knows where the rare herbs grow could do very well here." } },
       choices = {
         { text = "Herbs belong to whoever finds them, and the market sets the price.", next = "BACK", reply = "That's how the market sees it, an' how I see it too, so bring me what ye find, an' I'll get ye a price that'll make ye smile.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Some groves should never be stripped for a merchant's profit.", next = "BACK", reply = "Maybe so, an' I'll no' be the one tae strip them, but the alchemists will find them eventually, wi' or without a druid's blessing.", fx = { align = { honor = 1 } } },
+        { text = "Some groves should never be stripped for a merchant's profit.", next = "BACK", reply = "Could be, an' I'll no' be the one tae strip them, but the alchemists will find them eventually, wi' or without a druid's blessing.", fx = { align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "Profiting from a war doesn't sit right with me.", next = "BACK", reply = "I understand it. But the mountaineers need their gear, an' somebody has tae see they get it.", fx = { align = { honor = 1 }, learn = { "dark_iron", "thandol_span" } } },
-        { text = "Somebody has to supply the war. Might as well profit.", next = "BACK", reply = "That's the way o' it, an' I'll no' apologise, for the Ward's coin is as good as anyone's an' twice as reliable.", fx = { align = { honor = -1 }, learn = { "dark_iron", "thandol_span" } } },
+        { text = "Somebody has to supply the war. Might as well profit.", next = "BACK", reply = "Might as well, aye, an' I'll no' apologise, for the Ward's coin is as good as anyone's an' twice as reliable.", fx = { align = { honor = -1 }, learn = { "dark_iron", "thandol_span" } } },
       },
     },
 
@@ -214,7 +214,7 @@ P:NPC {
           text = "Dust an' essences, mostly, for the other enchanters are always short. Ye'd be amazed what folk pay for a pinch o' glowin' powder." },
       },
       choices = {
-        { text = "I'd rather price low and sell to everyone.", next = "BACK", reply = "That's the way, an' ye'll sell the lot by sundown, for there's no shortage o' new adventurers wi' empty bags an' full purses.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "I'd rather price low and sell to everyone.", next = "BACK", reply = "Smart trader! Ye'll sell the lot by sundown, for there's no shortage o' new adventurers wi' empty bags an' full purses.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'll price high and wait for the desperate.", next = "BACK", reply = "Ye'll wait a long while, an' some o' them will remember who charged them dear when they were desperate, so mind yer name.", fx = { align = { honor = -1 } } },
       },
     },
@@ -312,7 +312,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It sheltered them, at least, and taught a good many before the troggs came up and the radiation came down. Now they're scattered, and people whisper about them in the Commons, though I'll admit your demon peering at my ledger isn't helping, so perhaps it could peer somewhere else?" },
       },
       choices = {
-        { text = "I'll earn their trust. Let the Commons see it.", next = "BACK", reply = "That's the spirit, and the Commons will come round eventually, though you might want to keep your little companion out of the bread line.", fx = { align = { light = 1 } } },
+        { text = "I'll earn their trust. Let the Commons see it.", next = "BACK", reply = "Earn it, then, and the Commons will come round eventually, though you might want to keep your little companion out of the bread line.", fx = { align = { light = 1 } } },
         { text = "Let them whisper. I'd rather be feared than pitied.", next = "BACK", reply = "Feared is a very lonely kind of respect, but I'll note your preference, and I'll try not to whisper about you too loudly.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -321,7 +321,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Oh my, yes, burns and radiation sickness and the coughing that wouldn't stop, and the priests of the Mystic Ward worked through the nights for weeks. Four hundred and twelve gnomes in Tinker Town owe their lungs to some dwarf with a prayer, and I tallied the bandages, so I know." } },
       choices = {
-        { text = "Then I'll help where I can. The work isn't over yet.", next = "BACK", reply = "Thank you, and they'll be grateful, because there are still gnomes coughing in Tinker Town who'd never ask for help on their own.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll help where I can. The work isn't over yet.", next = "BACK", reply = "They'll be grateful, because there are still gnomes coughing in Tinker Town who'd never ask for help on their own.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mending lungs won't take Gnomeregan back. That takes engineers and soldiers.", next = "BACK", reply = "It won't, you're right, but a gnome who can breathe builds a great deal better than one who can't, so it's still worth doing.", fx = { align = { light = -1 } } },
         { text = "Let's talk about prices, Lympkin.", next = "BACK" },
       },
@@ -341,7 +341,7 @@ P:NPC {
         { id = "xrogue_default", text = "Gnomeregan taught me to keep the things that matter where nobody else can read them, and so far nobody's managed it! Half the Commons would love to know who's buying what, and the other half would love to know for how much." },
       },
       choices = {
-        { text = "Clever. Your secrets are safe from me.", next = "BACK", reply = "Thank you, very kind, and I'll keep my ledger in cipher anyway, purely out of habit and not at all because of you.", fx = { align = { honor = 1 } } },
+        { text = "Clever. Your secrets are safe from me.", next = "BACK", reply = "Very kind, and I'll keep my ledger in cipher anyway, purely out of habit and not at all because of you.", fx = { align = { honor = 1 } } },
         { text = "Give me a week. I'll crack it.", next = "BACK", reply = "A week? Oh, you're welcome to try, but I change the cipher every three days, so you'll be cracking a very old ledger.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -485,7 +485,7 @@ P:NPC {
         { text = "Everyone should pay the same, whatever magic they practise.", next = "BACK", reply = "Aye, that's how I see it, love, for bread doesnae care who's eatin' it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the grumblers double. They'll pay it to feel superior.", next = "BACK", reply = "Ha! That's wicked, love, an' I'll no' do it, though I'll admit it's temptin'.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Thank you. I'll earn the Commons' trust the proper way.", next = "BACK", reply = "Ye'll have it, in time. The Commons are slow tae warm, but they never forget a kindness, nor a fair price paid.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them mutter. I don't need the Commons' good opinion.", next = "BACK", reply = "Fair enough, but the Commons are where the bread is, so ye might want a wee bit o' their good opinion come suppertime.", fx = { align = { order = -1 } } },
+        { text = "Let them mutter. I don't need the Commons' good opinion.", next = "BACK", reply = "Ye may no' need it, but the Commons are where the bread is, so ye might want a wee bit o' their good opinion come suppertime.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -494,7 +494,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Water, mostly, for even a druid cannae drink snow forever wi'out a sore belly. I'll sell ye what ye need an' trust the forest for the rest, though I'd feel better if ye took a loaf as well." } },
       choices = {
         { text = "Preparation keeps you alive. I'll pack properly this time.", next = "BACK", reply = "Good, that's what I like tae hear, an' I'll put a wee extra loaf in yer bag, I mean, I'll see ye've chosen well.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "The land provides. I'd rather carry as little as I can.", next = "BACK", reply = "Fair enough, but the land doesnae always provide in Dun Morogh, an' I'd rather ye carried a skin o' water than a skin o' regret.", fx = { align = { order = -1 } } },
+        { text = "The land provides. I'd rather carry as little as I can.", next = "BACK", reply = "Travel light if ye like, but the land doesnae always provide in Dun Morogh, an' I'd rather ye carried a skin o' water than a skin o' regret.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -686,7 +686,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, one o' my founders! I've had nae complaints about yer company, an' in this job that's as rare as mithril." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "If ye've come tae register another guild, I'll want every name spelled out an' signed, for I've heard what ye're like." },
     { id = "g_default", text = "Ye've the look o' someone who could lead a company, friend. Come tae start a guild?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Found yer fellows yet, or are ye still collectin' names?" },
+    { id = "g_back", when = { metBefore = true }, text = "Here's my founder! Found yer fellows yet, or are ye still collectin' names?" },
   },
 
   notice = {
@@ -702,7 +702,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Aye, if ye paid the fee an' chose a name I could spell. The Senate's old families would grumble that I'd given good Ironforge ink tae Wildhammer mystics, an' they'd grumble at me in the Commons, where everyone could hear. I'd write it anyway, for the book's for anyone wi' coin an' a crest." } },
       choices = {
-        { text = "A charter should mean every member truly stands together.", next = "BACK", reply = "That's the spirit o' the thing, an' it's why I make every founder sign in person.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A charter should mean every member truly stands together.", next = "BACK", reply = "Every member, aye, an' it's why I make every founder sign in person.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pad the charter with names. Nobody checks who's really in it.", next = "BACK", reply = "I check, friend, an' I've struck off more padded charters than ye'd believe.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then we'll register properly, fee, crest and all.", next = "BACK", reply = "Grand! I'll write it in my best hand, so the old families have somethin' handsome tae grumble at.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The earth doesn't need a guild charter, Jondor.", next = "BACK", reply = "No, but the Senate does, an' they'll want tae know who ye are when ye come marchin' through the Commons in matchin' cloaks.", fx = { align = { order = -1 } } },
@@ -713,7 +713,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Welcome an' wanted, for a guild that can heal, fight an' scout wi' one member is a guild that saves on rations. I've seen dwarves an' kaldorei march under one crest, an' they argued the whole way an' never once broke." } },
       choices = {
-        { text = "A guild is a sworn bond. I'd stand by it to the end.", next = "BACK", reply = "That's the spirit, an' I'll write that in the charter if ye like, for a guild that keeps its bonds is a guild that lasts.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A guild is a sworn bond. I'd stand by it to the end.", next = "BACK", reply = "A sworn bond, now that's a guild talkin'! I'll write that in the charter if ye like, for a guild that keeps its bonds is a guild that lasts.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'd join while it suits me, and leave when it doesn't.", next = "BACK", reply = "Then ye'll be one o' many, an' I'll no' scold ye, but the guilds that last are the ones whose members dinnae leave when it rains.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -722,7 +722,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Some do, for they're used tae holdin' a line an' keepin' others behind it. The best guilds I've written had a warrior who'd stand in a doorway an' let the rest get out, an' the worst had one who charged in first an' left them all behind." } },
       choices = {
-        { text = "I'd stand in the doorway. That's what a warrior's for.", next = "BACK", reply = "That's the warrior every guild needs. I'll make sure the guild master knows it when ye sign up.", fx = { align = { order = 1 } } },
+        { text = "I'd stand in the doorway. That's what a warrior's for.", next = "BACK", reply = "Every guild needs a warrior like that. I'll make sure the guild master knows it when ye sign up.", fx = { align = { order = 1 } } },
         { text = "I'd charge in first. Someone has to lead the way.", next = "BACK", reply = "Aye, someone does, an' I'll write ye down as the first through the door, but mind ye leave a few behind tae hold it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -734,8 +734,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Small ones, mostly, for hunters like their own company an' their beasts' better than anyone else's. Ye'd want yer {pet} on the crest, I'd wager, an' Lyesa would stitch it well enough tae fool its own mother." },
       },
       choices = {
-        { text = "A guild makes a hunter stronger, beasts and all.", next = "BACK", reply = "It does. A hunter wi' friends an' a beast is a hunter who comes home wi' both.", fx = { align = { order = 1 } } },
-        { text = "I'd rather hunt alone than share the spoils.", next = "BACK", reply = "Fair enough, an' plenty o' hunters feel the same, but I'll keep a page open for ye in case ye change yer mind.", fx = { align = { order = -1 } } },
+        { text = "A guild makes a hunter stronger, beasts and all.", next = "BACK", reply = "Aye, that it does. A hunter wi' friends an' a beast is a hunter who comes home wi' both.", fx = { align = { order = 1 } } },
+        { text = "I'd rather hunt alone than share the spoils.", next = "BACK", reply = "Plenty o' hunters feel the same, but I'll keep a page open for ye in case ye change yer mind.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -744,7 +744,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Shadows o' this an' Daggers o' that, mostly, an' one lad who wanted tae call his lot the Hidden Circle until I told him it was taken. I'll write down any honest name ye like, but I'll no' register a gang o' cutpurses under the King's seal." } },
       choices = {
         { text = "A guild should keep its oath to the city it's founded in.", next = "BACK", reply = "I'll write that in yer charter if ye like. The Senate likes a guild that keeps its promises.", fx = { align = { order = 1 } } },
-        { text = "A name's a name, Jondor. What we do is our affair.", next = "BACK", reply = "Fair enough, but the guards will want tae know what that affair is, so choose a name that doesnae make them curious.", fx = { align = { order = -1 } } },
+        { text = "A name's a name, Jondor. What we do is our affair.", next = "BACK", reply = "Yer affair, aye, but the guards will want tae know what that affair is, so choose a name that doesnae make them curious.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -773,7 +773,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Somethin' about protectin' the weak an' standin' by yer brothers, mostly, an' I write it on the page beside the name, for they get cross if I don't. I've seen two o' those guilds break up over who said the oath wrong, so I'd keep it short." } },
       choices = {
         { text = "An oath sworn together should be kept together, word for word.", next = "BACK", reply = "Word for word, then. I'd rather no' see another pair o' paladins fightin' over a comma.", fx = { align = { honor = 1 } } },
-        { text = "Fight over words? The deeds matter. I'd keep it loose.", next = "BACK", reply = "Fair enough, an' I'll write it loose, but dinnae come back here complainin' when yer brothers argue over what it means.", fx = { align = { honor = -1 } } },
+        { text = "Fight over words? The deeds matter. I'd keep it loose.", next = "BACK", reply = "I'll write it loose, but dinnae come back here complainin' when yer brothers argue over what it means.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Jondor?", next = "BACK" },
       },
     },
@@ -943,7 +943,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Browns an' greys for the hills, white for the high snows, an' green if ye're bound for the Wetlands. An' I could put yer {pet} on a crest, if ye'd like, for I've stitched bears an' wolves an' one very difficult owl." },
       },
       choices = {
-        { text = "Put my beast on it, not my kills.", next = "BACK", reply = "That's a lovely thought, an' I'll stitch it wi' care, for a hunter who puts their beast on their tabard is a hunter worth their salt.", fx = { align = { honor = 1 } } },
+        { text = "Put my beast on it, not my kills.", next = "BACK", reply = "Och, what a lovely thought, an' I'll stitch it wi' care, for a hunter who puts their beast on their tabard is a hunter worth their salt.", fx = { align = { honor = 1 } } },
         { text = "Stitch my best trophy on it, big and proud.", next = "BACK", reply = "Big an' proud, eh? Well, I'll stitch it, but it'll take me a week, so mind ye dinnae get eaten by the next one before then.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -953,7 +953,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Only the once, an' he was very apologetic, but he'd been practisin' his fireball in a crowd. I stitch them tae last, but cloth is cloth, an' I'd thank ye tae practise in the Mystic Ward." } },
       choices = {
         { text = "I'll practise where it's safe, Lyesa. You have my word.", next = "BACK", reply = "Thank ye! I've only just got the scorch marks out o' the last batch.", fx = { align = { order = 1 } } },
-        { text = "A mage who never practises in a crowd never learns control.", next = "BACK", reply = "Maybe so, but my tabards are no' a trainin' ground. Practise in a crowd somewhere else.", fx = { align = { order = -1 } } },
+        { text = "A mage who never practises in a crowd never learns control.", next = "BACK", reply = "Mebbe, but my tabards are no' a trainin' ground. Practise in a crowd somewhere else.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1131,7 +1131,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Plenty, for a warrior owns more steel than he can carry at once. I've a vault full o' spare shields for a mountaineer at Thelsamar, an' he's never once come back for one." } },
       choices = {
         { text = "The Vault's the place for it. I trust your door.", next = "BACK", reply = "Thank ye kindly, an' yer steel will be waitin' for ye, polished an' safe, whenever ye come back from the road.", fx = { align = { order = 1 } } },
-        { text = "I keep my steel on my back, where I can reach it.", next = "BACK", reply = "Fair enough. But a warrior's back can only carry so much, an' the Vault never gets tired.", fx = { align = { order = -1 } } },
+        { text = "I keep my steel on my back, where I can reach it.", next = "BACK", reply = "Suit yerself. But a warrior's back can only carry so much, an' the Vault never gets tired.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1179,7 +1179,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Once, durin' the Second War, when the city feared the Horde might reach the gates, an' my grandmother kept the ledgers by candlelight wi' a Silver Hand dwarf at the door. Nobody came, but she said she never slept so sound in her life." } },
       choices = {
         { text = "Guarding what others trust you with is honourable work.", next = "BACK", reply = "My grandmother would have agreed, for she kept those ledgers safe wi' nothin' but a candle an' a paladin at the door.", fx = { align = { honor = 1 } } },
-        { text = "Guarding gold is a guard's job. A paladin has better work.", next = "BACK", reply = "Maybe so, but my grandmother would tell ye that paladin saved more than gold that night, an' she'd never forget his name.", fx = { align = { honor = -1 } } },
+        { text = "Guarding gold is a guard's job. A paladin has better work.", next = "BACK", reply = "Ye'd think so, but my grandmother would tell ye that paladin saved more than gold that night, an' she'd never forget his name.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Soleil?", next = "BACK" },
       },
     },

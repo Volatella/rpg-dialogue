@@ -20,7 +20,7 @@ P:NPC {
       text = "Welcome to Theramore. Most of the humans who come here now arrive on the Menethil boat, and most of them look at the orcs on the road as though they've walked into the wrong war." },
     { id = "g_tower", text = "Welcome to Theramore, and speak freely; I'd rather hear bad news early than good news late." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, good. I have few enough people I can rely on outside these walls." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I wondered more than once whether the marsh had swallowed you. Welcome back to Theramore, and tell me what you've seen of the world outside it." },
+    { id = "g_away", when = { away = 14 }, text = "It's been {away}, and I wondered more than once whether the marsh had swallowed you. Welcome back to Theramore, and tell me what you've seen of the world outside it." },
     { id = "g_away_long", when = { away = 60 }, text = "{name}, it's been {away}, and much has happened on this island since you left, little of it restful. I'm glad you've come back to Theramore, because I could use someone I already trust." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown considerably since we last spoke, and I can see it plainly, because Dalaran taught me to recognize power when it walks into a room. I hope it hasn't cost you more than it should." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I hear you had harsh words with one of my people, and Theramore is too small and too fragile for grudges. I'd ask you to mend it, because this city only works when we trust one another." },
@@ -136,7 +136,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "It has people who lost family to orcs and haven't forgiven a peace they never asked for, and I understand them. Some of the deserters out in the marsh were my own soldiers, and if someone is stirring them up against the Horde, I want to know who." } },
       choices = {
-        { text = "Let me find them, and I'll bring them to your justice.", next = "BACK", reply = "Thank you, that's exactly what I need. Bring them to me alive, and they'll have a fair hearing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Let me find them, and I'll bring them to your justice.", next = "BACK", reply = "That's exactly what I need. Bring them to me alive, and they'll have a fair hearing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some of them have reason. Peace can't be forced on grief.", next = "BACK", reply = "I'd never call their grief wrong. But peace isn't forced on them, only on their swords, and that's a different thing.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else, my lady.", next = "BACK" },
       },
@@ -331,8 +331,8 @@ P:NPC {
         { id = "p_default", text = "Peace is harder than war, but it's also worth more. I fought beside the Horde at Hyjal, and I saw what they are when no one is using them." },
       },
       choices = {
-        { text = "I agree.", next = "BACK", reply = "Thank you, truly. You understand why I fight so hard for it.", fx = { affinity = 2, align = { honor = 1 }, standing = { theramore = 1 }, opinion = { peace = "for" } } },
-        { text = "I'd break that treaty the day it stopped serving us.", next = "BACK", reply = "Then I hope it never stops serving us, for both our sakes. I've spent too many nights at that table to see it torn up over one bad season.", fx = { affinity = -2, align = { honor = -1 } } },
+        { text = "I agree.", next = "BACK", reply = "You understand why I fight so hard for it, and I'm grateful.", fx = { affinity = 2, align = { honor = 1 }, standing = { theramore = 1 }, opinion = { peace = "for" } } },
+        { text = "I'd break that treaty the day it stopped serving us.", next = "BACK", reply = "I hope it never stops serving us, for both our sakes. I've spent too many nights at that table to see it torn up over one bad season.", fx = { affinity = -2, align = { honor = -1 } } },
         { text = "I'm not sure they'd do the same.", next = "doubt" },
       },
     },
@@ -509,7 +509,7 @@ P:NPC {
     x_warlock_trust = {
       lines = { { id = "xwt_default", text = "Carefully, then, and with my eyes open, which is exactly how I trust the orcs. Keep your demons on a short leash in my city, and you and I will get along." } },
       choices = {
-        { text = "You'll have no trouble from me, my lady.", next = "BACK", reply = "Thank you, that's all I ask. Theramore welcomes anyone who keeps its peace.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You'll have no trouble from me, my lady.", next = "BACK", reply = "That's all I ask. Theramore welcomes anyone who keeps its peace.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My demons answer to me, not to Theramore.", next = "BACK", reply = "As long as they answer to you quietly, I'll not quarrel. But if they cause trouble in my city, they'll answer to me.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -979,7 +979,7 @@ P:NPC {
       big = true,
       lines = { { id = "tvp_default", text = "I could, if there were one to teach, but Theramore's anchor is the Lady's own work, and she hasn't seen fit to teach it to the Kirin Tor, let alone to visiting mages. You'll take the boat from Menethil like everyone else, and you'll be seasick, and you'll be humbler for it." } },
       choices = {
-        { text = "Then the anchor's hers to keep, and rightly so.", next = "BACK", reply = "Thank you. A city whose door only one person can open is a city that's hard to take by surprise.", fx = { align = { order = 1 } } },
+        { text = "Then the anchor's hers to keep, and rightly so.", next = "BACK", reply = "Rightly so. A city whose door only one person can open is a city that's hard to take by surprise.", fx = { align = { order = 1 } } },
         { text = "A city with one door is a city in danger.", next = "BACK", reply = "That's precisely what I tell the Lady whenever I ask, and she smiles at me, which I find very irritating.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Archmage.", next = "BACK" },
       },
@@ -1070,7 +1070,7 @@ P:NPC {
       },
       choices = {
         { text = "Leave the tortoises be. The island can share its garden.", next = "BACK", reply = "Share, {g:he|she} says, as though the tortoises have ever shared anything. Still, perhaps you're right, and I'll leave a bed unwarded for them.", fx = { align = { light = 1 } } },
-        { text = "I'll clear them out for you. Your herbs matter more.", next = "BACK", reply = "Thank you, my herbs and I would be grateful. Gently, though, they're only tortoises, however rude.", fx = { align = { light = -1 } } },
+        { text = "I'll clear them out for you. Your herbs matter more.", next = "BACK", reply = "My herbs and I would be grateful. Gently, though, they're only tortoises, however rude.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1099,7 +1099,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge isn't evil, Archmage. Kel'Thuzad chose his path himself.", next = "BACK", reply = "He did, and that's what frightens me most. Knowledge didn't make him evil, it only made him dangerous when he chose to be.", fx = { align = { light = -1 } } },
-        { text = "Your caution is earned. I'll keep my craft honest.", next = "BACK", reply = "Thank you, that's all I'd ask of anyone in your line of study. Keep it honest, and we'll get along.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your caution is earned. I'll keep my craft honest.", next = "BACK", reply = "That's all I'd ask of anyone in your line of study. Keep it honest, and we'll get along.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -1108,7 +1108,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Mostly, though we argue over whose turn it is to mend the wounded and whose to ward the walls. The Lady wants a city where the arcane and the Light stand together, which is a fine idea, and I only wish it came with more hours in the day." } },
       choices = {
         { text = "Without the Light, magic forgets mercy. We keep you honest.", next = "BACK", reply = "Perhaps you do, and I'd be the first to admit we need it. Mercy is not something the arcane remembers on its own.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is power. The arcane needs no blessing from me.", next = "BACK", reply = "It doesn't, but a little blessing never hurt. The Lady would like us all to get along, and so would I.", fx = { align = { light = -1 } } },
+        { text = "Power is power. The arcane needs no blessing from me.", next = "BACK", reply = "It needs none, but a little blessing never hurt. The Lady would like us all to get along, and so would I.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
     },
@@ -1360,8 +1360,8 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_vimes_default", text = "Companies are useful, and I've borrowed a few in my time for work the garrison couldn't spare men for. The trouble is the ones who answer to nobody, because the deserters out past the Shady Rest started as a company too, before they decided Theramore's peace wasn't theirs to keep." } },
       choices = {
-        { text = "A company working here should answer to Theramore, Captain.", next = "BACK", reply = "That's how I'd want it, and how the Lady would too. Sign the roll at the gate, and you'll have no trouble from my men.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "We answer to each other, Captain, and to no one else.", next = "BACK", reply = "That's how the deserters talked, before they burned bridges. Watch yourselves, then, and don't make me come looking.", fx = { align = { order = -1 } } },
+        { text = "A company working here should answer to Theramore, Captain.", next = "BACK", reply = "The Lady would want it that way, and so do I. Sign the roll at the gate, and you'll have no trouble from my men.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "We answer to each other, Captain, and to no one else.", next = "BACK", reply = "The deserters talked like that, before they burned bridges. Watch yourselves, then, and don't make me come looking.", fx = { align = { order = -1 } } },
         { text = "What became of those deserters, Captain?", next = "xpt_vimes2" },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1394,7 +1394,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I don't know, and that's why I'm asking, because the ash at the Shady Rest burned hotter in some spots than a lamp could account for. It may be nothing more than spilled oil, but I won't rule anything out before I've seen it all." } },
       choices = {
-        { text = "Let me examine the ash. I'll tell you the truth of it.", next = "BACK", reply = "Thank you, I'd be glad of it. Tell me whatever you find, even if it's only oil.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Let me examine the ash. I'll tell you the truth of it.", next = "BACK", reply = "I'd be glad of it. Tell me whatever you find, even if it's only oil.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Blame the oil and close the case. Theramore needs answers fast.", next = "BACK", reply = "Fast answers are how innocent people hang. I'll take the slow truth, thank you.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1415,7 +1415,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "James Hyal lost his wife and child when the Shady Rest burned, and he's not been the same since. Half of Theramore wants to hang an orc for it, and if they see a demon walking the streets at your heel, they'll want a rope for you as well, so I'd keep it out of sight." },
       },
       choices = {
-        { text = "Then I'll keep my distance and help you find the truth.", next = "BACK", reply = "Thank you, that's the sensible thing, and I appreciate it. Stay out of sight, and help me find who did this.", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep my distance and help you find the truth.", next = "BACK", reply = "Sensible of you, and I appreciate it. Stay out of sight, and help me find who did this.", fx = { align = { order = 1 } } },
         { text = "Let them try. I'm not hiding for anyone's comfort.", next = "BACK", reply = "Then they'll try, and I'll have to stop them, and that's one more fight I don't need. Keep your head down, at least.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1458,7 +1458,7 @@ P:NPC {
           reply = "I've said so to the Lady, and she agrees. Saying it costs less than sending men, which is the whole trouble.",
           fx = { align = { honor = 1 }, opinion = { night_elves = "respect" } } },
         { text = "They wanted to be left alone. Let them have it.", next = "BACK",
-          reply = "That's the Darnassus view too, near enough, so you'd get on with their envoys. I'd only point out that the Horde doesn't leave anyone alone for long.",
+          reply = "Darnassus says much the same, near enough, so you'd get on with their envoys. I'd only point out that the Horde doesn't leave anyone alone for long.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "mixed" } } },
         { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
@@ -1473,7 +1473,7 @@ P:NPC {
           reply = "Good answer, and I will, because I check everyone's. So far you're cleaner than some of my own guard.",
           fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "We've watched young races ruin things before, Captain.", next = "BACK",
-          reply = "Maybe so, but you'll forgive a young race for wanting to make its own mistakes. We're quite good at it.",
+          reply = "Perhaps, but you'll forgive a young race for wanting to make its own mistakes. We're quite good at it.",
           fx = { align = { honor = -1 } } },
         { text = "Some of us did know your grandfathers, Captain.", next = "BACK",
           reply = "That's exactly what I mean, and it doesn't help. Ask me something with an answer in it." },
@@ -1608,7 +1608,7 @@ P:NPC {
       choices = {
         { text = "What do you make of the Horde yourself?", next = "op_horde" },
         { text = "That's fair.", next = "BACK", reply = "Good. Proof first, then justice.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Proof takes too long, so hang the likely ones.", next = "BACK", reply = "That's how a mob thinks, and I'll not run my city like one. Proof, or nothing.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Proof takes too long, so hang the likely ones.", next = "BACK", reply = "A mob thinks that way, and I'll not run my city like one. Proof, or nothing.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },
     hyal = {
@@ -1644,7 +1644,7 @@ P:NPC {
     priest_hyal = {
       lines = { { id = "ph_default", text = "He hasn't spoken to anyone since. Your kind knows how to sit with grief better than mine does. Just sit with him, and leave the hoofprints to me." } },
       choices = {
-        { text = "Just sitting. I promise.", next = "BACK", reply = "Thank you. That's more than I can give him.", fx = { affinity = 3, align = { light = 2 }, trait = { kind = 1 } } },
+        { text = "Just sitting. I promise.", next = "BACK", reply = "That's more than I can give him.", fx = { affinity = 3, align = { light = 2 }, trait = { kind = 1 } } },
         { text = "His grief is his own business, and I'll keep my distance.", next = "BACK", reply = "That's your right, and I'll not press you. Just don't add to his grief, if you see him.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1691,7 +1691,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, are you? I've filed you under friends of the Guard, and I don't file just anybody there." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome. I've filed you under friends of the Guard, and I don't file just anybody there." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Name? Ah, yes. I have a file on you, and I'm afraid it isn't the complimentary one, so state your business." },
     { id = "o_horde_tol", when = { gossip = { topic = "horde", stance = "tolerate" } }, text = "Captain Vimes noted that you'd judge the Horde by the peace they've kept. I've added it to your file, which I'd remind you is not a punishment." },
     { id = "g_records", text = "Name, unit, business? Sorry, that's habit; I keep the Guard's records, and everyone's a form to me." },
@@ -1713,7 +1713,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Most of them came out of Lordaeron, so they've seen orc shamans call lightning down on their own villages. Give them time, and don't stand too close to the barracks during a storm." } },
       choices = {
-        { text = "I'll earn their trust in the field, Adjutant.", next = "BACK", reply = "That's the way to do it, and the only way that works with these men. Give it time.", fx = { align = { order = 1 } } },
+        { text = "I'll earn their trust in the field, Adjutant.", next = "BACK", reply = "The only way that works with these men, and you've found it. Give it time.", fx = { align = { order = 1 } } },
         { text = "Their fear isn't my concern. I answer to the spirits.", next = "BACK", reply = "It should be, if you're to serve in Theramore. I'll note it, but I'd ask you to reconsider.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1722,7 +1722,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Damp, boredom and the slow suspicion that nobody in Stormwind remembers Theramore exists, in roughly that order. The good ones stay because they swore to the Lady, and the records show it, because an oath kept is the easiest line I ever write." } },
       choices = {
-        { text = "An oath sworn is an oath kept, whatever the damp.", next = "BACK", reply = "That's how I see it too, and I'm glad to have it in the record. Thank you.", fx = { align = { order = 1 } } },
+        { text = "An oath sworn is an oath kept, whatever the damp.", next = "BACK", reply = "Just so, and I'm glad to have it in the record. Thank you.", fx = { align = { order = 1 } } },
         { text = "Sometimes a soldier is right to walk away.", next = "BACK", reply = "Sometimes, perhaps, but I still have to write the word deserter beside his name. It's never an easy line.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1734,7 +1734,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the raptors hunt in threes, the crocolisks lie up in the shallows, and the black whelps come a little further north every season. I file it all, though I sometimes wonder whether anyone reads it but me. I'll note {pet} in your file, if you don't object." },
       },
       choices = {
-        { text = "Keep filing. Someone will need those records one day.", next = "BACK", reply = "Thank you, I'll keep at it. Perhaps someone will, one day.", fx = { align = { order = 1 } } },
+        { text = "Keep filing. Someone will need those records one day.", next = "BACK", reply = "I'll keep at it, then. Perhaps someone will, one day.", fx = { align = { order = 1 } } },
         { text = "Records won't stop a raptor. Scouts need blades, not paper.", next = "BACK", reply = "They won't, I'll admit. But they'll tell the scouts where the raptors are, and that's worth something.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1743,7 +1743,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Only what the Lady permits, which is very little, because the mages answer to her and to Archmage Tervosh. I keep their names, their quarters and their sailing dates, and I leave the rest to people who can read their handwriting." } },
       choices = {
-        { text = "Good. Mages should answer to their own kind.", next = "BACK", reply = "That's the Lady's view too, and it suits me well enough. Less paperwork for me.", fx = { align = { order = -1 } } },
+        { text = "Good. Mages should answer to their own kind.", next = "BACK", reply = "The Lady thinks so too, and it suits me well enough. Less paperwork for me.", fx = { align = { order = -1 } } },
         { text = "Everyone should be on the record, mages included.", next = "BACK", reply = "I'd agree, and I've asked, but the Lady says no. I keep what I can, and leave the rest.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let me take this another way, Adjutant.", next = "BACK" },
       },
@@ -1755,7 +1755,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The regulations say every soldier and every beast of burden must be counted, and I've already written {pet} down under beasts, which I hope it doesn't take personally. Captain Vimes says a good record saves more lives than a good sword, so I'd be grateful if it held still while I note the colour of its eyes." },
       },
       choices = {
-        { text = "Record it, then. Rules are rules.", next = "BACK", reply = "Thank you, that makes my job easier. I'll put it down as a beast of burden, if that suits you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Record it, then. Rules are rules.", next = "BACK", reply = "That makes my job easier. I'll put it down as a beast of burden, if that suits you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My companion is my own business, not Theramore's.", next = "BACK", reply = "It may be, but it's in Theramore now, so it's on my books. I'll write it down quietly, at least.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1773,7 +1773,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Mostly raptors and fever, and a few lost on patrol in the fog who were never found. The record tells me who and when, but it doesn't tell me how to write to their families, and that is the part I find hardest." } },
       choices = {
-        { text = "I'll help you write to the families, Adjutant.", next = "BACK", reply = "Thank you, that would help more than you know. I've never found the right words myself.", fx = { align = { light = 1 } } },
+        { text = "I'll help you write to the families, Adjutant.", next = "BACK", reply = "That would help more than you know. I've never found the right words myself.", fx = { align = { light = 1 } } },
         { text = "Families need facts, not comfort. The record is enough.", next = "BACK", reply = "Maybe it is, for some, but I still write a line or two more. It's the least I can do for them.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1977,7 +1977,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Tortoise, if you can get it, and a young raptor's flank if you're brave, though Morgan Stern the cook swears by the tortoise and he's usually right. Crocolisk I won't touch, because it tastes of mud, and no pepper fixes that. And {pet} can lie by the hearth if it behaves, because the sailors like a beast in the room." },
       },
       choices = {
-        { text = "I hunt for the pot, never for sport.", next = "BACK", reply = "That's the right way, and Morgan would agree with you. Bring me a tortoise, and I'll make you a feast.", fx = { align = { honor = 1 } } },
+        { text = "I hunt for the pot, never for sport.", next = "BACK", reply = "Morgan would agree with you. Bring me a tortoise, and I'll make you a feast.", fx = { align = { honor = 1 } } },
         { text = "I hunt for the challenge. The pot's just a bonus.", next = "BACK", reply = "Then enjoy the challenge, love, and bring me the pot anyway. I'll make sure it's not wasted.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1994,7 +1994,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every night, because soldiers talk when they're tired and sailors talk when they're drunk, and mages talk to themselves. I keep all of it in the kitchen and none of it in my mouth, so they keep coming back to tell me more." } },
       choices = {
-        { text = "A good innkeeper keeps her guests' secrets. I'd do the same.", next = "BACK", reply = "That's the secret to the trade, love. A closed mouth keeps the ale flowing.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A good innkeeper keeps her guests' secrets. I'd do the same.", next = "BACK", reply = "Now you know the secret of the trade, love. A closed mouth keeps the ale flowing.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Secrets are worth something. You could sell them.", next = "BACK", reply = "I could, and I'd lose every guest I have in a week. Besides, most of what I hear is who's sweet on whom, and nobody pays for that.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Janene.", next = "BACK" },
       },
@@ -2025,7 +2025,7 @@ P:NPC {
       },
       choices = {
         { text = "Then he waits outside, and the gulls can stare at him.", next = "BACK", reply = "That'd suit me, and the sailors too. Thank you, love.", fx = { align = { order = 1 } } },
-        { text = "Superstition's their problem. He stays where I stay.", next = "BACK", reply = "Then the pair of you can sleep at the docks, love. My inn, my rules.", fx = { align = { order = -1 } } },
+        { text = "Superstition's their problem. He stays where I stay.", next = "BACK", reply = "The pair of you can sleep at the docks, love. My inn, my rules.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

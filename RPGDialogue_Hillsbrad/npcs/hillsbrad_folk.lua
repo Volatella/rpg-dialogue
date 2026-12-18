@@ -591,10 +591,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and in one piece, which the gryphons always appreciate. They've been fed and they're in a fine mood for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "In one piece again, which the gryphons always appreciate. They've been fed and they're in a fine mood for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need a gryphon again? The birds will fly you, since that's what they're for, but I'd sooner you didn't stand about my roost." },
     { id = "g_default", text = "Need a bird? They're fed, they're rested, and they're in a better mood than I am." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and in one piece. The gryphons will be pleased, they hate carrying the injured." },
+    { id = "g_back", when = { metBefore = true }, text = "Home in one piece, I see. The gryphons will be pleased, they hate carrying the injured." },
   },
 
   notice = {
@@ -717,7 +717,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you get along with them?", next = "d2_wild2" },
-        { text = "Sounds like a hard inspection.", next = "BACK", reply = "It is, the first time, but they're fair, and they know a happy bird when they see one." },
+        { text = "Sounds like a hard inspection.", next = "BACK", reply = "Hard the first time, but they're fair, and they know a happy bird when they see one." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -988,7 +988,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite, love! Sit by the window, and I'll bring your usual before you've even taken your gloves off." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit where you like, love, and I'll get to you when I get to you." },
     { id = "g_default", text = "Sit anywhere, love, I'll be right with you. Unless you're the one who ordered the stew, in which case it's coming." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! The usual, love, or shall I surprise you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again, love! The usual, or shall I surprise you?" },
   },
 
   notice = {

@@ -39,7 +39,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The Magistrate distrusts anything that isn't on paper, citizen, so as a newcomer you'll be written down, and that's all." } },
       choices = {
-        { text = "Write it down, then. I've nothing to hide, Bailiff.", next = "BACK", reply = "It is written, citizen, and filed under arrivals. The Magistrate will be pleased to have one more name that causes no trouble.", fx = { align = { order = 1 } } },
+        { text = "Write it down, then. I've nothing to hide, Bailiff.", next = "BACK", reply = "Written, citizen, and filed under arrivals. The Magistrate will be pleased to have one more name that causes no trouble.", fx = { align = { order = 1 } } },
         { text = "Paper won't stop orcs. Spend your time on the walls.", next = "BACK", reply = "The walls are the Marshal's concern, citizen, and the paper is mine. Without the paper, nobody would know who held the walls.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -186,7 +186,7 @@ P:NPC {
     oath = {
       lines = { { id = "oa_default", text = "The law is an oath too, mind, only with more paperwork. Keep yours; I'll keep mine." } },
       choices = {
-        { text = "Agreed.", next = "BACK", reply = "Then we understand each other, citizen. It's a rare pleasure.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Agreed.", next = "BACK", reply = "We understand each other, citizen. It's a rare pleasure.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I keep my oaths, but I've no patience for your paperwork.", next = "BACK", reply = "Then keep your oaths, citizen, and I'll do the paperwork for both of us. It's what I'm for.", fx = { align = { order = -1 } } },
       },
     },
@@ -265,7 +265,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's what I can't decide, and your {pet} watching me write isn't helping, because I've never had to put a demon in a ledger before. Help me bring the gnoll count down and I'll put the pair of you with the soldiers, and the Magistrate needn't hear about the rest." },
       },
       choices = {
-        { text = "Put me with the soldiers. I'll earn it.", next = "BACK", reply = "Then the soldiers' column it is, once the count drops. The Magistrate needn't trouble himself with details.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Put me with the soldiers. I'll earn it.", next = "BACK", reply = "The soldiers' column it is, once the count drops. The Magistrate needn't trouble himself with details.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keep me out of your columns entirely, Deputy.", next = "BACK", reply = "That's harder than it sounds, but I'll do my best. Some things don't fit in a ledger.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Deputy.", next = "BACK" },
       },
@@ -290,7 +290,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "A blizzard? I'd pay good money to see it, if I had any, since the Shadowhide like the cold no better than I do. Just warn me first, so I'm not standing in the middle of my own count." } },
       choices = {
-        { text = "Careful aim, Deputy. You'll be well clear.", next = "BACK", reply = "Thank you, that's all I ask. I'll stand well back and enjoy it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Careful aim, Deputy. You'll be well clear.", next = "BACK", reply = "That's all I ask. I'll stand well back and enjoy it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Gnolls don't wait for warnings, and neither will I.", next = "BACK", reply = "Then I'll stand very far back, if it's all the same to you. Warn the gnolls for me.", fx = { align = { order = -1 } } },
         { text = "What do you need from me, Deputy?", next = "need" },
       },
@@ -480,7 +480,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Gnolls, mostly, out of Redridge's high country, and once in a while a Blackrock scout looking for a fight. A warrior on this road can save a farmer's life just by being seen, because the gnolls don't like a fair fight." } },
       choices = {
         { text = "Then I'll walk your road and let them see me.", next = "BACK", reply = "That's all I'd ask, and the farmers will thank you. Walk where the gnolls can see you.", fx = { align = { order = 1 } } },
-        { text = "I don't walk roads for show. I go where the fighting is.", next = "BACK", reply = "Then go where the fighting is, and I'll keep watching the road. Mind the hills.", fx = { align = { order = -1 } } },
+        { text = "I don't walk roads for show. I go where the fighting is.", next = "BACK", reply = "Off you go where the fighting is, and I'll keep watching the road. Mind the hills.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Parker.", next = "BACK" },
       },
     },
@@ -491,7 +491,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Smoke, first, because it means orcs, and dogs barking, because it means gnolls, and condors circling where something's died. Your {pet} keeps its eye on the hills same as me, {class}, and I'd sign it up for the guard if it could hold a spear." },
       },
       choices = {
-        { text = "I'll report anything I find to the guard.", next = "BACK", reply = "Good, and the Marshal will want to hear it. Report it at the bridge.", fx = { align = { order = 1 } } },
+        { text = "I'll report anything I find to the guard.", next = "BACK", reply = "The Marshal will want to hear it. Report it at the bridge.", fx = { align = { order = 1 } } },
         { text = "I'll hunt what I see. Reporting's your job.", next = "BACK", reply = "Then hunt, and I'll keep my eyes open for the rest. Mind the smoke.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Parker?", next = "BACK" },
       },
@@ -499,7 +499,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Can you blink past the Blackrock outriders and the gnolls in the hills both? I've walked that road for eleven years, and the only safe way I've found is eyes open and feet quick." } },
       choices = {
-        { text = "Eyes open, then. I'll walk it your way.", next = "BACK", reply = "Good, and you'll get there in one piece. Eyes open, feet quick.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Eyes open, then. I'll walk it your way.", next = "BACK", reply = "You'll get there in one piece. Eyes open, feet quick.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My way's quicker. I'll trust the spell.", next = "BACK", reply = "Then I'll not be the one picking you up when it goes wrong. Good luck.", fx = { align = { order = -1 } } },
         { text = "What's the worst you've seen out there?", next = "worst" },
       },
@@ -507,7 +507,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "Safer for whom, I'd like to know? There's a girl at the inn who'd never speak to me again if I let something like that near her, so walk it on the far side of the road, if you please." } },
       choices = {
-        { text = "Far side it is. Your girl's safe from it.", next = "BACK", reply = "Thank you, and she'll thank you too, if she ever hears of it. The far side, please.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Far side it is. Your girl's safe from it.", next = "BACK", reply = "She'd thank you too, if she ever heard of it. The far side, please.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "She'll get used to it, Parker.", next = "BACK", reply = "She won't, I promise you that, and neither will I. The far side, if you please.", fx = { align = { light = -1 } } },
         { text = "Who's the girl at the inn?", next = "darcy" },
       },
@@ -526,7 +526,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "It'd be welcome, but the Marshal hasn't the men, and they're better used on the walls than holding my hand. One guard can see trouble coming and run to warn the town, and that's the job; two guards would only argue." } },
       choices = {
         { text = "Then I'll walk with you a while. Nobody should guard alone.", next = "BACK", reply = "That's kind, and I'll not say no. It's a long road alone.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Your road, your risk, Parker. I've my own business.", next = "BACK", reply = "Fair enough, and I'll watch the hills for both of us. Mind yourself.", fx = { align = { honor = -1 } } },
+        { text = "Your road, your risk, Parker. I've my own business.", next = "BACK", reply = "Suit yourself, and I'll watch the hills for both of us. Mind yourself.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Parker.", next = "BACK" },
       },
     },
@@ -775,7 +775,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Mostly that you're tall and quiet and never seem to sleep, love, which is what they say about the Watch too. Some of the older folk mutter that elves are trouble, but they say that about anyone from past the mountains, so don't take it to heart." } },
       choices = {
-        { text = "Then I'll earn their trust fairly, one meal at a time.", next = "BACK", reply = "That's the way, love, and you'll win them round quicker than you think. They like a polite face.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll earn their trust fairly, one meal at a time.", next = "BACK", reply = "One meal at a time, love, and you'll win them round quicker than you think. They like a polite face.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let them mutter. I don't need their good opinion.", next = "BACK", reply = "Suit yourself, love, though it's a shame. I'll put in a good word anyway.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -998,8 +998,8 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "That's a strange thing to say, but I suppose it's true, since the flowers don't know about the orcs. I'll ask you not to stand on the marigolds, though, because something about you makes the bees go quiet." } },
       choices = {
-        { text = "I'll step carefully. Your garden's worth keeping.", next = "BACK", reply = "Thank you, and mind the marigolds especially. The bees will come back once you've gone.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Quiet bees are no great loss.", next = "BACK", reply = "It is to me, and to the flowers. Mind your step, please.", fx = { align = { light = -1 } } },
+        { text = "I'll step carefully. Your garden's worth keeping.", next = "BACK", reply = "Lovely, and mind the marigolds especially. The bees will come back once you've gone.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Quiet bees are no great loss.", next = "BACK", reply = "A loss to me, and to the flowers. Mind your step, please.", fx = { align = { light = -1 } } },
         { text = "Who buys your flowers?", next = "buyers" },
       },
     },
@@ -1199,7 +1199,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Far too few, and I feed them all, because Stormwind sends promises instead of men. Your spirits might help fill the gap." } },
       choices = {
-        { text = "Then I'll fight for Lakeshire, Chef. Count me in.", next = "BACK", reply = "That's the spirit, and I'll count you among my hungry soldiers. Mind you come back in one piece.", fx = { align = { order = 1 } } },
+        { text = "Then I'll fight for Lakeshire, Chef. Count me in.", next = "BACK", reply = "Bless you, and I'll count you among my hungry soldiers. Mind you come back in one piece.", fx = { align = { order = 1 } } },
         { text = "Stormwind's forgotten you. Look after yourselves.", next = "BACK", reply = "We are, and we have been for a year. Stormwind can come when it remembers.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1220,15 +1220,15 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Tarantula legs, goretusk flank and condor, and don't make that face, because it's the best stew in Redridge. Your {pet} will want a bowl of its own, {class}, and it can have one when you bring me back enough for the soldiers." },
       },
       choices = {
-        { text = "I'll bring what you need. The soldiers come first.", next = "BACK", reply = "That's a good heart, and the soldiers will eat well tonight. Bring it to the back door.", fx = { align = { honor = 1 } } },
-        { text = "I'll bring enough for me and my pet first.", next = "BACK", reply = "Fair enough, a hunter's got to eat. Bring the extra if you've any.", fx = { align = { honor = -1 } } },
+        { text = "I'll bring what you need. The soldiers come first.", next = "BACK", reply = "You're a treasure, and the soldiers will eat well tonight. Bring it to the back door.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring enough for me and my pet first.", next = "BACK", reply = "A hunter's got to eat, I suppose. Bring the extra if you've any.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Chef.", next = "BACK" },
       },
     },
     xmage = {
       lines = { { id = "xma_default", text = "Conjured food fills a soldier for a march, but it won't warm him like a bowl of my goulash will. Bring me spiders from the hills and I'll do the rest, and you can keep your magic for the orcs." } },
       choices = {
-        { text = "Your kitchen, your way. I'll fetch spiders.", next = "BACK", reply = "That's the way, and the soldiers will be glad of it. Spiders from the hills, mind, not whatever crawls out of the lake.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your kitchen, your way. I'll fetch spiders.", next = "BACK", reply = "Spiders it is, and the soldiers will be glad of it. Spiders from the hills, mind, not whatever crawls out of the lake.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Magic's faster. Hungry soldiers won't care.", next = "BACK", reply = "They'd care by the third day, I promise you. Bring me spiders and keep your magic.", fx = { align = { order = -1 } } },
         { text = "What goes in the goulash?", next = "goulash" },
       },

@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it, though I'm not sure I'd have said so once. Stand with me a while, if you like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm, it's you. You've a habit of turning up in this square, and I've not yet decided whether I like it." },
     { id = "g_default", text = "If you're collecting for the orphanage, I've already given this week. If you're not, I can't think what you want with me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are you? You've a habit of turning up in this square, haven't you?" },
+    { id = "g_back", when = { metBefore = true }, text = "You've a habit of turning up in this square, haven't you?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Delivering Closure") }, text = "You've a look on your face I've seen before, on men at doorsteps. Go on, then, say it." },
     { id = "g_done", when = { questDone = TODO_QUEST("Delivering Closure") }, text = "You came back. I didn't think you would, after the way I took the news." },
   },
@@ -389,7 +389,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Pull up a crate, friend, for the fish aren't biting, but you're the best company these piers have had all week." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend! Pull up a crate, for the fish aren't biting, but you're the best company these piers have had all week." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh, don't stamp on the boards. The fish can hear you, and frankly, they don't like you any more than I do." },
     { id = "g_default", text = "Shh, don't stamp on the boards. They can hear you through the water, you know." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Pull up a crate. The fish aren't biting, but the company's good." },
@@ -925,7 +925,7 @@ P:NPC {
         { id = "xsm_default", text = "I will pretend I did not hear that, since I keep a dock and not a ledger. But the Sentinels have long memories, so if you return, come by the front of the pier, as everyone else does." },
       },
       choices = {
-        { text = "I'll keep it honest from now on.", next = "BACK", reply = "Then the front of the pier will welcome you. Safe sailing, traveller.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep it honest from now on.", next = "BACK", reply = "The front of the pier will welcome you. Safe sailing, traveller.", fx = { align = { honor = 1 } } },
         { text = "What the Sentinels don't see harms no one.", next = "BACK", reply = "The Sentinels see more than you think. I would come by the front, if I were you.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -956,7 +956,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge belongs to whoever digs it up.", next = "BACK", reply = "The Explorers' League would agree with you, and the Sentinels would not. I am only a dockkeeper.", fx = { align = { order = -1 } } },
-        { text = "It's your land. The kaldorei should decide what leaves it.", next = "BACK", reply = "Thank you. That is what the Sentinels say, and it is good to hear it from outside our forests.", fx = { align = { order = 1 } } },
+        { text = "It's your land. The kaldorei should decide what leaves it.", next = "BACK", reply = "That is what the Sentinels say, and it is good to hear it from outside our forests.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1181,7 +1181,7 @@ P:NPC {
       },
       choices = {
         { text = "An honest man signs his own name.", next = "BACK", reply = "Perhaps, but he'd have been hanged for half of it. I think he chose his own way of being honest.", fx = { align = { honor = 1 } } },
-        { text = "He was wise. Truth travels safer without a name.", next = "BACK", reply = "That's how I read it too. A name is a heavy thing to carry into a book like that.", fx = { align = { honor = -1 } } },
+        { text = "He was wise. Truth travels safer without a name.", next = "BACK", reply = "I read it the same way. A name is a heavy thing to carry into a book like that.", fx = { align = { honor = -1 } } },
         { text = "Buttercup?", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },
@@ -1211,7 +1211,7 @@ P:NPC {
         { id = "ps_default", text = "A tree in Ashenvale that grew round a sword someone had left leaning against it, until the blade was in the heart of the trunk and the tree stood taller than the Cathedral. He said the tree didn't mind, which I think was the point, though I'm still not entirely sure what the point was." },
       },
       choices = {
-        { text = "The point is that time heals what war leaves behind.", next = "BACK", reply = "That's a lovely reading, and I'll tell my wife you said so. She thinks it's about patience.", fx = { align = { light = 1 } } },
+        { text = "The point is that time heals what war leaves behind.", next = "BACK", reply = "Oh, a lovely reading, and I'll tell my wife you said so. She thinks it's about patience.", fx = { align = { light = 1 } } },
         { text = "The point is the sword's still in there.", next = "BACK", reply = "Yes, that's the part that keeps me up at night. Time grows round things, but it doesn't take them out.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1515,7 +1515,7 @@ P:NPC {
         { id = "xh_default", text = "Perhaps that is it. A tree takes a hundred years to remember anything, and you have not got a hundred years, so you carve your memory into stone and hope it holds." },
       },
       choices = {
-        { text = "Stone or tree, remembering them is what matters.", next = "BACK", reply = "That is the truest thing anyone has said to me in this city. Thank you.", fx = { align = { light = 1 } } },
+        { text = "Stone or tree, remembering them is what matters.", next = "BACK", reply = "The truest thing anyone has said to me in this city. Thank you.", fx = { align = { light = 1 } } },
         { text = "Statues are for the living. The dead don't care.", next = "BACK", reply = "Perhaps not, but the living need something to stand before. I think that is reason enough.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1578,8 +1578,8 @@ P:NPC {
         { id = "xma_default", text = "So I am told. My people distrust the arcane, after what it did to us at the Well of Eternity, so I stand longest at his statue, trying to understand a mage that humans call a hero." },
       },
       choices = {
-        { text = "Magic is a tool. It's only as good as its wielder.", next = "BACK", reply = "That is what humans say, and some of them are right. My people learned otherwise.", fx = { align = { order = -1 } } },
-        { text = "Your people are right to fear it.", next = "BACK", reply = "Thank you. Few humans say so, and I will not pretend I am not glad to hear it.", fx = { align = { order = 1 } } },
+        { text = "Magic is a tool. It's only as good as its wielder.", next = "BACK", reply = "Humans say so, and some of them are right. My people learned otherwise.", fx = { align = { order = -1 } } },
+        { text = "Your people are right to fear it.", next = "BACK", reply = "Few humans say so, and I will not pretend I am not glad to hear it.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1717,7 +1717,7 @@ P:NPC {
         { id = "ll_default", text = "I call it a weaving, not a spell, and I touch nothing that the old law forbids, which the Sentinels accept and the priestesses do not. It is one of the reasons I find Stormwind's air agrees with me." },
       },
       choices = {
-        { text = "If it harms no one, the law shouldn't touch it.", next = "BACK", reply = "That is my view, and I have argued it to the priestesses for many years. They remain unconvinced.", fx = { align = { order = -1 } } },
+        { text = "If it harms no one, the law shouldn't touch it.", next = "BACK", reply = "My view too, and I have argued it to the priestesses for many years. They remain unconvinced.", fx = { align = { order = -1 } } },
         { text = "Your people's law exists for good reason. Be careful.", next = "BACK", reply = "I am careful, always, and I thank you for the warning. The priestesses would like you.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -143,8 +143,8 @@ P:NPC {
         { id = "rf_default", text = "There's no one left who'd know it, friend, for the Splithooves were never a large tribe. Better it goes forward with someone who fights the Legion than back into a tent to be wept over." },
       },
       choices = {
-        { text = "I'll carry it with honor.", next = "BACK", reply = "Then it goes in good hands, and the Splithooves walk with you a little longer. Walk with the Earth Mother.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It's a useful thing. That's all that matters.", next = "BACK", reply = "It is a good blade, and it will serve you well, whatever you think of the hands that held it before.", fx = { align = { honor = -1 } } },
+        { text = "I'll carry it with honor.", next = "BACK", reply = "It goes in good hands, and the Splithooves walk with you a little longer. Walk with the Earth Mother.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "It's a useful thing. That's all that matters.", next = "BACK", reply = "Useful, yes, and a good blade, and it will serve you well, whatever you think of the hands that held it before.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

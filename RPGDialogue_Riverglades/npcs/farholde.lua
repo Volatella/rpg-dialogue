@@ -20,10 +20,10 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I buried twelve riders last winter, and every one of them died to something a summoner called up. Say what you need, and then get out of my sight." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've ridden for Farholde and come back with Hammer blood on you, not ours. I'll not call you a friend, but I'll stop calling you a warlock in front of the men." },
     { id = "g_default", text = "Farholde stands, for another day at least. Say what you need." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and good to see it. Most who leave the Riverglades never come back." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. Most who leave the Riverglades never come back." },
     { id = "g_hero", when = { townStanding = { town = "farholde", min = 55 } }, text = "Make room for them, riders; they've bled for this keep." },
     { id = "g_distrust", when = { townStanding = { town = "farholde", max = -20 } }, text = "You. State your business, and keep your hands where my sentries can see them." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and Farholde still stands, though I've had names to add to my reports since you left." },
+    { id = "g_away", when = { away = 14 }, text = "Farholde still stands after {away} without you, though I've had names to add to my reports since you left." },
     { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, and I'd counted you among those the Riverglades kept, so it's good to be wrong for once." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal harder since you last stood on this wall, and I can see it in how you carry yourself. I'll count you as two swords now, which is more than Stormwind ever sent me." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word on the wall is that you've done right by Farholde, and my riders don't praise anyone lightly, so you've earned it." },
@@ -439,7 +439,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair terms. It stays outside the walls.", next = "BACK", reply = "Good. Sister Rowland will thank you, and so will her patients.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "What follows me goes where I go, Commander.", next = "BACK", reply = "Then it goes where you go, but it stays out of the chapel. Those are my terms.", fx = { align = { order = -1 } } },
+        { text = "What follows me goes where I go, Commander.", next = "BACK", reply = "Fine, it goes where you go, but it stays out of the chapel. Those are my terms.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -602,7 +602,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Visitors! Sit, if you can find a chair that isn't holding a book." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, because I've had a thought since you left. Several, actually." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, good, you came by! I've had a thought since you left. Several, actually." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Another mage! Please tell me you've read something recently." },
     { id = "g_away", when = { away = 14 }, text = "You're back, after {away}! I've had thoughts since you left, dozens of them, and I'm afraid you're going to hear most of them." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown so much since you last sat in that chair, and I've only grown more books, which seems an unfair trade. Sorry, that sounded bitter, and I meant it kindly." },
@@ -899,7 +899,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Light should destroy them, not study them.", next = "BACK", reply = "It should, and perhaps one day it will. But I'd like to know what we're destroying first.", fx = { align = { light = 1 } } },
-        { text = "Keep studying them. I'd rather know what we're fighting.", next = "BACK", reply = "Thank you. Most of the keep thinks I'm wasting my time, and you're the first to say otherwise.", fx = { align = { light = -1 } } },
+        { text = "Keep studying them. I'd rather know what we're fighting.", next = "BACK", reply = "Finally! Most of the keep thinks I'm wasting my time, and you're the first to say otherwise.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -942,7 +942,7 @@ P:NPC {
         { id = "xdr_default", text = "Whether the land remembers things, mostly. The glades around Sunnyglade feel wrong to me in a way I can't measure, and I hate things I can't measure, so I'd love to know whether your people think soil can hold a grudge." },
       },
       choices = {
-        { text = "Measure all you like, Ashe. Knowledge helps the land too.", next = "BACK", reply = "Thank you. Knowledge is the only thing I'm good at, and I'd like it to help someone.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Measure all you like, Ashe. Knowledge helps the land too.", next = "BACK", reply = "Knowledge is the only thing I'm good at, and I'd like it to help someone, so I'm glad you said that.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some things shouldn't be measured, only felt.", next = "BACK", reply = "Felt, then, and the glades certainly feel wrong. I'll try listening instead of measuring.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1324,7 +1324,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fetched water and carried bandages without asking for thanks, and I've noticed. I still won't let you near the worst of them, but you may stay." },
     { id = "g_default", text = "Quietly, please; some of them are sleeping." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. Would you sit with one of them a moment? Talking helps, though I don't know why." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and they're no better, though they're no worse either, which I've learned to count as a mercy. Sit a moment, if you can." },
+    { id = "g_away", when = { away = 14 }, text = "They're no better since you left {away} ago, though they're no worse either, which I've learned to count as a mercy. Sit a moment, if you can." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone in the keep came away from you angry, and I've enough troubled souls in these beds without more of them walking about, so make peace if you can, quietly." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone came by the beds today and said you'd lifted their spirits, and that kind of news helps in here more than any tea, so thank you." },
   },
@@ -1491,7 +1491,7 @@ P:NPC {
         { id = "xlk_default", text = "No, I won't refuse help, though I'll watch you give it. Water carried by cold hands is still water, so just don't touch anyone who's sleeping, and don't take it amiss when the men won't meet your eyes." },
       },
       choices = {
-        { text = "All right, Sister. I'll carry water and keep my distance.", next = "BACK", reply = "Thank you. Leave the buckets by the chapel door, and I'll carry them the rest of the way myself.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "All right, Sister. I'll carry water and keep my distance.", next = "BACK", reply = "Good of you. Leave the buckets by the chapel door, and I'll carry them the rest of the way myself.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What I carry could do far more than fetch water.", next = "BACK", reply = "I'm sure it could, and that's exactly what I'm afraid of. Water, please, and nothing more.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1556,7 +1556,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "My cat Luna knows when a storm's coming, and she's been looking at you like you're one. Keep your voice down, and she might forgive you." } },
       choices = {
-        { text = "I'll keep the storm quiet for the little one.", next = "BACK", reply = "Thank you. She's had enough storms for someone her size.", fx = { align = { light = 1 } } },
+        { text = "I'll keep the storm quiet for the little one.", next = "BACK", reply = "Good. She's had enough storms for someone her size.", fx = { align = { light = 1 } } },
         { text = "Storms come when they come. Luna will cope.", next = "BACK", reply = "She copes with more than she should, and I'd rather she didn't have to. Quietly, please.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1753,7 +1753,7 @@ P:NPC {
         { id = "xdr_default", text = "He'd chase a cat, and Luna would never forgive either of you. Come as you are, or as a bear if you must, but not near the cradle, and not a cat; one in the house is plenty." },
       },
       choices = {
-        { text = "As I am, then. Your house, your rules.", next = "BACK", reply = "Thank you. Luna will be glad, and so will he.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "As I am, then. Your house, your rules.", next = "BACK", reply = "Luna will be glad, and so will he.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll wear whatever shape I please, ranger.", next = "BACK", reply = "Then mind his teeth, and her temper. Neither of them forgives easily.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1900,7 +1900,7 @@ P:NPC {
         { id = "xhc_default", text = "They mind it, but they'll get over it if it's patient and you're quiet. Two foals went missing from the far paddock this year, so anything with teeth gets looked at sideways; give them a day and an apple from your hand." },
       },
       choices = {
-        { text = "I'll keep my beast well away from the paddocks.", next = "BACK", reply = "Thank you. The mares will thank you too, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my beast well away from the paddocks.", next = "BACK", reply = "The mares will be grateful, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They'll learn. My companion stays with me.", next = "BACK", reply = "They'll learn, slowly. Keep it on a short leash near the foals.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1944,7 +1944,7 @@ P:NPC {
         { id = "xlk_default", text = "Trust a horse's nose before your own. They smell what you've been near, and it isn't anything that grew in a field. I don't hold it against you, but I'll ask you not to touch them." },
       },
       choices = {
-        { text = "All right, I'll keep my hands off them.", next = "BACK", reply = "Thank you. They'll calm down, given a little time.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "All right, I'll keep my hands off them.", next = "BACK", reply = "Much obliged. They'll calm down, given a little time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They'll learn to bear me, like everything does.", next = "BACK", reply = "Some things bear more than others. These won't, and I'll not ask them to.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2143,7 +2143,7 @@ P:NPC {
         { id = "xlk_default", text = "They can smell it, whatever it is you keep company with. I can't, but I trust their noses more than mine, so ride light and keep your hands still, and they'll get you there." },
       },
       choices = {
-        { text = "Understood. What I carry stays well away from the roost.", next = "BACK", reply = "Thank you. They'll fly gentler for you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Understood. What I carry stays well away from the roost.", next = "BACK", reply = "Good. They'll fly gentler for you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They'll get used to it. Everything does, in the end.", next = "BACK", reply = "Some things, maybe. My birds aren't everything.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2202,7 +2202,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Set it down if it's broken, and don't stand over me while I work." },
     { id = "g_default", text = "Embers are hot, so don't touch." },
     { id = "g_busy", text = "I'm busy, but talk while I work." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I'd guess something's broken." },
+    { id = "g_back", when = { metBefore = true }, text = "That look on your face says something's broken." },
   },
 
   notice = {

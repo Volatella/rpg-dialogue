@@ -38,7 +38,7 @@ P:NPC {
       choices = {
         { text = "Fight the troggs face to face, not from the shadows.", next = "BACK", reply = "Ha! That's the way! A trogg deserves tae see the dwarf that's about tae flatten it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A knife in a trogg's back is still a dead trogg.", next = "BACK", reply = "Aye, it is, but there's nae glory in it, an' nae story for the inn.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'll stop counting and just keep killing.", next = "BACK", reply = "That's how it goes, in the end. The numbers stop meanin' anythin' after the first few hundred.", fx = { align = { light = -1 } } },
+        { text = "I'll stop counting and just keep killing.", next = "BACK", reply = "It goes that way, in the end. The numbers stop meanin' anythin' after the first few hundred.", fx = { align = { light = -1 } } },
         { text = "I count so I remember what it costs.", next = "BACK", reply = "Hm. That's a priest's answer, but I'll no' laugh at it. Somebody ought tae remember.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else, Wallbang?", next = "BACK" },
       },
@@ -105,7 +105,7 @@ P:NPC {
         { text = "Then the King should bring the Reserve home.", next = "BACK", fx = { align = { order = -1 } },
           reply = "Ha! Write him a letter, friend, an' tell him Wallbang sent ye." },
         { text = "The Alliance needs them more. Hold the line yourselves.", next = "BACK", fx = { align = { order = 1 } },
-          reply = "That's the oath we swore, an' that's what we'll do. Loudly." },
+          reply = "Aye, that's the oath we swore, an' we'll keep it. Loudly." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "The Dark Irons are kin, whatever they've done.", next = "BACK", reply = "Kin, aye, an' they'll be kin right up until they put a knife in yer back. Thaurissan's lot forgot that, so I'll no' remember it for them.", fx = { align = { light = 1 } } },
-        { text = "Good. Kin who betray you are worse than strangers.", next = "BACK", reply = "That's the truth o' it, an' it's why I keep my rifle loaded. A stranger I can forgive, but a Dark Iron who shares my blood an' still burns my kin, never.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "Good. Kin who betray you are worse than strangers.", next = "BACK", reply = "Aye, the truth o' it, an' it's why I keep my rifle loaded. A stranger I can forgive, but a Dark Iron who shares my blood an' still burns my kin, never.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "dark_iron" } } },
       },
     },
@@ -441,7 +441,7 @@ P:NPC {
       },
       choices = {
         { text = "The Captain's right. Holding home matters most.", next = "BACK", reply = "Aye, most days, though it's good tae hear somebody else say it. Somebody has tae mind the gate while the brave ones go chargin' off.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Go where the glory is, lass. Life's short.", next = "BACK", reply = "It is short, aye, an' I've thought about it every night. But the Captain needs me here, an' I'd no' let him down.", fx = { align = { honor = -1 } } },
+        { text = "Go where the glory is, lass. Life's short.", next = "BACK", reply = "Short, aye, an' I've thought about it every night. But the Captain needs me here, an' I'd no' let him down.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

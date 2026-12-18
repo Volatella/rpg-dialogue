@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_militia", when = { questDone = TODO_QUEST("The People's Militia") }, text = "There's one of my own militia. Report, then, and tell me how the roads look." },
     { id = "g_hero", when = { townStanding = { town = "sentinel_hill", min = 55 } }, text = "The hill has started saying your name alongside mine. Mind you live up to it; I'm still trying to live up to my own." },
     { id = "g_distrust", when = { townStanding = { town = "sentinel_hill", max = -20 } }, text = "Say what you came to say, and then be on your way." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone from the hill {away}, and I'll not pretend I didn't count. Come up out of the wind and tell me how the roads look." },
+    { id = "g_away", when = { away = 14 }, text = "I'll not pretend I didn't count the days; you've been off the hill {away}. Come up out of the wind and tell me how the roads look." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been away {away}, and you've come back a harder soldier than you left. I've seen that change in men before, so mind it doesn't take more than it gives." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You were green as Elwynn grass when you first climbed this hill, and you're not now. Westfall needs exactly what you've become." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The militia tell me you've been doing good work for the hill these past days. That's how we take Westfall back, one farm and one favour at a time." },
@@ -100,7 +100,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "I fought the Horde when its warlocks were burning Lordaeron, so I'll not thank you for that. Still, I lead a militia of farmers and broken men, and I'll judge you by what you do on this hill, not by what follows you onto it." } },
       choices = {
-        { text = "Judge me, then. I'll answer for every deed.", next = "BACK", reply = "Fair enough. You'll have a place here, and I'll be watching every deed. That's fair to both of us.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Judge me, then. I'll answer for every deed.", next = "BACK", reply = "So be it. You'll have a place here, and I'll be watching every deed. That's fair to both of us.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll do whatever wins, Gryan, however it looks.", next = "BACK", reply = "However it looks matters, out here, because the farmers are watching. Win the right way or don't come back to my hill.", fx = { align = { honor = -1 } } },
         { text = "Tell me about the People's Militia.", next = "militia" },
       },
@@ -237,7 +237,7 @@ P:NPC {
         { text = "About Magistrate Solomon's letter.", next = "solomon", when = { questActive = TODO_QUEST("Messenger to Westfall") } },
         { text = "VanCleef is dead. What happens now?", next = "after", when = { deed = "dungeon:The Deadmines" } },
         { text = "Bazil Thredd is dead, Gryan. The Stockade riot is over.", next = "xcl_stocks", when = { cleared = "The Stockade", faction = "Alliance" } },
-        { text = "I'm at your service.", next = "END", reply = "Good, and welcome to Sentinel Hill. Find Danuvin, and he'll put you to work before your boots are dry.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'm at your service.", next = "END", reply = "Welcome to Sentinel Hill, then. Find Danuvin, and he'll put you to work before your boots are dry.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Put me on the wall, Stoutmantle. I'm a soldier.", next = "warrior", when = { class = "WARRIOR" } },
         { text = "I can track the Defias through these hills.", next = "hunter", when = { class = "HUNTER" } },
         { text = "The land here is grieving, Stoutmantle. I can hear it.", next = "shaman", when = { class = "SHAMAN" } },
@@ -416,7 +416,7 @@ P:NPC {
     rogue = {
       lines = { { id = "rg_default", text = "One of your trade, Wiley, already owes me his life, and I'd sooner not be owed by two. Go where my farmers can't, then, and bring me back the truth." } },
       choices = {
-        { text = "The truth, and nothing I pocket on the way.", next = "BACK", reply = "That's a rare promise from a rogue, and I'll take you at your word. Go carefully.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "The truth, and nothing I pocket on the way.", next = "BACK", reply = "A rare promise from a rogue, and I'll take you at your word. Go carefully.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Mostly the truth.", next = "BACK", reply = "Mostly, {g:he|she} says, and grins, just like Wiley. I'll take what I get, I suppose.", fx = { affinity = -1, align = { honor = -1 }, trait = { witty = 1 } } },
       },
     },
@@ -440,7 +440,7 @@ P:NPC {
       choices = {
         { text = "Both matter.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
         { text = "Then the farms come first.", next = "BACK", reply = "Good, because that's what I'm fighting for. Wiley can lose sleep for both of us.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Whatever's under Moonbrook matters more than any field.", next = "BACK", reply = "Maybe so, and Wiley would agree with you. But a farmer can't eat a secret.", fx = { align = { light = -1 } } },
+        { text = "Whatever's under Moonbrook matters more than any field.", next = "BACK", reply = "Perhaps, and Wiley would agree with you. But a farmer can't eat a secret.", fx = { align = { light = -1 } } },
       },
     },
     masons = {

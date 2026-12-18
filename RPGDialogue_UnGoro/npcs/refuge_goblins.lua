@@ -27,7 +27,7 @@ P:NPC {
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Shizzle's Flyer") } }, text = "Hey, hey, pal, you look like somebody who isn't scared of big flappy lizards. Got a minute? Got a minute for a business opportunity?" },
     { id = "g_flyer", when = { questActive = TODO_QUEST("Shizzle's Flyer") }, text = "Scales, buddy, webbed scales, off the pterrordax out west in the Screaming Reaches. Every one you bring is a rivet in my ticket home." },
     { id = "g_flyer_done", when = { questDone = TODO_QUEST("Shizzle's Flyer") }, text = "She's got wings now, pal, real wings! I haven't flown her yet, but I've sat in her and made the noises, and that's practically the same." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'm still here, which tells ya how the flyer's going. Don't ask about the flyer." },
+    { id = "g_away", when = { away = 14 }, text = "Me? Still here after {away}, which tells ya how the flyer's going. Don't ask about the flyer." },
   },
 
   notice = {
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "Take your time and test it properly.", next = "BACK", reply = "Test it properly, sure, pal, if the pterrordax give me the time. Patience is cheap, but rescue's expensive.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Strap in and light it. That's the goblin way.", next = "BACK", reply = "That's the spirit, pal, that's how my cousin lost his eyebrows! Give me a week and I'll light it, maybe.", fx = { align = { order = -1 } } },
+        { text = "Strap in and light it. That's the goblin way.", next = "BACK", reply = "Ha! Love it, pal, that's how my cousin lost his eyebrows! Give me a week and I'll light it, maybe.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

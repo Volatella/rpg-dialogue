@@ -72,7 +72,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Less different than either would like, because the bear stands its ground for the cubs behind it, and so does a good brave. Gennia Runetotem tells her students the bear is patience with claws, and I have stolen that for my own lessons." } },
       choices = {
-        { text = "The bear stands for the herd, never for its own glory.", next = "BACK", reply = "That is the bear's whole lesson, and I'll steal your words for my students, if you don't mind. They need to hear it from someone younger than me.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The bear stands for the herd, never for its own glory.", next = "BACK", reply = "The bear's whole lesson, and I'll steal your words for my students, if you don't mind. They need to hear it from someone younger than me.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A bear that waits too long gets nothing. Strike first.", next = "BACK", reply = "A bear that strikes first often strikes the wrong thing, as many young braves have found. Wait for the charge, and then meet it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -95,7 +95,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stand behind your braves and fight as one.", next = "BACK", reply = "Good, that's how the braves come home together. They'll point, and you'll burn, and nobody's tail gets singed.", fx = { align = { order = 1 } } },
-        { text = "I'll fight where I please. The braves can follow.", next = "BACK", reply = "Then the braves will follow you into whatever trouble you find, and some won't come back. Stand with them, mage, not ahead.", fx = { align = { order = -1 } } },
+        { text = "I'll fight where I please. The braves can follow.", next = "BACK", reply = "The braves will follow you into whatever trouble you find, and some won't come back. Stand with them, mage, not ahead.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -157,7 +157,7 @@ P:NPC {
       },
       choices = {
         { text = "A brave strikes first, before the beast can.", next = "BACK", reply = "Sometimes, and the charge is for that. Only be sure it is the beast you mean to strike, and not its whole herd.", fx = { align = { order = -1 } } },
-        { text = "A brave waits, and lets the beast spend itself.", next = "BACK", reply = "That is the kodo's way, and it is mine. You will make a fine brave.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A brave waits, and lets the beast spend itself.", next = "BACK", reply = "Like the kodo, and like me. You will make a fine brave.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else, Harutt?", next = "BACK" },
       },
     },
@@ -306,7 +306,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every warrior should, because the earth holds his feet and the air fills his lungs when he charges. The young braves who train with Harutt come to my fire before their first fight, and those who listen for the earth's rumble hear the quilboar coming sooner." } },
       choices = {
-        { text = "I'll thank the earth before I fight, Meela.", next = "BACK", reply = "Then the earth will hold your feet when the quilboar charge. Come to my fire before your next fight, and we'll thank it together.", fx = { align = { light = 1 } } },
+        { text = "I'll thank the earth before I fight, Meela.", next = "BACK", reply = "The earth will hold your feet when the quilboar charge. Come to my fire before your next fight, and we'll thank it together.", fx = { align = { light = 1 } } },
         { text = "My strength is my own, Meela, not the earth's.", next = "BACK", reply = "Your own, and the earth gave you the ground to stand on. Thank it anyway, warrior, and see if you don't stand a little firmer.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -319,7 +319,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn to listen as my beast does.", next = "BACK", reply = "Your beast will teach you more than any trainer could. Watch the wind with it, and you'll know the storm before it breaks.", fx = { align = { light = 1 } } },
-        { text = "Beasts hear scent and noise, nothing more.", next = "BACK", reply = "That is all they need, and more than most of us notice. Listen to the scent and the noise, hunter, and you'll find the spirits in them.", fx = { align = { light = -1 } } },
+        { text = "Beasts hear scent and noise, nothing more.", next = "BACK", reply = "All they need, and more than most of us notice. Listen to the scent and the noise, hunter, and you'll find the spirits in them.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -330,7 +330,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They don't fear it, child, they despise it, and so do I, which is why it should not be standing in my lodge. The orc shamans learned that lesson in their own blood when their warlocks turned the elements away, and I'll not see the young of Narache learn it from you." },
       },
       choices = {
-        { text = "I won't bring it near your students.", next = "BACK", reply = "Thank you, child. The young ones have only just stopped having nightmares about the last one.", fx = { align = { light = 1 } } },
+        { text = "I won't bring it near your students.", next = "BACK", reply = "Bless you, child. The young ones have only just stopped having nightmares about the last one.", fx = { align = { light = 1 } } },
         { text = "The elements' opinion of me changes nothing.", next = "BACK", reply = "It changes everything about how they'll answer you, which is not at all. Go your way, but do not come near my students with that thing.", fx = { align = { light = -1 } } },
         { text = "How do you listen to the elements?", next = "listen" },
       },
@@ -342,7 +342,7 @@ P:NPC {
       },
       choices = {
         { text = "Asking with respect is the wiser path.", next = "BACK", reply = "The path I teach, though few of the young have the patience for it. You may surprise me.", fx = { align = { order = 1 } } },
-        { text = "Will and study are all any power needs.", next = "BACK", reply = "Then the arcane will answer you, and the elements will not. That is a choice, and I hope you understand what it costs.", fx = { align = { order = -1 } } },
+        { text = "Will and study are all any power needs.", next = "BACK", reply = "The arcane will answer you, and the elements will not. That is a choice, and I hope you understand what it costs.", fx = { align = { order = -1 } } },
         { text = "Who taught the tauren the shaman's way?", next = "tradition" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A shaman asks the elements and waits for their answer, but a druid becomes part of the wild and keeps its balance from within. The night elves taught Hamuul the druid's way, while the shaman's way is far older among the tauren, and I think the Earth Mother is glad to be heard either way." } },
       choices = {
         { text = "Each path should keep to its own teachers and its own ways.", next = "BACK", reply = "There's wisdom in that, and the elders would agree. Still, I think the Earth Mother listens to both of us gladly.", fx = { align = { order = 1 } } },
-        { text = "Let the paths mingle, because the wild draws no such lines.", next = "BACK", reply = "It doesn't, and I've thought the same on long evenings. Let them mingle, then, as long as both are honoured.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let the paths mingle, because the wild draws no such lines.", next = "BACK", reply = "The wild draws no lines, and I've thought the same on long evenings. Let them mingle, then, as long as both are honoured.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -509,7 +509,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Plenty, because a druid in bear form stands in front of the quilboar the same as any warrior. The difference is that a bear knows when the fight is over, and I'd wish that wisdom on every warrior who walks through Narache." } },
       choices = {
-        { text = "I'll know when the fight is over, Gart.", next = "BACK", reply = "Then you have the bear's wisdom already, warrior, and I'll have nothing to teach you but the shape.", fx = { align = { honor = 1 } } },
+        { text = "I'll know when the fight is over, Gart.", next = "BACK", reply = "You have the bear's wisdom already, warrior, and I'll have nothing to teach you but the shape.", fx = { align = { honor = 1 } } },
         { text = "The fight's over when the enemy's dead.", next = "BACK", reply = "Sometimes, and sometimes it's over long before that. The bear knows the difference, and I'd wish it on you.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -543,7 +543,7 @@ P:NPC {
         { id = "xmage_default", text = "They say the arcane cost their people dearly, long ago, and they don't say much more than that to a tauren. I only know that the creatures here flee from fire, so please use your frost instead when you hunt in Mulgore." },
       },
       choices = {
-        { text = "I'll respect their warning and use my magic carefully.", next = "BACK", reply = "Thank you, and the beasts will thank you too. Frost, please, and the grass will stay green.", fx = { align = { order = 1 } } },
+        { text = "I'll respect their warning and use my magic carefully.", next = "BACK", reply = "The beasts will be grateful too. Frost, please, and the grass will stay green.", fx = { align = { order = 1 } } },
         { text = "Their old fears needn't bind me.", next = "BACK", reply = "Perhaps not, but the grass here burns, and the night elves aren't the only ones who remember fire. Use frost in Mulgore, at least.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -555,7 +555,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and look at them now, because every bird on this hill went silent the moment your demon stepped off the road. I won't send you away, since the Horde accepts you, but please lead it back from the grass and keep it far from the wild whenever you can." },
       },
       choices = {
-        { text = "I'll keep it from the wild, Gart.", next = "BACK", reply = "Thank you. The plainstriders scatter at the smell of it, and I spend all evening calling them back.", fx = { align = { light = 1 } } },
+        { text = "I'll keep it from the wild, Gart.", next = "BACK", reply = "Kind of you. The plainstriders scatter at the smell of it, and I spend all evening calling them back.", fx = { align = { light = 1 } } },
         { text = "The wild will have to get used to it.", next = "BACK", reply = "It won't, and it'll flee from you instead. You'll walk these plains a long while without seeing a living thing.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -634,7 +634,7 @@ P:NPC {
       lines = { { id = "dr_gr_default", text = "Watch the grass after the herd has passed. It comes back a little at a time, from the roots up, and a body heals the same way. Rejuvenation asks the wound to remember being whole, and that takes a few breaths. The quick healing comes later, and costs you far more." } },
       choices = {
         { text = "Patience, then. I'll let it work.", next = "BACK",
-          reply = "Good, and cast it before the blow lands, not after, and you'll find it's never too slow at all.",
+          reply = "Then cast it before the blow lands, not after, and you'll find it's never too slow at all.",
           fx = { affinity = 1, align = { order = 1 } } },
         { text = "In a real fight, slow healing gets people killed.", next = "BACK",
           reply = "Sometimes, and then you'll want Healing Touch, and you'll pay for it in sweat. But most fights are won by the druid who started healing early.",
@@ -779,7 +779,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "They trust what they have seen, and they have seen troll priests pull braves back from death at the edge of the Barrens. A Forsaken priest makes them uneasy still, because the dead should not be walking, but I tell them a healer is a healer." } },
       choices = {
-        { text = "I'll earn their trust, Krang, one wound at a time.", next = "BACK", reply = "That's how it's done, priest. Mend one brave who swore he didn't need it, and the rest will line up.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll earn their trust, Krang, one wound at a time.", next = "BACK", reply = "One at a time is how it's done, priest. Mend one brave who swore he didn't need it, and the rest will line up.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their trust doesn't matter. Their wounds heal either way.", next = "BACK", reply = "I'll not argue that. But a brave who trusts his healer stands longer, and you'll want that someday.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Krang.", next = "BACK" },
       },
@@ -823,7 +823,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Cairne gave his word to Thrall, and that word covers every tauren who can swing a claw or a club, druids as much as warriors. Some on Elder Rise think a druid belongs only to the wild, but the centaur in the Barrens never stop to ask what kind of tauren they're attacking." } },
       choices = {
-        { text = "A druid serves the Horde and keeps Cairne's word.", next = "BACK", reply = "That's how I see it, and so does the High Chieftain. The Barrens grunts won't care if you come with claws or a spear.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A druid serves the Horde and keeps Cairne's word.", next = "BACK", reply = "So does the High Chieftain. The Barrens grunts won't care if you come with claws or a spear.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A druid serves the wild first, and no banner after.", next = "BACK", reply = "Some on Elder Rise would agree, and I'll not argue with them. But the centaur won't care, druid, when they come over the hill.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1009,7 +1009,7 @@ P:NPC {
       },
       choices = {
         { text = "A small blade in the right place beats a big one.", next = "BACK", reply = "I'll grant you that, and the little things sell for a reason. Bottom shelf, then, and take your pick.", fx = { align = { honor = -1 } } },
-        { text = "Fair. A big weapon in plain sight is more honest.", next = "BACK", reply = "That's how a tauren sees it, and I'll not argue. Still, the rogues keep buying, so someone thinks otherwise.", fx = { align = { honor = 1 } } },
+        { text = "Fair. A big weapon in plain sight is more honest.", next = "BACK", reply = "A tauren would agree, and I'll not argue. Still, the rogues keep buying, so someone thinks otherwise.", fx = { align = { honor = 1 } } },
         { text = "What weapon would you choose for me?", next = "advice" },
       },
     },
@@ -1122,7 +1122,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "A mace, and a heavy one, because you'll want something solid behind every swing. The orc shamans like axes, and I sell those too, though I'll never understand anyone who wants a small one." } },
       choices = {
-        { text = "A sound mace and a steady hand. That's the honest way.", next = "BACK", reply = "That's how my father taught me, and it's the only way I know. I'll find you a mace with some weight to it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A sound mace and a steady hand. That's the honest way.", next = "BACK", reply = "My father taught me the same, and it's the only way I know. I'll find you a mace with some weight to it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever hits hardest when nobody's looking is the right weapon.", next = "BACK", reply = "That's an orc's answer, and maybe a troll's. I'll sell you a mace anyway, shaman, and you can decide who's looking.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1195,7 +1195,7 @@ P:NPC {
       },
       choices = {
         { text = "Nothing wasted. That's the right way to hunt.", next = "BACK", reply = "The Earth Mother would be glad of it. Bring me the scraps, and I'll make them into a pie you'll be proud of.", fx = { align = { honor = 1 } } },
-        { text = "Leftovers are for scavengers. I take only the best cuts.", next = "BACK", reply = "Then the scavengers will eat well, and I'll miss out on a good pie. Bring me the rest anyway, if you're feeling generous.", fx = { align = { honor = -1 } } },
+        { text = "Leftovers are for scavengers. I take only the best cuts.", next = "BACK", reply = "The scavengers will eat well, and I'll miss out on a good pie. Bring me the rest anyway, if you're feeling generous.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1237,7 +1237,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, the ones who come down from Orgrimmar, and they always look hungrier than their demons, though yours keeps sniffing at my basket as if it disagrees. This loaf is from the fields east of the village, and it's for you, so mind it doesn't get scorched on the way." },
       },
       choices = {
-        { text = "Thank you, Jhawna. I'll pay you fairly for it.", next = "BACK", reply = "Thank you, dear, though I'd have given it to you anyway. Eat it slowly, it's better that way.", fx = { align = { honor = 1 } } },
+        { text = "Thank you, Jhawna. I'll pay you fairly for it.", next = "BACK", reply = "Fairly, is it? I'd have given it to you anyway, dear. Eat it slowly, it's better that way.", fx = { align = { honor = 1 } } },
         { text = "I'll take whatever's going free and keep my coin.", next = "BACK", reply = "Then take it, dear, and keep your coin. I'd sooner see it eaten than left for the swoops.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

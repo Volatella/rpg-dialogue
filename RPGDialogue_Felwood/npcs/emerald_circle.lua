@@ -19,10 +19,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad of it. You're the only face I see that isn't covered in fur, and the only one with good sense." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I'm glad of it. You're the only face I see that isn't covered in fur, and the only one with good sense." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? I've a furbolg's scratchings to read and little time to spare, so say what you need quickly." },
     { id = "g_default", text = "If you've come from the north, you'll have met furbolgs. Tell me which ones, and whether they were drunk." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. I've been reading a furbolg's handwriting all morning, and I'm glad of a face that isn't covered in fur." },
+    { id = "g_back", when = { metBefore = true }, text = "I've been reading a furbolg's handwriting all morning, and I'm glad of a face that isn't covered in fur." },
     { id = "g_log", when = { questDone = TODO_QUEST("Words of the High Chief") }, text = "I'm still working through that log you brought me. The High Chief's spelling is a punishment of its own." },
   },
 

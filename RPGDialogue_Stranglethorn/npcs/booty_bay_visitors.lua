@@ -676,7 +676,7 @@ P:NPC {
       lines = { { id = "mp_default", text = "The Bloodsail call me so, and I'll own it on a dark night. But I don't burn villages or sell prisoners, shipmate, and the paper says so, and I keep to every line of it." } },
       choices = {
         { text = "The paper's what makes it right. Keep to it.", next = "BACK", reply = "Aye, and it's the paper that'll keep me off a gibbet when I'm old, shipmate. A pirate with rules lives a good deal longer than one without.", fx = { align = { order = 1 } } },
-        { text = "Paper or no paper, you're still a pirate.", next = "BACK", reply = "Maybe so, shipmate, and I'll not lose sleep over the word. But ask the Bloodsail what kind of pirate sinks their reeds, and you'll get a different answer.", fx = { align = { order = -1 } } },
+        { text = "Paper or no paper, you're still a pirate.", next = "BACK", reply = "A pirate, shipmate, and I'll not lose sleep over the word. But ask the Bloodsail what kind of pirate sinks their reeds, and you'll get a different answer.", fx = { align = { order = -1 } } },
         { text = "How did you earn that paper, anyway?", next = "marque_earn" },
       },
     },
@@ -907,7 +907,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, passenger! The Fancy's sailing smooth, the chowder's hot, and I've saved you the best seat on the deck." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back aboard, passenger? Ticket's the same price as always, and the chowder's no better, so don't expect any favours." },
     { id = "g_default", text = "Welcome to the berth of the Maiden's Fancy, passenger! Have you tried the chowder yet? You should try the chowder." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, passenger! Either you missed the boat or you came back for the chowder, and I hope it's the chowder." },
+    { id = "g_back", when = { metBefore = true }, text = "Ahoy, passenger! Either you missed the boat or you came back for the chowder, and I hope it's the chowder." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, passenger, and the Fancy's made the crossing four times while you were away. Kelsey Yance at the cook shop has changed his clams twice, too, so you've got some catching up to do." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde passengers ride the Fancy same as anybody, at the same fare, and they're sick over the same rail, passenger." },
   },

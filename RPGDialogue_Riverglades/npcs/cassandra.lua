@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite, back for more! Sit down, love, I kept a bowl of the good stew warm in case you came by." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll feed you, because I feed everyone, but don't expect me to smile while I ladle it." },
     { id = "g_bread", text = "Bread's fresh, ale's cold, and the stew's whatever the hunters brought in. What'll it be?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, love? Good, you looked thin last time." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, love! Good, you looked thin last time." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I'll wager you didn't eat a proper meal the whole time. Sit down, I'll find you something." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, filled out and fighting fit. My cooking, I'll take the credit, whatever you say." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Folk at the keep have been saying nice things about you, love. Have a bun on the strength of it." },
@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the coughing getting any better?", next = "x8_chap2" },
-        { text = "Broth and prayer together. That's a good pairing.", next = "BACK", reply = "It is, love, and the broth works faster, though don't tell Sister Rowland." },
+        { text = "Broth and prayer together. That's a good pairing.", next = "BACK", reply = "Right you are, love, and the broth works faster, though don't tell Sister Rowland." },
         { text = "Bless you for it. Let's talk of something else.", next = "BACK" },
       },
     },

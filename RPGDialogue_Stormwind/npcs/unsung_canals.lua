@@ -64,7 +64,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Somebody had to. Dalaran shut its gates and the Alliance still needed its blades enchanted, and the old methods needed keeping alive. I wasn't the best student in my year, but I was the one who stayed in Stormwind." } },
       choices = {
-        { text = "Someone has to keep the old ways going. Good for you.", next = "BACK", reply = "Thank you. Jessara says I spend more time keeping old ways than earning money, and she's right.", fx = { align = { order = 1 } } },
+        { text = "Someone has to keep the old ways going. Good for you.", next = "BACK", reply = "Jessara says I spend more time keeping old ways than earning money, and she's right.", fx = { align = { order = 1 } } },
         { text = "The old masters are gone. Make new methods.", next = "BACK", reply = "New methods are fine, so long as somebody remembers why the old ones worked. I'll leave the inventing to younger hands.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -76,7 +76,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They twist them, which is worse, and I can feel the runes on my bench twisting already with your servant this close. I once had a warlock's cloak come back to me burning green at the hem, and I've kept the scorch mark as a warning, so I'd thank you to stand it by the door before I've a second one." },
       },
       choices = {
-        { text = "I'll keep what follows me away from your bench, Lucan.", next = "BACK", reply = "Thank you. Jessara keeps a box of ruined rods at the back, and I'd rather not add to it.", fx = { align = { light = 1 } } },
+        { text = "I'll keep what follows me away from your bench, Lucan.", next = "BACK", reply = "Kind of you. Jessara keeps a box of ruined rods at the back, and I'd rather not add to it.", fx = { align = { light = 1 } } },
         { text = "A little green flame never hurt anyone worth worrying about.", next = "BACK", reply = "It hurt my cloak, and my reputation, and very nearly my bench. I'll keep you at arm's length, if you don't mind.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -234,7 +234,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It does, and I've the ruined rods in a box at the back, all from one customer leaning on the counter for half an hour without a demon in sight. Yours has been here a minute and the rods on the top shelf are already dimming, so if you'd take it outside, Lucan might speak to me tonight." },
       },
       choices = {
-        { text = "I'll keep clear of the counter, Jessara.", next = "BACK", reply = "Thank you. I've had quite enough of that box.", fx = { align = { order = 1 } } },
+        { text = "I'll keep clear of the counter, Jessara.", next = "BACK", reply = "Good. I've had quite enough of that box.", fx = { align = { order = 1 } } },
         { text = "Lucan's work should be tougher than that.", next = "BACK", reply = "Tell him that, and he'll spend an hour explaining why it isn't. I'd rather you didn't.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Jessara.", next = "BACK" },
       },
@@ -253,7 +253,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Every day, and always the same three, so I could recite their names in my sleep. He's proud of where he learned, and I don't begrudge him that, but someone has to look forward while he looks back." } },
       choices = {
         { text = "Remembering the masters keeps the craft honest.", next = "BACK", reply = "Maybe it does, but it doesn't keep the shop open. Somebody has to keep the books.", fx = { align = { order = 1 } } },
-        { text = "You're right. The future matters more than old names.", next = "BACK", reply = "Thank you, finally, someone sensible! I'll tell Lucan, and he'll sulk.", fx = { align = { order = -1 } } },
+        { text = "You're right. The future matters more than old names.", next = "BACK", reply = "Finally, someone sensible! I'll tell Lucan, and he'll sulk.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -300,7 +300,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every day. Leave him to it and he'd spend the whole morning explaining the old masters to a farmhand. Someone has to keep the shop running, and Lucan won't." } },
       choices = {
-        { text = "Keeping things in order is a duty too, Jessara.", next = "BACK", reply = "Thank you for seeing it. Lucan thinks I just enjoy saying no.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keeping things in order is a duty too, Jessara.", next = "BACK", reply = "Someone sees it. Lucan thinks I just enjoy saying no.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let him talk. Knowledge shared is never wasted.", next = "BACK", reply = "You say that because you've never heard the whole lecture. Twice.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -397,7 +397,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some come back, the way soldiers come back from campaign, a few fewer every year. Perhaps your spirits could bring more of them." } },
       choices = {
-        { text = "A fishing supplier should sell gear that holds when it matters.", next = "BACK", reply = "That's the truth of it, and every line I sell has hauled a big one.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A fishing supplier should sell gear that holds when it matters.", next = "BACK", reply = "True enough, and every line I sell has hauled a big one.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell old lines cheap; the big one'll snap it anyway.", next = "BACK", reply = "Then nobody ever lands the big one, friend, and nobody ever comes back.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then fish the canals fairly, Catherine. Leave some for next year.", next = "BACK", reply = "Since I was a girl. My mother fished the same stones before me, and she'd box my ears from the grave if I emptied them.", fx = { align = { order = 1 } } },
         { text = "Fish while they're biting. Next year's not certain.", next = "BACK", reply = "They're not certain, no, but the fish will be. Fish fair, at least.", fx = { align = { order = -1 } } },
@@ -429,7 +429,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A good deal in common, because the best catch always goes to whoever sits stillest and strikes last. Arnold says the canal fish are cleverer than the Westfall ones, because they've watched a whole city's worth of tricks go by." } },
       choices = {
-        { text = "Patience and method win. I'll learn to sit still.", next = "BACK", reply = "That's the way of it. Sit still, strike last, and you'll catch the clever ones.", fx = { align = { order = 1 } } },
+        { text = "Patience and method win. I'll learn to sit still.", next = "BACK", reply = "Sit still, strike last, and you'll catch the clever ones.", fx = { align = { order = 1 } } },
         { text = "Strike first and ask questions later, I say.", next = "BACK", reply = "You'll catch nothing but weeds, but I'll sell you the bait all the same.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -448,7 +448,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Plenty of them, because a man who's spent all week being shouted at by a sergeant wants an afternoon of nobody shouting at him. Arnold says the best fishermen he's taught were all soldiers, and the worst were all mages." } },
       choices = {
         { text = "I could use a quiet afternoon. Everyone could, now and then.", next = "BACK", reply = "You've found the right spot. The canal's as quiet as this city gets, so sit a while.", fx = { align = { order = 1 } } },
-        { text = "A warrior should be training, not fishing.", next = "BACK", reply = "Then go and train, and come back when you've earned a quiet afternoon.", fx = { align = { order = -1 } } },
+        { text = "A warrior should be training, not fishing.", next = "BACK", reply = "Train, then, and come back when you've earned a quiet afternoon.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -477,7 +477,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Three soldiers, a drunk and a very surprised noble, and the noble never thanked me. I keep a long pole by the stall for the purpose, and it's caught more people than fish." } },
       choices = {
-        { text = "That's real service, Catherine, whether they thank you or not.", next = "BACK", reply = "Thank you. I'll keep my pole, and the next drunk will thank me, even if the noble won't.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's real service, Catherine, whether they thank you or not.", next = "BACK", reply = "Whether they thank me or not, I'll keep my pole, and the next drunk will thank me, even if the noble won't.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time, let the noble swim. He'll learn to watch his step.", next = "BACK", reply = "Ha! Next time, I just might. He'd learn quicker than the soldiers did.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -558,10 +558,10 @@ P:NPC {
     third = "{name} met Lisbeth Schneider, the clothier of the Canal Tailor and Fit Shop.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I still remember your size, and I've something on the rack that'll suit you perfectly." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I still remember your size, and I've something on the rack that'll suit you perfectly." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the damp, look at the racks, and don't expect me to fuss over your fitting." },
     { id = "g_default", text = "Come in, friend, and mind the damp. Are you browsing, or do you need something fitted?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I remember your size, you know. I never forget a size." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, dear! I remember your size, you know. I never forget a size." },
   },
   notice = {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } }, place = "before",
@@ -597,7 +597,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It's lovely, and loose, and it would never survive a week on the canals, because everything here snags on something. Your tailors sew for forests, dear, and mine sew for bridges and barrels." } },
       choices = {
-        { text = "Then sew me something sturdy. A druid must suit the place.", next = "BACK", reply = "That's the spirit, dear. I'll make you something that'll survive a canal and a forest both.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then sew me something sturdy. A druid must suit the place.", next = "BACK", reply = "Sturdy it is, dear. I'll make you something that'll survive a canal and a forest both.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my loose hems. Snags are better than stiff cloth.", next = "BACK", reply = "Back within a week with torn hems, dear, and I'll sew them for you.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

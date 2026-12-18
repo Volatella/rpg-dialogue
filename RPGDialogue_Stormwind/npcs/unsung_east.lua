@@ -76,7 +76,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Only the ones who walk in smelling of brimstone, and with that thing at your heel, the smell had filled my shop before you reached the counter. Most of the Silver Hand's lads are good men, but if one of them comes in now, it won't be only a look he gives you." },
       },
       choices = {
-        { text = "They're right to remember. I'll keep what I carry from their sight.", next = "BACK", reply = "Thank you. The old soldiers have long memories, and I'd rather they didn't find a reason to use them.", fx = { align = { light = 1 } } },
+        { text = "They're right to remember. I'll keep what I carry from their sight.", next = "BACK", reply = "The old soldiers have long memories, and I'd rather they didn't find a reason to use them.", fx = { align = { light = 1 } } },
         { text = "Their memories are their problem, not mine.", next = "BACK", reply = "Their problem, maybe, but my shop, and I'd thank you to keep it civil in here.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -237,7 +237,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I would, and I'd not ask you to change a word of your own prayers in return. A blessing is a gift, and nobody asks whose god made a gift before they're glad of it." } },
       choices = {
-        { text = "Then I'll take it gladly, and give you one back.", next = "BACK", reply = "That's the loveliest bargain I've made all week. Thank you, dear.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll take it gladly, and give you one back.", next = "BACK", reply = "The loveliest bargain I've made all week. Thank you, dear.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep your blessing, Theresa. Elune's is enough for me.", next = "BACK", reply = "Of course, dear, and Elune's is a fine one. I'll keep mine for the next traveller.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -258,7 +258,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last warlock who bought one wore it to a sermon and nearly made a deacon faint, and he hadn't even brought anything like your demon along. I sell to anyone with honest coin, but I've learned to keep the colours apart, so I'd ask it to keep well away from the white vestments." },
       },
       choices = {
-        { text = "Wearing it to a sermon was cruel. I'd never do that.", next = "BACK", reply = "Thank you, dear. The deacon has never quite forgiven me, but I appreciate the thought.", fx = { align = { light = 1 } } },
+        { text = "Wearing it to a sermon was cruel. I'd never do that.", next = "BACK", reply = "You're a dear. The deacon has never quite forgiven me, but I appreciate the thought.", fx = { align = { light = 1 } } },
         { text = "The deacon's fright was his own affair. It's only a robe.", next = "BACK", reply = "It is only a robe, dear, but it was my robe, and the deacon was my customer. Do be careful.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -288,7 +288,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every one, quietly, as they pass, and most never notice. I've seen too many go out through that door and not come back, so I do what I can and leave the rest to the Light." } },
       choices = {
-        { text = "Your blessings matter, Theresa, whether we notice or not.", next = "BACK", reply = "Thank you, dear. I don't do it for the noticing, but it's nice to hear.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your blessings matter, Theresa, whether we notice or not.", next = "BACK", reply = "I don't do it for the noticing, dear, but it's nice to hear.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Save your blessings for those who need them more.", next = "BACK", reply = "Everyone who walks out that door needs them, dear, you included. I'll keep saying them.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -338,7 +338,7 @@ P:NPC {
     priests2 = {
       lines = { { id = "p2_default", text = "Now and again, when one comes in with patched elbows and an empty purse, and Agustus pretends not to notice. Would you think less of a merchant for that?" } },
       choices = {
-        { text = "No. That's the Light at work.", next = "BACK", reply = "Thank you. Agustus would agree, though he'd never say it out loud.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "No. That's the Light at work.", next = "BACK", reply = "Agustus would agree, though he'd never say it out loud.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A shop can't run on charity.", next = "BACK", reply = "No, dear, but it can run a little lighter for a priest with patched elbows. We manage.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -373,10 +373,10 @@ P:NPC {
     third = "{name} met Jenova Stoneshield, the dwarf stable master of Stormwind's Dwarven District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' yer beast's been the best-behaved in my stable. Come in, an' have a look at it yerself." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Yer beast's been the best-behaved in my stable. Come in, an' have a look at it yerself." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's you an' yer beast. Leave it wi' me, an' I'll tend it, but I'll nae be pleased tae see ye." },
     { id = "g_default", text = "Aye, what is it? If ye've a beast to leave, I've room, and if ye don't, mind the straw." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? Yer beast's been fed and brushed, and better behaved than you, I'd wager." },
+    { id = "g_back", when = { metBefore = true }, text = "Yer beast's been fed and brushed, and better behaved than you, I'd wager." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { class = "HUNTER", pet = { named = true } }, place = "before",
@@ -410,7 +410,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Aye, they kick in their sleep like they're runnin', an' the old mare whinnies at nothin' some nights. I take them out tae the Elwynn road when I can, but a stable's a stable, an' I'll not pretend otherwise." } },
       choices = {
-        { text = "A stable keeps them fed and safe. That's a fair trade.", next = "BACK", reply = "Fair enough, an' I'd like tae think they know it. Still, I'll take 'em out when I can.", fx = { align = { order = 1 } } },
+        { text = "A stable keeps them fed and safe. That's a fair trade.", next = "BACK", reply = "Aye, fair, an' I'd like tae think they know it. Still, I'll take 'em out when I can.", fx = { align = { order = 1 } } },
         { text = "A beast belongs in the fields. Take them out more often.", next = "BACK", reply = "I would if I could, but the Elwynn road's not what it was. I do my best.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -449,7 +449,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Better than people do, and they never forget it. A beast that's been hurt will flinch for a year, and a beast that's been tended will follow you halfway to Ironforge." } },
       choices = {
-        { text = "Kindness to beasts is part of any faith worth having.", next = "BACK", reply = "That's a kind faith, an' I'd follow it if the Cathedral preached it more.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Kindness to beasts is part of any faith worth having.", next = "BACK", reply = "A kind faith, an' I'd follow it if the Cathedral preached it more.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Beasts are beasts, Jenova. They know food, not kindness.", next = "BACK", reply = "Then ye've never tended a hurt dog, friend. They know more than ye'd think.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -614,7 +614,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Of course it would, as long as you remember which button is which! The real secret is that a warrior and a gadget both work best when someone smarter is planning the fight, and that's why Lilliam does all the planning." } },
       choices = {
         { text = "I'll leave the clever plans to Lilliam, then.", next = "BACK", reply = "Good choice! Lilliam's plans have a much lower explosion rate than mine.", fx = { align = { order = 1 } } },
-        { text = "I'll plan my own fights, thank you very much.", next = "BACK", reply = "Fair enough, as long as you read the buttons first. They're labelled, mostly.", fx = { align = { order = -1 } } },
+        { text = "I'll plan my own fights, thank you very much.", next = "BACK", reply = "Suit yourself, as long as you read the buttons first. They're labelled, mostly.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -626,7 +626,7 @@ P:NPC {
       },
       choices = {
         { text = "A trap should be clean and quick. No needless suffering.", next = "BACK", reply = "Clean and quick, yes, that's the goal! The noise is just a little extra.", fx = { align = { light = 1 } } },
-        { text = "Whatever brings the beast down works for me.", next = "BACK", reply = "That's the spirit, though Lilliam says the beast shouldn't explode. I'm still testing.", fx = { align = { light = -1 } } },
+        { text = "Whatever brings the beast down works for me.", next = "BACK", reply = "Agreed, though Lilliam says the beast shouldn't explode. I'm still testing.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

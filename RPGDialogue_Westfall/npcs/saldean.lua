@@ -99,7 +99,7 @@ P:NPC {
         { id = "xmage_default", text = "My field doesn't need fixing, it needs those cursed watchers knocked down and kept down, and then it needs a man with a plough. I'll grant a fireball might do the first part quicker than a pitchfork, so long as you remember where the wheat ends and the scarecrows begin." },
       },
       choices = {
-        { text = "I'll aim carefully and leave the ploughing to you.", next = "BACK", reply = "Good, and I'll hold you to that, because every row out there is a winter's bread. Knock them down and leave the rest to me.", fx = { align = { order = 1 } } },
+        { text = "I'll aim carefully and leave the ploughing to you.", next = "BACK", reply = "I'll hold you to that, because every row out there is a winter's bread. Knock them down and leave the rest to me.", fx = { align = { order = 1 } } },
         { text = "If the field burns, at least the watchers burn too.", next = "BACK", reply = "Burn my field and you can plough it yourself next spring. Mind where you aim.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Saldean?", next = "BACK" },
       },
@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They're slow and stupid, but they don't tire, and they swing those straw arms like flails. You'll want to take them apart limb by limb, and burn the bits, because I swear they put themselves back together." } },
       choices = {
-        { text = "I'll take them apart and burn every one.", next = "BACK", reply = "That's the way of it, and I'll bring the kindling. Watch the arms, they hit harder than you'd think.", fx = { align = { honor = 1 } } },
+        { text = "I'll take them apart and burn every one.", next = "BACK", reply = "Burn 'em all, and I'll bring the kindling. Watch the arms, they hit harder than you'd think.", fx = { align = { honor = 1 } } },
         { text = "Burn the whole field. It's quicker.", next = "BACK", reply = "Quicker for you, and it's a year's hunger for us. Take them apart by hand, or don't bother.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -353,7 +353,7 @@ P:NPC {
     bless = {
       lines = { { id = "bl_default", text = "Bless them after they're cleared. The Light's welcome here, but it won't pull a scarecrow out of my corn." } },
       choices = {
-        { text = "Then I'll clear them first.", next = "BACK", reply = "That's the order of it, aye, and the Light can follow once the corn's clear. Watch your back in the rows.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Then I'll clear them first.", next = "BACK", reply = "First things first, aye, and the Light can follow once the corn's clear. Watch your back in the rows.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "The Light can pull harder than any plough-horse.", next = "BACK", reply = "Does it now? Then it can start with that big one by the fence, and I'll believe you.", fx = { align = { light = 1 }, trait = { pious = 1 } } },
       },
     },

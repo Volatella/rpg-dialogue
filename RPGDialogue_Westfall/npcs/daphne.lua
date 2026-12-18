@@ -86,8 +86,8 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "That's kind of you, but I've lived up here without wards for twenty years, and I'll not start trusting magic over my own two eyes now. Jordan always said the best lock in Westfall was a woman with a frying pan." } },
       choices = {
-        { text = "A ward is still wiser than a frying pan, Daphne.", next = "BACK", reply = "Maybe so, but I know how to use a frying pan and I don't know how to use a ward. I'll keep my pan, thank you.", fx = { align = { order = 1 } } },
-        { text = "Your eyes have served you well. Keep trusting them.", next = "BACK", reply = "Thank you, love, they've kept me alive this long. Jordan always said I'd see the Defias before they saw me.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "A ward is still wiser than a frying pan, Daphne.", next = "BACK", reply = "Wiser, could be, but I know how to use a frying pan and I don't know how to use a ward. I'll keep my pan, thank you.", fx = { align = { order = 1 } } },
+        { text = "Your eyes have served you well. Keep trusting them.", next = "BACK", reply = "Kind of you, love, they've kept me alive this long. Jordan always said I'd see the Defias before they saw me.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Tell me about Jordan.", next = "jordan" },
       },
     },

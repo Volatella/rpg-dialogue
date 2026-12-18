@@ -224,7 +224,7 @@ P:NPC {
       lines = { { id = "ra_default", text = "Two hatchlings, taken from a nest the lashtails left behind outside the gate. Some of the grunts say we should crack the eggs before they hatch and be done with it, but a raptor raised by an orc hand will run for the Horde one day." } },
       choices = {
         { text = "Tame them. The jungle's beasts should serve the Horde.", next = "BACK", reply = "A tame raptor is a strong friend, and a fed one even better. I'll raise them well, and the grunts who wanted eggs for breakfast can find their own.", fx = { align = { order = 1 } } },
-        { text = "Leave them wild. A raptor isn't meant for a pen.", next = "BACK", reply = "Maybe so, and I won't pretend they'll ever love a fence. But two hatchlings alone outside the gate are panther food by morning, so the pen is kinder.", fx = { align = { order = -1 } } },
+        { text = "Leave them wild. A raptor isn't meant for a pen.", next = "BACK", reply = "Wild they'd like to be, and I won't pretend they'll ever love a fence. But two hatchlings alone outside the gate are panther food by morning, so the pen is kinder.", fx = { align = { order = -1 } } },
         { text = "Has anyone ever ridden one?", next = "ride" },
       },
     },
@@ -530,7 +530,7 @@ P:NPC {
         { id = "dd_vharr_b_a", text = "Good, because the Bloodscalp raid our supply lines every week and take heads for their shrines. The Darkspear in this camp say they were kin once, long ago, but kin who takes your head is no kin of yours." },
       },
       choices = {
-        { text = "A warrior should win with the strength of their own arm.", next = "BACK", reply = "That is the orc way, and the steel only helps the arm. Trolls who poison their blades fight like cowards, and they die like them too.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A warrior should win with the strength of their own arm.", next = "BACK", reply = "Orcs believe the same, and the steel only helps the arm. Trolls who poison their blades fight like cowards, and they die like them too.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Poison your blade; honor won't help you against a troll.", next = "BACK", reply = "The Skullsplitters fight that way, and they would welcome you. Here, we leave poison to the shadows.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Kin or not, they chose blood. They get blood back.", next = "dd_vharr_b2", fx = { align = { light = -1 } } },
         { text = "If they were kin, maybe some could still be turned.", next = "dd_vharr_b2", fx = { align = { light = 1 } } },
@@ -752,8 +752,8 @@ P:NPC {
         { id = "h_again2", text = "This stew is not going anywhere, and neither am I, so talk on." },
       },
       choices = {
-        { text = "A cook should share the pot fairly, grunt and chieftain alike.", next = "BACK", reply = "That is my rule, and the Warchief himself would get the same bowl. A grunt who fights on an empty belly is a grunt I have failed.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Save the best cuts for whoever brings you the most meat.", next = "BACK", reply = "That is how goblins cook, for whoever pays. In my camp the best cuts go to the wounded, and that does not change.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A cook should share the pot fairly, grunt and chieftain alike.", next = "BACK", reply = "My rule exactly, and the Warchief himself would get the same bowl. A grunt who fights on an empty belly is a grunt I have failed.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Save the best cuts for whoever brings you the most meat.", next = "BACK", reply = "Goblins cook that way, for whoever pays. In my camp the best cuts go to the wounded, and that does not change.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to cook.", next = "BUSINESS" },
         { text = "What's in the stew?", next = "stew" },
         { text = "What's the strangest thing you've cooked here?", next = "strange" },
@@ -1014,7 +1014,7 @@ P:NPC {
       big = true,
       lines = { { id = "su_default", text = "Most of it comes by zeppelin from Orgrimmar and the Undercity, and the rest I buy from goblins on the coast road who do not ask where I am taking it. The commander says I should buy only from the Horde, but the Horde does not make enough thread to sew a sail." } },
       choices = {
-        { text = "Buy from the Horde first. Our coin should stay with our own.", next = "BACK", reply = "That is my thinking too, and I do it when I can. But Orgrimmar's thread rots in this damp as fast as any goblin's, so I buy what lasts.", fx = { align = { order = 1 } } },
+        { text = "Buy from the Horde first. Our coin should stay with our own.", next = "BACK", reply = "I think the same, and I do it when I can. But Orgrimmar's thread rots in this damp as fast as any goblin's, so I buy what lasts.", fx = { align = { order = 1 } } },
         { text = "Buy wherever it's cheapest. The commander needn't know.", next = "BACK", reply = "The commander knows more than he says, and he would say I am being sneaky if he caught me. Still, a dry tent matters more to the grunts than where the thread came from.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

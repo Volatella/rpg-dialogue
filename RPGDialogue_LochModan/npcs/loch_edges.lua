@@ -198,7 +198,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer! I've a tin o' the bright lures put by, an' Warg's no' allowed tae see them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Pay for the bait this time before ye go wanderin' off down the shore wi' it." },
     { id = "g_default", text = "I'm Khara Deepwater, an' I sell fishin' supplies, but I've a lot o' chores today, so what can I get ye?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Lost another lure tae the big one, have ye? Everyone does." },
+    { id = "g_back", when = { metBefore = true }, text = "Lost another lure tae the big one, have ye? Everyone does." },
     { id = "g_clip", when = { questActive = TODO_QUEST("Silver of the Waves") }, text = "Ye've somethin' in yer hand that's glintin' like a fish scale, an' I'd know that glint anywhere." },
   },
 
@@ -531,7 +531,7 @@ P:NPC {
         { id = "gs_default", text = "They take what workers they can catch an' work them in the Cauldron till they drop. Some say there are Dark Irons in the Gorge who've turned against their own, but I'll believe in a kind Dark Iron when one knocks on this gate an' says please." },
       },
       choices = {
-        { text = "Even Dark Irons can change their ways.", next = "BACK", reply = "Maybe some can, an' I'd like tae believe it. But I'll no' bet the valley on it, no' wi' this gate.", fx = { align = { light = 1 }, learn = { "dark_iron" } } },
+        { text = "Even Dark Irons can change their ways.", next = "BACK", reply = "Some can, mebbe, an' I'd like tae believe it. But I'll no' bet the valley on it, no' wi' this gate.", fx = { align = { light = 1 }, learn = { "dark_iron" } } },
         { text = "A Dark Iron is a Dark Iron. Keep it shut.", next = "BACK", reply = "Shut it is, an' that's what the gate's for. Barred, an' my axe on it.", fx = { align = { light = -1 }, learn = { "dark_iron" } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

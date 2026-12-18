@@ -62,7 +62,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Too many to count from the fence, and they've set a camp right on my grapes. They're not soldiers, but they've knives and they don't fight fair, so watch the ones you can't see." } },
       choices = {
-        { text = "I'll take my harvest back, row by row.", next = "BACK", reply = "That's the spirit, and I'll be behind you with a basket. Watch the ones in the shadows.", fx = { align = { honor = 1 } } },
+        { text = "I'll take my harvest back, row by row.", next = "BACK", reply = "Row by row, and I'll be behind you with a basket. Watch the ones in the shadows.", fx = { align = { honor = 1 } } },
         { text = "I'll burn their camp out, grapes and all.", next = "BACK", reply = "Burn my grapes? You'll do no such thing, not after all the work they took. Find another way.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -74,7 +74,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Through the north rows, where the vines are thickest, because they watch the road and not the grapes. Bring your {pet} too, and if it barks, they'll think it's a stray and won't look twice." },
       },
       choices = {
-        { text = "I'll go quietly and take back only your crates.", next = "BACK", reply = "Thank you, and keep low in the north rows. They never look at the vines.", fx = { align = { honor = 1 } } },
+        { text = "I'll go quietly and take back only your crates.", next = "BACK", reply = "Keep low in the north rows. They never look at the vines.", fx = { align = { honor = 1 } } },
         { text = "I'll go quietly and leave nobody standing.", next = "BACK", reply = "I'll not ask what you mean by that. Just bring my crates back.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

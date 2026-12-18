@@ -127,8 +127,8 @@ P:NPC {
         { id = "mp_default", text = "When the orcs first came to Ashenvale, Grom Hellscream's warriors slew Cenarius himself, and that was before any of them had asked us for so much as a branch. Some of my sisters say the young orcs aren't to blame for that, and others say every axe in the Gulch is Hellscream's axe. Which would you say, friend?" },
       },
       choices = {
-        { text = "The orcs need wood to live. Let them take what they need, no more.", next = "BACK", reply = "That is a fairer measure than most of my sisters would give them, and Elune knows I have wished for it. But the orcs have never once stopped at what they need, and so the Sentinels must stop them.", fx = { opinion = { ashenvale = "share" }, align = { order = 1 }, learn = { "ashenvale" } } },
-        { text = "The forest has its own law. Drive every axe out of it.", next = "BACK", reply = "That is the old law, and the Sentinels have kept it since before your grandmothers' grandmothers were born. Ride with us, then, and we will see every axe driven out of Ashenvale.", fx = { opinion = { ashenvale = "war" }, align = { order = -1 }, learn = { "ashenvale" } } },
+        { text = "The orcs need wood to live. Let them take what they need, no more.", next = "BACK", reply = "A fairer measure than most of my sisters would give them, and Elune knows I have wished for it. But the orcs have never once stopped at what they need, and so the Sentinels must stop them.", fx = { opinion = { ashenvale = "share" }, align = { order = 1 }, learn = { "ashenvale" } } },
+        { text = "The forest has its own law. Drive every axe out of it.", next = "BACK", reply = "The old law, and the Sentinels have kept it since before your grandmothers' grandmothers were born. Ride with us, then, and we will see every axe driven out of Ashenvale.", fx = { opinion = { ashenvale = "war" }, align = { order = -1 }, learn = { "ashenvale" } } },
         { text = "Hellscream died killing a demon. Doesn't that count for something?", next = "mill_grom" },
       },
     },
@@ -164,7 +164,7 @@ P:NPC {
       lines = { { id = "fr_default", text = "Speed, mostly, and the nerve to keep running when you can hear wolves behind you. The best runners I've known wouldn't stop for a wounded friend on the way home, and I've never decided whether I admire them for it." } },
       choices = {
         { text = "You never leave anyone behind. The banner can wait.", next = "BACK", reply = "Elune bless you for saying it, because I have buried runners who carried the banner home and left a sister in the gulch, and the banner never meant as much to me afterward.", fx = { align = { honor = 1 } } },
-        { text = "The banner wins the fight. A runner who stops loses it.", next = "BACK", reply = "That is the hard truth of the gulch, and perhaps you are right, but I hope I never have to watch you run past someone I love with that banner on your back.", fx = { align = { honor = -1 } } },
+        { text = "The banner wins the fight. A runner who stops loses it.", next = "BACK", reply = "A hard truth of the gulch, and perhaps you are right, but I hope I never have to watch you run past someone I love with that banner on your back.", fx = { align = { honor = -1 } } },
         { text = "I've never carried a banner. I'd like to learn.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
     },
@@ -506,7 +506,7 @@ P:NPC {
       lines = { { id = "xs_default", text = "I'm no shaman, but our shamans at the mill say the spirits there are restless and that we owe them offerings for every tree we take. Some of my clan listen, and some say the spirits forgot the orcs long ago and we owe them nothing." } },
       choices = {
         { text = "Make the offerings. The spirits keep the balance.", next = "BACK", reply = "Our shamans will be glad to hear you say it, and I confess I sleep easier when they make them. If the spirits are restless, it costs us little to keep them calm.", fx = { opinion = { the_elements = "respect" }, align = { order = 1 } } },
-        { text = "The spirits don't feed the Horde. Cut what you need.", next = "BACK", reply = "That is the warrior's answer, and many in the Horde would agree with you. Still, I would not want to be the orc the spirits remember when they finally decide to answer.", fx = { opinion = { the_elements = "useful" }, align = { order = -1 } } },
+        { text = "The spirits don't feed the Horde. Cut what you need.", next = "BACK", reply = "A warrior's answer, and many in the Horde would agree with you. Still, I would not want to be the orc the spirits remember when they finally decide to answer.", fx = { opinion = { the_elements = "useful" }, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

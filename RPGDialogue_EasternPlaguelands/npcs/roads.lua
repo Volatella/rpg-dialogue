@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "Vengeance won't bring Joseph back, Carlin.", next = "BACK", reply = "No, but it'll quiet the dreams, and that's something. I'd be grateful.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "They'll answer for it. I'll see to that.", next = "BACK", reply = "Thank you, {class}. Bring me something of theirs, and I'll know it's done.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "They'll answer for it. I'll see to that.", next = "BACK", reply = "Bring me something of theirs, {class}, and I'll know it's done.", fx = { affinity = 2, align = { light = -1 } } },
       },
     },
     joseph = {
@@ -357,7 +357,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Whiskers, because she had the longest whiskers in Darrowshire, and Papa said she was the best mouser on our street. If you turn into a cat, maybe she'll hear you and come home, and then I wouldn't be so lonely waiting." } },
       choices = {
-        { text = "I'll look for Whiskers, Pamela, and for your papa.", next = "BACK", reply = "Thank you! Tell them both I'm waiting, and tell Whiskers I'm not cross.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll look for Whiskers, Pamela, and for your papa.", next = "BACK", reply = "Oh, would you? Tell them both I'm waiting, and tell Whiskers I'm not cross.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whiskers is gone, Pamela. You must let her go.", next = "BACK", reply = "But she'll come home, she always does. I'll leave the door open for her.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Pamela.", next = "BACK" },
       },
@@ -471,7 +471,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Trust's a strong word fer anyone in the Plaguelands, but the Dawn's no' fussy, an' neither am I. Back in Ironforge they'd call ye an abomination an' a miracle in the same breath, an' then argue aboot which till the ale ran dry." } },
       choices = {
-        { text = "The Dawn has it right. Judge me by my deeds.", next = "BACK", reply = "That's the way o' it, an' a fine answer. Ye'll find the Dawn fair, if ye're fair wi' it.", fx = { align = { honor = 1 } } },
+        { text = "The Dawn has it right. Judge me by my deeds.", next = "BACK", reply = "Aye, a fine answer. Ye'll find the Dawn fair, if ye're fair wi' it.", fx = { align = { honor = 1 } } },
         { text = "Let Ironforge argue. Their opinion means nothing to me.", next = "BACK", reply = "Ha! Good on ye, an' I'll no' tell them ye said so. Ironforge can argue on its own.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -480,7 +480,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Rub it intae yer boots an' straps an' the plague slides off like rain off a slate roof, or so I tell the Dawn, an' they've no' complained yet. It smells like a ghoul's armpit, mind, but a warrior who smells bad lives longer than one who smells sweet." } },
       choices = {
-        { text = "If it works, I'll wear the stink of the dead gladly.", next = "BACK", reply = "That's the spirit! Hold yer nose an' keep yer feet. Ye'll thank me in a week.", fx = { align = { light = -1 } } },
+        { text = "If it works, I'll wear the stink of the dead gladly.", next = "BACK", reply = "Ha! Good! Hold yer nose an' keep yer feet. Ye'll thank me in a week.", fx = { align = { light = -1 } } },
         { text = "Smearing Scourge remains on my gear feels like desecration.", next = "BACK", reply = "Desecration, is it? The plague doesnae care, an' neither do yer feet. Suit yerself.", fx = { align = { light = 1 } } },
         { text = "I have another question for you, Smokey.", next = "BACK" },
       },
@@ -537,7 +537,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "It could, if ye kept it steady, for the brew curdles if it's too hot an' turns tae sludge if it's too cold, an' coal's never steady. A mage from Stratholme used tae help me before the fall, an' I've no idea what became o' him, but I'd give a fair bit tae have his hands back on me pots." } },
       choices = {
         { text = "I'll keep your fire steady. The Dawn needs the brew.", next = "BACK", reply = "Grand! Steady as ye can, an' we'll make a batch fit for the Dawn.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Do it yourself, Smokey. I'm no kitchen hand.", next = "BACK", reply = "Fair enough, an' I'll curse my coal in peace. Off ye go.", fx = { align = { honor = -1 } } },
+        { text = "Do it yourself, Smokey. I'm no kitchen hand.", next = "BACK", reply = "Suit yerself, an' I'll curse my coal in peace. Off ye go.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Smokey.", next = "BACK" },
       },
     },
@@ -714,7 +714,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "A device doesn't leave a widow behind when it fails! Knights keep going in and not coming out, and I'd much rather send a box full of holy vapour into that place than one more brave person, if I can help it." } },
       choices = {
         { text = "Some work only a knight can do.", next = "BACK", reply = "Some, yes, and I'd never pretend otherwise. But this work I'd rather leave to a box.", fx = { align = { honor = 1 } } },
-        { text = "Cleverness saves lives. That's honour enough.", next = "BACK", reply = "Thank you! I'll tell the knights you said so, though they may not agree.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Cleverness saves lives. That's honour enough.", next = "BACK", reply = "Oh, how lovely! I'll tell the knights you said so, though they may not agree.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -739,7 +739,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Someone to get my devices into the Scholomance without the Cult noticing, which is harder than it sounds, because my devices tend to whistle. I'm working on a quieter one, but in the meantime a steady pair of hands and a good sense of timing would be worth more to me than a whole squadron of knights." } },
       choices = {
-        { text = "I'll carry your devices in, Betina. Quietly.", next = "BACK", reply = "Thank you! Quietly is exactly what this one needs, because it whistles.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll carry your devices in, Betina. Quietly.", next = "BACK", reply = "Splendid! Quietly is exactly what this one needs, because it whistles.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Send knights, Betina. Open battle is the honest way.", next = "BACK", reply = "I've sent knights, and they keep not coming back. I'd rather send a box, thank you.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else, Betina.", next = "BACK" },
       },
@@ -834,7 +834,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn the whole school down, I say.", next = "BACK", reply = "I'd not object, though the Dawn might want a few bits back. Start with the viewing room.", fx = { align = { order = -1 } } },
-        { text = "Strike where it counts, and leave the rest to the Dawn.", next = "BACK", reply = "That's the plan exactly! One room, very loudly, and the Dawn does the rest.", fx = { align = { order = 1 } } },
+        { text = "Strike where it counts, and leave the rest to the Dawn.", next = "BACK", reply = "Exactly the plan! One room, very loudly, and the Dawn does the rest.", fx = { align = { order = 1 } } },
       },
     },
     gambit = {

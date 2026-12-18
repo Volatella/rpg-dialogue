@@ -14,10 +14,10 @@ P:NPC {
     third = "{name} met Commander Amaren, who commands soldiers at Refuge Pointe in the Arathi Highlands.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad of it. You've been a good sword for the Pointe, {class}, and I've told my officers as much." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, and I mean it. You've been a good sword for the Pointe, {class}, and I've told my officers as much." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak plainly, {class}. I've no time for anything else, and less still for you, after what I've heard." },
     { id = "g_default", text = "Speak plainly, {class}. I've no time for anything else." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Good, I've work if you've a sword." },
+    { id = "g_back", when = { metBefore = true }, text = "You've returned. Good, I've work if you've a sword." },
     { id = "g_qactive", when = { questActive = TODO_QUEST("Quae and Kinelory") }, text = "Quae's camp is south of here, beyond the stream. Find her, and find out what Kinelory has gotten herself into." },
     { id = "g_qdone", when = { questDone = TODO_QUEST("Quae and Kinelory") }, tags = { "news" }, text = "So Kinelory's still alive, and still meddling. Good work, though I'll want a full report from Quae herself." },
   },
@@ -175,7 +175,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! I saved ya a wheel of cheese before the orcs got to it, and that took some doing, pal." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Full price, pal, and don't let the orcs see you haggle." },
     { id = "g_default", text = "Hungry, friend? I got bread, I got cheese, I got prices that'll make ya weep with joy." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, pal? The orcs eat like wolves, so get it while it's here." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, pal, shop's open! The orcs eat like wolves, so get it while it's here." },
   },
   start = "hello",
   nodes = {
@@ -268,7 +268,7 @@ P:NPC {
     kc_ve_none = {
       lines = { { id = "kc_ve_none_l1", text = "Now you're speakin' goblin! Generosity is just a slow way to go broke, and I've watched it happen to better merchants than me. Mind you, the orcs have very big axes, so I keep a few broken cookies handy for emergencies." } },
       choices = {
-        { text = "Broken cookies for big axes. Sensible.", next = "BACK", reply = "That's the Copperpinch way, buddy: cheap, and still breathin'.", fx = { affinity = 1 } },
+        { text = "Broken cookies for big axes. Sensible.", next = "BACK", reply = "Copperpinch way all over, buddy: cheap, and still breathin'.", fx = { affinity = 1 } },
         { text = "On to other things.", next = "BACK" },
       },
     },
@@ -355,10 +355,10 @@ P:NPC {
     third = "{name} met Targot Jinglepocket of Smokywood Pastures, selling food and drink at Refuge Pointe.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, pal! You're the only customer who hasn't burned the place down, and I appreciate that." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favorite customer, pal! You're the only one who hasn't burned the place down, and I appreciate that." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy what you want, pal, and don't stick around." },
     { id = "g_default", text = "Food, drink, and a roof, mostly! What'll it be, friend?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, pal? Good, I need the custom after the last raid." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, a customer! Good, I need the custom after the last raid." },
   },
   start = "hello",
   nodes = {
@@ -401,7 +401,7 @@ P:NPC {
       again = { { id = "h_again", text = "I've got a stall that's still standing, friend, and I'd like to sell from it while it is." }, { id = "h_again2", text = "Talk fast, I gotta restock before the next raid." } },
       choices = {
         { text = "A trader in a war zone should keep prices fair.", next = "BACK", reply = "Sure, pal, fair prices keep the soldiers paying on time, and that's worth more than a quick profit.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Raise prices after every raid. They need the supplies.", next = "BACK", reply = "That's a short-term play, pal, and short-term plays get ya burned down a third time.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Raise prices after every raid. They need the supplies.", next = "BACK", reply = "Short-term play, pal, and short-term plays get ya burned down a third time.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who burned Refuge Pointe down?", next = "xburn" },
         { text = "How do the soldiers here pay?", next = "xpay" },
         { text = "What about the ogres?", next = "xogres" },
@@ -633,7 +633,7 @@ P:NPC {
     third = "{name} spoke with one of the Refuge Pointe Defenders who guard Stromgarde's last outpost in Arathi.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {class}! It's good to see a friendly face come up the hill." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hail, {class}! It's good to see a friendly face come up the hill." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Watch yourself on the roads, and don't bring trouble back to the Pointe." },
     { id = "g_default", text = "Hail, {class}. Watch yourself on the roads." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good to see a friendly face." },
@@ -1377,7 +1377,7 @@ P:NPC {
     third = "{name} spoke with a Stromgarde troll hunter in the keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still breathing. Stay close to the walls, and burn any troll you find." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still breathing, I see. Stay close to the walls, and burn any troll you find." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep close to the walls, and keep out of our way." },
     { id = "g_default", text = "Keep close to the walls, and if you see a troll, burn it. Steel alone won't keep them down." },
   },
@@ -1408,7 +1408,7 @@ P:NPC {
       },
       choices = {
         { text = "Hunt the trolls in the open, as soldiers of Stromgarde should.", next = "BACK", reply = "Aye. We fight them face to face, with torch and steel, the way Lord Trollbane would have.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Poison the trolls' water. Let them rot in their own camps.", next = "BACK", reply = "That's the Syndicate's way, not ours, and Stromgarde will not sink to it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Poison the trolls' water. Let them rot in their own camps.", next = "BACK", reply = "Poison is the Syndicate's way, not ours, and Stromgarde will not sink to it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you ever wonder about them?", next = "ywonder" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1479,8 +1479,8 @@ P:NPC {
         { id = "xw1", text = "From whom? Lordaeron is gone, Gilneas shut its gates, and Stormwind is a long way south. Stromgarde fights its own battles, as it always has." },
       },
       choices = {
-        { text = "Then Stromgarde will retake its keep alone.", next = "BACK", reply = "That's the spirit of Thoradin, friend. We'll do it or die trying.", fx = { align = { order = 1 } } },
-        { text = "Alone, you'll all die in those ruins.", next = "BACK", reply = "Maybe so. Better that than living in tents forever.", fx = { align = { order = -1 } } },
+        { text = "Then Stromgarde will retake its keep alone.", next = "BACK", reply = "Thoradin would have said the same, friend. We'll do it or die trying.", fx = { align = { order = 1 } } },
+        { text = "Alone, you'll all die in those ruins.", next = "BACK", reply = "Could be. Better that than living in tents forever.", fx = { align = { order = -1 } } },
       },
     },
     xlead = {

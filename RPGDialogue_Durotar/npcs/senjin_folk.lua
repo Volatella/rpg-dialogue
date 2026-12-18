@@ -219,7 +219,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! Come sit by de racks; you bring good furs and good company, and I be glad of both." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at Vel'rin's table? Bring me furs or bring me nothin', mon, because I be busy and de flies be hungry." },
     { id = "g_default", text = "Mind the drying racks, mon. The hides be wet and the flies be hungry." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, mon. You bring me furs, or you bring me questions?" },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, mon. You bring me furs, or you bring me questions?" },
     { id = "g_prey", when = { questActive = TODO_QUEST("Practical Prey") }, text = "The tigers be on the islands south of here, mon. Bring me four good furs, not shredded ones." },
     { id = "g_away", when = { away = 14 }, text = "You be gone {away}, mon, and the racks fill up and empty again while you be away." },
   },

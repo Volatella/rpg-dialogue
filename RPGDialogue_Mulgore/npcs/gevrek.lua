@@ -94,8 +94,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "We have those who ask the wind to carry sickness away, and sometimes it listens, though it is a fickle healer. Your way seems steadier to me, and I would be grateful if you shared a little of it with Gev'rek's young ones." } },
       choices = {
-        { text = "Gladly, Elder. Healing should be shared.", next = "BACK", reply = "Thank you, and the young ones will thank you too, once they stop staring. The wind has been a fickle healer this season.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My faith isn't for sharing with outsiders, Elder.", next = "BACK", reply = "Then I will not ask again, and I hope I gave no offence. We are new here, and still learning which doors open and which do not.", fx = { align = { light = -1 } } },
+        { text = "Gladly, Elder. Healing should be shared.", next = "BACK", reply = "The young ones will thank you too, once they stop staring. The wind has been a fickle healer this season.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "My faith isn't for sharing with outsiders, Elder.", next = "BACK", reply = "Forgive me; I will not ask again, and I hope I gave no offence. We are new here, and still learning which doors open and which do not.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
     },
@@ -115,7 +115,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Very strange, and very beautiful. Your {pet} is a fine creature. The young ones will want to follow it about the camp, and I hope you'll forgive them." },
       },
       choices = {
-        { text = "Respect the herds, and the plains will welcome you.", next = "BACK", reply = "That is the lesson I hope we never forget. The plains have been kinder to us than we had any right to expect.", fx = { align = { honor = 1 } } },
+        { text = "Respect the herds, and the plains will welcome you.", next = "BACK", reply = "May we never forget it. The plains have been kinder to us than we had any right to expect.", fx = { align = { honor = 1 } } },
         { text = "The herds are food, Elder. That's all they are.", next = "BACK", reply = "To you, perhaps, and I will not argue with how you hunt. But the tauren taught us otherwise, and I think they were right.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -138,7 +138,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "We fear what we don't understand, and the Gev'rek hunters have gone still and silent since your demon walked into camp. They owe Thunder Bluff their welcome, so I'd ask you to take it back to the edge of the trees, out of respect for them and for us." },
       },
       choices = {
-        { text = "I'll keep it out of your camp, Elder.", next = "BACK", reply = "Thank you, and Gev'rek thanks you, though the young ones will still stare. Come to us without it, and you will be welcome.", fx = { align = { order = 1 } } },
+        { text = "I'll keep it out of your camp, Elder.", next = "BACK", reply = "Gev'rek is grateful, though the young ones will still stare. Come to us without it, and you will be welcome.", fx = { align = { order = 1 } } },
         { text = "Your people will have to get used to me. Eventually.", next = "BACK", reply = "They may, in time, but I would rather they never had to. Gev'rek is a guest on tauren ground, and I will not have them shamed by us.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -194,7 +194,7 @@ P:NPC {
         { id = "sh_default", text = "The wind, is it? You carry the oldest thing we brought down from the sky. Our patrons fell silent, but the elements did not, and every Windshaper who learns to hear them is proof that the wind didn't abandon us entirely." },
       },
       choices = {
-        { text = "I'll serve the elements, as our people always have.", next = "BACK", reply = "Then the wind is glad of you, and so am I. Every Windshaper who hears it is a promise kept to those who came before.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "I'll serve the elements, as our people always have.", next = "BACK", reply = "The wind is glad of you, and so am I. Every Windshaper who hears it is a promise kept to those who came before.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "The spirits left us once. I'll trust my own strength.", next = "BACK", reply = "I understand that, more than I would like to admit. But the elements did not leave us, only our patrons did, and I would ask you not to confuse them.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Why did the spirits go silent?", next = "shaman_silent" },
       },
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll walk both paths, Elder.", next = "BACK", reply = "Then walk them carefully, and listen to both voices. The tauren druids will help with the green, and the wind will always know where you are.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "I'm a Windshaper first, and always will be.", next = "BACK", reply = "Then the wind will be glad of you, and you will always have a home at Gev'rek. Still, the green has its own wisdom, if you ever want it.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "I'm a Windshaper first, and always will be.", next = "BACK", reply = "The wind will be glad of you, and you will always have a home at Gev'rek. Still, the green has its own wisdom, if you ever want it.", fx = { affinity = 2, align = { order = 1 } } },
       },
     },
     ring = {
@@ -236,7 +236,7 @@ P:NPC {
         { id = "xho_default", text = "The tauren taught me an answer without meaning to. They thank the Earth Mother for every kodo and every stalk of grain, though she never thanks them back, so I've started thanking the wind for every breeze over the plateau, whether it's ours or not. Would you call that faith, or habit?" },
       },
       choices = {
-        { text = "Faith. A debt honored in silence is still honored.", next = "BACK", reply = "Then I am not so foolish as I feared, and I will keep thanking it. Perhaps the debt is honoured simply by not forgetting it.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
+        { text = "Faith. A debt honored in silence is still honored.", next = "BACK", reply = "Perhaps I am not so foolish as I feared, and I will keep thanking it. Perhaps the debt is honoured simply by not forgetting it.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Habit, and a comfortable one. The debt died with them.", next = "BACK", reply = "Maybe it did, and maybe I only keep it because it comforts me. Still, a comfortable habit is no bad thing for a people far from home.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd like to talk about something else, Elder.", next = "BACK" },
       },
@@ -404,7 +404,7 @@ P:NPC {
   greetings = {
     { id = "mu_g_default", text = "Peace, traveler. Sit a moment by the fire, for the Earth Mother is in no hurry, and neither am I." },
     { id = "mu_g_tauren", when = { race = "Tauren" }, text = "Child of the plains, you are welcome at Gev'rek. The Earth Mother walks with you here, even so close to troubled ground." },
-    { id = "mu_g_back", when = { metBefore = true }, text = "You have come back to the plateau. Good; the fire is warm, and the spirits remember your step." },
+    { id = "mu_g_back", when = { metBefore = true }, text = "The plateau welcomes you back. The fire is warm, and the spirits remember your step." },
     { id = "mu_g_done", when = { questDone = TODO_QUEST("The Broodmother") }, text = "The broodmother is dead, and Gloomrise breathes a little easier for it. Yet the earth tells me the true trouble has only begun." },
   },
 
@@ -624,7 +624,7 @@ P:NPC {
       },
       choices = {
         { text = "Ask openly. If the Circle is clean, it has nothing to hide.", next = "BACK",
-          reply = "That is a young bull's way, and sometimes it is the right one. But a proud people pushed too hard closes its gates, and I would rather they open them to us.",
+          reply = "A young bull's way, and sometimes it is the right one. But a proud people pushed too hard closes its gates, and I would rather they open them to us.",
           fx = { align = { order = -1 } } },
         { text = "Go gently. The Circle shouldn't answer for one traitor.", next = "BACK",
           reply = "Just so. One sick tree does not make a rotten forest, and Hamuul Runetotem would say the same. I will go gently, and I will listen hard.",
@@ -669,7 +669,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll carry word to my people myself.", next = "BACK",
-          reply = "Then the Earth Mother and Elune will both be glad of you. Tell them a tauren asked, and that he asked with respect.",
+          reply = "The Earth Mother and Elune will both be glad of you. Tell them a tauren asked, and that he asked with respect.",
           fx = { affinity = 2, align = { honor = 1 } } },
         { text = "This shame belongs to my people. Let us handle it.", next = "BACK",
           reply = "I understand the wish, and I honor it. But she struck at tauren dead, so I will be asking my own questions all the same, quietly.",

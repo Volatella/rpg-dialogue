@@ -210,7 +210,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, welcome back! I've found a new patch of peacebloom, and I saved it to show you!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. If you've come to learn, I'll teach you. If not, please keep off the beds." },
     { id = "g_default", text = "Welcome! Have you come to learn the plants, or just to smell the silverleaf?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did you pick gently? I'll know if you didn't." },
+    { id = "g_back", when = { metBefore = true }, text = "Mind the flowerbeds! Did you pick gently? I'll know if you didn't." },
   },
 
   notice = {
@@ -377,7 +377,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Good. How can I help you today, friend?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "How can I help you? Be brief, please." },
     { id = "g_default", text = "How can I help you?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Found any stone yet?" },
+    { id = "g_back", when = { metBefore = true }, text = "Well met. Found any stone yet?" },
   },
 
   notice = {
@@ -590,7 +590,7 @@ P:NPC {
         { id = "as_default", text = "That you skin only what you've killed for good reason, and that you waste nothing you take. A nightsaber gave its life on your blade, and the least you owe it is to use the whole of the gift." },
       },
       choices = {
-        { text = "I'll honour every beast I skin.", next = "BACK", reply = "Then the beasts will forgive you, and so will I. Bring me your first nightsaber hide, and I will show you where you cut too deep.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll honour every beast I skin.", next = "BACK", reply = "The beasts will forgive you, and so will I. Bring me your first nightsaber hide, and I will show you where you cut too deep.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A hide is a hide. I'll sell what I can.", next = "BACK", reply = "Then sell it, but waste none of it, or the forest will remember. A nightsaber gave its life for that hide.", fx = { align = { honor = -1 } } },
         { text = "What counts as good reason?", next = "ask_reason" },
         { text = "I would rather hear about something else.", next = "BACK" },

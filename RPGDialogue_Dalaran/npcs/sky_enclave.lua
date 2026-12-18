@@ -155,7 +155,7 @@ P:NPC {
         { id = "po_default", text = "Only since the dome came down, so not long. They wanted someone cheerful at the landing, and I am cheerful, mostly, whenever the ship comes in on time." },
       },
       choices = {
-        { text = "You have the look of a Kirin Tor magus.", next = "post_rank" },
+        { text = "You carry yourself like a Kirin Tor magus.", next = "post_rank" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
         { id = "xho_default", text = "A little, I admit, though Archmage Modera says you're here at her leave. I'm trying very hard to be welcoming, and I'd appreciate it if you didn't make that difficult." },
       },
       choices = {
-        { text = "I'm here to help. You've nothing to fear from me.", next = "BACK", reply = "That's a relief, honestly, and I'm sorry for staring, because the guidebooks don't say much about the Horde except where not to stand.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'm here to help. You've nothing to fear from me.", next = "BACK", reply = "Oh, what a relief, honestly, and I'm sorry for staring, because the guidebooks don't say much about the Horde except where not to stand.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Fear's healthy, Arcanist. Keep it.", next = "BACK", reply = "Oh, I intend to, believe me, though I'd rather you didn't sound quite so pleased about it while you're standing that close to the skycutter.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -671,7 +671,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_alr_default", text = "By keeping something growing within reach, which is why my seedlings are everywhere and the Kirin Tor's apprentices keep tripping over them. A druid who goes a week without soil under their hands starts thinking like a mage, all patterns and no seasons, and I've caught myself at it more than once." } },
       choices = {
-        { text = "Then I'll keep soil under my hands, whatever the city says.", next = "BACK", reply = "Good, and take a cutting with you when you go. A druid with a pot of earth in their pack is never quite lost.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll keep soil under my hands, whatever the city says.", next = "BACK", reply = "Then take a cutting with you when you go. A druid with a pot of earth in their pack is never quite lost.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The arcane has seasons of its own. I've felt them.", next = "BACK", reply = "Perhaps it does, and perhaps that's exactly what my people told themselves before the Well tore the world in two. Feel them carefully.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Alfina.", next = "BACK" },
       },
@@ -681,7 +681,7 @@ P:NPC {
       lines = { { id = "dr_alm_default", text = "It should, because Moonglade is home to every druid and Dalaran is home to nobody but mages, and only half of them. I go back when I can and sit by the lake and let Loganaar tell me I've city dust in my hair, and he's always right." } },
       choices = {
         { text = "Then teach from Moonglade, Alfina, not from here.", next = "BACK", reply = "And leave the Skyborne's druids to learn from books in a tower? Someone has to carry the glade to them, and it seems it's me.", fx = { align = { order = 1 } } },
-        { text = "Someone must bring the glade to the cities. I'm glad it's you.", next = "BACK", reply = "Thank you, though the glade grumbles about the journey. So do my knees, on all those stairs.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "united" } } },
+        { text = "Someone must bring the glade to the cities. I'm glad it's you.", next = "BACK", reply = "You're kind to say so, though the glade grumbles about the journey. So do my knees, on all those stairs.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "united" } } },
         { text = "Let's speak of something else, Alfina.", next = "BACK" },
       },
     },

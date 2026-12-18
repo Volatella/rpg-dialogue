@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Customer! Well, a friend, really; come up, keep low, and let's see how my leathers have held on you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Prices are what they are, and the gnolls' rocks don't care who you are either. Buy, and get down off my hill." },
     { id = "g_default", text = "Customer! Come up, come up, and keep your head down, because the gnolls throw rocks at anything that moves on this hill." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still breathing. That's a fine advertisement for my leathers, that is." },
+    { id = "g_back", when = { metBefore = true }, text = "Not a hole in you. That's a fine advertisement for my leathers, that is." },
   },
   notice = {
     { id = "n_lw", cat = "craft", when = { profession = "Leatherworking" },
@@ -498,7 +498,7 @@ P:NPC {
       choices = {
         { text = "I'm a warrior. I'd make you captain.", next = "d6_erin2_g", when = { class = "WARRIOR" } },
         { text = "Do you ever win, as the gnoll?", next = "d6_erin2" },
-        { text = "That's a lot of falling down.", next = "BACK", reply = "It is, and my knees are all bruised, but the gnoll always has to fall down. That's the rules." },
+        { text = "That's a lot of falling down.", next = "BACK", reply = "Ever so much, and my knees are all bruised, but the gnoll always has to fall down. That's the rules." },
       },
     },
     d6_erin2 = {

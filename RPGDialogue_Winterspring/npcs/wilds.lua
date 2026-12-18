@@ -16,7 +16,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The cubs stopped hissing at you seasons ago, and now they come when you call; that's no small thing." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ishnu-alah. Keep your voice low near the cubs, as I told you before, because they still remember you." },
     { id = "g_default", text = "Ishnu-alah. Keep your voice low near the cubs, {class}, for they remember a loud stranger for a long time, as all of Elune's sabers do." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and the cubs didn't hiss at you this time. That's a start." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, and the cubs didn't hiss at you this time. That's a start." },
   },
 
   notice = {
@@ -42,7 +42,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The sabers have long memories, and their mothers remember Felwood, and you can see the cubs pressing to the back of the pen now that your servant has arrived. I won't turn you away, since we need every hand against the Winterfall, but take it to the far side of the rock, and I won't ask twice." },
       },
       choices = {
-        { text = "I'll keep it well away. The cubs come first.", next = "BACK", reply = "That is kindly said, and the mothers will notice it before I do. Keep it far from the dens, and you'll find us grateful.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep it well away. The cubs come first.", next = "BACK", reply = "Kindly said, and the mothers will notice it before I do. Keep it far from the dens, and you'll find us grateful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fear is no reason to shun me. What's mine stays with me.", next = "BACK", reply = "I did not say shunned, I said wary, and the sabers decide their own wariness. Bring it close to the cubs and you'll learn the difference quickly.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -60,7 +60,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A warrior who earns one could, though the saber decides how much it carries and how far it will charge. They are not warhorses, and a rider who drives a frostsaber into a fight it doesn't want will be thrown into the snow." } },
       choices = {
-        { text = "Then I'll earn the saber's trust before I ask it to fight.", next = "BACK", reply = "That is the right order of things, and the sabers will sense it. Sit with them first, and the charge will come when they are ready.", fx = { align = { order = 1 } } },
+        { text = "Then I'll earn the saber's trust before I ask it to fight.", next = "BACK", reply = "The right order of things, and the sabers will sense it. Sit with them first, and the charge will come when they are ready.", fx = { align = { order = 1 } } },
         { text = "A mount is a mount. It'll charge when I tell it to.", next = "BACK", reply = "Try that and the snowbank will catch you, with the Winterfall laughing. A frostsaber is not a mount, warrior; it is a partner, and it chooses you back.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Rivern.", next = "BACK" },
       },
@@ -89,7 +89,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They do already, and better than any rogue I have known, since they have lived by stealth in these mountains since before the Sundering. A rider earns their trust over seasons, though, not by slinking about the pens, so walk openly if you want them to know you." } },
       choices = {
-        { text = "I'll walk openly, then. Trust should be earned.", next = "BACK", reply = "That is the first lesson, and the sabers will notice. Stand where they can see you, and let them come to you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll walk openly, then. Trust should be earned.", next = "BACK", reply = "The first lesson, and the sabers will notice. Stand where they can see you, and let them come to you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Stealth suits me better than patience.", next = "BACK", reply = "The sabers will be watching you from the snow long before you see them. They've been better at it than you for ten thousand years.", fx = { align = { honor = -1 } } },
         { text = "I'll keep my distance from the pens.", next = "BACK" },
       },
@@ -193,7 +193,7 @@ P:NPC {
         { id = "sabers2_default", text = "It is meant to be, because a saber that is earned is a saber that's honoured. Some think the trainers are too proud and ought to share with every Sentinel, and some think we give them away too easily as it is." },
       },
       choices = {
-        { text = "You're right to be strict. Earned is honoured.", next = "BACK", reply = "Thank you, and I'll carry that to the other trainers, who doubt themselves more than they say. If we gave a saber to every Sentinel who asked, Frostsaber Rock would be empty in a year.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "You're right to be strict. Earned is honoured.", next = "BACK", reply = "I'll carry that to the other trainers, who doubt themselves more than they say. If we gave a saber to every Sentinel who asked, Frostsaber Rock would be empty in a year.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Every Sentinel deserves a good mount, earned or not.", next = "BACK", reply = "Every Sentinel deserves a fine mount, I'll grant you, but the sabers grant nothing. They choose their riders, and no order from Darnassus will change their minds.", fx = { align = { order = -1 }, trait = { generous = 1 } } },
       },
     },
@@ -367,7 +367,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Salfa would have you remember they were our kin, before the firewater. The Timbermaw cannot save all of them, and some must fall so the rest do not tear the valley apart, but Salfa asks that you strike them as you would a sick friend, and not as you would an enemy." } },
       choices = {
         { text = "I'll fight them with sorrow, not hatred. You have my word.", next = "BACK", reply = "Salfa thanks you, and Salfa will tell the elders what you said. They will not believe an outsider said it, so Salfa will say it twice.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A maddened furbolg is a threat. I'll treat it as one.", next = "BACK", reply = "It is a threat, Salfa knows, and Salfa does not ask you to let it hurt you. Only remember, when it falls, that it was someone's brother.", fx = { align = { honor = -1 } } },
+        { text = "A maddened furbolg is a threat. I'll treat it as one.", next = "BACK", reply = "A threat, yes, Salfa knows, and Salfa does not ask you to let it hurt you. Only remember, when it falls, that it was someone's brother.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -395,7 +395,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "The young ones, perhaps, if the firewater is taken from them before it takes them. The old shamans who pour it are lost, Salfa thinks, and a druid who tries to save them will only be bitten." } },
       choices = {
-        { text = "I'll try to cleanse even the shamans.", next = "BACK", reply = "Then the spirits go with you, druid, and Salfa hopes you find a door Salfa could not. Be careful, because the shamans fight hardest of all.", fx = { align = { light = 1 } } },
+        { text = "I'll try to cleanse even the shamans.", next = "BACK", reply = "The spirits go with you, druid, and Salfa hopes you find a door Salfa could not. Be careful, because the shamans fight hardest of all.", fx = { align = { light = 1 } } },
         { text = "The shamans chose this. They must die.", next = "BACK", reply = "Salfa thinks so too, though it hurts to say it. Do it quickly, and do not let them drink while they die.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -416,7 +416,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The Winterfall hide their totems deep in their camps, and a quiet walker might reach them before the shamans raise the alarm. Do this, and Salfa will tell the elders you are a friend, but steal from the Timbermaw, and every furbolg on this mountain will know your face." } },
       choices = {
-        { text = "I'll help the Timbermaw and keep faith with them.", next = "BACK", reply = "Good, and Salfa will tell the elders your name before the moon turns. They will want to see your face themselves, so come back to the tunnels.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll help the Timbermaw and keep faith with them.", next = "BACK", reply = "Salfa will tell the elders your name before the moon turns. They will want to see your face themselves, so come back to the tunnels.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help if there's something in it for me.", next = "BACK", reply = "Salfa hears you, and the elders will remember that you asked. Salfa thought you would be different.", fx = { align = { honor = -1 } } },
         { text = "I'll keep that in mind.", next = "BACK" },
       },
@@ -434,7 +434,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Salfa's people need the Winterfall stopped before their madness reaches the tunnels, and they need outsiders who keep their word. A priest who heals Timbermaw and Horde alike would be remembered by the elders, but one who breaks faith would be remembered longer." } },
       choices = {
-        { text = "I keep my word. The elders can count on that.", next = "BACK", reply = "Then the elders will count on it, and Salfa will tell them. Your word is a good gift to bring to Timbermaw Hold.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I keep my word. The elders can count on that.", next = "BACK", reply = "The elders will count on it, and Salfa will tell them. Your word is a good gift to bring to Timbermaw Hold.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my word while it suits me, Salfa.", next = "BACK", reply = "Salfa hears the honesty in that, at least, and will tell the elders the same. They will not like it, but they will know where you stand.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -598,7 +598,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I would, so long as your demon walks behind you and never in front, and I can see it already does not like standing in Elune's light. The altars were dark for a reason, so I'll need someone who knows what darkness looks like when it moves, and you have brought a fair example." },
       },
       choices = {
-        { text = "I'll keep it behind me. You have my word.", next = "BACK", reply = "Thank you, truly, and I'll trust you with it. I'll light each torch faster knowing you're behind me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep it behind me. You have my word.", next = "BACK", reply = "I'll trust you with it. I'll light each torch faster knowing you're behind me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It goes where it's needed, priestess, front or back.", next = "BACK", reply = "Then please, at least don't let it near the flame. The altars are older than either of us.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -654,7 +654,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Ghosts of the Highborne, I'm told, and creatures drawn to the old magic that still clings there. Elune's light will hold them back, I'm sure of it, but a friend with fire in their hands would be a comfort all the same." } },
       choices = {
-        { text = "Elune's light and my fire will see you through.", next = "BACK", reply = "Thank you, and I'll feel safer with both. Between us we'll light every torch before the ghosts know we've come.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Elune's light and my fire will see you through.", next = "BACK", reply = "I'll feel safer with both. Between us we'll light every torch before the ghosts know we've come.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're braver than you are wise, priestess.", next = "BACK", reply = "Maybe I am, but someone has to light them, and I'd rather it was me than no one. You're welcome to come and keep me wise.", fx = { align = { light = -1 } } },
         { text = "I'll be ready.", next = "BACK" },
       },
@@ -812,7 +812,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They try, and a few succeed against whelps, and the blue flight remembers every scale taken. Your {pet} has the sense to keep its head low in my presence, which is more than most mortals show." },
       },
       choices = {
-        { text = "I hunt beasts, not dragons. I'll leave your flight in peace.", next = "BACK", reply = "Then we have no quarrel, hunter, and you may walk these snows freely. Keep to beasts, and my kin will keep to their caves.", fx = { align = { light = 1 } } },
+        { text = "I hunt beasts, not dragons. I'll leave your flight in peace.", next = "BACK", reply = "We have no quarrel, hunter, and you may walk these snows freely. Keep to beasts, and my kin will keep to their caves.", fx = { align = { light = 1 } } },
         { text = "Any beast can be hunted, Haleh, and a dragon is no different.", next = "BACK", reply = "You will learn how different, mortal, and you will learn it only once. My kin are not beasts, and they do not forget.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -984,7 +984,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I would understand it if you did, though understanding is not the same as agreeing. I made a bargain with the Legion long ago and became this, and the demon who holds my contract still lives in these hills, so if your Light wants something to destroy, I can point you to a better target than me." } },
       choices = {
         { text = "Every soul deserves a chance at redemption, even yours.", next = "BACK", reply = "A generous thought, and more than I deserve, but I'll take it gladly. Perhaps you'll prove the Light right about me, and me wrong.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll deal with your demon, but I won't forget what you are.", next = "BACK", reply = "Fair enough, mortal, and I'd think you a fool to forget it. Only free me from that contract, and I'll remember you kindly.", fx = { align = { light = -1 } } },
+        { text = "I'll deal with your demon, but I won't forget what you are.", next = "BACK", reply = "Wise, mortal, and I'd think you a fool to forget it. Only free me from that contract, and I'll remember you kindly.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1040,7 +1040,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "I bargained my soul to the Legion for power, and the Legion keeps its bargains far better than any god keeps a promise. If there's redemption for me, it lies in striking back at the demon who holds my debt, and I can't do that alone." } },
       choices = {
-        { text = "Then I'll help you strike back, and pray it's enough.", next = "BACK", reply = "Thank you, and pray loudly, for I'm sure no god has heard my voice in a long age. Together we might still do some good.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll help you strike back, and pray it's enough.", next = "BACK", reply = "Pray loudly, then, for I'm sure no god has heard my voice in a long age. Together we might still do some good.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some bargains can't be broken, Lorax. You made yours.", next = "BACK", reply = "Perhaps, and I know it better than you. But I'll strike back all the same, and see what breaks.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

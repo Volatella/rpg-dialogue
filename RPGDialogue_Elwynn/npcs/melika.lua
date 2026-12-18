@@ -59,8 +59,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Some do and some don't, and the ones who don't come up at midnight wanting bread and cheese. I feed them all the same, because a guest is a guest, but that demon of yours is eyeing the bench by the fire, and it can stand." },
       },
       choices = {
-        { text = "A guest is a guest. That's fair of you, Melika.", next = "BACK", reply = "Thank you, it's how I've always run things. Bread and cheese for anybody, and no demons on the benches.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "What I keep is better company than half your guests.", next = "BACK", reply = "Maybe so, but it's not paying for supper, so it can wait outside. Your table's by the window.", fx = { align = { light = -1 } } },
+        { text = "A guest is a guest. That's fair of you, Melika.", next = "BACK", reply = "It's how I've always run things. Bread and cheese for anybody, and no demons on the benches.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "What I keep is better company than half your guests.", next = "BACK", reply = "Better company it may be, but it's not paying for supper, so it can wait outside. Your table's by the window.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Melika.", next = "BACK" },
       },
     },
@@ -80,7 +80,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Out the back by the woodpile, where Farley won't trip on it, and I'll put out the scraps after the supper rush. Your {pet} is polite enough, I suppose, and better than some of Farley's guests, who track mud up my stairs." },
       },
       choices = {
-        { text = "I'll keep it in the yard and out of your way.", next = "BACK", reply = "Thank you, I'll make sure it gets a bone. It's always the polite ones who get the best scraps.", fx = { align = { order = 1 } } },
+        { text = "I'll keep it in the yard and out of your way.", next = "BACK", reply = "I'll make sure it gets a bone. It's always the polite ones who get the best scraps.", fx = { align = { order = 1 } } },
         { text = "It's well trained. It can eat where I eat.", next = "BACK", reply = "Not at my tables, it can't, trained or not. The woodpile's a fine place for a dinner.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -89,7 +89,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Keryn Sylvius's students practice in the common room when they think nobody's watching, and I watch everything that happens in here. I don't mind you learning your trade, but I do mind boot marks on clean wood." } },
       choices = {
-        { text = "I'll practice elsewhere and leave your benches clean.", next = "BACK", reply = "Thank you, and I'll keep quiet about what I've seen. That's how we get along, you and I.", fx = { align = { order = 1 } } },
+        { text = "I'll practice elsewhere and leave your benches clean.", next = "BACK", reply = "I'll keep quiet about what I've seen, then. That's how we get along, you and I.", fx = { align = { order = 1 } } },
         { text = "Your benches are perfect cover. I'll keep using them.", next = "BACK", reply = "Then I'll keep a rag handy and a close eye on you. You'll find I'm better at watching than most.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

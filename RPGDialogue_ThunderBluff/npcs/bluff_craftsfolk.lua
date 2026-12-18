@@ -389,7 +389,7 @@ P:NPC {
     w5_hewa2 = {
       lines = { { id = "w5_hewa2_l", text = "Does he? He has never said that to me. That is very like Hewa, to discover a thing is good and then complain about it anyway. The calf with the drum, the orc with the jerkin, they all came back. Leather has a long memory, and so do people." } },
       choices = {
-        { text = "Then he's proving you right, one tally at a time.", next = "BACK", reply = "That is the kindest thing anyone has told me about my partner in years." },
+        { text = "Then he's proving you right, one tally at a time.", next = "BACK", reply = "The kindest thing anyone has told me about my partner in years." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "hu_default", text = "Not any longer, my knees won't allow it, so I buy from the hunters and I thank each beast as I cut. Some say a tauren should only wear what he has hunted himself, but I think the hide doesn't care whose hands it passes through." } },
       choices = {
         { text = "The old way is better. Hunt what you wear.", next = "BACK", reply = "Tell the hunters to bring me more, and I'll stitch whatever they carry in. My knees and I will stay here and thank the beasts from a stool.", fx = { align = { order = 1 } } },
-        { text = "Trade lets everyone do what they do best.", next = "BACK", reply = "That's how I see it too, and it keeps my old knees off the plains. The hunter hunts, I cut and stitch, and the beast is thanked twice over.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Trade lets everyone do what they do best.", next = "BACK", reply = "I think so too, and it keeps my old knees off the plains. The hunter hunts, I cut and stitch, and the beast is thanked twice over.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

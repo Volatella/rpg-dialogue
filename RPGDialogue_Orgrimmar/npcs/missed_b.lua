@@ -113,7 +113,7 @@ P:NPC {
     y_refuse = {
       lines = { { id = "y_refuse_d", text = "And send them out in nothing at all? Soran says a seller sells and a grunt chooses, and that the Horde does not need me to be its mother. Tell me which of us is right." } },
       choices = {
-        { text = "A grunt chooses for himself. Respect that.", next = "BACK", reply = "That is Soran's way, and the Horde's. I will keep selling, then.", fx = { align = { order = 1 } } },
+        { text = "A grunt chooses for himself. Respect that.", next = "BACK", reply = "Soran says the same, and so does the Horde. I will keep selling, then.", fx = { align = { order = 1 } } },
         { text = "Turn them away. A bad sale is a bad sale.", next = "BACK", reply = "Soran will curse me for it, but I think you are right.", fx = { align = { order = -1 } } },
       },
     },
@@ -144,7 +144,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Throm-ka, friend. Let me find you something that fits like a second skin." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Throm-ka, {class}. Pick what fits, pay what's marked, and don't try to haggle." },
     { id = "g_default", text = "Throm-ka, {class}. If plate drags at you and leather chafes, then mine is the wall you want." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the light wall. Has the last robe held together, or did the Barrens thorns get it?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the light wall, are we? Has the last robe held together, or did the Barrens thorns get it?" },
   },
   notice = {
     { id = "n_caster", cat = "class", when = { class = { "MAGE", "PRIEST", "WARLOCK", "SHAMAN" } },
@@ -186,8 +186,8 @@ P:NPC {
         { id = "x4_cloth2_1", text = "I tried, once, and my loom ate three days and a sleeve. You sew yourself, perhaps, {class}, or you would not ask?" },
       },
       choices = {
-        { text = "I'm a tailor, and I'd never weave my own either.", when = { profession = "Tailoring" }, next = "BACK", reply = "Then we understand each other. Buy cloth, and spend your patience on the seams.", fx = { affinity = 1 } },
-        { text = "Not me. I just wear what I'm sold.", next = "BACK", reply = "That is how I prefer my customers." },
+        { text = "I'm a tailor, and I'd never weave my own either.", when = { profession = "Tailoring" }, next = "BACK", reply = "Buy cloth, and spend your patience on the seams. We understand each other.", fx = { affinity = 1 } },
+        { text = "Not me. I just wear what I'm sold.", next = "BACK", reply = "My favourite sort of customer." },
         { text = "I was just curious.", next = "BACK", reply = "Curiosity is free. The robes are not, mind." },
       },
     },
@@ -326,7 +326,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd buy it, if only to honour him.", next = "BACK", reply = "Then come back when your arm can carry it, and we will talk.", fx = { affinity = 1 } },
-        { text = "A worn blade is no use to anyone.", next = "BACK", reply = "That is what the young ones say. The old ones keep walking past it slowly." },
+        { text = "A worn blade is no use to anyone.", next = "BACK", reply = "The young ones say so! The old ones keep walking past it slowly." },
       },
     },
     x4_alliance = {
@@ -335,7 +335,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do the goblins really find them?", next = "x4_alliance2" },
-        { text = "A captured blade is a trophy. Sell it proudly.", next = "BACK", reply = "That is what I tell the ones who spit. Most of them buy it anyway.", fx = { align = { honor = 1 } } },
+        { text = "A captured blade is a trophy. Sell it proudly.", next = "BACK", reply = "I tell the ones who spit exactly that. Most of them buy it anyway.", fx = { align = { honor = 1 } } },
         { text = "Goblins looting the dead is not honest trade.", next = "BACK", reply = "Maybe not, but the dead dwarf has no use for it, and the living grunt does.", fx = { align = { honor = -1 } } },
         { text = "I'd want to see the steel first.", next = "BACK" },
       },
@@ -550,7 +550,7 @@ P:NPC {
       lines = { { id = "y_tell_d", text = "The boy's mother is sick, and the salt pays for her healer. If I speak, the boy is ruined. If I do not, the shop bleeds. Which would you choose?" } },
       choices = {
         { text = "Speak. The shop's trust matters.", next = "BACK", reply = "Hm. You may be right, though I do not like it.", fx = { align = { order = 1 } } },
-        { text = "Stay quiet. Help the boy instead.", next = "BACK", reply = "That is what my heart says. I will find him other work.", fx = { align = { order = -1 } } },
+        { text = "Stay quiet. Help the boy instead.", next = "BACK", reply = "My heart says the same. I will find him other work.", fx = { align = { order = -1 } } },
       },
     },
     y_thuwd = {
@@ -685,7 +685,7 @@ P:NPC {
     hurry = {
       lines = { { id = "hr_default", text = "Smell that? That is the pot, and it does not wait for you, {class}. Boil it a breath too long and the batch is spoiled, and then I must begin again, and Master Yelmak counts every herb I waste." } },
       choices = {
-        { text = "Slow hands make fewer mistakes.", next = "BACK", reply = "That is what he says too, and then he asks why the order is late. I will find the middle of it someday." },
+        { text = "Slow hands make fewer mistakes.", next = "BACK", reply = "He says so too, and then he asks why the order is late. I will find the middle of it someday." },
         { text = "Then I won't keep you long. Something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -707,7 +707,7 @@ P:NPC {
     fellow = {
       lines = { { id = "fl_default", text = "Swiftness draughts this month, and I have spoiled four of them. Tell me, do you crush the swiftthistle or tear it? Master Yelmak says tear, and Kor'geld says it makes no difference at all." } },
       choices = {
-        { text = "I tear it, as your master does.", next = "BACK", reply = "Then that is two against one, and I will stop arguing with him about it." },
+        { text = "I tear it, as your master does.", next = "BACK", reply = "That is two against one, and I will stop arguing with him about it." },
         { text = "I crush it, and it brews well enough.", next = "BACK", reply = "Ha! I will tell Kor'geld, though I will not tell Master Yelmak who said so." },
       },
     },
@@ -1046,7 +1046,7 @@ P:NPC {
       },
       choices = {
         { text = "They should know who raised them.", next = "BACK", reply = "Perhaps. But a wall that seems eternal is a wall nobody thinks to attack.", fx = { align = { honor = 1 } } },
-        { text = "Let them forget. That's what walls are for.", next = "BACK", reply = "That is how I see it, though Sarlek would shout at us both.", fx = { align = { honor = -1 } } },
+        { text = "Let them forget. That's what walls are for.", next = "BACK", reply = "I see it the same way, though Sarlek would shout at us both.", fx = { align = { honor = -1 } } },
         { text = "I won't forget, anyway.", next = "BACK" },
       },
     },

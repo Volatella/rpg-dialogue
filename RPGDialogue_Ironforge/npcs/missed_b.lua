@@ -179,7 +179,7 @@ P:NPC {
       },
       choices = {
         { text = "Discoveries over results, then.", next = "BACK", reply = "Exactly! That's the spirit, and the spirit of my left eyebrow." },
-        { text = "I'd rather have results.", next = "BACK", reply = "Then go to Gadgetzan, and bring me back one of their exploding sheep to study." },
+        { text = "I'd rather have results.", next = "BACK", reply = "Results, is it? Go to Gadgetzan and bring me back one of their exploding sheep to study." },
       },
     },
     q4_school2_g = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Discoveries over results, then.", next = "BACK", reply = "Exactly! That's the spirit, and the spirit of my left eyebrow." },
-        { text = "I'd rather have results.", next = "BACK", reply = "Then go to Gadgetzan, and bring me back one of their exploding sheep to study." },
+        { text = "I'd rather have results.", next = "BACK", reply = "Results, is it? Go to Gadgetzan and bring me back one of their exploding sheep to study." },
       },
     },
     q4_jemma = {
@@ -233,7 +233,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "The fuse is a long one, so we've time." },
         { id = "h_again2", text = "I'm only waiting for this to cool, so talk away." },
-        { id = "h_again_x0", when = { profession = "Engineering" }, text = "Back again? Good, I've a new prototype, and it hasn't exploded yet." },
+        { id = "h_again_x0", when = { profession = "Engineering" }, text = "Oh good, it's you! I've a new prototype, and it hasn't exploded yet." },
       },
       choices = {
         { text = "What are you building?", next = "building" },
@@ -686,7 +686,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and I'm genuinely pleased. You're one of the few who listened to my safety lecture and then actually followed it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I'll remind you that nothing should follow you down here, and that includes your manners, if you've left them anywhere." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned. I'll remind you that nothing should follow you down here, and that includes your manners, if you've left them anywhere." },
     { id = "g_default", text = "Good day. If you've lost your way to the fishing pool, it's behind you, and if you haven't lost your way, then I'm curious what you want with me." },
     { id = "g_lock", when = { class = "WARLOCK", race = "Gnome" }, text = "There you are, and about time too. I've been watching for young gnomes with that particular scorch on their sleeves, and you're the third this month." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and nothing has followed you down here, which I always check." },
@@ -868,7 +868,7 @@ P:NPC {
       },
       choices = {
         { text = "So you compete with the war effort?", next = "q4_hides2" },
-        { text = "Good leather costs good coin.", next = "BACK", reply = "It does, and the best leather goes to the war effort first. I buy what Bonnie turns down, so I've become very good at stitching around a scar." },
+        { text = "Good leather costs good coin.", next = "BACK", reply = "Dear as anything, and the best leather goes to the war effort first. I buy what Bonnie turns down, so I've become very good at stitching around a scar." },
       },
     },
     q4_hides2 = {
@@ -896,7 +896,7 @@ P:NPC {
         { id = "q4_size2_l", text = "Nobody does, but everyone likes a jerkin that fits, and you can't have one without the other. I'm right about nine times in ten, and the tenth time I ask politely and pretend it was the light." },
       },
       choices = {
-        { text = "Nine in ten is impressive.", next = "BACK", reply = "Thank you. The tenth was the dwarf full of Thunderbrew." },
+        { text = "Nine in ten is impressive.", next = "BACK", reply = "Kind of you. The tenth was the dwarf full of Thunderbrew." },
         { text = "Then I'll come back for a fitting.", next = "BACK", reply = "Do, and I'll have the crate ready to stand on." },
       },
     },
@@ -924,7 +924,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Was there something else? I've a jerkin to restitch, but it can wait." },
         { id = "h_again2", text = "Yes? Go on, I'm listening with at least one ear." },
-        { id = "h_again_x0", when = { class = { "ROGUE", "HUNTER" } }, text = "Back again? Has the leather held up, or have you been crawling through something unpleasant?" },
+        { id = "h_again_x0", when = { class = { "ROGUE", "HUNTER" } }, text = "Here again? Has the leather held up, or have you been crawling through something unpleasant?" },
       },
       choices = {
         { text = "Leather should be cured properly, even if it takes twice as long.", next = "BACK", reply = "Twice as long and three times as durable, which I can show you on a chart if you like.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1025,7 +1025,7 @@ P:NPC {
       },
       choices = {
         { text = "Has Dorius written lately?", next = "q4_thorius2" },
-        { text = "The Searing Gorge is dangerous ground.", next = "BACK", reply = "It is, an' Thorius has started readin' Dorius's old letters again, which is never a good sign. If ye're ever down that way, ask after his diggers for him." },
+        { text = "The Searing Gorge is dangerous ground.", next = "BACK", reply = "Aye, that it is, an' Thorius has started readin' Dorius's old letters again, which is never a good sign. If ye're ever down that way, ask after his diggers for him." },
       },
     },
     q4_thorius2 = {
@@ -1079,7 +1079,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Tell me what ye'd like tae know, an' I'll find ye the book for it." },
         { id = "h_again2", text = "Those books will keep a while yet." },
-        { id = "h_again_x0", when = { race = "Dwarf" }, text = "Back again, {g:lad|lass}? Have ye found out which clan ye're from yet?" },
+        { id = "h_again_x0", when = { race = "Dwarf" }, text = "Hullo, {g:lad|lass}! Have ye found out which clan ye're from yet?" },
       },
       choices = {
         { text = "What are you reading?", next = "reading" },
@@ -1180,7 +1180,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's right, then?", next = "q4_silk2" },
-        { text = "Confidence does matter in a fight.", next = "BACK", reply = "It does, dear, though Ingrys would tell ye warm fingers matter more. My silk on the outside an' her wool on the inside, an' the Mystic Ward gets both." },
+        { text = "Confidence does matter in a fight.", next = "BACK", reply = "Oh, it matters, dear, though Ingrys would tell ye warm fingers matter more. My silk on the outside an' her wool on the inside, an' the Mystic Ward gets both." },
       },
     },
     q4_silk2 = {
@@ -1208,7 +1208,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try something unexpected.", next = "BACK", reply = "Good. Ye'll surprise yerself, an' that's worth the coin." },
-        { text = "I'll stick to what I know.", next = "BACK", reply = "Fair enough, dear. Most do, an' they look very nice in it." },
+        { text = "I'll stick to what I know.", next = "BACK", reply = "Suit yerself, dear. Most do, an' they look very nice in it." },
       },
     },
     w2_mend = {
@@ -1337,7 +1337,7 @@ P:NPC {
       },
       choices = {
         { text = "Who did steal it?", next = "q4_bromiir2" },
-        { text = "Two rival knocks. That's very dwarven.", next = "BACK", reply = "It is, an' we're proud o' it. Likely we both got it from some older smith whose name nobody kept, which we agreed on last winter an' forgot by mornin'." },
+        { text = "Two rival knocks. That's very dwarven.", next = "BACK", reply = "Very dwarven, an' we're proud o' it. Likely we both got it from some older smith whose name nobody kept, which we agreed on last winter an' forgot by mornin'." },
       },
     },
     q4_bromiir2 = {
@@ -1392,7 +1392,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Aye, what else?" },
         { id = "h_again2", text = "Think on it, an' I'll knock on a breastplate while ye do." },
-        { id = "h_again_x0", when = { class = { "WARRIOR", "PALADIN" } }, text = "Back again, {class}? Let me hear the plate ring." },
+        { id = "h_again_x0", when = { class = { "WARRIOR", "PALADIN" } }, text = "Step up, {class}, an' let me hear the plate ring." },
       },
       choices = {
         { text = "A smith should stand behind every piece he sells.", next = "BACK", reply = "Aye, an' I'll stand behind mine till my beard's white, an' it's gettin' there.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1608,7 +1608,7 @@ P:NPC {
       lines = { { id = "xhaggle_default", text = "Mangorn says a fair price is a fair price an' ye shouldnae squeeze. I say a hard bargain is only good sense, an' the other fellow can always walk away. Who's right?" } },
       choices = {
         { text = "Pay a fair price. Squeezing people isn't honest.", next = "BACK", reply = "That's Mangorn's line, an' ye sound just like him. He'll be pleased, an' I'll be outvoted.", fx = { align = { honor = 1 } } },
-        { text = "A hard bargain is just good sense.", next = "BACK", reply = "That's the spirit, {g:lad|lass}! I knew I liked ye the moment ye walked in.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "A hard bargain is just good sense.", next = "BACK", reply = "Ha, now ye're talkin', {g:lad|lass}! I knew I liked ye the moment ye walked in.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
     ward = {

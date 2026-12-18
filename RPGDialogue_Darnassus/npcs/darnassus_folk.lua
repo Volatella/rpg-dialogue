@@ -174,7 +174,7 @@ P:NPC {
     ghost_orc = {
       lines = { { id = "go_default", text = "So he is, and he still died well, and so may you, one day. Go and hear him, then tell me whether you still think it's that simple." } },
       choices = {
-        { text = "Respect for a worthy foe costs nothing. I'll go.", next = "BACK", reply = "Good, and listen more than you speak while you are there. An enemy who died well has things to teach that no trainer can.", fx = { align = { light = 1 } } },
+        { text = "Respect for a worthy foe costs nothing. I'll go.", next = "BACK", reply = "Go, then, and listen more than you speak while you are there. An enemy who died well has things to teach that no trainer can.", fx = { align = { light = 1 } } },
         { text = "I'll go, but I'll keep my blade ready.", next = "BACK", reply = "Keep it ready, then, and keep your ears open as well. A ghost cannot hurt you, but what he says just might.", fx = { align = { light = -1 } } },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
     blade = {
       lines = { { id = "bl_default", text = "Picture a doorway with satyrs pouring through it, and tell me where your bow is then. The Sentinels honour the bow, and they are right to, but every Sentinel I've known has been grateful for a blade in front of her when the satyrs closed in." } },
       choices = {
-        { text = "Then I'll be the blade in front of the bows.", next = "BACK", reply = "Good, and the Sentinels will learn your name for it.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Then I'll be the blade in front of the bows.", next = "BACK", reply = "Then stand well, and the Sentinels will learn your name for it.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I chose the blade because I like it closer.", next = "BACK", reply = "An honest answer, and not a rare one on this Terrace. Keep it close, then.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -340,7 +340,7 @@ P:NPC {
       lines = { { id = "kn_default", text = "You watch it, for a long time, without wanting anything from it. Most hunters watch their pets only when they need them, and the beasts know that very well." } },
       choices = {
         { text = "Patience is how a companion's trust is won.", next = "BACK", reply = "It is. You watch and wait, and it comes.", fx = { align = { light = 1 } } },
-        { text = "A companion should simply be commanded.", next = "BACK", reply = "Then it will obey, and never trust you.", fx = { align = { light = -1 } } },
+        { text = "A companion should simply be commanded.", next = "BACK", reply = "It will obey, and never trust you.", fx = { align = { light = -1 } } },
         { text = "What should I be watching for?", next = "know_watch" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -592,7 +592,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Speak as loud as you like; I'll tell the priestesses you're with me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Speak quietly. The priestesses frown, and so do I." },
     { id = "g_hello", text = "Oh, hello, and do speak quietly, because the priestesses frown at anything louder than a prayer." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, I see, which is a good start for anyone studying portals." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see, which is a good start for anyone studying portals." },
   },
 
   notice = {
@@ -608,7 +608,7 @@ P:NPC {
       big = true,
       lines = { { id = "eda_default", text = "Under the tree, near the Temple, in a circle the priestesses agreed to only after I promised it would never be used during prayer, which in this city is most of the time. I'd ask you to keep that promise too, because it was very hard to win and would be very easy to lose." } },
       choices = {
-        { text = "I'll keep it, Elissa. Their trust matters.", next = "BACK", reply = "Thank you. I'll tell the sisters a mage gave me {g:his|her} word, and they'll pretend not to be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep it, Elissa. Their trust matters.", next = "BACK", reply = "You have my gratitude. I'll tell the sisters a mage gave me {g:his|her} word, and they'll pretend not to be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Their rules seem foolish for a doorway.", next = "BACK", reply = "Foolish, until you remember that a doorway is how the Legion came in last time.", fx = { align = { honor = -1 } } },
         { text = "How did you win their agreement?", next = "ed_anchor2" },
       },
@@ -621,7 +621,7 @@ P:NPC {
       big = true,
       lines = { { id = "edn_default", text = "They watch you more, I'm afraid, because a human mage is a guest who doesn't know any better, and a kaldorei mage is a child of the city who should. I've seen how the sisters look at the few of you who come to me, and I'd ask you to be braver than I've ever had to be." } },
       choices = {
-        { text = "Portal magic needs careful study.", next = "BACK", reply = "It does. Three winters to learn one anchor.", fx = { align = { order = 1 } } },
+        { text = "Portal magic needs careful study.", next = "BACK", reply = "Careful and slow. Three winters to learn one anchor.", fx = { align = { order = 1 } } },
         { text = "Portals are just a mage's shortcut.", next = "BACK", reply = "Then walk to Stormwind.", fx = { align = { order = -1 } } },
         { text = "I'll show them the arcane can be kept gently.", next = "BACK", reply = "Manage that and you'll have done more for mages in this city than I have in all my years here.", fx = { align = { order = 1 } } },
         { text = "Let them watch. I won't hide what I am.", next = "BACK", reply = "Good, though hide it a little during prayers, for my sake if not for theirs.", fx = { align = { order = -1 } } },
@@ -946,7 +946,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Come, friend! Try this one; I made it thinking of your arm." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Try the draw, if you like. Then pay." },
     { id = "g_hello", text = "Come, come, try the draw on any of them. You'll know the right one when it fights back a little." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did the last bow treat you well?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ishnu-alah! Did the last bow treat you well?" },
   },
 
   notice = {
@@ -1093,7 +1093,7 @@ P:NPC {
       },
       choices = {
         { text = "Could you?", next = "w_best2" },
-        { text = "Eleven times is a good record.", next = "BACK", reply = "It is the best praise a bowyer can hear, and I have never had better. I still read that note more often than I should." },
+        { text = "Eleven times is a good record.", next = "BACK", reply = "No bowyer could hope for better praise, and I have never had any. I still read that note more often than I should." },
       },
     },
     w_best2 = {

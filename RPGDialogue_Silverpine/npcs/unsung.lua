@@ -14,7 +14,7 @@ P:NPC {
     third = "{name} met Gwyn Farrow, the Sepulcher's mushroom merchant.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I picked the good caps this morning, the ones that won't disagree with you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, dear! I picked the good caps this morning, the ones that won't disagree with you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. The mushrooms are in the baskets, so pick your own, and good luck to you." },
     { id = "g_shop", text = "Mushrooms, fresh from the damp! Well, as fresh as anything in a crypt, anyway." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more caps? I knew you'd develop a taste for them." },
@@ -63,7 +63,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Under the fallen pines and in the damp caves, and {pet} will sniff them out quicker than I ever could. Just don't let it eat any, because I couldn't tell you which ones would agree with it." },
       },
       choices = {
-        { text = "I'll bring them to you, Gwyn, and leave guessing to experts.", next = "BACK", reply = "That's the spirit, dear. Bring them in a basket and I'll tell you which ones would have killed you.", fx = { align = { order = 1 } } },
+        { text = "I'll bring them to you, Gwyn, and leave guessing to experts.", next = "BACK", reply = "Wise, dear. Bring them in a basket and I'll tell you which ones would have killed you.", fx = { align = { order = 1 } } },
         { text = "I'll taste them myself. That's the best part.", next = "BACK", reply = "Half the fun and all of the risk, dear. Do come back and tell me how it went, if you can.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -74,7 +74,7 @@ P:NPC {
         { id = "xmage_default", text = "Of course, because they eat like the rest of us, and some of them are still living, which makes it a little tricky. I warn the living ones off the grey caps and sell them the brown, and I've not lost a customer yet, as far as I know." },
       },
       choices = {
-        { text = "I'll trust your word, Gwyn.", next = "BACK", reply = "Thank you, dear. My word's all I have left, but I keep it well.", fx = { align = { honor = 1 } } },
+        { text = "I'll trust your word, Gwyn.", next = "BACK", reply = "Good of you, dear. My word's all I have left, but I keep it well.", fx = { align = { honor = 1 } } },
         { text = "I'd want to see you eat one first.", next = "BACK", reply = "I'd love to, dear, but I'm dead, so it wouldn't prove a thing. You'll have to trust me.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -161,7 +161,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, as it happens, and they come up black and smelling of brimstone, and your demon is sniffing my caps now as though it recognises them. Do keep {pet} off my stall; one trod on a whole tray the last time a warlock stopped by." },
       },
       choices = {
-        { text = "I'll keep it off your stall, Gwyn.", next = "BACK", reply = "Thank you, dear. The bats are very particular about their brimstone.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep it off your stall, Gwyn.", next = "BACK", reply = "Much obliged, dear. The bats are very particular about their brimstone.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My imp goes where it likes, Gwyn. I find that amusing.", next = "BACK", reply = "Then I'll charge it for whatever it eats, dear, and the imp can explain it to you.", fx = { align = { order = -1 } } },
         { text = "How did you come to grow mushrooms?", next = "why" },
       },
@@ -484,7 +484,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "The trees, maybe, if you can get the worgen out of them, and Lordamere Lake, if you can get the Dalaran mages off its shore. As for the rest, I count crates for a living, friend, so I'll leave the saving to someone with better odds." } },
       choices = {
         { text = "Then I'll save what I can, odds or no odds.", next = "BACK", reply = "Odds or no, that's a fine attitude. Come back and tell me what you saved.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You're right. Save what's useful and let the rest burn.", next = "BACK", reply = "That's the Sepulcher's view, mostly. The lake, though, I'd keep.", fx = { align = { light = -1 } } },
+        { text = "You're right. Save what's useful and let the rest burn.", next = "BACK", reply = "The Sepulcher agrees, mostly. The lake, though, I'd keep.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

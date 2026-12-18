@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_default", text = "Watch your step, for most of what grows green on this slope wants to bite you, and what doesn't still remembers the Legion's rain." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the slope, are you? Look at my gloves, already torn again; the thorns have been busy since you left, and so have I." },
     { id = "g_done", when = { questDone = TODO_QUEST("Celastrus the Bitter") }, text = "There's the one who cut down Celastrus. The eastern hollow is greening already; go and look, when you've the time." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the slope has grown back over half the paths you knew, so mind your boots." },
+    { id = "g_away", when = { away = 14 }, text = "Mind your boots; in {away} the slope has grown back over half the paths you knew." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you were last on this slope, and not the way the thorns do, which is a relief, because strong things that stay healthy are rare up here." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word on the mountain is that you've been helping, and I've seen the proof of it in a few greener hollows, so keep it up." },
   },
@@ -148,7 +148,7 @@ P:NPC {
     years = {
       lines = { { id = "yr_default", text = "Longer than I like to count, and longer than any of the thorns I've cut down. When I started, you couldn't see the ground for brambles from here to the ridge, and now there are three clean hollows where the deer graze. Three, in all that time." } },
       choices = {
-        { text = "Three is better than none.", next = "BACK", reply = "It is, and on the bad days I go and stand in the first hollow I cleared, where the saplings are taller than I am now." },
+        { text = "Three is better than none.", next = "BACK", reply = "Three is something, and on the bad days I go and stand in the first hollow I cleared, where the saplings are taller than I am now." },
         { text = "Does it ever feel hopeless?", next = "years2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -200,7 +200,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, cousin, you come back! Sit, sit, an' tell Zet'gan a story; de mountain be lonely without a friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ey, mon. You got arrows or you got news? If you got neither, den I got no time for you today." },
     { id = "g_default", text = "Ey, mon. Ya got arrows, or ya got news?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' still breathin'. Dat makes ya lucky up here." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, you still breathin'. Dat makes ya lucky up here." },
     { id = "g_troll", when = { race = "Troll" }, text = "A Darkspear face! Come sit by da fire, cousin, an' tell me how da islands be." },
     { id = "g_loa", when = { origin = "troll_loa_speaker" }, text = "Ey, you be da one da loa talk to, I can tell by how ya keep smilin' at nothin'. Ask 'em what dey want for lettin' us off dis mountain, mon, an' if it be funny, don't tell me." },
   },
@@ -366,7 +366,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, you again, and welcome. Come and stand by me; the elements have been chattering all morning, and you are one of the few who listens properly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Yes, yes, I see you. Keep to the far side of the gorge, if you would, and do not touch my stones." },
     { id = "g_default", text = "Ah, a visitor. Do mind the edge; the gorge is deeper than it looks, and noisier." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? I've made some progress since we last spoke, though I fear the elements have not." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, welcome. I've made some progress since we last spoke, though I fear the elements have not." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" }, text = "Oh, you're a shaman? Then you speak to the elements as I only study them. Fascinating." },
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "She is. Some places should be left untouched.", next = "BACK", reply = "I fear you both may be right, which is a terrible thing for a scholar to admit.", fx = { align = { order = 1 } } },
-        { text = "Knowledge can't be forbidden forever.", next = "BACK", reply = "That is what every magister of my people has said, usually just before something went wrong.", fx = { align = { order = -1 } } },
+        { text = "Knowledge can't be forbidden forever.", next = "BACK", reply = "Every magister of my people has said so, usually just before something went wrong.", fx = { align = { order = -1 } } },
         { text = "I'd sooner hear what the mountain says.", next = "BACK" },
       },
     },
@@ -410,7 +410,7 @@ P:NPC {
       choices = {
         { text = "I keep a journal, every night.", next = "BACK", reply = "Excellent! Then you and I are the only two sensible people on this mountain.", fx = { trait = { curious = 1 } } },
         { text = "Memory is enough for me.", next = "BACK", reply = "A pity. Memory is a poor archivist and an excellent liar.", fx = { trait = { reserved = 1 } } },
-        { text = "I'm a shaman. The earth keeps the record for me.", when = { class = "SHAMAN" }, next = "BACK", reply = "Then I envy you. My stones hum, but they will not tell me the whole of it.", fx = { affinity = 1 } },
+        { text = "I'm a shaman. The earth keeps the record for me.", when = { class = "SHAMAN" }, next = "BACK", reply = "I envy you. My stones hum, but they will not tell me the whole of it.", fx = { affinity = 1 } },
       },
     },
     w2stone = {
@@ -463,7 +463,7 @@ P:NPC {
     xshaman = {
       lines = { { id = "xshaman_default", text = "Everything, I suspect, though you may not be able to put it into words. Tell me, when you call upon earth, does it answer as a servant or as a friend? I have wondered that for a century." } },
       choices = {
-        { text = "As a friend, when I ask properly.", next = "BACK", reply = "Then I have been asking improperly for a very long time. Fascinating." },
+        { text = "As a friend, when I ask properly.", next = "BACK", reply = "Have I been asking improperly all this time? For a very long time, it seems. Fascinating." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -495,7 +495,7 @@ P:NPC {
     purge = {
       lines = { { id = "p_default", text = "Ideally, yes, but purging and understanding are not the same thing. I would rather know what it is before I try to destroy it, lest I make things worse." } },
       choices = {
-        { text = "Understanding first, then. A wise path.", next = "BACK", reply = "Thank you. Not everyone has the patience for scholarship.", fx = { align = { order = 1 } } },
+        { text = "Understanding first, then. A wise path.", next = "BACK", reply = "Not everyone has the patience for scholarship.", fx = { align = { order = 1 } } },
         { text = "Burn it out before it spreads.", next = "BACK", reply = "Perhaps, but fire is an element too, and it has its own opinions.", fx = { align = { order = -1 } } },
       },
     },

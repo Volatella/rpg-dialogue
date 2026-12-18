@@ -22,7 +22,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I'm glad to shout about! Come in close, friend, and you'll hear the news before the rest of Darkshire does." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. I'll cry the news to the whole town, friend, but I'll not waste my voice cheering your arrival." },
     { id = "g_default", text = "Hear ye, hear ye! Oh, it's only you. Forgive me, friend, I shout at everyone out of habit." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! No news is good news, they say, and today there's no news, so it's a good day by Darkshire standards." },
+    { id = "g_back", when = { metBefore = true }, text = "Hear ye! No news is good news, they say, and today there's no news, so it's a good day by Darkshire standards." },
     { id = "g_stitches", when = { killed = { name = "Stitches" } }, text = "You were there when the abomination fell! I shouted myself hoarse that night, and I'd do it again, though I hope I don't have to." },
   },
 
@@ -127,7 +127,7 @@ P:NPC {
       lines = { { id = "fu_default", text = "Every one, and I hate it, {class}. I keep a softer voice for those, and I read the name slow so the families can hear it properly, because some days it's the last time anyone says it aloud." } },
       choices = {
         { text = "The Light keeps every name. You do it honor.", next = "BACK", fx = { affinity = 1 },
-          reply = "Thank you, {class}. I'll remember that the next time my voice cracks." },
+          reply = "Kind of you, {class}. I'll remember that the next time my voice cracks." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -276,7 +276,7 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "After Gnomeregan fell, I wandered, and Darkshire was the first place that let me set up a bench without asking questions. The town needs engineers, too: lamps, traps, wagon axles, all the little things that keep the dark back." } },
       choices = {
-        { text = "That's good work, and you're helping people who need it.", next = "wh_more", reply = "Thank you, friend, though some days I wonder if I'm needed more at home.", fx = { align = { light = 1 } } },
+        { text = "That's good work, and you're helping people who need it.", next = "wh_more", reply = "That's kind, friend, though some days I wonder if I'm needed more at home.", fx = { align = { light = 1 } } },
         { text = "You should go back and fight for Gnomeregan.", next = "wh_more", reply = "Maybe I should, and believe me, I think about it.", fx = { align = { light = -1 } } },
         { text = "Do you miss Gnomeregan?", next = "wh_more" },
       },
@@ -336,7 +336,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come round into the shadow, friend; a customer who knows how to be discreet is always welcome at my corner." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my shop? Buy what you came for and go, and do it without lingering in the lamplight on my account." },
     { id = "g_default", text = "Quietly, please. The Watch knows I'm here, but they prefer not to be reminded." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Vials, or something to put in them?" },
+    { id = "g_back", when = { metBefore = true }, text = "Vials, or something to put in them?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of the trade. Come around the corner where the lamplight doesn't reach." },
   },
 

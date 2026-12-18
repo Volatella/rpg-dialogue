@@ -106,7 +106,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Along the southern road at dusk, and your {pet} has the nose for it. Put it to work on that road, and it'll find centaur sign before you do." },
       },
       choices = {
-        { text = "I'll scout for the wall, Thork, and report back.", next = "BACK", reply = "That's a soldier's answer, and I'll take it gladly. Bring me the camps, and I'll bring them grunts before dawn.", fx = { align = { order = 1 } } },
+        { text = "I'll scout for the wall, Thork, and report back.", next = "BACK", reply = "Scout for the wall, then, and I'll take that gladly. Bring me the camps, and I'll bring them grunts before dawn.", fx = { align = { order = 1 } } },
         { text = "Scouting's too slow. I'll hunt the centaur myself.", next = "BACK", reply = "One hunter alone against a whole camp is a corpse waiting for a buzzard. Do it if you must, but leave me a trail to find your body.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The tauren blame the druids who went down into the Wailing Caverns, and they say their magic has twisted the water underground. I don't know druid business, but I know the oases are shrinking and the Kolkar fight harder over each one, so whatever's wrong, I need it fixed." } },
       choices = {
-        { text = "Hold the oases first. We can mend the land once they're ours.", next = "BACK", reply = "That's a soldier's thinking, and it's mine too, though the tauren will grumble. Hold the oases, and leave the healing to those who know how.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Hold the oases first. We can mend the land once they're ours.", next = "BACK", reply = "Oases first is soldier's thinking, and it's mine too, though the tauren will grumble. Hold the oases, and leave the healing to those who know how.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fix the caverns first, or there'll be no water left to hold.", next = "BACK", reply = "The tauren would agree with you, and maybe they're right, but I can't send grunts into a cave. If you can mend it, go and mend it, and I'll hold the water until you do.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -231,7 +231,7 @@ P:NPC {
         { text = "Some call what I do the old sickness, Thork. Will that be trouble here?", next = "xwarlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "I went to the bottom of the Wailing Caverns, Thork.", next = "xcl_wc", when = { cleared = "Wailing Caverns", faction = "Horde" } },
         { text = "We're a company now. Where are we needed most, Thork?", next = "xpt_thork", when = { party = { size = { min = 2 } } } },
-        { text = "I'm loyal to the Horde.", next = "END", reply = "Good, and I'll hold you to it every time you pass through my gate. Keep your blade sharp and your oath sharper, paladin.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'm loyal to the Horde.", next = "END", reply = "I'll hold you to it every time you pass through my gate. Keep your blade sharp and your oath sharper, paladin.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I look out for myself first, and the Horde second.", next = "END", reply = "Honest, at least, and I'll not forget it. Watch yourself on my roads, because the Crossroads looks after those who look after it.", fx = { align = { honor = -1 } } },
         { text = "Give me a post on the wall, Thork.", next = "warrior", when = { class = "WARRIOR" } },
         { text = "Do you trust the Forsaken at your crossroads?", next = "forsaken", when = { race = "Scourge" } },
@@ -348,7 +348,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again and still in one piece! I knew you were made of tougher stuff than most; the Barrens hasn't bested you yet." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still standing, and not a scratch I can see! I knew you were made of tougher stuff than most; the Barrens hasn't bested you yet." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. I'd hoped the Barrens might teach you some manners, but I see it's been too busy to bother." },
     { id = "g_road", text = "You're new here. Good; the Barrens eats the timid, and you don't look timid to me. Now prove it." },
     { id = "g_back", when = { metBefore = true }, text = "You made it back. Most do, the first few times, and then the Barrens gets serious." },
@@ -384,7 +384,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Gladly. The Silver Hand used to decide where orcs could walk, and now I decide where a paladin walks. I'd call that justice, if I cared for the word. Go and tame some of the Barrens, and come back and tell me about it." } },
       choices = {
-        { text = "Then send me. I'll gladly earn my place.", next = "BACK", reply = "Good, and come back to tell me about it. You'll find the Barrens doesn't care what you were, only what you are when the raptors come.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then send me. I'll gladly earn my place.", next = "BACK", reply = "Earn it, then, and come back to tell me about it. You'll find the Barrens doesn't care what you were, only what you are when the raptors come.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll go where I please, not where I'm sent.", next = "BACK", reply = "Go where you please, then, and you'll find the Barrens goes where it pleases too. I'll be here when you come back, if you come back.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -393,7 +393,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "I send anyone who'll go, and a priest who can keep a grunt breathing until the kodo cart reaches the gate is worth three axes out there. The Razormane have their own geomancers, so if you meet one, show it what real power looks like." } },
       choices = {
-        { text = "I'll keep your people breathing, whatever's out there.", next = "BACK", reply = "That's the answer I wanted, priest. Keep them breathing, and I'll keep them fed.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep your people breathing, whatever's out there.", next = "BACK", reply = "Good, priest, I hoped you'd say so. Keep them breathing, and I'll keep them fed.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I go out to test myself, not to nurse grunts.", next = "BACK", reply = "Then test yourself, but don't leave a grunt to die while you do it. The Barrens tests everyone, and some of them don't get a second try.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Sergra.", next = "BACK" },
       },
@@ -402,8 +402,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Everywhere south of the Gold Road, and everywhere north of it too if you're careless. The Razormane raid from their kraals, the Kolkar from the oases and the Witchwing harpies from the cliffs to the west, so pick one and break it, and then come back to me for the next." } },
       choices = {
-        { text = "I'll break them one by one, for the Crossroads.", next = "BACK", reply = "That's the spirit, warrior, and the Crossroads will be grateful. Break them all, one at a time, and come tell me about each.", fx = { align = { honor = 1 } } },
-        { text = "I'll break whoever carries the best bounty first.", next = "BACK", reply = "Then the Kolkar first, because I've put a fat price on them. Bounty or honor, I don't care which, so long as they break.", fx = { align = { honor = -1 } } },
+        { text = "I'll break them one by one, for the Crossroads.", next = "BACK", reply = "Now you're talking, warrior, and the Crossroads will be grateful. Break them all, one at a time, and come tell me about each.", fx = { align = { honor = 1 } } },
+        { text = "I'll break whoever carries the best bounty first.", next = "BACK", reply = "The Kolkar first, because I've put a fat price on them. Bounty or honor, I don't care which, so long as they break.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -444,7 +444,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Tamed, no, and I'd be sorry to see it, because a land that bites back keeps the Horde sharp. But it can be lived in, if you learn where the water is and who else is drinking from it, and that's what I send people out to learn." } },
       choices = {
         { text = "The Horde should bring order to these plains, wall by wall.", next = "BACK", reply = "Order, perhaps, but wall by wall is slow work. Clear the Kolkar from the oases first, and the walls will follow.", fx = { align = { order = 1 } } },
-        { text = "Leave the Barrens wild. That's what makes it worth living in.", next = "BACK", reply = "Then we agree more than you think. I'd keep it wild if I could, as long as it doesn't bite my caravans too often.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Leave the Barrens wild. That's what makes it worth living in.", next = "BACK", reply = "We agree more than you think. I'd keep it wild if I could, as long as it doesn't bite my caravans too often.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -578,7 +578,7 @@ P:NPC {
         { id = "hra_troll", when = { race = "Troll" }, text = "They are, and you'll know raptors better than any orc here, since your people raised them on the islands. Tell me plainly, can the scytheclaws be tamed, or have I got to kill every one of them?" },
       },
       choices = {
-        { text = "Tame the young ones, and kill the leaders.", next = "hunter", reply = "That's how the Darkspear handle them, I hear. I'll leave the taming to you.", fx = { affinity = 1, trait = { practical = 1 } } },
+        { text = "Tame the young ones, and kill the leaders.", next = "hunter", reply = "The Darkspear handle them that way, I hear. I'll leave the taming to you.", fx = { affinity = 1, trait = { practical = 1 } } },
         { text = "Back to the hunting.", next = "hunter" },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
     { id = "g_horizon", text = "Hm? Who are you? Stand aside, I'm watching the horizon, and if they come I want to see them first." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Did you see the pigs out there? Did you see any sign of her?" },
     { id = "g_after", when = { questDone = TODO_QUEST("Lost in Battle") }, text = "She's found, and I know where she lies now. It isn't enough, but it's something." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I've stood on this wall the whole while, because what else is there for me to do?" },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've stood on this wall every hour of it, because what else is there for me to do?" },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word is you made someone down there back off without lifting a weapon. I used to be able to do that, before I stopped caring who backed down." },
   },
 
@@ -756,7 +756,7 @@ P:NPC {
       },
       choices = {
         { text = "What did Olgra think of them?", next = "hu_stance" },
-        { text = "I'll keep looking for her on the roads.", next = "BACK", reply = "Thank you. Look south, where the pigs camp, and come and tell me what you find, even if it's the worst thing.", fx = { affinity = 1 } },
+        { text = "I'll keep looking for her on the roads.", next = "BACK", reply = "Look south, where the pigs camp. Come and tell me what you find, even if it's the worst thing.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -889,7 +889,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back. Speak plainly, and then let me get back to my work; the Barrens has troubles enough without more of them at my fire." },
     { id = "g_calm", text = "Peace, friend. The land is restless lately, like a herd before a storm, and all the more reason for us not to be." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Druid-kin, good. I need eyes that see the land the way the Earth Mother does, so sit, and I'll tell you what's wrong with it." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the land hasn't healed in that time, I'm sorry to say. Grass is slow to forgive. Sit, and I'll tell you what has changed." },
+    { id = "g_away", when = { away = 14 }, text = "Welcome, child. In {away} the land has not healed, I'm sorry to say. Grass is slow to forgive. Sit, and I'll tell you what has changed." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I heard you left someone here angry not long ago. The land is troubled enough, friend, so I'd ask you not to add to it." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone at the Crossroads spoke warmly of you, and warm words are rare enough out here. The Earth Mother notices kindness, and so do I." },
   },
@@ -969,7 +969,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They're larger and angrier, and some grow scales where none should be, because something in the water is changing them. Keep your {pet} from drinking at the oases until we know what's in it." },
       },
       choices = {
-        { text = "I'll watch and report, Tonga. The land must heal.", next = "BACK", reply = "Thank you, hunter, because I cannot be at every oasis. Bring me what you see, and we'll learn the shape of this together.", fx = { align = { light = 1 } } },
+        { text = "I'll watch and report, Tonga. The land must heal.", next = "BACK", reply = "The land thanks you, hunter, because I cannot be at every oasis. Bring me what you see, and we'll learn the shape of this together.", fx = { align = { light = 1 } } },
         { text = "Twisted beasts make good trophies. I'll hunt them anyway.", next = "BACK", reply = "Then mark them well and bring me word, at least. A trophy that tells me where the sickness spreads is worth more than one that only hangs on a wall.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1068,7 +1068,7 @@ P:NPC {
       },
       choices = {
         { text = "The Dream is dangerous. I'll stay in the waking world.", next = "BACK", reply = "That's wise, and Naralex would have done well to think the same. Heal what you can in the waking world, and leave the Dream to the strongest.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "If the sickness is in the Dream, that's where I'll fight it.", next = "BACK", reply = "Then go carefully, druid, and come back. The Dream has swallowed braver hearts than yours, and it does not always give them back.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "If the sickness is in the Dream, that's where I'll fight it.", next = "BACK", reply = "Go carefully, druid, and come back. The Dream has swallowed braver hearts than yours, and it does not always give them back.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
     d_gazelle = {
@@ -1113,8 +1113,8 @@ P:NPC {
     stop = {
       lines = { { id = "s_default", text = "Only by someone braver than me. Go into the caverns when you're strong and find where the sickness begins, and follow the water, because the water always leads to it." } },
       choices = {
-        { text = "I will.", next = "END", reply = "Then the Earth Mother walks with you. Start with the water, and the rest will follow.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "I'll go when there's coin in it, and not before.", next = "END", reply = "Then go when you're ready, and the caverns will still be waiting. The land's patience is long, but it is not endless.", fx = { align = { light = -1 } } },
+        { text = "I will.", next = "END", reply = "The Earth Mother walks with you. Start with the water, and the rest will follow.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll go when there's coin in it, and not before.", next = "END", reply = "Go when you're ready, and the caverns will still be waiting. The land's patience is long, but it is not endless.", fx = { align = { light = -1 } } },
       },
     },
     circle_op = {
@@ -1249,7 +1249,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Doubt is a scientific virtue. The Silver Hand served Terenas and the living, and many of its knights still hunt us in Lordaeron. You carry their Light, and I'm merely curious whether you carry their loyalties too. The Society would love to know." } },
       choices = {
-        { text = "My loyalty is to the Dark Lady and the Horde.", next = "BACK", reply = "Then the Society will be relieved, and so am I, a little. The Silver Hand's loyalties would not survive long in Undercity.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My loyalty is to the Dark Lady and the Horde.", next = "BACK", reply = "The Society will be relieved, and so am I, a little. The Silver Hand's loyalties would not survive long in Undercity.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My loyalty is to the Light, not any Lady.", next = "BACK", reply = "An interesting answer, and I'll note it carefully. The Dark Lady is not known for sharing loyalties with anyone, Light included.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1640,7 +1640,7 @@ P:NPC {
           text = "A deathstalker, eh? The Dark Lady trains you lot to kill quiet and report back, and I only do the first part. Tell your masters Darsok sends his regards." },
       },
       choices = {
-        { text = "A clean kill from hiding. That's the job.", next = "BACK", reply = "That's the way, and you'll go far in this trade. Clean, quick and quiet, and nobody ever sees the bill.", fx = { affinity = 2, align = { honor = -1 } } },
+        { text = "A clean kill from hiding. That's the job.", next = "BACK", reply = "Ha! You'll go far in this trade, friend. Clean, quick and quiet, and nobody ever sees the bill.", fx = { affinity = 2, align = { honor = -1 } } },
         { text = "I'd rather they saw me coming.", next = "BACK", reply = "A warrior in rogue's clothing, eh? That's a hard way to make a living. Still, the harpies will see you coming, and maybe that's what you want.", fx = { affinity = -1, align = { honor = 1 } } },
       },
     },
@@ -1675,7 +1675,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, there's my best customer! The meat's fresh today, friend, or fresher than usual, and I'm glad it's you buying it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The meat's on the hook and the price is the price, so pick what you want and don't haggle." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hungry again, friend? The meat's on the hook and the price is the price, so pick what you want and don't haggle." },
     { id = "g_meat", text = "Fresh meat! Well, recent meat. Stock up before you head out; the Barrens won't feed you kindly." },
     { id = "g_back", when = { metBefore = true }, text = "Hungry again? Course you are; everyone's hungry out here." },
   },
@@ -1862,7 +1862,7 @@ P:NPC {
     { id = "g_inn", text = "Rest your hooves, or your feet, or whatever you've got. Everyone's welcome under this roof, as the Earth Mother welcomes every calf to the grass." },
     { id = "g_home", when = { homeInn = { "The Crossroads" } }, text = "Back to the Crossroads! Your bedroll's where you left it. I swept the dust off twice." },
     { id = "g_away", when = { away = 14 }, text = "Back to the Crossroads after {away}! I swept your corner a few times while you were out, and the stars kept coming in through the roof." },
-    { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, friend, and I was starting to worry the road had swallowed you whole. Sit down and let me find you something hot." },
+    { id = "g_away_long", when = { away = 60 }, text = "There you are, friend! After {away} I was starting to worry the road had swallowed you whole. Sit down and let me find you something hot." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The whole common room's been talking about the help you've given this town. Supper's on me tonight, and don't argue." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone came in here with a sour face, grumbling about you. I won't ask what happened, but under my roof everyone gets along." },
   },
@@ -1892,7 +1892,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_boorand_default", text = "Every day, and I can tell which ones will last by how they order their supper. The ones who share a pot come back in a month, and the ones where each grunt eats alone with his back to the others usually don't come back at all." } },
       choices = {
-        { text = "A company that shares a pot shares the danger too.", next = "BACK", reply = "That's how they come home. Eat together tonight, and I'll keep the pot hot for you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A company that shares a pot shares the danger too.", next = "BACK", reply = "Together is how they come home. Eat together tonight, and I'll keep the pot hot for you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A grunt who can't eat alone won't last out here.", next = "BACK", reply = "Maybe so, but the grunts who eat alone usually die alone too. I'll set you a bowl anyway, just in case.", fx = { align = { honor = -1 } } },
         { text = "Thanks, Boorand.", next = "BACK" },
       },
@@ -1910,7 +1910,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "More often than for a second bowl, because the Barrens takes from everyone. Mankrik won't let anyone near him, though, so if you've a gentle way with the grieving, he's up on the wall, and I've run out of stew to bring him." } },
       choices = {
-        { text = "I'll speak to Mankrik. Grief shouldn't sit alone.", next = "BACK", reply = "Thank you, friend, because he won't take bread from me any more. Be gentle, and don't expect him to be.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll speak to Mankrik. Grief shouldn't sit alone.", next = "BACK", reply = "Bless you, friend, because he won't take bread from me any more. Be gentle, and don't expect him to be.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A man who wants to grieve alone has earned that.", next = "BACK", reply = "Maybe he has, and I won't push. But a man who grieves alone too long forgets how to come back.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Boorand.", next = "BACK" },
       },
@@ -1963,7 +1963,7 @@ P:NPC {
         { id = "xmage_default", text = "You could, I suppose, but then I'd lose the stars, and they're the best thing about this inn. My mother said the sky over the Barrens was the Earth Mother's blanket, and a blanket with a few holes in it suits me better than one of your spells." },
       },
       choices = {
-        { text = "Then I'll leave the stars where they are.", next = "BACK", reply = "Thank you, because they're the best thing I have to offer. Sleep well under the Earth Mother's blanket.", fx = { align = { order = 1 } } },
+        { text = "Then I'll leave the stars where they are.", next = "BACK", reply = "Good, because they're the best thing I have to offer. Sleep well under the Earth Mother's blanket.", fx = { align = { order = 1 } } },
         { text = "A good spell beats a leaky roof, Boorand.", next = "BACK", reply = "Maybe it does, but I'd miss the stars. Leave my roof to the rain and the Earth Mother, and I'll leave your spells to you.", fx = { align = { order = -1 } } },
         { text = "Any news from the road, Boorand?", next = "news" },
       },
@@ -1984,7 +1984,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Everyone's welcome who pays and keeps the peace, though my tauren guests have all put their bowls down to watch the creature in my doorway. Some of them have seen the Burning Blade's work up on Dreadmist Peak, so keep your {pet} by the wall, and they'll give you a wide berth in return." },
       },
       choices = {
-        { text = "I'll keep my distance and my companion quiet.", next = "BACK", reply = "Thank you, friend, that's more than I'd hoped. The tauren will sleep better, and so will I.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my distance and my companion quiet.", next = "BACK", reply = "That's more than I'd hoped, friend. The tauren will sleep better, and so will I.", fx = { align = { order = 1 } } },
         { text = "If they fear me, that's their trouble, not mine.", next = "BACK", reply = "Their trouble is my trouble, under my roof. Keep that thing outside, or find another inn.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2023,7 +2023,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Under my leaky roof, are you? Keep whatever follows you away from the other guests, friend, and it can sleep by the door like anyone's dog." },
       },
       choices = {
-        { text = "An inn welcomes every traveler.", next = "BACK", reply = "It does. That's what the Crossroads is for.", fx = { align = { light = 1 } } },
+        { text = "An inn welcomes every traveler.", next = "BACK", reply = "Every one of them. That's what the Crossroads is for.", fx = { align = { light = 1 } } },
         { text = "An inn should be for the Horde only.", next = "BACK", reply = "Everyone's welcome under this roof. Pay first.", fx = { align = { light = -1 } } },
         { text = "How is Mankrik, Boorand?", next = "dd_olgra", when = { questDone = TODO_QUEST("Lost in Battle") } },
         { text = "Do the spirits of the Barrens speak to you, Boorand?", next = "xhsham", when = { class = "SHAMAN" } },

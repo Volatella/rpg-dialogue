@@ -22,7 +22,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Nothing's come up from the wreck yet, but I'm glad to see you, and gladder that you're here to help." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Mind the tide line, and mind your business; I've the wreck to watch, and I don't need distractions." },
     { id = "g_default", text = "Mind the tide line, it comes in fast. And if you're going swimming, don't go near the wreck without telling me first." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Nothing's come up from the wreck since you left, not a bubble's worth." },
+    { id = "g_back", when = { metBefore = true }, text = "Still no news, I'm afraid. Nothing's come up from the wreck since you left, not a bubble's worth." },
     { id = "g_crew", when = { questDone = TODO_QUEST("A Crew Under Fire") }, text = "You held the beach with the captain, I heard. Thank you. I could see the fires from here and I couldn't do a thing." },
   },
 
@@ -266,7 +266,7 @@ P:NPC {
       lines = { { id = "ou_default", text = "Picture a great glowing sign that says 'snacks', with the naga circling underneath it; that's my ward the moment it leaves the ship. I could get myself out, perhaps, but not the crew, and I'm not leaving them. Some of them think I should go and fetch help, and they may be right." } },
       choices = {
         { text = "Stay with them. A crew doesn't abandon its own.", next = "out_end", fx = { align = { honor = 1 } } },
-        { text = "Go. One saved is better than all lost.", next = "out_end", reply = "Maybe so, and I've told myself the same at three in the morning, more than once.", fx = { align = { honor = -1 } } },
+        { text = "Go. One saved is better than all lost.", next = "out_end", reply = "I've told myself that very thing at three in the morning, more than once.", fx = { align = { honor = -1 } } },
         { text = "What will you do?", next = "out_end" },
       },
     },

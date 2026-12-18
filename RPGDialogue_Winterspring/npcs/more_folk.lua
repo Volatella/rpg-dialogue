@@ -499,7 +499,7 @@ P:NPC {
         { id = "run_default", text = "I get that from every lunk in a breastplate, friend. And then I watch 'em try to chase an owlbeast uphill through four feet of snow, and I think that maybe running's a skill too." },
       },
       choices = {
-        { text = "Speed and wits beat weight. You've got a point.", next = "BACK", reply = "Thank you! Go and tell Nixxrak that, pal, and do it loudly.", fx = { align = { order = -1 } } },
+        { text = "Speed and wits beat weight. You've got a point.", next = "BACK", reply = "Right? Go and tell Nixxrak that, pal, and do it loudly.", fx = { align = { order = -1 } } },
         { text = "A line holds because someone stands firm in steel.", next = "BACK", reply = "Sure, sure, and somebody's got to stand behind that fella and do the thinking. I dress the thinkers.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -872,7 +872,7 @@ P:NPC {
         { id = "weights_default", text = "So I was warned. The goblins weigh with a thumb on the pan, and they consider it a form of wit. I do not, and my neighbours have decided that I am either a fool or working some longer swindle." },
       },
       choices = {
-        { text = "Keep your scales honest. A name is worth more than a margin.", next = "BACK", reply = "That is my own view. It has cost me a little coin and it has earned me every smith in town, so I do not regret it.", fx = { align = { honor = 1 } } },
+        { text = "Keep your scales honest. A name is worth more than a margin.", next = "BACK", reply = "I agree. It has cost me a little coin and it has earned me every smith in town, so I do not regret it.", fx = { align = { honor = 1 } } },
         { text = "In a goblin town, play by goblin rules.", next = "BACK", reply = "I have considered it. But I should have to look at myself each morning, and I have lost enough already.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -921,7 +921,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ishnu-alah, friend. You climb this hill for more than thread, I think. Sit, and we'll talk." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Few climb this hill to buy thread. I wonder what you've really come for." },
     { id = "g_default", text = "Ishnu-alah, traveler. Few climb this hill merely to buy thread, so I think that you must truly need it." },
-    { id = "g_2", when = { metBefore = true }, text = "You have come back to Starfall. The path is no easier the second time, I know." },
+    { id = "g_2", when = { metBefore = true }, text = "Starfall again. The path is no easier the second time, I know." },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = { "Tailoring", "Leatherworking", "Enchanting" } },
@@ -956,7 +956,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you fix the colour?", next = "x8_dye2" },
-        { text = "Lichen blue for Sentinel cloaks. That's lovely.", next = "BACK", reply = "It is, while it lasts. Nothing keeps its colour long up here." },
+        { text = "Lichen blue for Sentinel cloaks. That's lovely.", next = "BACK", reply = "While it lasts. Nothing keeps its colour long up here." },
       },
     },
     x8_dye2 = {
@@ -1004,7 +1004,7 @@ P:NPC {
     w9_cust2 = {
       lines = { { id = "w9_cust2_d", text = "I mind their boots, not their company, and they sing very badly on their way back down, which I have come to look forward to. A shop on a hill teaches you to value every voice, even the ones out of tune." } },
       choices = {
-        { text = "I'll mind my boots, then.", next = "BACK", reply = "Thank you. The broom is behind the door, if you forget." },
+        { text = "I'll mind my boots, then.", next = "BACK", reply = "Please. The broom is behind the door, if you forget." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1058,7 +1058,7 @@ P:NPC {
       },
       choices = {
         { text = "Good work at a fair price outlasts a cheap bargain.", next = "BACK", reply = "So I believe, and so my few customers have found. Thank you.", fx = { align = { honor = 1 } } },
-        { text = "Cheap is what most people can afford.", next = "BACK", reply = "That is true, and I do not blame them for it. I only decline to sell them something that will fail in the snow.", fx = { align = { honor = -1 } } },
+        { text = "Cheap is what most people can afford.", next = "BACK", reply = "True, and I do not blame them for it. I only decline to sell them something that will fail in the snow.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

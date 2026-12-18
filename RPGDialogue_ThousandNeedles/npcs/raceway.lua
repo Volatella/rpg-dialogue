@@ -20,7 +20,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, hey, it's my favourite pit visitor! Come in, pal, I've been savin' a seat right next to the good spanners." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look who it is, huh? I've got the boys countin' the spanners already, so let's make this quick, pal." },
     { id = "g_pj_gnome", when = { prejudiced = true }, text = "Whoa, whoa, a gnome in my pit! Keep your hands where I can see 'em, pal, because the last gnome who wandered in here just to look walked off with my fuel ratios in his hat." },
-    { id = "g_pj_gnome2", when = { prejudiced = true, metBefore = true }, text = "Back again, huh? I had the boys count the spanners after your last visit and they're all here, which is either honest or very, very clever, and I'm still decidin' which." },
+    { id = "g_pj_gnome2", when = { prejudiced = true, metBefore = true }, text = "Hey, look who's here! I had the boys count the spanners after your last visit and they're all here, which is either honest or very, very clever, and I'm still decidin' which." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "Listen, I'll say this once and deny it at the next heat: you're the only gnome I'd let near my engine, kid, and that's worth more than a sponsorship, so don't spend it all at once." },
     { id = "o_gb_distrust", when = { gossip = { topic = "goblins", stance = "distrust" } }, text = "Hey, hey, I heard you told Fizzle goblins are reckless and greedy. Greedy, fine, that's just business, but reckless? I resent that, kid, from a very safe distance." },
     { id = "g_race", text = "Hey hey, kid, here for the race? There's always a race, every day, rain or shine, and mostly shine, since it's a salt flat, and the betting window's open now." },
@@ -43,7 +43,7 @@ P:NPC {
       lines = { { id = "pj_pozzik_default", text = "Face value's the worst rate in the business, kid. Fizzle's crew have copied my exhaust twice and my paint job once, and every gnome I've met is a spy or an engineer, which on this track is the same thing with better gloves." } },
       choices = {
         { text = "They copied your paint? What happened?", next = "pj_pozzik2" },
-        { text = "Judge me by what I do, Pozzik, not by Fizzle.", next = "BACK", reply = "Fair enough, kid, I'll judge you by what you do, and right now what you're doin' is standin' in my pit without a pass.", fx = { align = { honor = 1 } } },
+        { text = "Judge me by what I do, Pozzik, not by Fizzle.", next = "BACK", reply = "Deal, kid, I'll judge you by what you do, and right now what you're doin' is standin' in my pit without a pass.", fx = { align = { honor = 1 } } },
         { text = "Maybe I am a spy. Better make me a better offer.", next = "BACK", reply = "Ha, now there's a spy I can do business with, kid, so let's talk numbers somewhere Fizzle can't hear us.", fx = { align = { honor = -1 } } },
         { text = "I'm only here to watch the race, Pozzik.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -134,7 +134,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Disturb them? There's nothin' out here but salt, scorpids and vultures, kid, and the vultures love us, because every crash is lunch. The flats were dead long before I built a track on them, and now at least they turn a profit." } },
       choices = {
         { text = "Even salt flats have life. Race with some care.", next = "BACK", reply = "Care costs money, kid, and the scorpids don't buy tickets, but I'll tell the drivers to swerve when they can.", fx = { align = { light = 1 } } },
-        { text = "Dead ground is fair ground. Race all you like.", next = "BACK", reply = "That's the spirit, kid, and if the druids come around, I'll send 'em to you for the speech.", fx = { align = { light = -1 } } },
+        { text = "Dead ground is fair ground. Race all you like.", next = "BACK", reply = "Music to my ears, kid, and if the druids come around, I'll send 'em to you for the speech.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -443,7 +443,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Every single heat, and I've drawn up three hundred pages of safety improvements that Pozzik calls gnome nonsense. The goblins treat a crash like a party, but I've pulled drivers out of the wreckage, and there's nothing funny about it, not one bit." } },
       choices = {
-        { text = "Keep pressing for safety. Every life matters, even a goblin's.", next = "BACK", reply = "Thank you, I will, and I'll add a page on goblin safety, which will be very short but very important.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Keep pressing for safety. Every life matters, even a goblin's.", next = "BACK", reply = "I will, and I'll add a page on goblin safety, which will be very short but very important.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Racers know the risks. Let them crash if they want to.", next = "BACK", reply = "Pozzik says so too, but he's the first one running to the wreck, so I don't think he means it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

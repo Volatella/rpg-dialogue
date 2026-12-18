@@ -110,7 +110,7 @@ P:NPC {
         { id = "po_default", text = "I've watched leatherworkers try to keep a foot in every camp, and their work ends up belonging nowhere. Your hands learn one way of listening, and the other ways start to sound like shouting." },
       },
       choices = {
-        { text = "Good. Mastery means picking one road and walking it.", next = "BACK", reply = "That's how I've always found it, and it's good to hear someone else say so. Pick yours carefully, and then don't look back.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Good. Mastery means picking one road and walking it.", next = "BACK", reply = "I've always found it so, and it's good to hear someone else say it. Pick yours carefully, and then don't look back.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Giving up two crafts for one? I'd rather keep my options open.", next = "BACK", reply = "I knew a tanner in Stormwind who kept all his options open, and his hides cracked in every one of them. Still, you'll find your own way, so come back and tell me how it goes.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -46,8 +46,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Some do, and those I don't sell to mages, because a horse that's frightened of its rider is a danger to everyone on the road. The steady ones are worth more, and they've earned it, so don't haggle." } },
       choices = {
-        { text = "I'll take a steady one and treat it well.", next = "BACK", reply = "Good, and I've one in mind that'll suit you. She's slept through a thunderstorm.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A horse should get used to its rider, not the reverse.", next = "BACK", reply = "That's how riders get thrown, and horses get blamed for it. I'll pick the horse, and you'll learn to be steady.", fx = { align = { honor = -1 } } },
+        { text = "I'll take a steady one and treat it well.", next = "BACK", reply = "I've one in mind that'll suit you. She's slept through a thunderstorm.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A horse should get used to its rider, not the reverse.", next = "BACK", reply = "Riders get thrown that way, and horses get blamed for it. I'll pick the horse, and you'll learn to be steady.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Katie?", next = "BACK" },
       },
     },
@@ -64,7 +64,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Nerve, mostly, and years of training it not to bolt when steel rings. A warhorse will stand still while the world shouts at it, and most riders can't manage that when a goose honks." } },
       choices = {
-        { text = "Then I'll be as steady as the horse is.", next = "BACK", reply = "That's the right answer, and the horse will know it before you do. We'll find you a steady one.", fx = { align = { order = 1 } } },
+        { text = "Then I'll be as steady as the horse is.", next = "BACK", reply = "Good answer, and the horse will know it before you do. We'll find you a steady one.", fx = { align = { order = 1 } } },
         { text = "Any horse will do, if the rider swings hard enough.", next = "BACK", reply = "Swing hard on a skittish horse and you'll be on your back before the swing lands. I'll find you a steady one anyway.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -97,7 +97,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They fear it more than they fear wolves, and you can hear them now, kicking at the boards since your demon came through the gate. You could try one of the riding horses in time, but not today, and not with that thing stood in my yard." },
       },
       choices = {
-        { text = "Your mare comes first. I'll leave my companion at the gate.", next = "BACK", reply = "Thank you, that's more than most of your sort would do. In time, we'll see about a riding horse.", fx = { align = { light = 1 } } },
+        { text = "Your mare comes first. I'll leave my companion at the gate.", next = "BACK", reply = "That's more than most of your sort would do. In time, we'll see about a riding horse.", fx = { align = { light = 1 } } },
         { text = "A horse that can't stand my company isn't worth riding.", next = "BACK", reply = "Not on mine, you won't, and that's an end of it. They're worth more than that.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -223,7 +223,7 @@ P:NPC {
       choices = {
         { text = "A good rider earns the horse's trust slowly.", next = "BACK", reply = "Slowly, and every day. A horse forgets nothing, kind or otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A sharp spur teaches a horse faster than kindness.", next = "BACK", reply = "Faster, yes, and it teaches him to throw you at the first chance he gets.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Patience and proper form, Randal. I'll learn it right.", next = "BACK", reply = "That's a good start, and the horse will thank you for it. Heels down, back straight, and we'll begin.", fx = { align = { order = 1 } } },
+        { text = "Patience and proper form, Randal. I'll learn it right.", next = "BACK", reply = "A good start, and the horse will thank you for it. Heels down, back straight, and we'll begin.", fx = { align = { order = 1 } } },
         { text = "My spirits will keep me on. I'll skip the drills.", next = "BACK", reply = "On the ground by the first fence, spirits or not. Come back when you want to learn.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -250,7 +250,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Stormwind's knights do, but they train for years, and the horse trains longer. Most warriors ride to the fight and get down for it, and that's no shame; it's sense." } },
       choices = {
-        { text = "I'll ride to the fight and stand for it.", next = "BACK", reply = "That's how most do it, and there's no shame in it. You'll do well enough.", fx = { align = { order = 1 } } },
+        { text = "I'll ride to the fight and stand for it.", next = "BACK", reply = "Most do it that way, and there's no shame in it. You'll do well enough.", fx = { align = { order = 1 } } },
         { text = "I'd rather learn to fight from the saddle.", next = "BACK", reply = "Years, it'll take, and a good horse, and a lot of bruises. I'll start you on the first.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -262,7 +262,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It will, in time, if the beast doesn't snap at its heels. Walk your {pet} past the paddock a few times, and once the horses learn its smell, they'll stop fretting." },
       },
       choices = {
-        { text = "I'll take the time to teach them both.", next = "BACK", reply = "That's how it's done, and you'll have a happy horse and beast both. Patience pays.", fx = { align = { order = 1 } } },
+        { text = "I'll take the time to teach them both.", next = "BACK", reply = "Patience pays, and you'll have a happy horse and beast both.", fx = { align = { order = 1 } } },
         { text = "The horse can learn on the road, like I did.", next = "BACK", reply = "It'll learn to throw you on the road, more like. Take the time here first.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -283,7 +283,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd teach anyone who pays and listens, though I'd sooner your servant waited by the fence, because every horse in the paddock has its ears pinned back. A horse forgives a bad rider, and I'm told your other mounts don't." },
       },
       choices = {
-        { text = "I'd rather ride an honest horse than anything out of the dark.", next = "BACK", reply = "Good, and an honest horse will serve you better than anything that bites. Come for a lesson.", fx = { align = { light = 1 } } },
+        { text = "I'd rather ride an honest horse than anything out of the dark.", next = "BACK", reply = "An honest horse will serve you better than anything that bites. Come for a lesson.", fx = { align = { light = 1 } } },
         { text = "My other mounts never tire. Your horses can't say that.", next = "BACK", reply = "Maybe not, but they don't bite either, and they don't need feeding with souls. I'll keep my horses.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -292,7 +292,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "You sit deeper, because you've more weight and less fear, and the horse feels both. The old Silver Hand knights rode as though they were part of the beast, and I'll admit I've not seen many since who could." } },
       choices = {
-        { text = "The old knights set the standard. I'll ride to it.", next = "BACK", reply = "That's a fine thing to aim for, and I'll help you get there. Sit deep, and don't fear the horse.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The old knights set the standard. I'll ride to it.", next = "BACK", reply = "A fine thing to aim for, and I'll help you get there. Sit deep, and don't fear the horse.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The old order is gone. I'll ride my own way.", next = "BACK", reply = "Your own way's fine, if it keeps you on. I'll teach you the old one anyway, in case you change your mind.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Randal.", next = "BACK" },
       },

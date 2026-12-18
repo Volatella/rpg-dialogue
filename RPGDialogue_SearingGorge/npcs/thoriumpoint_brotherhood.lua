@@ -27,7 +27,7 @@ P:NPC {
     { id = "dp_rep_tb_f", when = { rep = { faction = "Thorium Brotherhood", min = "Friendly" } }, text = "The Brotherhood counts you a friend, I hear. Good; we need friends out here more than we need ore." },
     { id = "dp_rep_tb_h", when = { rep = { faction = "Thorium Brotherhood", min = "Honored" } }, text = "The Brotherhood honours you, and I'll show you the finer bits of thorium, the pieces we keep for ourselves." },
     { id = "g_default", text = "Oh, a visitor! Come in, come in, mind the slag, an' tell me where ye've been, because I want tae go there next." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did ye find anythin' worth bringin' home? I'm only askin' for science." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye're here! Did ye find anythin' worth bringin' home? I'm only askin' for science." },
   },
 
   notice = {
@@ -106,7 +106,7 @@ P:NPC {
     es_loyal2 = {
       lines = { { id = "esl2_1", text = "The Cauldron, the Slag Pit, an' the dig sites round Grimesilt, where they've set the Explorers' League prisoners tae work. I mark those on my maps in red, which means stay away unless ye're well armed or very stupid." } },
       choices = {
-        { text = "Well armed, I'd like to think.", next = "BACK", reply = "Then go an' make a few red marks into black ones, an' I'll redraw the map for ye." },
+        { text = "Well armed, I'd like to think.", next = "BACK", reply = "Go an' make a few red marks into black ones, an' I'll redraw the map for ye." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

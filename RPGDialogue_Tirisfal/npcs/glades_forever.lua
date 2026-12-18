@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Deathguard may welcome warlocks, but the Argent Dawn has buried too many of its own to cultists who started out just like you. Speak, and quietly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought the cult beside me and never once turned your power on the wrong side. I'll watch you still, but I've stopped counting your spells." },
     { id = "g_default", text = "Be careful, {class}. There are cultists nearby." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Keep low; the cult has eyes in the grass." },
+    { id = "g_back", when = { metBefore = true }, text = "Keep low; the cult has eyes in the grass." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown formidable since you helped me here. The Dawn could use you in the Plaguelands one day, if you ever have the stomach for it." },
   },
 
@@ -178,7 +178,7 @@ P:NPC {
         { id = "il_default", text = "On good days I do. On bad days I think it's simply what I am now, and that there's no cure coming, and I fight anyway. Which do you believe, {class}?" },
       },
       choices = {
-        { text = "It's a sickness, and the Light can ease it.", next = "BACK", reply = "Then I hope you're right, and I'll pray on the good days that you are. Until then I'll keep fighting and let the Light decide what I am.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It's a sickness, and the Light can ease it.", next = "BACK", reply = "I hope you're right, and I'll pray on the good days that you are. Until then I'll keep fighting and let the Light decide what I am.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's what we are. No cure, and no shame either.", next = "BACK", reply = "There's a hard sort of peace in that, and on the bad days I find I share it. No shame, then, only the work, and plenty of it.", fx = { align = { light = -1 } } },
       },
     },
@@ -309,7 +309,7 @@ P:NPC {
       },
       choices = {
         { text = "Dillinger. Trust the walls' reports, not hunches.", next = "BACK", reply = "Reports have names and dates on them, and hunches don't. I'll keep mine to myself until I can put a name to one of them.", fx = { align = { order = 1 } } },
-        { text = "You. Something here is working against us.", next = "BACK", reply = "Thank you, and keep your voice down when you say it. Whoever it is, I'd rather they didn't know we're both watching.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "You. Something here is working against us.", next = "BACK", reply = "Keep your voice down when you say it. Whoever it is, I'd rather they didn't know we're both watching.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -459,7 +459,7 @@ P:NPC {
         { id = "rd_default", text = "I don't. Deathguard Dillinger has the stretch west toward Deathknell, and the patrols from Brill pass me twice a watch. Gordo comes lumbering by as well, with his arms full of gloom weed for the apothecaries, and he's the only one who never asks me anything." },
       },
       choices = {
-        { text = "A guard who gives directions keeps the road orderly. I respect that.", next = "BACK", reply = "Thank you. Most people treat me like a signpost with a complaint, and they're half right.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "A guard who gives directions keeps the road orderly. I respect that.", next = "BACK", reply = "Respect, is it? Most people treat me like a signpost with a complaint, and they're half right.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Roads are for following your own nose, not some guard's directions.", next = "BACK", reply = "Your nose will lead you into a Scarlet camp, and I'll not be the one to fetch you out.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What comes down the road that shouldn't?", next = "road2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -470,7 +470,7 @@ P:NPC {
         { id = "rd2_default", text = "Darkhounds, when they're hungry, and duskbats after sunset. The odd ghoul wanders out of the manor grounds and has to be put back down, and I do that myself, since there's nobody else on the bridge to do it." },
       },
       choices = {
-        { text = "A dull posting, you called it.", next = "BACK", reply = "It is dull. A ghoul a week doesn't make it lively, it only makes it a ghoul a week." },
+        { text = "A dull posting, you called it.", next = "BACK", reply = "Dull it is. A ghoul a week doesn't make it lively, it only makes it a ghoul a week." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -623,7 +623,7 @@ P:NPC {
       },
       choices = {
         { text = "You kept faith with Brill. That counts. Ask you something else?", next = "BACK" },
-        { text = "Everyone talks in the end, Falgan.", next = "BACK", reply = "Maybe so, but the end hadn't come yet, and that's all I needed it to do." },
+        { text = "Everyone talks in the end, Falgan.", next = "BACK", reply = "In the end, perhaps, but the end hadn't come yet, and that's all I needed it to do." },
       },
     },
     x3_why = {
@@ -631,8 +631,8 @@ P:NPC {
         { id = "x3_why_1", text = "I'll admit I've been wondering since you walked up, since most folk in this vale are either spiders or trying to set me alight. So tell me straight, why did you come?" },
       },
       choices = {
-        { text = "Billmuth asked, and I said yes.", next = "BACK", reply = "Then I owe Billmuth a drink he can't taste, and you one I can't pour. We'll work something out in Brill.", fx = { trait = { kind = 1 } } },
-        { text = "Someone's paying. Don't make it sentimental.", next = "BACK", reply = "Fair enough. Coin's honest work, and this vale's no place for sentiment anyway.", fx = { trait = { practical = 1 } } },
+        { text = "Billmuth asked, and I said yes.", next = "BACK", reply = "So I owe Billmuth a drink he can't taste, and you one I can't pour. We'll work something out in Brill.", fx = { trait = { kind = 1 } } },
+        { text = "Someone's paying. Don't make it sentimental.", next = "BACK", reply = "Suits me. Coin's honest work, and this vale's no place for sentiment anyway.", fx = { trait = { practical = 1 } } },
         { text = "I was passing. Does it matter why?", next = "x3_why2" },
       },
     },
@@ -722,7 +722,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes. You don't leave a friend behind.", next = "BACK", reply = "You'd have been good company out there, spiders and all. Billmuth would say the same, if he ever stopped apologising long enough.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "No. One dead scout is better than two.", next = "BACK", reply = "That's the sensible answer, and I'd likely tell a recruit the same. But sensible doesn't keep you warm at night, even when you're dead.", fx = { align = { honor = -1 } } },
+        { text = "No. One dead scout is better than two.", next = "BACK", reply = "Sensible, and I'd likely tell a recruit the same. But sensible doesn't keep you warm at night, even when you're dead.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -795,7 +795,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and good company for the wait. The zeppelin's late, naturally, so we'll have plenty of time to complain about it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good company for the wait, at last. The zeppelin's late, naturally, so we'll have plenty of time to complain about it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still waiting too, are you? The zeppelin still isn't here, and I'd rather wait for it alone, if it's all the same to you." },
     { id = "g_default", text = "Waiting for the zeppelin? It'll be late, because it's always late." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The zeppelin still isn't here, in case you wondered." },
@@ -942,7 +942,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde stands together. The alliance is real.", next = "BACK", reply = "I'd like to believe that, and some days at the Bulwark it's easy, when the orcs are standing on the wall beside us. Brill talks a great deal, but Brill doesn't hold the line.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It's a bargain. We use them, and they use us.", next = "BACK", reply = "That's the Undercity talking, and I suspect it's half right. Still, a bargain kept long enough starts to look a lot like friendship.", fx = { align = { honor = -1 } } },
+        { text = "It's a bargain. We use them, and they use us.", next = "BACK", reply = "The Undercity talking, and I suspect it is half right. Still, a bargain kept long enough starts to look a lot like friendship.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1081,7 +1081,7 @@ P:NPC {
         { id = "m_default", text = "He found me, not long after I came out here, and he never seemed to notice I was dead. People in Brill told me a corpse has no business keeping a living dog, but he's fed and warm and happy, so I can't see who's being harmed." },
       },
       choices = {
-        { text = "He chose you. That's a kind of blessing.", next = "BACK", reply = "That's a lovely way to think of it, and I believe Max would agree, if he had the words. He's the best company I've had in either life.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "He chose you. That's a kind of blessing.", next = "BACK", reply = "What a lovely way to think of it, and I believe Max would agree, if he had the words. He's the best company I've had in either life.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A dog's a guard. Sentiment doesn't come into it.", next = "BACK", reply = "He's a fine guard, and a better friend, and I'll not apologise for the second part. You'd feel the same if he ever leaned against your leg.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1303,7 +1303,7 @@ P:NPC {
         { id = "e_default", text = "The Western Plaguelands, and Andorhal, and more Scourge than there are stones in this wall. Some of the young ones want to march east and finish it, and I say a wall that holds is worth more than an army that doesn't come back. Where do you stand?" },
       },
       choices = {
-        { text = "Hold the wall. Patience will win this one.", next = "BACK", reply = "Good, and you'll live longer for it, which is not nothing even for us. The wall holds, and the Scourge breaks itself on it, one ghoul at a time.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Hold the wall. Patience will win this one.", next = "BACK", reply = "You'll live longer for it, which is not nothing even for us. The wall holds, and the Scourge breaks itself on it, one ghoul at a time.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Take the fight to them. Walls only delay.", next = "BACK", reply = "The young ones all say that, and they never come back to say how it went. Go east if you must, but I'll keep the wall standing behind you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1732,7 +1732,7 @@ P:NPC {
       big = true,
       lines = { { id = "ki_default", text = "<The ghost is silent for a long while, and the faerie lights dim around him.> Then I have kept watch for a crown that no longer exists. Tell me, traveller, should I keep my oath still, or is it ended with the kingdom?" } },
       choices = {
-        { text = "Keep it. Your oath is all that's left of Lordaeron's honour.", next = "BACK", reply = "Then I will keep it, and gladly, for it seems I am among the last who can.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Keep it. Your oath is all that's left of Lordaeron's honour.", next = "BACK", reply = "I will keep it, and gladly, for it seems I am among the last who can.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It's ended. You owe a dead kingdom nothing more.", next = "BACK", reply = "Perhaps you are right, and yet my feet will not move. It seems the oath does not care what either of us thinks.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -439,7 +439,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, it be my friend again! Come, sit wit' Razal'blade, mon, and tell me what the spirits threw at you dis time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look who de wind blow in, mon. De spirits keep sendin' you back to me, and I be thinkin' it's to test my patience." },
     { id = "g_default", text = "Ey, mon, you come lookin' for Razal'blade, or you just lost like the rest of us out here?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Kargath grows on you, mon, like a rash." },
+    { id = "g_back", when = { metBefore = true }, text = "You keep comin' round, eh? Kargath grows on you, mon, like a rash." },
   },
 
   notice = {

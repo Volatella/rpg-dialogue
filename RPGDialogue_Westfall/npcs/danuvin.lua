@@ -28,7 +28,7 @@ P:NPC {
     { id = "g_line", text = "Fall in or move along." },
     { id = "g_paws", when = { questActive = TODO_QUEST("Patrolling Westfall") }, text = "Paws, is it? Count them out on the table, and if it isn't eight, back out you go." },
     { id = "g_after", when = { questDone = TODO_QUEST("Patrolling Westfall") }, text = "You patrol like you mean it, and on this hill that's rarer than rain." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the gnolls didn't take a holiday while you were away. Fall in, then." },
+    { id = "g_away", when = { away = 14 }, text = "The gnolls didn't take a holiday just because you took {away}. Fall in, then." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened up since you were counting paws for me. I'd put you at the front of the line now, and I don't say that to many." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "Word on the hill is you've been throwing your weight around. Save it for the Defias, because my farmers have been bullied enough." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been earning your keep around the hill. Good, because that's the only kind of soldier I've time for." },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They'll fight beside anyone who stays when it gets ugly. Most of them only know shamans from tales of the Horde, so expect some muttering until the first fight's done." } },
       choices = {
-        { text = "Then I'll stand in the line and let my deeds speak, Captain.", next = "BACK", reply = "That's how every man on this hill earned his place, {class}. Stand in the line and they'll forget the tales soon enough.", fx = { align = { order = 1 } } },
+        { text = "Then I'll stand in the line and let my deeds speak, Captain.", next = "BACK", reply = "Every man on this hill earned his place that way, {class}. Stand in the line and they'll forget the tales soon enough.", fx = { align = { order = 1 } } },
         { text = "Let them mutter. I don't need their good opinion to kill gnolls.", next = "BACK", reply = "Maybe not, but you'll fight better with them than against them. Just don't expect a seat at the fire until you've earned it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "The Defias fight dirty, {class}, and I've buried enough of my lads to know it works. But these are farmers who stood their ground in daylight, and I'll not teach them to knife a man from behind unless there's no other choice left." } },
       choices = {
         { text = "Dirty fighting keeps farmers alive, Captain. Pride doesn't.", next = "BACK", reply = "Pride buried half of them, I'll grant you that. I'll think on it, but I won't have my farmers turn into what they're fighting.", fx = { align = { honor = -1 } } },
-        { text = "You're right. Let them keep their daylight courage.", next = "BACK", reply = "Thank you, {class}, because that's all I've got left to give them. Let the Defias keep their knives in the dark.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You're right. Let them keep their daylight courage.", next = "BACK", reply = "That's all I've got left to give them, {class}. Let the Defias keep their knives in the dark.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "How do you drill them now?", next = "drill" },
       },
     },

@@ -291,7 +291,7 @@ P:NPC {
     w9_books2 = {
       lines = { { id = "w9_books2_d", text = "A cold night, a fire wanting kindling, and these pages within reach: I would not see it happen. The lodge has no use for scripture now, only arrows, but someone must remember what our ancestors wrote, {class}, even if no one asks to hear it." } },
       choices = {
-        { text = "Then I'm glad you keep them.", next = "BACK", reply = "Thank you. It is a small thing, but it is mine to keep." },
+        { text = "Then I'm glad you keep them.", next = "BACK", reply = "It is a small thing, but it is mine to keep, and I am glad of your kind words." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -331,7 +331,7 @@ P:NPC {
       lines = { { id = "l2_default", text = "They have turned inward. I brought them the Light's comfort, and their ranger lord told me that comfort was a thing for people who still had a kingdom. So I pray for them from here, where they can see my fire and need not answer it." } },
       choices = {
         { text = "You should leave them. They chose this.", next = "BACK", reply = "Perhaps they did. But a priestess who leaves when she is unwelcome was never much of a priestess.", fx = { align = { honor = -1 } } },
-        { text = "Stay. Someone must keep faith with them.", next = "BACK", reply = "That is what I tell myself at dusk, when the fire seems small. Thank you for saying it aloud.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Stay. Someone must keep faith with them.", next = "BACK", reply = "I tell myself so at dusk, when the fire seems small. Thank you for saying it aloud.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -353,14 +353,14 @@ P:NPC {
       lines = { { id = "g2_default", text = "Do I? I suppose I do. My people were exiled for loving magic more than wisdom, and we built a kingdom on the same love, and it was that very magic the Scourge came to drink. I do not think that we ever learned." } },
       choices = {
         { text = "You can't answer for the dead.", next = "BACK", reply = "No. But I can remember them honestly, and that is nearer to answering than most of us come." },
-        { text = "Then learn now. That's all anyone can do.", next = "BACK", reply = "It is a hard counsel, and a fair one. I shall keep it.", fx = { affinity = 1 } },
+        { text = "Then learn now. That's all anyone can do.", next = "BACK", reply = "A hard counsel, and a fair one. I shall keep it.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     kin = {
       lines = { { id = "k_default", text = "We were, and I have not forgotten it, though I think my people worked hard to. Tell me, do they still speak of the Highborne in your groves as a warning to children? I should not blame them." } },
       choices = {
-        { text = "They do. But you aren't those Highborne.", next = "BACK", reply = "That is generous. I am their daughter, at ten thousand years' remove, and I accept the welcome and the warning both.", fx = { affinity = 1 } },
+        { text = "They do. But you aren't those Highborne.", next = "BACK", reply = "Generous of you. I am their daughter, at ten thousand years' remove, and I accept the welcome and the warning both.", fx = { affinity = 1 } },
         { text = "They do, and with good reason.", next = "BACK", reply = "Yes. Look about you. I can hardly argue the point from where I stand." },
         { text = "I had something else on my mind.", next = "BACK" },
       },

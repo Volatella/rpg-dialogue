@@ -60,7 +60,7 @@ P:NPC {
       big = true,
       lines = { { id = "mlt_default", text = "Copying, which nobody teaches because it's dull. Copy out a spell you know by hand, every stroke of it, and you'll find three things you never noticed, because the hand is slower than the eye and a great deal more honest." } },
       choices = {
-        { text = "I'll copy Frostbolt out tonight, every stroke.", next = "BACK", reply = "Good, and bring it to me when you're done. I'll show you the stroke Trelane always said was a mistake in the Kirin Tor's own primer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll copy Frostbolt out tonight, every stroke.", next = "BACK", reply = "Bring it to me when you're done. I'll show you the stroke Trelane always said was a mistake in the Kirin Tor's own primer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Copying is a scribe's work, not a mage's.", next = "BACK", reply = "Trelane would have set you two hundred pages for saying that, and he'd have been right to. Still, it's your hand.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Archmage.", next = "BACK" },
       },
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "Sending others to bleed for you is a coward's bargain.", next = "BACK", reply = "Coward is a strong word to use in a Sanctum full of people who throw fire for a living. I send them because they'll come back, and I wouldn't.", fx = { affinity = -2, align = { honor = 1 } } },
-        { text = "That's sense. Let those who can fight do it.", next = "BACK", reply = "Thank you. My apprentices think I'm only being lazy, and they're half right, but the other half is arithmetic.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "That's sense. Let those who can fight do it.", next = "BACK", reply = "Finally, someone sensible. My apprentices think I'm only being lazy, and they're half right, but the other half is arithmetic.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -411,7 +411,7 @@ P:NPC {
       },
       choices = {
         { text = "I hold the leash, Archmage. What's on the other end obeys.", next = "BACK", reply = "Every warlock is right about that until the day he isn't. I'll take you at your word, for now.", fx = { align = { light = -1 } } },
-        { text = "You're right to be wary. I watch myself.", next = "BACK", reply = "That's the first sensible thing anyone from the Lamb has said to me in this Sanctum. Keep watching, {class}, and I'll keep watching you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right to be wary. I watch myself.", next = "BACK", reply = "The first sensible thing anyone from the Lamb has said to me in this Sanctum. Keep watching, {class}, and I'll keep watching you.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
   },

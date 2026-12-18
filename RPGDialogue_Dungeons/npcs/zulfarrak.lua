@@ -286,7 +286,7 @@ P:NPC {
     yventure = {
       lines = { { id = "yv_default", text = "For a season, till I saw what they were doin' to the land, and the pay was rotten besides. Some say a goblin should take whatever job pays, and some say there's jobs you don't take. You'd say which, pal?" } },
       choices = {
-        { text = "A job's a job. Take the coin.", next = "BACK", reply = "That's the goblin way! Though they did short me on the last invoice.", fx = { align = { light = -1 } } },
+        { text = "A job's a job. Take the coin.", next = "BACK", reply = "Now you're talkin' goblin! Though they did short me on the last invoice.", fx = { align = { light = -1 } } },
         { text = "Some jobs aren't worth the coin.", next = "BACK", reply = "Yeah. Yeah, I figured that one out the hard way.", fx = { align = { light = 1 } } },
       },
     },

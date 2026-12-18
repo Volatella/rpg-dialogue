@@ -276,7 +276,7 @@ P:NPC {
       choices = {
         { text = "Do you hate the orcs, Collector?", next = "op_orcs" },
         { text = "My people are free now. We've changed.", next = "BACK", reply = "Perhaps you have, and perhaps it will last. Kum'isha has seen orcs change before, and not for the better.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "What's done is done. I won't apologise.", next = "BACK", reply = "Then we understand each other, orc. Kum'isha does not ask for apologies, only fragments.", fx = { align = { honor = -1 }, affinity = -2 } },
+        { text = "What's done is done. I won't apologise.", next = "BACK", reply = "We understand each other, orc. Kum'isha does not ask for apologies, only fragments.", fx = { align = { honor = -1 }, affinity = -2 } },
       },
     },
     k_lock = {
@@ -384,7 +384,7 @@ P:NPC {
     },
     friendship = {
       { id = "fr_1", text = "Kum'isha has not had a friend since before your kind learned to count. He thinks perhaps he has one now, and he does not know quite what to do about it." },
-      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You have come back to Kum'isha when there was nothing left to gain from it. That is friendship, {name}, and he calls you friend." },
+      { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "There was nothing left to gain from coming back to Kum'isha, and still you came. That is friendship, {name}, and he calls you friend." },
       { id = "fr_al_honor", when = { alignment = { axis = "honor", min = 30 } }, text = "You keep your word in a land where no one does, and Kum'isha has tested it more than you know. Yes, you are his friend, and he does not say that to the young races." },
     },
     never_told = {
@@ -520,7 +520,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "That something in this land makes them grow larger, faster and angrier than any creature ought to be, and that their blood carries it. A druid would call it corruption, I imagine, but I call it a gift no one has had the courage to unwrap." } },
       choices = {
         { text = "It's corruption, Drazial, and bottling it will only spread it.", next = "BACK", reply = "Corruption, perhaps, but corruption with rules, and rules can be learned. I'll take the chance.", fx = { align = { light = 1 } } },
-        { text = "If it can be studied, it can be understood. Carry on.", next = "BACK", reply = "Thank you, I will. The Kirin Tor will want my notes one day, and I shall make them ask very nicely.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "If it can be studied, it can be understood. Carry on.", next = "BACK", reply = "Oh, I will. The Kirin Tor will want my notes one day, and I shall make them ask very nicely.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1007,7 +1007,7 @@ P:NPC {
       big = true,
       lines = { { id = "hg_default", text = "I didn't run from it; I brought it here and put it to work, which is the only thing I know how to do with anything. You may call that cold if you like, but my brother pours his grief into bottles too, only louder." } },
       choices = {
-        { text = "That's not cold. That's how you endure.", next = "BACK", reply = "Thank you, that's kinder than I expected. Enduring is what my people do best now.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's not cold. That's how you endure.", next = "BACK", reply = "That's kinder than I expected from anyone in this wasteland. Enduring is what my people do best now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Work can't hold grief forever. It'll spill out.", next = "BACK", reply = "Perhaps it will, and perhaps I'll let it, someday. But not here, and not yet.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1052,10 +1052,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still alive. The Scar hasn't had you, and I am glad of it. Come, warm your hands by the altar." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive, I see. The Scar hasn't had you, and I am glad of it. Come, warm your hands by the altar." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Stay where you are, because I'm in no mood for students today, and less for you." },
     { id = "g_default", text = "You are certainly a long way from home, {race}. Come closer; the demons won't bite while I'm watching." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again and still alive, so the Scar hasn't had you yet. Come and warm your hands; the altar gives off more heat than you'd like." },
+    { id = "g_back", when = { metBefore = true }, text = "Breathing yet, so the Scar hasn't had you. Come and warm your hands; the altar gives off more heat than you'd like." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Another student who's found the edge of what the trainers will teach. Come closer, and keep your demon where I can see it." },
   },
 

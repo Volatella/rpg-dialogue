@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_ears", when = { questActive = TODO_QUEST("Centaur Bounty") }, text = "I want ears from any clan and any camp, and I want a great many of them." },
     { id = "g_khan", when = { questActive = TODO_QUEST("Khan Dez'hepah") }, text = "Dez'hepah's still breathing, I take it, so go and fix that." },
     { id = "g_done", when = { questDone = TODO_QUEST("Khan Dez'hepah") }, text = "The Kolkar are still fighting over who leads them now. Good; let them." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}. The centaur didn't miss you, but I did, a little." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, eh? The centaur didn't miss you, but I did, a little." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened since you first came to Desolace. Desolace does that, or it kills you." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Heard you made someone at the post angry. Do it to the centaur instead, where it's useful." },
   },

@@ -44,7 +44,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Only by eating them, friend, for study makes a hungry belly. Once you can conjure your own bread, I hope you'll remember the recruits who can't, because the Light asks us to feed the body as well as the mind." } },
       choices = {
-        { text = "I'll share what I conjure with the recruits, Brother.", next = "BACK", reply = "That's a kind heart, and the recruits will be grateful, especially the ones who spent their bread money on a whetstone.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll share what I conjure with the recruits, Brother.", next = "BACK", reply = "Bless your kind heart, and the recruits will be grateful, especially the ones who spent their bread money on a whetstone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What I conjure is mine, Brother. They can buy theirs.", next = "BACK", reply = "It's yours, true enough, and I'll not press you, though I may mention it to the Light at vespers.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },

@@ -549,7 +549,7 @@ P:NPC {
       },
       choices = {
         { text = "Faith is what keeps the line standing.", next = "BACK", reply = "Aye, Brandur's lot have held more lines than I can count. I'll keep my teasin' for Brandur himself.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Steel holds the line. The prayer's for after.", next = "BACK", reply = "That's a warrior's answer, an' I'll take it, for a paladin who swings first an' prays after is welcome in my yard any day.", fx = { align = { light = -1 } } },
+        { text = "Steel holds the line. The prayer's for after.", next = "BACK", reply = "Swing first an' pray after, eh? A paladin like that is welcome in my yard any day.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -633,7 +633,7 @@ P:NPC {
       },
       choices = {
         { text = "Footwork and a knife, then. I'll practise.", next = "BACK", reply = "Splendid, and I'll time you, so we can see whether that gap shrinks by the half-second I've been predicting.", fx = { align = { order = 1 } } },
-        { text = "I'll trust my beast to close the gap.", next = "BACK", reply = "That's a sound design, if your beast is reliable, but beasts have a failure rate too, and I'd keep a knife as a backup system.", fx = { align = { order = -1 } } },
+        { text = "I'll trust my beast to close the gap.", next = "BACK", reply = "Sound design, if your beast is reliable, but beasts have a failure rate too, and I'd keep a knife as a backup system.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I've no idea, but it's happened four times this year, and three of them were trying to get into the Military Ward's armory from above. I've since fitted the dummies with a squeaker, which works very well." } },
       choices = {
-        { text = "I'll leave your armory alone, Bilban. Your squeakers are safe.", next = "BACK", reply = "Thank you, and I'll mark you down as a confirmed non-squeaker, which is a much smaller category than I'd like.", fx = { align = { honor = 1 } } },
+        { text = "I'll leave your armory alone, Bilban. Your squeakers are safe.", next = "BACK", reply = "Excellent, I'll mark you down as a confirmed non-squeaker, which is a much smaller category than I'd like.", fx = { align = { honor = 1 } } },
         { text = "Four attempts? Then the armory clearly needs a better design.", next = "BACK", reply = "Oh, I completely agree, and I've submitted three proposals, but the Military Ward prefers its doors the old-fashioned way, with dwarves in front.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -653,7 +653,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "An imp set fire to a practice target last spring, and the target was made of compressed sawdust, so I'll leave you to calculate the result. I notice your demon is standing beside my newest target, which is also sawdust, so I'd be grateful if you moved it before we repeat the experiment." },
       },
       choices = {
-        { text = "I'll keep my little companion well away from your machines.", next = "BACK", reply = "Thank you, very sensible, and I'll note that you've been warned, which helps with the paperwork if anything should catch light.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my little companion well away from your machines.", next = "BACK", reply = "Very sensible, and I'll note that you've been warned, which helps with the paperwork if anything should catch light.", fx = { align = { light = 1 } } },
         { text = "Sawdust targets were a poor design choice, Bilban.", next = "BACK", reply = "I've since replaced them with fireproof straw, which I'm told is a contradiction in terms, but it's the best I've got so far.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I've tried, and the results were inconsistent, which annoys me more than I can say. A priest healed one of my students from very nearly dead in four seconds, and I've no formula for that, so I've filed it under 'anomalies, beneficial'." } },
       choices = {
         { text = "Some things can't be measured, Bilban. That's what faith means.", next = "BACK", reply = "That's precisely the sort of thing a priest says, and it drives me mad, though I'll admit the four seconds were very impressive.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep measuring. Everything has a formula, given time.", next = "BACK", reply = "Thank you, at last someone sensible, and I'll keep measuring until the Light gives me consistent results or a very clear headache.", fx = { align = { light = -1 } } },
+        { text = "Keep measuring. Everything has a formula, given time.", next = "BACK", reply = "At last someone sensible! I'll keep measuring until the Light gives me consistent results or a very clear headache.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -682,7 +682,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep training. Show me the footwork.", next = "BACK", reply = "Excellent! Come back between battles, and we'll correct the left foot first. It's always the left foot.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Winning is the lesson. The footwork takes care of itself.", next = "BACK", reply = "That's a lucky warrior talkin'. I'll be here when the luck runs out.", fx = { align = { order = -1 } } },
+        { text = "Winning is the lesson. The footwork takes care of itself.", next = "BACK", reply = "Lucky warrior talk. I'll be here when the luck runs out.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Bilban.", next = "BACK" },
       },
     },
@@ -769,7 +769,7 @@ P:NPC {
       lines = { { id = "bbg_default", text = "Eventually, yes, and I've drawn up three assault plans, all of which require more gnome warriors than currently exist. Mekkatorque wants it back by cleverness, and I want it back by cleverness and a very large number of shields, and Thermaplugg will be expecting neither." } },
       choices = {
         { text = "Then I'll be one of the shields.", next = "BACK", reply = "Splendid! That brings the total to forty-one. We'll need several thousand more.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Let the radiation have it. We build anew.", next = "BACK", reply = "That's a defensible engineering position, and it breaks my heart a little. Noted.", fx = { align = { honor = -1 } } },
+        { text = "Let the radiation have it. We build anew.", next = "BACK", reply = "Defensible engineering position, and it breaks my heart a little. Noted.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -889,10 +889,10 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Wolves seem tae think so, an' I've no explanation for it. A wolf'll lie down at a shaman's feet the way it does at a hunter's, an' the hunters dinnae like it one bit. I tell them the beasts know who respects the wild, an' that's no' always the one holdin' the leash." } },
       choices = {
-        { text = "A hunter should kill clean and waste nothing of the beast.", next = "BACK", reply = "That's the hunter's whole creed, an' Grif Wildheart would tell ye the same in Kharanos.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A hunter should kill clean and waste nothing of the beast.", next = "BACK", reply = "The hunter's whole creed, an' Grif Wildheart would tell ye the same in Kharanos.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A trophy's a trophy. Take the head and leave the rest.", next = "BACK", reply = "Then ye're no hunter, just a butcher wi' a bow, an' the wolves will know it before I do.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Respect the wild, and it'll trust you back.", next = "BACK", reply = "That's how I see it. The hunters in my yard could stand tae hear it from a shaman more often.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The beasts know power. That's all respect ever is.", next = "BACK", reply = "Maybe so, but a wolf that lies down for power is a wolf that'll stand up for more, an' I'd rather have one that stays for trust.", fx = { align = { honor = -1 } } },
+        { text = "The beasts know power. That's all respect ever is.", next = "BACK", reply = "Could be, but a wolf that lies down for power is a wolf that'll stand up for more, an' I'd rather have one that stays for trust.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -926,8 +926,8 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Not quite. A hunter takes a companion an' keeps it close, while a druid lets the wild run free an' walks beside it. Both ways can be honest, if the heart's right." } },
       choices = {
-        { text = "A beast should be free, not leashed.", next = "BACK", reply = "Maybe so, an' I've no quarrel wi' a druid who thinks it, but I've seen beasts choose tae stay, an' that's no' a leash.", fx = { align = { order = -1 } } },
-        { text = "A well-kept companion lives longer than a wild one.", next = "BACK", reply = "It does. The druids sometimes forget that the wild is a hard place tae grow old.", fx = { align = { order = 1 } } },
+        { text = "A beast should be free, not leashed.", next = "BACK", reply = "I've no quarrel wi' a druid who thinks it, but I've seen beasts choose tae stay, an' that's no' a leash.", fx = { align = { order = -1 } } },
+        { text = "A well-kept companion lives longer than a wild one.", next = "BACK", reply = "Aye, it does. The druids sometimes forget that the wild is a hard place tae grow old.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -936,7 +936,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "It can, though most priests don't think tae try, for they're used tae patchin' up dwarves who complain. A beast won't thank ye, but it'll remember ye, an' a beast's memory runs longer than most dwarves' gratitude." } },
       choices = {
         { text = "Every living thing deserves healing. Beasts as much as dwarves.", next = "BACK", reply = "They do! Come by the yard, an' I'll show ye a wolf wi' a sore paw who'd thank ye for it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My prayers are for people first. Beasts can wait.", next = "BACK", reply = "Fair enough. But the beasts will remember who healed them an' who didnae, an' so will their hunters.", fx = { align = { light = -1 } } },
+        { text = "My prayers are for people first. Beasts can wait.", next = "BACK", reply = "People first, aye. But the beasts will remember who healed them an' who didnae, an' so will their hunters.", fx = { align = { light = -1 } } },
         { text = "Tell me about the beasts instead.", next = "BACK" },
       },
     },
@@ -956,8 +956,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, fx = { learn = { "burning_blade" } }, text = "Aye, as different as a friend is from a prisoner, an' I only have tae look at yer {pet} tae see it, for it watches ye the way a chained dog watches the man wi' the key. A hunter's beast stays because it wants tae, an' the day yer chain slips, ye'll learn what that thing thought o' ye all along." },
       },
       choices = {
-        { text = "You're right. I'll never trust it.", next = "BACK", reply = "That's the wisest thing anyone like ye ever said in my yard. It'll keep ye alive longer than any chain.", fx = { align = { order = 1 } } },
-        { text = "A chain is honest. Loyalty can lie.", next = "BACK", reply = "Maybe so, but loyalty that lies is rarer than ye think, an' a chain that slips doesnae give ye a second chance.", fx = { align = { order = -1 } } },
+        { text = "You're right. I'll never trust it.", next = "BACK", reply = "Wisest thing anyone like ye ever said in my yard. It'll keep ye alive longer than any chain.", fx = { align = { order = 1 } } },
+        { text = "A chain is honest. Loyalty can lie.", next = "BACK", reply = "Happen so, but loyalty that lies is rarer than ye think, an' a chain that slips doesnae give ye a second chance.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1041,7 +1041,7 @@ P:NPC {
         { id = "hpl_pet", when = { pet = { type = "Beast" } }, text = "Look at {pet} an' tell me when it last ate. Ye'll know by its ears an' how close it walks, for a hungry beast lags an' a happy one walks right at yer heel; feed it before every hunt, no' after." },
       },
       choices = {
-        { text = "My beast eats before I do. Always.", next = "BACK", reply = "That's the right answer, an' I've heard dwarves say it who didnae mean it, but ye look like ye do.", fx = { align = { light = 1 } } },
+        { text = "My beast eats before I do. Always.", next = "BACK", reply = "Good answer. I've heard dwarves say it who didnae mean it, but ye look like ye do.", fx = { align = { light = 1 } } },
         { text = "If it won't stay, I'll tame another.", next = "BACK", reply = "Ye could, an' plenty do, but ye'll never have a beast that knows ye, an' ye'll wonder why yer hunts go sour.", fx = { align = { light = -1 } } },
         { text = "Something else on the road.", next = "BACK" },
       },

@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_bracers", when = { questActive = TODO_QUEST("Centaur Bracers") }, text = "The Kolkar marauders and stormseers camp around the Lushwater Oasis. Bring me a heap of their bracers as proof of the kills." },
     { id = "g_counter", when = { questActive = TODO_QUEST("Counterattack!") }, text = "The centaur are coming at us from the west. Hold the bunkers and keep killing them until their warlord, Krom'zar, shows his face." },
     { id = "g_won", when = { questDone = TODO_QUEST("Counterattack!") }, text = "Krom'zar's banner hangs in my burrow now. I look at it every morning, and the morning goes better." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Kolkar haven't, so you've some catching up to do." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the Kolkar haven't gone anywhere, so you've some catching up to do." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown into a proper killer since you first came to my camp. The centaur have noticed, believe me." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Word reached me that you've made somebody angry. Save that temper for the Kolkar, {class}." },
   },
@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Don't belittle them. That's how warriors die.", next = "BACK", reply = "Hmph. You sound like Belgrom, and I don't say that kindly. Fine, I'll watch for their footmen as closely as I watch the Kolkar.", fx = { align = { honor = 1 }, opinion = { humans = "respect" } } },
-        { text = "They needed Gul'dan's help to win. They're nothing.", next = "BACK", reply = "That's how I see it, and the Kolkar agree with me, in their way. Go on and bring me bracers, and we'll talk about humans when there's one worth killing.", fx = { align = { honor = -1 }, opinion = { humans = "contempt" } } },
+        { text = "They needed Gul'dan's help to win. They're nothing.", next = "BACK", reply = "Nothing, aye, and the Kolkar agree with me, in their way. Go on and bring me bracers, and we'll talk about humans when there's one worth killing.", fx = { align = { honor = -1 }, opinion = { humans = "contempt" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -112,7 +112,7 @@ P:NPC {
       lines = { { id = "fe_default", text = "Then the Kolkar either stop their advance or they lash out at us in a foolish strike, and I hope it's the second. A centaur who charges my bunkers is a centaur I don't have to chase across the Barrens." } },
       choices = {
         { text = "Better they stop. Fewer graves on both sides.", next = "BACK", reply = "Fewer graves for us, maybe, but the Kolkar don't count graves the way we do. Still, if they pull back from the oases, I'll take the quiet and keep my blade sharp for when it ends.", fx = { affinity = -1, align = { honor = 1 } } },
-        { text = "Let them charge, and we'll break them on the bunkers.", next = "BACK", reply = "That's the answer I wanted from you, {class}. Let them hit my bunkers head-on, and we'll stack their bracers higher than the pig pens.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Let them charge, and we'll break them on the bunkers.", next = "BACK", reply = "Good, {class}, now you sound like a Horde officer. Let them hit my bunkers head-on, and we'll stack their bracers higher than the pig pens.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The bats remember you, friend, and so do I. I've saved you the steadiest one in the roost." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The bats don't like you much, and neither do I. Name your perch and keep your hands off their wings." },
     { id = "g_default", text = "The bats are hungry and restless, which means they're ready to fly. Where to?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The bats remember you, which is either a compliment or a warning." },
+    { id = "g_back", when = { metBefore = true }, text = "Evening, flier. The bats remember you, which is either a compliment or a warning." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, are you? The bats remembered you before I did, and I'd rather not dwell on what that says about me." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk in the city say you've been doing them good turns. The bats can't stand most people, but they've stopped hissing at you, so perhaps it's catching." },
   },
@@ -48,7 +48,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "They carry anyone with the coin and the stomach for it, priest or rogue, alive or otherwise. I'd say a prayer before you climb on, though, because they've a habit of diving when they spot a moth, and nobody's prayers have ever stopped them." } },
       choices = {
-        { text = "I'll trust your bats, Michael, and pray anyway.", next = "BACK", reply = "That's the right balance, and the bats will appreciate both. Hold the strap tight.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll trust your bats, Michael, and pray anyway.", next = "BACK", reply = "The right balance, and the bats will appreciate both. Hold the strap tight.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayer won't keep me in the saddle. I'll hold on tight.", next = "BACK", reply = "Tight is good, and tighter is better. Mind the moths.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -57,7 +57,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Heavy riders, and fidgety ones, because they don't like sitting still while something else does the work. Hold the harness, keep your shield off the bat's wing, and you'll reach the Sepulcher with your dignity and most of your armour." } },
       choices = {
-        { text = "I'll sit still and trust the bat, Garrett.", next = "BACK", reply = "Good, and the bat will thank you for it by not tipping you into the river. Off you go.", fx = { align = { order = 1 } } },
+        { text = "I'll sit still and trust the bat, Garrett.", next = "BACK", reply = "The bat will thank you for it by not tipping you into the river. Off you go.", fx = { align = { order = 1 } } },
         { text = "I'd rather walk. I like my feet on the ground.", next = "BACK", reply = "Walk it and you'll arrive by Tuesday, warrior, with feet that hate you. The bats are faster.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -70,7 +70,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my beast calm for the flight, Garrett.", next = "BACK", reply = "Calm is all I ask, and the bat will be grateful. Mind its wings.", fx = { align = { order = 1 } } },
-        { text = "My beast goes as it pleases, Garrett.", next = "BACK", reply = "Then it may find itself flying alone, and so might you. A word of warning, that's all.", fx = { align = { order = -1 } } },
+        { text = "My beast goes as it pleases, Garrett.", next = "BACK", reply = "It may find itself flying alone, and so might you. A word of warning, that's all.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -141,7 +141,7 @@ P:NPC {
       },
       choices = {
         { text = "The past is better left buried.", next = "BACK", reply = "Mostly, though I miss the smell of hay. The bats don't smell nearly as nice.", fx = { align = { light = -1 } } },
-        { text = "It's good you remember who you were.", next = "BACK", reply = "Thank you, and I suppose I do. The horses would be glad to hear it, if they'd ever listen.", fx = { align = { light = 1 } } },
+        { text = "It's good you remember who you were.", next = "BACK", reply = "I suppose I do. The horses would be glad to hear it, if they'd ever listen.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -149,7 +149,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They fear thunder, mostly, and I can't blame them, since it's the only thing louder than they are. I've flown a few shamans to Tarren Mill and they all kept the storm packed away for the flight, and the bats were grateful, and so was I." } },
       choices = {
-        { text = "I'll keep the storm packed away for the flight.", next = "BACK", reply = "Thank you, shaman, and the bats will be much obliged. Storms are for after you land.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep the storm packed away for the flight.", next = "BACK", reply = "Wise, shaman, and the bats will be much obliged. Storms are for after you land.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The bats will have to get used to it, Garrett.", next = "BACK", reply = "They will, eventually, and so will you, when you land in a tree. I'd not risk it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -158,7 +158,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "They mind the smell of your blood, but they'll carry you, and they'll be good about it. A bat's not like a horse, because a horse remembers who it used to belong to, and a bat only remembers who fed it last." } },
       choices = {
-        { text = "Then I'll feed them myself before I fly.", next = "BACK", reply = "Good, and they'll like you for it. A bat that's been fed by the rider is a bat that doesn't drop {g:him|her}.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll feed them myself before I fly.", next = "BACK", reply = "They'll like you for it. A bat that's been fed by the rider is a bat that doesn't drop {g:him|her}.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A mount is a mount. Feeding it is your job.", next = "BACK", reply = "Feeding it's my job, and I do it, but a friendly hand never hurts. Suit yourself, druid.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -170,7 +170,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "The bats fly their routes and nowhere else, and the deathstalkers have been asking me for years to change that. Walk from the Sepulcher or Tarren Mill like everyone else, and you'll get your quiet soon enough." },
       },
       choices = {
-        { text = "I'll walk the last stretch unseen.", next = "BACK", reply = "Good, and the Scarlets won't know you've arrived until it's far too late.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll walk the last stretch unseen.", next = "BACK", reply = "Then the Scarlets won't know you've arrived until it's far too late.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll land loudly and let them come to me.", next = "BACK", reply = "Bold, rogue, and loud. The bats will approve; they like an audience.", fx = { align = { honor = 1 } } },
         { text = "I'd have expected wyverns, not bats.", next = "bats" },
       },
@@ -183,7 +183,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They flinch because they can smell what you keep company with, and with your demon standing right on the platform, half of them are trying to climb the walls. Send it away before you ride, and they'll settle soon enough." },
       },
       choices = {
-        { text = "I'll send it back into the dark before I ride.", next = "BACK", reply = "Thank you, and the bats will be grateful. They're more sensible than people.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll send it back into the dark before I ride.", next = "BACK", reply = "The bats will be grateful. They're more sensible than people.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They'll learn to bear it, Garrett, or they'll learn fear.", next = "BACK", reply = "They might, given years. I'd send it away all the same.", fx = { align = { order = -1 } } },
         { text = "You've the look of an old handler.", next = "life" },
       },
@@ -359,7 +359,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "They write about balance as though the world wants it, when the world wants nothing at all. The Scourge took my life and the Legion took Dalaran, and I've seen no sign that anything out there keeps the scales even, so I keep my own." } },
       choices = {
         { text = "Balance is real, Anastasia. Someone has to keep it.", next = "BACK", reply = "Then keep it, druid, but don't ask me to believe in it. The world will do as it likes.", fx = { align = { light = 1 } } },
-        { text = "Then keep your own scales. I'll keep mine.", next = "BACK", reply = "Fair enough, and I'll keep mine balanced on whatever's to hand. We'll both be fine.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then keep your own scales. I'll keep mine.", next = "BACK", reply = "Suit yourself. I'll keep mine balanced on whatever's to hand. We'll both be fine.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. I'll strike few bargains, and read each one twice.", next = "BACK", reply = "Careful and few, that's all I ask. I'll be civil to you, and perhaps a little more.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Power never asks where it came from, Anastasia.", next = "BACK", reply = "It doesn't, but it remembers, and it'll want something back. I'd keep that in mind.", fx = { align = { order = -1 } } },
+        { text = "Power never asks where it came from, Anastasia.", next = "BACK", reply = "Never, but it remembers, and it'll want something back. I'd keep that in mind.", fx = { align = { order = -1 } } },
         { text = "Death must have changed your magic.", next = "death" },
       },
     },
@@ -383,7 +383,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "Dalaran's libraries lost more to cutpurses than to the Scourge, if you count the years before the plague, and I spent a long time chasing missing folios. Leave my notes alone, and we'll get along." },
       },
       choices = {
-        { text = "I'll leave your notes alone, Anastasia.", next = "BACK", reply = "Good, and the chest thanks you. I'd hate to have to burn a rogue.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll leave your notes alone, Anastasia.", next = "BACK", reply = "Wise, and the chest thanks you. I'd hate to have to burn a rogue.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Dull equations sell well enough, Anastasia.", next = "BACK", reply = "Find something better than my notes, then, because they're very dull indeed. I'll keep them locked.", fx = { align = { order = -1 } } },
         { text = "What do you think of Dalaran?", next = "dalaran" },
       },
@@ -418,7 +418,7 @@ P:NPC {
     { id = "g_default", text = "Don't touch anything on the tables. Some of it bites, and some of it does worse." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, my favourite test subject. Still alive, I see, which means you've been careful." },
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "Cult of the Damned, before you died? Then you know more about plague than half my apprentices, and I'll expect you to stop pretending otherwise while you're in my Apothecarium." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and nothing on these tables got any safer while you were away. Don't touch anything." },
+    { id = "g_away", when = { away = 14 }, text = "Nothing on these tables got any safer in the {away} you were away. Don't touch anything." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear someone took one of your stories for truth. Clever of you, and careless of them, which is how most of my experiments end." },
   },
 
@@ -595,7 +595,7 @@ P:NPC {
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "Dalaran's people always think a spell will make chemistry behave, and it never does. Master Faranell let one try once, and we're still scraping the result off the ceiling." },
       },
       choices = {
-        { text = "Then I'll stay patient and follow your method.", next = "BACK", reply = "Good, and the ceiling thanks you. The last apprentice who rushed a distillation is still being scraped off it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll stay patient and follow your method.", next = "BACK", reply = "The ceiling thanks you. The last apprentice who rushed a distillation is still being scraped off it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Risk is how anyone learns anything, Zinge.", next = "BACK", reply = "I've the scars to prove it. Still, I'd rather not learn it from the ceiling.", fx = { align = { order = -1 } } },
         { text = "What do you work on here?", next = "work" },
       },

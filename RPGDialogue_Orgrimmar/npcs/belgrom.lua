@@ -38,7 +38,7 @@ P:NPC {
         { id = "dd_ca_default", text = "It held, which is more than I'd wagered when I first read his letters. The centaur clans don't usually fight together, so when they do, someone has put them up to it, and my agents are looking for that someone. Did you see anything at the stockade that struck you as strange?" },
       },
       choices = {
-        { text = "Only centaur. I didn't stop to ask who sent them.", next = "BACK", reply = "Fair enough, and they'd not have told you. I'll find the hand behind it some other way.", fx = { align = { order = -1 } } },
+        { text = "Only centaur. I didn't stop to ask who sent them.", next = "BACK", reply = "They'd not have told you anyway. I'll find the hand behind it some other way.", fx = { align = { order = -1 } } },
         { text = "They fought like an army. Someone drilled them.", next = "BACK", reply = "I feared as much, and Regthar said it too. I'll put it in my report to the Warchief, with your name beside it.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else, Belgrom.", next = "BACK" },
       },

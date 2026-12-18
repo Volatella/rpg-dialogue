@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_hello", text = "Ishnu-alah, friend. Mind the seedlings, for they are the only healthy things on this table." },
     { id = "g_tumors", when = { questActive = TODO_QUEST("Tumors") }, text = "The timberlings at Wellspring Lake, friend, the ones that wander the shore. Bring me the tumors so they can be burned." },
     { id = "g_denalan", when = { questActive = TODO_QUEST("Return to Denalan") }, text = "Go to Denalan quickly. If he has found the cause, I want to hear it from him before nightfall." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I've buried three more tumors in the fire pit since. Welcome back." },
+    { id = "g_away", when = { away = 14 }, text = "In {away} I've buried three more tumors in the fire pit. Welcome back." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "You've grown since you carried that seed up from the lake. Denalan still asks after you, you know." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The Enclave says you've been a help to folk around the city. Good; there's never enough of that in Darnassus." },
   },
@@ -122,7 +122,7 @@ P:NPC {
         { id = "cu_default", text = "The ones beyond help, yes, because their seeds carry the taint and every sick sapling spreads it further. I hate it, and I have asked myself if there's another way more times than I can count." },
       },
       choices = {
-        { text = "Then I'll take only the ones past saving.", next = "BACK", reply = "Thank you, and the forest will thank you too, in its slow way. Mercy for what can be saved is the whole of a druid's work.", fx = { align = { light = 1 } } },
+        { text = "Then I'll take only the ones past saving.", next = "BACK", reply = "Mercy well chosen, and the forest will thank you too, in its slow way. Mercy for what can be saved is the whole of a druid's work.", fx = { align = { light = 1 } } },
         { text = "Burn them all, and be sure of it.", next = "BACK", reply = "No, I beg you, not all of them, or we are no better than the blight itself. The taint is cruel enough without us doing its work for it.", fx = { align = { light = -1 } } },
         { text = "What becomes of the tumors?", next = "cull_burn" },
       },

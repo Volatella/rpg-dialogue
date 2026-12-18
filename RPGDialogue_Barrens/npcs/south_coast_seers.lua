@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "se3_default", text = "That a storm is coming from the south in three days, and that the fish have gone deep. It says what it always says, little one, that it was here before us and will be here after, and that we should listen while we can." } },
       choices = {
         { text = "Does the sea ever speak of anything else?", next = "sea2" },
-        { text = "I'll keep off the boats for three days, then.", next = "BACK", reply = "That is wise. The sea does not warn twice, and it does not warn everyone." },
+        { text = "I'll keep off the boats for three days, then.", next = "BACK", reply = "Wisely chosen. The sea does not warn twice, and it does not warn everyone." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -198,7 +198,7 @@ P:NPC {
     ms_sh_deep = {
       lines = { { id = "msshdeep_default", text = "I have never reached it, and I never will, because a tauren sinks like a stone. But Isha Awak rises from it, and the makrura, and sometimes the nets bring up shells in colours no plainswalker has ever seen. That is enough to keep me wondering." } },
       choices = {
-        { text = "Wondering suits a hunter.", next = "BACK", reply = "It does. The hunter who stops wondering stops seeing, and then the prey finds her first.", fx = { affinity = 1 } },
+        { text = "Wondering suits a hunter.", next = "BACK", reply = "The hunter who stops wondering stops seeing, and then the prey finds her first.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -314,7 +314,7 @@ P:NPC {
     shallows2 = {
       lines = { { id = "sl2_default", text = "Faithful things deserve faith. They come back to the same sand every year, as my people came back to the same plains, and a hunter does not take what returns faithfully. The murlocs I would gladly thin, if they did not breed faster than I can throw." } },
       choices = {
-        { text = "I'm a hunter. I'll thin the murlocs for you.", next = "BACK", reply = "Then go up the coast, where the nests are thickest, and mind their spears. They are small, but they are many.", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I'll thin the murlocs for you.", next = "BACK", reply = "Good. Go up the coast, where the nests are thickest, and mind their spears. They are small, but they are many.", when = { class = "HUNTER" } },
         { text = "Can we turn to something else, Mahren?", next = "BACK" },
       },
     },

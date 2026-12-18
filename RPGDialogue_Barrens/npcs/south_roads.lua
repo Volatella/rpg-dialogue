@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "wh2_default", text = "I'm a deckhand, and I can barely spot the next wave coming, never mind a secret. Northwatch fires on anything that sails too near, Horde or neutral, and if they let me go they'd have to admit they sank a Ratchet ship for nothing." } },
       choices = {
         { text = "Northwatch has every right to guard its own coast.", next = "BACK", reply = "A right to guard it, yes, but not to sink every hull that drifts within range of their guns. I hope you never find yourself on the wrong end of that right, friend.", fx = { align = { order = 1 } } },
-        { text = "Sinking a neutral ship is piracy, whatever the banner.", next = "BACK", reply = "Thank you for saying it out loud, because nobody in this place will. Piracy in a tabard is still piracy, and someday someone from Theramore will have to admit it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Sinking a neutral ship is piracy, whatever the banner.", next = "BACK", reply = "At last, someone says it out loud, because nobody in this place will. Piracy in a tabard is still piracy, and someday someone from Theramore will have to admit it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       big = true,
       lines = { { id = "us2_default", text = "Taking what the Legion made and turning it on its makers, if you prefer that. The tools are theirs, the hands are ours, and the danger is always that one day you can't tell the two apart. So tell me which you're doing, warlock." } },
       choices = {
-        { text = "Turning their tools on them. Nothing more.", next = "BACK", reply = "Good, and say it to yourself every time you lift the orb, because it will try to convince you otherwise. I say it every morning, and some mornings I even believe it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Turning their tools on them. Nothing more.", next = "BACK", reply = "Say it to yourself every time you lift the orb, because it will try to convince you otherwise. I say it every morning, and some mornings I even believe it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Taking power wherever I find it. Who made it doesn't matter.", next = "BACK", reply = "It matters to the orb, I promise you, though it'll serve you well enough for a while. I'll still mend it for you, because I said I would.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Doan.", next = "BACK" },
       },

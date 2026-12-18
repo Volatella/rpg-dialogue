@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A young warlock, and you look like you'd rather command something than be commanded. That's the first lesson, and you seem to have learned it on your own." },
     { id = "g_active", when = { questActive = TODO_QUEST("Piercing the Veil") }, text = "Three skulls from the Rattlecages by the old smithy, if you please, and not cracked ones, because a cracked skull leaks." },
     { id = "g_done", when = { questDone = TODO_QUEST("Piercing the Veil") }, text = "How is your imp? Still sulking, I expect, since they always sulk the first week." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and you come back still in one piece. Your imp must be keeping you alive, or keeping you amused." },
+    { id = "g_away", when = { away = 14 }, text = "Off for {away}, and still in one piece. Your imp must be keeping you alive, or keeping you amused." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Your power's grown since Deathknell. I can feel the things that listen to you now, and there are more of them than there were." },
   },
 
@@ -440,7 +440,7 @@ P:NPC {
       big = true,
       lines = { { id = "mi_default", text = "They let you in? Then you walked the halls I only ever saw from the road, and they shut the gates on you at the end, the same as on me. Tell me honestly, was it worth it, being one of the worthy?" } },
       choices = {
-        { text = "Every hour of it. I'd not trade those years.", next = "BACK", reply = "Then I envy you, and I'm glad someone had them, even if it wasn't me.", fx = { align = { order = 1 } } },
+        { text = "Every hour of it. I'd not trade those years.", next = "BACK", reply = "I envy you, and I'm glad someone had them, even if it wasn't me.", fx = { align = { order = 1 } } },
         { text = "No. Worthy meant obedient, and look where that got us.", next = "BACK", reply = "I knew it! I always suspected the examiner was a terrible bore.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I hardly remember. It comes back in pieces.", next = "xmemory" },
       },

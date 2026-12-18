@@ -99,7 +99,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "This has tae steep a while yet, so ask." },
         { id = "h_again2", text = "Mind the flask, I've both hands on it. Go on, though, I can listen an' pour." },
-        { id = "h_again_x0", when = { profession = "Alchemy" }, text = "Back again? Come an' smell this, an' tell me if it's ready." },
+        { id = "h_again_x0", when = { profession = "Alchemy" }, text = "Good timin'. Come an' smell this, an' tell me if it's ready." },
       },
       choices = {
         { text = "How did you come to learn alchemy from gnomes?", next = "why" },
@@ -263,10 +263,10 @@ P:NPC {
       again = {
         { id = "h_again", text = "Anythin' else? I'm fallin' behind." },
         { id = "h_again2", text = "Quickly, then." },
-        { id = "h_again_x0", when = { class = "ROGUE" }, text = "Back again? Keep yer hands where I can see them while we talk." },
+        { id = "h_again_x0", when = { class = "ROGUE" }, text = "Here again, are ye? Keep yer hands where I can see them while we talk." },
       },
       choices = {
-        { text = "The law keeps Ironforge safe, and every citizen should obey it.", next = "BACK", reply = "That's the right o' it, an' it's why I walk this round twice a night.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The law keeps Ironforge safe, and every citizen should obey it.", next = "BACK", reply = "Right ye are, an' it's why I walk this round twice a night.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Some laws protect the rich. Breaking those is no crime to me.", next = "BACK", reply = "Then ye'll be breakin' them where I cannae see ye, for I'll haul ye in all the same.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Are there many thieves in Ironforge?", next = "thieves" },
         { text = "How do you spot one?", next = "spot" },
@@ -461,7 +461,7 @@ P:NPC {
       lines = { { id = "xdarkiron_default", text = "Most o' them serve Thaurissan an' his fire lord, but there's the Thorium Brotherhood, who'll trade wi' anyone. Some in the city say every Dark Iron is an enemy, an' some say no' every one. Where do ye stand?" } },
       choices = {
         { text = "Not every Dark Iron serves Thaurissan.", next = "BACK", reply = "Aye, an' I'd like tae believe that, though I've never met one who didnae. Keep yer eyes open, all the same.", fx = { align = { light = 1 } } },
-        { text = "Every Dark Iron is an enemy. Trust none.", next = "BACK", reply = "That's the safe view, an' most o' the city holds it. I'll no' argue, for I've seen what they do.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "Every Dark Iron is an enemy. Trust none.", next = "BACK", reply = "The safe view, an' most o' the city holds it. I'll no' argue, for I've seen what they do.", fx = { align = { light = -1 }, affinity = 1 } },
       },
     },
     king = {
@@ -566,7 +566,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "I've the Mystic Ward still tae walk, so make it brisk." },
         { id = "h_again2", text = "Walk wi' me while ye ask, an' whistle if ye like; it puts the shopkeepers at ease." },
-        { id = "h_again_x0", when = { race = "Dwarf" }, text = "Back again? Still nae barrel, before ye ask." },
+        { id = "h_again_x0", when = { race = "Dwarf" }, text = "Still nae barrel, before ye ask." },
       },
       choices = {
         { text = "The rules are the rules, even in the Commons on market day.", next = "BACK", reply = "Grand, that's my view exactly, an' it saves a deal o' arguin'.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -683,7 +683,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "I'm only grindin' dust, so ask away." },
         { id = "h_again2", text = "Aye, go on, an' if my beard starts glowin' again, tell me quick." },
-        { id = "h_again_x0", when = { profession = "Enchanting" }, text = "Back again? Come an' see what I've broken down today." },
+        { id = "h_again_x0", when = { profession = "Enchanting" }, text = "Come in, come in, an' see what I've broken down today." },
       },
       choices = {
         { text = "What have you learned so far?", next = "learned" },
@@ -864,7 +864,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "My mug's still half full, so ask away." },
         { id = "h_again2", text = "I'm in no hurry tonight. What is it?" },
-        { id = "h_again_x0", when = { race = "Human" }, text = "Back again? Stand by me, and let's be tall together." },
+        { id = "h_again_x0", when = { race = "Human" }, text = "Hello again! Stand by me, and let's be tall together." },
       },
       choices = {
         { text = "What keeps a human in Ironforge?", next = "stay" },

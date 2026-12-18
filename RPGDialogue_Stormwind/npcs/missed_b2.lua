@@ -100,7 +100,7 @@ P:NPC {
         { id = "x_stance_l0", text = "They do pay, mostly, once they're back in their own shapes. The trick is getting the coin before the spell wears off and they remember they're angry." },
       },
       choices = {
-        { text = "They break it, they pay for it. Simple as that.", next = "BACK", reply = "That's the rule on the board behind me, friend.", fx = { align = { order = 1 } } },
+        { text = "They break it, they pay for it. Simple as that.", next = "BACK", reply = "It's on the board behind me, friend.", fx = { align = { order = 1 } } },
         { text = "Let them be. Young mages need room to make mistakes.", next = "BACK", reply = "Easy for you to say. You don't sweep up the feathers.", fx = { align = { order = -1 } } },
       },
     },
@@ -648,7 +648,7 @@ P:NPC {
         { id = "q7_wear_l0", text = "Depends what you do with your hands. Tell me, what's on you now, under the road dust?" },
       },
       choices = {
-        { text = "Cloth, and a spell or two.", next = "q7_wear2", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "Then I can't sell you anything, but I can tell you to stay behind someone who wears mail." },
+        { text = "Cloth, and a spell or two.", next = "q7_wear2", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "I can't sell you anything, then, but I can tell you to stay behind someone who wears mail." },
         { text = "Leather, so I can move.", next = "q7_wear2", when = { class = { "ROGUE", "DRUID", "HUNTER" } }, reply = "Leather's honest, and it's quiet, which mail will never be." },
         { text = "Mail, mostly, and plate where I can.", next = "q7_wear2", when = { class = { "WARRIOR", "PALADIN" } }, reply = "Good, then you know the joints are where you die, and that's where my mail goes." },
         { text = "Whatever I could afford.", next = "q7_wear2", fx = { trait = { practical = 1 } }, reply = "Everybody's wearing the same, friend, whatever they tell you." },

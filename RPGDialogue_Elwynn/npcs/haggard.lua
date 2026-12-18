@@ -60,7 +60,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Their lightning took good men, and I've not forgotten it. But you walk steady and honest, and I'll judge you on that." } },
       choices = {
-        { text = "Judge me by my deeds, Marshal. That's all I ask.", next = "BACK", reply = "Fair enough, and that's how I'd judge any man. Sit, if you've a moment.", fx = { align = { order = 1 } } },
+        { text = "Judge me by my deeds, Marshal. That's all I ask.", next = "BACK", reply = "I'd judge any man the same way. Sit, if you've a moment.", fx = { align = { order = 1 } } },
         { text = "The war's long past. Let the old fears go.", next = "BACK", reply = "Easy for you to say, friend, you weren't there. Old fears keep old soldiers alive.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every winter, when the wolves came down hungry, and I lost more men to frostbite than to fangs. We never thought to ask the forest why, and maybe we should have, but soldiers don't ask questions of trees." } },
       choices = {
         { text = "A guard keeps the people safe first. You did right.", next = "BACK", reply = "I like to think so, though the frostbite took more than I'd like. Thank you for saying it.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "You should have asked. Fighting the forest only feeds the wolves.", next = "BACK", reply = "Maybe so, and I've thought on it more than once since. Too late now, for my lads.", fx = { align = { order = -1 } } },
+        { text = "You should have asked. Fighting the forest only feeds the wolves.", next = "BACK", reply = "I know it, and I've thought on it more than once since. Too late now, for my lads.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -90,7 +90,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Showing up, mostly, every watch and every bad night, without being asked twice. The ones who wanted glory didn't last, and the ones who wanted their mates to come home lasted forever, near enough." } },
       choices = {
-        { text = "I'll fight for the ones beside me, not for glory.", next = "BACK", reply = "That's the right reason, and you'll last longer for it. I had a sergeant who said the same, and he outlived three captains.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight for the ones beside me, not for glory.", next = "BACK", reply = "Right reason, and you'll last longer for it. I had a sergeant who said the same, and he outlived three captains.", fx = { align = { honor = 1 } } },
         { text = "Glory's what a soldier's remembered for, Marshal.", next = "BACK", reply = "Remembered by whom, though? The ones who came home remember the men who stood beside them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -111,7 +111,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Forty years in the Guard teaches you that honest men make noise, and the ones who don't are either rogues or Defias. You'd better be the first sort, because I've still a sword under this blanket." } },
       choices = {
-        { text = "I'm no Defias, Marshal. You have my word on that.", next = "BACK", reply = "Good, and I'll keep my sword where it is, then. Sit down.", fx = { align = { honor = 1 } } },
+        { text = "I'm no Defias, Marshal. You have my word on that.", next = "BACK", reply = "I'll keep my sword where it is, then. Sit down.", fx = { align = { honor = 1 } } },
         { text = "Honest men make noise, and they die young, Marshal.", next = "BACK", reply = "Some do, aye, and I've buried plenty. But I'd still take a noisy honest man over a quiet thief.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -139,7 +139,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Knowing when to look away and when not to, and most of the young ones get those backward. I let a lot of small things go in my day, but never a man who preyed on the weak, and I'd tell you the same, whatever oath you've sworn." } },
       choices = {
         { text = "The law must be kept in small things too.", next = "BACK", reply = "You've a new oath on you, I can tell. Wait till you've held a badge for forty years.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some small sins aren't worth the chain. Mercy keeps the peace.", next = "BACK", reply = "That's the lesson, and you've learned it faster than most. You'd have made a good marshal.", fx = { align = { order = -1 } } },
+        { text = "Some small sins aren't worth the chain. Mercy keeps the peace.", next = "BACK", reply = "You've learned the lesson faster than most. You'd have made a good marshal.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Marshal.", next = "BACK" },
       },
     },
@@ -239,7 +239,7 @@ P:NPC {
         { id = "jk_default", text = "And have Marshal Dughan hear I took a thief for him? I'd sooner eat the badge when it's back." },
       },
       choices = {
-        { text = "Your secret's safe.", next = "BACK", reply = "Thank you, and I'll not forget it. Dughan doesn't need to know everything.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "Your secret's safe.", next = "BACK", reply = "I'll not forget it. Dughan doesn't need to know everything.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "Pride's a poor reason to keep quiet.", next = "BACK", reply = "Maybe it is, but it's the only pride I've got left. Leave an old man that much.", fx = { affinity = -1, align = { order = 1 } } },
       },
     },
@@ -295,7 +295,7 @@ P:NPC {
         { id = "am_default", text = "Oil your blade every night, even when you're tired, and especially then, because the night you skip it is the night you'll need it." },
       },
       choices = {
-        { text = "Yes, Marshal.", next = "BACK", reply = "Good, and see you do. It's the only advice I'll give for free.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Yes, Marshal.", next = "BACK", reply = "See you do. It's the only advice I'll give for free.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll care for my blade my own way, Marshal.", next = "BACK", reply = "Your way, then, so long as you do it every night. Don't let it rust.", fx = { align = { order = -1 } } },
       },
     },
@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "It pleases me. Hold still.", next = "BACK", reply = "Holding still, and go gently with an old soldier. The ache's eased already.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "If the Light can't clear the fog, I won't waste it.", next = "BACK", reply = "Fair enough, and I'll not hold it against you. The Brothers gave up on it too, more politely.", fx = { align = { light = -1 } } },
+        { text = "If the Light can't clear the fog, I won't waste it.", next = "BACK", reply = "I'll not hold it against you. The Brothers gave up on it too, more politely.", fx = { align = { light = -1 } } },
         { text = "Then I'll pray for patience instead.", next = "BACK", fx = { trait = { pious = 1 } } },
       },
     },

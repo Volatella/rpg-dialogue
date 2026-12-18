@@ -204,7 +204,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pick up an axe or pick up a blade, and stop standing in my way." },
     { id = "dp_rep_wo", when = { rep = { faction = "Warsong Outriders", min = "Honored" } }, text = "The Outriders honour you. You fight like a true orc, whatever your blood." },
     { id = "g_default", text = "You stand in the Lumber Mill, {class}, so pick up an axe or pick up a blade, and do it fast." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Good, for the elves have not stopped shooting at my peons." },
+    { id = "g_back", when = { metBefore = true }, text = "Lok'tar, {class}. Good, for the elves have not stopped shooting at my peons." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "An Alliance dog in the mill. Speak, then, before my axe decides for me." },
     { id = "g_honored", when = { reputation = { faction = "Warsong Outriders", min = "honored" } }, text = "The Outriders know your name, and that means something here. Lok'tar, {class}." },
   },
@@ -487,7 +487,7 @@ P:NPC {
       narr = "She does not turn her head, but her grip on her glaive tightens.",
       lines = { { id = "xor_default", text = "For timber, they say, and to remind us that the forest is theirs for the taking. They killed Cenarius, and the Warsong under Hellscream were the ones who did it, so you will forgive me if I do not listen to their reasons." } },
       choices = {
-        { text = "Then fight them until not one remains.", next = "BACK", reply = "That is the Sentinel's way. Elune watches, and so do I.", fx = { align = { honor = -1 } } },
+        { text = "Then fight them until not one remains.", next = "BACK", reply = "So the Sentinels fight. Elune watches, and so do I.", fx = { align = { honor = -1 } } },
         { text = "Even orcs can change. Thrall seeks peace.", next = "BACK", reply = "Perhaps, but the Warsong do not, and they are the ones at our door.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -574,7 +574,7 @@ P:NPC {
         { id = "y_y_forest", text = "Some warriors want to cut the whole forest to the ground, so the elves have nothing left to fight for. Others say take what we need and no more. What do you say?" },
       },
       choices = {
-        { text = "Take only what we need.", next = "BACK", reply = "That is wise. Grom might not agree, but Thrall would.", fx = { align = { light = 1 } } },
+        { text = "Take only what we need.", next = "BACK", reply = "Wise words. Grom might not agree, but Thrall would.", fx = { align = { light = 1 } } },
         { text = "Cut it all. Let them weep.", next = "BACK", reply = "Hm. That is the old Warsong way. I am not sure I still believe in it.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

@@ -61,8 +61,8 @@ P:NPC {
         { id = "x4_kiro2_1", text = "Some say it, because our grandfathers marched in harness and nothing else. They also died young, {class}, which the songs leave out. Do you think a warrior shames his ancestors by wearing plate?" },
       },
       choices = {
-        { text = "No. The ancestors would want us alive.", next = "BACK", reply = "That is my whole craft in one breath. Tell it to Kiro, if you dare.", fx = { align = { honor = -1 } } },
-        { text = "Yes. Their way should be kept.", next = "BACK", reply = "Then go to Kiro, and come back to me when the first arrow finds you.", fx = { align = { honor = 1 } } },
+        { text = "No. The ancestors would want us alive.", next = "BACK", reply = "You have my whole craft in one breath. Tell it to Kiro, if you dare.", fx = { align = { honor = -1 } } },
+        { text = "Yes. Their way should be kept.", next = "BACK", reply = "Go to Kiro, and come back to me when the first arrow finds you.", fx = { align = { honor = 1 } } },
         { text = "Neither. It's a matter of the fight.", next = "BACK" },
       },
     },
@@ -217,7 +217,7 @@ P:NPC {
       lines = { { id = "ox_mithril_l", text = "That it is the most patient of metals, and so it suits a tauren well. Mithril will not be rushed and will not be bullied, and a smith who forces it gets a brittle plate and a lesson." } },
       choices = {
         { text = "Where is mithril found?", next = "ox_mithril2" },
-        { text = "Patience seems to be the root of every craft.", next = "BACK", reply = "It is, friend, and the Order teaches it before it ever teaches the hammer." },
+        { text = "Patience seems to be the root of every craft.", next = "BACK", reply = "At the root, friend, yes, and the Order teaches it before it ever teaches the hammer." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -451,7 +451,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Kelgruk across the way would say weapons, and he is wrong, and I tell him so every morning. Any fool can sharpen a bar of iron, but armor has to fit a living body that twists and breathes and falls off wolves." } },
       choices = {
         { text = "Armor, then. You've convinced me.", next = "BACK" },
-        { text = "I'd still rather have the axe. Something else.", next = "BACK", reply = "Then go and stand with Kelgruk, and see who mends your dents." },
+        { text = "I'd still rather have the axe. Something else.", next = "BACK", reply = "Stand with Kelgruk, then, and see who mends your dents." },
       },
     },
     practise = {
@@ -565,7 +565,7 @@ P:NPC {
     ugthok = {
       lines = { { id = "ug_default", text = "Ug'thok thinks he will be given a hammer of his own before I am, and he is wrong. He has the stronger arm, I will grant him that, but I have the better eye, and the master knows it." } },
       choices = {
-        { text = "A forge needs both.", next = "BACK", reply = "That is what the master says. He says it to stop us fighting, I think." },
+        { text = "A forge needs both.", next = "BACK", reply = "The master says the same. He says it to stop us fighting, I think." },
         { text = "My coin is on you. Something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -886,7 +886,7 @@ P:NPC {
     y_fault = {
       lines = { { id = "y_fault_d", text = "My father says the customer chooses. I say a seller should refuse when she knows better. Who is right, {class}?" } },
       choices = {
-        { text = "You are. Refuse when you know better.", next = "BACK", reply = "Then I will keep refusing, and Father can grumble.", fx = { align = { order = -1 } } },
+        { text = "You are. Refuse when you know better.", next = "BACK", reply = "Good. I'll keep refusing, and Father can grumble.", fx = { align = { order = -1 } } },
         { text = "Your father. Warriors make their own choices.", next = "BACK", reply = "Hm. He would like you.", fx = { align = { order = 1 } } },
       },
     },
@@ -959,7 +959,7 @@ P:NPC {
         { id = "x4_return2_1", text = "Some clans bury the weapon with the warrior, and some pass it down, and they argue about it at every funeral. What do you say, {class}?" },
       },
       choices = {
-        { text = "Pass it on. Let it keep fighting for the Horde.", next = "BACK", reply = "That is my own choice, mostly. A good axe should not rust in the dirt.", fx = { align = { honor = -1 } } },
+        { text = "Pass it on. Let it keep fighting for the Horde.", next = "BACK", reply = "I chose so myself, mostly. A good axe should not rust in the dirt.", fx = { align = { honor = -1 } } },
         { text = "Bury it with them. It's theirs in death.", next = "BACK", reply = "The old way, and a proud one. I sell fewer axes for it, but I understand it.", fx = { align = { honor = 1 } } },
         { text = "I'd let the family decide.", next = "BACK" },
       },

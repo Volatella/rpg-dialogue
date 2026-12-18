@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Things out past the Yorgen farm that I'll not describe, not even to a warrior, and I ran from them and I've not stopped running since. If you've a sword, you'll want it out before you go that way, and you'll want someone watching your back as well." } },
       choices = {
         { text = "I'll find whatever you saw and put an end to it.", next = "BACK", reply = "You'd go there, on purpose, with your eyes open? Then you're braver than me, and I hope you come back to tell me it's gone.", fx = { align = { honor = 1 } } },
-        { text = "I'll stay clear of the Yorgen farm. Some things aren't worth it.", next = "BACK", reply = "That's the wisest thing anyone's said to me since I came to this hill. Stay on the road and keep walking, and don't look at the barn.", fx = { align = { honor = -1 } } },
+        { text = "I'll stay clear of the Yorgen farm. Some things aren't worth it.", next = "BACK", reply = "Wisest thing anyone's said to me since I came to this hill! Stay on the road and keep walking, and don't look at the barn.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Jitters.", next = "BACK" },
       },
     },
@@ -104,7 +104,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "You're mad, or worse, and I don't want to know which. Please don't go near the Yorgen farm with that thing following you, because I can't take another shadow on that road." } },
       choices = {
-        { text = "I'll keep it away from you, Jitters.", next = "BACK", reply = "Thank you, oh thank you, and please keep it far away. I can't look at it without seeing the farm.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep it away from you, Jitters.", next = "BACK", reply = "Oh, please do, and keep it far away. I can't look at it without seeing the farm.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shadows follow me. Get used to it.", next = "BACK", reply = "Get used to it? I can't even get used to the trees. Please, just go the other way round the hill.", fx = { align = { light = -1 } } },
         { text = "Who are you hiding from?", next = "hiding" },
       },

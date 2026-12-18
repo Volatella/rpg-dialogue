@@ -54,7 +54,7 @@ P:NPC {
         { id = "x8_hex_1", text = "The goblins in the Windshear Crag, all of them at once, with a curse that makes their saws bloom into flowers. I'd need a master and ten years for that, but a girl can plan. Who would you hex, if you could?" },
       },
       choices = {
-        { text = "Nobody. Curses rebound on those who cast them.", next = "BACK", reply = "That's a shaman's answer, or someone's grandmother's. I'll be careful.", fx = { trait = { cautious = 1 } } },
+        { text = "Nobody. Curses rebound on those who cast them.", next = "BACK", reply = "Sounds like a shaman's answer, or someone's grandmother's. I'll be careful.", fx = { trait = { cautious = 1 } } },
         { text = "The Venture Company, starting with the foremen.", next = "BACK", reply = "Ha! Then we're allies, and when I'm a witch doctor, you'll get a discount on the hexes.", fx = { trait = { brave = 1 } } },
         { text = "What would flowering saws even do?", next = "x8_hex2" },
       },

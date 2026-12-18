@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened since you first stood on my island. I can see it in how you carry the blade." },
     { id = "g_windwatcher", when = { questActive = TODO_QUEST("The Windwatcher") }, text = "Still here? Bath'rah's a long way north, in the Alterac hills, and he's been waiting for a champion longer than you've been alive." },
     { id = "g_harlan_others", when = { class = "WARRIOR", thread = { id = "war_harlan", state = "resolved" } }, text = "There's the one who fights for the people behind them. The grate's open whenever you want it." },
-    { id = "g_harlan_good", when = { class = "WARRIOR", thread = { id = "war_harlan", state = "soured" } }, text = "Back again, and still good at it, I see. I hope you've found something worth the fighting since we spoke." },
+    { id = "g_harlan_good", when = { class = "WARRIOR", thread = { id = "war_harlan", state = "soured" } }, text = "The fighter returns, still good at it, I see. I hope you've found something worth the fighting since we spoke." },
   },
 
   notice = {
@@ -170,7 +170,7 @@ P:NPC {
       big = true,
       lines = { { id = "fa_default", text = "Both, on the same grate, though never on the same day, because Twiggy says the crowd turns ugly. A good fighter is a good fighter whatever banner they march under, and the sea doesn't care either way." } },
       choices = {
-        { text = "A fighter's worth has nothing to do with banners.", next = "BACK", reply = "That's the spirit this grate was built for, and it's rarer than you'd think on this island. Step up when you're ready, and the crowd will judge you by your blade alone.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "A fighter's worth has nothing to do with banners.", next = "BACK", reply = "This grate was built for that spirit, and it's rarer than you'd think on this island. Step up when you're ready, and the crowd will judge you by your blade alone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "My banner comes first, arena or no arena.", next = "BACK", reply = "Then fight for your banner, and fight hard, but leave the grudges outside the ring. In there, the only side you're on is your own, and the other fellow's swinging just as hard.", fx = { align = { order = 1 } } },
         { text = "Let me take this another way, Klannoc.", next = "BACK" },
       },

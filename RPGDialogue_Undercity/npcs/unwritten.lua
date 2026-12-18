@@ -172,7 +172,7 @@ P:NPC {
     ywho = {
       lines = { { id = "ywho_x", text = "Varimathras hands me the list at dawn, and I cry it until dusk. I've wondered why a dreadlord writes the Dark Lady's needs. Have you?" } },
       choices = {
-        { text = "The Dark Lady trusts him. So should you.", next = "BACK", reply = "Then I shall cry his words and keep my wondering for the quiet hours.", fx = { align = { order = 1 } } },
+        { text = "The Dark Lady trusts him. So should you.", next = "BACK", reply = "I shall cry his words and keep my wondering for the quiet hours.", fx = { align = { order = 1 } } },
         { text = "A demon's words deserve a second look.", next = "BACK", reply = "Hush. Not here, not so near the throne. But yes. Yes.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -238,7 +238,7 @@ P:NPC {
     hb_amends = {
       lines = { { id = "hb_a_default", text = "By calling only true things. The Dark Lady's needs are real, and her enemies are real, and when I tell the Forsaken to march, there is something worth marching against. Terenas never gave me that comfort." } },
       choices = {
-        { text = "And if her orders were ever wrong?", next = "BACK", reply = "Then I would still call them, {class}, and pray that they weren't. I've no other trade." },
+        { text = "And if her orders were ever wrong?", next = "BACK", reply = "I would still call them, {class}, and pray that they weren't. I've no other trade." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1458,7 +1458,7 @@ P:NPC {
     yagain = {
       lines = { { id = "yagain_x", text = "The Silver Hand casts us out and burns our kind on sight. And yet that lion was the best work of my life. Should I let it go, or should I stitch it again, for my own eyes, and hang it in the dark?" } },
       choices = {
-        { text = "Stitch it. Beauty doesn't belong to the Light.", next = "BACK", reply = "Then I shall, very quietly, and show nobody but you.", fx = { align = { light = -1 } } },
+        { text = "Stitch it. Beauty doesn't belong to the Light.", next = "BACK", reply = "I shall, very quietly, and show nobody but you.", fx = { align = { light = -1 } } },
         { text = "Let it go. That light isn't ours any more.", next = "BACK", reply = "Perhaps you're right. I'll sew bats and skulls like everyone else.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1608,7 +1608,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever feel cold?", next = "d2_sleep2" },
-        { text = "That's no way to rest.", next = "BACK", reply = "It is the way I am given. I do not mind it, mostly." },
+        { text = "That's no way to rest.", next = "BACK", reply = "It is no way, but it is the way I am given. I do not mind it, mostly." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

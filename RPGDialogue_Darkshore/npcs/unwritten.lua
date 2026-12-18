@@ -72,7 +72,7 @@ P:NPC {
     xlife = {
       lines = { { id = "xlife_default", text = "My sister went to the Sentinels and my brother to the druids. They both ask why I sit by the water while the world needs saving. I say somebody has to feed the people who save it." } },
       choices = {
-        { text = "Feeding people is its own kind of service.", next = "BACK", reply = "Thank you. Tell my sister that, if you ever meet her.", fx = { align = { honor = -1 } } },
+        { text = "Feeding people is its own kind of service.", next = "BACK", reply = "I wish more people thought so. Tell my sister that, if you ever meet her.", fx = { align = { honor = -1 } } },
         { text = "In times like these, everyone should take up arms.", next = "BACK", reply = "Perhaps. But I'd make a poor Sentinel and a worse corpse.", fx = { align = { honor = 1 } } },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
       },
       choices = {
         { text = "Go home. Your people need you.", next = "BACK", reply = "You're right, I know. I'll go. Someday, when I'm brave enough.", fx = { align = { honor = 1 } } },
-        { text = "Make your own home here. That's no betrayal.", next = "BACK", reply = "Thank you. I needed to hear someone say that.", fx = { align = { honor = -1 } } },
+        { text = "Make your own home here. That's no betrayal.", next = "BACK", reply = "I needed to hear someone say that. Truly.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "ka_default", text = "Your people and mine have old grudges, I know. I'd rather leave them in the old books where they belong. I'm only here to help." } },
       choices = {
         { text = "Old grudges have their reasons.", next = "BACK", reply = "They do. But I wasn't alive for any of them.", fx = { align = { order = 1 } } },
-        { text = "Then let's leave them there.", next = "BACK", reply = "Thank you. That's kinder than most.", fx = { align = { order = -1 } } },
+        { text = "Then let's leave them there.", next = "BACK", reply = "That's kinder than most would be, and I'm grateful.", fx = { align = { order = -1 } } },
       },
     },
     w_kaldorei = {
@@ -483,7 +483,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, traveller, and welcome back. The moon brought you to me again, and I am glad of the company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The festival moon brings everyone, it seems, and I'll ask you to honor the old ways properly this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here you are once more. The festival moon brings everyone, it seems, and I'll ask you to honor the old ways properly this time." },
     { id = "g_default", text = "Ishnu-alah, traveller. The festival moon has brought you to me." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The lanterns of Moonglade are lit once more, and I have walked back from the long sleep to stand among the living. Linger a while, and remember the old ways with me." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Elune smiles on those who remember." },

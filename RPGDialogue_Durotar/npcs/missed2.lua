@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the rows. Two seasons of work. Don't ruin them." },
     { id = "g_default", text = "Mind the rows, {class}. It took me two seasons to coax anything green out of this dirt, and I'll not have it trampled in an afternoon." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "You walk on the outside of your feet, young one. I know who teaches that, and I know you didn't come here for vegetables." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and you kept to the path this time. Harroc could learn from you." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, you kept to the path this time. Harroc could learn from you." },
   },
   notice = {
     { id = "n_stealth", cat = "stealth", when = { stealthed = true },
@@ -34,7 +34,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Jark pay you fairly?", next = "x4_buy2" },
-        { text = "That's a better trade than most.", next = "BACK", reply = "It is, and I've made worse ones to stay fed. A turnip never asked me to kill anybody." },
+        { text = "That's a better trade than most.", next = "BACK", reply = "Better than most, and I've made worse ones to stay fed. A turnip never asked me to kill anybody." },
         { text = "I'll buy some, if you sell. Something else.", next = "BACK" },
       },
     },
@@ -89,7 +89,7 @@ P:NPC {
         { id = "h_again2", text = "The weeds will wait, {class}, though not for long." },
       },
       choices = {
-        { text = "Farming this dirt takes real strength.", next = "BACK", reply = "It does. More than any battle I fought.", fx = { align = { honor = 1 } } },
+        { text = "Farming this dirt takes real strength.", next = "BACK", reply = "More than any battle I fought, and I fought plenty.", fx = { align = { honor = 1 } } },
         { text = "Farming is no work for a warrior.", next = "BACK", reply = "I was a warrior. Now I'm a farmer. Mind the rows.", fx = { align = { honor = -1 } } },
         { text = "Every other farm I've passed keeps pigs.", next = "pigs" },
         { text = "Bladeshadow isn't a farmer's name.", next = "name" },
@@ -410,8 +410,8 @@ P:NPC {
     jn_table2 = {
       lines = { { id = "jn_table2_l", text = "It isn't, but it's ours, and it was hard won. On Draenor we raided for our food, and in the camps we begged for it, so a feast we grew ourselves tastes better than any banquet I could describe." } },
       choices = {
-        { text = "The Horde should feed itself, and never raid again.", next = "BACK", reply = "That's the Warchief's hope, and mine. A full harvest is a quieter victory than any battle, and a longer one.", fx = { align = { light = 1 } } },
-        { text = "If the harvest fails, the Horde takes what it needs.", next = "BACK", reply = "That's the old Horde talking, and some days I fear you're right. Let's pray to the spirits the harvest never fails.", fx = { align = { light = -1 } } },
+        { text = "The Horde should feed itself, and never raid again.", next = "BACK", reply = "The Warchief hopes the same, and so do I. A full harvest is a quieter victory than any battle, and a longer one.", fx = { align = { light = 1 } } },
+        { text = "If the harvest fails, the Horde takes what it needs.", next = "BACK", reply = "There speaks the old Horde, and some days I fear you're right. Let's pray to the spirits the harvest never fails.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -17,10 +17,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and the League is glad of you, friend. Sit a moment; Arathor remembers those who fight for her." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend, and the League is glad of you. Sit a moment; Arathor remembers those who fight for her." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Reporting again? The basin won't win itself back, so tell me what you need and get to it." },
     { id = "g_default", text = "The League of Arathor stands ready, {class}. The basin won't win itself back, and the Defilers are digging in while we talk." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still standing, which is the first thing I ask of anyone I send to Arathi. What do you need?" },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, which is the first thing I ask of anyone I send to Arathi. What do you need?" },
     { id = "g_marks", when = { carrying = { 20559, min = 3 } }, text = "Those are Arathi marks in your pack, unless my eyes have gone. Each mark stands for a stretch of the basin we held for a while, and I'm glad to take them." },
     { id = "g_honored", when = { reputation = { faction = "League of Arathor", min = "honored" } }, text = "They speak your name at Trollbane Hall now, friend, and not just when they're counting the dead. Sit down a moment before you go back out." },
     { id = "g_horde_kills", when = { honorKills = { min = 500 } }, text = "You've the look of someone the Horde has learned to avoid on a battlefield. Arathi could use that look, if you've time for it." },
@@ -136,7 +136,7 @@ P:NPC {
         { id = "dd_default", text = "The basin is full of graves, Arathorian graves, some of them older than Stormwind's first stone. We find the barrows opened after the Defilers have held a point for a day, and nobody at the Hall wants to guess what the apothecaries took out of them." },
       },
       choices = {
-        { text = "Then we fight for the dead too, whatever they took.", next = "defilers_den", reply = "That's the Hall's own creed, and it's harder to keep than you'd think.", fx = { align = { order = 1 } } },
+        { text = "Then we fight for the dead too, whatever they took.", next = "defilers_den", reply = "The Hall's own creed, and harder to keep than you'd think.", fx = { align = { order = 1 } } },
         { text = "Graves are just dirt, whatever's taken. Fight for what the living need.", next = "defilers_den", reply = "Dirt, maybe, but whatever the Defilers dig out of it ends up on the field against us.", fx = { align = { order = -1 } } },
         { text = "Do you know what they took?", next = "defilers_den" },
       },
@@ -268,7 +268,7 @@ P:NPC {
         { id = "kn_default", text = "You've no need to, and I'd not blame you if you stayed home. But the Defilers are spreading their plague across the old forests too, and I'd sooner stop them in a human valley than in your own woods." },
       },
       choices = {
-        { text = "Any land poisoned is a wound to all. I'll come.", next = "BACK", reply = "That's a generous thing to say, and I'll not forget it, because few enough have come to Arathi out of anything but duty or plunder, and the League will be glad of you.", fx = { align = { light = 1 } } },
+        { text = "Any land poisoned is a wound to all. I'll come.", next = "BACK", reply = "Generous words, and I'll not forget it, because few enough have come to Arathi out of anything but duty or plunder, and the League will be glad of you.", fx = { align = { light = 1 } } },
         { text = "Then I'll fight there for Ashenvale's sake, not yours.", next = "BACK", reply = "I'll take your reasons and gladly, friend, because the Defilers' plague doesn't much care why you're standing in its way, only that you are.", fx = { align = { light = -1 } } },
         { text = "I'll think on it.", next = "BACK" },
       },
@@ -301,7 +301,7 @@ P:NPC {
         { id = "xl_default", text = "The League would take you, I expect, because the League takes anyone who'll stand on the Alliance's side of the field. I'd ask you to keep whatever you've got in that satchel away from the graves, though, because I've had enough of the dead being disturbed." },
       },
       choices = {
-        { text = "I'll respect the graves. They're not mine to use.", next = "BACK", reply = "Thank you, truly, because half the men in my company buried family in those graves, and they'll fight easier knowing you mean it.", fx = { align = { order = 1 } } },
+        { text = "I'll respect the graves. They're not mine to use.", next = "BACK", reply = "Half the men in my company buried family in those graves, and they'll fight easier knowing you mean it.", fx = { align = { order = 1 } } },
         { text = "War doesn't stop at a gravestone, emissary.", next = "BACK", reply = "Maybe not, but my men's grandfathers lie under those stones, and if you raise so much as a whisper there, you'll find the League's swords turned the wrong way.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -102,7 +102,7 @@ P:NPC {
         { id = "ar_default", text = "I keep telling myself the same thing! A gnome against five gnolls isn't a battle, it's a snack. Still, I keep thinking a braver servant would have held on to the parcel." },
       },
       choices = {
-        { text = "A braver servant would be dead. You're alive.", next = "BACK", reply = "That's a very kind way of putting it, and I'm going to write it down so I can read it to myself later. Alive is good, alive I can work with!", fx = { affinity = 2, align = { honor = -1 } } },
+        { text = "A braver servant would be dead. You're alive.", next = "BACK", reply = "Oh, what a kind way of putting it, and I'm going to write it down so I can read it to myself later. Alive is good, alive I can work with!", fx = { affinity = 2, align = { honor = -1 } } },
         { text = "You were trusted with it. You should have held on.", next = "BACK", reply = "I know, I know, and you needn't say it twice because I've said it to myself about a hundred times since. Master Theocritus will say it too, only louder and with sparks.", fx = { affinity = -1, align = { honor = 1 } } },
       },
     },
@@ -284,7 +284,7 @@ P:NPC {
       lines = { { id = "hpa_default", text = "The Hawk when you're shooting, which is always, and the Monkey when something's on you and you can't get away. The Cheetah comes at twenty, and it's lovely on the road from here to Stormwind, but if you forget to drop it before a fight you'll be dazed and on your back in the dirt." } },
       choices = {
         { text = "I'll stay in the Hawk and hit hard.", next = "BACK", reply = "Most do, and most of them are fine, until they aren't.", fx = { align = { order = -1 } } },
-        { text = "I'll switch as the fight changes.", next = "BACK", reply = "That's the harder habit and the better one, so practise it on wolves first.", fx = { align = { order = 1 } } },
+        { text = "I'll switch as the fight changes.", next = "BACK", reply = "The harder habit and the better one, so practise it on wolves first.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -775,7 +775,7 @@ P:NPC {
         { id = "tra_default", text = "Every day. Teaching's good work, but there's nothing like the sound of a pick biting into a fresh seam. One day I'll have this mine back and I'll do both." },
       },
       choices = {
-        { text = "Teaching others matters more than digging yourself.", next = "BACK", reply = "Maybe so, and I tell myself that every time a new apprentice swings a pick into their own foot. Still, somebody's got to show them how before they lose a toe.", fx = { align = { order = 1 } } },
+        { text = "Teaching others matters more than digging yourself.", next = "BACK", reply = "So I tell myself every time a new apprentice swings a pick into their own foot. Still, somebody's got to show them how before they lose a toe.", fx = { align = { order = 1 } } },
         { text = "Go dig, then. Let someone else teach.", next = "BACK", reply = "Ha, if only it were that easy! There's nobody else who'll teach out here with kobolds at the door, so it's me or nobody, and I'll not leave them to nobody.", fx = { align = { order = -1 } } },
       },
     },
@@ -882,7 +882,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! The peacebloom by the vineyard's flowering, and I've been waiting to show you the best patch." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the peacebloom, and say what you need. I'll teach you, but I'll not be cheerful about it today." },
     { id = "g_default", text = "Hello there! Mind the peacebloom by your boot, please; it's only just come up." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! The silverleaf's coming in nicely by the vineyard, if you've been looking." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, dear! The silverleaf's coming in nicely by the vineyard, if you've been looking." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "An herbalist! I can smell the earthroot on your gloves from here." },
   },
 
@@ -1072,7 +1072,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back. Let's see those wolf pelts; I'll wager your cuts are cleaner than last time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more skinning? I'll teach you the knife, since it's my duty, but don't expect a chat." },
     { id = "g_default", text = "Care to learn how to gather leather from slain beasts? Or do you need some new tools?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and you've been busy with the wolves, by the look of your sleeves." },
+    { id = "g_back", when = { metBefore = true }, text = "You've been busy with the wolves, by the look of your sleeves." },
     { id = "g_skin", when = { profession = "Skinning" }, text = "A skinner! Show me your knife, let's see if you've been keeping it sharp." },
   },
 
@@ -1368,7 +1368,7 @@ P:NPC {
       },
       choices = {
         { text = "Humans and dwarves should stand together always.", next = "BACK", reply = "Aye, that's my thinkin' too, an' it's why I'm out here teachin' human lads to shoot straight. Ironforge an' Stormwind are stronger together, an' the Horde knows it.", fx = { align = { order = 1 } } },
-        { text = "Every people should look after their own first.", next = "BACK", reply = "That's how ye lose wars, friend. If the Alliance had looked after its own first, there'd be orcs drinkin' in Ironforge right now, an' I'd rather not picture it.", fx = { align = { order = -1 } } },
+        { text = "Every people should look after their own first.", next = "BACK", reply = "Nae, friend, that's how ye lose wars. If the Alliance had looked after its own first, there'd be orcs drinkin' in Ironforge right now, an' I'd rather not picture it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

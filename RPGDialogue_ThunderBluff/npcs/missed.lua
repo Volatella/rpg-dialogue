@@ -31,7 +31,7 @@ P:NPC {
       lines = { { id = "x7_price_l", text = "I don't, friend, that's the beauty of it! I set a starting bid I would not be ashamed of and let the crowd tell me what it is worth, and the crowd is always cleverer than I am, though they are not always kinder." } },
       choices = {
         { text = "And when the crowd won't bid at all?", next = "x7_price2" },
-        { text = "I'd have priced that brass bird higher.", next = "BACK", reply = "Then you should have bid, friend, for the crowd did not agree with you. The crowd is always cleverer than I am, though not always richer." },
+        { text = "I'd have priced that brass bird higher.", next = "BACK", reply = "You should have bid, friend, for the crowd did not agree with you. The crowd is always cleverer than I am, though not always richer." },
         { text = "Let me ask you about something else, Stampi.", next = "BACK" },
       },
     },

@@ -19,10 +19,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Wonderful, because the drills are terrible listeners, and you're the only one who's ever laughed at the right places." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, wonderful, it's you! The drills are terrible listeners, and you're the only one who's ever laughed at the right places." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? Yes, I know the name, and no, I don't want to hear your joke about it, so let's just get to business." },
     { id = "g_default", text = "Yes, yes, I know the name, everyone has a joke about the name, and I've heard all of them, so let's skip ahead to the part where you help me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I've been talking to the drills all morning, and they're terrible listeners." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, good, company! I've been talking to the drills all morning, and they're terrible listeners." },
   },
 
   notice = {
@@ -484,7 +484,7 @@ P:NPC {
       lines = { { id = "xp_default", text = "I pray she does, every night the moon rises over this city of stone. It is strange to pray to her here; she looks just the same, but she feels further away." } },
       choices = {
         { text = "She's no further. Faith crosses any sea.", next = "BACK", reply = "Your faith shames my doubt, and gently. I will try to remember that tonight, when I look up at the moon above these stone roofs.", fx = { align = { light = 1 } } },
-        { text = "Prayers won't help him. Hands will.", next = "BACK", reply = "Then I am grateful for yours, and I think Elune will not mind sharing the work with them.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't help him. Hands will.", next = "BACK", reply = "I am grateful for yours, and I think Elune will not mind sharing the work with them.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -493,7 +493,7 @@ P:NPC {
       lines = { { id = "xh_default", text = "Is an old debt not enough? We stood together at Mount Hyjal, or so I am told, and I would help a human's brother if he came to me. If that is not enough, I can only say please, which is all I have left to offer." } },
       choices = {
         { text = "The Alliance is bound together. I'll go.", next = "BACK", reply = "You have my thanks, then, and my brother's when you reach him. We do not forget those who keep faith.", fx = { align = { order = 1 } } },
-        { text = "I'll go because you asked, not for any alliance.", next = "BACK", reply = "That is honest, and I value honesty above oaths. Go well, and tell my brother his worried sibling sent you.", fx = { align = { order = -1 } } },
+        { text = "I'll go because you asked, not for any alliance.", next = "BACK", reply = "Honest, and I value honesty above oaths. Go well, and tell my brother his worried sibling sent you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

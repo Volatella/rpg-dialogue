@@ -183,7 +183,7 @@ P:NPC {
         { id = "st_default", text = "And leave the lads' deaths guarding something I abandoned in the mud? I swore to protect what the caravan carried, and they swore the same. I won't have that." },
       },
       choices = {
-        { text = "An oath is an oath. You're right to keep it.", next = "BACK", reply = "Thank you. I'd begun to think I was the only one who still cared about the oath.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "An oath is an oath. You're right to keep it.", next = "BACK", reply = "Good. I'd begun to think I was the only one who still cared about the oath.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A dead watcher keeps no oaths. Save yourself.", next = "BACK", reply = "Save myself and leave the crates to the reeds? No, I'll stay, and if I die, I die keeping my word.", fx = { align = { honor = -1 } } },
         { text = "Who were the lads?", next = "lads" },
       },
@@ -319,7 +319,7 @@ P:NPC {
     mt_ch_safe = {
       lines = { { id = "mtchsafe_default", text = "Nothing in this swamp is safe, but she is safer here than anywhere else I know. Masat has taught her to hide in the reeds without a sound, and she does it better than any hunter, which frightens me more than it comforts me." } },
       choices = {
-        { text = "She'll make a fine scout one day.", next = "BACK", reply = "That is what Masat says, and I wish he would not say it where she can hear.", fx = { affinity = 1 } },
+        { text = "She'll make a fine scout one day.", next = "BACK", reply = "Masat says so too, and I wish he would not say it where she can hear.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -401,7 +401,7 @@ P:NPC {
       },
       choices = {
         { text = "Where are they keeping them?", next = "crystals_where" },
-        { text = "Some things are worth fighting for. I'll fetch them.", next = "BACK", reply = "Thank you, friend. They are only crystals to you, but to us they are memory, and memory is all we have.", fx = { align = { order = 1 }, affinity = 1, learn = { "draenethyst" } } },
+        { text = "Some things are worth fighting for. I'll fetch them.", next = "BACK", reply = "Elune guide you, friend. They are only crystals to you, but to us they are memory, and memory is all we have.", fx = { align = { order = 1 }, affinity = 1, learn = { "draenethyst" } } },
         { text = "Crystals are only stones. Your people matter more.", next = "BACK", reply = "I would not trade one of them for a crystal. But the crystals hold something of who we were.", fx = { align = { order = -1 }, learn = { "draenethyst" } } },
       },
     },
@@ -471,7 +471,7 @@ P:NPC {
         { id = "so_default", text = "They are loud, and they are strong, and they have not tried to drive us out, which is more than the swamp itself can say. I do not forget whose gate it was, but I have also seen what forgetting nothing does to a mind." },
       },
       choices = {
-        { text = "The Horde is not the Horde of the old war.", next = "BACK", reply = "It is not, and I see that every day, and I am grateful. But I remember all the same.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The Horde is not the Horde of the old war.", next = "BACK", reply = "No, and I see that every day, and I am grateful. But I remember all the same.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Some debts should never be forgotten.", next = "BACK", reply = "They should not, and I do not. But I keep my memories quiet, and the Horde keeps its peace.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -575,7 +575,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be brought back?", next = "mas_lost2" },
-        { text = "I've had to fight them in the marsh.", next = "BACK", reply = "Then you have struck at what were once our own. Magtoor still leaves food for them at the edge of the camp, and some mornings it is gone.", when = { minLevel = 35 } },
+        { text = "I've had to fight them in the marsh.", next = "BACK", reply = "You have struck at what were once our own, then. Magtoor still leaves food for them at the edge of the camp, and some mornings it is gone.", when = { minLevel = 35 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -601,8 +601,8 @@ P:NPC {
         { id = "h_again2", text = "I can talk and stitch at once." },
       },
       choices = {
-        { text = "Fine work deserves a price that honours the hands that made it.", next = "BACK", reply = "Thank you. Few who come through the swamp think about the hands at all.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell the tourist patterns at the good-pattern price.", next = "BACK", reply = "That is exactly why I keep the good patterns hidden, and I will keep them hidden from you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Fine work deserves a price that honours the hands that made it.", next = "BACK", reply = "Kindly said. Few who come through the swamp think about the hands at all.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Sell the tourist patterns at the good-pattern price.", next = "BACK", reply = "Exactly why I keep the good patterns hidden, and I will keep them hidden from you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "Where do the green scales come from?", next = "scales" },
         { text = "Where did you learn the craft?", next = "learned" },

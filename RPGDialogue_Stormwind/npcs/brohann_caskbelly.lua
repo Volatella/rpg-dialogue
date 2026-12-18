@@ -24,7 +24,7 @@ P:NPC {
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Sit if ye must, but I'll not be convertin' ye today." },
     { id = "g_op_robbers", when = { opinion = { topic = "explorers_league", stance = "grave_robbers" } }, text = "Here's the one who'd keep every tomb shut! Sit down, sit down; I'll convert ye yet, or I'll die tryin', which at my age is likely." },
     { id = "g_district", text = "Pull up a crate, {g:lad|lass}, if ye've a minute fer an old explorer." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Sit, sit. My knees have been tellin' me ye'd come." },
+    { id = "g_back", when = { metBefore = true }, text = "Sit, sit! My knees have been tellin' me ye'd come." },
     { id = "g_temple", when = { questActive = TODO_QUEST("In Search of The Temple") }, text = "The Swamp o' Sorrows, {g:lad|lass}. Find me that temple, an' mind the bogs." },
     { id = "g_tablets", when = { questActive = TODO_QUEST("Into The Temple of Atal'Hakkar") }, text = "The tablets, {name}. If these old bones could brave that swamp I'd be fightin' beside ye." },
     { id = "g_done", when = { questDone = TODO_QUEST("Into The Temple of Atal'Hakkar") }, text = "There's my partner in history! Sit down; I'll tell ye what the League said about it." },
@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "Stormwind should honour that debt properly.", next = "BACK", reply = "Ye've a good heart, friend. A few more tankards raised tae Ironforge in the Pig an' Whistle would be a start.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "Allies help each other. Nobody owes anyone.", next = "BACK", reply = "Maybe so, but tell that tae the lads who held the line at Grim Batol. Help's a fine word, but debt's the one that gets remembered.", fx = { align = { order = 1 } } },
+        { text = "Allies help each other. Nobody owes anyone.", next = "BACK", reply = "Aye, mebbe, but tell that tae the lads who held the line at Grim Batol. Help's a fine word, but debt's the one that gets remembered.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

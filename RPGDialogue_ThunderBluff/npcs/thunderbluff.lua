@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_chief", text = "The High Rise greets you, young one. The Earth Mother's wind blows strong up here, so stand firm." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "Tauren-born! The plains go with you wherever you walk; I see them in your step." },
     { id = "g_back", when = { metBefore = true }, text = "Good, you've come again. An old bull likes faces he knows." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, young one, and the wind on the High Rise has missed you. Come closer, and let an old bull see how the road has treated you." },
+    { id = "g_away", when = { away = 14 }, text = "Young one, it has been {away}, and the wind on the High Rise has missed you. Come closer, and let an old bull see how the road has treated you." },
     { id = "g_away_long", when = { away = { min = 60, levels = 5 } }, text = "It has been {away} since you stood on this rise, and you come back with more nicks in your armour than you left with. The Earth Mother has kept you, and I'm grateful to her for it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "When we first met you were a calf with a weapon, and now you stand like a warrior of the plains. I've lived long enough to know how rare that is." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The people of Thunder Bluff speak well of the help you've given them. That is the truest honour our tribes can give, and you've earned it." },
@@ -153,7 +153,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Humility, mostly, and gratitude. {pet} walks beside you as an equal, I see, and that is how the Earth Mother meant it to be, {class}." },
       },
       choices = {
-        { text = "Humility and thanks. I'll remember both on every hunt.", next = "BACK", reply = "Then the herds will thank you, and so will I. The plainstriders near Bloodhoof Village have grown too many this year, if you are looking for a hunt.", fx = { align = { light = 1 } } },
+        { text = "Humility and thanks. I'll remember both on every hunt.", next = "BACK", reply = "The herds will thank you, and so will I. The plainstriders near Bloodhoof Village have grown too many this year, if you are looking for a hunt.", fx = { align = { light = 1 } } },
         { text = "The hunt teaches strength, Chieftain, nothing more.", next = "BACK", reply = "Strength is part of it, and the beasts teach that lesson hard. But a strong hunter who forgets gratitude soon finds the plains have nothing left to give him.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Chieftain.", next = "BACK" },
       },
@@ -175,7 +175,7 @@ P:NPC {
         { id = "xmage_default", text = "We don't fear it, but we remember. Our oldest stories say that magic once tore the world in two, and the tauren learned to live with the land instead of above it, so forgive us if we watch the arcane with an old people's caution." },
       },
       choices = {
-        { text = "Caution is wise. I'll study it with care.", next = "BACK", reply = "Then the land will be safer for your learning, and the tauren will learn to trust you. Come and tell me what the spirits say to you; I am too old to stop being curious.", fx = { align = { order = 1 } } },
+        { text = "Caution is wise. I'll study it with care.", next = "BACK", reply = "The land will be safer for your learning, and the tauren will learn to trust you. Come and tell me what the spirits say to you; I am too old to stop being curious.", fx = { align = { order = 1 } } },
         { text = "Old stories shouldn't bind new learning.", next = "BACK", reply = "Perhaps they shouldn't, but they should be heard, as an old bull is heard by the young. The stories are old because they were true once.", fx = { align = { order = -1 } } },
         { text = "How did the tauren come to Mulgore?", next = "mulgore" },
       },
@@ -479,7 +479,7 @@ P:NPC {
       },
       choices = {
         { text = "Lady Proudmoore kept faith once. Give her people the same.", next = "BACK",
-          reply = "That is what I tell the council, and what Thrall tells the orcs, and some days only the two of us are listening. Still, a herd that never trusts the grass again will starve on good land.",
+          reply = "I tell the council the same, and what Thrall tells the orcs, and some days only the two of us are listening. Still, a herd that never trusts the grass again will starve on good land.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { humans = "forgive" } } },
         { text = "Northwatch spills tauren blood. Answer it with the spear.", next = "BACK",
           reply = "The spear has its season, and I won't pretend it never comes. But I've buried enough braves to know that a war started for pride is the kind that never finishes.",
@@ -581,7 +581,7 @@ P:NPC {
         { id = "cbl2_default", text = "It is quick when every tribe pulls on the same rope. That is the true work of Thunder Bluff, young one. The lodges stand because the Bloodhoof, the Runetotem and even the Grimtotem once lifted beside one another." },
       },
       choices = {
-        { text = "Even the Grimtotem? That's hard to picture.", next = "BACK", reply = "It is hard for me to remember, some days. But I will not pretend it never happened.", fx = { affinity = 1 } },
+        { text = "Even the Grimtotem? That's hard to picture.", next = "BACK", reply = "Hard for me to remember, some days. But I will not pretend it never happened.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -620,7 +620,7 @@ P:NPC {
         { id = "dd_grimtotem_gt", when = { origin = "tauren_grimtotem_born" }, text = "You of all people know what it costs. You were born among them and chose the Bloodhoof, and now you have spilled the blood of the tribe that raised you. I hope you have someone to sit with when the nights are long." },
       },
       choices = {
-        { text = "They chose their path. I won't mourn them.", next = "BACK", reply = "That is a warrior's answer, and I gave it myself, when I was young and the centaur were at our heels. Age has taught me to mourn even those I would fight again.", fx = { align = { honor = -1 } } },
+        { text = "They chose their path. I won't mourn them.", next = "BACK", reply = "A warrior's answer, and I gave it myself, when I was young and the centaur were at our heels. Age has taught me to mourn even those I would fight again.", fx = { align = { honor = -1 } } },
         { text = "I take no joy in it. I hope the rest come home.", next = "BACK", reply = "You understand what I am trying to do, and why it is so heavy. Keep that hope; there are few enough of us who carry it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Does Magatha know who leads those raids, Chieftain?", next = "dd_grimtotem2" },
       },
@@ -642,7 +642,7 @@ P:NPC {
       },
       choices = {
         { text = "There's no way back. I want only vengeance on the Scourge.", next = "BACK", reply = "I understand that anger, and I would never ask you to let go of what the Scourge did. Only don't let vengeance be all that remains of you, for that is what the Lich King would want.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "If there's a cure, I'll take it gladly.", next = "BACK", narr = "He lays one enormous hand on your shoulder, careful of the bone beneath the cloth.", reply = "Then I hope it comes, and that the Earth Mother is the one who sends it. Until then, you have a home here, whatever you are.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "If there's a cure, I'll take it gladly.", next = "BACK", narr = "He lays one enormous hand on your shoulder, careful of the bone beneath the cloth.", reply = "May it come, and may the Earth Mother be the one who sends it. Until then, you have a home here, whatever you are.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "The other tribes must not all agree with you.", next = "forsaken_tribes" },
       },
     },
@@ -653,7 +653,7 @@ P:NPC {
     paladin = {
       lines = { { id = "pa_default", text = "The Light burns you, they say, and you carry it anyway. I don't understand the Light; the tauren never needed it. But I understand a warrior who takes up a burden that hurts him because he thinks it right, and I won't mock you for it." } },
       choices = {
-        { text = "It's right, and I need no better reason.", next = "BACK", reply = "Then the Light has chosen well, and so have you. A warrior who carries pain for what is right walks taller than any who walk free of it.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "It's right, and I need no better reason.", next = "BACK", reply = "The Light has chosen well, and so have you. A warrior who carries pain for what is right walks taller than any who walk free of it.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "It's useful. The pain is a fair price.", next = "BACK", reply = "A hard bargain, and an honest one, and I respect your saying so plainly. May it never cost you more than you are willing to pay.", fx = { align = { light = -1 } } },
       },
     },
@@ -872,7 +872,7 @@ P:NPC {
     { id = "g_overheard", when = { overheard = "ex_hamuul_magatha" }, text = "You heard Magatha and me, I think. Her words are sharp, but the wind carries them away in time, as it carries all things." },
     { id = "g_rise", text = "Peace, traveller, and may the Earth Mother keep you. You're on Elder Rise, so speak softly; the old ones are thinking." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Another druid! Come, come; every one of you is a gift, when not so long ago there were none of us at all." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, traveller, and I'm glad to see you back on Elder Rise. Sit, and tell me what the wild places showed you." },
+    { id = "g_away", when = { away = 14 }, text = "Welcome, traveller. You were gone {away}, and I'm glad to see you back on Elder Rise. Sit, and tell me what the wild places showed you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since we last spoke, and I can see it as plainly as a sapling grown to an oak. It gladdens an old druid's heart." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone on the rises spoke very warmly of you, and kindness travels quickly in a city this small. It's good to hear it of you." },
   },
@@ -957,7 +957,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_wc_default", text = "You did what his own disciples could not, and what I could not either. Naralex was a night elf of the Circle who went into the Emerald Dream to make the Barrens green again, and the Dream turned to nightmare around him, so every young druid should know his story before trying to bend the land." } },
       choices = {
-        { text = "Some things in nature shouldn't be forced, however good the cause.", next = "BACK", reply = "That is the lesson I took from Naralex, and it cost him dearly. Even the best of hearts can drown when it reaches too far into the Dream.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Some things in nature shouldn't be forced, however good the cause.", next = "BACK", reply = "I took that lesson from Naralex, and it cost him dearly. Even the best of hearts can drown when it reaches too far into the Dream.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Naralex was right to try. Caution never healed anything.", next = "BACK", reply = "He was, and I honor him for it, though it cost him and his followers so much. Courage and caution must walk together, or one of them falls.", fx = { align = { order = -1 } } },
         { text = "You must have known Naralex yourself.", next = "xcl_wc2" },
       },
@@ -971,7 +971,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Some will be wary; the Light and the dead are both strangers to us. But I learned from a teacher who saw past what I was, and I would be a poor student if I did not do the same for you." } },
       choices = {
         { text = "Thank you, Arch Druid. I'll be worthy of that.", next = "BACK", reply = "You are already more worthy than you know, simply by coming here. My teacher was patient with me, and I can be patient with you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I don't need the druids' acceptance, Arch Druid.", next = "BACK", reply = "Then I will not press it on you. But the druids accept whom they will, and you may find yourself welcome whether you seek it or not.", fx = { align = { light = -1 } } },
+        { text = "I don't need the druids' acceptance, Arch Druid.", next = "BACK", reply = "I will not press it on you. But the druids accept whom they will, and you may find yourself welcome whether you seek it or not.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -979,8 +979,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Mine asks the green world to lend its strength, and it does, so long as I remember to thank it. Yours, as I understand it, comes from belief itself, which seems a stranger and lonelier thing to carry. I don't think either is wrong, but I do wonder sometimes who answers you when you pray." } },
       choices = {
-        { text = "Every healing borrows from something. I try to give back.", next = "BACK", reply = "That is wisdom, and the green world honors it. Give back as you take, and your healing will grow deeper with the seasons.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Nothing answers me but my own will, and I prefer it so.", next = "BACK", reply = "Then I hope your will is strong, because it must carry you alone. The green world, at least, answers anyone who asks it kindly.", fx = { align = { light = -1 } } },
+        { text = "Every healing borrows from something. I try to give back.", next = "BACK", reply = "Wisely said, and the green world honors it. Give back as you take, and your healing will grow deeper with the seasons.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Nothing answers me but my own will, and I prefer it so.", next = "BACK", reply = "Your will had better be strong, because it must carry you alone. The green world, at least, answers anyone who asks it kindly.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1000,7 +1000,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "We try, though the goblins and the gnolls make it harder every season. {pet} is healthy and calm, I see, and the Earth Mother's blessing shows in the care you've given it." },
       },
       choices = {
-        { text = "I'll take only what the tribe needs, Arch Druid.", next = "BACK", reply = "Then the land will be greener for your passing. The Barrens need more hunters like you, and fewer goblins.", fx = { align = { light = 1 } } },
+        { text = "I'll take only what the tribe needs, Arch Druid.", next = "BACK", reply = "The land will be greener for your passing. The Barrens need more hunters like you, and fewer goblins.", fx = { align = { light = 1 } } },
         { text = "The plains are wide. A few more won't matter.", next = "BACK", reply = "A few from you, a few from every other hunter, and soon there are none. The plains are wide, but they are not endless, and the herds remember.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1011,7 +1011,7 @@ P:NPC {
         { id = "xmage_default", text = "He spoke of little else when he spoke of the past, because it was the Highborne's hunger for magic that drew the Burning Legion into the world. He doesn't hate mages, as far as I know, but he taught me that every power asks for something back, and the arcane asks more than most." },
       },
       choices = {
-        { text = "Then I'll pay its price carefully, Arch Druid.", next = "BACK", reply = "That is all any of us can do, and more than the Highborne ever did. Keep your eyes on what it asks of you, and you'll see the cost before it comes due.", fx = { align = { order = 1 } } },
+        { text = "Then I'll pay its price carefully, Arch Druid.", next = "BACK", reply = "None of us can do more, and more than the Highborne ever did. Keep your eyes on what it asks of you, and you'll see the cost before it comes due.", fx = { align = { order = 1 } } },
         { text = "I'll take the power and pay whatever it costs.", next = "BACK", reply = "The Highborne said much the same, and the world still bears their scars. I hope your cost is smaller than theirs, for all our sakes.", fx = { align = { order = -1 } } },
         { text = "What did Malfurion teach you?", next = "taught" },
       },
@@ -1023,7 +1023,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "No, and I won't soften it now that the thing stands before me, because the Circle exists to heal what demons and their servants broke. You may walk Thunder Bluff under Cairne's peace, but in Moonglade the druids would see only what is standing at your side." },
       },
       choices = {
-        { text = "Then I'll keep clear of Moonglade. That much is fair.", next = "BACK", reply = "It is fair, and kind, and I'm grateful you see it so. Thunder Bluff is wide enough for you, even if Moonglade is not.", fx = { align = { light = 1 } } },
+        { text = "Then I'll keep clear of Moonglade. That much is fair.", next = "BACK", reply = "Fair, and kind, and I'm grateful you see it so. Thunder Bluff is wide enough for you, even if Moonglade is not.", fx = { align = { light = 1 } } },
         { text = "Their loss. Power is a tool, and only fools fear tools.", next = "BACK", reply = "Power is a tool, as you say, but the hand matters more than the tool. The Circle has seen too many hands in its time to trust yours on your word alone.", fx = { align = { light = -1 } } },
         { text = "What's the most important lesson you learned?", next = "lesson" },
       },
@@ -1034,8 +1034,8 @@ P:NPC {
         { id = "xrogue_default", text = "That a soft step serves a thief and a guardian equally well. The Cenarion Circle keeps out of sight to watch over the wild, and I'd ask you to think about what yours watch over." },
       },
       choices = {
-        { text = "My shadows will watch over those who need them.", next = "BACK", reply = "Then the Circle would understand you better than you might think. Watch well, and let the shadows serve the living.", fx = { align = { light = 1 } } },
-        { text = "What I watch over is me. Nobody else will.", next = "BACK", reply = "That is a lonely watch to keep, and a long one. I hope someday you find someone else worth watching over.", fx = { align = { light = -1 } } },
+        { text = "My shadows will watch over those who need them.", next = "BACK", reply = "The Circle would understand you better than you might think. Watch well, and let the shadows serve the living.", fx = { align = { light = 1 } } },
+        { text = "What I watch over is me. Nobody else will.", next = "BACK", reply = "A lonely watch to keep, and a long one. I hope someday you find someone else worth watching over.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1201,10 +1201,10 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll take it, and let the elves stare.", next = "d_road",
-          reply = "Good, and wear it calmly, because the staring stops sooner when it gets nothing back. The first tauren moonkin I saw in Nighthaven made a priestess drop her lantern, and I've never laughed so hard.",
+          reply = "Wear it calmly, because the staring stops sooner when it gets nothing back. The first tauren moonkin I saw in Nighthaven made a priestess drop her lantern, and I've never laughed so hard.",
           fx = { affinity = 1, align = { order = -1 } } },
         { text = "The bear and the cat are ours. I'll leave the moon to the elves.", next = "d_road",
-          reply = "That's a choice, and a respectful one, and nobody in Moonglade will think less of you for it. Innervate and the old storms are still yours, whichever shape you keep.",
+          reply = "A choice, and a respectful one, and nobody in Moonglade will think less of you for it. Innervate and the old storms are still yours, whichever shape you keep.",
           fx = { align = { order = 1 } } },
         { text = "Did you ever take the moonkin's shape?", next = "d_moonkin2" },
       },
@@ -1454,7 +1454,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Balance in all things, friend, and that includes the manners you bring into this city." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Welcome, young druid. Keep your mind clear and your heart strong, and the Great Balance will keep a place for you." },
     { id = "g_other", when = { ["not"] = { class = "DRUID" } }, text = "Balance in all things, friend, as the Earth Mother keeps it between sun and moon. Even in a city built on cliffs." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, friend, and I hope you kept your balance out there. Come and tell me how the land is faring." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away}, friend! I hope you kept your balance out there. Come and tell me how the land is faring." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told one of your words was found false here in the city. Balance is practised daily, friend, and honesty is part of the practice." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "There is no place in the Great Balance for what you call up, and I won't pretend otherwise on Elder Rise. Speak, but speak quietly." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The cubs I teach will one day heal land that demons have burned. I would rather they didn't learn your craft by watching you." },
@@ -1496,7 +1496,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "There is in everything, though some people try hard to forget it. I'm told a priest can heal with one hand and wound with the other, and that the shadow costs something every time it's used. Practise the mending more often than the wounding, and I think you'll keep your footing." } },
       choices = {
-        { text = "Then I'll mend more than I wound, Turak.", next = "BACK", reply = "Then I think you'll keep your footing, and your soul too. Mend more than you wound, and you will be welcome at every fire.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll mend more than I wound, Turak.", next = "BACK", reply = "You'll keep your footing, I think, and your soul too. Mend more than you wound, and you will be welcome at every fire.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll use whichever hand the fight needs.", next = "BACK", reply = "A fighter's answer, and fair enough in a fight. Only remember which hand you reach for first, because one grows stronger than the other.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1528,7 +1528,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember my place in it, then.", next = "BACK", reply = "That's all the balance asks, and more than most remember. Keep your place, and the arcane will keep its own.", fx = { align = { order = 1 } } },
-        { text = "Balance is for druids. I'll take what I need.", next = "BACK", reply = "Then the balance will take what it needs back, in its own time. I only hope you're ready to pay when it comes for you.", fx = { align = { order = -1 } } },
+        { text = "Balance is for druids. I'll take what I need.", next = "BACK", reply = "The balance will take what it needs back, in its own time. I only hope you're ready to pay when it comes for you.", fx = { align = { order = -1 } } },
         { text = "What do you mean by the Great Balance?", next = "balance" },
       },
     },
@@ -1539,7 +1539,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Balance is practised daily, like any honest craft, and I watch you practise it now, holding that servant still at your side while it watches my students. Perhaps you understand balance better than they do, then, but if you ever let go, the balance will set itself right, and you won't like how." },
       },
       choices = {
-        { text = "I'll hold it, Turak, every day, however hard it pulls.", next = "BACK", reply = "That's the hardest discipline I've ever heard of, and you carry it every day. I hope your hands never tire.", fx = { align = { order = 1 } } },
+        { text = "I'll hold it, Turak, every day, however hard it pulls.", next = "BACK", reply = "The hardest discipline I've ever heard of, and you carry it every day. I hope your hands never tire.", fx = { align = { order = 1 } } },
         { text = "The balance can look after itself. I have other concerns.", next = "BACK", reply = "It will, and that's my warning. You may not like what it looks like when it does.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1665,7 +1665,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll face it squarely and win it fairly.", next = "d_road",
-          reply = "That's the heart part of the lesson, and it's the half most cubs forget. Root it before it reaches you, and keep your feet under you.",
+          reply = "You've found the heart of the lesson, and it's the half most cubs forget. Root it before it reaches you, and keep your feet under you.",
           fx = { align = { honor = 1 } } },
         { text = "Roots and running. Fairness won't beat a moonkin.", next = "d_road",
           reply = "Ha! That's the body part, and I won't pretend I didn't do exactly the same. Win it however the balance allows, but thank its spirit afterwards.",
@@ -1757,7 +1757,7 @@ P:NPC {
           reply = "Perhaps it should, and Hamuul would agree with you over tea. The elves in Moonglade would not, and they've kept that door ten thousand years.",
           fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "Every people has its own path. This one's yours.", next = "BACK",
-          reply = "That's a generous thing to say, and I'll take it as it's meant. Walk your own path well, friend, and the Earth Mother will see it.",
+          reply = "A generous thing to say, and I'll take it as it's meant. Walk your own path well, friend, and the Earth Mother will see it.",
           fx = { affinity = 1, align = { order = 1 }, opinion = { druids = "balance" } } },
         { text = "Let me take this another way, Turak.", next = "BACK" },
       },
@@ -2057,7 +2057,7 @@ P:NPC {
       },
       choices = {
         { text = "I hunt for the whole tribe, not just the Grimtotem.", next = "BACK", reply = "Well said, though the Bloodhoof would smile at that and forget it by supper. Every tribe, then, but the Grimtotem remember who hunts for them.", fx = { align = { order = 1 } } },
-        { text = "I hunt whatever threatens me. That's all that matters.", next = "BACK", reply = "That is the oldest lesson there is, child. Cairne's people would call it selfish, but the plains don't care what anyone calls anything.", fx = { align = { order = -1 } } },
+        { text = "I hunt whatever threatens me. That's all that matters.", next = "BACK", reply = "The oldest lesson there is, child. Cairne's people would call it selfish, but the plains don't care what anyone calls anything.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2255,7 +2255,7 @@ P:NPC {
       lines = { { id = "fk_default", text = "A little of what you've lost: the taste of things, the feel of the sun, perhaps, for a while. The old remedies were made for living flesh, but flesh is flesh, and I'm curious to see what they do to yours. Cairne calls it charity, and I let him." } },
       choices = {
         { text = "I'll take whatever you can give me.", next = "BACK", reply = "Good, child, a sensible answer from a corpse. Sit down, then, and let an old woman see what the herbs can do.", fx = { affinity = 2, align = { light = -1 } } },
-        { text = "I won't be your experiment, crone.", next = "BACK", reply = "Then go back to the Pools and play with your apothecaries. I'll find another curious corpse soon enough.", fx = { affinity = -2, align = { light = 1 } } },
+        { text = "I won't be your experiment, crone.", next = "BACK", reply = "Run along to the Pools and play with your apothecaries. I'll find another curious corpse soon enough.", fx = { affinity = -2, align = { light = 1 } } },
       },
     },
     grimtotem = {
@@ -2424,7 +2424,7 @@ P:NPC {
     { id = "g_inn", text = "In out of the wind with you. There's always room by my fire, and the Earth Mother never turned a traveller away." },
     { id = "g_home", when = { homeInn = { "Thunder Bluff", "Lower Rise" } }, text = "Your blanket's by the fire, love. I aired it out this morning." },
     { id = "g_away", when = { away = 14 }, text = "There you are, love! You've been gone {away}, and I kept your blanket aired the whole time, just in case." },
-    { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, love, and I'd started to worry myself sick over you. Sit by the fire, and I'll bring you a bowl before you say a word." },
+    { id = "g_away_long", when = { away = 60 }, text = "Gone {away}, love, and I'd started to worry myself sick over you. Sit by the fire, and I'll bring you a bowl before you say a word." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Everyone at the Cat and the Shaman is talking about how you've helped the city, and I couldn't be prouder if you were my own. Eat up, it's on me tonight." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I heard you left someone cross with you, love, and they came in here sulking about it. Make it right if you can, because a grudge spoils the stew." },
   },
@@ -2518,7 +2518,7 @@ P:NPC {
         { id = "xmage_default", text = "You'll do no such thing at my hearth! The stew is warm, and if it's gone cold it's because you've been talking instead of eating, so pick up that spoon and leave the fire to the fire." },
       },
       choices = {
-        { text = "Sorry, Pala. Your hearth, your rules.", next = "BACK", reply = "That's the spirit, and the stew will forgive you if you eat it quickly. Now pick up that spoon, child.", fx = { align = { order = 1 } } },
+        { text = "Sorry, Pala. Your hearth, your rules.", next = "BACK", reply = "Good child, and the stew will forgive you if you eat it quickly. Now pick up that spoon, child.", fx = { align = { order = 1 } } },
         { text = "A spell is quicker than waiting on your fire.", next = "BACK", reply = "Quicker, perhaps, and you'll still be eating outside if you try it. The fire's mine, and so is the stew.", fx = { align = { order = -1 } } },
         { text = "Do the Forsaken ever stay at your inn?", next = "forsaken" },
       },

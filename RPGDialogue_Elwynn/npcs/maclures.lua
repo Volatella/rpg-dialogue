@@ -71,7 +71,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They come up from the woods at night and dig under the trellis till it falls, and then they eat whatever's on the ground. Your {pet} looks like it could clear the low rows by itself, so let it, if you've the time." },
       },
       choices = {
-        { text = "I'll clear the boars and keep out of the feud.", next = "BACK", reply = "Fair enough, and I'll thank you for the boars. Keep out of the rest, it's none of yours.", fx = { align = { honor = 1 } } },
+        { text = "I'll clear the boars and keep out of the feud.", next = "BACK", reply = "I'll take the boars and be glad of it. Keep out of the rest, it's none of yours.", fx = { align = { honor = 1 } } },
         { text = "I'll drive them over to the Stonefield side.", next = "BACK", reply = "Ha! I like that, and the Stonefields would hate it. Send them every pig in the forest, for all I care.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "When the river runs uphill, and not a day before, because they called my father a thief and he went to his grave with it. You can pray all you like, but I'll not be the one who bends, and I've told my children the same." } },
       choices = {
         { text = "Grudges poison the living, Pa. Peace honors your father too.", next = "BACK", reply = "My father's honour is mine to keep, priest, not yours to bargain with. Pray for the Stonefields, if you like.", fx = { align = { light = 1 } } },
-        { text = "Your father's name deserves defending. Don't bend, Pa.", next = "BACK", reply = "That's the first sensible word I've had from a priest in years. I'll tell the children you said so.", fx = { align = { light = -1 } } },
+        { text = "Your father's name deserves defending. Don't bend, Pa.", next = "BACK", reply = "First sensible word I've had from a priest in years. I'll tell the children you said so.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -266,7 +266,7 @@ P:NPC {
       choices = {
         { text = "Wine should be sold for what it is, and no better.", next = "BACK", reply = "From this house it is. Pa would sooner pour it on the ground than lie about it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the wine; folk here can't tell Maclure from vinegar.", next = "BACK", reply = "They can, and they'd tell Pa, and I'd never hear the end of it.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Peace is worth pouring for, Joshua.", next = "BACK", reply = "Thank you, and I wish more folk felt the same, Pa especially. Have a glass and forget the feud for a moment.", fx = { align = { light = 1 } } },
+        { text = "Peace is worth pouring for, Joshua.", next = "BACK", reply = "I wish more folk felt the same, Pa especially. Have a glass and forget the feud for a moment.", fx = { align = { light = 1 } } },
         { text = "Your father's right to grumble. The Stonefields cause trouble.", next = "BACK", reply = "He'd be glad to hear you say it, so do me a kindness and don't. He's loud enough already.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -278,7 +278,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "My family distrusts the Stonefields, the Defias, the weather and the price of grain, and warlocks are well down the list. That creature of yours might climb it, mind, if it keeps hanging about the casks, but I judge a customer by coin and manners, and you've both, so far." },
       },
       choices = {
-        { text = "Then I'll keep my manners, Joshua.", next = "BACK", reply = "Good, and I'll keep pouring as long as you do. That's the only rule at this table.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll keep my manners, Joshua.", next = "BACK", reply = "I'll keep pouring as long as you do. That's the only rule at this table.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Manners are cheap. Coin's what you really want.", next = "BACK", reply = "Coin's what keeps the vines watered, but manners are what keep Pa from coming out with the pitchfork. Mind both.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Joshua?", next = "BACK" },
       },
@@ -287,7 +287,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Pa would say blood and stubbornness, but I'd say pruning, because a vine left to itself grows wood instead of fruit. It seems cruel while you're cutting it back, but the harvest says otherwise." } },
       choices = {
-        { text = "A careful hand makes a better vine. Prune it well.", next = "BACK", reply = "That's the whole secret, and I'd not have guessed a druid would say it. Come by at harvest and see.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "A careful hand makes a better vine. Prune it well.", next = "BACK", reply = "The whole secret, aye, and I'd not have guessed a druid would say it. Come by at harvest and see.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A vine left wild has its own worth. Harvests aren't everything.", next = "BACK", reply = "They're not everything, I'll grant, but they're what feeds the family. Pa would never forgive a wild vine.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -318,7 +318,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "He does, and the one night he came up two short it was my brother Billy who'd taken them to the Stonefields, which caused more trouble than a Defias raid. If you ever see Billy with a bottle, I'd be grateful if you didn't tell Pa." } },
       choices = {
         { text = "I won't lie to your Pa if he asks me.", next = "BACK", reply = "I'd not ask you to lie, only to forget a bit. Pa's got enough to shout about.", fx = { align = { honor = 1 } } },
-        { text = "Your secret's safe. What Pa doesn't know won't hurt.", next = "BACK", reply = "Thank you, and Billy will thank you too, though he'll never know why. It's better that way.", fx = { align = { honor = -1 } } },
+        { text = "Your secret's safe. What Pa doesn't know won't hurt.", next = "BACK", reply = "Billy would be grateful too, though he'll never know why. It's better that way.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

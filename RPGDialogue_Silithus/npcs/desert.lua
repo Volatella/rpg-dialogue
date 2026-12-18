@@ -107,7 +107,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The stones give shade, so the scorpids and the worms come, and I would rather turn them gently away than spill blood among the graves. Your {pet} is at ease here, I see, which tells me it understands that this ground is to be walked gently." },
       },
       choices = {
-        { text = "No blood among the graves. I'll hunt elsewhere.", next = "BACK", reply = "Thank you, hunter, and the dead thank you too, in whatever way the dead still can.", fx = { align = { light = 1 } } },
+        { text = "No blood among the graves. I'll hunt elsewhere.", next = "BACK", reply = "The dead are grateful too, hunter, in whatever way the dead still can.", fx = { align = { light = 1 } } },
         { text = "A beast's a beast. I hunt wherever the prey is.", next = "BACK", reply = "Then hunt, but not here, I beg you, because I have washed enough blood from these stones to last me another age.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -286,7 +286,7 @@ P:NPC {
     priest = {
       lines = { { id = "p_default", text = "Would you? I've no prayers of my own that reach them, only Elune's, and they don't seem to hear her any more. Say what you like over them; it's the kindness that matters, not the words." } },
       choices = {
-        { text = "I'll pray them to rest, not cut them down.", next = "BACK", reply = "Thank you, and I think they will hear you, because a kindness spoken over the dead carries further than any blade.", fx = { affinity = 2, align = { light = 1 }, standing = { valors_rest = 2 } },
+        { text = "I'll pray them to rest, not cut them down.", next = "BACK", reply = "I think they will hear you, because a kindness spoken over the dead carries further than any blade.", fx = { affinity = 2, align = { light = 1 }, standing = { valors_rest = 2 } },
           journal = { first = "At Valor's Rest I prayed over the restless dead of Southwind, and Layo Starstrike stood beside me with his head bowed.",
                       third = "{name} prayed over the restless dead of Southwind at Valor's Rest, with Layo Starstrike beside them." } },
         { text = "If prayer fails, the blade will free them.", next = "BACK", reply = "If it comes to that, then make it quick and clean, and I will sing for them afterwards, so they do not go alone.", fx = { align = { light = -1 } } },
@@ -318,7 +318,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm free enough as I am. Leave my soul be.", next = "BACK", reply = "Then I will leave it be, and gladly. I tend those who ask for rest, and you are not asking.", fx = { align = { light = -1 } } },
-        { text = "Perhaps one day I'll ask you for that rest.", next = "BACK", reply = "Then I will be here, and I will not refuse you, whatever banner you walked under in your life before.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Perhaps one day I'll ask you for that rest.", next = "BACK", reply = "When that day comes, I will be here, and I will not refuse you, whatever banner you walked under in your life before.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Can we turn to something else, Layo?", next = "BACK" },
       },
     },
@@ -336,7 +336,7 @@ P:NPC {
     x_warlock_enemies = {
       lines = { { id = "xwe_default", text = "So the Twilight's Hammer would have said of the druids and sentinels they tortured at Southwind. I do not say you are like them, only that the reasoning sounds the same, and I hope you will think on it." } },
       choices = {
-        { text = "I'll think on it, Layo.", next = "BACK", reply = "That is all I ask of anyone, and more than most will give, so thank you for hearing a tired watcher out.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll think on it, Layo.", next = "BACK", reply = "That is all I ask of anyone, and more than most will give. Thank you for hearing a tired watcher out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their reasoning isn't my concern. My enemies are.", next = "BACK", reply = "Every cultist I have met reasoned that way, and I hope with all my heart that you are different from them in the end.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -555,7 +555,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Summoned things, mostly, and read from books that made my head hurt just to look at them. I was never one of the clever ones, you understand, but I heard the screaming at night, and that's when I knew it was time to leave." } },
       choices = {
-        { text = "You did right to leave. That took courage.", next = "BACK", reply = "Thank you, that's kind, though it didn't feel like courage, mostly it felt like running very fast and crying a bit.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You did right to leave. That took courage.", next = "BACK", reply = "That's kind, though it didn't feel like courage, mostly it felt like running very fast and crying a bit.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You were part of it, clever or not.", next = "BACK", reply = "I was, aye, and I stirred their pots and said nothing, and I'll carry that for the rest of my days in this cave.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "That's a dark story.", next = "BACK" },
       },
@@ -573,7 +573,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "To break it open, plain and simple. They said something old sleeps under the sand and that every crack in the earth lets a little more of its voice out, and I believed it until I heard that voice myself." } },
       choices = {
-        { text = "You were right to leave. Some voices should never be answered.", next = "BACK", reply = "Thank you for saying so, because some nights I still hear it, very faintly, and it helps to know I'm not mad for running.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You were right to leave. Some voices should never be answered.", next = "BACK", reply = "Some nights I still hear it, very faintly, and it helps to know I'm not mad for running.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. Maybe they should have listened harder.", next = "BACK", reply = "Please don't say that, not here, because that's exactly what the voice wanted me to think, and it nearly worked.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -693,7 +693,7 @@ P:NPC {
     hunted_westfall = {
       lines = { { id = "hw_default", text = "Ha! They think I'm hiding in a cave in Westfall, of all places, because that's what I let them overhear. Somewhere in Westfall there's a very confused band of cultists searching a very empty cave, and I hope it's raining." } },
       choices = {
-        { text = "Your secret's safe with me, hermit.", next = "BACK", reply = "Thank you, truly, and if you ever pass through Westfall, give my regards to the cultists in that empty cave.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Your secret's safe with me, hermit.", next = "BACK", reply = "Truly, I'm grateful, and if you ever pass through Westfall, give my regards to the cultists in that empty cave.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A secret like that is worth coin. Remember it.", next = "BACK", reply = "Oh, please don't, because it's the only thing keeping me alive, and I haven't any coin to make it worth your silence.", fx = { affinity = -2, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -916,11 +916,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' welcome! Grab a crate an' mind the monkey, friend, for I've a new glyph tae show ye." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend! Grab a crate an' mind the monkey, for I've a new glyph tae show ye." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Brann's still missin' an' I'm still busy, so tell me what ye want an' be quick." },
     { id = "o_mag_distant", when = { gossip = { topic = "magni", stance = "distant" } }, text = "Larksbane tells me ye think the king forgets his dwarves out here. Aye, well, I'd not say it in Ironforge, but I'll not argue with ye in this desert." },
     { id = "g_default", text = "Brann Bronzebeard's gone missing again, if ye're looking for him, and if ye're not, welcome." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Grab a crate, mind the monkey." },
+    { id = "g_back", when = { metBefore = true }, text = "Hullo! Grab a crate, mind the monkey." },
   },
 
   notice = {
@@ -1025,7 +1025,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Glyphs, mostly, carved by hands that weren't troll nor elf, and stonework that runs deeper than any shaft we've sunk. Whatever built under Silithus built big, and I'll wager my beard that's what the bugs are guarding." } },
       choices = {
         { text = "Some things are buried for good reason. Leave them be.", next = "BACK", reply = "Ye might be right, an' some nights I think so myself, but the League didnae send me here tae dig shallow.", fx = { align = { order = 1 } } },
-        { text = "Dig deeper. Whatever's down there should see daylight.", next = "BACK", reply = "That's the League talking, an' I couldnae agree more, though I'd like tae keep my beard while I'm about it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Dig deeper. Whatever's down there should see daylight.", next = "BACK", reply = "Now ye're talkin' like the League, an' I couldnae agree more, though I'd like tae keep my beard while I'm about it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1051,8 +1051,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Old ruins half under the sand, an' carvings on 'em that nae dwarf can read yet, which is the best kind. Ironforge won't send us so much as a pickaxe, so I'm prayin' it's somethin' grand enough tae make them sorry." } },
       choices = {
-        { text = "Some ruins are better left buried, Rutgar.", next = "BACK", reply = "Maybe so, an' I'll grant ye some things are buried for a reason, but how will we know which unless somebody digs?", fx = { align = { order = 1 } } },
-        { text = "Dig deep. The past belongs to whoever uncovers it.", next = "BACK", reply = "That's the League's own motto near enough, an' I'll raise a mug tae ye tonight for sayin' it.", fx = { align = { order = -1 } } },
+        { text = "Some ruins are better left buried, Rutgar.", next = "BACK", reply = "Aye, I'll grant ye some things are buried for a reason, but how will we know which unless somebody digs?", fx = { align = { order = 1 } } },
+        { text = "Dig deep. The past belongs to whoever uncovers it.", next = "BACK", reply = "The League's own motto near enough, an' I'll raise a mug tae ye tonight for sayin' it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1326,7 +1326,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Dragons dinnae waste their time on nothin', friend, so somethin' here is worth watchin'. I've seen bronze scales catch the sun over the Scarab Wall, an' I'd give a year's pay tae know what they're guardin'." } },
       choices = {
         { text = "Then we stand watch with them. Kalimdor is ours to defend.", next = "BACK", reply = "Aye, that's the spirit, though I'd ask the dragons first, because they look like they've been watching longer.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let the dragons worry about their own wall.", next = "BACK", reply = "Maybe so, friend, but if the wall falls, it won't just be their trouble, it'll be everybody's.", fx = { align = { honor = -1 } } },
+        { text = "Let the dragons worry about their own wall.", next = "BACK", reply = "Easy to say, friend, but if the wall falls, it won't just be their trouble, it'll be everybody's.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -208,7 +208,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "Quiet. Too quiet, because everyone's watching everyone and nobody says it. Some of the men want the Lieutenant to line us all up and question us one by one, and some say that's just what Kurzen would do." } },
       choices = {
         { text = "Question everyone. One traitor can kill the whole camp.", next = "BACK", reply = "You sound like half the camp, and maybe half the camp is right. But line us up like prisoners and you might lose more good men than one traitor ever could.", fx = { align = { light = -1 } } },
-        { text = "Find the traitor without treating every man like one.", next = "BACK", reply = "That's the hard way and the right one, I think, and the Lieutenant agrees. Keep your eyes open, though, because I can't watch every tent at once.", fx = { align = { light = 1 } } },
+        { text = "Find the traitor without treating every man like one.", next = "BACK", reply = "The hard way, and the right one, I think, and the Lieutenant agrees. Keep your eyes open, though, because I can't watch every tent at once.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! Sit by the fire, and tell me where you've been walking; I'd like to know you're still safe out there." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend! Sit by the fire, and tell me where you've been walking; I'd like to know you're still safe out there." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in camp! Where have you been walking, then? You'll forgive me if I ask, and if I'm curious about the answer." },
     { id = "g_default", text = "Sit down, friend, sit, the fire's the only dry place in this camp and you look like you've walked the river road." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Where have you been walking, then? Anything stirring out by the Colonel's camp?" },
@@ -371,7 +371,7 @@ P:NPC {
       lines = { { id = "tm_default", text = "Only that he told too many people where he was going and when, and talk travels in a camp like this. I'm not blaming him, mind, but if I'd been the one going in, I'd have kept my mouth shut." } },
       choices = {
         { text = "Thorsen trusted his comrades. That's no crime.", next = "BACK", reply = "You're right, and I'd never say different over his grave. He was a good man, and good men trust people, more's the pity.", fx = { align = { honor = 1 } } },
-        { text = "He should have trusted no one. That's how spies live.", next = "BACK", reply = "That's how I'd have done it, but then nobody ever called me a hero. Out here the quiet ones live longest, I reckon.", fx = { align = { honor = -1 } } },
+        { text = "He should have trusted no one. That's how spies live.", next = "BACK", reply = "I'd have done it that way, but then nobody ever called me a hero. Out here the quiet ones live longest, I reckon.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -429,10 +429,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad of it, though I'm sorry the shelves haven't grown since you left. You're one of the few who never complains." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, and I'm glad of the visit, though I'm sorry the shelves haven't grown since you left. You're one of the few who never complains." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm sorry about the prices, as always, but today I'm not very sorry, if I'm honest." },
     { id = "g_default", text = "Camp stores, such as they are. If you need it and I have it, it's yours for coin, and if I don't have it, it's probably in Booty Bay at twice the price." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I've still not restocked, before you ask." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, and I've still not restocked, before you ask." },
   },
 
   notice = {

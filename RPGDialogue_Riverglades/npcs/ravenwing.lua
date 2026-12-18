@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and your story still holds. That's rarer than you'd think, so sit, and we'll speak plainly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I've added a few more questions about you to my list, and I'll ask them all eventually." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I've added a few more questions about you to my list, and I'll ask them all eventually." },
     { id = "g_cold", text = "You're new. Where have you come from, and who sent you?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your story hasn't changed since last time, which is either a good sign or a well-practised one." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. I'll want to know where, eventually, but it can wait until you've had something to eat." },

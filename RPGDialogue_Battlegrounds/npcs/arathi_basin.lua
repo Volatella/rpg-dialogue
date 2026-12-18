@@ -418,12 +418,12 @@ P:NPC {
           text = "Good, a bow I can use. I could use someone who can watch the Lumber Mill ridge without falling asleep. What do you want?" },
       },
       again = {
-        { id = "xh_again2", text = "Back again? Then make it short; the ledger won't fill itself." },
+        { id = "xh_again2", text = "You need something, {class}? Then make it short; the ledger won't fill itself." },
         { id = "h_again", text = "Out with it; the ledger's three columns short and the riders keep coming." },
       },
       choices = {
         { text = "The League fights for Arathor's honour, not for plunder.", next = "BACK", reply = "That's the spirit of Stromgarde, and I'm glad someone still remembers it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Forget honour; the farms and the gold are what matter here.", next = "BACK", reply = "That's the Defilers' way of thinking, {class}, and we've buried plenty of them.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Forget honour; the farms and the gold are what matter here.", next = "BACK", reply = "The Defilers think the same, {class}, and we've buried plenty of them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How goes the fighting?", next = "fight" },
         { text = "The mill on the ridge looks important.", next = "mill" },
         { text = "Who commands the League here?", next = "xcommand" },
@@ -817,7 +817,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Not really, no, though they gave me a sword and told me to stand by the gate. I'd rather the horses didn't see me use it, if it's all the same to you." } },
       choices = {
         { text = "Everyone fights when their home is threatened.", next = "BACK", reply = "I suppose that's true, though I wish it weren't.", fx = { align = { order = 1 } } },
-        { text = "Leave the fighting to soldiers. Tend the horses.", next = "BACK", reply = "Thank you. That's what I'd rather do anyway.", fx = { align = { order = -1 } } },
+        { text = "Leave the fighting to soldiers. Tend the horses.", next = "BACK", reply = "Suits me, friend. That's what I'd rather do anyway.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -922,7 +922,7 @@ P:NPC {
       lines = { { id = "h_default", key = true, text = "I was a smith in Lordaeron before the Plague, and I am a smith in Arathi now, for the Dark Lady and the Defilers. The fire doesn't care whether my hands are warm, and neither does the iron." } },
       again = {
         { id = "h_again", text = "Talk while I work. I've blades to finish, and the Den's orcs don't wait politely for them." },
-        { id = "xh_again2", text = "Back again. The forge doesn't mind company, and neither do I, much." },
+        { id = "xh_again2", text = "You return, still warm. The forge doesn't mind company, and neither do I, much." },
       },
       choices = {
         { text = "You remember your old life?", next = "past" },

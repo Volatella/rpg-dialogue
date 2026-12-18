@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "And Durnholde is part of that?", next = "d2_synd3" },
-        { text = "A grudge passed from father to son.", next = "BACK", reply = "It is, and a grudge grows heavier every year it's carried." },
+        { text = "A grudge passed from father to son.", next = "BACK", reply = "Father to son, and a grudge grows heavier every year it's carried." },
       },
     },
     d2_synd3 = {
@@ -288,7 +288,7 @@ P:NPC {
         { id = "d2_steps2_1", text = "On a forty-six night, a man who walks crooked will stand too close to the bars when he turns. I have not done it yet, because I do not want to be free alone, and Drull is three doors down." },
       },
       choices = {
-        { text = "Wait. Help is coming.", next = "BACK", reply = "Then I will wait, though I will keep counting. Counting is cheaper than hope." },
+        { text = "Wait. Help is coming.", next = "BACK", reply = "Wait I shall, though I will keep counting. Counting is cheaper than hope." },
         { text = "Let me ask you something else.", next = "BACK" },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
       },
       choices = {
         { text = "How many went out this week?", next = "d2_window2" },
-        { text = "That's a clever thing to keep track of.", next = "BACK", reply = "It is the only thing I have to keep, so I keep it well." },
+        { text = "That's a clever thing to keep track of.", next = "BACK", reply = "Clever or not, it's the only thing I have to keep, so I keep it well." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

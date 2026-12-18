@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_sepulcher", text = "Speak quickly. The Sepulcher has enemies on every side, and I can spare little time from any of them." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the forest, are you? Report, and be brief." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You served the Scourge and you remember it; I can always tell, because the ones who remember never sit with their backs to a door. Good, so make that memory useful in this forest." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and our enemies made good use of every day of it. Report what you saw, and be brief." },
+    { id = "g_away", when = { away = 14 }, text = "You were gone {away}, and our enemies made good use of every day of it. Report what you saw, and be brief." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "When I first sent you into the forest you were barely worth the burial, and now you look like a proper weapon of the Dark Lady. Good, because I have four fronts to hold." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I'm told you cowed someone at the Sepulcher without a blade drawn. Fear is cheaper than steel, and I approve of cheap victories." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "One of your lies was found out here, I hear. I have enemies enough on every side, so I'll be watching to see which side you're on." },
@@ -412,7 +412,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still not rotted. Splendid; you're one of the few who doesn't make my reagents worse just by standing near them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still not rotted, I see. Splendid; you're one of the few who doesn't make my reagents worse just by standing near them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my workroom? Don't touch anything, and certainly not anything green, because I've little patience to spare in this damp." },
     { id = "g_lab", text = "Don't touch anything green, or anything that glows, or anything at all, really. The last deathguard who did is the stain by the door." },
     { id = "g_xcult", when = { origin = "forsaken_cult_remnant" }, text = "You were with the Cult before you died? Then you've seen what a properly made plague can do, so you'll understand why I'm so particular about my bottles." },
@@ -613,7 +613,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You may address me as Archmage, and you may be brief about it, because I'm in no mood for your company." },
     { id = "g_mage", text = "You may address me as Archmage, if you like. The Kirin Tor stopped doing so when I died, which I thought rude of them." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, good, it's you. You're the only one here who listens." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and nobody here has listened to a word I've said in all that time. Do sit down; I've been saving it all up for someone who still has ears." },
+    { id = "g_away", when = { away = 14 }, text = "For {away} nobody here has listened to a word I've said. Do sit down; I've been saving it all up for someone who still has ears." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round to your view not long ago. I could have used that talent when I warned Dalaran, because they certainly never listened to me." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone here spoke well of you, which in the Sepulcher is practically a public honour. I'm pleased to hear it, and I'm not easily pleased." },
   },
@@ -1109,7 +1109,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "Never, and it's a great comfort to me. A cat on a roof in Pyrewood hears more than any of my watchers, so if you'd care to spend a night up there, I'd make it worth your while." } },
       choices = {
-        { text = "I'll watch Pyrewood for you, and report everything.", next = "BACK", reply = "Thank you. The Pyrewood folk never look up, and a cat on a roof sees everything.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll watch Pyrewood for you, and report everything.", next = "BACK", reply = "The Pyrewood folk never look up, and a cat on a roof sees everything. I'll expect your reports.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My eyes are my own. I'll share what I choose.", next = "BACK", reply = "Then choose wisely, druid, and remember who asked.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1135,7 +1135,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll bring you only what's useful.", next = "BACK", reply = "Good. Useful is all I need, and an imp in a chimney is very useful.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll keep what the imp hears until it profits me.", next = "BACK", reply = "Then the imp keeps it, and you keep the imp. Let me know when it suits you.", fx = { align = { order = -1 } } },
+        { text = "I'll keep what the imp hears until it profits me.", next = "BACK", reply = "The imp keeps it, then, and you keep the imp. Let me know when it suits you.", fx = { align = { order = -1 } } },
         { text = "Is there something else you'd ask of me?", next = "BACK" },
       },
     },
@@ -1177,7 +1177,7 @@ P:NPC {
     { id = "g_home", when = { homeInn = { "The Sepulcher" } }, text = "Back to the crypt, are you? Your slab's made up, I mean your bed; it's habit." },
     { id = "g_xknight", when = { origin = "forsaken_risen_knight" }, text = "You've a knight's bearing, even now, and I can't think where else you'd have learned it. There's a chair by the fire, {g:sir|my lady}, and nobody here will ask what oath you swore." },
     { id = "g_away", when = { away = 14 }, text = "Back to the crypt after {away}, are you? Your slab's made up, I mean your bed, and the spiders kept to their side of the arrangement." },
-    { id = "g_away_long", when = { away = 60 }, text = "You've been gone {away}, and I'd started to think the worgen had finally got you. Sit by the fire and tell me which howls you heard on the way in." },
+    { id = "g_away_long", when = { away = 60 }, text = "I'd started to think the worgen had finally got you, after {away} without a word. Sit by the fire and tell me which howls you heard on the way in." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The deathguards say you've been doing good work around the Sepulcher. That earns you the slab nearest the fire, and I don't give that one to just anybody." },
     { id = "g_fl", when = { flirt = true, chance = 0.4, ["not"] = { npcFlagBefore = "bates_fl_no" } }, text = "Come in out of the pines, and well, aren't you a sight for sore eyes? Mine are sorer than most, having gone a little soft at the corners, but they still know a pleasant view." },
     { id = "g_fl_yes", when = { flirt = true, chance = 0.5, npcFlagBefore = "bates_fl_yes" }, text = "There you are! I've made up the slab by the fire, I mean the bed, and put a fresh fur on it, though not for any particular reason." },
@@ -1356,8 +1356,8 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "{pet} can have the east crypt, and the spiders will learn to keep their distance. Don't let it answer the worgen, though, because then they howl louder and nobody gets any rest." },
       },
       choices = {
-        { text = "It'll keep quiet. You have my word.", next = "BACK", reply = "That's a relief. The spiders have opinions about howling.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If the worgen howl, it can howl right back.", next = "BACK", reply = "Then the worgen will howl louder, and I'll get no sleep. Not that I sleep.", fx = { align = { honor = -1 } } },
+        { text = "It'll keep quiet. You have my word.", next = "BACK", reply = "Oh, thank goodness. The spiders have opinions about howling.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "If the worgen howl, it can howl right back.", next = "BACK", reply = "And the worgen will howl louder, and I'll get no sleep. Not that I sleep.", fx = { align = { honor = -1 } } },
       },
     },
     xhsham = {

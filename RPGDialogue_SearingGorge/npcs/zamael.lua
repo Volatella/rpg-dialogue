@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Then you deserved the cage.", next = "tale_judge", fx = { align = { light = -1 } } },
-        { text = "What you did then isn't all you are.", next = "tale_judge", fx = { align = { light = 1 }, affinity = 1 }, reply = "That is a mercy I have never learned to give myself." },
+        { text = "What you did then isn't all you are.", next = "tale_judge", fx = { align = { light = 1 }, affinity = 1 }, reply = "A mercy I have never learned to give myself." },
         { text = "And then?", next = "tale_vision" },
       },
     },
@@ -185,7 +185,7 @@ P:NPC {
         { id = "xe_default", text = "You say it kindly, {g:brother|sister}, and I hope you are right, though I have no claim on hoping. If Darnassus speaks my name after the prayer is read, I ask only that they speak it as a warning to the young." },
       },
       choices = {
-        { text = "They'll hear your story as a warning. I'll see to it.", next = "BACK", reply = "Then I can rest easier, if a ghost can rest at all. Elune keep you on the road home.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "They'll hear your story as a warning. I'll see to it.", next = "BACK", reply = "I can rest easier, then, if a ghost can rest at all. Elune keep you on the road home.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Your name should be forgotten. Let the prayer stand alone.", next = "BACK", reply = "That is a just answer, and I will not quarrel with it. Only see that the prayer is heard.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

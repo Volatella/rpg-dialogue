@@ -64,7 +64,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The Silver Hand counts its allies by their deeds, and the kaldorei have done well enough by us so far. I don't pretend to understand your goddess, but I understand a healer who stands in the line, and I don't need to understand more than that." } },
       choices = {
-        { text = "I'll stand in your line, my lord, whenever you need me.", next = "BACK", reply = "Then the Silver Hand is the richer for it, and I'll remember the offer when Elwynn's roads grow dark.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stand in your line, my lord, whenever you need me.", next = "BACK", reply = "The Silver Hand is the richer for it, and I'll remember the offer when Elwynn's roads grow dark.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I fight for the forests, my lord, not for anyone's line.", next = "BACK", reply = "The forests have had worse champions than you, and I'll not grudge them. Only remember the people who live beneath those trees.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -511,7 +511,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I've never known it refuse anyone who asked in earnest, though I've known plenty who were afraid to ask. Faith isn't for the spotless, friend, or I'd never have been given the name." } },
       choices = {
-        { text = "Then I'll ask, Arthur, and I'll mean it.", next = "BACK", reply = "Then it will hear you, friend. It always does, especially when we're afraid to ask.", fx = { align = { light = 1 } } },
+        { text = "Then I'll ask, Arthur, and I'll mean it.", next = "BACK", reply = "It will hear you, friend. It always does, especially when we're afraid to ask.", fx = { align = { light = 1 } } },
         { text = "I'll carry what I've done myself, Arthur.", next = "BACK", reply = "Then carry it well, friend, but know there's help when it grows heavy. You needn't take my word for it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -606,7 +606,7 @@ P:NPC {
         { id = "s_rubble", text = "Since before the city was rebuilt; I knelt on rubble on this very spot once. Now there's marble, and I'm not certain the prayers are any better for it." },
       },
       choices = {
-        { text = "Maybe they're just as good.", next = "BACK", reply = "Maybe so. I'd like to think the Light doesn't care what it's kneeling on.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Maybe they're just as good.", next = "BACK", reply = "Perhaps they are. I'd like to think the Light doesn't care what it's kneeling on.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Marble or rubble, prayers are only words.", next = "BACK", reply = "Words, yes, but the Light hears the heart under them. I'll keep saying mine.", fx = { align = { light = -1 } } },
         { text = "Someone must have worked hard to rebuild all this.", next = "served_masons" },
       },
@@ -645,7 +645,7 @@ P:NPC {
       lines = { { id = "forgive_l", text = "I believe it can, and I've seen men who didn't deserve it receive it anyway. Whether a paladin should be the one to offer it is a harder question, and I've never answered it to my own satisfaction." } },
       choices = {
         { text = "We should offer mercy first, always.", next = "BACK", reply = "I believe the same, and I pray to keep believing it. Mercy first, and then we'll see.", fx = { affinity = 1, align = { light = 2 } } },
-        { text = "Some deeds put a man beyond mercy.", next = "BACK", reply = "Maybe some do, friend, but I've never been brave enough to name which. I leave that to the Light.", fx = { align = { light = -1, order = 1 } } },
+        { text = "Some deeds put a man beyond mercy.", next = "BACK", reply = "Perhaps some do, friend, but I've never been brave enough to name which. I leave that to the Light.", fx = { align = { light = -1, order = 1 } } },
         { text = "Who didn't deserve it?", next = "forgive_who" },
       },
     },
@@ -724,7 +724,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'll forge ye a fine dagger wi' good balance, but tell yer {pet} tae stop sniffin' round my quench barrel, for the water's started steamin' an' I've no' heated it. I tried hammerin' fel-touched iron once, when I was young an' stupid, an' the metal sang at me for a week, so I'll have none o' that here." },
       },
       choices = {
-        { text = "A plain dagger, then, Elmore, kept clean of anything I carry.", next = "BACK", reply = "That's a bargain, then. A clean dagger fer a clean hand, an' I'll make it the best in the District.", fx = { align = { light = 1 } } },
+        { text = "A plain dagger, then, Elmore, kept clean of anything I carry.", next = "BACK", reply = "A bargain, then. A clean dagger fer a clean hand, an' I'll make it the best in the District.", fx = { align = { light = 1 } } },
         { text = "That iron sang for a reason, Elmore. You should have listened.", next = "BACK", reply = "It sings, aye, like a drunk at closin', an' it ruins every anvil it touches. I'll nae listen, thank ye.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Elmore.", next = "BACK" },
       },
@@ -734,7 +734,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I'd forge one if ye brought me the wood, an' it'd be the finest staff ever shod in iron. Yer people would likely call it a crime against the tree, but I'd call it an improvement." } },
       choices = {
         { text = "Shoe it in iron, Elmore. Good work honours the wood.", next = "BACK", reply = "Now that's a druid wi' sense! Bring me the wood an' I'll make it sing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Leave the wood as it grew. Iron would only spoil it.", next = "BACK", reply = "Fair enough, though it breaks my heart a wee bit. Wood's grand, but iron's grander.", fx = { align = { order = -1 } } },
+        { text = "Leave the wood as it grew. Iron would only spoil it.", next = "BACK", reply = "Aye, as ye like, though it breaks my heart a wee bit. Wood's grand, but iron's grander.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -772,7 +772,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A spear, an axe or a good skinning knife, certainly, and I'll put my skinning knives against any in the kingdom. Is that {pet} of yours trained to stay out of a forge? Good, because I've had one dog singe its tail on the slack tub and howl for an hour." },
       },
       choices = {
-        { text = "A well-made tool deserves an honest hand.", next = "BACK", reply = "That's the truest thing I've heard all week. Pick a knife, then, an' I'll make it a good one.", fx = { align = { honor = 1 } } },
+        { text = "A well-made tool deserves an honest hand.", next = "BACK", reply = "Truest thing I've heard all week! Pick a knife, then, an' I'll make it a good one.", fx = { align = { honor = 1 } } },
         { text = "A tool is a tool. I'll use whatever's cheapest.", next = "BACK", reply = "Then ye'll be buyin' twice, an' the second one'll be from me anyway. Cheap steel's dearer in the end.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1009,7 +1009,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "A little, and most of it written by people who were never in it. What we have is mostly the sermons Archbishop Faol gave when the order was founded, which are lovely, though rather long." } },
       choices = {
         { text = "Those sermons should be read. The past teaches us how to serve.", next = "BACK", reply = "Almost nobody does, sadly; the dust on them is older than I am. You'd be the first this year, if you came.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A paladin learns from the field, not from old sermons.", next = "BACK", reply = "Then the field will teach you, and very harshly. The sermons are kinder teachers, I promise.", fx = { align = { order = -1 } } },
+        { text = "A paladin learns from the field, not from old sermons.", next = "BACK", reply = "The field will teach you, and very harshly. The sermons are kinder teachers, I promise.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1107,7 +1107,7 @@ P:NPC {
       choices = {
         { text = "Not even to a mage?", next = "dalaran2" },
         { text = "Knowledge shouldn't be locked away.", next = "BACK", reply = "Oh, in principle, never, but in practice I'd be terrified to leave Dalaran's books lying about. I'll keep the lock.", fx = { align = { order = -1 } } },
-        { text = "Quite right. Some books need a lock.", next = "BACK", reply = "Thank you, truly. Nobody in this city understands that, except possibly SI:7, and they frighten me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Quite right. Some books need a lock.", next = "BACK", reply = "Oh, you do understand. Nobody in this city does, except possibly SI:7, and they frighten me.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
     dalaran2 = {
@@ -1182,7 +1182,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Nothing! There's nothing in it but milk and salt and my wife's patience, and you can sniff it all you like, bear or no bear. I'll say that twice if it helps." } },
       choices = {
-        { text = "If I smell anything strange, the guards will hear of it.", next = "BACK", reply = "Then the guards will hear of curds and whey, friend, and they'll be very bored by it.", fx = { align = { order = 1 } } },
+        { text = "If I smell anything strange, the guards will hear of it.", next = "BACK", reply = "The guards will hear of curds and whey, friend, and they'll be very bored by it.", fx = { align = { order = 1 } } },
         { text = "Whatever you sell is your business, Elling.", next = "BACK", reply = "Very kind, friend, and quite correct. A man's cheese is his own concern.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1222,7 +1222,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "It's all I'd ever confess to, even in the Cathedral, and I'd thank you to note that I said so with a straight face. Some of us serve the kingdom from behind a counter, and we sleep about as well as you'd expect." } },
       choices = {
         { text = "Confession eases the soul, Elling. The Cathedral's door is always open.", next = "BACK", reply = "Every week, friend, and I confess to cheese. The Bishop has stopped asking.", fx = { align = { light = 1 } } },
-        { text = "Keep your secrets. Not everything needs confessing.", next = "BACK", reply = "Thank you, friend. You'd be surprised how few people say so in this city.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Keep your secrets. Not everything needs confessing.", next = "BACK", reply = "Kind of you, friend. You'd be surprised how few people say so in this city.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1230,7 +1230,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Nobody believes it once they've seen my wife's stairs, I suppose. And a man in my trade hears all kinds of things across a counter. I pass a few of them on, to the right people, and there it stops, so far as anyone at my counter knows." } },
       choices = {
-        { text = "Then I'll ask no more. Some service must stay quiet.", next = "BACK", reply = "Thank you. A quiet man is a long-lived man, friend, and I'd like to grow old making cheese.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll ask no more. Some service must stay quiet.", next = "BACK", reply = "Much obliged. A quiet man is a long-lived man, friend, and I'd like to grow old making cheese.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Secrets rot a city. I'd sooner everything were said openly.", next = "BACK", reply = "Perhaps, friend, but a city where everything's said openly is a city the Defias already own. Better a few quiet men.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

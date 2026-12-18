@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light asks nothing of you. Just breathe.", next = "BACK", reply = "Breathing I can manage, mostly, though the ribs have opinions about it. Go on, then, and I'll try not to flinch where you can see.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "It'll hurt. Pain means you're still alive.", next = "BACK", reply = "Then I must be very much alive right now, thank you kindly. Get on with it before I lose my nerve and my breakfast both.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "It'll hurt. Pain means you're still alive.", next = "BACK", reply = "I must be very much alive right now, thank you kindly. Get on with it before I lose my nerve and my breakfast both.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Maybe later.", next = "BACK" },
       },
     },

@@ -76,8 +76,8 @@ P:NPC {
     ydalaran = {
       lines = { { id = "ydalaran_x", text = "I watched the lich's army burn the city's spires from a hill outside it. Some of my teachers stayed and died. I ran. I have wondered since whether a scholar owes his life to his school or to himself. What would you say?" } },
       choices = {
-        { text = "To the school. You should have stood with them.", next = "BACK", reply = "Then I have been a coward twice, once at each gate. I will try not to make it three.", fx = { align = { honor = 1 } } },
-        { text = "To yourself. A dead scholar teaches no one.", next = "BACK", reply = "That is what I tell myself, in the evenings. It sounds better in your voice.", fx = { align = { honor = -1 } } },
+        { text = "To the school. You should have stood with them.", next = "BACK", reply = "So I have been a coward twice, once at each gate. I will try not to make it three.", fx = { align = { honor = 1 } } },
+        { text = "To yourself. A dead scholar teaches no one.", next = "BACK", reply = "I tell myself the same, in the evenings. It sounds better in your voice.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

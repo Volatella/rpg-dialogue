@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found me again, and you were looking this time, I'd wager. Sit, then, and mind the anvil, but stay as long as you like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You found me again. Don't touch the anvil, and don't stay longer than you have to; I've no use for you today." },
     { id = "g_camp", text = "Well, you found me. Good for you. Were you looking, or are you lost?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Sit, then, but don't touch the anvil." },
+    { id = "g_back", when = { metBefore = true }, text = "Found your way here twice now? Sit, then, but don't touch the anvil." },
   },
 
   start = "hello",
@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Nothing a month at my anvil wouldn't fix, but there's no month to spare out here. Keep it oiled against the dust and strike with the edge, not the flat, and it'll serve you until you find a better smith than the one who made it." } },
       choices = {
-        { text = "I'll mind the blade's care. A weapon's only as good as its upkeep.", next = "BACK", reply = "That's the first sensible thing a warrior's said to me this month. Oil it nightly, and it'll see you home.", fx = { align = { order = 1 } } },
+        { text = "I'll mind the blade's care. A weapon's only as good as its upkeep.", next = "BACK", reply = "Upkeep, is it? First sensible thing a warrior's said to me this month. Oil it nightly, and it'll see you home.", fx = { align = { order = 1 } } },
         { text = "A blade's for killing, not coddling. I'll swing it as I like.", next = "BACK", reply = "Swing it as you like, then, and bring it back to me in pieces. I'll charge you for the pieces.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Martek.", next = "BACK" },
       },

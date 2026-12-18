@@ -512,7 +512,7 @@ P:NPC {
         { id = "q4_kin2_l", text = "Full tae the rafters, wi' gnome families who've nowhere else since Gnomeregan, an' adventurers who snore in more languages than I knew existed. The innkeeper never turns a gnome away, coin or nae coin, an' I've stopped arguin' wi' her about it, because she's right." },
       },
       choices = {
-        { text = "That's a generous house.", next = "BACK", reply = "That's the Firebrew way. Mind, the generosity stops at the taps, so drink up an' pay up." },
+        { text = "That's a generous house.", next = "BACK", reply = "It's the Firebrew way. Mind, the generosity stops at the taps, so drink up an' pay up." },
         { text = "Charity doesn't pay for barrels.", next = "BACK", reply = "Nae, but the adventurers do, an' they pay twice for the privilege of snorin'." },
       },
     },
@@ -625,7 +625,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest pours and honest tales. Both matter.", next = "BACK", reply = "Och, ye're a hard one. Fine, the Firebrew story's only half true.", fx = { align = { honor = 1 } } },
-        { text = "A good story's worth more than a dull fact.", next = "BACK", reply = "That's the spirit! Sit down, I'll tell ye about my granny's bear.", fx = { align = { honor = -1 } } },
+        { text = "A good story's worth more than a dull fact.", next = "BACK", reply = "Ha! Sit down, then, an' I'll tell ye about my granny's bear.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -929,7 +929,7 @@ P:NPC {
       big = true,
       lines = { { id = "t_default", text = "I've turned it over, on slow days. I know most of who buys from me, and I know they serve Ironforge in ways the heralds dinnae cry, so I sleep sound enough." } },
       choices = {
-        { text = "A smith answers for what his steel does.", next = "BACK", reply = "Maybe so, and if I ever sell to the wrong hand, I'll answer for it. I've been careful nae to, so far.", fx = { align = { honor = 1 } } },
+        { text = "A smith answers for what his steel does.", next = "BACK", reply = "Aye, he does, and if I ever sell to the wrong hand, I'll answer for it. I've been careful nae to, so far.", fx = { align = { honor = 1 } } },
         { text = "Steel is steel. The buyer's business is his own.", next = "BACK", reply = "That's the cavern's creed, right enough, and it keeps the shop open. I'd nae lean on it too hard, all the same.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -997,10 +997,10 @@ P:NPC {
     third = "{name} met Ingrys Stonebrow, who sells cloth armour at Maeva's Mystical Apparel in Ironforge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, dear! Ye wear my cloth so well that half the Ward has asked where ye got it, and I've told every one of them." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my dear! Ye wear my cloth so well that half the Ward has asked where ye got it, and I've told every one of them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye cloth, for nobody should freeze in Dun Morogh. But I'll nae be fussin' over yer elbows today." },
     { id = "g_default", text = "Come in, come in, {class}. Stand in the light and let me see what ye're wearin', for I can tell already it's nae warm enough for Dun Morogh." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, dear? Turn round and let me see how the last lot's wearin' at the elbows." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, dear! Turn round and let me see how the last lot's wearin' at the elbows." },
   },
   notice = {
     { id = "n_caster", cat = "class", when = { class = { "MAGE", "PRIEST", "WARLOCK" } },

@@ -132,7 +132,7 @@ P:NPC {
       big = true,
       lines = { { id = "og_default", text = "I know it, and I've made my peace with whatever you find. If he's dead, I'd still want his work finished, and if he's something worse than dead, I'd want that finished too." } },
       choices = {
-        { text = "Then I'll find him, whatever he's become.", next = "BACK", reply = "Thank you. Bring me word, good or bad, and I'll know what to do next.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll find him, whatever he's become.", next = "BACK", reply = "Bring me word, good or bad, and I'll know what to do next.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "His work matters more than he does, then.", next = "BACK", reply = "That's a cold way to put it, but I won't pretend you're wrong. The work is what he'd want saved.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Deliana.", next = "BACK" },
       },
@@ -199,7 +199,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best fetcher's back! Come in, an' mind the shelves, for I've a new list, an' ye're the only one I'd trust tae fill it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the stacks, are ye? Mind the books, for some o' them bite, an' I'll no' stop them if they take a liking tae ye." },
     { id = "g_shop", text = "Runes and Dooms, that's what the sign says, an' that's what I sell. Mind the shelves; some o' those books bite." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, for I've a list that never gets shorter, an' ye've the look o' someone who goes places." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, it's you, for I've a list that never gets shorter, an' ye've the look o' someone who goes places." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, one o' the cavern's own sort. Ye'll find the folk in here don't ask what ye do wi' yer evenings, an' I'd thank ye tae return the favour." },
   },
   notice = {
@@ -412,7 +412,7 @@ P:NPC {
       },
       choices = {
         { text = "Polite notes are a start.", next = "BACK", reply = "Precisely! The third note will be enthusiastic, I'm sure of it." },
-        { text = "Maybe the League needs better evidence.", next = "BACK", reply = "Then the Un'Goro samples will give it to them, and you'll be in the footnotes!", fx = { affinity = 1 } },
+        { text = "Maybe the League needs better evidence.", next = "BACK", reply = "The Un'Goro samples will give it to them, and you'll be in the footnotes!", fx = { affinity = 1 } },
       },
     },
     q4_method2_g = {
@@ -421,7 +421,7 @@ P:NPC {
       },
       choices = {
         { text = "Polite notes are a start.", next = "BACK", reply = "Precisely! The third note will be enthusiastic, I'm sure of it." },
-        { text = "Maybe the League needs better evidence.", next = "BACK", reply = "Then the Un'Goro samples will give it to them, and you'll be in the footnotes!", fx = { affinity = 1 } },
+        { text = "Maybe the League needs better evidence.", next = "BACK", reply = "The Un'Goro samples will give it to them, and you'll be in the footnotes!", fx = { affinity = 1 } },
       },
     },
     q4_peers = {
@@ -496,7 +496,7 @@ P:NPC {
       big = true,
       lines = { { id = "ta_default", text = "In a manner of speaking, yes, and isn't that wonderful? Imagine everything that walks or flies, all of it starting as a little puddle of goo!" } },
       choices = {
-        { text = "It is wonderful. Keep at it, Laris.", next = "BACK", reply = "Thank you! Nobody ever says that, and I'll write it down so I remember.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "It is wonderful. Keep at it, Laris.", next = "BACK", reply = "Oh! Nobody ever says that, and I'll write it down so I remember.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "It sounds mad. Prove it before you preach it.", next = "BACK", reply = "Prove it, yes, of course, that's what the samples are for! You sound like my old tutor.", fx = { align = { order = 1 } } },
       },
     },
@@ -1023,7 +1023,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd tell ye a story, but ye didnae listen tae the last one, so I'll save my breath for the gyrocopter." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Up late, are ye? So am I, for an old pilot never sleeps sound wi'out an engine hummin' under him." },
     { id = "g_hi", text = "Ho there! Pilot Longbeard, at your service, though my flyin' days are fewer than they were." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Have ye been tae the Shimmering Flats yet? Tell me everythin'." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are! Have ye been tae the Shimmering Flats yet? Tell me everythin'." },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
@@ -1196,7 +1196,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. If ye've come tae talk about bows again, ye can keep walkin', for I've a rifle tae clean." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf, good! Now tell me ye carry a rifle an' no' one o' those bent sticks, an' we'll be friends." },
     { id = "g_hi", text = "Bang! Ha, made ye jump, didn't I? Artilleryman Sheldonore, an' I love the sound o' a good rifle." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Ye've no' taken up the bow, I hope?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hullo again! Ye've no' taken up the bow, I hope?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Arrows Are For Sissies") }, text = "Got what I asked for yet? I'm itchin' tae get to work." },
   },
   notice = {
@@ -1232,7 +1232,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you regret not using the wool?", next = "q4_ears2" },
-        { text = "That's a high price for a trade.", next = "BACK", reply = "It is, an' I pay it every time my grandchildren whisper. I tell every young gunner tae use the wool, an' they look at me like I've gone soft." },
+        { text = "That's a high price for a trade.", next = "BACK", reply = "High enough, an' I pay it every time my grandchildren whisper. I tell every young gunner tae use the wool, an' they look at me like I've gone soft." },
       },
     },
     q4_ears2 = {
@@ -1241,7 +1241,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep telling them. Some will listen.", next = "BACK", reply = "Eh? Oh, aye. Some will, an' they'll be the ones who hear their grandchildren." },
-        { text = "They'll learn the hard way, like you did.", next = "BACK", reply = "That's the dwarven way, I'm afraid. We learn everythin' the loud way." },
+        { text = "They'll learn the hard way, like you did.", next = "BACK", reply = "Aye, the dwarven way, I'm afraid. We learn everythin' the loud way." },
       },
     },
     w2_gun = {
@@ -1320,7 +1320,7 @@ P:NPC {
       big = true,
       lines = { { id = "de_default", text = "Has it, now? Then ye've no' seen what a dwarven rifle can do. Will ye give one a try, at least?" } },
       choices = {
-        { text = "I'll try one. I'm not too proud to learn.", next = "BACK", reply = "That's the spirit, an' once ye've felt a good stock against yer shoulder, ye'll never look back.", fx = { align = { honor = 1 } } },
+        { text = "I'll try one. I'm not too proud to learn.", next = "BACK", reply = "Good on ye! Once ye've felt a good stock against yer shoulder, ye'll never look back.", fx = { align = { honor = 1 } } },
         { text = "No. My bow and I are done talking.", next = "BACK", reply = "Suit yerself, but don't come cryin' when yer string snaps.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1365,7 +1365,7 @@ P:NPC {
     third = "{name} met Alexander Calder, a human warlock trainer in the Forlorn Cavern.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back down the stairs again. I find that I am glad of it, which is not something I often say." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Down the stairs once more, I see, and I find that I am glad of it, which is not something I often say." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I will teach what you have paid to learn, and nothing more, and I would prefer you did not linger." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The cavern is quieter at this hour, and I prefer it. Speak softly, if you must speak." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back down the stairs. Most do not, once they have seen the shelves." },
@@ -1443,7 +1443,7 @@ P:NPC {
       big = true,
       lines = { { id = "dc_default", text = "I've controlled it for twenty years, and I'm still here. Tell me, do you think power should be feared, or mastered?" } },
       choices = {
-        { text = "Feared. Some power should never be touched.", next = "BACK", reply = "Then the warlock's path isn't yours, and perhaps that's for the best.", fx = { align = { light = 1 } } },
+        { text = "Feared. Some power should never be touched.", next = "BACK", reply = "The warlock's path isn't yours, then, and perhaps that's for the best.", fx = { align = { light = 1 } } },
         { text = "Mastered. Fear is for the weak.", next = "BACK", reply = "Now that's an answer I can respect, and I'd ask you to remember it the first time you're afraid.", fx = { align = { light = -1 } } },
       },
     },
@@ -1462,7 +1462,7 @@ P:NPC {
       lines = { { id = "pw2_default", text = "I am ambitious, and I see no shame in it, since the Burning Legion is the most ambitious thing in creation and I would rather not meet it with modest goals. What about you, {class}? Why did you take this road?" } },
       choices = {
         { text = "For power. I'll not be weak again.", next = "BACK", reply = "An honest answer, and a dangerous one, which is how the honest ones usually are.", fx = { align = { light = -1 } } },
-        { text = "To turn the Legion's weapons back on them.", next = "BACK", reply = "That's the answer the gnomes give, and I've noticed they live longer than the rest of us.", fx = { align = { light = 1 } } },
+        { text = "To turn the Legion's weapons back on them.", next = "BACK", reply = "The gnomes give the same answer, and I've noticed they live longer than the rest of us.", fx = { align = { light = 1 } } },
         { text = "I'm still working that out.", next = "BACK", reply = "Then work it out before your demon does it for you." },
       },
     },
@@ -1487,7 +1487,7 @@ P:NPC {
     },
     shop_gerrig = {
       lines = { { id = "sg_default", text = "He is a collector, and collectors are safer than believers. A man who wants a forbidden book in order to own it will rarely do anything so foolish as read it aloud." } },
-      choices = { { text = "That is a thin sort of comfort.", next = "BACK", reply = "It is the only sort this cavern offers, and I have learned to be content with it." }, { text = "Let's move on.", next = "BACK" } },
+      choices = { { text = "That is a thin sort of comfort.", next = "BACK", reply = "Thin, yes, but it is the only sort this cavern offers, and I have learned to be content with it." }, { text = "Let's move on.", next = "BACK" } },
     },
     shop_students = {
       lines = { { id = "ss_default", text = "Very few, because a dwarf who feels the pull usually drinks until it goes away. Most who come down these stairs are gnomes from Tinker Town or humans who found Stormwind too watchful, and I turn away the ones who are only angry, since anger is a poor reason to open a door that does not close again." } },
@@ -1632,7 +1632,7 @@ P:NPC {
       big = true,
       lines = { { id = "hw_default", text = "The king permits them, an' so I hold my tongue an' keep my eyes open. There's some in the order who'd have them driven out o' the mountain, an' some who say a warlock ye can see is safer than one ye cannae. Where do ye stand?" } },
       choices = {
-        { text = "Watch them, but let them be. They've broken no law.", next = "BACK", reply = "That's the king's own thinkin', an' it's mine on my better days.", fx = { align = { light = 1 } } },
+        { text = "Watch them, but let them be. They've broken no law.", next = "BACK", reply = "The king's own thinkin', an' it's mine on my better days.", fx = { align = { light = 1 } } },
         { text = "Drive them out. Shadow doesn't stay in its corner.", next = "BACK", reply = "Hard words, an' I've heard them from good dwarves. I'll no' say ye're wrong, only that it isnae mine tae order.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1733,7 +1733,7 @@ P:NPC {
     hp_food = {
       lines = { { id = "hpf_default", text = "Depends on the beast. A boar'll eat anythin' ye drop, a bear likes fish an' fruit an' bread, an' a cat or wolf wants meat an' looks at ye like ye've insulted its mother if ye offer a biscuit. Feed it somethin' near its own strength, for a beast grown past wolf meat won't thank ye for it." } },
       choices = {
-        { text = "I'll carry what it likes, even if it costs me.", next = "BACK", reply = "That's a good hunter, an' yer beast will know it, even if ye never see it say so.", fx = { align = { light = 1 } } },
+        { text = "I'll carry what it likes, even if it costs me.", next = "BACK", reply = "Now there's a good hunter, an' yer beast will know it, even if ye never see it say so.", fx = { align = { light = 1 } } },
         { text = "It'll eat what I have, or go hungry.", next = "BACK", reply = "Then it'll go hungry, an' then it'll go, an' ye'll have only yerself tae blame.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1748,7 +1748,7 @@ P:NPC {
     hp_dies = {
       lines = { { id = "hpd_default", text = "Then ye revive it, for ye'll have learned how, an' ye say sorry, an' ye mean it. It'll come back, but each time it dies on ye it trusts ye a little less, an' a beast that's been dropped too often learns no' tae trust anyone again." } },
       choices = {
-        { text = "Then I'll never let it die for my mistakes.", next = "BACK", reply = "That's a promise I like tae hear, an' I hope ye keep it.", fx = { trait = { kind = 1 } } },
+        { text = "Then I'll never let it die for my mistakes.", next = "BACK", reply = "A promise I like tae hear, an' I hope ye keep it.", fx = { trait = { kind = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1842,7 +1842,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Stormpike Guard takes any arm that'll fight, an' that includes yers, more's the pity. Sign up an' be quick about it." },
     { id = "g_war", when = { class = { "WARRIOR", "PALADIN" }, minLevel = 51 }, text = "Now there's an arm the Guard could use! Step up, an' let me tell ye where it's needed." },
     { id = "g_hi", text = "The Stormpike Guard needs ye! Have ye heard about Alterac Valley?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Ready tae sign up yet?" },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are! Ready tae sign up yet?" },
     { id = "g_rep", when = { reputation = { faction = "Stormpike Guard", min = "honored" } }, text = "There's one o' ours! The Guard's proud o' ye, an' so am I." },
   },
   notice = {
@@ -1935,7 +1935,7 @@ P:NPC {
       big = true,
       lines = { { id = "as_default", text = "The orcs say we did, an' we say they did, an' I'll no' bore ye wi' the details. What matters is our kin are there, an' they need help. Will ye go?" } },
       choices = {
-        { text = "Our kin need us. I'll fight.", next = "BACK", reply = "That's the spirit! Head tae Alterac an' report tae Dun Baldar.", fx = { align = { order = 1 } } },
+        { text = "Our kin need us. I'll fight.", next = "BACK", reply = "Good! Head tae Alterac an' report tae Dun Baldar.", fx = { align = { order = 1 } } },
         { text = "Not for a war over digging rights.", next = "BACK", reply = "Hmph. Suit yerself, but don't come cryin' when the orcs reach the gates.", fx = { align = { order = -1 } } },
       },
     },

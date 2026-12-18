@@ -61,7 +61,7 @@ P:NPC {
       lines = { { id = "w5_kranal2_l", text = "Both of us, which neither of us will ever say to the other. The Horde lives in a land that wants to kill it. It needs fire to hold the walls and water to keep the people behind them alive. I only wish more young shaman chose the slower lesson." } },
       choices = {
         { text = "The Horde needs its healers more than its fire.", next = "BACK", reply = "Say that in Orgrimmar and they will laugh, until the day they need me.", fx = { align = { light = 1 } } },
-        { text = "Fire wins wars. Healers only tidy up afterward.", next = "BACK", reply = "Then go to Kranal, and when the fire is done with you, come back up my hill.", fx = { align = { light = -1 } } },
+        { text = "Fire wins wars. Healers only tidy up afterward.", next = "BACK", reply = "Go to Kranal, and when the fire is done with you, come back up my hill.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -154,7 +154,7 @@ P:NPC {
     { id = "g_default", text = "There you are, {class}. I put the kettle on a little early, I'm afraid, but you've made good time across the grass." },
     { id = "g_lock", when = { class = "WARLOCK", faction = "Alliance" }, text = "Was the crossing hard, warlock? You've come a long way from the cellar under the Slaughtered Lamb, and I know who sent you and what you're after." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You may stand by the fire, but I'll ask you to keep your hands where I can see them. I've watched what your people do to lone travellers, and I'd rather not watch it twice." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, just as I thought you'd be. Do sit down, since the hyenas rarely trouble this fire." },
+    { id = "g_back", when = { metBefore = true }, text = "Here you are, just as the smoke foretold. Do sit down, since the hyenas rarely trouble this fire." },
   },
   notice = {
     { id = "n_nelf", cat = "class", when = { race = "NightElf" },
@@ -560,7 +560,7 @@ P:NPC {
         { id = "h_again2", text = "One ear's on you, the other's on those pigs past the wire." },
       },
       choices = {
-        { text = "A clean bunker keeps the soldiers healthy.", next = "BACK", reply = "It does! Finally, someone who understands.", fx = { align = { order = 1 } } },
+        { text = "A clean bunker keeps the soldiers healthy.", next = "BACK", reply = "Dat be de truth! Finally, someone who understands.", fx = { align = { order = 1 } } },
         { text = "A bunker doesn't need sweeping.", next = "BACK", reply = "Fine. Live in filth.", fx = { align = { order = -1 } } },
         { text = "What's wrong with the pigs?", next = "pigs" },
         { text = "How close do the Kolkar come?", next = "kolkar" },
@@ -910,7 +910,7 @@ P:NPC {
     w5_miss2 = {
       lines = { { id = "w5_miss2_l", text = "Sure, in about ten years and with somebody else's money. Sputtervalve says Ratchet's got a use for a goblin who knows the plans. Maybe they'll let me drive one again, for the good guys. Or the slightly better guys. I'm not fussy." } },
       choices = {
-        { text = "For the slightly better guys, then.", next = "BACK", reply = "That's the spirit, pal. Low standards, high hopes." },
+        { text = "For the slightly better guys, then.", next = "BACK", reply = "Ha! Now ya get it, pal. Low standards, high hopes." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

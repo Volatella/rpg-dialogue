@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_hall", text = "Another pair of boots, good. I send them out, and the swamp sends back what's left of the maps, but the Horde has never been short of the brave." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and dry-ish, so report." },
     { id = "g_portal_resolved", when = { thread = { id = "portal_watch", state = "resolved" } }, text = "My scouts say the stones near the Portal stayed cold again this week, and I've written it in the log. Now tell me what the swamp's done since you left." },
-    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You've been gone {away}, and the swamp kept sending back my maps without you. Report, and then get out there again." },
+    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Gone {away}, and the swamp kept sending back my maps without you. Report, and then get out there again." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd struck your name off the roster after {away} away. Since you're standing in my hall I'll write it back in, so don't make me regret it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown harder since we last spoke, and the swamp will find you harder to swallow. Good, because I've worse places to send you." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into someone in Stonard. We've enemies enough in this swamp without you making more inside the walls." },
@@ -369,7 +369,7 @@ P:NPC {
           text = "A Darkspear headhunter. The Atal'ai have heads you might want, but I want maps first, so go east past the Fallow Sanctuary and come back with both." },
       },
       choices = {
-        { text = "I'll map it and come back.", next = "BACK", reply = "Good, and I'll pin it on the wall beside the others. Come back safe.", fx = { align = { order = 1 }, affinity = 2, standing = { stonard = 1 } } },
+        { text = "I'll map it and come back.", next = "BACK", reply = "I'll pin it on the wall beside the others. Come back safe.", fx = { align = { order = 1 }, affinity = 2, standing = { stonard = 1 } } },
         { text = "I'll go where the hunting takes me, Commander.", next = "BACK", reply = "Where the hunting takes you, then, and bring the map back with you. That's all I ask.", fx = { align = { order = -1 } } },
         { text = "What's worth scouting in a swamp?", next = "scout" },
       },
@@ -541,7 +541,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the hum at the Pool of Tears seems quieter with you here. I'm glad, friend, truly." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm. The swamp hums near the Pool of Tears, and I'd rather listen to it than to you." },
     { id = "g_temple", text = "You feel it too? The swamp hums near the Pool of Tears, because something old is awake down there." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the hum near the Pool of Tears has only grown louder. I'm glad someone came back to hear it with me." },
+    { id = "g_away", when = { away = 14 }, text = "In {away} the hum near the Pool of Tears has only grown louder. I'm glad someone came back to hear it with me." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told someone here caught you lying. Be careful with that, because whatever stirs beneath the Pool of Tears lies better than you ever could." },
   },
 
@@ -910,7 +910,7 @@ P:NPC {
         { id = "hum_s_default", text = "Once, near the Redridge border, and they put a bolt through my pack instead of me. The sergeant let me run, which I've never understood, and I don't know whether I owe him a drink or an axe." },
       },
       choices = {
-        { text = "A drink. He spared you when he didn't have to.", next = "BACK", reply = "Maybe so. I'll buy it for him if I ever see him again without a crossbow.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
+        { text = "A drink. He spared you when he didn't have to.", next = "BACK", reply = "He did, I'll grant. I'll buy it for him if I ever see him again without a crossbow.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "An axe. He'd have shot you the next time.", next = "BACK", reply = "Probably, and I'd never see it coming, which is the worst part. All right, an axe, but I'm still faster than his bolts.", fx = { align = { light = -1 }, opinion = { humans = "distrust" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1048,7 +1048,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'm still coughing, but I'm glad to see you anyway. Sit, friend; Stonard's better for your visits." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ugh, company. Don't look at me like that; I'm still coughing, and I'm in no mood for your sympathy." },
     { id = "g_cough", text = "Don't look at me like that, it's only the swamp air in my chest, and everyone here coughs." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'm still coughing, before you ask. Everyone here coughs, so don't look at me like that." },
+    { id = "g_away", when = { away = 14 }, text = "Before you ask: {away} later, I'm still coughing. Everyone here coughs, so don't look at me like that." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been doing good for Stonard. That's more than the swamp air ever did for anyone, so thanks." },
   },
 
@@ -1102,7 +1102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "You might, if you go at dusk, when the murlocs sing and don't listen. Find the orders and bring them back, and if you can, let the Swamp Talker know who sent you." } },
       choices = {
-        { text = "He'll know, Bengor. I'll make sure of it.", next = "BACK", reply = "Thank you. Let him know, and let them both know Bengor still remembers.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "He'll know, Bengor. I'll make sure of it.", next = "BACK", reply = "Good. Let him know, and let them both know Bengor still remembers.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll fetch the orders. Revenge won't heal you.", next = "BACK", reply = "No, it won't, and I know it. But the orders will, a little.", fx = { align = { light = 1 } } },
         { text = "I have another question for you, Bengor.", next = "BACK" },
       },
@@ -1258,7 +1258,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They're scouts, so everything bothers them, and nothing stops them eating. A Forsaken with the Light in their hands is the strangest guest my fire has seen, but strange doesn't spoil the stew, and you're welcome as long as you mind the door." } },
       choices = {
-        { text = "Your fire, your rules, Karakul. I'll mind the door.", next = "BACK", reply = "Good, and thank you. The scouts will settle once they see you mind the rules.", fx = { align = { order = 1 } } },
+        { text = "Your fire, your rules, Karakul. I'll mind the door.", next = "BACK", reply = "Zug zug. The scouts will settle once they see you mind the rules.", fx = { align = { order = 1 } } },
         { text = "I'll keep my boots on. Rules bend for the dead.", next = "BACK", reply = "Bend for the dead, do they? Not by my fire. Boots off, or eat outside.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1432,7 +1432,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhwar_default", text = "Meat, bread, and a stew thick enough to stand a spoon in, because a warrior who fights the swamp on an empty belly ends up feeding the crocolisks instead. Eat first, then go and earn it." } },
       choices = {
-        { text = "I'll eat with the scouts and fight beside them.", next = "BACK", reply = "Good, and they'll be glad of you. A warrior who eats with the scouts fights with them too.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll eat with the scouts and fight beside them.", next = "BACK", reply = "They'll be glad of you. A warrior who eats with the scouts fights with them too.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I eat alone and fight alone. It's quicker.", next = "BACK", reply = "Quicker, maybe, but lonelier. Suit yourself, and I'll save you a bowl anyway.", fx = { align = { order = -1 } } },
       },
     },

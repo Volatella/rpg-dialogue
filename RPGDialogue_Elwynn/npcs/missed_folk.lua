@@ -127,7 +127,7 @@ P:NPC {
       big = true,
       lines = { { id = "cb_1", text = "They can, and that's why one never wants to be the weaker party. Tell me, when you look at your servant, which of you do you believe is stronger?" } },
       choices = {
-        { text = "I am. It obeys because I make it.", next = "BACK", reply = "Good, and keep believing it; belief is half the binding. The other half is never being wrong about it.", fx = { align = { order = 1 } } },
+        { text = "I am. It obeys because I make it.", next = "BACK", reply = "Keep believing it; belief is half the binding. The other half is never being wrong about it.", fx = { align = { order = 1 } } },
         { text = "It is, and it's only biding its time.", next = "BACK", reply = "An honest answer, and a rare one. Come and see me before it finishes biding.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -550,7 +550,7 @@ P:NPC {
     third = "{name} met Jason Mathers, a fishmonger on the pier at Crystal Lake.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. You're the one person on this pier I'd sooner talk to than Lee, which isn't saying much, but I mean it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, and welcome. You're the one person on this pier I'd sooner talk to than Lee, which isn't saying much, but I mean it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the pier, are you? Fresh fish, if you're buying, and if you're only looking, look quietly and leave Lee to his stories." },
     { id = "g_default", text = "Morning. Fresh off the lake, if you're buying. If you're only looking, look quietly, or Lee will give you the speech." },
     { id = "g_2", when = { metBefore = true }, text = "Back again. The fish haven't got any cheaper, nor any scarcer, which is about all I ask of a day." },
@@ -671,7 +671,7 @@ P:NPC {
         { id = "theirs_1", text = "I've thought that, some mornings. They were in the streams before there was a Goldshire. But I've a living to make and they've knives, and there's not a magistrate in the kingdom who'll hear a fisherman's suit against a murloc." },
       },
       choices = {
-        { text = "Folk here have to eat. You've a right to defend your living.", next = "BACK", reply = "That's how it comes out, when I've done thinking. Thank you.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Folk here have to eat. You've a right to defend your living.", next = "BACK", reply = "That's where I come out, when I've done thinking. Thank you.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "They were here first. Fish another shore.", next = "BACK", reply = "There's the one lake, friend. But you're not the first to say it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

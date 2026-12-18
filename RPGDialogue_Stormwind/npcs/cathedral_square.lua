@@ -68,7 +68,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Darkshire welcomes anyone who stands between it and Raven Hill, and the Night Watch has never once asked a volunteer's school. Fire does well against the walking dead, so long as the one throwing it remembers there are living folk in the houses nearby." } },
       choices = {
-        { text = "I'll keep my fire well away from the living, Bishop.", next = "BACK", reply = "Thank you. The Night Watch has seen enough of fire in the wrong places.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my fire well away from the living, Bishop.", next = "BACK", reply = "Bless you for that. The Night Watch has seen enough of fire in the wrong places.", fx = { align = { light = 1 } } },
         { text = "War burns what it burns, Bishop, and I won't hold back.", next = "BACK", reply = "That's why I pray for those who wield it, my friend. Be careful in those woods.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -240,7 +240,7 @@ P:NPC {
     fel_weapon = {
       lines = { { id = "fw_default", text = "The Light is many things, and a sword is the least of them, though some days it's the one we need. Fel stole the dead from their rest, and I believe they deserve someone who'll put them back." } },
       choices = {
-        { text = "They'll get their rest.", next = "BACK", reply = "Thank you. That's all I ask for them, and for those who bring them home.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "They'll get their rest.", next = "BACK", reply = "Light keep you for it. That's all I ask for them, and for those who bring them home.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "The dead don't care who puts them back, Bishop.", next = "BACK", reply = "Perhaps not, but the living do, and I'd rather it were someone kind.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -333,7 +333,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Iron, my friend, and how it is tempered by the fire to be strong. Your people know that better than anyone, and your spirits must know fire too." } },
       choices = {
         { text = "A good sermon. Let them hear about honest strength.", next = "BACK", reply = "Honest strength, yes! I'll put that in the opening line, if you don't mind.", fx = { align = { honor = 1 } } },
-        { text = "Iron breaks too, Brother. Tell them that part as well.", next = "BACK", reply = "That's the part I like best. Iron that breaks can be forged again.", fx = { align = { honor = -1 } } },
+        { text = "Iron breaks too, Brother. Tell them that part as well.", next = "BACK", reply = "Oh, my favourite part! Iron that breaks can be forged again.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -383,7 +383,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Well, an arrow holds true because each feather balances the others, and I thought the soul might work the same way. And your {pet}, does it have fortitude? I suppose it must, following you through all weathers." },
       },
       choices = {
-        { text = "A steady soul is like a straight arrow. You're on to something.", next = "BACK", reply = "Thank you! I'll tell Brother Sarno that a real hunter agrees with me.", fx = { align = { light = 1 } } },
+        { text = "A steady soul is like a straight arrow. You're on to something.", next = "BACK", reply = "You think so? I'll tell Brother Sarno that a real hunter agrees with me.", fx = { align = { light = 1 } } },
         { text = "An arrow's just a stick with a point, Brother.", next = "BACK", reply = "Oh. Well, perhaps I am overreaching. I'll think of a better metaphor.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -487,7 +487,7 @@ P:NPC {
       lines = { { id = "f_default", text = "It means that when we lay that prayer on someone, we aren't making them stronger than they are; we're reminding their body of what it can already bear. I think the spirit works the same way, if someone's there to remind it." } },
       choices = {
         { text = "I'll remember that when I cast it.", next = "BACK", reply = "Do, and see if it doesn't feel different. It always does to me.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
-        { text = "It's a spell, Brother, so don't dress it up.", next = "BACK", reply = "It is a spell, but it's a prayer too. I'll keep dressing it, if you don't mind.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
+        { text = "It's a spell, Brother, so don't dress it up.", next = "BACK", reply = "A spell, yes, but it's a prayer too. I'll keep dressing it, if you don't mind.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
       },
     },
     smith = {
@@ -544,7 +544,7 @@ P:NPC {
     { id = "g_nelf_soft", when = { race = "NightElf", npcFlagBefore = "sarno_nelf_soft" }, priority = 10,
       text = "There you are! I've kept the little lamp lit by the east window, friend, and nobody upstairs has asked me about it yet." },
     { id = "g_welcome", text = "Welcome, welcome, friend, to the Cathedral of Light!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! The Cathedral's glad of you, and so am I." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, welcome! The Cathedral's glad of you, and so am I." },
     { id = "g_techbot", when = { questActive = TODO_QUEST("Tinkmaster Overspark") }, text = "Have you been to Tinker Town yet? Poor Overspark is waiting." },
   },
 
@@ -774,7 +774,7 @@ P:NPC {
       lines = { { id = "wc_default", text = "Brother Crowley, of the Scarlet Crusade. I greet him too, every morning, though he never greets me back. The Archbishop says the doors stay open, so they do." } },
       choices = {
         { text = "The Crusade has no place in a church.", next = "BACK", reply = "Perhaps not, but the door's open to everyone, or it's not a church. I'll keep greeting him.", fx = { align = { light = -1 }, learn = { "scarlet_crusade" } } },
-        { text = "Open doors are right, even for him.", next = "BACK", reply = "Thank you, my friend. It's hard sometimes, but I think it's right.", fx = { affinity = 1, align = { light = 1 }, learn = { "scarlet_crusade" } } },
+        { text = "Open doors are right, even for him.", next = "BACK", reply = "I'm glad you think so, my friend. It's hard sometimes, but I think it's right.", fx = { affinity = 1, align = { light = 1 }, learn = { "scarlet_crusade" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -884,7 +884,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Brother Joshua says to pray for warlocks, and Brother Crowley says something I'm not allowed to repeat, and they'd both say a lot more if they saw what's standing behind you. You look sad more than wicked, but please take it out before the priests come, because I'm meant to be carrying candles and it keeps watching the flames." },
       },
       choices = {
-        { text = "I won't tell, Thomas. Go and carry your candles.", next = "BACK", reply = "Thank you! You're nicer than Brother Crowley says. I'll go now.", fx = { align = { light = 1 } } },
+        { text = "I won't tell, Thomas. Go and carry your candles.", next = "BACK", reply = "Promise? You're nicer than Brother Crowley says. I'll go now.", fx = { align = { light = 1 } } },
         { text = "Crowley's words aren't so bad. Repeat them.", next = "BACK", reply = "I can't! Brother Joshua would wash my mouth with soap. I'd better go.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Thomas?", next = "BACK" },
       },
@@ -1136,7 +1136,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I fear what the world does to children, {class}, and I've no fear left over for you or the thing at your side. But the older boys are crowding the window to look at it, and some came back from the Mage Quarter with burns they wouldn't explain, so take it from my door before one asks how it's done." },
       },
       choices = {
-        { text = "I'll keep away from them, Matron. You have my word.", next = "BACK", reply = "Thank you, {class}. That means more than you'd think.", fx = { align = { light = 1 } } },
+        { text = "I'll keep away from them, Matron. You have my word.", next = "BACK", reply = "That means more than you'd think, {class}.", fx = { align = { light = 1 } } },
         { text = "Children who ask about power always find it, Matron. One way or another.", next = "BACK", reply = "Then I'll pray they ask someone kinder than the Lamb. Please, don't be the one they find.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Matron?", next = "BACK" },
       },
@@ -1155,7 +1155,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "One or two, perhaps, especially a girl who reads everything and sets nothing on fire, which I'm told is rare. The Quarter takes so few orphans, though, because an apprenticeship costs money that nobody here has." } },
       choices = {
         { text = "The Quarter's rules are there for a reason, Matron.", next = "BACK", reply = "Perhaps, but rules that keep a clever girl out of the Quarter don't serve anyone. I'll keep trying.", fx = { align = { order = 1 } } },
-        { text = "Talent should matter more than a purse, Matron.", next = "BACK", reply = "Thank you. I'll write that in my next letter to the Sanctum, though they won't listen.", fx = { align = { order = -1 } } },
+        { text = "Talent should matter more than a purse, Matron.", next = "BACK", reply = "Well said. I'll write that in my next letter to the Sanctum, though they won't listen.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1163,7 +1163,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "To know that their parents mattered, and that the kingdom hasn't forgotten them. If you speak to them, speak of their fathers and mothers as soldiers, not as losses, because that's what they need to hear." } },
       choices = {
-        { text = "Their parents were heroes, and I'll tell them so.", next = "BACK", reply = "Thank you. They need to hear it, and they need to hear it from someone in armour.", fx = { align = { light = 1 } } },
+        { text = "Their parents were heroes, and I'll tell them so.", next = "BACK", reply = "Please do. They need to hear it, and they need to hear it from someone in armour.", fx = { align = { light = 1 } } },
         { text = "I won't lie to them. War is ugly, and they should know.", next = "BACK", reply = "They'll learn that soon enough, {class}. Let them have their heroes a little longer.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1184,7 +1184,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Whether their parents can see them, mostly, and whether they're angry that the children lived. I tell them no, they aren't angry, and yes, they're watching, but I'd sleep easier if someone wiser than me said it." } },
       choices = {
-        { text = "Their parents watch over them. I'll tell them so myself.", next = "BACK", reply = "Thank you. They believe it more when it comes from someone who's been out there.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Their parents watch over them. I'll tell them so myself.", next = "BACK", reply = "Please do. They believe it more when it comes from someone who's been out there.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I can't tell them what I don't know, Matron. Better the truth.", next = "BACK", reply = "I know, and I struggle with it too. But a child who can't sleep needs hope more than truth.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1248,7 +1248,7 @@ P:NPC {
       lines = { { id = "w_default", text = "From every war the kingdom has fought in my lifetime: the orcs, then the plague in the north, and now the Defias in Westfall, who make orphans as fast as they make thieves. Each war sends us a few more than the last." } },
       choices = {
         { text = "Then the wars must end.", next = "where_end", reply = "From your lips to the Light's ears, though I've prayed that since the Second War. Until it does, we take in whoever comes.", fx = { align = { light = 1 } } },
-        { text = "Wars make soldiers of orphans. That's the way of it.", next = "where_end", reply = "It is the way of it, more's the pity, and I'd change it if wishing could. Meanwhile the children keep coming, and we keep them.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Wars make soldiers of orphans. That's the way of it.", next = "where_end", reply = "The way of it, more's the pity, and I'd change it if wishing could. Meanwhile the children keep coming, and we keep them.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "You'll have a houseful by now, I expect.", next = "where_end" },
       },
     },
@@ -1425,7 +1425,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They worship you, and they shouldn't, since the Light deserves that and you only borrow it. Still, a child needs someone to look up to, so mind your manners and your language while you're in the square." } },
       choices = {
-        { text = "I'll set them a good example, Shellene. I promise.", next = "BACK", reply = "Thank you, love. They'll be watching, so mind you keep it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll set them a good example, Shellene. I promise.", next = "BACK", reply = "See that you do, love. They'll be watching, so mind you keep it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'm a soldier, not a nursemaid. They'll learn what they learn.", next = "BACK", reply = "They'll learn from you anyway, love. You might as well give them something worth learning.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

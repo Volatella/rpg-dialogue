@@ -43,7 +43,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not favour, exactly, but the Circle notices who comes to mend and who comes to take, and shamans usually come to mend. Your people have tauren among the Circle's druids, so you'll find friends in Moonglade, and my wares will be waiting when you've earned them." } },
       choices = {
-        { text = "I'll earn your wares fairly, like anyone else.", next = "BACK", reply = "That's the right way. Hamuul's students came up the road with the same promise, and now half my ledger is tauren names.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll earn your wares fairly, like anyone else.", next = "BACK", reply = "Welcome, then. Hamuul's students came up the road with the same promise, and now half my ledger is tauren names.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the Circle trusts my people, it should trust me now.", next = "BACK", reply = "The Circle trusts the tauren because they've worked beside us, not because of their name. Your own deeds will speak for you soon enough.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -73,7 +73,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A little more, perhaps, and {pet} speaks well for you, because it's plainly well cared for. The Circle notices such things, and so do I." },
       },
       choices = {
-        { text = "I take only what I need. The land deserves that.", next = "BACK", reply = "That's the kind of hunter the Circle welcomes. Bring me a clean hide from Winterspring one day, and I'll show you what the druids make of it.", fx = { align = { light = 1 } } },
+        { text = "I take only what I need. The land deserves that.", next = "BACK", reply = "The Circle welcomes hunters like you. Bring me a clean hide from Winterspring one day, and I'll show you what the druids make of it.", fx = { align = { light = 1 } } },
         { text = "The wild has plenty. A little extra won't hurt it.", next = "BACK", reply = "A little extra, taken by everyone, is how Felwood began to starve. I'd ask you to think on that.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -82,7 +82,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The Circle trusts deeds, not banners or faiths, and it remembers both kinds of deed. Heal the sick lands in Felwood, and the druids will speak your name kindly, whatever it is you pray to." } },
       choices = {
-        { text = "Then I'll earn it with deeds, in Felwood and beyond.", next = "BACK", reply = "Then the druids will speak your name gladly, whatever banner you march under. Felwood has need of every healer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll earn it with deeds, in Felwood and beyond.", next = "BACK", reply = "The druids will speak your name gladly, whatever banner you march under. Felwood has need of every healer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I don't need the Circle's trust to do good.", next = "BACK", reply = "No, you don't, and I'd not argue otherwise. Only the Circle remembers kindly, and it's good to be remembered.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -112,7 +112,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It's been done, I'm told, though not often, and never by talking, and certainly never with a demon standing at the warlock's elbow in the grove. Help heal what your craft has harmed, in Felwood and wherever else the land is sick, and the druids may yet forgive the company you keep." },
       },
       choices = {
-        { text = "Then I'll heal what I can, for the forest's sake.", next = "BACK", reply = "Then the forest will feel it, and the druids will notice in time. They'll grumble about your company all the while, but they'll notice.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll heal what I can, for the forest's sake.", next = "BACK", reply = "The forest will feel it, and the druids will notice in time. They'll grumble about your company all the while, but they'll notice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Forgiveness is their concern. I'll keep my company.", next = "BACK", reply = "That's your right, and the Circle won't force you. But I hope you'll think on what you carry.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -215,8 +215,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again. I'd say I missed you, and for once I think I actually did, which is rather alarming for someone in my condition." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The Magus is busy, I'm busy, and you're about to be leaving, if I have any say in the matter." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return. I'd say I missed you, and for once I think I actually did, which is rather alarming for someone in my condition." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Magus is busy, I'm busy, and you're about to be leaving, if I have any say in the matter." },
     { id = "g_default", text = "Hello, {name}. The Magus is busy, which means I'm busy, which means you're probably about to be busy." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. I'd say I missed you, but I've been told I've lost the knack for sincerity." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. The Magus asked after you twice, which for him is practically a love letter." },
@@ -239,7 +239,7 @@ P:NPC {
       },
       choices = {
         { text = "What were they told to do?", next = "d2_where2" },
-        { text = "Abandoned servants. That sounds familiar.", next = "BACK", reply = "It does, doesn't it? I try not to dwell on the likeness too long." },
+        { text = "Abandoned servants. That sounds familiar.", next = "BACK", reply = "Familiar, isn't it? I try not to dwell on the likeness too long." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -26,8 +26,8 @@ P:NPC {
     { id = "g_isle", text = "Ishnu-alah, and welcome to Sardor Isle. Keep your bow strung and your eyes on the water; that's all I ask of anyone here." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back across the water, good. Now report." },
     { id = "g_scout", when = { origin = "nightelf_sentinel_scout" }, text = "A scout off Ashenvale's borders, this far south. You left the Sentinels' paths to watch the rest of the world, I'm told, and I don't approve, but a scout's eyes are a scout's eyes, so report as if you'd never left." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone from the isle {away}, and the naga have tested our shores more than once in that time. Report, and then rest, because I'll need you sharp." },
-    { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, and I had begun to count you among those the forest kept, as Feralas keeps so many. I'm glad to be wrong, and the High Priestess will be glad to hear it." },
+    { id = "g_away", when = { away = 14 }, text = "Off the isle for {away}, and in that time the naga have tested our shores more than once in that time. Report, and then rest, because I'll need you sharp." },
+    { id = "g_away_long", when = { away = 60 }, text = "Elune be thanked. After {away} without word, I had begun to count you among those the forest kept, as Feralas keeps so many. I'm glad to be wrong, and the High Priestess will be glad to hear it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown considerably since you last stood on this isle, and I can see it in how you carry your weapon. I have harder errands than the ones I gave you before, if you want them." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word on the isle is that one of my people caught you in a lie, and Sentinels share such things quickly. Speak truly to me, or don't speak at all." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you frightened one of the Feathermoon folk, and I won't have our own people cowed on our own island. Turn that temper on the Gordunni instead." },
@@ -199,7 +199,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "The Sentinels trust those who keep their word. The naga twist the waters around Sardor Isle, and if your spirits can tell me where they gather, you'll have more than my trust." } },
       choices = {
         { text = "I'll scout the naga for you, General.", next = "BACK", reply = "Then Elune guide your spirits. Bring me the place, and my archers will see to the rest.", fx = { align = { order = 1 } } },
-        { text = "The spirits aren't scouts. I'll go where they guide me.", next = "BACK", reply = "Then go where they guide you, and if it happens to be toward the naga, I will not complain.", fx = { align = { order = -1 } } },
+        { text = "The spirits aren't scouts. I'll go where they guide me.", next = "BACK", reply = "Go where they guide you, and if it happens to be toward the naga, I will not complain.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -259,7 +259,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I distrust what magic does to those who love it too much, and I watched the Highborne love it far too much. The High Priestess has made peace with your people's mages for the sake of the Alliance, and I keep that peace, though I keep my eyes open as I do." } },
       choices = {
         { text = "Magic is a tool. It's the wielder who matters.", next = "BACK", reply = "You may be right, but the wielder is always certain, until the day he is not, and that is what I fear.", fx = { align = { order = -1 } } },
-        { text = "Your caution is wise. Magic needs a firm hand.", next = "BACK", reply = "It does. I have known very few mages who believed that, and most of them are buried under Eldre'Thalas.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your caution is wise. Magic needs a firm hand.", next = "BACK", reply = "I have known very few mages who believed that, and most of them are buried under Eldre'Thalas.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -268,7 +268,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Watch the Hatecrest where my archers cannot, and tell me what they plan before they plan it. The naga strike from the water without warning, and a quiet blade among them would save Sentinel lives." } },
       choices = {
         { text = "I'll fight for Feathermoon, and gladly.", next = "BACK", reply = "Welcome, then. My Sentinels will be glad of a blade they cannot see coming.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll go where the pay is best, General.", next = "BACK", reply = "Then go to the mainland, where the pay is better and the naga are worse, and see how long it lasts.", fx = { align = { honor = -1 } } },
+        { text = "I'll go where the pay is best, General.", next = "BACK", reply = "Try the mainland, then, where the pay is better and the naga are worse, and see how long it lasts.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -277,7 +277,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The mainland shore, where the naga come up out of the surf at night, and the camps near the Twin Colossals where the ogres gather. My Sentinels strike and withdraw, but there are times I need someone who will plant their feet and not move." } },
       choices = {
         { text = "I'll hold, and I won't retreat while your Sentinels need me.", next = "BACK", reply = "Hold, and you will stand where my Sentinels stand, and I will see that they remember your name.", fx = { align = { honor = 1 } } },
-        { text = "I'll hold while it serves. I'm no use to anyone dead.", next = "BACK", reply = "That is honest, and I will not hold it against you. My Sentinels never had that choice at Hyjal, and I still remember their names.", fx = { align = { honor = -1 } } },
+        { text = "I'll hold while it serves. I'm no use to anyone dead.", next = "BACK", reply = "Honestly said, and I will not hold it against you. My Sentinels never had that choice at Hyjal, and I still remember their names.", fx = { align = { honor = -1 } } },
         { text = "Let me ask something else, General.", next = "BACK" },
       },
     },
@@ -409,7 +409,7 @@ P:NPC {
     tyrande_debt = {
       lines = { { id = "td_default", text = "It isn't a debt, because debts get paid off. This is a vow, and vows don't end." } },
       choices = {
-        { text = "A vow like that deserves respect.", next = "BACK", reply = "Thank you, and I will carry it, because the High Priestess has never once asked me to set it down.", fx = { align = { honor = 1 } } },
+        { text = "A vow like that deserves respect.", next = "BACK", reply = "I will carry it, because the High Priestess has never once asked me to set it down.", fx = { align = { honor = 1 } } },
         { text = "Even vows can be broken when they stop making sense.", next = "BACK", reply = "Perhaps they can, but I have never found a reason, and ten thousand years is a long time to look.", fx = { align = { honor = -1 } } },
         { text = "You'd rather be at her side in Darnassus.", tag = "Persuade", next = "tyrande_far",
           check = { pass = { any = { { disposition = { min = 65 } }, { heardLine = "tyrande.h_default" }, { trait = "brave" } } } },
@@ -450,7 +450,7 @@ P:NPC {
     priest_elune = {
       lines = { { id = "pe_default", text = "My priestesses would say yes, and argue for a week. I've seen both close the same wound on the same Sentinel. I don't argue with what works." } },
       choices = {
-        { text = "Nor do I, General.", next = "BACK", reply = "Then we agree on more than I expected. I will not argue with you either.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Nor do I, General.", next = "BACK", reply = "We agree on more than I expected, it seems. I will not argue with you either.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Prayer doesn't close wounds. Skill does.", next = "BACK", reply = "Perhaps, but I have seen the priestesses close wounds no skill could reach, so I will keep both close.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -488,7 +488,7 @@ P:NPC {
     hnt_finest2 = {
       lines = { { id = "hfi2_d", text = "Then here is what ten thousand years taught me, hunter. Loose at the one who gives the orders, never at the one who shouts loudest, because they are rarely the same, and the battle ends a great deal faster when the right one falls." } },
       choices = {
-        { text = "Strike the head and the body follows. I'll remember.", next = "BACK", reply = "Good, and do not take pleasure in it, for that is how the Legion fights.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
+        { text = "Strike the head and the body follows. I'll remember.", next = "BACK", reply = "Remember it, and do not take pleasure in it, for that is how the Legion fights.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
         { text = "I'd rather face the loud ones openly, General.", next = "BACK", reply = "A short and honourable career, then, and I will mourn you properly.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
       },
     },
@@ -517,7 +517,7 @@ P:NPC {
       lines = { { id = "ksh_d", text = "The Shen'dralar hid in Eldre'Thalas behind their wards for ten thousand years, feeding something they will not name, and now that the ogres have broken in, they smile at adventurers and offer them old books. I have no quarrel with a book, but I remember what the last Highborne who smiled at us did with their learning." } },
       choices = {
         { text = "They have suffered too. They deserve a chance.", next = "BACK", reply = "Perhaps, and the High Priestess may agree with you one day. Until then, I will keep my bow strung when their emissaries come to Feathermoon.", fx = { align = { light = 1 } } },
-        { text = "Highborne cannot be trusted. Not now, not ever.", next = "BACK", reply = "That is the lesson my family paid for with their lives, so I will not argue it.", fx = { align = { light = -1 } } },
+        { text = "Highborne cannot be trusted. Not now, not ever.", next = "BACK", reply = "My family paid for that lesson with their lives, so I will not argue it.", fx = { align = { light = -1 } } },
         { text = "What do they feed in Eldre'Thalas?", next = "kal_shendralar2" },
       },
     },
@@ -741,7 +741,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every day out here, friend, or you'll find a buckle gone green and a strap snapped the moment an ogre swings at you. I lost a good shield that way in my paladin days, and now I pass it on with the needle, which hurts a good deal less." } },
       choices = {
-        { text = "Caring for your kit is a warrior's first duty.", next = "BACK", reply = "That's the first lesson I teach anyone who walks into my shop, and you've saved me the speech.", fx = { align = { honor = 1 } } },
+        { text = "Caring for your kit is a warrior's first duty.", next = "BACK", reply = "First lesson I teach anyone who walks into my shop, and you've saved me the speech.", fx = { align = { honor = 1 } } },
         { text = "I'd sooner buy new than fuss over old straps.", next = "BACK", reply = "Back here often, friend, because new straps snap just as fast as old ones out here.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -749,7 +749,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Not the beasts so much as what's been done to them. Some of the cats the Sentinels bring back came out of the Grimtotem's cages half-starved, and a hide like that tears in my hands." } },
       choices = {
-        { text = "Take only what you need, and thank the beast for it.", next = "BACK", reply = "That's how I was taught, and how I teach, and the hides seem to hold better for it.", fx = { align = { light = 1 } } },
+        { text = "Take only what you need, and thank the beast for it.", next = "BACK", reply = "I was taught it that way, and I teach it that way, and the hides seem to hold better for it.", fx = { align = { light = 1 } } },
         { text = "A hide is a hide, whatever became of the beast.", next = "BACK", reply = "It's not, friend, and you'd know it if you felt one tear in your hands like those cats' hides do.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -788,7 +788,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Every morning, friend, when the rain stops long enough for the sun to come through the trees. I don't swing a hammer for it anymore, but I stitch for it, after a fashion, because a Sentinel in good leathers comes home more often than one without." } },
       choices = {
-        { text = "That's still service. The Light doesn't care what tool you use.", next = "BACK", reply = "Thank you, friend, that's how I've come to see it too, and it makes the needle feel lighter.", fx = { align = { light = 1 } } },
+        { text = "That's still service. The Light doesn't care what tool you use.", next = "BACK", reply = "Kindly said, friend, and that's how I've come to see it too. It makes the needle feel lighter.", fx = { align = { light = 1 } } },
         { text = "A paladin should fight. Stitching is a retreat, Pratt.", next = "BACK", reply = "Maybe it is, but my knees told me I'd fought enough, and the Light didn't argue with them.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -797,7 +797,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Their ancestors were Highborne once, or fought against them, and the ruins of Eldre'Thalas stand in the hills across the water to remind them. Shandris doesn't forget a thing like that, and I can't say I'd want her to." } },
       choices = {
-        { text = "I'll show them a mage can be trusted, in time.", next = "BACK", reply = "Good, and they'll notice, slow as they are to say so, because Shandris misses nothing.", fx = { align = { order = 1 } } },
+        { text = "I'll show them a mage can be trusted, in time.", next = "BACK", reply = "They'll notice, slow as they are to say so, because Shandris misses nothing.", fx = { align = { order = 1 } } },
         { text = "Their old grudges are their own. I won't apologise for my craft.", next = "BACK", reply = "That's your right, friend, but you'll find the Sentinels slow to forget, and slower to forgive.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -932,7 +932,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Our elders remember the night the Well of Eternity fell, and how the elements raged. They'll learn you mean no harm. Until then, the tea is hot." } },
       choices = {
-        { text = "I'll show them I mean no harm.", next = "BACK", reply = "Then the tea will be ready whenever you come, and the elders will soften in time.", fx = { align = { honor = 1 } } },
+        { text = "I'll show them I mean no harm.", next = "BACK", reply = "The tea will be ready whenever you come, and the elders will soften in time.", fx = { align = { honor = 1 } } },
         { text = "Let them stare. I owe them no explanations.", next = "BACK", reply = "You owe them nothing, but a kind word costs little, and they have long memories.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -941,7 +941,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Too much, and the Gordunni do most of it, though the naga on the coast take their share. The Sentinels bring them in at every hour, and I keep the kettle hot, because a warm cup steadies a hand that's held a shield all night." } },
       choices = {
-        { text = "Rest is part of the fight. Your kindness keeps us standing.", next = "BACK", reply = "Thank you. I will keep the kettle on; I have never yet seen a Sentinel come in from the rain and refuse a cup.", fx = { align = { light = 1 } } },
+        { text = "Rest is part of the fight. Your kindness keeps us standing.", next = "BACK", reply = "I will keep the kettle on, then; I have never yet seen a Sentinel come in from the rain and refuse a cup.", fx = { align = { light = 1 } } },
         { text = "A soldier shouldn't need comfort. Hardship makes us stronger.", next = "BACK", reply = "Perhaps, but even the hardest Sentinel takes a cup from me before her watch, and none of them are weak.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -962,7 +962,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Restful enough, until the naga come up out of the water at night. The Sentinels say the old ruins along the coast draw them, and nothing we do keeps them away for long." } },
       choices = {
         { text = "The Sentinels should drive them back into the sea.", next = "BACK", reply = "They try, every night, and every morning they come back with fewer arrows and more wounds.", fx = { align = { honor = 1 } } },
-        { text = "Better to watch the isle than waste lives on ruins.", next = "BACK", reply = "That is what I tell the young ones, though they rarely listen to an innkeeper.", fx = { align = { honor = -1 } } },
+        { text = "Better to watch the isle than waste lives on ruins.", next = "BACK", reply = "I tell the young ones the same, though they rarely listen to an innkeeper.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -979,7 +979,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "No harm done, though some of the Sentinels jump at shadows after their watch, and I'd hate for you to catch an arrow in my inn. They've seen naga come out of the water without a sound, and they don't take kindly to surprises." } },
       choices = {
-        { text = "I'll announce myself. Your guests deserve their rest.", next = "BACK", reply = "Thank you, that is very kind. One of the archers put an arrow through my door frame last spring when a gnome came in quietly, and I would rather not need another door.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll announce myself. Your guests deserve their rest.", next = "BACK", reply = "That is very kind. One of the archers put an arrow through my door frame last spring when a gnome came in quietly, and I would rather not need another door.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Being unheard keeps me alive. I won't change.", next = "BACK", reply = "Then please keep away from the archers' quarters, because I would rather not clean blood off my floor.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
@@ -988,7 +988,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The coral blades, some say, or the salt, or something darker that the Hatecrest sorceresses lay on them. Our priestesses of Elune tend them well, but there are only so many hands on this island, and the rain makes every fever worse." } },
       choices = {
-        { text = "Your priestesses should lead. I'll follow their ways here.", next = "BACK", reply = "Thank you, they will be grateful, and so will I, because they have been working without rest.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your priestesses should lead. I'll follow their ways here.", next = "BACK", reply = "They will be grateful, and so will I, because they have been working without rest.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Wounds don't care whose prayer closes them. I'll do it my way.", next = "BACK", reply = "Then do it gently, please, because the Sentinels are wary of strangers, even strangers who heal.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -997,7 +997,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Some do and some don't, and the ones who don't remember the Third War too well. Your people and mine bled together at Hyjal, though, and most here will meet you halfway if you fight beside them on the coast." } },
       choices = {
-        { text = "I'll follow Shandris's orders while I'm on her island.", next = "BACK", reply = "Thank you, and you will find the Sentinels warmer to you for it, slowly but surely.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll follow Shandris's orders while I'm on her island.", next = "BACK", reply = "You will find the Sentinels warmer to you for it, slowly but surely.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I answer to the Light, not to Sentinel captains.", next = "BACK", reply = "Then answer to the Light, but please do it quietly, because Shandris does not like surprises.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1009,7 +1009,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not one of them, and I see three already reaching for their bows since your servant came in. Some of them are old enough to remember the satyrs being made, and they've spent ten thousand years killing what came of it, so a demon in the common room asks more of them than you know." },
       },
       choices = {
-        { text = "Then my companion stays on the dock. They deserve their rest.", next = "BACK", reply = "Thank you, and they will thank you too, in their own way, which is by not shooting you.", fx = { align = { order = 1 } } },
+        { text = "Then my companion stays on the dock. They deserve their rest.", next = "BACK", reply = "They will thank you too, in their own way, which is by not shooting you.", fx = { align = { order = 1 } } },
         { text = "Ten thousand years is long enough to learn some tolerance.", next = "BACK", reply = "Perhaps it is, but not for them, and I would not ask them to learn it in my common room.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1111,7 +1111,7 @@ P:NPC {
 
   greetings = {
     { id = "g_camp", text = "You want to help the Horde in Feralas? Good, then kill ogres; that's how. Bring back their ears and not their smell, if you can manage it." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the ogres didn't stop breeding while you were away, so get your blade ready. Lok'tar, and back to work." },
+    { id = "g_away", when = { away = 14 }, text = "Took your time out there, {away} of it, and the ogres didn't stop breeding while you were away, so get your blade ready. Lok'tar, and back to work." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You hit harder than you did when I last saw you, and I can tell that just by looking. Good, then the Gordunni will learn to fear you, and I can send you deeper north." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made one of the camp folk back down, and I'll allow it, once. Save that for the ogres, because they deserve it and our own people don't." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp says you've done good work for Mojache, and I listen when the camp agrees on something. Keep killing ogres, and they'll keep saying it." },
@@ -1625,7 +1625,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend, you're back! Did you bring rocks? Please say you brought rocks, because I have buyers waiting." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Rocks or nothing, my friend, because I've no time for empty hands today." },
     { id = "g_ore", text = "You look like somebody who can carry rocks, my friend: valuable rocks, mysterious rocks, rocks I can sell to a dwarf for twice what they're worth!" },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, my friend! Did you bring rocks? A friend who comes back after that long usually brings rocks, or at least I like to think so, and I've already set the price." },
+    { id = "g_away", when = { away = 14 }, text = "My friend! Gone {away}, and here again! Did you bring rocks? A friend who comes back after that long usually brings rocks, or at least I like to think so, and I've already set the price." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you talked somebody in camp into believin' something they shouldn't have, and I have to say I'm impressed! Never on me, of course, because I'm a goblin, and we invented that trick and we hold the patent." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "Word is you talked someone round to your view, and I'd love to know how, my friend, because I've been trying to sell this camp on my ore for months and nobody's bought a single stone." },
   },
@@ -1650,7 +1650,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Nobody knows, which is exactly what makes it special, and exactly why I want to be the first to sell it. The Gordunni dig it out with their big hands and do somethin' odd with it, and I'd dearly love a sample a warrior pried out of their grip, my friend." } },
       choices = {
-        { text = "I'll fight the ogres for the Horde, not for your profit.", next = "BACK", reply = "Fair enough, my friend, the Horde's profit and mine just happen to line up very nicely this season.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight the ogres for the Horde, not for your profit.", next = "BACK", reply = "Sure, sure, my friend, the Horde's profit and mine just happen to line up very nicely this season.", fx = { align = { honor = 1 } } },
         { text = "If there's coin in it, I'll break the ogres for you.", next = "BACK", reply = "Now you're speakin' my language, my friend, and I'll make sure you get a cut of the first sale.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1698,8 +1698,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "If it does, it hasn't said so, and I've been listening very carefully, my friend. The ogres tear whole hillsides open for that cobalt, though, and leave the rest to wash into the streams, and even I can see that's no way to treat a place, or a resource." } },
       choices = {
-        { text = "Then take only what you need, and leave the hills whole.", next = "BACK", reply = "Fair enough, my friend, and I'll try, though I'll admit whole hills are very hard to leave alone.", fx = { align = { light = 1 } } },
-        { text = "The ogres started it. Take everything you can carry.", next = "BACK", reply = "That's the spirit, my friend! I'll bring a bigger cart next time, and a cousin to push it, and I'll only charge him half the usual rate for the privilege.", fx = { align = { light = -1 } } },
+        { text = "Then take only what you need, and leave the hills whole.", next = "BACK", reply = "I'll try, my friend, though I'll admit whole hills are very hard to leave alone.", fx = { align = { light = 1 } } },
+        { text = "The ogres started it. Take everything you can carry.", next = "BACK", reply = "Ha! My kind of thinking, friend! I'll bring a bigger cart next time, and a cousin to push it, and I'll only charge him half the usual rate for the privilege.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1919,8 +1919,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Then you'll forgive me for fetching a bucket of water while your demon is standing this close to my thatch, won't you? I'll feed anyone of the Horde who comes to Mojache, and I'll even feed you, but I'd like my roof to stay where it is, so keep it outside." },
       },
       choices = {
-        { text = "I'll keep my little one in line. You have my word.", next = "BACK", reply = "Thank you, little one, and I will keep the bucket nearby anyway, out of habit.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A little chaos is in its nature. And in mine.", next = "BACK", reply = "Then I will keep two buckets, and I will hope its nature is satisfied by the fire in the pit.", fx = { align = { order = -1 } } },
+        { text = "I'll keep my little one in line. You have my word.", next = "BACK", reply = "Good, little one, and I will keep the bucket nearby anyway, out of habit.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A little chaos is in its nature. And in mine.", next = "BACK", reply = "Two buckets it is, and I will hope its nature is satisfied by the fire in the pit.", fx = { align = { order = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -1971,7 +1971,7 @@ P:NPC {
       },
       choices = {
         { text = "The Grimtotem chose their side. The bounty is fair.", next = "BACK", reply = "Krueg would agree with you, and so would most of the braves. I only ask you not to wave the horns around near the elders' fire.", fx = { align = { honor = -1 } } },
-        { text = "Trophies from kin are a hard thing. I understand.", next = "BACK", reply = "Thank you for that; it's more than Krueg ever said. The orcs are good allies, but they don't always see what we see.", fx = { align = { honor = 1 } } },
+        { text = "Trophies from kin are a hard thing. I understand.", next = "BACK", reply = "That's more than Krueg ever said. The orcs are good allies, but they don't always see what we see.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else, Greul.", next = "BACK" },
       },
     },
@@ -2006,8 +2006,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Ogres from the west, gnolls in the southern woods, and the old elf ruins at Dire Maul, which the braves won't go near after dark. A spellcaster might find work in any of them, but I'd rather you came back to eat my stew afterward." } },
       choices = {
-        { text = "I'll clear the road so your travellers come home.", next = "BACK", reply = "Thank you, little one, and I will keep a bowl warm for you when you come back.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll go where the treasure is. Dire Maul sounds promising.", next = "BACK", reply = "Then go carefully, and come back to tell me what you found, because the braves will want the story.", fx = { align = { honor = -1 } } },
+        { text = "I'll clear the road so your travellers come home.", next = "BACK", reply = "Then I will keep a bowl warm for you when you come back, little one.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll go where the treasure is. Dire Maul sounds promising.", next = "BACK", reply = "Go carefully, and come back to tell me what you found, because the braves will want the story.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "Cast them out. The demons cost us everything.", next = "BACK", reply = "I'd not argue, though I'd not say it to Zevrost's face either.", fx = { align = { light = 1 } } },
-        { text = "Keep them close. Their knowledge is a weapon.", next = "BACK", reply = "That's the Warchief's thinking, near enough. I hope you're both right.", fx = { align = { light = -1 } } },
+        { text = "Keep them close. Their knowledge is a weapon.", next = "BACK", reply = "The Warchief thinks so, near enough. I hope you're both right.", fx = { align = { light = -1 } } },
         { text = "I trust the Warchief's judgment.", next = "BACK" },
       },
     },

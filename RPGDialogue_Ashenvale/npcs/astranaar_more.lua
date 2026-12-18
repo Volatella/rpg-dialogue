@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "My scouts report that your conduct here has been correct. Darnassus will hear that much, and nothing warmer." },
     { id = "g_watch", text = "Elune's light on you. Astranaar's gates are open to friends of the kaldorei, and the Sentinels decide who those are." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and in one piece. That's a habit I like to see in the people I send out." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I had marked your name as unaccounted for. I'll strike that now, and you can tell me where the forest took you." },
+    { id = "g_away", when = { away = 14 }, text = "Your name has sat on my unaccounted-for list for {away}, and I'll strike it now. Tell me where the forest took you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Your bearing has changed since I last sent you anywhere, and I notice such things for a living. You would hold a harder place on the line now, and I may ask you to." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word reached me that someone in Astranaar caught you in a lie, and the Sentinels remember such things. Speak plainly with me, and we will have no trouble." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I'm told you leaned on one of our people until they gave way, so I'll say this only once. Astranaar's folk are under the Sentinels' protection, and that includes protection from our friends." },
@@ -92,7 +92,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The Sundering drowned half our homeland, and the arcane is what drowned it. Queen Azshara and her Highborne drew on the Well of Eternity until the Legion heard them. The Sisterhood has never forgotten, and the arcane has been forbidden among us ever since." } },
       choices = {
-        { text = "Then your law was wise. I'll respect it here.", next = "BACK", reply = "Thank you. The law is old, but it was written in grief, and we keep it.", fx = { align = { order = 1 } } },
+        { text = "Then your law was wise. I'll respect it here.", next = "BACK", reply = "You honour it, then. The law is old, but it was written in grief, and we keep it.", fx = { align = { order = 1 } } },
         { text = "Ten thousand years is long enough to forgive.", next = "BACK", reply = "For you, perhaps, who did not drown. For us it is yesterday.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -101,7 +101,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "With respect, so long as they heal well and keep their word, for the Sisterhood judges deeds above names. Serve Astranaar's wounded faithfully and that will reach Darnassus, I promise you." } },
       choices = {
-        { text = "I'll serve the wounded as faithfully as any sister.", next = "BACK", reply = "Then the Sisterhood will hear of it, and gladly. The wounded don't care whose priest you are.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll serve the wounded as faithfully as any sister.", next = "BACK", reply = "The Sisterhood will hear of it, and gladly. The wounded don't care whose priest you are.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I serve my own faith, not the Sisterhood's approval.", next = "BACK", reply = "Your faith is your own, and I'll not question it. Only serve well, and that's enough for me.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -110,7 +110,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "We guard the same forest against the same axes, which is enough for now. But a Sentinel obeys her captain without question, and I wonder whether a paladin answers first to orders or to conscience." } },
       choices = {
-        { text = "Orders keep an army whole. I follow them.", next = "BACK", reply = "Then we understand each other, paladin. A Sentinel could ask for no better ally.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Orders keep an army whole. I follow them.", next = "BACK", reply = "Discipline is a rare gift in an outsider, paladin. A Sentinel could ask for no better ally.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My conscience comes first, whatever my orders say.", next = "BACK", reply = "An honest answer, and one I'll remember. I hope your conscience and your orders rarely quarrel.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -224,7 +224,7 @@ P:NPC {
         { id = "w2_default", text = "Their warchief signed a peace with the humans, and his axes keep falling in our forest all the same. I don't know whether he cannot stop them or will not, and from where I stand it hardly matters." },
       },
       choices = {
-        { text = "Then they must be driven out of Ashenvale.", next = "BACK", reply = "That is my own belief, most days. Elune grant us the strength to do it.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
+        { text = "Then they must be driven out of Ashenvale.", next = "BACK", reply = "I believe the same, most days. Elune grant us the strength to do it.", fx = { align = { honor = -1 }, learn = { "warsong" } } },
         { text = "Some orcs keep their word. Find those ones.", next = "BACK", reply = "Perhaps there are, and I'd be glad to meet one. But they don't come to the lumber camps.", fx = { align = { honor = 1 }, learn = { "warsong" } } },
       },
     },
@@ -321,7 +321,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not once you've settled into cat or bear, but they grow restless when a druid changes too close to the roost, because they smell the shift before they see it. I ask the Circle's folk to change beyond the bridge, and most of them are kind enough to listen." } },
       choices = {
-        { text = "Your roost, your rules. I'll change beyond the bridge.", next = "BACK", reply = "Thank you, and the birds will be grateful. It's a small thing, but it matters to them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your roost, your rules. I'll change beyond the bridge.", next = "BACK", reply = "The birds will be grateful, even if they'll never say so. It's a small thing, but it matters to them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My shape is my own. The birds will get used to it.", next = "BACK", reply = "They might, in a century or two. Until then, please, beyond the bridge.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -330,7 +330,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A bird up high is a target; a bird down low is a blur. The Warsong keep archers at their lumber camps to the east, and I lost one already this season. I don't mean to lose another." } },
       choices = {
-        { text = "Fly as you must. I'll trust your judgment.", next = "BACK", reply = "Thank you, and the birds will thank you too. I'll send you over the lake; the Warsong never watch the water.", fx = { align = { order = 1 } } },
+        { text = "Fly as you must. I'll trust your judgment.", next = "BACK", reply = "Good of you, and the birds will thank you too. I'll send you over the lake; the Warsong never watch the water.", fx = { align = { order = 1 } } },
         { text = "If they shoot your birds, I'll go and stop them.", next = "BACK", reply = "That's brave, and I'll not stop you. Bring back the archers' bows, if you can.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -339,7 +339,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not on purpose, because the Warsong archers would love nothing more than to shoot a bird out of the sky over their camp. If you want behind their lines you'll walk, and I'll pretend I never heard you ask." } },
       choices = {
-        { text = "Fair. I won't put your birds in that danger.", next = "BACK", reply = "Thank you, truly. They've lost enough to the Warsong already.", fx = { align = { light = 1 } } },
+        { text = "Fair. I won't put your birds in that danger.", next = "BACK", reply = "That means more than you'd think. They've lost enough to the Warsong already.", fx = { align = { light = 1 } } },
         { text = "A bird or two is a fair price for good scouting.", next = "BACK", reply = "Not to me, and not to them. You'll walk, rogue.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -348,7 +348,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They mind the smell of frost more than anything, because it reminds them of winter, and they'll sulk all the way to Auberdine if you cast on their backs. Keep your hands in your lap until you land and they'll forgive you anything." } },
       choices = {
-        { text = "I'll keep my hands still. Your birds, your rules.", next = "BACK", reply = "Thank you, and they'll fly gentler for it. Frost is the last thing they need.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my hands still. Your birds, your rules.", next = "BACK", reply = "Much appreciated, and they'll fly gentler for it. Frost is the last thing they need.", fx = { align = { order = 1 } } },
         { text = "If something attacks mid-air, I'm casting, sulk or not.", next = "BACK", reply = "Fair, I suppose, and they'll forgive you once you've landed. Just don't make a habit of it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -357,7 +357,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Whenever we fly over Splintertree, so I fly them low over the canopy now, where the orcs can't see us coming. If one comes in hurt while you're here, I'd be grateful for your hands." } },
       choices = {
-        { text = "I'll tend any bird that comes in wounded.", next = "BACK", reply = "Thank you, priest. I'll send for you if one comes in.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll tend any bird that comes in wounded.", next = "BACK", reply = "I'll hold you to that, priest. I'll send for you if one comes in.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Birds heal on their own. I've people to tend.", next = "BACK", reply = "Mostly, but not all of them. I'll manage, then.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not for being a warlock, but they'll throw anything that smells of the Legion, and they've caught your servant's scent already. Hear them stamping in the roost? Dismiss it here on the ground and sit still, and they'll fly you to Auberdine as kindly as anyone." },
       },
       choices = {
-        { text = "I'll send it off on the ground. The birds deserve that.", next = "BACK", reply = "Thank you, and they'll fly you gently for it. That's all I ask.", fx = { align = { honor = 1 } } },
+        { text = "I'll send it off on the ground. The birds deserve that.", next = "BACK", reply = "They'll fly you gently for that. It's all I ask.", fx = { align = { honor = 1 } } },
         { text = "They'll carry me whether they like it or not.", next = "BACK", reply = "They won't, and you'll walk. I'll not force them.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -405,7 +405,7 @@ P:NPC {
         { id = "h_again2", text = "The birds are in no hurry, even if you are." },
       },
       choices = {
-        { text = "Astranaar needs the birds to keep its people safe.", next = "BACK", reply = "It does. Without them, we would be cut off.", fx = { align = { order = 1 } } },
+        { text = "Astranaar needs the birds to keep its people safe.", next = "BACK", reply = "Every message and every wounded scout rides on them. Without the birds, we would be cut off.", fx = { align = { order = 1 } } },
         { text = "The hippogryphs could serve the Sentinels better in battle.", next = "BACK", reply = "They serve well enough by flying. Pay and go.", fx = { align = { order = -1 } } },
         { text = "Show me where I can fly.", next = "BUSINESS" },
         { text = "You fly very low over the trees.", next = "low" },

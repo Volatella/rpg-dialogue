@@ -271,8 +271,8 @@ P:NPC {
       big = true,
       lines = { { id = "fl2_default", text = "Vulture, and I tell the archers to stand upwind of their own quivers. Renferrel has offered to treat the feathers with something of his that keeps them from rotting, and I've put him off twice, because I'm not sure I want my arrows carrying an apothecary's notion of an improvement." } },
       choices = {
-        { text = "Take his treatment. A sharper edge is a sharper edge.", next = "BACK", reply = "Maybe so. If the worgen can die of a clean arrow, I suppose they can die of a dirty one quicker.", fx = { align = { honor = -1 } } },
-        { text = "Keep your arrows clean. Let the bow do the killing.", next = "BACK", reply = "That's the craftsman's answer, and it's mine. I'll tell him no a third time, and louder.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Take his treatment. A sharper edge is a sharper edge.", next = "BACK", reply = "Fair point. If the worgen can die of a clean arrow, I suppose they can die of a dirty one quicker.", fx = { align = { honor = -1 } } },
+        { text = "Keep your arrows clean. Let the bow do the killing.", next = "BACK", reply = "A craftsman's answer, and mine too. I'll tell him no a third time, and louder.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -280,7 +280,7 @@ P:NPC {
       lines = { { id = "tl_default", text = "I know it, and I've had one apart to see how. You cut them short and thick and draw to the chest, which is why your hunters can shoot from a crouch in the brush. I can't get the wood to take that much bend, and it galls me." } },
       choices = {
         { text = "It's the horn backing that does it, not the wood.", next = "BACK", reply = "Horn! Of course it is. There, you've told me more in a breath than the Undercity has in a year.", fx = { affinity = 2 } },
-        { text = "A bowyer keeps some secrets, Nadia.", next = "BACK", reply = "Fair enough. I'd not tell you mine either, if I had any left worth keeping." },
+        { text = "A bowyer keeps some secrets, Nadia.", next = "BACK", reply = "Wise. I'd not tell you mine either, if I had any left worth keeping." },
       },
     },
     hello = {
@@ -427,7 +427,7 @@ P:NPC {
       big = true,
       lines = { { id = "ar2_default", text = "They get my best, and most of it doesn't come back. The High Executor wants every patrol out in full plate, and the deathstalkers say plate only makes noise for the worgen to follow. I make what I'm told, but I'd like to know which of them is getting my work killed." } },
       choices = {
-        { text = "Plate, and march in the open. Hadrec commands here.", next = "BACK", reply = "That's the order as it stands, and I'll keep filling it. An armorer who picks his own customers isn't an armorer for long.", fx = { align = { order = 1 } } },
+        { text = "Plate, and march in the open. Hadrec commands here.", next = "BACK", reply = "Hadrec's order stands, and I'll keep filling it. An armorer who picks his own customers isn't an armorer for long.", fx = { align = { order = 1 } } },
         { text = "The scouts know the forest. Make what they ask for.", next = "BACK", reply = "I've half a mind to, on the quiet. A suit that comes back is worth two that look well on parade.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

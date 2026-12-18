@@ -50,7 +50,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Oh, they buy, the cheapest red we stock by the barrel, and they never once ask the vintage. They don't usually bring their companions into the shop, though, and I'd thank you to keep yours away from the casks, because Renato swears the smell of sulphur gets into the cork." },
       },
       choices = {
-        { text = "Then I'll pay for my bottle and say thank you.", next = "BACK", reply = "Thank you. You're the first from that end of town who's said it.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll pay for my bottle and say thank you.", next = "BACK", reply = "Well. You're the first from that end of town who's said it.", fx = { align = { honor = 1 } } },
         { text = "Renato gives tickets away. I'll take one.", next = "BACK", reply = "That makes a hundred, and I'll write it in the tally with the rest.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Suzetta.", next = "BACK" },
       },
@@ -459,7 +459,7 @@ P:NPC {
       lines = { { id = "n_default", text = "You know, then, and I don't have to say any of it. Carry on, dearie, and don't let them tell you to forget, because they all do, sooner or later." } },
       choices = {
         { text = "I won't forget.", next = "BACK", reply = "Good. That's all I ask of anybody.", fx = { affinity = 3, align = { honor = 1 } } },
-        { text = "Forgetting's how some of us survived.", next = "BACK", reply = "Maybe so, dearie, but I'm too old for it now. I'll keep remembering.", fx = { align = { honor = -1 } } },
+        { text = "Forgetting's how some of us survived.", next = "BACK", reply = "Mebbe it was, dearie, but I'm too old for it now. I'll keep remembering.", fx = { align = { honor = -1 } } },
       },
     },
     silverhand = {
@@ -749,7 +749,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The little ones, always, and the old ones too when they've fought hard enough to earn it. A man who keeps every fish soon has no fish left to keep, and I'd guess your people knew that long before I did." } },
       choices = {
         { text = "Take only what you need, and the water keeps giving.", next = "BACK", reply = "That's it exactly. My old da fished this stretch on that rule for forty years and never once came home empty.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A catch is a catch. Keep it, and let the canal worry about tomorrow.", next = "BACK", reply = "Then the canal will worry, and so will I. Leave a few for tomorrow, friend.", fx = { align = { honor = -1 } } },
+        { text = "A catch is a catch. Keep it, and let the canal worry about tomorrow.", next = "BACK", reply = "The canal will worry, and so will I. Leave a few for tomorrow, friend.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -758,7 +758,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Very like it, because in both you sit still, you keep quiet and you let the other fellow make the mistake. The difference is that a fish never holds it against you afterwards." } },
       choices = {
         { text = "I'd rather face my mark than wait for him to slip.", next = "BACK", reply = "Brave of you, and noisy. The fish would disagree with your method.", fx = { align = { honor = 1 } } },
-        { text = "Let them make the mistake. Patience wins every time.", next = "BACK", reply = "That's the secret of it. You'd make a good fisherman.", fx = { align = { honor = -1 } } },
+        { text = "Let them make the mistake. Patience wins every time.", next = "BACK", reply = "Patience is the whole secret of it. You'd make a good fisherman.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -788,7 +788,7 @@ P:NPC {
       },
       choices = {
         { text = "I take only what I'll eat, whether it's fish or deer.", next = "BACK", reply = "Good. That's the hunter's way and the fisherman's both.", fx = { align = { honor = 1 } } },
-        { text = "If it's in the water and I catch it, it's mine.", next = "BACK", reply = "Then the canal will be empty by spring. Mind the little ones, at least.", fx = { align = { honor = -1 } } },
+        { text = "If it's in the water and I catch it, it's mine.", next = "BACK", reply = "The canal will be empty by spring, then. Mind the little ones, at least.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -815,7 +815,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Fishing's halfway to praying, you know, all waiting and hoping and not much said, so I expect you'll take to it quicker than most." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "All that plate! You'll want to stand well back from the edge, friend, because the canals are deeper than they look and armour floats about as well as an anvil." },
         { id = "h_default", text = "Arnold Leland. I teach fishing, and Catherine there sells the poles and bait, and between us we've fished every bit of water within a day's walk of this city." },
-        { id = "h_back", when = { metBefore = true }, text = "Back again! Caught anything worth bragging about, or only the ones that got away?" },
+        { id = "h_back", when = { metBefore = true }, text = "Hello, angler! Caught anything worth bragging about, or only the ones that got away?" },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You've a patient look, like you're used to waiting in one spot for a long while, and that's half of fishing already." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -957,7 +957,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Blackmail? Me? Never, guv, an' certainly not with yer friend there breathin' brimstone down me collar. Plenty o' folk go down those stairs an' I've never told on one of 'em, so ye can tell it to stop lookin' at me like I'm supper." },
       },
       choices = {
-        { text = "Keep your silence for its own sake, Morris, not for coin.", next = "BACK", reply = "That's a noble thought, guv, and an empty belly. I'll try.", fx = { align = { honor = 1 } } },
+        { text = "Keep your silence for its own sake, Morris, not for coin.", next = "BACK", reply = "Noble, guv, and an empty belly besides. I'll try.", fx = { align = { honor = 1 } } },
         { text = "Here's a copper, and your memory had better stay short.", next = "BACK", reply = "Bless you, guv! My memory's shorter than my last meal.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -967,7 +967,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Course I do, guv, I polished for a captain in the Barracks for three whole weeks before we had our misunderstandin' about the silver buckles. Rust's the enemy, sweat's the cause, an' oil's the cure, an' that's all a soldier needs to know." } },
       choices = {
         { text = "I keep my own kit. A warrior should.", next = "BACK", reply = "Good on you, guv. Saves me a job.", fx = { align = { order = 1 } } },
-        { text = "Polish it yourself. I've got kobolds to kill.", next = "BACK", reply = "Fair enough, guv, I'll find another pair of boots.", fx = { align = { order = -1 } } },
+        { text = "Polish it yourself. I've got kobolds to kill.", next = "BACK", reply = "Right you are, guv, I'll find another pair of boots.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -988,7 +988,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Why not both, and the coin first, since the blessing keeps better? I'll tell you true, though, there's nights on these bridges when I'd take a kind word over a copper, and that's not a thing I say to just anybody." } },
       choices = {
         { text = "You're not forgotten, Morris, whatever these bridges tell you.", next = "BACK", reply = "That's kind of you, guv. That's worth more than the coin, almost.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You'll get neither. I know a beggar's patter when I hear it.", next = "BACK", reply = "Fair enough, guv. Can't blame a man for trying.", fx = { align = { light = -1 } } },
+        { text = "You'll get neither. I know a beggar's patter when I hear it.", next = "BACK", reply = "No harm done, guv. Can't blame a man for trying.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1469,7 +1469,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Some went to Westfall and came back masked, some went to Redridge and didn't come back, and the rest know I can't pay what the adventurers pay. So I hire whoever walks up, and here you are." } },
       choices = {
         { text = "Pay them better, then.", next = "BACK", reply = "With what? The harbor master's purse is shut tighter than a Gilnean gate.", fx = { align = { honor = 1 } } },
-        { text = "Hire the desperate and work them hard.", next = "BACK", reply = "That's how it's done these days, and I don't like it. I'll keep doing it kindly.", fx = { align = { honor = -1 } } },
+        { text = "Hire the desperate and work them hard.", next = "BACK", reply = "It's how it's done these days, and I don't like it. I'll keep doing it kindly.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

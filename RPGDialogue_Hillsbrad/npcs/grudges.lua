@@ -21,8 +21,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome! The fish still aren't biting, but you're always good company while they don't, friend." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are you? Mind the rotten planks, and mind that I've not got a word to spare for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! The fish still aren't biting, but you're always good company while they don't." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the rotten planks, and mind that I've not got a word to spare for you." },
     { id = "g_default", text = "Hooks, line, a bit of bait if the gulls haven't had it. Mind the planks by the post; they're rotten through." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are you? The fish aren't biting, but you're welcome to stand and watch them not bite." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "I can smell the brimstone on you from here. Buy what you need and keep whatever's in that pouch of yours in the pouch." },
@@ -275,12 +275,12 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Come in, cousin, for you're one of the few customers I'm actually glad to see through that door." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, cousin, come in. You're one of the few customers I'm actually glad to see through that door." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Thread, cloth, dye and flux, all fairly priced. Look if you must, but the dead are patient shopkeepers, and I'm watching you." },
     { id = "g_default", text = "Thread, cloth, dye and flux, all of it fairly priced. Look as long as you like; the dead are patient shopkeepers." },
     { id = "g_orc", when = { race = "Orc" }, text = "An orc, of course. What is it you need, and how quickly can I find it for you?" },
     { id = "g_dead", when = { race = "Scourge" }, text = "Come in, cousin. It's good to deal with someone who doesn't flinch at my hands." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I remember what you bought down to the spool. The dead have good memories; it's a good deal of our trouble." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember you, and what you bought down to the spool. The dead have good memories; it's a good deal of our trouble." },
     { id = "g_agreed", when = { npcFlagBefore = "cj_agreed", race = "Orc" }, priority = 10,
       text = "The orc who agreed with me about orcs. You're a strange sort, and I find I don't mind your custom as much as I should." },
     { id = "g_softened", when = { npcFlagBefore = "cj_softened" }, priority = 10,
@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "He's an ally. Treat him as one.", next = "BACK", reply = "An ally, is he? The Dark Lady made that bargain, not me, and I'll sell him his bandages honestly, which is all the alliance he'll get from my counter.", fx = { align = { order = 1 } } },
-        { text = "Keep your grudge. It's yours, not the Dark Lady's.", next = "BACK", reply = "That's the truest thing anyone's said to me in this town. She can keep her treaties, and I'll keep my father's memory, and we'll both mind our own business.", fx = { align = { order = -1 } } },
+        { text = "Keep your grudge. It's yours, not the Dark Lady's.", next = "BACK", reply = "Truest thing anyone's said to me in this town. She can keep her treaties, and I'll keep my father's memory, and we'll both mind our own business.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

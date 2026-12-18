@@ -178,7 +178,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the road, and looking stronger for it! Sit, friend, and tell me what you saw, because I trust your eyes." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Tell me what you need from the road, and then let me get back to my maps." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Traveller. Tell me what you need from the road, and then let me get back to my maps." },
     { id = "g_default", text = "Hmm, you look pretty strong. Stay a moment, I may have a road for you." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the road, or not on it yet? Either way, sit, and tell me what you saw." },
     { id = "g_letter", when = { questActive = TODO_QUEST("Conscript of the Horde") }, text = "Kargal's waiting on that letter. Take the western road over the bridge, and you'll find his outpost on the far side." },
@@ -341,7 +341,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, friend! Bring de beast; I saved de good straw for it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring a beast, mon, or go smell somebody else's straw." },
     { id = "g_default", text = "Hey, mon, you bring me a beast or you just come to smell the straw?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Your beasts miss you, or maybe dey miss my feed. Hard to tell." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, mon! Your beasts miss you, or maybe dey miss my feed. Hard to tell." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Ooh, look at {pet}! Come here, beautiful, let Shoja'my see your teeth." },
   },
 

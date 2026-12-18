@@ -43,7 +43,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I've never asked them, and I'm not about to start. A pelt's a living to me, and I don't waste any part of the animal. If that offends a spirit, it can tell me itself." } },
       choices = {
-        { text = "Take what you need and waste nothing. That's fair.", next = "BACK", reply = "That's how my grandfather did it, and his before him. You'll do all right.", fx = { align = { honor = 1 } } },
+        { text = "Take what you need and waste nothing. That's fair.", next = "BACK", reply = "My grandfather did it that way, and his before him. You'll do all right.", fx = { align = { honor = 1 } } },
         { text = "Trap them all, Eagan. The forest has plenty.", next = "BACK", reply = "It had plenty once, and then it didn't. I'll take what I need and leave the rest.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -52,7 +52,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "For a night, maybe, but they're hungry, and hunger comes back faster than fear does. Kill the worst of them and bring me their meat, and the rest will think twice about the ridge." } },
       choices = {
-        { text = "I'll kill them cleanly and spare the pelts.", next = "BACK", reply = "Good, and I'll pay fair for every pelt. Clean kills, mind.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll kill them cleanly and spare the pelts.", next = "BACK", reply = "I'll pay fair for every pelt, then. Clean kills, mind.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll burn them out. Pelts aren't my concern.", next = "BACK", reply = "They're mine, friend, and I'll not pay for ashes. Burn something else.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Eagan.", next = "BACK" },
       },
@@ -73,7 +73,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Clean, and close to the ridge, before they're down among the recruits. That {pet} of yours has a good nose, so let it find their trail, but keep it off the she-wolves still nursing." },
       },
       choices = {
-        { text = "I'll take the hungry ones and spare the young.", next = "BACK", reply = "That's a hunter who thinks ahead, and I'll be glad of you on the ridge. The young ones grow up to be next year's trouble, but they're not this year's.", fx = { align = { honor = 1 } } },
+        { text = "I'll take the hungry ones and spare the young.", next = "BACK", reply = "Now there's a hunter who thinks ahead, and I'll be glad of you on the ridge. The young ones grow up to be next year's trouble, but they're not this year's.", fx = { align = { honor = 1 } } },
         { text = "A wolf's a wolf. I'll take every one on the ridge.", next = "BACK", reply = "They'll come back with every litter, friend, and you'll be up there forever. Take the hungry ones.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Every animal smells it, and I can smell it myself now it's standing in my yard, all sulphur and something burnt. A wolf knows something wrong when it smells it, and I trust a wolf's nose over a man's word, so keep it downwind of my pelts." },
       },
       choices = {
-        { text = "The wolves are right to fear it. I'll keep it leashed.", next = "BACK", reply = "Thank you. A wolf's nose has never been wrong yet, and I'd like them settled before lambing.", fx = { align = { light = 1 } } },
+        { text = "The wolves are right to fear it. I'll keep it leashed.", next = "BACK", reply = "Much obliged. A wolf's nose has never been wrong yet, and I'd like them settled before lambing.", fx = { align = { light = 1 } } },
         { text = "Let them howl. Fear keeps beasts in their place.", next = "BACK", reply = "Fear keeps them howling all night, friend, and none of us sleep. Keep it leashed.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -112,7 +112,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Not yet, but they're hungry, and hungry wolves get brave, so it's the recruits walking the vineyards at dusk that worry me. I'd rather thin them now, cleanly, than bury a novice come winter." } },
       choices = {
-        { text = "Then I'll thin them quickly, and spare the pups.", next = "BACK", reply = "That's the way, and the pups will grow up warier for it. I'll be glad of you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll thin them quickly, and spare the pups.", next = "BACK", reply = "Quick and clean, and the pups will grow up warier for it. I'll be glad of you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Kill the lot, pups and all. The Abbey comes first.", next = "BACK", reply = "Then there'll be nothing left to keep the deer off the crops, and the Abbey will thank you for that too. Take the hungry ones.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -220,7 +220,7 @@ P:NPC {
     pity = {
       lines = { { id = "p_default", text = "Sorry for them? They'd eat me if I let them, and I don't let them." } },
       choices = {
-        { text = "Then keep them off your doorstep.", next = "BACK", reply = "That's the plan, aye. And I'll keep doing it till I'm too old to lift a trap.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Then keep them off your doorstep.", next = "BACK", reply = "Aye, that's the plan. And I'll keep doing it till I'm too old to lift a trap.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Seems a hard way to see it.", next = "pity_hard", fx = { align = { light = 1 }, trait = { kind = 1 }, affinity = -1 } },
       },
     },

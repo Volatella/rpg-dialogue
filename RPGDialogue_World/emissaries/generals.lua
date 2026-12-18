@@ -24,10 +24,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, soldier, and still in one piece! Good; you're one of the few I'd pick for any front." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you whole, soldier! Good; you're one of the few I'd pick for any front." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to report, soldier? Which front have you been loafing on this week?" },
     { id = "g_default", text = "Stand easy, soldier. If you've come from the front, I want to hear it, and if you haven't, I want to know why not." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, I see. Which front have you been bleeding on this week?" },
+    { id = "g_back", when = { metBefore = true }, text = "Whole and upright, I see. Which front have you been bleeding on this week?" },
     { id = "g_marks", when = ANY_MARK, text = "Is that a mark of honor in your pack? Good, because a mark in a soldier's pack does the Alliance more good than a speech at a general's desk." },
     { id = "g_allmarks", tags = { "news" }, when = ALL_MARKS, text = "Ashenvale, Arathi and Alterac, all three in one pack! Now that is what I've been asking this army for, soldier." },
     { id = "g_rank", when = { pvpRank = 10 }, text = "{rank} {name}, as I live and breathe. I've signed your name on more commendations this season than my own." },
@@ -151,7 +151,7 @@ P:NPC {
       lines = { { id = "fb_default", text = "I tried, once, and the Sentinel captain spent the evening staring at the dwarf's pipe while the Arathorian asked who was paying for the supper. So I'll ask you instead: should the Alliance put one commander over all three fronts, or let each fight its own way?" } },
       choices = {
         { text = "One commander. An army with three heads loses.", next = "BACK", reply = "You'd have the Sentinels and the Stormpike agreeing for once, which is to say against you, but I've thought the same many nights, and I'll put it in my next letter to Stormwind.", fx = { align = { order = 1 } } },
-        { text = "Let each fight its own way. They know their ground.", next = "BACK", reply = "That's the answer the captains themselves would give, and I suspect you're right, because a Sentinel in Ashenvale knows things about those trees that no general in Stormwind ever will.", fx = { align = { order = -1 } } },
+        { text = "Let each fight its own way. They know their ground.", next = "BACK", reply = "The captains themselves would say so, and I suspect you're right, because a Sentinel in Ashenvale knows things about those trees that no general in Stormwind ever will.", fx = { align = { order = -1 } } },
         { text = "Who'd you pick to command it?", next = "fronts_who" },
       },
     },
@@ -279,8 +279,8 @@ P:NPC {
       big = true,
       lines = { { id = "avf_default", text = "They were, and I'll say it here though I'd not say it in Ironforge. Gul'dan exiled Durotan's clan into those mountains before the First War, and they made a home of it, but the Stormpike are Alliance and Alterac's under Alliance banners now, so what would you have me do with a fact like that?" } },
       choices = {
-        { text = "Nothing. Alliance land is Alliance land.", next = "BACK", reply = "That's how Stormwind sees it, and Ironforge too, and I'll not argue with you in front of the men. But I've found it pays to know the enemy's reasons, even when I've no use for them.", fx = { opinion = { alterac_valley = "alliance" }, align = { light = -1 } } },
-        { text = "Remember it. An enemy can still have a just claim.", next = "BACK", reply = "That's a rare thing to hear in a soldier, and I'll admit I've thought it myself on cold nights. A just claim doesn't make the Frostwolves our friends, but it might keep us honest in how we fight them.", fx = { opinion = { alterac_valley = "frostwolf" }, align = { light = 1 } } },
+        { text = "Nothing. Alliance land is Alliance land.", next = "BACK", reply = "Stormwind sees it the same, and Ironforge too, and I'll not argue with you in front of the men. But I've found it pays to know the enemy's reasons, even when I've no use for them.", fx = { opinion = { alterac_valley = "alliance" }, align = { light = -1 } } },
+        { text = "Remember it. An enemy can still have a just claim.", next = "BACK", reply = "Rare words from a soldier, and I'll admit I've thought it myself on cold nights. A just claim doesn't make the Frostwolves our friends, but it might keep us honest in how we fight them.", fx = { opinion = { alterac_valley = "frostwolf" }, align = { light = 1 } } },
         { text = "Another field.", next = "BACK" },
       },
     },
@@ -313,7 +313,7 @@ P:NPC {
       big = true,
       lines = { { id = "kr_default", text = "What's next is the hardest part, {rank}, which is staying worthy of it when nobody's watching. The recruits copy everything you do, so tell me: do you lead them, or do you let them find their own way?" } },
       choices = {
-        { text = "I lead them. A rank is a duty to the men below.", next = "BACK", reply = "That's the right answer, and the one I'd hope for, because the men below you will forgive a hard order far sooner than they'll forgive an empty saddle in front of them.", fx = { align = { order = 1 } } },
+        { text = "I lead them. A rank is a duty to the men below.", next = "BACK", reply = "Exactly right, and the one I'd hope for, because the men below you will forgive a hard order far sooner than they'll forgive an empty saddle in front of them.", fx = { align = { order = 1 } } },
         { text = "They find their own way, as I did.", next = "BACK", reply = "I suppose that worked for you, and you turned out well enough, but not all of them have your luck, and some won't live long enough to learn what you did.", fx = { align = { order = -1 } } },
         { text = "I hadn't thought of it that way.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
@@ -323,7 +323,7 @@ P:NPC {
       lines = { { id = "kd_default", text = "Word of each one reaches Orgrimmar, soldier, whether you care or not, and the Horde's officers make sure their grunts hear it before every battle. Each dead cook puts another angry orc on the field against us, so do your killing where it does the Alliance some good." } },
       choices = {
         { text = "You're right. I'll keep my blade for soldiers.", next = "BACK", reply = "Good, because the Alliance needs every blade you've got, and I'd rather you spent your anger on men who can fight back than give the Horde another grievance.", fx = { align = { honor = 1 } } },
-        { text = "The Horde's all the same to me, armed or not.", next = "BACK", reply = "Then the Horde will be all the same to them about you, soldier, and they'll come for every farmer in Arathi just as you came for their cooks. Think on that before your next battle, I beg you.", fx = { opinion = { horde = "hate" }, align = { honor = -1 } } },
+        { text = "The Horde's all the same to me, armed or not.", next = "BACK", reply = "And the Horde will be all the same to them about you, soldier, and they'll come for every farmer in Arathi just as you came for their cooks. Think on that before your next battle, I beg you.", fx = { opinion = { horde = "hate" }, align = { honor = -1 } } },
         { text = "They keep a list?", next = "BACK", fx = { trait = { curious = 1 } } },
       },
     },
@@ -638,7 +638,7 @@ P:NPC {
       lines = { { id = "kr_default", text = "The Horde wants you to lead, {rank}, because the young warriors watch everything you do. Will you show them how to fight with honor, or how to win at any cost?" } },
       choices = {
         { text = "With honor. The Horde must be better than its enemies.", next = "BACK", reply = "Good, because the young ones are watching, and the Horde was not freed from the camps to become what the demons made of us once.", fx = { align = { honor = 1 } } },
-        { text = "To win. Victory is the only lesson that matters.", next = "BACK", reply = "That is how the old Horde thought, before Thrall, and it nearly destroyed us, so do not be surprised if I keep my eye on the grunts you train.", fx = { align = { honor = -1 } } },
+        { text = "To win. Victory is the only lesson that matters.", next = "BACK", reply = "The old Horde thought so, before Thrall, and it nearly destroyed us, so do not be surprised if I keep my eye on the grunts you train.", fx = { align = { honor = -1 } } },
         { text = "I'll think on it, Warbringer.", next = "BACK" },
       },
     },

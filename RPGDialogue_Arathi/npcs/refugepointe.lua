@@ -57,8 +57,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Aye, once the scoutin's over an' the Witherbark have spotted us, which they do sooner or later. Then I want a {g:lad|lass} wi' a shield between me an' their axes while Kryten reads whatever we came for." } },
       choices = {
-        { text = "Then I'll guard you both. A shield does no good on my back.", next = "BACK", reply = "That's the spirit! A dwarf scout an' a good shield, an' the Witherbark can howl all they like.", fx = { align = { honor = 1 } } },
-        { text = "I'll guard you, but the scouting's your problem, dwarf.", next = "BACK", reply = "Fair enough, an' I'll scout like a ghost. Just be ready when they spot us anyway, because they will.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll guard you both. A shield does no good on my back.", next = "BACK", reply = "Ha! Now ye're talkin'! A dwarf scout an' a good shield, an' the Witherbark can howl all they like.", fx = { align = { honor = 1 } } },
+        { text = "I'll guard you, but the scouting's your problem, dwarf.", next = "BACK", reply = "Suits me, an' I'll scout like a ghost. Just be ready when they spot us anyway, because they will.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Skuerto.", next = "BACK" },
       },
     },
@@ -75,7 +75,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "No' enough, for plenty o' good soldiers died in these hills when Stromgarde fell, an' most o' them never got their proper words. If ye've a prayer tae spare while ye're out there, I'd no' call it wasted, an' I'm no' a man who says that lightly." } },
       choices = {
         { text = "Then I'll say the words. Every soldier deserves them.", next = "BACK", reply = "Bless ye. They'd thank ye if they could, an' I'll thank ye for 'em.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead are past caring. It's the living who need help.", next = "BACK", reply = "Maybe so, but their mothers aren't. Say the words, an' I'll write the letters.", fx = { align = { light = -1 } } },
+        { text = "The dead are past caring. It's the living who need help.", next = "BACK", reply = "Past caring they might be, but their mothers aren't. Say the words, an' I'll write the letters.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Skuerto?", next = "BACK" },
       },
     },
@@ -270,7 +270,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the raptors hunt in threes, the striders kick, and the Witherbark ride none of them, which surprised me. Oh, and may I draw {pet}? I'll get the ears right this time, because Skuerto says my last wolf looked like a cushion." },
       },
       choices = {
-        { text = "Beasts deserve study as well as slaughter. Keep writing.", next = "BACK", reply = "Thank you! Nobody here takes my notebook seriously, and the raptor drawings are some of my best.", fx = { align = { light = 1 } } },
+        { text = "Beasts deserve study as well as slaughter. Keep writing.", next = "BACK", reply = "You really think so? Nobody here takes my notebook seriously, and the raptor drawings are some of my best.", fx = { align = { light = 1 } } },
         { text = "A dead raptor teaches enough. Skip the drawings.", next = "BACK", reply = "It teaches you how it bit you, I suppose, but not much else. I'll keep drawing anyway, only somewhere you can't see.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -338,7 +338,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think he's right about most things, but he's never met a warlock who could explain their craft, and he's certainly never met {pet}, who's eyeing my notebook in a flattering, alarming way. If you told me how a soul shard holds its charge, I'd listen very politely, and I'd only ask to sketch your demon once." },
       },
       choices = {
-        { text = "Knowledge should be free, even mine.", next = "BACK", reply = "That's a generous thought. I'll write down anything you're willing to tell me, and keep it from Malin.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Knowledge should be free, even mine.", next = "BACK", reply = "How generous of you. I'll write down anything you're willing to tell me, and keep it from Malin.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some things should stay with those trained for them.", next = "BACK", reply = "Malin would agree with you completely. I'll keep my curiosity to myself, then.", fx = { align = { order = 1 } } },
         { text = "Maybe another time. Let's talk about something else.", next = "BACK" },
       },
@@ -444,7 +444,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They screech, they sulk, and one of them dropped a footman's shield into the gorge under Thandol Span out of pure spite. Wildhammer birds know the difference between a rider and a load, and they'll let you know which one you are." } },
       choices = {
-        { text = "Then I'll respect the bird and ride light.", next = "BACK", reply = "Thank you. That bird still hasn't forgiven the footman, and I'd hate for it to start on you.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll respect the bird and ride light.", next = "BACK", reply = "Wise of you. That bird still hasn't forgiven the footman, and I'd hate for it to start on you.", fx = { align = { honor = 1 } } },
         { text = "The bird can sulk all it likes. It still has to carry me.", next = "BACK", reply = "It has to, aye, but it doesn't have to be gentle about it. Mind your shield over the Span.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Cedrik.", next = "BACK" },
       },
@@ -456,7 +456,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Whatever the hunters bring in, mostly, and raptor's their favourite. Keep {pet} off the roost, please, because my birds have decided it looks like dinner, and gryphons don't take no for an answer." },
       },
       choices = {
-        { text = "Feed the soldiers first, then the birds. That's the right order.", next = "BACK", reply = "That's how I do it, and the birds grumble at me all through supper. They'll survive a lean week; they've survived worse.", fx = { align = { order = 1 } } },
+        { text = "Feed the soldiers first, then the birds. That's the right order.", next = "BACK", reply = "Right order it is, and the birds grumble at me all through supper. They'll survive a lean week; they've survived worse.", fx = { align = { order = 1 } } },
         { text = "Feed the birds first. Without them, the dispatches stop.", next = "BACK", reply = "The Captain would disagree, but I think you're right. No birds, no letters, no help.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -465,7 +465,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "When the Captain asks, aye, and she asks more often than I'd like. I fly them south wrapped in Stromgarde's colors, and there's always someone waiting at the other end, which is the worst part of the work by a long way." } },
       choices = {
-        { text = "That's holy work, Cedrik. The Light flies with you.", next = "BACK", reply = "Thank you. It's the hardest flight I make, and the one I'm proudest of.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's holy work, Cedrik. The Light flies with you.", next = "BACK", reply = "Kind words. It's the hardest flight I make, and the one I'm proudest of.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bury them here. The living need the gryphons more.", next = "BACK", reply = "Some of them we do, and the families never forgive us. I'll fly the ones I can.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -486,7 +486,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They will, because I've trained them to carry anyone the Captain lets through the gate, but the feathers are going flat all along the roost. Treat the bird well and send that thing out of the yard before we saddle up, or it'll try to shake you off over the Thandol Span the way the last one did." },
       },
       choices = {
-        { text = "I'll treat your birds with respect, Cedrik.", next = "BACK", reply = "Thank you. They'll notice, believe me; that big grey one bites anyone who doesn't.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll treat your birds with respect, Cedrik.", next = "BACK", reply = "Appreciated. They'll notice, believe me; that big grey one bites anyone who doesn't.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The bird will carry me whether it likes it or not.", next = "BACK", reply = "It will, aye, and it may sulk the whole way. Don't say I didn't warn you.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Cedrik.", next = "BACK" },
       },
@@ -536,7 +536,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every dispatch the Captain sends south is sealed, and I've never broken a seal in my life. That said, the Syndicate would pay a fortune to know what's in them, so I sleep with the bag under my head and a knife beside it." } },
       choices = {
-        { text = "A sealed letter should stay sealed. Good on you.", next = "BACK", reply = "Thank you. I'd be out of a job by morning if I ever broke one.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A sealed letter should stay sealed. Good on you.", next = "BACK", reply = "Never broken one yet. I'd be out of a job by morning if I did.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A curious courier lives longer. Read them.", next = "BACK", reply = "Curious, maybe, but dead if the Captain found out. I'll stay incurious.", fx = { align = { honor = -1 } } },
         { text = "Sleep light, then. Let's talk about something else.", next = "BACK" },
       },
@@ -546,7 +546,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Stuck with me and the finest birds in the Highlands, so you've done well out of it. The flight south over Thandol Span is the best view in Lordaeron, and no mage I've flown has ever said otherwise." } },
       choices = {
         { text = "Some views are worth the slow road.", next = "BACK", reply = "Worth every hour, and you'll see Thandol Span from above. There's nothing like it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Magic will put your birds out of work someday.", next = "BACK", reply = "Maybe someday, but not this year. The birds will outlast your spells, I'd wager.", fx = { align = { order = -1 } } },
+        { text = "Magic will put your birds out of work someday.", next = "BACK", reply = "Someday, perhaps, but not this year. The birds will outlast your spells, I'd wager.", fx = { align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -590,11 +590,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and in one piece! I've a bit more stock since the last wagon, and I've kept some back for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "In one piece, too! I've a bit more stock since the last wagon, and I've kept some back for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy what you need, and don't complain about the weevils." },
     { id = "g_default", text = "Rope, bread, flasks and thread, and not much of any of it, so buy what you need before the soldiers do. The bread's three days old, but the weevils haven't found it yet, so it's practically fresh." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. I've a bit more stock since the last wagon, but don't get excited." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I've had three wagons and one ambush since. Buy something before the soldiers clear me out again." },
+    { id = "g_back", when = { metBefore = true }, text = "Browsing again? I've a bit more stock since the last wagon, but don't get excited." },
+    { id = "g_away", when = { away = 14 }, text = "Nearly {away} without your custom, and I've had three wagons and one ambush since. Buy something before the soldiers clear me out again." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear somebody at the Pointe got talked into a bad bargain lately, and your name came up. I count my change twice anyway, so go on and browse." },
   },
 
@@ -661,7 +661,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Better than they were, though I count the bandages every morning and every morning there are fewer. Witherbark arrows go deep and the ogres don't leave much to mend at all, so the healers we have are worn to the bone." } },
       choices = {
-        { text = "I'll spend tonight among the wounded. Count me in.", next = "BACK", reply = "Thank you. Bring bandages if you have them, and patience if you don't.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll spend tonight among the wounded. Count me in.", next = "BACK", reply = "Good, I'll put you to work. Bring bandages if you have them, and patience if you don't.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Healers have to ration themselves. Not everyone can be saved.", next = "BACK", reply = "I know it, and I hate it, but you're right. I'll show you who's past saving.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -727,7 +727,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They eat anything, but they prefer real bread, for conjured bread fills you up and leaves you wondering whether you ate at all. I sell what comes up the road from the Wetlands, and it's never as much as the Pointe needs." } },
       choices = {
-        { text = "Then I'll leave some bread for the soldiers.", next = "BACK", reply = "Thank you. Real bread does more for a soldier's heart than any spell.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll leave some bread for the soldiers.", next = "BACK", reply = "Bless you for it. Real bread does more for a soldier's heart than any spell.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Conjured food is for mages. The soldiers can manage.", next = "BACK", reply = "They'll manage, aye, and they'll grumble while they do it. I'll keep the real bread for them.", fx = { align = { light = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -739,7 +739,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's decent of you, and the sooner the better, for the soldiers by the fire have gone quiet watching your demon, and they've jumped at every shadow since Stromgarde fell. A thing like that standing by my crates is enough to start a panic in a camp this tired." },
       },
       choices = {
-        { text = "Then it stays outside. They've been through enough.", next = "BACK", reply = "Thank you. They have, more than most, and they'll be grateful even if they don't say so.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then it stays outside. They've been through enough.", next = "BACK", reply = "Kindly done. They have been through enough, more than most, and they'll be grateful even if they don't say so.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The soldiers will have to toughen up.", next = "BACK", reply = "They're tough enough, I promise you, but they've buried too many friends. Keep it outside.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

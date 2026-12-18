@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Right up onto the planks, bold as you like, and they take nets, fish, and once a whole rowboat. If you'd stand the end of the dock at dusk with a blade, I'd count fewer of them and more of my boats." } },
       choices = {
         { text = "I'll stand the dock at dusk. Your boats will come home.", next = "BACK", reply = "Then I'll put a lantern out for you and count my boats with a lighter heart tonight. The murlocs won't know what hit them.", fx = { align = { honor = 1 } } },
-        { text = "Murlocs are a fisherman's problem. I've orcs to fight.", next = "BACK", reply = "Fair enough for a soldier, though the orcs don't eat our fish and the murlocs do. I'll manage with my boathook, then.", fx = { align = { honor = -1 } } },
+        { text = "Murlocs are a fisherman's problem. I've orcs to fight.", next = "BACK", reply = "Well enough for a soldier, though the orcs don't eat our fish and the murlocs do. I'll manage with my boathook, then.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Baren?", next = "BACK" },
       },
     },
@@ -74,7 +74,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Freeze Lake Everstill? You'd freeze my boats in with them, and then I'd have to explain to the Magistrate why the mail's sat at the dock till spring. Thin them out on the shore, if you please, and leave my water wet." } },
       choices = {
-        { text = "Careful work, then. Your boats stay safe.", next = "BACK", reply = "Thank you, because the Magistrate has enough to shout about without a frozen lake. Fewer murlocs and wet water, that's all I ask.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Careful work, then. Your boats stay safe.", next = "BACK", reply = "Bless you, because the Magistrate has enough to shout about without a frozen lake. Fewer murlocs and wet water, that's all I ask.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A frozen lake would end it faster.", next = "BACK", reply = "Faster, aye, and then I'd be ending with it, out of a job and up before the Magistrate. Leave my water wet, if you please.", fx = { align = { order = -1 } } },
         { text = "What's wrong with the lake?", next = "lake" },
       },

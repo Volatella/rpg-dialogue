@@ -410,7 +410,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Come in, friend; I've always got something on the boil, and I'd rather share it with you than with Baldren." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello there! Come in, friend; I've always got something on the boil, and I'd rather share it with you than with Baldren." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back looking over my shoulder? Speak quickly, because I've work to do, and I'd prefer to do it without you there." },
     { id = "g_default", text = "In the darkest of nights, trust in the Light to protect you, and a sturdy mace never hurts either." },
     { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "One of ours! Come in, before Baldren starts muttering." },
@@ -476,7 +476,7 @@ P:NPC {
         { id = "l_default", text = "Partly, and I won't dress it up as anything nobler. Two people were lost and we'd have looked for them regardless, but if finding them makes the Horde think twice before spitting at a Forsaken paladin, I'll take that too. Does that sit badly with you?" },
       },
       choices = {
-        { text = "No. We do good, and let it be seen.", next = "BACK", reply = "That's how I'd like it too, and it's a better answer than mine. Danitha would say the same, more loudly.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "No. We do good, and let it be seen.", next = "BACK", reply = "A better answer than mine, I'll admit, and I'd like it too. Danitha would say the same, more loudly.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A little. Good deeds shouldn't be done for credit.", next = "BACK", reply = "No, they shouldn't, and I'm not proud of it. But the Undercity notices deeds that come with names.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

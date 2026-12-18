@@ -245,7 +245,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Careful, that's... oh, that's better. Light, that's so much better; I'd forgotten what not hurting felt like." } },
       choices = {
         { text = "The Light hadn't forgotten you.", next = "BACK", reply = "Then it's a better friend than I've been to it lately. Thank you, priest, I mean that, truly.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "That was my own skill, Corporal, not the Light's mercy.", next = "BACK", reply = "Then I thank you, and the Light can have whatever's left over. Either way, I can stand up straight again for the first time in a year.", fx = { align = { light = -1 } } },
+        { text = "That was my own skill, Corporal, not the Light's mercy.", next = "BACK", reply = "I thank you anyway, and the Light can have whatever's left over. Either way, I can stand up straight again for the first time in a year.", fx = { align = { light = -1 } } },
         { text = "Good. Now you can walk.", next = "BACK", fx = { affinity = 1 } },
       },
     },

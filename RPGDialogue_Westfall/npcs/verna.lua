@@ -81,7 +81,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Oh, she'd like that, she's been shivering since the fog came off the sea. Only go gently, because she's old and frightened of sparks, the poor dear." } },
       choices = {
-        { text = "Gently, then. Slow and steady.", next = "BACK", reply = "That's the way, dear, just like I do with the stew. She'll warm right through and never know it was magic.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Gently, then. Slow and steady.", next = "BACK", reply = "Slow and steady, dear, just like I do with the stew. She'll warm right through and never know it was magic.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little fire never hurt a horse.", next = "BACK", reply = "It's not the fire, dear, it's what the fire reminds her of. Please, gently, for my sake if not hers.", fx = { align = { order = -1 } } },
         { text = "How is Blanchy holding up?", next = "blanchy" },
       },
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Oh, you're sweet to say it, but there's a dozen of them in our house and only one of you. If you do go up there, mind you bring out Theodore's pocket watch first, because he'd sooner have that than the walls." } },
       choices = {
         { text = "I'll bring back what's yours, Verna. That's a promise.", next = "BACK", reply = "Oh, the pocket watch, really? He'd weep, you know, though he'd pretend it was the dust. Thank you, dear.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some things are better left lost, Verna.", next = "BACK", reply = "Maybe so, but that watch was my father's. Still, I'd rather have you back whole than the watch.", fx = { align = { honor = -1 } } },
+        { text = "Some things are better left lost, Verna.", next = "BACK", reply = "Better lost, perhaps, but that watch was my father's. Still, I'd rather have you back whole than the watch.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Verna.", next = "BACK" },
       },
     },
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "Where will you go now?", next = "elwynn" },
         { text = "Maybe your luck's turning.", next = "BACK", reply = "Oh, I'd like to think so, dear, and with you here, perhaps it is. Blanchy seems to think so too.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Luck like that doesn't turn. Get to Elwynn quickly.", next = "BACK", reply = "It doesn't, does it? We'll go as soon as the wheel's fixed, and not a day later.", fx = { align = { light = -1 } } },
+        { text = "Luck like that doesn't turn. Get to Elwynn quickly.", next = "BACK", reply = "No, it doesn't, does it? We'll go as soon as the wheel's fixed, and not a day later.", fx = { align = { light = -1 } } },
       },
     },
     elwynn = {
@@ -252,7 +252,7 @@ P:NPC {
     pray = {
       lines = { { id = "pr_default", text = "For a horse? Oh, dear, yes, please do. She's carried us this far, and she's earned a prayer twice over, carrying us all the way from the farm." } },
       choices = {
-        { text = "Light keep you, Blanchy.", next = "BACK", reply = "Thank you, dear, she's pricked her ears at that. I think she likes you.", fx = { affinity = 3, align = { light = 1 }, learn = { "old_blanchy" } } },
+        { text = "Light keep you, Blanchy.", next = "BACK", reply = "Oh, she's pricked her ears at that, dear. I think she likes you.", fx = { affinity = 3, align = { light = 1 }, learn = { "old_blanchy" } } },
         { text = "Perhaps oats would serve her better.", next = "BACK", reply = "Ha, you're not wrong, she'd tell you so herself. A prayer and a handful of oats, then, and she'll be right as rain.", fx = { align = { light = -1 }, trait = { witty = 1 } } },
       },
     },

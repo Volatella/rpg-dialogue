@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back. Look past the sickness, if you can, and keep your business short; I've a great deal of planting to do." },
     { id = "g_green", text = "Ishnu-alah, traveler. Look past the sickness, if you can, for there's still green under it, as there was before the Legion ever came." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to Felwood, when most don't once they've seen it. Thank you." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and while you were gone three of my seeds came up green, which I'll count as a welcome. Thank you for coming back to Felwood." },
+    { id = "g_away", when = { away = 14 }, text = "While you were gone {away}, three of my seeds came up green, which I'll count as a welcome. I'm glad you came back to Felwood." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you were last here, and I mean that the way I'd say it of a sapling, with gladness. Felwood needs those who grow stronger instead of sicker." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the Circle came back from speaking with you smiling, and there's little enough to smile at in Felwood. Whatever you said was a small green thing in all this sickness." },
   },
@@ -91,7 +91,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Thin their numbers, and find out what Xavaric, their leader, is planning, if you can get close enough. Every satyr that falls is a little less poison in the soil, and quick, quiet work suits me better than a war band trampling all my seedlings." } },
       choices = {
-        { text = "I'll strike quickly and spare your seedlings.", next = "BACK", reply = "Thank you. The last warrior through here trampled a whole row, and I'm still replanting it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll strike quickly and spare your seedlings.", next = "BACK", reply = "Oh, would you? The last warrior through here trampled a whole row, and I'm still replanting it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll do it my way, seedlings or not.", next = "BACK", reply = "Then do it your way, and I'll replant behind you. I'm used to it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -109,8 +109,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The Jadefire satyrs, mostly, and the fel that leaks from their camps into the soil. A warrior can't heal the ground, but every satyr you put down in Jadefire Glen is one less hand pouring poison into it." } },
       choices = {
-        { text = "Then I'll fight them to protect your work, Eridan.", next = "BACK", reply = "Thank you. The satyrs dig up my seedlings just to watch me plant them again, so you'll be doing me a great kindness.", fx = { align = { honor = 1 } } },
-        { text = "I'll fight them for the bounty. The seedlings are your business.", next = "BACK", reply = "Fair enough, the bounty's honestly earned. I'll be glad of you anyway, even if you never look at a single seedling.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll fight them to protect your work, Eridan.", next = "BACK", reply = "You'd be doing me a great kindness. The satyrs dig up my seedlings just to watch me plant them again.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight them for the bounty. The seedlings are your business.", next = "BACK", reply = "The bounty's honestly earned. I'll be glad of you anyway, even if you never look at a single seedling.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Eridan.", next = "BACK" },
       },
     },
@@ -121,7 +121,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "One, a fawn by the sanctuary's edge that drank from our cleansed water and grew up with clear eyes. And look at {pet}, healthy and bright-eyed in the middle of Felwood! That does my heart more good than you know." },
       },
       choices = {
-        { text = "Then there's hope for the rest. I'll help you find it.", next = "BACK", reply = "Thank you, and I'll show you where she grazes, if you like. One fawn is how every herd begins.", fx = { align = { light = 1 } } },
+        { text = "Then there's hope for the rest. I'll help you find it.", next = "BACK", reply = "I'd like that. I'll show you where she grazes, if you like. One fawn is how every herd begins.", fx = { align = { light = 1 } } },
         { text = "One fawn proves nothing. The forest's beasts are lost.", next = "BACK", reply = "It proves one, and that's a beginning. I'd rather count one than none.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -133,7 +133,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I have never seen fel touch a living thing and leave it better, and I have looked, because I am the hopeful sort, and I am looking now at your servant. Perhaps a warlock can hold it without spilling it, but Felwood is what happens when even one hand slips, and that thing is waiting for yours to." },
       },
       choices = {
-        { text = "Then I'll hold it carefully, and never here.", next = "BACK", reply = "Thank you, and I'll believe you, because I'm the hopeful sort. Just never here, please, not even a little.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll hold it carefully, and never here.", next = "BACK", reply = "I'll believe you, because I'm the hopeful sort. Just never here, please, not even a little.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A slip is the price of real power.", next = "BACK", reply = "And the forest pays it, every time. I'd ask you to be the one who doesn't slip.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll keep clear of your seedlings.", next = "BACK" },
       },
@@ -151,7 +151,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I don't know, and I'd love to find out, because nothing I've tried has made one take yet. The corruption is in the roots and the water both, so perhaps it needs a blessing as much as a salve, or perhaps I'm only hoping out loud again." } },
       choices = {
-        { text = "Keep planting, Eridan, and I'll say a prayer over the rows.", next = "BACK", reply = "Thank you, and I'll plant a row just for your prayers. We'll see which one takes first.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Keep planting, Eridan, and I'll say a prayer over the rows.", next = "BACK", reply = "I'll plant a row just for your prayers, then. We'll see which one takes first.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Blessings won't touch the satyrs. Kill them, and the soil follows.", next = "BACK", reply = "Perhaps it does, and I'll not argue the satyrs need killing. But the soil will need more than that.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -160,7 +160,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "I don't know, and that's why I asked. The Circle tends the land through the Emerald Dream and your faith reaches for something else entirely, but every seed I plant here dies of the same poison, so I'm in no position to refuse help." } },
       choices = {
-        { text = "Anything that heals is worth trying. I'll pray over them.", next = "BACK", reply = "Thank you, and I'll mark the ones you pray over. If one of them takes, I'll call it a miracle.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Anything that heals is worth trying. I'll pray over them.", next = "BACK", reply = "I'll mark the ones you pray over. If one of them takes, I'll call it a miracle.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers are for people. Your seeds will have to fend for themselves.", next = "BACK", reply = "They usually do, poor things, and I'll go on helping them. You don't mind if I pray over them myself, then?", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -217,12 +217,12 @@ P:NPC {
         { text = "Some of Felwood's beasts must recover, Eridan.", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Do you think Felwood can be healed, Eridan?", next = "xpt_eridan", when = { party = { class = "DRUID" } } },
         { text = "I came for the satyrs. They were our kin once.", next = "xorig_satyr", when = { origin = "nightelf_satyr_hunter" } },
-        { text = "I'll help heal it.", next = "END", reply = "Thank you, and the seedlings will remember you, I think. Come back in a season and see how many made it.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll help heal it.", next = "END", reply = "The seedlings will remember you, I think. Come back in a season and see how many made it.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Could a priest's prayers help your seedlings take?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Do you really believe Felwood can heal, Eridan?", next = "xapala", when = { class = "PALADIN" } },
         { text = "What would you have me do to the Jadefire satyrs, Eridan?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "Why would the Sunken Temple matter to the Emerald Circle?", next = "xcl_st", when = { cleared = "The Temple of Atal'Hakkar" } },
-        { text = "I'm here for the satyrs, not for the trees.", next = "END", reply = "Then go and thin them, and the trees will be grateful anyway, even if you never look at one.", fx = { align = { light = -1 } } },
+        { text = "I'm here for the satyrs, not for the trees.", next = "END", reply = "Thin them, and the trees will be grateful anyway, even if you never look at one.", fx = { align = { light = -1 } } },
       },
     },
     xorig_satyr = {
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "Surely it can be undone.", next = "what_undone" },
-        { text = "I'll help heal it.", next = "BACK", reply = "Thank you, and the forest will feel it, I'm sure. Start at the springs; they're the easiest to cleanse.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll help heal it.", next = "BACK", reply = "Bless you. The forest will feel it, I'm sure. Start at the springs; they're the easiest to cleanse.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Some places are past saving, and this is one of them.", next = "BACK", reply = "It may be, but I can't stop trying, not while a single seed takes. Come back and see, someday.", fx = { align = { light = -1 } } },
       },
     },
@@ -320,7 +320,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the sanctuary? Stay on the path and don't touch anything that glows, as I told you; I'll be watching to see that you don't." },
     { id = "g_welcome", text = "The Emerald Circle welcomes you, and the Earth Mother with it. Stay on the path, and don't touch anything that glows." },
     { id = "g_back", when = { metBefore = true }, text = "Still clean? Good; Felwood gets into people, so watch for it." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'd like a look at your eyes before you come any closer, because Felwood has a way of following people home." },
+    { id = "g_away", when = { away = 14 }, text = "Stop there. You've been gone {away}, and I'd like a look at your eyes before you come any closer, because Felwood has a way of following people home." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear someone here caught you in a lie, and that's the first thing I watch for, because the forest's rot often starts with a small one. Stay honest, and stay on the path." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "Word is you put fear into someone at the sanctuary, and I'll ask you plainly not to do it again, because we have enough frightened things in Felwood already." },
   },
@@ -338,8 +338,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "It tempts everyone, and it would tempt you twice, because you know what it is to be made into something you never chose. Keep hold of the Light the way I keep hold of my stone from Mulgore, and the forest won't have you." } },
       choices = {
-        { text = "The Light will keep me clean. I won't let go.", next = "BACK", reply = "Good, and hold it tightly, for Felwood will test you. It tested the Shadow Council too, and they failed.", fx = { align = { light = 1 } } },
-        { text = "Power is power. I'll take what serves me.", next = "BACK", reply = "That's how the Council began, friend, and you know where they are now. Be careful.", fx = { align = { light = -1 } } },
+        { text = "The Light will keep me clean. I won't let go.", next = "BACK", reply = "Hold it tightly, then, for Felwood will test you. It tested the Shadow Council too, and they failed.", fx = { align = { light = 1 } } },
+        { text = "Power is power. I'll take what serves me.", next = "BACK", reply = "The Council began just so, friend, and you know where they are now. Be careful.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -347,8 +347,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Safer, but not safe, because I hear the Shadow Council at Jaedenar tempts warriors with strength instead of knowledge, and some take it. They come back with green eyes and a bigger swing, and they stop being themselves soon after." } },
       choices = {
-        { text = "I'll trust my own strength. The fel can keep its gifts.", next = "BACK", reply = "Good, and the Earth Mother will be glad of it. I've watched three warriors walk into Jaedenar for that strength, and none came back as themselves.", fx = { align = { light = 1 } } },
-        { text = "If that strength beats the Council, maybe it's worth the price.", next = "BACK", reply = "That is what they all say, the first time. Be careful what you pay with.", fx = { align = { light = -1 } } },
+        { text = "I'll trust my own strength. The fel can keep its gifts.", next = "BACK", reply = "The Earth Mother will be glad of it. I've watched three warriors walk into Jaedenar for that strength, and none came back as themselves.", fx = { align = { light = 1 } } },
+        { text = "If that strength beats the Council, maybe it's worth the price.", next = "BACK", reply = "They all say so, the first time. Be careful what you pay with.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Greta.", next = "BACK" },
       },
     },
@@ -465,10 +465,10 @@ P:NPC {
         { text = "Is a warrior safer from Felwood's temptations, Greta?", next = "xwarcl", when = { class = "WARRIOR" } },
         { text = "What has the fel done to Felwood's beasts, Greta?", next = "xhuntcl", when = { class = "HUNTER" } },
         { text = "Can Felwood really be healed, Greta?", next = "xdruid", when = { class = "DRUID" } },
-        { text = "I'll help.", next = "END", reply = "Good, and the Earth Mother will thank you for it. Walk carefully, and if the fel ever answers you, don't answer back.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll help.", next = "END", reply = "The Earth Mother will see it. Walk carefully, and if the fel ever answers you, don't answer back.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I can't see how the Light could be turned to corruption.", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
         { text = "Would Felwood's corruption tempt a Forsaken paladin, Greta?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
-        { text = "Power's power, and I'll take what this forest offers.", next = "END", reply = "Then go carefully, for the forest offers a great deal and takes even more. I'll pray you remember the difference.", fx = { align = { light = -1 } } },
+        { text = "Power's power, and I'll take what this forest offers.", next = "END", reply = "The forest offers a great deal and takes even more, so go carefully. I'll pray you remember the difference.", fx = { align = { light = -1 } } },
       },
     },
     council = {
@@ -498,8 +498,8 @@ P:NPC {
     warlock = {
       lines = { { id = "w_default", text = "It should, since you know better than any of us what it costs. Mind your hands while you're here, because the forest is watching what you reach for." } },
       choices = {
-        { text = "I'll reach for whatever serves me, druid.", next = "BACK", reply = "Then the forest will watch you reach, and so will I. Mind it doesn't reach back.", fx = { align = { light = -1 } } },
-        { text = "I'll keep my hands to myself while I'm here.", next = "BACK", reply = "Thank you, and I'll believe it until you give me reason not to. I'm told I believe people far too easily.", fx = { align = { light = 1 } } },
+        { text = "I'll reach for whatever serves me, druid.", next = "BACK", reply = "Felwood will watch you reach, and so will I. Mind it doesn't reach back.", fx = { align = { light = -1 } } },
+        { text = "I'll keep my hands to myself while I'm here.", next = "BACK", reply = "I'll believe it until you give me reason not to. I'm told I believe people far too easily.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -580,7 +580,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Where the beasts still graze, mostly, because they know better than we do which leaves are safe. And {pet} might sniff them out faster than either of us. Animals know a sick plant from a clean one, even when I can't." },
       },
       choices = {
-        { text = "I'll follow the deer gently and leave them in peace.", next = "BACK", reply = "That's the way. The deer find the clean patches before any of us, and they've never once led me wrong.", fx = { align = { light = 1 } } },
+        { text = "I'll follow the deer gently and leave them in peace.", next = "BACK", reply = "Gently, yes. The deer find the clean patches before any of us, and they've never once led me wrong.", fx = { align = { light = 1 } } },
         { text = "Easier to follow the deer, then have it for supper.", next = "BACK", reply = "Oh, please don't, they're the only ones who know where the clean patches are! Supper can come from somewhere else.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -590,7 +590,7 @@ P:NPC {
         { id = "smb_default", text = "Not these ones, I'm afraid. The elementals in Felwood are twisted by the corruption, the way the furbolgs are, and there isn't anything left in them to call kin. Ask your spirits, if you doubt me; I think they'll tell you the same." },
       },
       choices = {
-        { text = "Then freeing them is a mercy. I'll do it.", next = "BACK", reply = "Thank you, and I hope the spirits forgive us both. I'll say the words for them tonight, if you'll stand with me.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then freeing them is a mercy. I'll do it.", next = "BACK", reply = "It is a mercy, and I hope the spirits forgive us both. I'll say the words for them tonight, if you'll stand with me.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Twisted or not, they're kin. Find someone else.", next = "BACK", reply = "I understand, and I'll not ask you again. There are others who'll do it, if it must be done.", fx = { align = { order = -1 }, affinity = -1 } },
       },
     },
@@ -601,7 +601,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "If you carry salve and gather blood amber like everyone else, yes, and gladly, though I'd ask your demon to wait outside the cleansed ground. The forest doesn't care whose hands mend it, only that they don't add more poison while they work, and I'll trust you to keep it off the new growth." },
       },
       choices = {
-        { text = "I'll mend, then. The forest has suffered enough.", next = "BACK", reply = "Thank you, truly. Take a beacon from the pile by the tent, and I'll show you the first patch.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll mend, then. The forest has suffered enough.", next = "BACK", reply = "Bless you, truly. Take a beacon from the pile by the tent, and I'll show you the first patch.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Healing's not my work. Burning the satyrs is.", next = "BACK", reply = "Burning the satyrs helps too, I suppose, and I'll not pretend otherwise. Just mind the saplings.", fx = { align = { light = -1 } } },
         { text = "We'll see how I can help.", next = "BACK" },
       },
@@ -619,7 +619,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Salves for the sick beasts, clean water for the saplings, and patience for all of it, because the Jadefire satyrs can undo a week's work in a night. A priest's hands are steady ones, and I'd sooner have yours here than out hunting satyrs for their horns." } },
       choices = {
-        { text = "Then I'll stay and mend for as long as I can.", next = "BACK", reply = "Thank you. Some of these beasts have been sick so long they've forgotten what it was like to be well.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll stay and mend for as long as I can.", next = "BACK", reply = "Stay as long as you can. Some of these beasts have been sick so long they've forgotten what it was like to be well.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let the satyrs choke on their own fel. That's quicker mending.", next = "BACK", reply = "They'll choke on it eventually, I'm sure, but the saplings can't wait that long. Please, help me with the slow way too.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -628,7 +628,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Patience, more than anything. The corrupted plants here can be cleansed if they're tended with care, and the Cenarion water we use is precious, so I'd rather you healed one grove slowly than burned through a whole season's supply in a day." } },
       choices = {
-        { text = "Slow and careful, then. I'll tend each grove properly.", next = "BACK", reply = "Thank you, and the groves will remember you, I think. I'll mark the first one for you on my map.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Slow and careful, then. I'll tend each grove properly.", next = "BACK", reply = "The groves will remember you, I think. I'll mark the first one for you on my map.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We haven't time to go slowly. The corruption is spreading.", next = "BACK", reply = "I feel it every day. But hurried cleansing doesn't take, and then we've wasted the water.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Maybess.", next = "BACK" },
       },
@@ -719,7 +719,7 @@ P:NPC {
         { id = "to_default", text = "The Warpwood elementals are past any saving, and their sap may teach me how to save everything that isn't. When so many lives hang on it, I've decided the end has to justify the means, and I pray to the Earth Mother that I'm right." },
       },
       choices = {
-        { text = "I think you are.", next = "BACK", reply = "Thank you, I needed to hear that. Some nights I sit by the salve pots and wonder.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "I think you are.", next = "BACK", reply = "I needed to hear that. Some nights I sit by the salve pots and wonder.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I'm not so sure.", next = "BACK", reply = "Neither am I, honestly, on the bad nights. But I'll keep going until someone shows me a better way.", fx = { align = { order = -1 }, trait = { skeptical = 1 } } },
       },
     },
@@ -862,7 +862,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll outlast it. Patience is a weapon.", next = "BACK", reply = "A rare one among warriors. Most of the ones who come here want it over by supper.", fx = { align = { order = 1 }, affinity = 2 } },
-        { text = "Show me what to hit. I'll leave the patience to you.", next = "BACK", reply = "Fair enough, and there's plenty to hit. I'll point, you swing, and the patience can stay with me.", fx = { align = { order = -1 } } },
+        { text = "Show me what to hit. I'll leave the patience to you.", next = "BACK", reply = "That suits me, and there's plenty to hit. I'll point, you swing, and the patience can stay with me.", fx = { align = { order = -1 } } },
       },
     },
     xhsham = {
@@ -881,7 +881,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Circle is not Stormwind, and this forest is the reason why. I will work beside you, and I will thank you for the work, but I watched the Shadow Council fill Jaedenar with things like the one at your side, and I cannot forget it while it stands there." },
       },
       choices = {
-        { text = "I don't blame you. What follows me stays outside.", next = "BACK", reply = "Thank you, and I'm grateful you understand. My salve-bearers won't even sleep near the place a demon stood.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I don't blame you. What follows me stays outside.", next = "BACK", reply = "I'm grateful you understand. My salve-bearers won't even sleep near the place a demon stood.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Circle has no right to judge me.", next = "BACK", reply = "It doesn't judge, it remembers. That's a different thing entirely.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let's just get the work done.", next = "BACK" },
       },
@@ -899,7 +899,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Tired, mostly, because the work is slow and the poison never sleeps, and Jaedenar's fires light the sky to the south every night. They won't complain to me, but they might talk to a priest, and I would count that a kindness." } },
       choices = {
-        { text = "I'll sit with them a while. Healing isn't only for wounds.", next = "BACK", reply = "Thank you. They won't say so, but some of them haven't slept a whole night since spring.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll sit with them a while. Healing isn't only for wounds.", next = "BACK", reply = "That is kind of you. They won't say so, but some of them haven't slept a whole night since spring.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tired hands still work. They can rest when the forest's clean.", next = "BACK", reply = "They will, but a short rest now keeps them working longer. Still, I'll not argue with you.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1025,7 +1025,7 @@ P:NPC {
           reply = "Nearly word for word what my niece said when she sailed for Menethil. I suppose I'll have to forgive her eventually, if there's time.",
           fx = { align = { order = -1 } } },
         { text = "You're right. Their duty is here, mending Kalimdor.", next = "BACK",
-          reply = "Thank you. Tell that to the next young Sentinel you see buying a ship's passage at Auberdine, and see how kindly she takes it.",
+          reply = "Shan'do would say the same. Tell that to the next young Sentinel you see buying a ship's passage at Auberdine, and see how kindly she takes it.",
           fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

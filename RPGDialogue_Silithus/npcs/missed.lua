@@ -35,7 +35,7 @@ P:NPC {
       },
       choices = {
         { text = "What would you do with a colossus?", next = "x8_nest2" },
-        { text = "Two gnomes arguing over tea in a desert. Lovely.", next = "BACK", reply = "It is lovely, and the tea is terrible, which gives us something to agree on." },
+        { text = "Two gnomes arguing over tea in a desert. Lovely.", next = "BACK", reply = "Lovely indeed, and the tea is terrible, which gives us something to agree on." },
         { text = "Give Nestor my regards. Something else.", next = "BACK" },
       },
     },
@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "Only eleven survivable?", next = "x8_after2" },
-        { text = "Blowing up home to save it. That's very gnomish.", next = "BACK", reply = "Thank you! It's the most gnomish thing I've ever planned, and I've planned a lot." },
+        { text = "Blowing up home to save it. That's very gnomish.", next = "BACK", reply = "Isn't it? It's the most gnomish thing I've ever planned, and I've planned a lot." },
       },
     },
     x8_after2 = {
@@ -333,7 +333,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You found me, which annoys me. Stand against the wall, say your piece, and then move on." },
     { id = "g_default", text = "You found me, {class}, which means I chose this corner badly. Stand against the wall, and tell me your business in a whisper." },
     { id = "g_report", when = { questActive = TODO_QUEST("Hive'Regal Scout Report") }, text = "You have come from the Hold for my report. Take it and go by the way you came, for the other tunnels are worse." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. One of us must be very brave or very lost, and I know which I am." },
+    { id = "g_back", when = { metBefore = true }, text = "We meet again out here. One of us must be very brave or very lost, and I know which I am." },
   },
   notice = {
     { id = "n_nelf", cat = "stealth", when = { race = "NightElf" },
@@ -366,7 +366,7 @@ P:NPC {
       },
       choices = {
         { text = "Which is better, then?", next = "x8_azen2" },
-        { text = "Arguing about home in a hive sounds like a comfort.", next = "BACK", reply = "It is, and the only comfort in here that does not smell of resin." },
+        { text = "Arguing about home in a hive sounds like a comfort.", next = "BACK", reply = "The only comfort in here that does not smell of resin." },
       },
     },
     x8_azen2 = {

@@ -81,7 +81,7 @@ P:NPC {
     w9_gift2 = {
       lines = { { id = "w9_gift2_d", text = "Everything, as it turned out, and he took his price from orc and human alike. I was there when we stopped being useful to him, and I watched the drakes turn on us, and I swore I'd see some of that debt paid before I died." } },
       choices = {
-        { text = "Then pay it. Kill them.", next = "BACK", fx = { align = { honor = -1 } }, reply = "That's the plan. Vengeance is a kind of honour, for an old orc." },
+        { text = "Then pay it. Kill them.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Yes. I will pay it. Vengeance is a kind of honour, for an old orc." },
         { text = "Settle it with honour, not just vengeance.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Honour and vengeance look much the same from a ravine, but I'll think on it." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

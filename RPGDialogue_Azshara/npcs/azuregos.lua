@@ -302,7 +302,7 @@ P:NPC {
     burning_legion = { { id = "tp_burning_legion", text = "The Legion came for the Well of Eternity because of the magic my kind protect, and it will come again for the same reason. That is why I take magic away from careless mortals like you." } },
     _none = { { id = "tp_none", text = "That is beneath my interest, little one, and very little is beneath a dragon." } },
     regard = {
-      { id = "rg_1", text = "You have come back to my ruins several times now and not once tried to pocket anything that glows. For a mortal, little one, that is very nearly saintly." },
+      { id = "rg_1", text = "Several times now you've wandered back to my ruins, little one, and not once tried to pocket anything that glows. For a mortal, that is very nearly saintly." },
       { id = "rg_earned", when = { fondness = "earned" }, text = "You have cleared the naga from my shores and left the relics where they lay. I am not given to gratitude, but I find I have a little to spare for you." },
       { id = "rg_values", when = { fondness = "values" }, text = "You are curious without being greedy, which is the rarest combination in any species. Most mortals manage only one, and it is usually the second." },
       { id = "rg_order", when = { fondness = "alignment", alignment = { axis = "order", min = 30 } }, text = "You respect the old rules even when nobody is watching to enforce them. My flight was made to keep rules like that, little one, and we notice those who keep them too." },

@@ -202,7 +202,7 @@ P:NPC {
       lines = { { id = "xl_default", text = "It might, and it might shake the whole of me loose while it's at it, and then where would my customers be? I'll keep my mind the shape it is, {class}, cracks and all, if it's all the same to you." } },
       choices = {
         { text = "The Light would heal you, not unmake you.", next = "BACK", reply = "They all say so, {class}, right before something gets unmade. I'll keep my cracks.", fx = { align = { light = 1 } } },
-        { text = "Your mind, your choice. I'll not push the Light on you.", next = "BACK", reply = "Thank you, that's very kind. I'll keep it the shape it is, then.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Your mind, your choice. I'll not push the Light on you.", next = "BACK", reply = "Oh, that's very kind. I'll keep it the shape it is, then.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

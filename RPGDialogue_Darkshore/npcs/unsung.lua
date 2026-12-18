@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll do it cleanly, Laird.", next = "BACK", reply = "Cleanly or not, I'll be grateful. I've mended those nets so often they're more knot than net.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "They'll never know what hit them.", next = "BACK", reply = "That's the spirit, and I'll not ask what you did to them. Just leave the bodies off my beach.", fx = { align = { honor = -1 } } },
+        { text = "They'll never know what hit them.", next = "BACK", reply = "I'll not ask what you did to them, then. Just leave the bodies off my beach.", fx = { align = { honor = -1 } } },
         { text = "What's the coast like?", next = "coast" },
       },
     },
@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I'd take a blessing on the nets and another on the boat, if you're offering, because the coast is unkind this season. Nessa would call it superstition, but Nessa doesn't fish past the reefs." } },
       choices = {
         { text = "I'll bless them gladly. A fisher needs all the help.", next = "BACK", reply = "Bless you, and bless the boat twice if you've breath for it. She leaks on the left side, so aim a little that way.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers are for people, Laird, not for nets.", next = "BACK", reply = "Maybe so, but the nets feed people, and people need all the blessings they can get. I'll take one for the boat, then.", fx = { align = { light = -1 } } },
+        { text = "Prayers are for people, Laird, not for nets.", next = "BACK", reply = "Nets feed people, and people need all the blessings they can get. I'll take one for the boat, then.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
         { id = "co2_default", text = "Chased off the beach by murlocs? Not us. We didn't build a town on this shore for that, and Auberdine has to eat whether the coast is safe or not. The fish are worth it." },
       },
       choices = {
-        { text = "That's the right spirit. Hold your ground.", next = "BACK", reply = "That's the only spirit Auberdine has ever known. My grandfather fished this shore, murlocs and all, and so will I.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "That's the right spirit. Hold your ground.", next = "BACK", reply = "It's the only spirit Auberdine has ever known. My grandfather fished this shore, murlocs and all, and so will I.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "No catch is worth dying for.", next = "BACK", reply = "No, it isn't, and I've lost friends who learned that too late. But the village still has to eat.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -276,7 +276,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Thread, for one, because you'll tear your gear on the brambles before any furbolg touches you, and bags to carry the spoils you take. I can't sell you courage, though, so I'll trust you to bring your own." } },
       choices = {
-        { text = "Thread and bags. You're right, I'll stock up.", next = "BACK", reply = "Good, and you'll thank me when the brambles start tearing. I've sold more thread this season than in the last three.", fx = { align = { order = 1 } } },
+        { text = "Thread and bags. You're right, I'll stock up.", next = "BACK", reply = "You'll be glad of it when the brambles start tearing. I've sold more thread this season than in the last three.", fx = { align = { order = 1 } } },
         { text = "I travel light. Spoils can stay where they fall.", next = "BACK", reply = "A lot of good loot left lying in the moss, warrior. The murlocs will thank you.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -298,7 +298,7 @@ P:NPC {
         { id = "xro_default", text = "Most do, and for the ones who don't, I keep their things a season and then sell them fairly. I'd ask you to do the same if you ever find a purse on the dock." },
       },
       choices = {
-        { text = "I'd return it, Dalmond.", next = "BACK", reply = "Thank you, and I knew you would. The last traveller who found my ledger kept it for a week.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd return it, Dalmond.", next = "BACK", reply = "I knew you would. The last traveller who found my ledger kept it for a week.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Finders keepers, where I'm from.", next = "BACK", reply = "Not where I'm from, and not in Auberdine either. Mind the Sentinels if you try it.", fx = { align = { honor = -1 } } },
         { text = "What do people forget most?", next = "forget" },
       },
@@ -338,7 +338,7 @@ P:NPC {
         { id = "xmage_default", text = "All the time, and then they're stuck on the docks waiting for a boat like everyone else, looking very cross. I don't sell runes, I'm afraid, because the kaldorei here won't stock them, so you'll have to go to Darnassus or across to Menethil if you've run out." },
       },
       choices = {
-        { text = "I'll check my packs. Thank you for the warning.", next = "BACK", reply = "Thank you, and I hope it saves you a wait on the docks. They do look very cross.", fx = { align = { order = 1 } } },
+        { text = "I'll check my packs. Thank you for the warning.", next = "BACK", reply = "I hope it saves you a wait on the docks. They do look very cross.", fx = { align = { order = 1 } } },
         { text = "Worry less, Dalmond. Mages manage.", next = "BACK", reply = "Mostly, after a long wait on the docks. I'll keep worrying anyway, it's my job.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -458,7 +458,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A little hollow north of the village, past the old ruins, and the druids keep the sickness out of it as best they can. I don't ask how they do it, because I'm only a man who sells juice, but I'm grateful every time I pour a cup." } },
       choices = {
-        { text = "The grove belongs to the Circle. Pick only what they allow.", next = "BACK", reply = "That's the right way, and the druids will thank you for it. The grove up the coast is the only clean one left.", fx = { align = { order = 1 } } },
+        { text = "The grove belongs to the Circle. Pick only what they allow.", next = "BACK", reply = "Right you are, and the druids will thank you for it. The grove up the coast is the only clean one left.", fx = { align = { order = 1 } } },
         { text = "Berries grow for everyone. Pick whatever the village needs.", next = "BACK", reply = "Not in this season, with the sickness creeping in. The druids decide, and I respect it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -489,7 +489,7 @@ P:NPC {
         { id = "xma_default", text = "That's kind, but the cellar keeps it cool enough, and the Sentinels would rather not see magic over the counter. My elders remember the Highborne at their worst, and none of them likes a spell anywhere near a drink." },
       },
       choices = {
-        { text = "Of course. Nothing over the counter.", next = "BACK", reply = "Thank you. A cold cup is nice, but it's not worth a Sentinel's glare.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Of course. Nothing over the counter.", next = "BACK", reply = "Much appreciated. A cold cup is nice, but it's not worth a Sentinel's glare.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little magic never spoiled a drink.", next = "BACK", reply = "It did once, ten thousand years ago, and we've not forgotten. Keep it off my counter, please.", fx = { align = { order = -1 } } },
         { text = "What's best here?", next = "best" },
       },
@@ -638,7 +638,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They tell me you have fought and lived, which is all I ask. Your spirits may guard you, but a good blade guards you better." } },
       choices = {
         { text = "Then I will choose a blade fairly, Naram.", next = "BACK", reply = "Good, then hold out your hand and let me see your grip. Most shamans come to me wanting something too heavy.", fx = { align = { honor = 1 } } },
-        { text = "My spirits are blade enough.", next = "BACK", reply = "Then I hope they never fail you. I've buried one shaman who thought the same.", fx = { align = { honor = -1 } } },
+        { text = "My spirits are blade enough.", next = "BACK", reply = "May they never fail you. I've buried one shaman who thought the same.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -647,7 +647,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The Circle teaches that steel should come last, and I suppose a bear doesn't need a sword. I respect that, though I've seen enough of the Blackwood to keep a blade by my bed all the same." } },
       choices = {
         { text = "The Circle's right. Steel should come after every other way.", next = "BACK", reply = "It should, and I respect the Circle for it. But a bear can't always reach the enemy.", fx = { align = { honor = 1 } } },
-        { text = "Whatever wins the fight is the right weapon.", next = "BACK", reply = "That's a smith's answer, and I agree with it. Keep it quiet in Darnassus, though.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Whatever wins the fight is the right weapon.", next = "BACK", reply = "A smith's answer, and I agree with it. Keep it quiet in Darnassus, though.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -668,7 +668,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll carry a spear for when the bear gets close.", next = "BACK", reply = "Good. A bear can't maul what it can't reach.", fx = { align = { order = 1 } } },
-        { text = "Close quarters is my companion's job.", next = "BACK", reply = "Then I hope your companion is very big, hunter. Bears are bigger.", fx = { align = { order = -1 } } },
+        { text = "Close quarters is my companion's job.", next = "BACK", reply = "I hope your companion is very big, hunter. Bears are bigger.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -718,8 +718,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Nothing, until it turns on you, and from what I've heard of the Dark Strand, they always do sooner or later. That one's watching your back a little too closely for my liking, so buy a dagger at least, and keep it where it can see you've got it." },
       },
       choices = {
-        { text = "Fair advice. I'll take a dagger.", next = "BACK", reply = "Good, and you'll be glad of it when that thing turns. They always do.", fx = { align = { order = 1 } } },
-        { text = "It won't turn. I hold the leash, and it knows it.", next = "BACK", reply = "Then I hope you hold it tightly. The Dark Strand held theirs too.", fx = { align = { order = -1 } } },
+        { text = "Fair advice. I'll take a dagger.", next = "BACK", reply = "Wise choice, and you'll be glad of it when that thing turns. They always do.", fx = { align = { order = 1 } } },
+        { text = "It won't turn. I hold the leash, and it knows it.", next = "BACK", reply = "Hold it tightly, then. The Dark Strand held theirs too.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -740,7 +740,7 @@ P:NPC {
       },
       choices = {
         { text = "A good blade must be earned, not just bought.", next = "BACK", reply = "Yes. You understand my people's ways better than most.", fx = { align = { honor = 1 } } },
-        { text = "Any blade can be bought, if you have the gold.", next = "BACK", reply = "Then go and buy one elsewhere. My blades are not for you.", fx = { align = { honor = -1 } } },
+        { text = "Any blade can be bought, if you have the gold.", next = "BACK", reply = "Buy one elsewhere, then. My blades are not for you.", fx = { align = { honor = -1 } } },
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "What will I need in Darkshore?", next = "need" },
         { text = "Where do your weapons come from?", next = "where" },
@@ -810,7 +810,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well, hello there! I've the good coal set aside for you, and plenty of opinions, too!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Coal, flux, hammers. Pay up. I'm not in the mood for chatting." },
     { id = "g_default", text = "Well, hello there! Need coal, flux or a hammer? I've got all three, aye, and opinions on each." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I was startin' to think the elves had scared you off." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are! Good, I was startin' to think the elves had scared you off." },
   },
 
   notice = {
@@ -860,7 +860,7 @@ P:NPC {
         { text = "Good beer and good work go together.", next = "BACK", reply = "Aye, they do! You're a sensible one.", fx = { align = { order = 1 } } },
         { text = "A smith should work, not drink.", next = "BACK", reply = "Ye've never worked a forge in this drizzle. Pay up.", fx = { align = { order = -1 } } },
         { text = "We dwarves stick together, Elisa.", next = "BACK", reply = "Aye, we do, and it's good tae hear a proper voice on these docks. Come by any time.", fx = { align = { honor = 1 } } },
-        { text = "The old-timers have a point. Spirits aren't dwarvish.", next = "BACK", reply = "Maybe so, an' I'll not argue it. But a dwarf's a dwarf, whatever they pray to.", fx = { align = { honor = -1 } } },
+        { text = "The old-timers have a point. Spirits aren't dwarvish.", next = "BACK", reply = "Aye, mebbe so, an' I'll not argue it. But a dwarf's a dwarf, whatever they pray to.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -899,7 +899,7 @@ P:NPC {
         { id = "xro_default", text = "It's something, all right, and it isn't smithing. I'll sell you a file and a hammer like I'd sell anyone, and what you do with them is your business until the Sentinels make it theirs." },
       },
       choices = {
-        { text = "Honest work only, I promise.", next = "BACK", reply = "Good, and I'll sell ye whatever ye need. I'll no' count the lockpicks, either.", fx = { align = { honor = 1 } } },
+        { text = "Honest work only, I promise.", next = "BACK", reply = "Music tae my ears, an' I'll sell ye whatever ye need. I'll no' count the lockpicks, either.", fx = { align = { honor = 1 } } },
         { text = "A lock is just a puzzle with a door on it.", next = "BACK", reply = "I'll not ask which door. Mind the Sentinels.", fx = { align = { honor = -1 } } },
         { text = "What made you open shop here, of all places?", next = "why" },
       },
@@ -919,7 +919,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Oh, plenty, more than I'd admit at home, because these woods are strange, and the elves pray to their Moon and I pray to the Light and somehow we both get by. You'll find good folk on either side if you look." } },
       choices = {
         { text = "The Light and Elune can share a shore.", next = "BACK", reply = "Aye, they can, and they do, most days. I pray tae both on a bad night.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll keep to my own faith, thank you.", next = "BACK", reply = "Fair enough, and so will I. But it's nice tae have company.", fx = { align = { light = -1 } } },
+        { text = "I'll keep to my own faith, thank you.", next = "BACK", reply = "Suit yerself, an' so will I. But it's nice tae have company.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -927,7 +927,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Gladly, though I sell supplies and not repairs, mind. A paladin's plate is the only thing standing between some poor soul and an axe, so I'd keep it in good order if I were you." } },
       choices = {
-        { text = "I'll keep it in order, for the sake of others.", next = "BACK", reply = "Good, and the folk ye guard will be grateful. Plate's only as good as its upkeep.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep it in order, for the sake of others.", next = "BACK", reply = "Aye, an' the folk ye guard will be grateful. Plate's only as good as its upkeep.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My armour keeps me alive. I'll keep it.", next = "BACK", reply = "Aye, an' that's reason enough tae keep it. Come by when the rust starts, an' it will.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -939,7 +939,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last one I saw set a whole sack o' coal alight back in Ironforge just tae watch it burn, an' yer {pet} is lookin' at my coal pile the same way right now. Walk it back tae the road. The elves already think my forge is a sin against the trees." },
       },
       choices = {
-        { text = "Right. It'll stay well back.", next = "BACK", reply = "Good, and my coal thanks ye. Ironforge was bad enough.", fx = { align = { order = 1 } } },
+        { text = "Right. It'll stay well back.", next = "BACK", reply = "Bless ye, my coal's grateful. Ironforge was bad enough.", fx = { align = { order = 1 } } },
         { text = "Let the elves think what they like.", next = "BACK", reply = "Aye, let them, but keep it away from my coal. That's all I ask.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },

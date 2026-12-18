@@ -53,7 +53,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not this month, because they're mending more than they're making. A tabard that's been in a fight is a tabard that needs thread, and the militia's tabards have been in a lot of fights." } },
       choices = {
-        { text = "Then I'll buy some thread and mend my own.", next = "BACK", reply = "That's the spirit, and you'll find my thread holds better than the militia's tailoring. Mind the needle.", fx = { align = { order = 1 } } },
+        { text = "Then I'll buy some thread and mend my own.", next = "BACK", reply = "Good on you, and you'll find my thread holds better than the militia's tailoring. Mind the needle.", fx = { align = { order = 1 } } },
         { text = "I'll get a new tabard when this one's done.", next = "BACK", reply = "Back for thread soon after, I'd wager. Tabards don't last long on this hill.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -65,7 +65,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} keeps sniffing at my salt. Good thing it's not the dye, or we'd both be blue." },
       },
       choices = {
-        { text = "I'll cure the hides properly and sell them fairly.", next = "BACK", reply = "That's how it's done, and Stormwind will pay you properly for it. You'll want plenty of salt.", fx = { align = { honor = 1 } } },
+        { text = "I'll cure the hides properly and sell them fairly.", next = "BACK", reply = "Done that way, Stormwind will pay you properly for it. You'll want plenty of salt.", fx = { align = { honor = 1 } } },
         { text = "I'll sell them raw. It's quicker.", next = "BACK", reply = "Quicker, aye, and they'll stink before you reach the Westbrook Garrison. Cure them, friend, trust me.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I blame the men who wouldn't pay them first, and the masons second, but I blame them all the same. A wrong done to you doesn't give you the right to burn your neighbour's barn." } },
       choices = {
         { text = "The masons must answer for their crimes, grievance or not.", next = "BACK", reply = "They must, and they will, one way or another. I only hope the nobles answer too, someday.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Stormwind cheated them first. I'd have done the same.", next = "BACK", reply = "Then I hope you'd have spared the farmers, at least. The masons didn't.", fx = { align = { order = -1 } } },
+        { text = "Stormwind cheated them first. I'd have done the same.", next = "BACK", reply = "I hope you'd have spared the farmers, at least. The masons didn't.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Christopher?", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       big = true,
       lines = { { id = "p_default", text = "Every other wagon never arrives, and someone has to pay for it. Christopher eats his losses and calls it kindness. I'd rather still be selling next year." } },
       choices = {
-        { text = "Hard roads cost coin. Your price is fair.", next = "BACK", reply = "Thank you for seeing it. Christopher will learn eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Hard roads cost coin. Your price is fair.", next = "BACK", reply = "Glad somebody sees it. Christopher will learn eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Then I'll buy from Christopher and let him eat the loss.", next = "BACK", reply = "Then he'll go broke, and you'll be back here. Your choice.", fx = { align = { honor = -1 }, affinity = -1, trait = { greedy = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -443,7 +443,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The horses take ill of their memories more than anything, and I don't know whether a prayer reaches a horse. Try it on the grey in the end stall if you like, because he startles at shadows and he's earned some peace." } },
       choices = {
-        { text = "Every creature deserves comfort. I'll sit with him a while.", next = "BACK", reply = "That's a kindness, and he'll know it, I think. Sit low and speak soft.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every creature deserves comfort. I'll sit with him a while.", next = "BACK", reply = "Kind of you, and he'll know it, I think. Sit low and speak soft.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A horse that's broken should be put down, Kirk.", next = "BACK", reply = "Not while I keep this stable, he won't be. He's done his share and more.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Kirk.", next = "BACK" },
       },
@@ -452,7 +452,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They'd carry you, but they'd not like the clank, and they'd like the charging even less, since they've seen what waits at the end of one. You'll want a proper charger for that, trained to it from a foal." } },
       choices = {
-        { text = "They've earned their rest. I'll walk rather than ask it.", next = "BACK", reply = "That's the right of it, and they'd thank you if they could. I'll find you a charger elsewhere.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They've earned their rest. I'll walk rather than ask it.", next = "BACK", reply = "Fair to them, and they'd thank you if they could. I'll find you a charger elsewhere.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A horse is a tool, Kirk. Saddle one anyway.", next = "BACK", reply = "He's not a tool, he's a horse, and he's had enough of charging. I'll not saddle him for that.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Kirk.", next = "BACK" },
       },
@@ -598,7 +598,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Goretusk, if there's a hunter about, and nothing but bread if there isn't. Your {pet} wants my bread too, I see, though some of them only pretend to eat it." },
       },
       choices = {
-        { text = "I'll keep the militia in meat.", next = "BACK", reply = "Then the militia will sleep with full bellies. You'll be the hill's favourite.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep the militia in meat.", next = "BACK", reply = "The militia will sleep with full bellies, then. You'll be the hill's favourite.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt for my own table, thank you.", next = "BACK", reply = "Fair enough, and I'll keep the bread coming. They'll grumble, but they'll eat.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -607,7 +607,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "So I've heard, and so the soldiers tell me every time they buy a loaf, as if I'd not heard it the first hundred times. Conjured bread has no crust worth the name, and there's no man in Westfall who'll call it a proper loaf." } },
       choices = {
         { text = "A proper loaf deserves a proper oven.", next = "BACK", reply = "Mine's the only proper one on the hill. Come and smell the crust.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Bread's bread, Mike. Hunger doesn't care.", next = "BACK", reply = "It doesn't, but a man can tell the difference. Buy a real loaf; you'll see.", fx = { align = { order = -1 } } },
+        { text = "Bread's bread, Mike. Hunger doesn't care.", next = "BACK", reply = "Hunger doesn't, but a man can tell the difference. Buy a real loaf; you'll see.", fx = { align = { order = -1 } } },
         { text = "Where does your flour come from?", next = "flour" },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The old men say the soil's still good a foot down, and it's only the top that's dead and blowing, so maybe it could. But nobody will plough a field the Defias can burn in a night, and nobody will stop the Defias while the fields are empty." } },
       choices = {
-        { text = "Then break the Defias first. Fields follow safety.", next = "BACK", reply = "That's the order of it, and I'll trust you to start. Bring me peace, and I'll bring the bread.", fx = { align = { order = 1 } } },
+        { text = "Then break the Defias first. Fields follow safety.", next = "BACK", reply = "Safety first, then, and I'll trust you to start. Bring me peace, and I'll bring the bread.", fx = { align = { order = 1 } } },
         { text = "Plant anyway. Waiting for safety means waiting forever.", next = "BACK", reply = "Brave talk, and maybe someone will listen. I'll bake for whoever plants first.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -805,7 +805,7 @@ P:NPC {
         { id = "skulking_1", text = "No, it isn't. Honest soldiering lost this tower. Stoutmantle's militia would charge it, and half of them would die on the stairs, and Mortwake would burn his papers before they reached the top. I'd rather be thought a sneak and get the papers." },
       },
       choices = {
-        { text = "Some fights are won by whoever isn't seen.", next = "BACK", reply = "That's the trade. Glad to hear someone say it without a sneer.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Some fights are won by whoever isn't seen.", next = "BACK", reply = "Truth. Glad to hear someone say it without a sneer.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Deceit is deceit, whoever it serves.", next = "BACK", reply = "Tell that to the farmers they've robbed. Then tell me a cleaner way.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -993,7 +993,7 @@ P:NPC {
         { id = "traitor_1", text = "I said as much to Stoutmantle. He said a man who's done wrong has to be let turn round somewhere, or he never will. I don't know that I agree. But I've not put my spear through the fellow, so I suppose I've agreed that far." },
       },
       choices = {
-        { text = "Stoutmantle's right. People must be allowed to change.", next = "BACK", reply = "Maybe so. It's a hard thing to grant the man who burned your barn.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Stoutmantle's right. People must be allowed to change.", next = "BACK", reply = "Perhaps. It's a hard thing to grant the man who burned your barn.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Use him, then hang him. He's earned no mercy.", next = "BACK", reply = "I've thought it. Stoutmantle would have my tabard for saying it aloud.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1508,7 +1508,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "A doorkeeper should judge everyone by the same measure.", next = "BACK", reply = "That's the only way I know to do it. Lord or farmhand, they wait the same.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A doorkeeper should judge everyone by the same measure.", next = "BACK", reply = "I know no other way to do it. Lord or farmhand, they wait the same.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A little coin should get anyone past a door.", next = "BACK", reply = "Not this door, friend. Coin is how the Defias got into half the farms out here.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "How do you judge who gets in?", next = "judge" },
         { text = "You caught the Defias Traitor yourself.", next = "caught" },

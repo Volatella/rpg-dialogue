@@ -33,8 +33,8 @@ P:Pool {
     { id = "l_liked", when = { townStanding = { town = "northshire", min = 30 } }, text = "You've done the valley some good. The lads on watch noticed." },
   },
   choices = {
-    { text = "Hang the Defias, every last one.", next = "END", reply = "That's the Marshal's view and mine, recruit. A rope settles a lot.", fx = { align = { order = 1 } } },
-    { text = "Many Defias were cheated masons. Show some mercy.", next = "END", reply = "Maybe so, but a cheated man with a knife is still a man with a knife.", fx = { align = { order = -1 } } },
+    { text = "Hang the Defias, every last one.", next = "END", reply = "The Marshal's view and mine, recruit. A rope settles a lot.", fx = { align = { order = 1 } } },
+    { text = "Many Defias were cheated masons. Show some mercy.", next = "END", reply = "Some were, I'll grant, but a cheated man with a knife is still a man with a knife.", fx = { align = { order = -1 } } },
     { text = "I'll be on my way.", next = "END" },
   },
   topics = {

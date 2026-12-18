@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come, I'll fit ye ahead o' the girdles; they've waited this long." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Get in line, an' it's a long line today." },
     { id = "g_forge", text = "Need somethin' fitted? Get in line behind these girdles; they've been waitin' longer than ye." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, {g:lad|lass}? Let's see what ye've done tae yer armour this time." },
+    { id = "g_back", when = { metBefore = true }, text = "Och, {g:lad|lass}, look at ye. Let's see what ye've done tae yer armour this time." },
     { id = "g_search", when = { questActive = TODO_QUEST("Songblade Search") }, text = "Any word o' Daewyn? No, ye'd have said. Off ye go, then." },
     { id = "g_grief", when = { questDone = TODO_QUEST("Fallen in the Fen") }, text = "Come in, {g:lad|lass}. I'm still workin'; it keeps my hands from shakin'." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the pile o' girdles hasn't shrunk a bit. Good tae see ye." },

@@ -43,7 +43,7 @@ P:NPC {
         { id = "h_again2", text = "Patience is the first lesson anyway. Take what time you need." },
       },
       choices = {
-        { text = "Enchanting rewards careful study.", next = "BACK", reply = "It does. And you have the patience for it.", fx = { align = { order = 1 } } },
+        { text = "Enchanting rewards careful study.", next = "BACK", reply = "And you have the patience for it.", fx = { align = { order = 1 } } },
         { text = "Magic should be used, not studied to death.", next = "BACK", reply = "Many reagents will be wasted.", fx = { align = { order = -1 } } },
         { text = "I'd like to train.", next = "BUSINESS", when = { profession = "Enchanting" } },
         { text = "What does enchanting ask of those who learn it?", next = "art" },
@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "Many young mages say so, and many young mages have scorched eyebrows. A bound enchantment works every day for a hundred years and never once burns down a library." } },
       choices = {
         { text = "Then restraint is the wiser path. I see that.", next = "BACK", reply = "Good. Come back when you are ready to practise it, and bring old things to unmake.", fx = { align = { order = 1 } } },
-        { text = "Power held back is power wasted.", next = "BACK", reply = "Then I hope you never learn otherwise the way my people did. The sea is very deep where the Well once stood.", fx = { align = { order = -1 } } },
+        { text = "Power held back is power wasted.", next = "BACK", reply = "I hope you never learn otherwise the way my people did. The sea is very deep where the Well once stood.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -161,7 +161,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Fresh from the nets, friend. I saved the best fish for you, before the gulls got it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Fresh fish. Buy now, or the gulls will." },
     { id = "g_default", text = "Fresh from the morning nets, and the water is sweet. Buy now, before the gulls decide for you." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The fish are different, but the price is the same." },
+    { id = "g_back", when = { metBefore = true }, text = "Fishing for fish again? They're different, but the price is the same." },
   },
   notice = {
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
@@ -185,7 +185,7 @@ P:NPC {
         { id = "h_again_b1", text = "Tide won't turn for a while yet, so there's time." },
       },
       choices = {
-        { text = "The sea provides for those who respect it.", next = "BACK", reply = "It does. And it takes from those who don't.", fx = { align = { light = 1 } } },
+        { text = "The sea provides for those who respect it.", next = "BACK", reply = "And it takes from those who don't.", fx = { align = { light = 1 } } },
         { text = "Fish don't care about respect. Just throw a net.", next = "BACK", reply = "Then throw your own net, and see what you catch.", fx = { align = { light = -1 } } },
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "Who are these neighbours of yours?", next = "naga" },
@@ -348,7 +348,7 @@ P:NPC {
         { id = "h_again_b2", text = "Keep your voice as low as mine, and I will hear you." },
       },
       choices = {
-        { text = "A soaked companion deserves dry straw and kindness.", next = "BACK", reply = "It does. That is why I am here.", fx = { align = { light = 1 } } },
+        { text = "A soaked companion deserves dry straw and kindness.", next = "BACK", reply = "That is why I am here.", fx = { align = { light = 1 } } },
         { text = "Companions should be tough enough to handle the rain.", next = "BACK", reply = "They are tough. That does not mean they should suffer.", fx = { align = { light = -1 } } },
         { text = "I need to stable a companion.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "The beasts arrive in a foul temper, don't they?", next = "crossing" },
@@ -410,7 +410,7 @@ P:NPC {
       big = true,
       lines = { { id = "fr_default", text = "Some druids say so, and I have heard them argue it long into the night. I have seen tamed beasts that loved their hunters, though, and wild ones that starved in the winter." } },
       choices = {
-        { text = "A loyal companion chooses its bond. That's no cage.", next = "BACK", reply = "That is what I have come to believe, after many years with them. I am glad to hear a hunter say it.", fx = { align = { order = 1 } } },
+        { text = "A loyal companion chooses its bond. That's no cage.", next = "BACK", reply = "I have come to believe the same, after many years with them. I am glad to hear a hunter say it.", fx = { align = { order = 1 } } },
         { text = "The wild is harsh, but it belongs to them.", next = "BACK", reply = "Perhaps you are right. I will still feed the ones that come to me.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -517,7 +517,7 @@ P:NPC {
         { id = "h_again_b1", text = "Counting sails and listening go well together." },
       },
       choices = {
-        { text = "Watching the dock keeps the isle safe.", next = "BACK", reply = "It does. Nothing reaches Feathermoon without passing me.", fx = { align = { order = 1 } } },
+        { text = "Watching the dock keeps the isle safe.", next = "BACK", reply = "Nothing reaches Feathermoon without passing me.", fx = { align = { order = 1 } } },
         { text = "One dock doesn't need such careful watching.", next = "BACK", reply = "You would be surprised what washes up.", fx = { align = { order = -1 } } },
         { text = "Show me your reagents.", next = "BUSINESS" },
         { text = "What do you watch for out there?", next = "watch" },
@@ -577,7 +577,7 @@ P:NPC {
       big = true,
       lines = { { id = "tr_default", text = "I trust what I see, and I see a great deal from this dock. Shandris says the isle must be open to our allies, and I obey, but I count the boats that come and the boats that leave." } },
       choices = {
-        { text = "Caution keeps a stronghold standing. Count away.", next = "BACK", reply = "Thank you. Not everyone on this isle agrees, but the sea has taught me to watch.", fx = { align = { order = 1 } } },
+        { text = "Caution keeps a stronghold standing. Count away.", next = "BACK", reply = "Not everyone on this isle agrees, but the sea has taught me to watch.", fx = { align = { order = 1 } } },
         { text = "Allies who are counted don't feel like allies.", next = "BACK", reply = "Perhaps not, but they leave alive, and so do we. I will keep counting.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -676,7 +676,7 @@ P:NPC {
         { id = "h_again_b1", text = "Sit a little longer, then. Nobody ever starved from talking by an oven." },
       },
       choices = {
-        { text = "Simple food carries the braves home.", next = "BACK", reply = "It does. And it will carry you, too.", fx = { align = { light = 1 } } },
+        { text = "Simple food carries the braves home.", next = "BACK", reply = "And it will carry you, too.", fx = { align = { light = 1 } } },
         { text = "A brave should hunt for himself.", next = "BACK", reply = "Then go and hunt. The bread will be here when you are hungry.", fx = { align = { light = -1 } } },
         { text = "I'll buy some food.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "Where do you get your flour this far from Mulgore?", next = "flour" },
@@ -741,7 +741,7 @@ P:NPC {
     },
     fuel = {
       big = true,
-      lines = { { id = "fu_default", text = "You have been away from home too long, I think. Food that tastes of a place reminds you what you are fighting for." } },
+      lines = { { id = "fu_default", text = "Too long from home, I think, by the look of you. Food that tastes of a place reminds you what you are fighting for." } },
       choices = {
         { text = "You're right. A meal can be a kind of blessing.", next = "BACK", reply = "It can. Eat slowly, then, and remember the plains.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I fight to win, not for memories.", next = "BACK", reply = "Then eat to win, little one, and I will remember the plains for you.", fx = { align = { light = -1 } } },
@@ -842,7 +842,7 @@ P:NPC {
         { id = "h_again_b1", text = "The seeds can wait a little longer. What would you ask?" },
       },
       choices = {
-        { text = "Gathering from the forest spares the kodo.", next = "BACK", reply = "It does. The Earth Mother gives, and we take only what we need.", fx = { align = { light = 1 } } },
+        { text = "Gathering from the forest spares the kodo.", next = "BACK", reply = "The Earth Mother gives, and we take only what we need.", fx = { align = { light = 1 } } },
         { text = "Gathering wastes time. Buy it from the caravan.", next = "BACK", reply = "The caravan is slow. Pay for what you take.", fx = { align = { light = -1 } } },
         { text = "Show me your reagents.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "What does the forest give you?", next = "forest" },
@@ -902,7 +902,7 @@ P:NPC {
       big = true,
       lines = { { id = "ga_default", text = "The kodo have enough to carry, and the forest is right here. Some in camp think it foolish to walk the woods with the Gordunni about, but the woods give me what Thunder Bluff cannot." } },
       choices = {
-        { text = "Take only what you need. The forest deserves respect.", next = "BACK", reply = "That is the way of it. A herd that grazes one field bare has nothing to graze next spring.", fx = { align = { light = 1 } } },
+        { text = "Take only what you need. The forest deserves respect.", next = "BACK", reply = "Rightly said. A herd that grazes one field bare has nothing to graze next spring.", fx = { align = { light = 1 } } },
         { text = "Take all it gives while the ogres don't.", next = "BACK", reply = "You think like a hungry wolf, little one. Wolves are not always wrong, but they are often lean.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -977,7 +977,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There you are. Good. Your beast's pen is clean, and the meat is fresh." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You need a pen? Speak, and pay, and go." },
     { id = "g_default", text = "You need a pen for a beast? I have pens, and I have meat. Speak." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Your beast was well behaved, I will say that." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, hunter. Your beast was well behaved, I will say that." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
@@ -1033,7 +1033,7 @@ P:NPC {
         { id = "w7_hard2_l2", when = { race = "Troll" }, text = "He was one of yours, and he went north into the Gordunni ruins with it. It came back alone. If you know a troll named Zul'mak, tell his family his raptor waits here, and that I feed it well." },
       },
       choices = {
-        { text = "That's a sad beast.", next = "BACK", reply = "It is a loyal one. Loyal beasts are always the sad ones." },
+        { text = "That's a sad beast.", next = "BACK", reply = "A loyal one. Loyal beasts are always the sad ones." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1177,7 +1177,7 @@ P:NPC {
       },
       choices = {
         { text = "The forest is a teacher, if we listen.", next = "BACK", reply = "It is. You understand the druid's way.", fx = { align = { light = 1 } } },
-        { text = "The forest is just trees. I'll learn from books.", next = "BACK", reply = "Then the forest will teach you nothing. Go.", fx = { align = { light = -1 } } },
+        { text = "The forest is just trees. I'll learn from books.", next = "BACK", reply = "The forest will teach you nothing, then. Go.", fx = { align = { light = -1 } } },
         { text = "I'm ready to train.", next = "BUSINESS", when = { class = "DRUID", faction = "Horde" } },
         { text = "What can Feralas teach a druid?", next = "teach" },
         { text = "The kaldorei were druids long before the tauren.", next = "kaldorei" },
@@ -1346,7 +1346,7 @@ P:NPC {
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = { "MAGE", "DRUID" } },
-      text = "You have the look of one who reads for pleasure. Sit, then, for I have few visitors who would know a relic from a river stone." },
+      text = "I know a reader when I see one, and one who reads for pleasure at that. Sit, then, for I have few visitors who would know a relic from a river stone." },
     { id = "n_2", cat = "race", when = { race = "NightElf" },
       text = "It is good to see one of our own take an interest in what our ancestors left in this forest. Too many would rather it stayed buried." },
     { id = "n_3", cat = "lore", when = { questDone = TODO_QUEST("Elven Legends") },
@@ -1607,7 +1607,7 @@ P:NPC {
         { id = "city_ogres_default", text = "The ogres hold the courts, and worse things hold the rest. Some here say that we should seal those ruins and forget them, since nothing good has ever come out of a Highborne hall." },
       },
       choices = {
-        { text = "Seal it. Some doors are better left shut.", next = "BACK", reply = "That is what the Sentinels say, and they have ten thousand years of reasons. I only wish that their reasons did not cost us the library.", fx = { align = { order = 1 } } },
+        { text = "Seal it. Some doors are better left shut.", next = "BACK", reply = "The Sentinels say so, and they have ten thousand years of reasons. I only wish that their reasons did not cost us the library.", fx = { align = { order = 1 } } },
         { text = "Open it. Lost knowledge helps no one.", next = "BACK", reply = "At last, someone sensible. I would sooner be scorched by the truth than kept safe from it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1664,7 +1664,7 @@ P:NPC {
         { id = "quel_chase_default", text = "One may study a wildfire without wishing to warm one's hands at it. Telmius carried the last of something that Quel'Thalas thought worth hiding, and I would rather a kaldorei scholar knew what it was than a quel'dorei mage who wishes to use it." },
       },
       choices = {
-        { text = "That sounds a little like envy.", next = "BACK", reply = "It is a great deal like envy, and I am aware of it. I have had a long time to dislike myself for it, and I still have not found the time to stop." },
+        { text = "That sounds a little like envy.", next = "BACK", reply = "A great deal like envy, and I am aware of it. I have had a long time to dislike myself for it, and I still have not found the time to stop." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2039,7 +2039,7 @@ P:NPC {
       },
       choices = {
         { text = "Then brew them. Soldiers' lives are worth the cost.", next = "BACK", reply = "So the commanders say, and I do brew them. I only ask that each one be told what she is drinking.", fx = { align = { order = -1 } } },
-        { text = "Strength that's borrowed isn't strength. Use them sparingly.", next = "BACK", reply = "That is what I teach, and I am glad that someone else believes it.", fx = { align = { order = 1 } } },
+        { text = "Strength that's borrowed isn't strength. Use them sparingly.", next = "BACK", reply = "I teach exactly that, and I am glad that someone else believes it.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2120,7 +2120,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience is the fisherman's best tool.", next = "BACK", reply = "Ha! It is. You'll catch plenty.", fx = { align = { order = 1 } } },
-        { text = "Fishing's dull. A spear is quicker.", next = "BACK", reply = "Then go and spear something. Mind your shadow on the way.", fx = { align = { order = -1 } } },
+        { text = "Fishing's dull. A spear is quicker.", next = "BACK", reply = "Go and spear something, then. Mind your shadow on the way.", fx = { align = { order = -1 } } },
         { text = "Teach me to fish.", next = "BUSINESS", when = { faction = "Alliance" } },
         { text = "What bites off this dock?", next = "bites" },
         { text = "The naga must ruin the fishing.", next = "naga" },
@@ -2147,7 +2147,7 @@ P:NPC {
         { id = "w7_spot2_l2", when = { profession = "Fishing" }, text = "You may, and you will catch something, since you know how to wait. Cast under the piling, not beside it, and let the line drift. Then tell me what you caught, and I will tell you how big it really was." },
       },
       choices = {
-        { text = "I'll keep still.", next = "BACK", reply = "Then the plank is yours, friend, until the tide turns." },
+        { text = "I'll keep still.", next = "BACK", reply = "The plank is yours, friend, until the tide turns." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2266,7 +2266,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome, welcome, friend! I baked extra this morning, guessing you'd come by." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You're hungry, so you're here. Pay, please, I'm busy." },
     { id = "g_default", text = "Welcome, welcome. You have crossed the water, and so you are hungry, and so you have come to the right door." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again! The loaves have just come out, and you have Elune's own timing." },
+    { id = "g_2", when = { metBefore = true }, text = "Your timing is Elune's own! The loaves have just come out of the oven." },
   },
   notice = {
     { id = "n_1", cat = "hunger", when = { durability = { max = 0.3 } },
@@ -2289,7 +2289,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes? Speak up over the crackling." },
       },
       choices = {
-        { text = "Good bread keeps the stronghold on its feet.", next = "BACK", reply = "It does. The Sentinels would starve without me.", fx = { align = { order = 1 } } },
+        { text = "Good bread keeps the stronghold on its feet.", next = "BACK", reply = "The Sentinels would starve without me, though they'd never say so.", fx = { align = { order = 1 } } },
         { text = "The Sentinels could manage on dried fruit.", next = "BACK", reply = "They could, and they'd be miserable. Pay, please.", fx = { align = { order = -1 } } },
         { text = "Let me see what you have.", next = "BUSINESS" },
         { text = "Where does an island get its flour?", next = "flour" },
@@ -2379,7 +2379,7 @@ P:NPC {
         { id = "plain_default", text = "Some of the older Sentinels say the same, and they eat my honeyed bread while they say it. A warm meal reminds a soldier that there is something behind the wall worth guarding." },
       },
       choices = {
-        { text = "Comfort is worth fighting for. Feed them well.", next = "BACK", reply = "Then I shall go on feeding them with a clear conscience.", fx = { align = { light = 1 } } },
+        { text = "Comfort is worth fighting for. Feed them well.", next = "BACK", reply = "I shall go on feeding them with a clear conscience, then.", fx = { align = { light = 1 } } },
         { text = "Hardship keeps them sharp. Give them less.", next = "BACK", reply = "Tell them so yourself, friend. I shall stand well back while you do it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2631,7 +2631,7 @@ P:NPC {
       },
       choices = {
         { text = "A bow takes skill. A rifle takes powder.", next = "BACK", reply = "True. You understand a tauren's way.", fx = { align = { honor = 1 } } },
-        { text = "A rifle beats a bow every time.", next = "BACK", reply = "Then the rifles are on the right. Buy one.", fx = { align = { honor = -1 } } },
+        { text = "A rifle beats a bow every time.", next = "BACK", reply = "Rifles are on the right. Buy one.", fx = { align = { honor = -1 } } },
         { text = "Show me your bows and guns.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "What do you think of rifles yourself, Cawind?", next = "rifles" },
         { text = "What wood makes a good bow in Feralas?", next = "wood" },
@@ -2976,7 +2976,7 @@ P:NPC {
         { id = "hello_again3", text = "Thalanaar is quiet, and I do not mind a voice in it." },
       },
       choices = {
-        { text = "Thalanaar holds an important post for our people.", next = "BACK", reply = "It does. Every message passes through here.", fx = { align = { order = 1 } } },
+        { text = "Thalanaar holds an important post for our people.", next = "BACK", reply = "Every message passes through here.", fx = { align = { order = 1 } } },
         { text = "One roost in the forest doesn't matter much.", next = "BACK", reply = "You would think otherwise if the messages stopped.", fx = { align = { order = -1 } } },
         { text = "I need to fly.", next = "BUSINESS", when = { faction = "Alliance" } },
         { text = "What do you watch for in the east?", next = "east" },
@@ -3065,7 +3065,7 @@ P:NPC {
         { id = "worth_default", text = "Others have said so, in Darnassus, where the maps are small and the roads look short. Without this roost a courier from Feathermoon would walk six days through ogres to reach the Needles." },
       },
       choices = {
-        { text = "Then hold it. Every road needs its last lamp.", next = "BACK", reply = "That is well said, and I shall tell Falfindel, who will write that down as well.", fx = { align = { order = 1 } } },
+        { text = "Then hold it. Every road needs its last lamp.", next = "BACK", reply = "Well said, and I shall tell Falfindel, who will write that down as well.", fx = { align = { order = 1 } } },
         { text = "Six Sentinels here are six fewer on the walls.", next = "BACK", reply = "So the argument runs. I hope that those who make it never need a message carried in a hurry.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

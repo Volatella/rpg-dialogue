@@ -130,7 +130,7 @@ P:NPC {
         { id = "sg_default", text = "They did, and some of our young ones say a debt to someone who abandons you is no debt at all. I don't believe that, but I'll admit it's harder to teach than it used to be. What do you say?" },
       },
       choices = {
-        { text = "A debt is a debt. Honor it, whether they return or not.", next = "BACK", reply = "That is what I believe, and it heartens me to hear it from you. I'll keep the old offerings each dawn, whether the spirits come to take them or not.", fx = { align = { honor = 1 } } },
+        { text = "A debt is a debt. Honor it, whether they return or not.", next = "BACK", reply = "I believe the same, and it heartens me to hear it from you. I'll keep the old offerings each dawn, whether the spirits come to take them or not.", fx = { align = { honor = 1 } } },
         { text = "They left. Your people owe them nothing now.", next = "BACK", reply = "Many of our young ones would agree, and I can't fault their hurt. But I'll keep my debts, all the same.", fx = { align = { honor = -1 } } },
         { text = "Perhaps they had their reasons for leaving.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
@@ -151,8 +151,8 @@ P:NPC {
         { id = "op_default", text = "Some in the camp say the dead must be answered before anyone speaks of peace. Others say we are too few to keep killing each other on a world this large. I serve the Horde now, so tell me how a member of the Horde would see it." },
       },
       choices = {
-        { text = "Old grudges help no one. Seek peace with your kin.", next = "BACK", reply = "That is my hope, and I'm glad to hear it from a member of the Horde. Perhaps there's room for peace after all.", fx = { align = { light = 1 } } },
-        { text = "They chose the Alliance. They are enemies now.", next = "BACK", reply = "That is the hard answer, and many in the camp would give it. I'll carry it to them, though it weighs on me.", fx = { align = { light = -1 } } },
+        { text = "Old grudges help no one. Seek peace with your kin.", next = "BACK", reply = "Peace is my hope too, and I'm glad to hear it from a member of the Horde. Perhaps there's room for peace after all.", fx = { align = { light = 1 } } },
+        { text = "They chose the Alliance. They are enemies now.", next = "BACK", reply = "A hard answer, and many in the camp would give it. I'll carry it to them, though it weighs on me.", fx = { align = { light = -1 } } },
         { text = "That's for your people to decide, not me.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },

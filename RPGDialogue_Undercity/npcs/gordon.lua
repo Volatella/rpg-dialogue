@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_default", text = "Blades on the left, axes on the right, and the prices are on the tags, because I'm tired of saying them aloud." },
     { id = "g_dead", when = { race = "Scourge" }, text = "Ah, one of us. Come in out of the drip, friend, and let's talk steel like civilised corpses." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "Another warm one. Keep your breath off the polish, if you please; it fogs the steel and I have to do it all again." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Either my prices have grown on you or your blade's let you down, and I'd wager on the blade." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned, have you? Either my prices have grown on you or your blade's let you down, and I'd wager on the blade." },
     { id = "g_back_living", when = { metBefore = true, race = { "Orc", "Troll", "Tauren" } }, text = "Hello again, warm one. Still breathing, I see, which in my experience is only a matter of time." },
     { id = "g_agreed", when = { npcFlagBefore = "gw_agreed", race = { "Orc", "Troll", "Tauren" } }, priority = 10,
       text = "You're the warm one who agreed with me about your own kind. I still can't decide whether that makes you honest or merely spineless." },

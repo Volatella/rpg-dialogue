@@ -254,7 +254,7 @@ P:NPC {
       big = true,
       lines = { { id = "wa_default", text = "I have to think so, for what else would I do with myself? Some say I should stop and grieve and move on. Do you think I should?" } },
       choices = {
-        { text = "No. Keep searching. Love like that is rare.", next = "BACK", reply = "Thank you, friend. Not many people say that anymore.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "No. Keep searching. Love like that is rare.", next = "BACK", reply = "Not many people say that anymore, friend.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Yes. You deserve to live again.", next = "BACK", reply = "Perhaps you're right, but I can't, not yet. Thank you for your kindness, anyway.", fx = { align = { light = -1 } } },
       },
     },
@@ -329,7 +329,7 @@ P:NPC {
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf, an' no' yet green wi' the damp. Sit down, {g:lad|lass}, I've Ironforge flux an' Ironforge prices, near enough." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The night boat's due, so I'm still at my table. What are ye short of?" },
     { id = "g_hi", text = "Trade goods, friend, dry an' ready. In this town that's rarer than ye'd think." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. There's a ship in since ye left, so I've spice, an' I've lost my last crate o' vials tae the damp." },
+    { id = "g_back", when = { metBefore = true }, text = "Ho there. There's a ship in since ye left, so I've spice, an' I've lost my last crate o' vials tae the damp." },
   },
   notice = {
     { id = "n_craft", cat = "craft", when = { profession = { "Tailoring", "Blacksmithing", "Alchemy", "Cooking", "Leatherworking", "Engineering" } },
@@ -420,7 +420,7 @@ P:NPC {
       lines = { { id = "ss_default", text = "I buy what the captains will sell me before it's been carted inland, aye. First Mate Fitzsimmons says a dockside buyer is one step up from a wrecker, for I pay less than Ironforge would. I say I'm payin' today, in coin, an' Ironforge is a week's haul through Dragonmaw country." } },
       choices = {
         { text = "A fair price is fair wherever it's paid.", next = "BACK", reply = "Ye sound like Fitzsimmons. Maybe I'll put another silver on the next crate, tae keep the peace.", fx = { align = { honor = 1 } } },
-        { text = "You carry the risk. Name your own price.", next = "BACK", reply = "That's the trade as I learned it. The captains are free tae haul it themselves, an' they never do.", fx = { align = { honor = -1 } } },
+        { text = "You carry the risk. Name your own price.", next = "BACK", reply = "Aye, so I learned the trade. The captains are free tae haul it themselves, an' they never do.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -586,7 +586,7 @@ P:NPC {
       lines = { { id = "bc_default", text = "It's sense, more than generosity. If the wall falls, I've nae shop. But the League's folk grumble that they pay full while the guards pay half, an' they've a point, for they bleed out there the same as any soldier." } },
       choices = {
         { text = "Give the diggers the same price. They face the same marsh.", next = "BACK", reply = "Aye, maybe so. I'd be poorer, but I'd sleep better, an' in this damp that's worth somethin'.", fx = { align = { light = 1 } } },
-        { text = "Soldiers defend you. The diggers chose their risk.", next = "BACK", reply = "That's the way I've had it, an' it's kept the books straight. I'll leave it be, then.", fx = { align = { light = -1 } } },
+        { text = "Soldiers defend you. The diggers chose their risk.", next = "BACK", reply = "I've had it that way, an' it's kept the books straight. I'll leave it be, then.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -679,7 +679,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Speak, and I will listen as the reeds listen to the tide." },
       },
       choices = {
-        { text = "A good alchemist is honest about every ingredient in a potion.", next = "BACK", reply = "That is so. A healer who hides his recipe has something to hide besides.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A good alchemist is honest about every ingredient in a potion.", next = "BACK", reply = "Indeed. A healer who hides his recipe has something to hide besides.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the potions down. Most drinkers will never know.", next = "BACK", reply = "They would know when it failed them in the marsh, and so would I.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What grows in the Wetlands?", next = "grows" },
@@ -741,7 +741,7 @@ P:NPC {
       big = true,
       lines = { { id = "gt_default", text = "Telurinon Moonshadow teaches those who ask, but few ask. The harbor would rather drain the pools near the wall to keep the crocolisks back, and I understand why. I have also seen what becomes of a land when its waters are cut to suit its builders." } },
       choices = {
-        { text = "Leave the marsh as it is. The town can adapt.", next = "BACK", reply = "That is how my people would have it. I will say so to the captain, gently, when he has fewer orcs to think of.", fx = { align = { order = -1 } } },
+        { text = "Leave the marsh as it is. The town can adapt.", next = "BACK", reply = "My people would have it so. I will say so to the captain, gently, when he has fewer orcs to think of.", fx = { align = { order = -1 } } },
         { text = "People first. Drain what threatens the wall.", next = "BACK", reply = "The dwarves say the same, and they are not cruel folk. Perhaps a little may be drained, if it is done with care.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -792,7 +792,7 @@ P:NPC {
     third = "{name} met Brak Durnad, the weaponsmith of Menethil Harbor.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye've been oilin' that blade like I told ye. I'll make a smith o' ye yet." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, ye've been oilin' that blade like I told ye. I'll make a smith o' ye yet." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Lay yer weapon on the bench, an' save yer breath for the swamp." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The night watch has just been in for their edges. Ye're next, if ye've somethin' needs seein' tae." },
     { id = "g_hi", text = "Weapons, an' good ones. Let me see what ye're carryin' first, for I'll no' sell ye a second till I ken how ye treat the first." },
@@ -838,7 +838,7 @@ P:NPC {
       },
       choices = {
         { text = "A smith should sell only what will hold in this weather.", next = "BACK", reply = "Aye, an' I do. A blade that rusts in a week isnae worth the coin.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell them pretty steel. They'll be dead before it rusts.", next = "BACK", reply = "That's a coward's way tae trade, an' I'll no' have it in my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Sell them pretty steel. They'll be dead before it rusts.", next = "BACK", reply = "A coward's way tae trade, an' I'll no' have it in my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "How do you keep steel from rusting here?", next = "rust" },
         { text = "You arm the harbor guard?", next = "guard" },
@@ -1822,7 +1822,7 @@ P:NPC {
         { id = "h_again2", text = "Yes? Ask, I've another forty of these to do before dark." },
       },
       choices = {
-        { text = "Arrows should be fletched to the same standard, every one.", next = "BACK", reply = "That's how I make them, and every hunter in Menethil knows it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Arrows should be fletched to the same standard, every one.", next = "BACK", reply = "Every one of mine is, and every hunter in Menethil knows it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Fletch the cheap sheaves sloppily. Nobody checks every arrow.", next = "BACK", reply = "The hunter checks the one that misses, and then they come back to me shouting.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "Is a heavy bow really needed here?", next = "heavy" },
@@ -2064,7 +2064,7 @@ P:NPC {
       lines = { { id = "tu_default", text = "Mostly. The dwarves think magic is something that happens to other people, and they leave me be. But I do sell to warlocks, quietly, and I've wondered whether I should refuse them. They fight for the Alliance like anyone else." } },
       choices = {
         { text = "Refuse them. Some trades shouldn't be fed.", next = "BACK", reply = "You may be right. I'd sleep easier, though I'd also know they'd simply buy elsewhere.", fx = { align = { light = 1 } } },
-        { text = "Sell to them. They're on our side.", next = "BACK", reply = "That's the view I've settled on. I don't have to like the smell of what they buy.", fx = { align = { light = -1 } } },
+        { text = "Sell to them. They're on our side.", next = "BACK", reply = "I've settled on that view. I don't have to like the smell of what they buy.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2120,7 +2120,7 @@ P:NPC {
       lines = { { id = "w8_crew_a", text = "Drill in the morning, shore leave in shifts, and a rule that no man starts a fight at the Deepwater unless he can finish it before the bell. A ship at anchor rots faster than one at sea, and so does her crew, if you let them sit." } },
       choices = {
         { text = "Do they break that rule often?", next = "w8_crew2" },
-        { text = "A fair rule. Discipline keeps a ship afloat.", next = "BACK", reply = "It does, though my crew break it weekly and Helbrek sends me the bill." },
+        { text = "A fair rule. Discipline keeps a ship afloat.", next = "BACK", reply = "So it does, though my crew break it weekly and Helbrek sends me the bill." },
         { text = "I'm from Kul Tiras stock. You run a tight ship.", next = "w8_crew2_g", when = { race = "Human" } },
         { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
@@ -2822,7 +2822,7 @@ P:NPC {
       lines = { { id = "ht_default", text = "No. In his tellin' he was calm as a stone in there, an' when we broke through he was singin' tae keep the dark off. I've let him have his version for twenty years. Is that a kindness, or a lie?" } },
       choices = {
         { text = "A kindness. Let him keep his story.", next = "BACK", reply = "Aye, that's where I've landed. A dwarf's entitled tae one good tale.", fx = { align = { honor = -1 } } },
-        { text = "A friend deserves the truth, even late.", next = "BACK", reply = "Maybe so. I'd need a stronger ale than this tae say it, mind.", fx = { align = { honor = 1 } } },
+        { text = "A friend deserves the truth, even late.", next = "BACK", reply = "Aye, mebbe. I'd need a stronger ale than this tae say it, mind.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

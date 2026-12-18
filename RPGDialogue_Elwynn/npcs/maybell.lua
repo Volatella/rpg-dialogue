@@ -83,7 +83,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll not help you sneak about, Maybell.", next = "BACK", reply = "That's fair, and I'd not want to get you in trouble. I'll manage on my own, I always do.", fx = { align = { order = 1 } } },
-        { text = "Keep downwind and step on the grass. You'll do fine.", next = "BACK", reply = "Thank you, I'll try that tonight. I'll be quiet as a mouse in the grass.", fx = { align = { order = -1 } } },
+        { text = "Keep downwind and step on the grass. You'll do fine.", next = "BACK", reply = "I'll try that tonight. I'll be quiet as a mouse in the grass.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
         { id = "ts_default", text = "And I'm a Maclure, and neither of us picked it. I'm not giving him up for something somebody's great-grandfather decided." },
       },
       choices = {
-        { text = "Good for you.", next = "BACK", reply = "Thank you, and I'll tell Tommy Joe you said so. He'll grin all day.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Good for you.", next = "BACK", reply = "I'll tell Tommy Joe you said so. He'll grin all day.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Feud or no feud, your families deserve the truth.", next = "BACK", reply = "I know they do, and they'll get it one day. Just not before Pa's had his supper.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

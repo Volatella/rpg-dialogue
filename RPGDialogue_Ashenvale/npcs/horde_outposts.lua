@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, mon, an' da water be calmer for it. Come, stand by me an' listen; da spirits be glad of you too." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Da water be uneasy around you today, mon, so say what you need an' let it settle." },
     { id = "g_hello", text = "Da water be uneasy today, mon. Come, stand by me and listen to it a while." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Da spirits remember you, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "Walk in peace, friend. Da spirits remember you, and so do I." },
     { id = "g_mastok", when = { questDone = TODO_QUEST("Je'neu of the Earthen Ring") },
       text = "Mastok sent you all dis way from Splintertree? He be a hard orc, but he know when a thing need a shaman and not an axe." },
     { id = "g_alli", when = { faction = "Alliance" }, text = "You be far from your own people, stranger, and closer to mine than is wise. Speak, then go." },
@@ -245,7 +245,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, mon, an' still got all your fingers! Da naga be gettin' fewer, an' I think you be part of de reason." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at you, mon, an' still got all your fingers! Da naga be gettin' fewer, an' I think you be part of de reason." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back, mon. If you come to fight, fight, an' if you come to stand around, go stand somewhere else." },
     { id = "g_hello", text = "You come to fight, or come to stand around? Plenty of both here, mon." },
     { id = "g_back", when = { metBefore = true }, text = "Back, and still got all your fingers. Da naga be slipping." },
@@ -619,7 +619,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You! Good, you're back, and I've been thinking about that hydra again. Come, let's talk about how she'll die." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, and Vorsha's still breathing. Say what you need, because I've a hydra to think about." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come at a bad time; Vorsha's still breathing. Say what you need, because I've a hydra to think about." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") } }, text = "You! You look like you can swing a blade. Do you want to see a hydra die?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorsha the Lasher") }, metBefore = true }, text = "Back again, and Vorsha's still breathing. That bothers me more than you know." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vorsha the Lasher") },
@@ -995,7 +995,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There's my favourite. In, in! The stew's hot and I saved you the good bowl." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "In, if you must. Stew's hot. Don't make trouble." },
     { id = "g_hello", text = "In, in, before the elves see the door open. There's stew, and it's hot, and that's the best I can say for it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and walking. Sit, eat, and don't tell me what you killed." },
+    { id = "g_back", when = { metBefore = true }, text = "Still walking, I see. Sit, eat, and don't tell me what you killed." },
     { id = "g_flirt", when = { flirt = true, chance = 0.4, ["not"] = { npcFlag = "kaylisk_flirt_no" } }, cooldown = "2d",
       text = "In, before the elves see the door. You look well fed for once, and it suits you, so sit where I can look at it." },
     { id = "g_flirt_yes", when = { flirt = true, npcFlagBefore = "kaylisk_flirt_yes" }, priority = 8, cooldown = "1d",
@@ -1073,7 +1073,7 @@ P:NPC {
           reply = "From a troll, I'll take it, though I've met your mothers and they frighten me.",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "kaylisk_flirt_yes" }, clear = { "kaylisk_flirt_no" } } } },
         { text = "Throw the bowl at someone else, Kaylisk. I'm only here to eat.", next = "BACK",
-          reply = "Fair enough. Eat, then, and I'll save my aim for the elves.",
+          reply = "Suit yourself. Eat, then, and I'll save my aim for the elves.",
           fx = { trait = { reserved = 1 }, npcFlag = { set = { "kaylisk_flirt_no" }, clear = { "kaylisk_flirt_yes" } } } },
         { text = "Keep your mind on the stew, innkeeper.", next = "BACK",
           reply = "My mind's always on the stew, and it slipped for a moment, but it won't again. Sit and eat.",

@@ -471,7 +471,7 @@ P:NPC {
       big = true,
       lines = { { id = "ds_default", text = "A wind rider is for carrying, not for killing, and a rider that fights carries no one home. Some of the braves say I'm too soft, and that the elves should learn to keep their beasts away from ours." } },
       choices = {
-        { text = "You're right. Keep the peace in the sky.", next = "BACK", reply = "Thank you, friend. I have flown these clouds for twenty summers, and the riders who go looking for fights are the ones I end up singing for.", fx = { align = { light = 1 } } },
+        { text = "You're right. Keep the peace in the sky.", next = "BACK", reply = "Wise words, friend. I have flown these clouds for twenty summers, and the riders who go looking for fights are the ones I end up singing for.", fx = { align = { light = 1 } } },
         { text = "The braves are right. Teach the elves a lesson.", next = "BACK", reply = "Perhaps they are, but it is my wind riders who would bleed for the lesson, and I will not give it.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

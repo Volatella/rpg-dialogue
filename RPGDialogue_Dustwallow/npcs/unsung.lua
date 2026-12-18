@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Oil for the steel, dry socks for the feet and the good sense to stay on the road, though I can only sell you the first two. The rest you'll have to pick up from Captain Vimes, who hands it out free to anyone who'll listen." } },
       choices = {
-        { text = "I'll stick to the road, then. Thanks for the warning.", next = "BACK", reply = "Good, and you'd be surprised how few do. Come back in one piece and tell Captain Vimes I sent you.", fx = { align = { order = 1 } } },
+        { text = "I'll stick to the road, then. Thanks for the warning.", next = "BACK", reply = "You'd be surprised how few do. Come back in one piece and tell Captain Vimes I sent you.", fx = { align = { order = 1 } } },
         { text = "Roads are for merchants. I'll take the marsh head on.", next = "BACK", reply = "Then buy extra socks, dear, and a lot of oil, and maybe a spare pair of boots. The marsh has eaten braver folk than you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Tar, prayer, and selling fast, in that order. One of the Circle told me the marsh only takes back what we borrowed from it, which was lovely to hear and no help whatsoever with my rope." } },
       choices = {
         { text = "Keep fighting it. That's how cities get built.", next = "BACK", reply = "My mother said the same about Kul Tiras, and look how that turned out. I'll keep fighting it, dear, with tar and a smile.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The druid was right. Work with the marsh, not against it.", next = "BACK", reply = "Maybe so, and maybe one day I'll learn how. Until then, I'm selling rope as fast as the marsh can rot it.", fx = { align = { order = -1 } } },
+        { text = "The druid was right. Work with the marsh, not against it.", next = "BACK", reply = "Perhaps, and maybe one day I'll learn how. Until then, I'm selling rope as fast as the marsh can rot it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Then the shelves go thin, and folk start counting what they've got left, and the soldiers get short with each other. I try to keep a little back for the families, though I'd never tell the officers that, because they'd only want it for the Guard." } },
       choices = {
-        { text = "Families first. You're doing right, Charity.", next = "BACK", reply = "Thank you, dear, it's nice to hear it said. Don't tell the officers, though, I'd never hear the end of it.", fx = { align = { light = 1 } } },
+        { text = "Families first. You're doing right, Charity.", next = "BACK", reply = "Oh, it's nice to hear it said, dear. Don't tell the officers, though, I'd never hear the end of it.", fx = { align = { light = 1 } } },
         { text = "The Guard protects everyone. They should come first.", next = "BACK", reply = "I keep them stocked, I promise. But the little ones don't stand on walls, and someone has to think of them.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -272,7 +272,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I can slow it down, which is the best anyone promises in Dustwallow, with tallow and a nightly brushing. Hunters lie in the reeds for hours waiting on crocolisks, and no mail comes out of those reeds the same as it went in. And keep {pet} off the tallow pot, for every hound in Theramore has tried it." },
       },
       choices = {
-        { text = "I'll tallow it every night. Neglect is how gear fails.", next = "BACK", reply = "That's the only way to keep it, and I'm glad to hear you say it. Tallow's on the bench, take a pot.", fx = { align = { order = 1 } } },
+        { text = "I'll tallow it every night. Neglect is how gear fails.", next = "BACK", reply = "Good, the only way to keep it, and I'm glad to hear you say it. Tallow's on the bench, take a pot.", fx = { align = { order = 1 } } },
         { text = "I'd rather move light and replace it when it rots.", next = "BACK", reply = "There's sense in that for a hunter, I'll grant. Light and replaceable, and I'll be here to replace it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -282,7 +282,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Not much, because the Guard wants plate and shields, and I've only got so many hours before the rust wins. Go and see Piter Verance next door for blades, and as for leather, the marsh will rot it faster than I could patch it." } },
       choices = {
         { text = "Leather keeps me fast. Plate is for those who stand still.", next = "BACK", reply = "For a rogue, aye, and I'll not argue it. Piter's got the blades, and the marsh has the rest.", fx = { align = { honor = -1 } } },
-        { text = "Plate keeps the line. I respect the Guard's armor.", next = "BACK", reply = "Thank you, friend, that's kind. The guard's armour keeps this city standing, and I'm proud to make it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Plate keeps the line. I respect the Guard's armor.", next = "BACK", reply = "Kind of you, friend. The guard's armour keeps this city standing, and I'm proud to make it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me ask you about something else, Hans.", next = "BACK" },
       },
     },
@@ -299,7 +299,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Now and then a chaplain wants a shield with the Light's sun worked on its face, and I'm glad to do it. I'll say the steel's my part and the blessing's yours, because I've no gift for the second, and the marsh doesn't care either way." } },
       choices = {
-        { text = "Steel and faith together make a soldier whole.", next = "BACK", reply = "That's how I see it, and the chaplain does too. Steel for the body, and faith for the rest.", fx = { align = { light = 1 } } },
+        { text = "Steel and faith together make a soldier whole.", next = "BACK", reply = "The chaplain says the same. Steel for the body, and faith for the rest.", fx = { align = { light = 1 } } },
         { text = "A good shield does more than any blessing.", next = "BACK", reply = "I'd like to think so, but I've seen blessed shields hold when plain ones didn't. I'll do the steel and leave the rest to you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -308,7 +308,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Oil it every night, dry the straps by the fire, and never, ever sleep in it out in the marsh, no matter how tired you are. The Light may keep your spirit clean, friend, but it's never once kept rust off a gorget." } },
       choices = {
-        { text = "Discipline every night. Armor is a duty like any other.", next = "BACK", reply = "That's the right attitude, and I wish more of the guard had it. Oil it every night, as I said.", fx = { align = { order = 1 } } },
+        { text = "Discipline every night. Armor is a duty like any other.", next = "BACK", reply = "I wish more of the guard thought like you. Oil it every night, as I said.", fx = { align = { order = 1 } } },
         { text = "I'll fight in what I've got and worry about rust later.", next = "BACK", reply = "Later comes in about a fortnight out here, friend, I promise. Come back when it squeaks.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -408,7 +408,7 @@ P:NPC {
       },
       choices = {
         { text = "Plate's worth the weight.", next = "BACK", reply = "It can be, if you've got the legs for it. I'll fit you some, but don't say I didn't warn you about the mud.", fx = { align = { order = 1 }, trait = { brave = 1 } } },
-        { text = "I'll go light and quick.", next = "BACK", reply = "That's the sensible choice out here, and I'm glad you see it. Mail, then, and oil it every night.", fx = { align = { order = -1 }, trait = { cautious = 1 } } },
+        { text = "I'll go light and quick.", next = "BACK", reply = "Sensible out here, and I'm glad you see it. Mail, then, and oil it every night.", fx = { align = { order = -1 }, trait = { cautious = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -461,7 +461,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You think the peace is a lie. I hope you're wrong." },
     { id = "o_horde_war", when = { gossip = { topic = "horde", stance = "war" } }, text = "The Captain says you think the peace is a lie. I hope you're wrong, friend, because I've sold more swords this month than I'd like." },
     { id = "g_forge", text = "Swords, axes, maces, and a spear or two for the long-armed. Have a look, friend." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. My work must be holding up." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. My work must be holding up." },
   },
 
   notice = {
@@ -480,7 +480,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "A good one carries a little of whoever made it. Out in the marsh that counts for more than a sharp edge, and you'd know better than me whether the spirits agree." } },
       choices = {
         { text = "A weapon has a spirit. I'll treat mine with respect.", next = "BACK", reply = "Then it'll serve you well, and I'll be glad to have made it. Treat it kindly, and it'll treat you the same.", fx = { align = { order = -1 } } },
-        { text = "A weapon is a tool, and a soldier keeps it clean.", next = "BACK", reply = "That's the soldier's way, and I've no quarrel with it. Wipe the marsh off it every night, though, or the edge goes brown in a week.", fx = { align = { order = 1 } } },
+        { text = "A weapon is a tool, and a soldier keeps it clean.", next = "BACK", reply = "A soldier's creed, and I've no quarrel with it. Wipe the marsh off it every night, though, or the edge goes brown in a week.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -489,7 +489,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A short-hafted axe, because a raptor comes in low and fast and you won't have room to swing anything longer. I've seen soldiers go out with greatswords and come back with a very different opinion of greatswords." } },
       choices = {
         { text = "I'll take the axe. Practical beats proud.", next = "BACK", reply = "Good, that's the soldier I like to see. Come back and tell me how many raptors it stopped.", fx = { align = { order = 1 } } },
-        { text = "I'll keep the greatsword. The raptors can learn to respect it.", next = "BACK", reply = "Then I hope they learn quickly, friend. I'll have an axe waiting for when you come back.", fx = { align = { order = -1 } } },
+        { text = "I'll keep the greatsword. The raptors can learn to respect it.", next = "BACK", reply = "I hope they learn quickly, friend. I'll have an axe waiting for when you come back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -500,8 +500,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Waxed string, oiled wood and a case that never sees the rain, though in Dustwallow the rain sees everything. The marsh's creatures are faster than they look, so I tell every hunter to carry a spare string, because a string that snaps mid-shot leaves a wounded beast to suffer. That's {pet}, is it?" },
       },
       choices = {
-        { text = "A good hunter respects the prey. I make clean kills.", next = "BACK", reply = "That's the right way, and the marsh will respect you for it. Carry a spare string anyway, as I said.", fx = { align = { honor = 1 } } },
-        { text = "A kill's a kill. I don't care how clean it is.", next = "BACK", reply = "Then the marsh won't care either, and neither will I, I suppose. Take a spare string all the same.", fx = { align = { honor = -1 } } },
+        { text = "A good hunter respects the prey. I make clean kills.", next = "BACK", reply = "The marsh will respect you for it. Carry a spare string anyway, as I said.", fx = { align = { honor = 1 } } },
+        { text = "A kill's a kill. I don't care how clean it is.", next = "BACK", reply = "The marsh won't care either, and neither will I, I suppose. Take a spare string all the same.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -510,7 +510,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Short swords and daggers, mostly, balanced for a quick hand rather than a heavy arm. The marsh's raptors are fast, so a slow blade gets you killed, so I send folk out with something they can trust in the fog." } },
       choices = {
         { text = "A good blade, used fairly, is worth any price.", next = "BACK", reply = "Then I'll sell you one I'm proud of. Feel the balance on this one, and tell me it isn't worth the silver.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The quick strike is all that matters. Fair has no place in fog.", next = "BACK", reply = "That's a rogue's answer, and I'll not argue with it. Quick it is, then, and balanced.", fx = { align = { honor = -1 } } },
+        { text = "The quick strike is all that matters. Fair has no place in fog.", next = "BACK", reply = "A rogue's answer, and I'll not argue with it. Quick it is, then, and balanced.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Piter.", next = "BACK" },
       },
     },
@@ -518,7 +518,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "A few staves, cut from good timber that comes by boat from Kul Tiras, and plain daggers for those who like a bit of steel just in case. The mages in the tower tell me the enchanting is their business and the balance is mine, and we get on well that way." } },
       choices = {
-        { text = "Your craft and mine work together. That's how Theramore lasts.", next = "BACK", reply = "That's how I've always seen it, and I'm glad you agree. The tower and the forge keep this city standing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your craft and mine work together. That's how Theramore lasts.", next = "BACK", reply = "I've always seen it that way, and I'm glad you agree. The tower and the forge keep this city standing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A mage shouldn't rely on steel. The spell is enough.", next = "BACK", reply = "Then I hope your spells never run dry in the marsh. I'll keep a dagger on the rack for you, just in case.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -537,7 +537,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Quietly, yes, because the Lady may trust Thrall but nobody trusts every orc in the Barrens, and Brackenwall is a short walk through the marsh. I forge for a war I hope never comes, and I sleep better for it, strange as that sounds." } },
       choices = {
         { text = "Be open about it. Hidden blades only breed suspicion.", next = "BACK", reply = "Maybe you're right, and maybe I'm a coward for keeping it quiet. Still, I'd rather not hand the Horde a reason to worry.", fx = { align = { honor = 1 } } },
-        { text = "Wise. Let the Horde see the smile, never the forge.", next = "BACK", reply = "That's how I've played it so far, and it's kept the peace. I'll keep the forge hot and the smile on.", fx = { align = { honor = -1 } } },
+        { text = "Wise. Let the Horde see the smile, never the forge.", next = "BACK", reply = "So far it's kept the peace. I'll keep the forge hot and the smile on.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

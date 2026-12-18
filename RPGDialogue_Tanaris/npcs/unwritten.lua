@@ -629,7 +629,7 @@ P:NPC {
         { id = "y_y_warn", text = "If I warned the goblins of Gadgetzan that my kin are stirring, they would thank me, perhaps, and then hunt me. Should I warn them anyway?" },
       },
       choices = {
-        { text = "Warn them. Lives are worth the risk.", next = "BACK", reply = "Then I will try. Perhaps a message, left on the shore. Thank you.", fx = { align = { light = 1 } } },
+        { text = "Warn them. Lives are worth the risk.", next = "BACK", reply = "I will try. Perhaps a message, left on the shore. Thank you.", fx = { align = { light = 1 } } },
         { text = "Stay hidden. Protect yourself first.", next = "BACK", reply = "Yes. I have survived by hiding. I will hide a little longer.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1164,7 +1164,7 @@ P:NPC {
     cities = {
       lines = { { id = "c_default", text = "Zul'Farrak, and older places still, far to the south behind gates the goblins cannot open. Some things are buried for a reason, child, and the wise leave them be." } },
       choices = {
-        { text = "Ancient secrets should be uncovered.", next = "BACK", reply = "Then go carefully, for the desert keeps its secrets jealously.", fx = { align = { order = -1 } } },
+        { text = "Ancient secrets should be uncovered.", next = "BACK", reply = "Go carefully, for the desert keeps its secrets jealously.", fx = { align = { order = -1 } } },
         { text = "I agree. Let the dead keep their cities.", next = "BACK", reply = "A wise answer from one so young.", fx = { align = { order = 1 } } },
       },
     },
@@ -1210,7 +1210,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, I'll be, ye've come back! Come in out o' the sun, {g:lad|lass}, an' let me tell ye what I found in the sand." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The gates are still shut an' I'm still busy, so tell me what ye want an' let me get back tae work." },
     { id = "g_default", text = "Well, I'll be! A visitor, out here in the Valley of the Watchers! Come in out o' the sun, {g:lad|lass}." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I'm still here, and the gates are still shut, if ye were wonderin'." },
+    { id = "g_back", when = { metBefore = true }, text = "Hah, there ye are! I'm still here, and the gates are still shut, if ye were wonderin'." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Easy now, I'm just a dwarf with a pick an' a notebook. Nothin' here worth fightin' over." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome! Grand, ye've small hands. I've a crack in that gate I cannae get my fingers intae." },
     { id = "yg_1", when = { class = "PALADIN" }, text = "A paladin, by my beard! The Light's a long way from here, but ye're a sight for sore eyes." },
@@ -1342,7 +1342,7 @@ P:NPC {
       lines = { { id = "t_default", text = "The same marks as on the old stonework at Uldaman in the Badlands, the very same! Whoever built that built this, I'd stake me beard on it." } },
       choices = {
         { text = "Some doors are better left shut.", next = "BACK", reply = "Bah, that's what the cowards said about Uldaman, an' look what we found there.", fx = { align = { order = 1 } } },
-        { text = "Then we have to find a way in.", next = "BACK", reply = "That's the spirit! Ye'd make a fine Explorer, {g:lad|lass}.", fx = { align = { order = -1 } } },
+        { text = "Then we have to find a way in.", next = "BACK", reply = "Aye, so we do! Ye'd make a fine Explorer, {g:lad|lass}.", fx = { align = { order = -1 } } },
       },
     },
     league = {

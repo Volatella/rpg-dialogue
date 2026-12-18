@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, good to see you. Come, I'll put you ahead of the queue; the council owes you that much." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll see you, but I'll see you after everyone else, and the queue is long." },
     { id = "g_hall", text = "You've business with the council? Then you've come to the right hall and, I'm afraid, the wrong week." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Good; one of us should be getting something done." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, you're here; one of us should be getting something done." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and in that time the council has met four times and decided nothing. Welcome back." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've made a name for yourself since you first came into this hall. I wish I could say the same for the council." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "I've heard your name spoken kindly in town, and kind words are scarce in Darkshire these days." },
@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "Go around the council, and I become the next thing the council argues about. I've thought about it, I'll admit. What would you do?" },
       },
       choices = {
-        { text = "Work through the council. Break it, and you've nothing.", next = "BACK", reply = "That's the sensible answer, and I hate that it's right. A broken council would leave Darkshire with nothing but me and a stack of unsigned orders.", fx = { align = { order = 1 } } },
+        { text = "Work through the council. Break it, and you've nothing.", next = "BACK", reply = "Sensible, and I hate that it's right. A broken council would leave Darkshire with nothing but me and a stack of unsigned orders.", fx = { align = { order = 1 } } },
         { text = "Act. The dead don't wait for a vote.", next = "BACK", reply = "You'd make a poor councilman and a fine deputy, which is more than I can say for half the town hall. I'll think on it, and not for as long as they would.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "That's for you to decide.", next = "BACK" },
       },

@@ -165,7 +165,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. The mesas feel a little less lonely when you climb them, and the Earth Mother knows it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you return. The wind blows many things up here, and not all of them are welcome, so speak your business." },
     { id = "g_main", text = "Peace, friend. You've come a long way up the mesas." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The wind keeps blowing you up here, same as the dust off the plains." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, friend. The wind keeps blowing you up here, same as the dust off the plains." },
   },
   notice = {
     { id = "n_lock_soulstone", cat = "lock_soulstone", when = { aura = { 20707, 20762, 20763, 20764, 20765 } },
@@ -186,7 +186,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They have learned whose eyes watch their camps and send word to Freewind. With a warrior at my side, they must come at me openly, and the Galak have never cared for a fair fight." } },
       choices = {
-        { text = "I'll guard you, and Freewind can answer them properly.", next = "BACK", reply = "Then I will feel safer than I have in a long while, and the Galak will think twice before they come.", fx = { align = { order = 1 } } },
+        { text = "I'll guard you, and Freewind can answer them properly.", next = "BACK", reply = "That would make me feel safer than I have in a long while, and the Galak will think twice before they come.", fx = { align = { order = 1 } } },
         { text = "Let me hunt their killers down first, before they strike.", next = "BACK", reply = "Brave, and perhaps foolish, but if you find them before they find me, I will thank the Earth Mother twice.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -198,7 +198,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "{pet} will smell the centaur long before you see them. Trust its nose, and when it stops, you stop." },
       },
       choices = {
-        { text = "I'll scout and report. Freewind can decide what's done.", next = "BACK", reply = "That is the wise path, and Freewind will act on what you bring back, I promise you that.", fx = { align = { order = 1 } } },
+        { text = "I'll scout and report. Freewind can decide what's done.", next = "BACK", reply = "A wise path, and Freewind will act on what you bring back, I promise you that.", fx = { align = { order = 1 } } },
         { text = "I'll strike them where they drink, while they're careless.", next = "BACK", reply = "They will be careless, yes, but not foolish, so strike quickly and be gone before they gather.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -207,7 +207,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "They claim the high places and drive off anything that isn't theirs, beast and tauren alike. The mesas were meant to be shared, and the Grimtotem have forgotten it." } },
       choices = {
         { text = "Cairne should send braves to drive them off.", next = "BACK", reply = "He would, perhaps, but Cairne also hopes they will come home, and that hope keeps his hand still.", fx = { align = { order = 1 } } },
-        { text = "Let each camp defend its own mesa.", next = "BACK", reply = "Then the weaker camps will fall, and the Grimtotem will grow, and I do not think that is what you want.", fx = { align = { order = -1 } } },
+        { text = "Let each camp defend its own mesa.", next = "BACK", reply = "And let the weaker camps fall, and the Grimtotem grow? I do not think that is what you want.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "It would help, because they've grown bold, and my braves are too loud to get close. Find out how many warriors they keep at the pinnacle, and we'll know how many we need to send." } },
       choices = {
-        { text = "I'll scout for Freewind, and gladly.", next = "BACK", reply = "Thank you, and bring back the count, because numbers are worth more to Freewind than any trophy.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll scout for Freewind, and gladly.", next = "BACK", reply = "Freewind is grateful. Bring back the count, because numbers are worth more to Freewind than any trophy.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll strike while I'm there.", next = "BACK", reply = "If you must, but come back alive, because a dead scout tells us nothing, however brave.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Kanati?", next = "BACK" },
       },
@@ -242,7 +242,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They fear what they don't understand, like any people. The Galak have their own shamans, crude ones, but a ball of fire falling from the sky sends them running faster than anything my spear can do." } },
       choices = {
-        { text = "I'll use only as much fire as I must.", next = "BACK", reply = "That is wise, and the canyon will thank you, because fire spreads faster than any of us can run.", fx = { align = { order = 1 } } },
+        { text = "I'll use only as much fire as I must.", next = "BACK", reply = "The canyon will be grateful, because fire spreads faster than any of us can run.", fx = { align = { order = 1 } } },
         { text = "Then I'll rain fire until they never come back.", next = "BACK", reply = "They will come back eventually, as they always do, but I will not deny that the sight would please me.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -379,7 +379,7 @@ P:NPC {
       lines = { { id = "xlock_default", text = "No, but power without the Earth Mother's blessing is power that goes astray. Magatha's followers forgot that, and now they kill their own kin for land that was never theirs to take." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "No, but power without the Earth Mother's blessing goes astray, and I can feel it straining at your side even now. Magatha's followers forgot that blessing, and now they kill their own kin for land that was never theirs to take, so hold yours tighter than they hold theirs." } },
       choices = {
         { text = "Power is power, Motega. I'll use it wisely, in my own way.", next = "BACK", reply = "Then use it wisely, and remember those who forgot, because their road ends at Darkcloud Pinnacle.", fx = { align = { light = -1 } } },
-        { text = "You're right. I'll remember the Earth Mother.", next = "BACK", reply = "Good, and the Earth Mother will remember you too, which is more than she will do for Magatha's followers.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right. I'll remember the Earth Mother.", next = "BACK", reply = "The Earth Mother will remember you too, which is more than she will do for Magatha's followers.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -460,7 +460,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Strong enough, and proud of it, because they believe the Earth Mother's spirits answer to their clan before any other. They are wrong, but being wrong has never made anyone weaker, so go carefully if you go up there." } },
       choices = {
-        { text = "I'll face them openly and show them they're wrong.", next = "BACK", reply = "Then go openly, and let them see it, because a lesson learned in front of everyone is a lesson that stays learned.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll face them openly and show them they're wrong.", next = "BACK", reply = "Go openly, and let them see it, because a lesson learned in front of everyone is a lesson that stays learned.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll find their weakness and strike there.", next = "BACK", reply = "That is a hunter's wisdom, and it may serve you better than mine, so go carefully and strike true.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -544,7 +544,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Afraid? Sure I'm afraid, friend, every single lap, and that's what makes it worth doing. If I go out in a blaze on the Shimmering Flats, at least they'll talk about it in Booty Bay for a month, and most goblins only get talked about at their debt hearings." } },
       choices = {
         { text = "No gossip's worth your neck. Race a little slower.", next = "BACK", reply = "Slow's no fun at all, pal, but I'll think about it, maybe, after I win a few more.", fx = { align = { light = 1 } } },
-        { text = "A blaze of glory beats a long, dull life.", next = "BACK", reply = "That's the spirit, buddy, and if I go, I'll make sure they hear it all the way to Booty Bay.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "A blaze of glory beats a long, dull life.", next = "BACK", reply = "Ha, my kinda talk, buddy, and if I go, I'll make sure they hear it all the way to Booty Bay.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -685,7 +685,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They try, hon, but I keep the stopwatch running whatever happens, and a racer who stops to throw a punch loses the heat and the purse. It's done wonders for the peace around here, because nobody fights while there's money on the clock." } },
       choices = {
         { text = "Rules keep the peace. Good for you, Daisy.", next = "BACK", reply = "Thanks, hon, it's nice to be appreciated, especially by somebody who isn't trying to bribe me.", fx = { align = { order = 1 } } },
-        { text = "Some fights matter more than any race.", next = "BACK", reply = "Maybe so, hon, but on my track, the race matters more, so take the fight outside the fence.", fx = { align = { order = -1 } } },
+        { text = "Some fights matter more than any race.", next = "BACK", reply = "Sure, hon, but on my track, the race matters more, so take the fight outside the fence.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -810,7 +810,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "One came off the salt flats last season and blew the gnomes' car clean off the track, and the gnomes blamed the goblins for it. I wrote it down as weather, because that's what the stopwatch says, and the stopwatch doesn't take sides." } },
       choices = {
-        { text = "Good. The record should be honest, whoever it helps.", next = "BACK", reply = "That's how I see it, hon, and if the gnomes don't like it, they can argue with the weather.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Good. The record should be honest, whoever it helps.", next = "BACK", reply = "Right you are, hon, and if the gnomes don't like it, they can argue with the weather.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You could have sold that result to the goblins.", next = "BACK", reply = "I could have, hon, and I'd have been rich for a week and out of a job for the rest of my life.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -836,7 +836,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, hello, friend! You can hold the expensive wrench, I trust you with it. Careful, though." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. Hello. Don't touch the expensive wrench. Don't touch anything." },
     { id = "g_main", text = "Oh, hello! Careful with that, that's a very expensive wrench, calibrated to a sixteenth of a turn!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Have you come to see our new design?" },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, hello hello! Have you come to see our new design?" },
   },
   notice = {
     { id = "n_lock_stones", cat = "lock_stones", when = { class = "WARLOCK", carrying = { 5522, 13602, 13603, 1254, 13699, 13700, 13701 } },
@@ -857,7 +857,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "In theory, absolutely, though in practice it weighs about as much as a dwarf and heats up in the sun. I did build a breastplate from a rocket car's front panel once, and it stopped a goblin wrench beautifully, right before it melted." } },
       choices = {
-        { text = "Tried and tested plate is best. Leave the experiments.", next = "BACK", reply = "Fair enough, though I'd point out that tried and tested plate was somebody's experiment once too.", fx = { align = { order = 1 } } },
+        { text = "Tried and tested plate is best. Leave the experiments.", next = "BACK", reply = "Your call, though I'd point out that tried and tested plate was somebody's experiment once too.", fx = { align = { order = 1 } } },
         { text = "Every great armour started as somebody's experiment.", next = "BACK", reply = "Exactly, and I'm so glad you said it, because I've been trying to convince Fizzle of that for weeks.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -879,7 +879,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "So the trolls say, and I've no reason to doubt them! I'd like to know whether it's magic or something in the mallet itself, because if it's engineering, I want the blueprints." } },
       choices = {
         { text = "Some things should stay troll secrets.", next = "BACK", reply = "Perhaps, perhaps, though I'd love to have a look at the mallet, just for a minute, from a respectful distance.", fx = { align = { order = 1 } } },
-        { text = "If there's a secret, it's meant to be found.", next = "BACK", reply = "That's the spirit of Gnomeregan, and I'll put it on a little plaque next to the workbench.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "If there's a secret, it's meant to be found.", next = "BACK", reply = "Pure Gnomeregan thinking, and I'll put it on a little plaque next to the workbench.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this another way, Wizzle.", next = "BACK" },
       },
     },
@@ -914,7 +914,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Gnomeregan taught us that everything is machinery if you look closely enough. I imagine a druid is a very clever machine that doesn't know it, and I mean that as the highest compliment I have." } },
       choices = {
-        { text = "Measure away. Understanding never hurt anyone.", next = "BACK", reply = "Thank you, and I'll start with your pulse and then move on to your spellcasting, if you'll allow it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Measure away. Understanding never hurt anyone.", next = "BACK", reply = "Splendid! I'll start with your pulse and then move on to your spellcasting, if you'll allow it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Nature isn't a machine. Some things can't be measured.", next = "BACK", reply = "You may be right, though I'd still like to try, purely in the interests of science, with your permission.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -923,7 +923,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Him, or somebody he pays, because parts don't just walk off a gnome's workbench. I've started keeping my fuel injector under my pillow, and I'll tell you, it's not comfortable, but it's there in the morning." } },
       choices = {
-        { text = "I'll help you catch the thief, honestly.", next = "BACK", reply = "Thank you, truly, and I'll take my injector out from under my pillow the very moment you catch him.", fx = { align = { order = 1 } } },
+        { text = "I'll help you catch the thief, honestly.", next = "BACK", reply = "You're a treasure, and I'll take my injector out from under my pillow the very moment you catch him.", fx = { align = { order = 1 } } },
         { text = "Steal one of his back. Fair's fair.", next = "BACK", reply = "Ooh, tempting, but I'd probably steal the wrong part and then have to give it back, so I'll leave that to you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -932,7 +932,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Somebody has to prove that precise beats loud, and it may as well be us! I know the Horde favours the goblins, but a good machine is a good machine, and I'd like you to see ours run." } },
       choices = {
-        { text = "I'll keep the winds out of it. Win it fairly.", next = "BACK", reply = "Thank you, and I'm grateful, because a win's only worth having if I know the car did it on its own.", fx = { align = { order = 1 } } },
+        { text = "I'll keep the winds out of it. Win it fairly.", next = "BACK", reply = "I appreciate it, because a win's only worth having if I know the car did it on its own.", fx = { align = { order = 1 } } },
         { text = "For the right price, the winds might shift.", next = "BACK", reply = "No, no, thank you, though I admire the business sense, and I'll tell Pozzik you'd make a fine goblin.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

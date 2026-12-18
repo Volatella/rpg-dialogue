@@ -94,7 +94,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Phin wants to know what they're doing, not merely stop it, and there are more orcs down there than either of us could fight. Kinelory has a plan for the courier, and she'll need someone loud when it goes wrong, so stay close to her." } },
       choices = {
-        { text = "I'll protect Kinelory. She shouldn't face this alone.", next = "BACK", reply = "Thank you. She'd never admit she needs it, but she does, and I'll rest easier knowing you're there.", fx = { align = { honor = 1 } } },
+        { text = "I'll protect Kinelory. She shouldn't face this alone.", next = "BACK", reply = "I'm glad to hear it. She'd never admit she needs it, but she does, and I'll rest easier knowing you're there.", fx = { align = { honor = 1 } } },
         { text = "Kinelory's plan is her own. I'll look after myself.", next = "BACK", reply = "Then I'll look after her myself, from up here, and hope my arrows are faster than her feet.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Quae.", next = "BACK" },
       },
@@ -316,7 +316,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Somebody has to, and Phin trusted me with this. I've been scared since the day we got here, so scared I couldn't eat the first week. It turns out you can be scared and still keep walking." } },
       choices = {
-        { text = "That's true courage. The Light walks with you.", next = "BACK", reply = "Thank you. I'll take any company the Light offers, and yours too.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's true courage. The Light walks with you.", next = "BACK", reply = "I hope it does, truly. I'll take any company the Light offers, and yours too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your fear is telling you something. Let someone else take him.", next = "BACK", reply = "Since I woke up, it's been telling me. I'm going anyway.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -377,7 +377,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I'd like it more than I can say, though I'll still go if you don't, because Phin needs those papers and Quae can't leave her post. Stay close behind me, and if I start shaking, just pretend you didn't see." } },
       choices = {
-        { text = "There's no shame in shaking. You're braver than you think.", next = "BACK", reply = "Thank you. I'm not sure that's true, but I'll pretend it is until it's over.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "There's no shame in shaking. You're braver than you think.", next = "BACK", reply = "You're kind to say so. I'm not sure it's true, but I'll pretend it is until it's over.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shaking gets people killed. Steady yourself.", next = "BACK", reply = "You're right, and I'm trying. My legs just haven't heard the news.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Kinelory.", next = "BACK" },
       },
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "Using fear on the enemy is fair play.", next = "BACK", reply = "Fair, perhaps, but terrifying, which I suppose is the point. Out front, then, where I can't see it.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'd rather beat him fairly, without tricks.", next = "BACK", reply = "Thank you. I'd rather beat him with my own feet and my own nerve.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather beat him fairly, without tricks.", next = "BACK", reply = "So would I. I'd rather beat him with my own feet and my own nerve.", fx = { align = { honor = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -398,7 +398,7 @@ P:NPC {
         { id = "wh_default", text = "Quae has the better eyes and I have the faster legs. If those papers reach the farm, Phin's whole worry comes true, and Hillsbrad's farms pay for it." },
       },
       choices = {
-        { text = "Fear doesn't stop you, and that's real courage.", next = "BACK", reply = "Thank you. I've never thought of myself as brave, and I'd like to start.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Fear doesn't stop you, and that's real courage.", next = "BACK", reply = "Nobody's ever said that to me before. I've never thought of myself as brave, and I'd like to start.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Courage is fine. Just don't get me killed.", next = "BACK", reply = "I'll do my best not to. I'd like us both to walk back up this ridge, and I'd like to be the one telling Quae about it.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "My research notes, which they couldn't possibly read, and a brass astrolabe, which they couldn't possibly use. I suspect they took them simply because I seemed to want them back, which is a very kobold sort of reasoning, and rather hurtful." } },
       choices = {
-        { text = "I'll fetch back what's yours, Professor.", next = "BACK", reply = "Thank you! The astrolabe is irreplaceable, and the notes even more so.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll fetch back what's yours, Professor.", next = "BACK", reply = "Oh, would you? The astrolabe is irreplaceable, and the notes even more so.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A brass astrolabe, you say? I could find a buyer.", next = "BACK", reply = "A buyer? It's an heirloom! I'll want it back, if you please, unsold.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Professor.", next = "BACK" },
       },
@@ -510,7 +510,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpriest_default", text = "Absolutely, and for my notes, which would have been the greater loss to scholarship, if not to me personally. The kobolds kept me awake every night chanting about wax, and I'll confess I said a prayer or two, though I've never been sure who listens to a gnome in a gorge." } },
       choices = {
-        { text = "Someone always listens, Professor. Take heart.", next = "BACK", reply = "Thank you. I'll take heart, and I'll take my notes, if they're still in one piece.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Someone always listens, Professor. Take heart.", next = "BACK", reply = "You're very kind. I'll take heart, and I'll take my notes, if they're still in one piece.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Nobody listened. Your own wits got you through.", next = "BACK", reply = "My wits, yes, and a good deal of running. I'll take the credit, then.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Professor.", next = "BACK" },
       },
@@ -529,7 +529,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "The tides along the Arathi coast, and the ships the old kingdom lost to them, which is a long story with a great many footnotes. The goblin waiting at the shore thinks only of what might be salvaged, and I think only of what might be learned, and between us we nearly make one sensible expedition." } },
       choices = {
         { text = "Learning first, Professor. The salvage can wait.", next = "BACK", reply = "Learning first, yes, though the goblins won't like it. I'll share my findings either way.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The goblin has the right idea. Salvage pays.", next = "BACK", reply = "It does pay, I'll grant you, and my research grants are very small. Perhaps a little salvage.", fx = { align = { honor = -1 } } },
+        { text = "The goblin has the right idea. Salvage pays.", next = "BACK", reply = "Salvage does pay, I'll grant you, and my research grants are very small. Perhaps a little salvage.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Professor.", next = "BACK" },
       },
     },
@@ -539,7 +539,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Only in books, and the books were unkind to your profession, though none of them mentioned how warm it gets standing beside one of your servants. So far you've been helpful and it hasn't tried to eat me, and by my calculations that already puts you both ahead of the kobolds." },
       },
       choices = {
-        { text = "Fair enough, Professor. My demon stays civil, for now.", next = "BACK", reply = "Thank you. Civil demons make for much better footnotes than uncivil ones.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fair enough, Professor. My demon stays civil, for now.", next = "BACK", reply = "Splendid, splendid. Civil demons make for much better footnotes than uncivil ones.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The books were right about some of us. Mind which kind I am.", next = "BACK", reply = "How refreshingly honest! I'll add a footnote to the books, then, with your permission.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Professor.", next = "BACK" },
       },

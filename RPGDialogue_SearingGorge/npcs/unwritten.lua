@@ -16,7 +16,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best customer, an' still breathin'! I've a coat o' links put by that I wouldnae sell to just any Dark Iron passin' through." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, it's you. I'll sell ye mail, since coin's coin, but I'll be countin' the rings after ye've gone." },
     { id = "g_default", text = "Mail, {g:lad|lass}, good Ironforge links, an' the only honest armor ye'll find on this side o' the Gorge. Mind the cinders on yer boots." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' yer mail's still in one piece. That's more than I can say for most folk who come through here." },
+    { id = "g_back", when = { metBefore = true }, text = "Yer mail's still in one piece, I see. That's more than I can say for most folk who come through here." },
   },
   notice = {
     { id = "n_mail", cat = "class", when = { class = { "HUNTER", "SHAMAN" } },
@@ -182,7 +182,7 @@ P:NPC {
       lines = { { id = "tle_1", text = "Work. Overseer Oilfist up in the camp keeps a list of the Gorge's troubles as long as your arm, and every one you strike off is a step up the stairs. Do enough of them and Lokhtos might even deal with you, down in the Depths." } },
       choices = {
         { text = "Lokhtos trades from inside Blackrock Depths?", next = "tl_earn2" },
-        { text = "A list of troubles. Sounds like the Gorge.", next = "BACK", reply = "It is, and the list grows faster than anyone can strike it off." },
+        { text = "A list of troubles. Sounds like the Gorge.", next = "BACK", reply = "That's the Gorge, and the list grows faster than anyone can strike it off." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
     w9_worst2 = {
       lines = { { id = "w9_worst2_d", text = "Fire one bolt from Thorium Point and Thaurissan's whole army comes up this cliff, and the Brotherhood dies with them. Oilfist says we save more by surviving, and I believe him most days, but not on the days I remember that road." } },
       choices = {
-        { text = "Survival is how you save them.", next = "BACK", fx = { align = { order = 1 } }, reply = "That's the Brotherhood's word, aye. I'm still learning to believe it." },
+        { text = "Survival is how you save them.", next = "BACK", fx = { align = { order = 1 } }, reply = "So the Brotherhood says, aye. I'm still learning to believe it." },
         { text = "Some days you should loose the bolt.", next = "BACK", fx = { align = { order = -1 } }, reply = "Some days I nearly do. Don't tell Oilfist you said that." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

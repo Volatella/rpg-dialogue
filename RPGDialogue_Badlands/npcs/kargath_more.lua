@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_default", text = "You walked in from the west, and you didn't look behind you once. An orc who forgets the back trail dies with an arrow in it, so remember that next time." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, I see, so the Badlands haven't eaten you yet. Give them time, {class}; this rock is patient, and it is hungry." },
     { id = "g_coyotes", when = { questActive = TODO_QUEST("Coyote Thieves") }, text = "The coyotes were at the sacks again last night, so I hope you've brought me jaws." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and you still walked in without looking behind you. Some things don't change, I suppose." },
+    { id = "g_away", when = { away = 14 }, text = "Gone for {away}, and you still walked in without looking behind you. Some things don't change, I suppose." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear somebody caught you in a lie here in Kargath. Out in the Badlands people remember the liars longer than the dead, so watch yourself." },
   },
 
@@ -58,7 +58,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Your ghost wolf might, if it doesn't mind the rocks, though the coyotes out here will think it's one of theirs and come sniffing. Run it down the gullies toward the Gorge and back, and if you beat my best scout, I'll never let her hear the end of it." } },
       choices = {
-        { text = "I'll run your routes and report back to you.", next = "BACK", reply = "Good, and I'll have dinner waiting if you're back before dark. Tell me everything you see.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll run your routes and report back to you.", next = "BACK", reply = "I'll have dinner waiting if you're back before dark. Tell me everything you see.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I scout my own way, Neeka, not by your routes.", next = "BACK", reply = "Suit yourself, and I hope your way is a good one. Just don't get eaten by a coyote that mistakes you for family.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "On the ridge above Lethlor Ravine, watching for the whelps while my scouts work below, because a fireball reaches farther than an arrow. Don't stand on the skyline, though, or the dragons will see you before you see them." } },
       choices = {
-        { text = "Give me a post and I'll hold it.", next = "BACK", reply = "Then the east ridge is yours, and the whelps can learn what fire feels like from the wrong end. Don't stand too near the edge.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Give me a post and I'll hold it.", next = "BACK", reply = "The east ridge is yours, and the whelps can learn what fire feels like from the wrong end. Don't stand too near the edge.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll roam where I'm needed, not where I'm posted.", next = "BACK", reply = "Roam, then, but tell my scouts where you are. A mage nobody can find is a mage nobody can save.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -200,7 +200,7 @@ P:NPC {
       choices = {
         { text = "Jawbones and not pelts?", next = "coyotes_jaws" },
         { text = "Thirty is slaughter for a few sacks of grain.", next = "BACK", reply = "A few sacks feed a dozen grunts for a week. Thirty it is, or the grunts go hungry.", fx = { align = { light = 1 } } },
-        { text = "Thirty, and they'll learn to fear the outpost.", next = "BACK", reply = "That's the spirit. Bring me the jaws as proof, and I'll hang a few on the gate for the rest of the pack to see.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
+        { text = "Thirty, and they'll learn to fear the outpost.", next = "BACK", reply = "Thirty it is. Bring me the jaws as proof, and I'll hang a few on the gate for the rest of the pack to see.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
       },
     },
     coyotes_jaws = {
@@ -606,7 +606,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every day, back and forth to the Gorge and Hammerfall, and every grunt climbs off complaining about his legs. A wind rider doesn't care how fierce you are, only how heavy, and it'll let you know the moment you're too much." } },
       choices = {
-        { text = "Then I'll respect the rider and keep my kit light.", next = "BACK", reply = "Good, and they'll thank you for it, though they won't say so. Light kit, quick flight.", fx = { align = { order = 1 } } },
+        { text = "Then I'll respect the rider and keep my kit light.", next = "BACK", reply = "The riders will thank you for it, though they won't say so. Light kit, quick flight.", fx = { align = { order = 1 } } },
         { text = "A rider that can't carry a warrior isn't much of a mount.", next = "BACK", reply = "They carry warriors every day, and they carry them well. Treat them right, and you'll see.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Gorrik?", next = "BACK" },
       },
@@ -827,7 +827,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Water, same as everybody, and reagents I have to bring up from Orgrimmar at twice the trouble. Your lot burn through candles and dust faster than grunts burn through bandages, and none of you ever plans ahead." } },
       choices = {
-        { text = "I'll take only what I need. Others need it more.", next = "BACK", reply = "That's the spirit, and the grunts will thank you for it. Take what you need, and leave the rest.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll take only what I need. Others need it more.", next = "BACK", reply = "Only what you need, good. The grunts will thank you for it. Take what you need, and leave the rest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll buy what I like. That's what your stock is for.", next = "BACK", reply = "Sold at my price, though. Don't complain when it's twice what you'd pay in Orgrimmar.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -837,7 +837,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Conjure what you like, but a grunt on a long patrol is a long way from your spells, and he needs a skin that's still full at the end of it. Keep yourself watered and leave mine on the shelf for those who can't, and we'll get along." } },
       choices = {
         { text = "I'll share what I conjure with the patrols.", next = "BACK", reply = "The patrols will toast your name with it. A full skin on the Gorge road is the difference between coming back and not.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My water's mine. The grunts can pay you.", next = "BACK", reply = "Then the grunts will pay me, and you can keep your water. Fair enough.", fx = { align = { light = -1 } } },
+        { text = "My water's mine. The grunts can pay you.", next = "BACK", reply = "Suit yourself. The grunts will pay me, and you can keep your water.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Grawl.", next = "BACK" },
       },
     },
@@ -936,7 +936,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhwar_default", text = "More plate and less hope, warrior, and the smith sells plate, not me. The advice comes free, though: keep your shield up and your helmet on." } },
       choices = {
-        { text = "I'll take the advice, and thank you for it.", next = "BACK", reply = "Good, and keep your shield up while you're at it. The advice is the best thing I sell.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll take the advice, and thank you for it.", next = "BACK", reply = "Keep your shield up while you're at it. The advice is the best thing I sell.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my own counsel, thanks.", next = "BACK", reply = "Your own counsel, then, and the plate besides. Just don't come back dented.", fx = { align = { order = -1 } } },
       },
     },

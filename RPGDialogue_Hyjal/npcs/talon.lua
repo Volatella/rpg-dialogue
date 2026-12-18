@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you. Say your piece, and then let me get back to work." },
     { id = "g_initiate", when = { origin = "nightelf_druid_initiate" }, text = "Oh, you're one of the ones who slept through everything, aren't you? Don't look like that, I'm not cross, only you've a lot of catching up to do, and the mountain won't wait while you yawn." },
     { id = "g_hyjal", when = { origin = "nightelf_hyjal_survivor" }, text = "You were up here for the battle, weren't you? I was too young to stand on the line, and I've been trying to make up for it ever since, so tell me what you saw when you've a moment, because the elders never will." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'd started to think the mountain had eaten you after all, so don't just stand there, tell me what you saw." },
+    { id = "g_away", when = { away = 14 }, text = "I'd started to think the mountain had eaten you after all, {away} without a word. Don't just stand there; tell me what you saw." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, you've grown a lot stronger since you were last up here, and about time, because this mountain needs people who can keep up." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round on the mountain, which takes more patience than I've got, because I'd have told them they were wrong and walked off." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Somebody up here's furious with you, I hear, and I don't much care why, but the Talon's got enough trouble without people squabbling, so sort it out, would you?" },
@@ -67,7 +67,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_ths_default", text = "Some shapes aren't recipes. Nighthaven would have every druid learn every shape like recipes in a book, but Aviana gives this one, not us, and to very few, and the ones who get it spend the rest of their lives looking after her birds." } },
       choices = {
-        { text = "Then it should stay with the Talon. Some gifts must be earned.", next = "d_road", reply = "Thank you! Finally somebody from Moonglade who understands that, and you can tell Loganaar I said so.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then it should stay with the Talon. Some gifts must be earned.", next = "d_road", reply = "Finally somebody from Moonglade who understands that, and you can tell Loganaar I said so.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every druid ought to be able to learn every shape.", next = "d_road", reply = "Somebody's never been bitten by an owl. Ask Aviana yourself, if you can find her shrine; I'd love to watch.", fx = { align = { order = -1 } } },
         { text = "Back to the Circle.", next = "d_road" },
       },
@@ -380,7 +380,7 @@ P:NPC {
         { id = "fe_default", text = "The owls shed feathers in their nests all the time, and there's no harm in gathering them. But the birds are Aviana's children, and some of the hunters coming up the gorge seem to think a live owl is just a feather that hasn't fallen yet." },
       },
       choices = {
-        { text = "I'll only take what's been shed.", next = "BACK", reply = "Thank you, truly, because the owls know who's been kind to them, and they'll watch your back in the gorge even if you never see them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll only take what's been shed.", next = "BACK", reply = "Bless you for that, because the owls know who's been kind to them, and they'll watch your back in the gorge even if you never see them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Arrows keep people alive. The owls will manage.", next = "BACK", reply = "They'd better manage, because if I catch you with a live one on your belt, you'll find out Aviana's children have friends with talons.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -405,7 +405,7 @@ P:NPC {
       },
       choices = {
         { text = "The Circle should send more. I'll tell them.", next = "BACK", reply = "Please do, and tell them loudly, because they only seem to hear me when I'm shouting, and I've nearly run out of voice.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Forget Nighthaven. I'll stay and work.", next = "BACK", reply = "That's the best thing I've heard all season, and I'll find you work before you change your mind, so don't change it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Forget Nighthaven. I'll stay and work.", next = "BACK", reply = "Best thing I've heard all season, and I'll find you work before you change your mind, so don't change it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

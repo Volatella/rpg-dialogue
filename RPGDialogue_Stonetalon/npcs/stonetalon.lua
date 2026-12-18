@@ -18,7 +18,7 @@ P:NPC {
   greetings = {
     { id = "g_rock", text = "The wind is strong on Sun Rock and An'she stronger, which is good for old wounds. Say what you need." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the rock, good. I've work for the ones who come back." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away from the rock {away}, and the wind has been blowing hard the whole time. I've work for the ones who come back, so say what you need." },
+    { id = "g_away", when = { away = 14 }, text = "Off the rock for {away}, and the wind blew hard every day of it. I've work for the ones who come back, so say what you need." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You were green when you first climbed to Sun Rock, and now you carry yourself like a warrior who has bled for it. The years do that, and so do battles." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word on the rock is you made someone back down without a fight. I was gentle once, and I've learned there's a time for a hard look." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Cairne told me what demon blood made of the orcs, and I believe him. You'll keep your distance from my braves while you're on Sun Rock." },
@@ -64,7 +64,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Sun Rock stands against them every day, though I have only so many braves and the goblins have more saws than I have spears. I was gentle once, and I would have waited for the Earth Mother to drive them out, but these days I would rather drive them out myself." } },
       choices = {
-        { text = "Drive them out, but spare the workers who surrender.", next = "BACK", reply = "That is what my younger self would have said, and he'd be glad to hear it. Spare those who drop their saws, then, and break the rest.", fx = { align = { honor = 1 } } },
+        { text = "Drive them out, but spare the workers who surrender.", next = "BACK", reply = "My younger self would have said the same, and he'd be glad to hear it. Spare those who drop their saws, then, and break the rest.", fx = { align = { honor = 1 } } },
         { text = "No quarter. Every goblin holding a saw is an enemy.", next = "BACK", reply = "I've felt that way on the worst days, and I'll not pretend otherwise. But a brave who kills a kneeling goblin brings shame on Sun Rock.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -85,7 +85,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I'd send you down into the Charred Vale ahead of the braves, because the Bloodfuries scatter when they see spears coming and stand when they don't. Find where Bloodfury Ripper, their leader, roosts and come back to tell me, and leave the killing to whoever I send after you." } },
       choices = {
-        { text = "I'll bring you her roost, and the braves can finish it openly.", next = "BACK", reply = "That is the way I'd have it done, and the braves will be glad of the honour. Bring me the roost, and we'll take her in daylight.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring you her roost, and the braves can finish it openly.", next = "BACK", reply = "I'd have it done exactly so, and the braves will be glad of the honour. Bring me the roost, and we'll take her in daylight.", fx = { align = { honor = 1 } } },
         { text = "If she sleeps when I find her, she won't wake again.", next = "BACK", reply = "I'll not stop you, but I'll not ask it of you either. If you do it, be sure it's her and not a scout.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "No, I blame the hands that lit it and the greed that fed it, though fire never cared much whose hands those were. If you fight the harpies with flame, fight them on the bare rock, so whatever's growing back in the vale keeps growing." } },
       choices = {
-        { text = "I'll keep my fire off the green ground.", next = "BACK", reply = "Thank you, because Tammra's shoots are fragile, and so is my temper about them. Fight on the bare rock, and let the vale grow.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my fire off the green ground.", next = "BACK", reply = "Good, because Tammra's shoots are fragile, and so is my temper about them. Fight on the bare rock, and let the vale grow.", fx = { align = { light = 1 } } },
         { text = "Harpies first. The vale will grow back either way.", next = "BACK", reply = "Either way, maybe, but slower every time. Kill the harpies, but think of the ones who'll walk the vale after us.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -207,7 +207,7 @@ P:NPC {
         { text = "What does Sun Rock do up here?", next = "work" },
         { text = "The Ripper is dead. How do you feel?", next = "after", when = { questDone = TODO_QUEST("Bloodfury Bloodline") } },
         { text = "Cairne sent you here. Why?", next = "cairne", when = { race = "Tauren" } },
-        { text = "I'll help hold Sun Rock.", next = "END", reply = "Then the Earth Mother has sent you, and I'll be glad of the help. The harpies hit us hardest at dawn, so rest tonight.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll help hold Sun Rock.", next = "END", reply = "The Earth Mother has sent you, and I'll be glad of the help. The harpies hit us hardest at dawn, so rest tonight.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I'm a warrior. Put me where the harpies hit hardest.", next = "warrior_mg", when = { class = "WARRIOR" } },
         { text = "Do the spirits of this mountain speak to you?", next = "shaman_mg", when = { class = "SHAMAN" } },
         { text = "I was gentle once too, before I died.", next = "forsaken_mg", when = { race = "Scourge" } },
@@ -513,7 +513,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful where you step. You trampled two of my shoots the last time, and I'd rather not replant them again." },
     { id = "g_seeds", text = "Careful where you step. Those little green shoots are the first things to grow in that soil in years." },
     { id = "g_dr_druid", when = { class = "DRUID" }, text = "A druid on Sun Rock, and just when the seedlings need a friend! Come and kneel by the rows, because I've been talking to them all morning and I'm not sure they understand my accent." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and while you were gone I counted eleven new shoots and only three lost. That's a good stretch, so mind your step." },
+    { id = "g_away", when = { away = 14 }, text = "Eleven new shoots and only three lost, all in {away} while you were gone. That's a good stretch, so mind your step." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Somebody on Sun Rock was talking about how kind you'd been to them. Kindness grows like these little shoots do, a bit at a time." },
   },
 
@@ -539,7 +539,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Given time and stubbornness, yes, and I have plenty of both. What I don't have is peace, because the Venture Company's machines still grind at the edge of the vale, and every shoot I coax up they'd cut down again." } },
       choices = {
-        { text = "I'll guard your rows. Let the vale have its peace.", next = "BACK", reply = "Thank you. The harpies have dug up two rows this month just to spite me.", fx = { align = { honor = 1 } } },
+        { text = "I'll guard your rows. Let the vale have its peace.", next = "BACK", reply = "The Earth Mother bless you. The harpies have dug up two rows this month just to spite me.", fx = { align = { honor = 1 } } },
         { text = "Planting won't stop goblins. I'd rather break their machines.", next = "BACK", reply = "Then break them, and I'll plant twice as fast behind you. The goblins can't cut what they can't reach.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Tammra.", next = "BACK" },
       },
@@ -551,7 +551,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A few, and slowly: deer first, then the cats that hunt them, and that's how I know the land is mending. Your {pet} is sniffing my seedlings, {class}, and I don't mind, because it'll be the first of its kind to walk through them." },
       },
       choices = {
-        { text = "I'll take only the old and the sick.", next = "BACK", reply = "Thank you. I saw a doe in the vale last week, the first in years, and I'd like to see her again.", fx = { align = { honor = 1 } } },
+        { text = "I'll take only the old and the sick.", next = "BACK", reply = "I saw a doe in the vale last week, the first in years, and I'd like to see her again.", fx = { align = { honor = 1 } } },
         { text = "I'll take what I find. The land will manage.", next = "BACK", reply = "It will, slowly, but slower with every greedy hunt. Take what you need, and leave the young to grow.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Tammra.", next = "BACK" },
       },
@@ -560,7 +560,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They could, because the Venture Company still sends men into the Charred Vale to cut whatever has the nerve to grow back. If you could learn which of their foremen gives those orders, I'd know who to plead with, or who to send Maggran after." } },
       choices = {
-        { text = "I'll learn his name, and you can plead with him first.", next = "BACK", reply = "Thank you, and I'll plead first, because I'd rather they left on their own. If they won't listen, then Maggran can have him.", fx = { align = { honor = 1 } } },
+        { text = "I'll learn his name, and you can plead with him first.", next = "BACK", reply = "I'll plead first, then, because I'd rather they left on their own. If they won't listen, Maggran can have him.", fx = { align = { honor = 1 } } },
         { text = "Pleading's wasted on goblins. I'll deal with him quietly.", next = "BACK", reply = "I'd rather you didn't, but I won't pretend I'll weep. Just don't let it bring more fire into the vale.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -572,7 +572,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I can't say for certain, but the Charred Vale burned when someone angered the fire spirits, and the air has gone heavy and hot since your servant came near. I've grown wary of anything that bargains with powers it can't see, and I'm not sure the things your magic kills feed anything." },
       },
       choices = {
-        { text = "Then I'll keep my work well away from your garden.", next = "BACK", reply = "Thank you, and the shoots thank you too. I don't know what your power touches, but I'd rather not find out here.", fx = { align = { light = 1 } } },
+        { text = "Then I'll keep my work well away from your garden.", next = "BACK", reply = "The shoots will be grateful. I don't know what your power touches, but I'd rather not find out here.", fx = { align = { light = 1 } } },
         { text = "Power is power, Tammra. Your shoots will survive it.", next = "BACK", reply = "Perhaps they will, but I've buried too many shoots to take that chance. Keep it away from my rows.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -592,7 +592,7 @@ P:NPC {
         { id = "xhpriest_default", text = "Not the soil, but the people who work it, because my helpers come back burned and cut from the Charred Vale and I can't plant and bandage at the same time. Stay a night and look after them, and I'll count every one you mend the way I count my shoots." },
       },
       choices = {
-        { text = "I'll tend your helpers, Tammra.", next = "BACK", reply = "Thank you. Half of them have blistered hands and won't say a word about it.", fx = { align = { light = 1 } } },
+        { text = "I'll tend your helpers, Tammra.", next = "BACK", reply = "Bless you. Half of them have blistered hands and won't say a word about it.", fx = { align = { light = 1 } } },
         { text = "Your helpers knew the risks. I've other work.", next = "BACK", reply = "They did, and they came anyway, which is more than most would. Go to your work, then, and I'll find bandages somewhere.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -603,7 +603,7 @@ P:NPC {
         { id = "xmage_default", text = "I fear any fire on this mountain, because the Charred Vale burned and I'm still trying to bring it back. Your frost would be welcome, though, on the harpies in the cliffs, because they dig up my shoots out of spite." },
       },
       choices = {
-        { text = "I'll keep my fire away from your shoots.", next = "BACK", reply = "Thank you, because one stray spark could undo a season of work. Freeze the harpies, and I'll be glad of it.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my fire away from your shoots.", next = "BACK", reply = "Good, because one stray spark could undo a season of work. Freeze the harpies, and I'll be glad of it.", fx = { align = { light = 1 } } },
         { text = "Fire's the quickest answer to harpies.", next = "BACK", reply = "Quickest, maybe, but it burned the vale once already. Use your frost on them, I beg you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -758,7 +758,7 @@ P:NPC {
       },
       choices = {
         { text = "You must have some way to make it right.", next = "blessing" },
-        { text = "I'm glad it's you.", next = "BACK", reply = "Thank you, though it's only stubbornness that keeps me at it. My mother said I'd argue with a stone, and she was right.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'm glad it's you.", next = "BACK", reply = "Only stubbornness keeps me at it. My mother said I'd argue with a stone, and she was right.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Let the mountain mend itself. It isn't your burden.", next = "BACK", reply = "Maybe it would, given a thousand years. I'd rather it mended in my lifetime, and so I'll keep at it.", fx = { align = { light = -1 } } },
       },
     },
@@ -804,7 +804,7 @@ P:NPC {
       },
       choices = {
         { text = "(Kneel and lay a hand on the shoots.)", next = "BACK", reply = "Look at them, they're leaning toward your hand like grass toward the sun. Whatever you said to them, they heard it, and I'll trust the rock to hold them now.", fx = { affinity = 2, standing = { sun_rock = 1 }, align = { order = 1 } } },
-        { text = "They'll grow wild and strong without my coaxing.", next = "BACK", reply = "Maybe so, and maybe that's better. I'll trust you, because you know them better than I do.", fx = { align = { order = -1 } } },
+        { text = "They'll grow wild and strong without my coaxing.", next = "BACK", reply = "Perhaps that's better. I'll trust you, because you know them better than I do.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1027,7 +1027,7 @@ P:NPC {
         { id = "co_default", text = "You've a good memory and a loose tongue, and only one of those will serve you well. Keep the name of that place out of Maggran's hearing, and we'll get along." },
       },
       choices = {
-        { text = "Your secret's safe with me.", next = "BACK", reply = "Good, and I'll remember it. Maggran asks a great many questions for a tauren.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "Your secret's safe with me.", next = "BACK", reply = "I'll remember it. Maggran asks a great many questions for a tauren.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "We'll see.", next = "BACK", reply = "We will, and I'll be watching. Choose your words carefully around Maggran.", fx = { align = { light = 1 }, affinity = -1 } },
       },
     },
@@ -1174,7 +1174,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A few quiet friends, mon, who walk up by da peak at night while da Sentinels be watching da wrong path. Jin'Zil could use one more pair of quiet feet, if you don't mind da sound of cages rattlin'." } },
       choices = {
-        { text = "I'll fight the elves, but I won't catch them for your pot.", next = "BACK", reply = "Fair enough, mon, Jin'Zil catch his own. You fight the elves, and Jin'Zil take care of the rest.", fx = { align = { light = 1 } } },
+        { text = "I'll fight the elves, but I won't catch them for your pot.", next = "BACK", reply = "Suit yourself, mon, Jin'Zil catch his own. You fight the elves, and Jin'Zil take care of the rest.", fx = { align = { light = 1 } } },
         { text = "Show me the path. The rattling won't bother me.", next = "BACK", reply = "Good, mon, dat be what Jin'Zil like to hear. Follow da quiet path, and mind the Sentinels.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1458,7 +1458,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the wyverns are hunting closer to the road, and the harpies have grown bold enough to swoop at caravans. Your {pet} is welcome by my fire, {class}, and if it snores, it'll not be the loudest in here." },
       },
       choices = {
-        { text = "I'll thin them out for the travellers' sake.", next = "BACK", reply = "Then the first drink is on the travellers, and I'll tell them who to thank. They'll be glad to stop running from shadows.", fx = { align = { honor = 1 } } },
+        { text = "I'll thin them out for the travellers' sake.", next = "BACK", reply = "The first drink is on the travellers, and I'll tell them who to thank. They'll be glad to stop running from shadows.", fx = { align = { honor = 1 } } },
         { text = "Travellers can hire their own guards.", next = "BACK", reply = "They can, if they have the coin, but most of them don't. I'll find someone else to ask, then.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Jayka.", next = "BACK" },
       },
@@ -1556,7 +1556,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The Grimtotem, mostly, and the harpies up on the ridge, who steal anything that isn't tied down. The braves say a little fire chases off a harpy faster than a spear, so if you're staying a few nights, they'd be glad of the company." } },
       choices = {
-        { text = "I'll go up the ridge tomorrow and drive them off.", next = "BACK", reply = "Thank you. The harpies have been stealing our washing for weeks, and I'm down to one good apron.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll go up the ridge tomorrow and drive them off.", next = "BACK", reply = "Bless you. The harpies have been stealing our washing for weeks, and I'm down to one good apron.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The braves can manage harpies. I'm only here for the bed.", next = "BACK", reply = "Then sleep well, and I won't ask again. The bed is the best thing I have to offer anyway.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1566,7 +1566,7 @@ P:NPC {
       lines = { { id = "xhrogue_default", text = "Everyone talks in my inn, that's what the drinks are for. Grimtotem traders come through now and then, very polite and very curious about the roads, and I don't like them at all." } },
       choices = {
         { text = "Point one out to me, and I'll see where he goes.", next = "BACK", reply = "I'll point, and you follow, quietly, and tell me nothing I don't want to hear. Maggran will want to know where they go.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Tell the elders, and let them handle it.", next = "BACK", reply = "That's the wiser course. I'll speak to them in the morning, once Maggran's had his first mug and can be reasoned with.", fx = { align = { order = 1 } } },
+        { text = "Tell the elders, and let them handle it.", next = "BACK", reply = "Wiser, yes. I'll speak to them in the morning, once Maggran's had his first mug and can be reasoned with.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1607,7 +1607,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace, little one, and Elune's light upon you. The grove welcomes you gladly, as it welcomes few who walk this road." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned, little one. The grove is wary of you today, and so am I, so tread softly while you speak." },
     { id = "g_grove", text = "Peace, little one, and Elune's light upon you. This grove is old, and wise, and wary; tread softly and you'll find it kind." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, little one, and the grove has grown a little older while you were gone. Tread softly, and welcome back." },
+    { id = "g_away", when = { away = 14 }, text = "Little one, you have returned after {away}, and the grove has grown a little older while you were gone. Tread softly, and welcome back." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I heard someone on the peak was left angry after speaking with you, little one. Anger spreads like fire in dry timber, so I'd ask you to be careful." },
   },
 
@@ -1626,7 +1626,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Them and the goblins' saws both, little one. The earth's spirits were here before any banner, so tell them, if you can, that not all of us have forgotten them." } },
       choices = {
-        { text = "I'll tell it, Keeper, and help the forest heal.", next = "BACK", reply = "Then the earth will hear you, little one, and it will remember. Go to Tammra on Sun Rock; she has more seeds than hands.", fx = { align = { light = 1 } } },
+        { text = "I'll tell it, Keeper, and help the forest heal.", next = "BACK", reply = "The earth will hear you, little one, and it will remember. Go to Tammra on Sun Rock; she has more seeds than hands.", fx = { align = { light = 1 } } },
         { text = "The goblins will pay for those fires, in full.", next = "BACK", reply = "They will, little one, though I hope the paying leaves less ash than the fires did. Let justice be swift and the vale be spared.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1645,7 +1645,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "It welcomes anyone who comes in peace, little one, and a warrior can come in peace as well as any druid. The fires in the vale were set by greedy hands, not by soldiers, and I know the difference." } },
       choices = {
         { text = "Then I'll keep my blade sheathed among your trees.", next = "BACK", reply = "Welcome under every bough, little one. The dryads will come out to look at you, once they trust you.", fx = { align = { honor = 1 } } },
-        { text = "My blade goes where I go, Keeper.", next = "BACK", reply = "Then the trees will watch you closely, little one, as I will. Walk carefully among them.", fx = { align = { honor = -1 } } },
+        { text = "My blade goes where I go, Keeper.", next = "BACK", reply = "The trees will watch you closely, little one, as I will. Walk carefully among them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Keeper.", next = "BACK" },
       },
     },
@@ -1656,8 +1656,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "You may, little one, if you take what you need and no more, and thank what you take. Your {pet} has the bearing of the old forest's creatures, little one, and the trees take note of it. They're glad it walks with you." },
       },
       choices = {
-        { text = "I'll take what I need and thank what I take.", next = "BACK", reply = "Then the forest welcomes you, little one, and so do I. The stags on the high slopes are thin this year, so spare the does.", fx = { align = { honor = 1 } } },
-        { text = "The forest is crowded. I'll hunt as I see fit.", next = "BACK", reply = "Then the forest will remember, little one, and it remembers longer than you'll live. Hunt gently, I beg you.", fx = { align = { honor = -1 } } },
+        { text = "I'll take what I need and thank what I take.", next = "BACK", reply = "The forest welcomes you, little one, and so do I. The stags on the high slopes are thin this year, so spare the does.", fx = { align = { honor = 1 } } },
+        { text = "The forest is crowded. I'll hunt as I see fit.", next = "BACK", reply = "The forest will remember that, little one, and it remembers longer than you'll live. Hunt gently, I beg you.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Keeper.", next = "BACK" },
       },
     },
@@ -1665,7 +1665,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "No, little one, though I've learned that quiet feet and quick hands can go either way, as all hands do. The Venture Company sends men up the slopes to mark the oldest trees for cutting, and someone who could take their markers down unseen would do this mountain a great kindness." } },
       choices = {
-        { text = "I'll pull their markers and harm none of them.", next = "BACK", reply = "Then the oldest trees will stand another season because of you, little one. Some of them watched the Sundering.", fx = { align = { light = 1 } } },
+        { text = "I'll pull their markers and harm none of them.", next = "BACK", reply = "The oldest trees will stand another season because of you, little one. Some of them watched the Sundering.", fx = { align = { light = 1 } } },
         { text = "I'll pull their markers, and the men who set them.", next = "BACK", reply = "I cannot ask that of you, little one, and I will not thank you for it. But I will not pretend the markers didn't matter.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1674,7 +1674,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They hold nothing against you, little one, but they remember the Well of Eternity, and so do the kaldorei who were alive to see it drown. Use your gift to help the vale grow back and the grove will think well of you, whatever the old memories say." } },
       choices = {
-        { text = "Then I'll use my gift as the grove asks.", next = "BACK", reply = "Then the grove will think well of you, little one, and so will I. Help the vale grow, and the Well will be a little further from their minds.", fx = { align = { order = 1 } } },
+        { text = "Then I'll use my gift as the grove asks.", next = "BACK", reply = "The grove will think well of you, little one, and so will I. Help the vale grow, and the Well will be a little further from their minds.", fx = { align = { order = 1 } } },
         { text = "Old memories shouldn't chain my magic, Keeper.", next = "BACK", reply = "They chain nothing, little one, they only remember. Use your magic freely, but remember with them.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1686,7 +1686,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The grove remembers the Burning Legion, little one, and the leaves nearest your servant have curled already, as they did when the demons walked through Ashenvale and Felwood. A tree can't tell a bound demon from a free one, so to the grove yours is only one more fire waiting to happen." },
       },
       choices = {
-        { text = "Then it stays bound, and far from your trees.", next = "BACK", reply = "Thank you, little one. The dryads would flee the grove if they caught its scent.", fx = { align = { light = 1 } } },
+        { text = "Then it stays bound, and far from your trees.", next = "BACK", reply = "Wisely done, little one. The dryads would flee the grove if they caught its scent.", fx = { align = { light = 1 } } },
         { text = "The trees will have to learn to bear it.", next = "BACK", reply = "Trees learn slowly, little one, and they forget even slower. Keep it away from them, I ask you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1698,7 +1698,7 @@ P:NPC {
           text = "You learned at Hamuul's own fire? Then you'll know his patience, and you'll need it here, for the vale won't heal for any of us in a single season." },
       },
       choices = {
-        { text = "The Circle should be one, whatever its races.", next = "BACK", reply = "That is my hope too, little one, and Malfurion's, I think. Hamuul's tauren have already proved it can be done.", fx = { align = { order = 1 }, affinity = 2 } },
+        { text = "The Circle should be one, whatever its races.", next = "BACK", reply = "I hope so too, little one, and Malfurion's, I think. Hamuul's tauren have already proved it can be done.", fx = { align = { order = 1 }, affinity = 2 } },
         { text = "My people walk their own path, Keeper.", next = "BACK", reply = "They walk it well, little one. The Earth Mother and the forest are not so far apart.", fx = { align = { order = -1 } } },
       },
     },
@@ -1902,8 +1902,8 @@ P:NPC {
         { id = "pr_default", text = "Your Light mends flesh, little one, and I have seen it close wounds my own craft could not. Burned land wants seeds and rain and the slow patience of roots, but a healer who keeps the planters alive is welcome in my grove." },
       },
       choices = {
-        { text = "Then I'll keep your planters alive.", next = "BACK", reply = "Thank you, little one. The planters come back from the vale coughing ash, and they need gentle hands more than they'll admit.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
-        { text = "Your planters will have to keep themselves alive.", next = "BACK", reply = "Then the grove will mourn those it loses, little one. I had hoped for more from a healer.", fx = { align = { light = -1 } } },
+        { text = "Then I'll keep your planters alive.", next = "BACK", reply = "The grove is grateful, little one. The planters come back from the vale coughing ash, and they need gentle hands more than they'll admit.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
+        { text = "Your planters will have to keep themselves alive.", next = "BACK", reply = "So the grove must mourn those it loses, little one. I had hoped for more from a healer.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1941,7 +1941,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ishnu-alah, friend. Rest here; the trees keep the quiet, and I'm glad to keep you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Rest if you must. The trees are quiet, and I would like you to keep them so." },
     { id = "g_inn", text = "Ishnu-alah. Rest here; it's quiet on the peak, and the trees keep the wind off." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I've counted a great many stars from this step without you. Rest here a while, it's quiet tonight." },
+    { id = "g_away", when = { away = 14 }, text = "A great many stars I've counted from this step in {away} without you. Rest here a while, it's quiet tonight." },
     { id = "g_word_helped", when = { word = "helped" }, text = "People on the peak say you've been helping out, and I'm glad of it. Rest here as long as you like, and mind the path down after dark." },
   },
 
@@ -1981,7 +1981,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Mostly birds, and the hippogryphs Teloren keeps, though the cats from the forest come up now and then when they're hungry. Your {pet} can sleep by the hearth, {class}, and I'll put out a dish of water. It must be tired after that climb." },
       },
       choices = {
-        { text = "I'll keep the cats off the path for your guests.", next = "BACK", reply = "Thank you. A cat took a guest's pack right off the step last week, bread and all.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep the cats off the path for your guests.", next = "BACK", reply = "Please do. A cat took a guest's pack right off the step last week, bread and all.", fx = { align = { honor = 1 } } },
         { text = "The cats were here first. I'll let them be.", next = "BACK", reply = "They were, and I won't argue it. I'll warn the guests to keep to the lanterns.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Faralia.", next = "BACK" },
       },
@@ -1999,7 +1999,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The druids of the Talon Den don't love the arcane, and they're too polite to say so, so mages tend to feel unwelcome without anyone telling them why. I don't mind it myself, as long as nothing in my inn starts glowing." } },
       choices = {
-        { text = "I'll respect the druids' wishes while I'm on their mountain.", next = "BACK", reply = "Thank you. The druids will notice, though you'll only know it because they stop watching you.", fx = { align = { order = 1 } } },
+        { text = "I'll respect the druids' wishes while I'm on their mountain.", next = "BACK", reply = "The druids will notice, though you'll only know it because they stop watching you.", fx = { align = { order = 1 } } },
         { text = "The druids can say it to my face, or not at all.", next = "BACK", reply = "They won't, because the kaldorei don't work that way. But they'll remember how you behaved.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2008,7 +2008,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "After dark, with the harpies in the cliffs and worse on the lower road, I've lost guests to it before. If you're going down tonight, I'd ask you to walk with anyone else who's leaving." } },
       choices = {
-        { text = "I'll see the others down safely before myself.", next = "BACK", reply = "Thank you, and Elune will see it. Last spring a lone traveller missed the path in the fog, and we didn't find him until summer.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll see the others down safely before myself.", next = "BACK", reply = "Elune will see it, and so will I. Last spring a lone traveller missed the path in the fog, and we didn't find him until summer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They can walk down on their own.", next = "BACK", reply = "They can, but some of them won't make it, and I'll have to write to their families. Please walk with them.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2020,7 +2020,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They'll mind, because the Talon Den guards a grove whose keepers remember the Burning Legion, and anyone downwind of you can smell the sulphur on your demon from here. Keep it out of the grove and away from the hippogryphs, and nobody will say a word, though they'll think it loudly." },
       },
       choices = {
-        { text = "I'll keep it out of the grove, Faralia.", next = "BACK", reply = "Thank you. The druids will be grateful, though they'll never tell you so, and the hippogryphs will stop screaming.", fx = { align = { order = 1 } } },
+        { text = "I'll keep it out of the grove, Faralia.", next = "BACK", reply = "The druids will be grateful, though they'll never tell you so, and the hippogryphs will stop screaming.", fx = { align = { order = 1 } } },
         { text = "The druids can think what they like.", next = "BACK", reply = "They will, and they'll keep thinking it. But nobody will say a word, as long as it stays out of the grove.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

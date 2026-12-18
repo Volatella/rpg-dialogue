@@ -78,7 +78,7 @@ P:NPC {
     xlindros = {
       lines = { { id = "xlindros_default", text = "He is cold, and frightened, and he hides the fear under rudeness. The sailors want him gone. I think a stranded camp can't afford to cast anyone out. What would you have me do?" } },
       choices = {
-        { text = "Keep him close. Mercy keeps a camp together.", next = "BACK", reply = "Thank you. I'll ask him to help with the fires.", fx = { align = { light = 1 } } },
+        { text = "Keep him close. Mercy keeps a camp together.", next = "BACK", reply = "I hoped you'd say that. I'll ask him to help with the fires.", fx = { align = { light = 1 } } },
         { text = "Watch him closely. He's hiding something dangerous.", next = "BACK", reply = "I'll watch him, then. Though I hate to.", fx = { align = { light = -1 } } },
       },
     },
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "w2_default", text = "Lindros most of all, I know. But a secret isn't a sin, and I won't judge a man for keeping his own counsel when I'm keeping mine." } },
       choices = {
         { text = "Secrets on a stranded crew can get people killed.", next = "BACK", reply = "Perhaps. I'll speak to Patrick about it.", fx = { align = { order = 1 } } },
-        { text = "Fair. A person's business is their own.", next = "BACK", reply = "Thank you. That's more grace than I expected.", fx = { align = { order = -1 } } },
+        { text = "Fair. A person's business is their own.", next = "BACK", reply = "That's more grace than I expected.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -437,7 +437,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back. The stars are bright tonight, and I am glad to share them with you once more." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back to the old stones. The ancestors watch you closely tonight, and I'd ask you to honor them properly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The old stones felt you coming. The ancestors watch you closely tonight, and I'd ask you to honor them properly." },
     { id = "g_default", text = "Ishnu-alah. You have travelled far to find an old elf among old stones, and I thank you for it." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The Lunar Festival has come round again, and the ancestors gather near the ruins tonight. I am glad you came to honor them." },
     { id = "g_back", when = { metBefore = true }, text = "The stars bring you back to me. Come, look up with me a while." },
@@ -494,7 +494,7 @@ P:NPC {
       lines = { { id = "ystars_x", text = "A green light at the heart of the sky, where none should be. I told the High Priestess, and she told the court, and the court laughed. Should I have defied the court, or kept to my place?" } },
       choices = {
         { text = "Defied them. Truth matters more than rank.", next = "BACK", reply = "Perhaps. I have had ten thousand years to wish I had.", fx = { align = { order = -1 } } },
-        { text = "Kept your place. You did what you could.", next = "BACK", reply = "That is a kind answer, child, and a sad one.", fx = { align = { order = 1 } } },
+        { text = "Kept your place. You did what you could.", next = "BACK", reply = "A kind answer, child, and a sad one.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -559,7 +559,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still forgive her?", next = "w_queen2" },
-        { text = "That's a strange memory to keep.", next = "BACK", reply = "It is, child, but the old keep what they cannot put down. I have tried to put it down." },
+        { text = "That's a strange memory to keep.", next = "BACK", reply = "Strange indeed, child, but the old keep what they cannot put down. I have tried to put it down." },
       },
     },
     w_queen2 = {
@@ -592,10 +592,10 @@ P:NPC {
     third = "{name} met Xiggs Fuselighter, a dwarven pilot of Ironforge who flies into Azshara.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! She's purrin' like a cat today, an' I'd let ye stand closer to the rotor than most, if ye like." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, friend! She's purrin' like a cat today, an' I'd let ye stand closer to the rotor than most, if ye like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the rotor, an' mind yerself. I'll talk if ye need me to, but keep yer hands well off my gyrocopter." },
     { id = "g_default", text = "Mind the rotor, friend! She stops slow, and she's not fussy about what she chops." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? She's still in one piece, and so am I. Mostly." },
+    { id = "g_back", when = { metBefore = true }, text = "Come tae check on her? She's still in one piece, and so am I. Mostly." },
   },
   start = "hello",
   nodes = {

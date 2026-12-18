@@ -20,7 +20,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and still in one piece. I'm almost pleased, and pleasure is a rare thing in my lessons. Come in." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my circles? Mind the chalk, because some of those lines are holding something in, and I'd like them to keep holding it." },
     { id = "g_default", text = "Mind the chalk on the floor. Some of those lines are holding something in, and I prefer that they go on holding it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, which puts you ahead of a few of my students." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, which puts you ahead of a few of my students." },
     { id = "g_summons", when = { questActive = TODO_QUEST("Halgar's Summons") }, text = "So Ageron managed to find you. Let's waste no time on pleasantries, since there is a great deal you still have to learn and I have no intention of teaching it twice." },
     { id = "g_grimoire", when = { questActive = TODO_QUEST("Creature of the Void") }, text = "No grimoire under your arm, I see. Perrine is still sitting on it in his tower, and every day he keeps it is a day I've wasted on you." },
     { id = "g_binding", when = { questActive = TODO_QUEST("The Binding") }, text = "The circle is waiting, and so is the thing you're going to put in it, and neither of them is patient." },
@@ -140,7 +140,7 @@ P:NPC {
       big = true,
       lines = { { id = "sc2_default", text = "Godrick found two: Dalin Forgewright, who shelters the refugees the Greymane Wall turns away, and Comar Villard, who still walks the Wetlands looking for a wife who was taken years ago. Good men, both of them, and fools for it. Can you do it?" } },
       choices = {
-        { text = "Good men die every day. I'll do it.", next = "BACK", reply = "Then go to Godrick, and come back heavier. She'll find you very interesting.", fx = { align = { light = -1 } } },
+        { text = "Good men die every day. I'll do it.", next = "BACK", reply = "Go to Godrick, and come back heavier. She'll find you very interesting.", fx = { align = { light = -1 } } },
         { text = "I'll do it, and I'll remember their names.", next = "BACK", reply = "Remember them if you like. She will, and she'll use them against you, so it's as well you knew them first.", fx = { align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -196,7 +196,7 @@ P:NPC {
       big = true,
       lines = { { id = "aa_default", text = "They approve of results, which I provide, and they borrow my circles now and then for work they don't explain. We nod to one another across the canal, and that's all the approval anyone in this city expects." } },
       choices = {
-        { text = "Whatever wins the war is worth using.", next = "BACK", reply = "That's the Society's view too, and I find I agree with them on very little else. Results, as I said.", fx = { align = { honor = -1 } } },
+        { text = "Whatever wins the war is worth using.", next = "BACK", reply = "The Society would say so too, and I find I agree with them on very little else. Results, as I said.", fx = { align = { honor = -1 } } },
         { text = "Some weapons cost more than they're worth.", next = "BACK", reply = "Some do, and their owners learn the cost soon enough. I keep my circles clean and my accounts paid.", fx = { align = { honor = 1 } } },
         { text = "Back to the matter at hand.", next = "BACK" },
       },
@@ -316,7 +316,7 @@ P:NPC {
       big = true,
       lines = { { id = "cu3_default", text = "Have you never listened at a door yourself? Students do, and a curse half-learned through a keyhole is worse than none at all. Some of my colleagues think the doors should be open and the students braver. What do you think?" } },
       choices = {
-        { text = "Keep the door shut. Some things must be earned.", next = "BACK", reply = "Thank you. I'll tell Pickman a student agreed with me, and he'll be unbearable about it.", fx = { align = { order = 1 } } },
+        { text = "Keep the door shut. Some things must be earned.", next = "BACK", reply = "Quite right. I'll tell Pickman a student agreed with me, and he'll be unbearable about it.", fx = { align = { order = 1 } } },
         { text = "Open it. Let the brave ones listen.", next = "BACK", reply = "Kaal said the same thing once. I hope you've his luck as well.", fx = { align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
@@ -590,7 +590,7 @@ P:NPC {
       big = true,
       lines = { { id = "xs_default", text = "They did, and they turned their backs on us, and Thrall had to beg them to come home. I don't ask the spirits for anything, shaman, and I won't pretend my art is clean, but someone has to know how the Legion's weapons work, and I'd rather it was one of us." } },
       choices = {
-        { text = "Then know them, and never love them.", next = "BACK", reply = "That's a fair charge, and I'll carry it.", fx = { align = { light = 1 } } },
+        { text = "Then know them, and never love them.", next = "BACK", reply = "A fair charge, and I'll carry it.", fx = { align = { light = 1 } } },
         { text = "Fair enough. A weapon is a weapon.", next = "BACK", reply = "Don't let the elements hear you say it, or you'll be walking home.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -716,7 +716,7 @@ P:NPC {
       lines = { { id = "mtb_default", text = "Tabetha: a living human mage who left the Kirin Tor's orbit to sit in a swamp, and the trainers of both banners send her students, which tells you how few of us are left who can teach. Take her test and her wand, and notice that she never once asks what you were." } },
       choices = {
         { text = "I'll treat her fairly. She's earned that much.", next = "m_road", reply = "Fairly. Yes, be fair to the one human who was fair to us. I can just about bear it.", fx = { align = { light = 1 } } },
-        { text = "She's still one of them. I'll take what I need.", next = "m_road", reply = "That's the spirit, though do take the wand politely. I hear she has a temper.", fx = { align = { light = -1 } } },
+        { text = "She's still one of them. I'll take what I need.", next = "m_road", reply = "Practical of you, though do take the wand politely. I hear she has a temper.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
     },
@@ -963,7 +963,7 @@ P:NPC {
       lines = { { id = "md_default", text = "Did they? Then we were refused at the same gate, you and I, though I was only ever refused by a librarian. I don't hate them for it, which Kaelystia calls a character flaw, but I miss the library terribly, and I think that's a kind of grief." } },
       choices = {
         { text = "I can't hate them either. I miss it too.", next = "BACK", reply = "Then we'll miss it together, and quietly, so as not to upset Kaelystia.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I hate them, Pierce, and they'll answer for it.", next = "BACK", reply = "Then go gently in your hating, and spare the students. They didn't shut the gate.", fx = { align = { light = -1 } } },
+        { text = "I hate them, Pierce, and they'll answer for it.", next = "BACK", reply = "Go gently in your hating, and spare the students. They didn't shut the gate.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1250,7 +1250,7 @@ P:NPC {
     everything = {
       lines = { { id = "ev_default", text = "Everything? You break good steel and bad steel alike and call it efficiency? That is the habit of a quarry, not a craftsman, and I'll ask you to say it more quietly near my bench." } },
       choices = {
-        { text = "Quick work keeps the Scourge back. That's what counts.", next = "BACK", reply = "Then go and keep it back, and leave my bench in peace. Craft can wait for the end of the war, I suppose.", fx = { align = { order = -1 } } },
+        { text = "Quick work keeps the Scourge back. That's what counts.", next = "BACK", reply = "Keep it back, then, and leave my bench in peace. Craft can wait for the end of the war, I suppose.", fx = { align = { order = -1 } } },
         { text = "You're right. I'll learn to choose with care.", next = "BACK", reply = "Splendid, then we'll make an enchanter of you yet. Bring me a sword you think deserves it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

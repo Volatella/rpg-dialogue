@@ -92,7 +92,7 @@ P:NPC {
     dd_rothide = {
       lines = { { id = "dd_rothide_default", text = "Taking them off the Deathguard who fell, mostly, and dragging them back to their dens. I've found two of our swords in a gnoll camp already, and I'd like the rest back, though I suppose the Deathguard who carried them are beyond caring." } },
       choices = {
-        { text = "I'll bring back any I find. Every blade counts.", next = "BACK", reply = "That's the sort of thing a quartermaster likes to hear, and I don't hear it often. I'll leave a space in the ledger.", fx = { align = { order = 1 } } },
+        { text = "I'll bring back any I find. Every blade counts.", next = "BACK", reply = "A quartermaster likes to hear such things, and I don't hear them often. I'll leave a space in the ledger.", fx = { align = { order = 1 } } },
         { text = "Whatever I find on a gnoll, I'm keeping.", next = "BACK", reply = "Then I'll mark it as lost to the field, which is what it was anyway. I'd rather not know more than that.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Podrig.", next = "BACK" },
       },

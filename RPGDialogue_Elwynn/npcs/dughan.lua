@@ -30,7 +30,7 @@ P:NPC {
     { id = "g_liked", when = { townStanding = { town = "goldshire", min = 30 } }, text = "Good to see you, and I mean it. Don't let it go to your head." },
     { id = "g_distrust", when = { townStanding = { town = "goldshire", max = -20 } }, text = "Keep your hands where my guards can see them, and we'll get along." },
     { id = "g_mine", when = { questActive = TODO_QUEST("The Fargodeep Mine") }, text = "The Fargodeep Mine won't scout itself, friend." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the pile on this desk didn't shrink an inch while you were away. Pull up a chair, friend." },
+    { id = "g_away", when = { away = 14 }, text = "You left {away} ago, and the pile on this desk hasn't shrunk an inch since. Pull up a chair, friend." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Look at you, back after {away} and walking like a veteran. I sent a greenhorn out of this town, and I'll take back whatever this is gladly." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "When I first sent you after kobolds, you could barely hold that blade straight. Now I'd put you on my roster before half my guards." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "One of my guards says you've been leaning on folk in Goldshire. I'll have no bullying in my town, whatever good you've done me." },
@@ -132,7 +132,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Fargodeep and Jasperlode are crawling with kobolds, and a fireball clears a tunnel faster than any sword I've got. Clear the mine mouths for me and I'll worry about the paperwork afterwards." } },
       choices = {
-        { text = "Put me on your roster, Marshal. I'll follow your orders.", next = "BACK", reply = "Good, and you'll find the roster by the door. Fargodeep first, if you please.", fx = { align = { order = 1 } } },
+        { text = "Put me on your roster, Marshal. I'll follow your orders.", next = "BACK", reply = "Glad to have you. You'll find the roster by the door. Fargodeep first, if you please.", fx = { align = { order = 1 } } },
         { text = "I'll clear the mines my own way, roster or no roster.", next = "BACK", reply = "Clear them however you like, so long as the farmers can go back to work. I'll do the paperwork.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -152,8 +152,8 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Some, aye, if they'd stay off the roads, but the wolves have been bold this year, and I've farmers to look after." } },
       choices = {
-        { text = "The farmers come first. I'll help.", next = "BACK", reply = "Good, and the farmers will be glad of it. The wolves are thickest by the river.", fx = { align = { order = 1 } } },
-        { text = "The wolves were here before the farmers.", next = "BACK", reply = "Maybe so, but the farmers are the ones paying taxes. I'll keep the wolves thin and the families fed.", fx = { align = { order = -1 } } },
+        { text = "The farmers come first. I'll help.", next = "BACK", reply = "The farmers will be glad of it. The wolves are thickest by the river.", fx = { align = { order = 1 } } },
+        { text = "The wolves were here before the farmers.", next = "BACK", reply = "The wolves were, I'll grant you, but the farmers are the ones paying taxes. I'll keep the wolves thin and the families fed.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -179,7 +179,7 @@ P:NPC {
       big = true,
       lines = { { id = "xalt_dughan_default", text = "{alt}, a {altrace} {altclass}, came through Goldshire green as grass and left Hogger's pack a good deal thinner and a fair name at the Lion's Pride. Whether you're kin or only a likeness, you've a reputation to live up to on this road." } },
       choices = {
-        { text = "I'll make my own name, Marshal, not borrow one.", next = "BACK", reply = "Good, and I'll be glad to see it. A name you earn yourself is worth ten borrowed ones.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll make my own name, Marshal, not borrow one.", next = "BACK", reply = "I'll be glad to see it. A name you earn yourself is worth ten borrowed ones.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the likeness gets me better work, I'll take it.", next = "BACK", reply = "It might, and I'll not stop you. But you'll have to earn it all the same once you're here.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
@@ -719,7 +719,7 @@ P:NPC {
         { id = "fs_default", text = "Some of it is, though not the part sitting at this desk. Say it in the city if you like, and say it louder than I'm allowed to." },
       },
       choices = {
-        { text = "Then I'll say it, loud enough for the nobles to hear.", next = "BACK", reply = "Good, and I'll be glad to hear it echo back to me. Somebody has to say it.", fx = { align = { order = -1 }, opinion = { defias = "sympathetic" } } },
+        { text = "Then I'll say it, loud enough for the nobles to hear.", next = "BACK", reply = "Then I'll be glad to hear it echo back to me. Somebody has to say it.", fx = { align = { order = -1 }, opinion = { defias = "sympathetic" } } },
         { text = "Shouting won't feed Westfall, so I'll leave it to the city.", next = "BACK", reply = "It won't, you're right, but neither will silence. Do what you think best.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -731,7 +731,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them.", next = "BACK", reply = "Thank you, and politely, mind. The city's prickly about tone.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'm not carrying messages for the garrison, Marshal.", next = "BACK", reply = "Fair enough, and I'll not press it. I'll keep asking myself, then.", fx = { align = { order = -1 } } },
+        { text = "I'm not carrying messages for the garrison, Marshal.", next = "BACK", reply = "Understood, and I'll not press it. I'll keep asking myself, then.", fx = { align = { order = -1 } } },
         { text = "My family doesn't listen to me.", next = "noble_listen" },
       },
     },
@@ -747,7 +747,7 @@ P:NPC {
         { id = "fo_default", text = "Would you? There's been no one to do it. Say them at the bridge, where Guard Thomas stands, because I'd like to think they'd want it there." },
       },
       choices = {
-        { text = "I will. And one for you, Marshal.", next = "BACK", reply = "Thank you, and I'll take mine quietly, if you don't mind. Go to the bridge.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 }, standing = { goldshire = 2 } } },
+        { text = "I will. And one for you, Marshal.", next = "BACK", reply = "I'll take mine quietly, if you don't mind. Go to the bridge.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 }, standing = { goldshire = 2 } } },
         { text = "I'm no priest, Marshal, and prayers won't bring them back.", next = "BACK", reply = "No, they won't, and I'd not hoped they would. I just thought somebody should say the words.", fx = { align = { light = -2 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -760,7 +760,7 @@ P:NPC {
       },
       choices = {
         { text = "Which one's the worst?", next = "warrior_worst" },
-        { text = "I'll take them in order, Marshal.", next = "BACK", reply = "Good, and you'll find me grateful at every step. Start with the murlocs.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll take them in order, Marshal.", next = "BACK", reply = "You'll find me grateful at every step. Start with the murlocs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take whichever pays best.", next = "BACK", reply = "They all pay, friend, and Goldshire's grateful either way. Pick one and get going.", fx = { align = { order = -1 } } },
       },
     },
@@ -788,7 +788,7 @@ P:NPC {
       lines = { { id = "rogue_l", text = "Trained thieves are still thieves, and that's what I tell Goldshire, because a town that thinks an army's coming stops planting. You'd know how a thief moves, I suppose, so I'll ask you to keep the rest to yourself." } },
       choices = {
         { text = "Goldshire deserves the truth.", next = "BACK", reply = "One day it'll get it. But not today, and not from you, if you please.", fx = { affinity = -1, align = { honor = 2 } } },
-        { text = "Keeping folk calm is wise. I'll keep quiet.", next = "BACK", reply = "Thank you, and I'll remember it. Goldshire sleeps better for not knowing.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Keeping folk calm is wise. I'll keep quiet.", next = "BACK", reply = "I'll remember it. Goldshire sleeps better for not knowing.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "What do you really make of them?", next = "defias" },
       },
     },
@@ -956,7 +956,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the law in the Guard's hands, Marshal.", next = "BACK", reply = "My gut agrees, though my gut's never had to hold a county with six men. I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them arm. Folk have a right to defend their own.", next = "BACK", reply = "That's the other half of my gut talking, and the louder half some nights. I'll weigh it before the month's out.", fx = { align = { order = -1 } } },
+        { text = "Let them arm. Folk have a right to defend their own.", next = "BACK", reply = "The other half of my gut says the same, and it's the louder half some nights. I'll weigh it before the month's out.", fx = { align = { order = -1 } } },
         { text = "What will you tell them?", next = "dg_militia2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -100,7 +100,7 @@ P:NPC {
       big = true,
       lines = { { id = "sw_default", text = "Only if you think mercy is the same as softness. We heal whom we can and stand against what cannot be healed, and Elune has never asked us to choose one and forget the other." } },
       choices = {
-        { text = "Mercy comes first. A priest reaching for a bow has failed.", next = "BACK", reply = "That is the human Light's teaching, I think, more than Elune's, and it is not wrong. Still, I have known priestesses whose bows saved more lives than their prayers.", fx = { align = { light = 1 } } },
+        { text = "Mercy comes first. A priest reaching for a bow has failed.", next = "BACK", reply = "The human Light's teaching, I think, more than Elune's, and it is not wrong. Still, I have known priestesses whose bows saved more lives than their prayers.", fx = { align = { light = 1 } } },
         { text = "Some evils only answer to arrows. You're right to fight.", next = "BACK", reply = "Elune's light falls on the sick and on the corrupted alike, and we answer each as it needs. I am glad you understand that.", fx = { align = { light = -1 } } },
         { text = "I'd ask about something else.", next = "BACK" },
       },
@@ -239,7 +239,7 @@ P:NPC {
       lines = { { id = "ps_default", text = "Some do, and it's a path I've never understood. My people knew a hunger for power that drowned a continent, and I see a little of that hunger in priests who learn to wound with their prayers, though Laurena tells me the Light allows it, and she's no fool." } },
       choices = {
         { text = "Shadow is a tool. A wise priest uses every tool.", next = "BACK", reply = "A tool can cut the hand that holds it, and shadow cuts deeper than most. I will not forbid it, but I will pray for you.", fx = { align = { light = -1 } } },
-        { text = "A priest's prayers should mend, never wound.", next = "BACK", reply = "Then we see this alike, and Elune is glad of it. Come and sit with me when the Park is quiet.", fx = { align = { light = 1 } } },
+        { text = "A priest's prayers should mend, never wound.", next = "BACK", reply = "We see this alike, and Elune is glad of it. Come and sit with me when the Park is quiet.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -416,7 +416,7 @@ P:NPC {
       big = true,
       lines = { { id = "fe_default", text = "I like them, truth be told, though half my neighbours think the Park's gone strange since they came. Nara the priestess tends to anyone who falls ill by the well, and I've never once heard her ask what god they pray to." } },
       choices = {
-        { text = "The Alliance is stronger when we share our cities.", next = "BACK", reply = "That's how I feel too, most days. The priestess brings me soup when my chest is bad, and I'll not hear a word against her.", fx = { align = { order = -1 } } },
+        { text = "The Alliance is stronger when we share our cities.", next = "BACK", reply = "I feel the same, most days. The priestess brings me soup when my chest is bad, and I'll not hear a word against her.", fx = { align = { order = -1 } } },
         { text = "They're guests here. Guests should keep to their own customs.", next = "BACK", reply = "They do keep to their own ways, dearie, mostly in the trees, but I'll not begrudge them a bit of green in this stone city.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -153,7 +153,7 @@ P:NPC {
       },
       choices = {
         { text = "The Dawn must take every people. Humans can't hold alone.", next = "BACK",
-          reply = "That is what I argued when I left, and Lord Raymond George agreed before he fell. The Scourge doesn't ask anyone's race, so neither shall we.",
+          reply = "I argued the very same when I left, and Lord Raymond George agreed before he fell. The Scourge doesn't ask anyone's race, so neither shall we.",
           fx = { align = { light = 1 }, opinion = { scarlet_crusade = "hate" } } },
         { text = "Humanity should purge its own traitors before trusting outsiders.", next = "BACK",
           reply = "You've just described the Scarlet Crusade, friend, and I'd ask you to walk the road to Tyr's Hand before you decide you agree with them.",

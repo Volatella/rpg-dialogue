@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_drag", text = "Mind the bolts of cloth on the floor, {class}. Every one of them will be bandages someday." },
     { id = "g_wool", when = { questActive = TODO_QUEST("A Donation of Wool") }, text = "Wool, is it? Set it on the table and I'll count it in front of you." },
     { id = "g_rune", when = { questDone = TODO_QUEST("A Donation of Runecloth") }, text = "Runecloth from you again, I hope. The healers never stop asking for it." },
-    { id = "g_away", when = { away = 21 }, text = "You've been gone {away}, and the pile's gone down twice in that time. Bandages go fast in a city full of soldiers who think a sparring match isn't finished until somebody bleeds." },
+    { id = "g_away", when = { away = 21 }, text = "The pile's gone down twice in the {away} you've been gone. Bandages go fast in a city full of soldiers who think a sparring match isn't finished until somebody bleeds." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 10 }, text = "Look at you, carrying yourself like a veteran now. I hope you've been bleeding less than you used to, at least." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk on the Drag say you've been helping people out. I'd expect nothing less from someone who knows where the cloth goes." },
   },

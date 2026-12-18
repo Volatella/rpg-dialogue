@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Morbent Fel in the ground and his riders after him, and my farm back, which is the part nobody can give me. Justice is a word for people who still have something to lose, and I've only got the fire." } },
       choices = {
         { text = "Fel will answer for it, by the law and the Light.", next = "BACK", reply = "The law and the Light have had years and done nothing. But if you mean it, I'll take your word for it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Then let me be your vengeance, Sven. No law needed.", next = "BACK", reply = "That's the first honest offer I've had since the riders came. Bring me back his name, and his head if you can.", fx = { align = { order = -1 } } },
+        { text = "Then let me be your vengeance, Sven. No law needed.", next = "BACK", reply = "First honest offer I've had since the riders came. Bring me back his name, and his head if you can.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Sven.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "Darkshire needs the Watch and its laws, or the dark wins.", next = "BACK", reply = "Laws didn't save my family, friend, but I'll not say the Watch is useless. They keep the lamps lit, and that's something.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Every man in Duskwood should look to himself, not the Watch.", next = "BACK", reply = "That's how I've lived since that night, and look where it's got me. A lonely camp and a cold supper.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Every man in Duskwood should look to himself, not the Watch.", next = "BACK", reply = "I've lived that way since that night, and look where it's got me. A lonely camp and a cold supper.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What drove the animals away from your land?", next = "druid_talk", when = { class = "DRUID" } },
         { text = "What happened to your family?", next = "family" },
         { text = "You look like a man who wants something badly.", next = "want" },
@@ -262,7 +262,7 @@ P:NPC {
       },
       choices = {
         { text = "I will.", next = "BACK", reply = "Thank you. I'll read it again tonight, and maybe I'll understand it better in the morning.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "Prayers didn't save her, Sven, so don't let it trouble you.", next = "BACK", reply = "It doesn't, much, but it's the first thing anyone's written about her in years. Leave it with me anyway.", fx = { align = { light = -1 } } },
+        { text = "Prayers didn't save her, Sven, so don't let it trouble you.", next = "BACK", reply = "Not much, no, but it's the first thing anyone's written about her in years. Leave it with me anyway.", fx = { align = { light = -1 } } },
       },
     },
 

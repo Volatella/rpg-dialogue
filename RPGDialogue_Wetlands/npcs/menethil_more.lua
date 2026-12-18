@@ -17,7 +17,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' in one piece, which pleases me. Sit, friend, an' tell me what ye saw, for yer reports are always worth hearin'." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, ye're here, an' in one piece, which pleases me. Sit, friend, an' tell me what ye saw, for yer reports are always worth hearin'." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Report, or move along. The keep's no place for loiterin', an' I'd rather ye loitered somewhere I cannae see." },
     { id = "g_default", text = "Report, or move along. The keep's no place for loiterin', an' the roof leaks on loiterers first." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, an' in one piece, unlike most o' the reports that come down that road." },
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we push now, while they're pulling back.", next = "BACK", reply = "Bold. I'll put it in front o' the captain, though he'll want more swords than we've got.", fx = { align = { order = -1 } } },
-        { text = "Hold the line and let them break on Menethil's walls.", next = "BACK", reply = "That's the captain's view as well. Patience is cheaper than coffins.", fx = { align = { order = 1 } } },
+        { text = "Hold the line and let them break on Menethil's walls.", next = "BACK", reply = "The captain says the same. Patience is cheaper than coffins.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Valstag.", next = "BACK" },
       },
     },
@@ -536,7 +536,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! Pull up a chair, any but the broken one, and tell me what news you have, for I've saved you a beer." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Evenin', friend! Pull up a chair, any but the broken one, and tell me what news you have, for I've saved you a beer." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Pull up a chair if you must, though I'd take the broken one, if I were you. The beer's better than the company today." },
     { id = "g_default", text = "Pull up a chair, friend, and not that one, the leg's gone. The beer's better than the weather, at least." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Any word from across the sea?" },
@@ -623,7 +623,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Tell him I'm well, and that the rain here hasn't stopped since he left, and that he still owes me a cookpot. Tell him to write, too, because if he's alive he's lazy, and lazy I can forgive." } },
       choices = {
-        { text = "I'll carry your words faithfully, word for word.", next = "BACK", reply = "Thank you, from the bottom of my heart. Tell him about the cookpot first; he'll laugh.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll carry your words faithfully, word for word.", next = "BACK", reply = "From the bottom of my heart, bless you. Tell him about the cookpot first; he'll laugh.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll mention it if I pass that way. No promises.", next = "BACK", reply = "Then I'll hope you pass that way. He's a good man, and he'd stand you a drink.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -703,8 +703,8 @@ P:NPC {
         { id = "a_default", text = "Abandon? That's a hard word. He didn't run from anything; he went to build something, and if the old kingdom couldn't hold him, I don't blame him." },
       },
       choices = {
-        { text = "He did right. A new land needed people.", next = "BACK", reply = "That's how I see it, and how James saw it too. I only wish he'd built it a little closer to home.", fx = { align = { order = -1 }, affinity = 2 } },
-        { text = "Lordaeron needed people more. He should have stayed.", next = "BACK", reply = "Maybe so, but Lordaeron's gone, and he'd have gone with it. I'd rather have a brother in Theramore than a grave in the north.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "He did right. A new land needed people.", next = "BACK", reply = "James saw it the same way. I only wish he'd built it a little closer to home.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "Lordaeron needed people more. He should have stayed.", next = "BACK", reply = "Perhaps, but Lordaeron's gone, and he'd have gone with it. I'd rather have a brother in Theramore than a grave in the north.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -808,7 +808,7 @@ P:NPC {
         { id = "xro_default", text = "A cut! I'm wounded, friend, stabbed right through the purse. The fare's the captain's and the passage is your own affair, and I only point the way to Auberdine and let the land sell itself." },
       },
       choices = {
-        { text = "Point the way, then, and I'll pay the captain.", next = "BACK", reply = "That's the spirit, and the captain will thank you for it. Fair winds, friend.", fx = { align = { honor = 1 } } },
+        { text = "Point the way, then, and I'll pay the captain.", next = "BACK", reply = "Good on you, and the captain will thank you for it. Fair winds, friend.", fx = { align = { honor = 1 } } },
         { text = "Every pitch has an angle. I'd like in on yours.", next = "BACK", reply = "An angle? Why, friend, I'm wounded twice in one day! My only angle is the good of the Alliance, and maybe a pint.", fx = { align = { honor = -1 } } },
         { text = "What's dangerous over there?", next = "kalimdor_danger" },
       },
@@ -1169,7 +1169,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I've been saving a spot on the pier for you! The bay's in a giving mood, and so am I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I've been saving a spot on the pier for you! The bay's in a giving mood, and so am I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll teach you, but I won't be sharing my best spot today." },
     { id = "g_default", text = "Come for a lesson? The bay's in a giving mood today, mostly." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Caught anything worth bragging about?" },
@@ -1190,7 +1190,7 @@ P:NPC {
       choices = {
         { text = "A fisherman's tale should be honest, however small the catch.", next = "BACK", reply = "Ha! That's rare in Menethil, friend, and rarer still in this tavern.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A good fish story should grow with every telling.", next = "BACK", reply = "Well, that's half the fun of fishing, though I'd keep it out of the lessons.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Respect the water, and it'll respect your line.", next = "BACK", reply = "That's the way of it exactly, and you'll make a fisherman yet. The water gives back what you give it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Respect the water, and it'll respect your line.", next = "BACK", reply = "Exactly right, and you'll make a fisherman yet. The water gives back what you give it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Luck's for fools. Better bait catches more fish.", next = "BACK", reply = "Better bait helps, I'll grant you, but the old sailors would throw you off the pier for saying it. I've caught nothing for a week with the best bait in Menethil.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1222,7 +1222,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than hunters like to admit, for you've to know where the fish go and when. {pet} would make a fine fishing companion, too, as long as it doesn't jump in after the catch." },
       },
       choices = {
-        { text = "I'll take the patience lesson gladly.", next = "BACK", reply = "That's the spirit, and the fish will thank you for your manners. Watch for the crocs on the far bank, though, because they don't have any.", fx = { align = { order = 1 } } },
+        { text = "I'll take the patience lesson gladly.", next = "BACK", reply = "Good on you, and the fish will thank you for your manners. Watch for the crocs on the far bank, though, because they don't have any.", fx = { align = { order = 1 } } },
         { text = "I prefer prey that runs. Fish don't give much chase.", next = "BACK", reply = "They don't, but they don't bite back either, which is more than I can say for a raptor. Each to his own, I suppose.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1233,7 +1233,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience is a virtue. I'll keep it honest.", next = "BACK", reply = "Honest, is it? Then you'll be the first rogue I've taught who meant it. Sit down, and we'll start.", fx = { align = { honor = 1 } } },
-        { text = "Patience, and a fish that never sees the hook.", next = "BACK", reply = "That's the trick of it, isn't it? A fish that never sees the hook is a fish on my pan. You'll do fine.", fx = { align = { honor = -1 } } },
+        { text = "Patience, and a fish that never sees the hook.", next = "BACK", reply = "There's the trick of it, eh? A fish that never sees the hook is a fish on my pan. You'll do fine.", fx = { align = { honor = -1 } } },
         { text = "What's in the wrecks out there?", next = "wrecks" },
       },
     },
@@ -1467,7 +1467,7 @@ P:NPC {
       },
       choices = {
         { text = "Make me taller, and give me a better sword.", next = "BACK", reply = "Taller, a better sword and a cloak that billows. A song is no place for honesty, friend.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
-        { text = "Sing about the drowned crew. They earned it more.", next = "BACK", reply = "That's a kinder song, and probably a better one. I'll start it over, curse you.", fx = { align = { honor = 1 } } },
+        { text = "Sing about the drowned crew. They earned it more.", next = "BACK", reply = "A kinder song, and probably a better one. I'll start it over, curse you.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you, Camerick.", next = "BACK" },
       },
     },
@@ -1660,7 +1660,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The best, usually, for you'll feed the beast before yourself. {pet} will have to get used to running beside a horse, mind, which some of them never do." },
       },
       choices = {
-        { text = "A beast comes first. I'll care for it well.", next = "BACK", reply = "Good, and that's why I sell to hunters. You lot never ride a horse into a bog for a shortcut.", fx = { align = { honor = 1 } } },
+        { text = "A beast comes first. I'll care for it well.", next = "BACK", reply = "That's why I sell to hunters. You lot never ride a horse into a bog for a shortcut.", fx = { align = { honor = 1 } } },
         { text = "I'll feed it, but I'll ride it as hard as I need.", next = "BACK", reply = "As hard as you need, aye, but no harder. A horse ridden to death is a horse that doesn't carry you home.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1681,7 +1681,7 @@ P:NPC {
         { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "I've heard what you lot ride, and now I've seen what you keep at your heel, and every horse in my paddock has turned its back since you came up the lane. No horse of mine would stand in a stable beside either one, so keep them both well away from my fences." },
       },
       choices = {
-        { text = "Fair. I'd not frighten your herd.", next = "BACK", reply = "Thank you, that's all I ask. My herd's skittish enough without a hellish thing snorting fire at them.", fx = { align = { light = 1 } } },
+        { text = "Fair. I'd not frighten your herd.", next = "BACK", reply = "That's all I ask. My herd's skittish enough without a hellish thing snorting fire at them.", fx = { align = { light = 1 } } },
         { text = "Mine will never tire. Yours will.", next = "BACK", reply = "Never tire, aye, and never love you either. I'll take a tired horse that knows my voice any day.", fx = { align = { light = -1 } } },
         { text = "Is the trade fair, though?", next = "fair" },
       },

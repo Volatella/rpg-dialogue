@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_hello", text = "Mind the ladder; the third rung is a liar. Come up, come up, and don't touch the charts." },
     { id = "g_knife", when = { questActive = TODO_QUEST("The Knife Revealed") }, text = "Ginro sent you with something, I see, and I can guess what he said about my debts." },
     { id = "g_grain", when = { questActive = TODO_QUEST("Morrowgrain to Feathermoon Stronghold") }, text = "More morrowgrain? Set it down gently. I want to know what it is before it knows what I am." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and nobody's cursed you in the meantime. I'd have noticed." },
+    { id = "g_back", when = { metBefore = true }, text = "Still uncursed, I see. I'd have noticed." },
   },
 
   notice = {
@@ -111,7 +111,7 @@ P:NPC {
       big = true,
       lines = { { id = "pm_default", text = "I could, but I've learned to ask first, because people don't always like what their belongings remember. Some say a secret kept is a secret owed; others think the truth should always come out. Which are you?" } },
       choices = {
-        { text = "The truth should always come out, Quintis.", next = "BACK", reply = "Then I will tell you what I see, and I will trust you to carry it gently, because the truth is heavier than it looks.", fx = { align = { order = 1 } } },
+        { text = "The truth should always come out, Quintis.", next = "BACK", reply = "So be it. I will tell you what I see, and I will trust you to carry it gently, because the truth is heavier than it looks.", fx = { align = { order = 1 } } },
         { text = "Some secrets are nobody's business.", next = "BACK", reply = "A wise answer, and one the moon would approve of, so I will keep my hands in my sleeves and leave your things their silence.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -267,7 +267,7 @@ P:NPC {
       big = true,
       lines = { { id = "rh_default", text = "He might be, and I'll keep believing it until I'm shown otherwise. Some here say I should give up the search and spend our scouts on the naga instead." } },
       choices = {
-        { text = "Never leave a comrade behind. Keep searching.", next = "BACK", reply = "Thank you, and Elune bless you for saying it, because I have begun to feel very alone in that conviction.", fx = { align = { honor = 1 } } },
+        { text = "Never leave a comrade behind. Keep searching.", next = "BACK", reply = "Elune bless you for saying it, because I have begun to feel very alone in that conviction.", fx = { align = { honor = 1 } } },
         { text = "The living need those scouts more. Let him go.", next = "BACK", reply = "Perhaps you are right, and the Sentinels say the same, but I cannot stop listening for his footsteps on the road.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

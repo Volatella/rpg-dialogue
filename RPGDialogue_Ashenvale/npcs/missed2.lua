@@ -156,7 +156,7 @@ P:NPC {
         { id = "w_battle2_w1", when = { class = "WARRIOR" }, text = "You are a warrior. Have you ever charged a line? Tell me what it feels like, the moment before. Nobody here will." },
       },
       choices = {
-        { text = "Glory is earned, not sought.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Then I will earn it, and stop seeking. Ertog would say the same." },
+        { text = "Glory is earned, not sought.", next = "BACK", fx = { align = { honor = 1 } }, reply = "Hm. I will earn it, and stop seeking. Ertog would say the same." },
         { text = "Live first. Glory later.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Ha! Spoken like someone who has had their fill of it." },
         { text = "Let's speak of something else, Fahrak.", next = "BACK" },
       },
@@ -646,7 +646,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep your memories. They are part of you.", next = "BACK", reply = "Perhaps. They are all I have left of them, after all.", fx = { align = { light = 1 } } },
-        { text = "Let them go. The past cannot help you now.", next = "BACK", reply = "That is the Society's view, and it is sensible. I am not sure I can.", fx = { align = { light = -1 } } },
+        { text = "Let them go. The past cannot help you now.", next = "BACK", reply = "The Society would say the same, and it is sensible. I am not sure I can.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -739,8 +739,8 @@ P:NPC {
         { id = "x5_grove2_default", text = "I will stand in front of the saws, and they will have to move me. I have not decided if that would be wise or foolish, but I know it would be right." },
       },
       choices = {
-        { text = "Then I'll stand with you.", next = "BACK", reply = "Thank you, friend. The ancestors will remember.", fx = { align = { honor = 1 } } },
-        { text = "The Horde needs the wood, Feran.", next = "BACK", reply = "It does. But not that wood.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll stand with you.", next = "BACK", reply = "The Earth Mother sees it, friend, and the ancestors will remember.", fx = { align = { honor = 1 } } },
+        { text = "The Horde needs the wood, Feran.", next = "BACK", reply = "Wood, yes, but not that wood.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of lighter things.", next = "BACK" },
       },
     },
@@ -754,8 +754,8 @@ P:NPC {
         { id = "h_again2", text = "This fire has a while to burn yet, friend." },
       },
       choices = {
-        { text = "Honoring the ancestors keeps us strong.", next = "BACK", reply = "It does. They watch over us still.", fx = { align = { honor = 1 } } },
-        { text = "The ancestors are dead. The living matter more.", next = "BACK", reply = "Then you have never heard them. Go quietly.", fx = { align = { honor = -1 } } },
+        { text = "Honoring the ancestors keeps us strong.", next = "BACK", reply = "They watch over us still, and they notice who remembers them.", fx = { align = { honor = 1 } } },
+        { text = "The ancestors are dead. The living matter more.", next = "BACK", reply = "You have never heard them, or you would not say so. Go quietly.", fx = { align = { honor = -1 } } },
         { text = "How did you come north with the Horde?", next = "yfer_north" },
         { text = "I'm a hunter. What do the birds tell you?", next = "yfer_hunter", when = { class = "HUNTER" } },
         { text = "What do you watch for out here?", next = "watch" },
@@ -1021,7 +1021,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge has a price.", next = "BACK", fx = { align = { order = 1 } }, reply = "Everything has a price. I simply keep better records than most." },
-        { text = "Some things should stay unknown.", next = "BACK", fx = { align = { order = -1 } }, reply = "That is the pulse talking. It will pass." },
+        { text = "Some things should stay unknown.", next = "BACK", fx = { align = { order = -1 } }, reply = "Your pulse is talking. It will pass." },
         { text = "I have another question for you, Apothecary.", next = "BACK" },
       },
     },
@@ -1101,7 +1101,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, then, and be brief about it." },
       },
       choices = {
-        { text = "The apothecaries' work serves the Dark Lady.", next = "BACK", reply = "It does. Their work will change the world.", fx = { align = { order = 1 } } },
+        { text = "The apothecaries' work serves the Dark Lady.", next = "BACK", reply = "The Dark Lady is well served. Their work will change the world.", fx = { align = { order = 1 } } },
         { text = "The apothecaries are breeding something terrible.", next = "BACK", reply = "Your opinion is noted. Leave.", fx = { align = { order = -1 } } },
         { text = "What did you do in Lordaeron?", next = "ymrd_life" },
         { text = "A fellow Forsaken asks: do you remember your name?", next = "ymrd_forsaken", when = { race = "Scourge" } },

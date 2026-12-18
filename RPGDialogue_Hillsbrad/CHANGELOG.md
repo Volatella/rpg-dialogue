@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.58.0 (2026-12-18): Plain Speech
+- Replies and greetings open in each NPC's own voice instead of stock phrases.
+
 ## 1.57.0 (2026-12-18): Many Mouths
 - Class lines open in each NPC's own voice instead of 'A <class>.'
 

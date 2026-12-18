@@ -2,6 +2,12 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.131.0 (2026-12-18): Plain Speech
+
+- About 1,180 more: NPCs who notice you've been away no longer all say "You've been gone a week, and..." (Salma: "Not a proper meal in a week, by the look of you!"), and replies no longer all start "Then the...".
+- About 2,400 more NPC replies that opened with "Thank you", "It is", "Maybe so" or "Fair enough" now answer in the NPC's own way (Master Gadrin: "De loa see your kindness, child."; Taronn Redfeather: "The Earth Mother sees your mercy, friend.").
+- About 2,350 stock openings are rewritten in each speaker's own voice: NPC replies that began "That is what I...", "That's the spirit" or "That's all I ask", and greetings that began "Back again" (Grimnur Stonebrand: "And have no fish next summer?"; Gregan Brewspewer: "There's my favorite nose!"). Only text inside existing files changed, so /reload is enough.
+
 ## 0.130.0 (2026-12-18): Many Mouths
 
 - About 1,150 returning greetings that opened "You again." now greet you in the NPC's own way (Rexxar: "Misha's ears went up before I saw you."; Cazul: "I know that step."); gruff and suspicious NPCs keep it. About 125 lines no longer name your class twice.

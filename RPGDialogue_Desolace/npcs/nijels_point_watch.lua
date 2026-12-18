@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_default", text = "I'm Corporal Melkins of the Nijel's Point garrison. If you're here about the bounty, I've the ledger right here." },
     { id = "g_active", when = { questActive = TODO_QUEST("Centaur Bounty") }, text = "I need fifteen ears, {class}, from any clan. I'm not fussy, only thorough." },
     { id = "g_done", when = { questDone = TODO_QUEST("Centaur Bounty") }, text = "Your name's in the ledger with a good number beside it. Captain Pentigast reads it every week, you know." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}. Three of the lads on the wall rotated home in that time, and I'm still here, of course." },
+    { id = "g_away", when = { away = 14 }, text = "Three of the lads on the wall rotated home since you left {away} ago, and I'm still here, of course." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You look harder than when you first came up the pass. Desolace does that to everyone, me included." },
   },
 
@@ -147,7 +147,7 @@ P:NPC {
         { id = "gw_default", text = "Their names were in my ledger, and it felt wrong to just strike them out. The Captain says a soldier shouldn't dwell on the dead, and he's probably right, but somebody ought to." },
       },
       choices = {
-        { text = "The dead deserve remembering. Keep going.", next = "BACK", reply = "Thank you, I'll keep at it, and maybe one day somebody will do the same for me.", fx = { align = { order = -1 } } },
+        { text = "The dead deserve remembering. Keep going.", next = "BACK", reply = "I'll keep at it, and maybe one day somebody will do the same for me.", fx = { align = { order = -1 } } },
         { text = "The Captain's right. Duty is for the living.", next = "BACK", reply = "He probably is, and I'll keep the ledger for the living, but I'll keep a page at the back for the dead.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -287,7 +287,7 @@ P:NPC {
         { id = "ss_default", text = "Some of the priestesses say Elune's mercy reaches even them, and I have never seen it reach one. Vyletongue has had ten thousand years to repent, and he has spent them poisoning caves." },
       },
       choices = {
-        { text = "Then show him no mercy. Destroy him.", next = "BACK", reply = "That is my wish too, and I would see it done, though the priestesses would frown at me for saying so.", fx = { align = { light = -1 } } },
+        { text = "Then show him no mercy. Destroy him.", next = "BACK", reply = "I wish it too, and I would see it done, though the priestesses would frown at me for saying so.", fx = { align = { light = -1 } } },
         { text = "Elune's mercy shouldn't have limits.", next = "BACK", reply = "Perhaps it shouldn't, and perhaps I am too bitter to understand, but I have seen what he did to the caves.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -318,7 +318,7 @@ P:NPC {
       },
       choices = {
         { text = "They were born wrong. They're not to blame.", next = "BACK", reply = "Marandis would agree with you, and perhaps you are both kinder than I am, but I have seen the bodies.", fx = { align = { honor = 1 } } },
-        { text = "Murder is murder. Their blood answers for it.", next = "BACK", reply = "That is my view, though it grieves me to hold it, because they are the children of a keeper.", fx = { align = { honor = -1 } } },
+        { text = "Murder is murder. Their blood answers for it.", next = "BACK", reply = "I hold the same view, though it grieves me, because they are the children of a keeper.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -531,7 +531,7 @@ P:NPC {
     hippo_home = {
       lines = { { id = "hippo_home_d", text = "They remember, though they were hatched far from there. A hippogryph flying south over Desolace calls for trees that aren't there, and I think that is the saddest sound I know." } },
       choices = {
-        { text = "Then Feathermoon must comfort them.", next = "BACK", reply = "It does. They fly faster on the southern route, and I don't need to ask why." },
+        { text = "Then Feathermoon must comfort them.", next = "BACK", reply = "They seem to. They fly faster on the southern route, and I don't need to ask why." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -583,7 +583,7 @@ P:NPC {
       },
       choices = {
         { text = "Send the archers. Clear the skies.", next = "BACK", reply = "Archers would clear them, perhaps, but my birds would never trust the sky again, and I'd rather they did.", fx = { align = { order = 1 } } },
-        { text = "Keep the birds out of the fighting.", next = "BACK", reply = "Thank you, friend, that's exactly what I say, and the birds would agree if they could talk.", fx = { align = { order = -1 } } },
+        { text = "Keep the birds out of the fighting.", next = "BACK", reply = "That's exactly what I say, friend, and the birds would agree if they could talk.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

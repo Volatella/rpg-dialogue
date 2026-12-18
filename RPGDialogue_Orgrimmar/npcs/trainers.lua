@@ -16,7 +16,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. You stand like you belong in the Valley. Good." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You there. Feet apart, chin down, and don't make me tell you twice, because I won't be gentle the second time." },
     { id = "g_hi", text = "Into the Valley of Honor, are you? Then stand like you mean it." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I'll wager your arms have gone soft. Pick up a blade and show me I'm wrong." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away}, and I'll wager your arms have gone soft. Pick up a blade and show me I'm wrong." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "When you first came to my yard you were all elbows, and now look at you. Somebody's been knocking you around out there, and it's done you good." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made somebody in the city back down without throwing a punch. That's a warrior's trick too, though I still prefer the punch." },
   },
@@ -53,7 +53,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not the axe, and not the rage, though the Horde has plenty of both. The demon blood gave our fathers rage without end and it nearly killed us all, so I teach control first, and the warriors who learn it live long enough to teach the next ones." } },
       choices = {
-        { text = "Control first. Rage is a tool, not a master.", next = "BACK", reply = "That's the first lesson and the hardest. Half my recruits never learn it, and the other half learn it bleeding.", fx = { align = { order = 1 } } },
+        { text = "Control first. Rage is a tool, not a master.", next = "BACK", reply = "Control is the first lesson and the hardest. Half my recruits never learn it, and the other half learn it bleeding.", fx = { align = { order = 1 } } },
         { text = "Rage won the old wars. I'll let it run free.", next = "BACK", reply = "Free, like our fathers' rage, and look where it took them. Learn control, or don't come back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
         { id = "wc_troll", when = { race = "Troll" }, text = "That reaching the enemy first chooses the fight, and you trolls already knew it from hunting in the islands. Charge in, open them up with a rend, and let them bleed while you laugh at them, if you must laugh." },
       },
       choices = {
-        { text = "I charge first so my brothers don't have to.", next = "w_road", reply = "That's the right reason, and it's rarer than you'd think. Most charge first because they want the songs.", fx = { align = { honor = 1 } } },
+        { text = "I charge first so my brothers don't have to.", next = "w_road", reply = "The right reason, and rarer than you'd think. Most charge first because they want the songs.", fx = { align = { honor = 1 } } },
         { text = "I charge first because the first kill is mine.", next = "w_road", reply = "First into every ambush too, I'd wager. Learn to want the right thing before the wrong one kills you.", fx = { align = { honor = -1 } } },
         { text = "Back to the road.", next = "w_road" },
       },
@@ -195,7 +195,7 @@ P:NPC {
     w_fray2 = {
       lines = { { id = "wf2_default", text = "Neither did I, the first time, but he's fair, and he's never cared what banner a fighter carries onto his grate. After the camps, I'll take a fair human over a crooked orc, and so should you." } },
       choices = {
-        { text = "A fair judge is a fair judge, whatever his blood.", next = "w_road", reply = "That's how the Warchief thinks, and it's why he's Warchief and I'm teaching grunts.", fx = { align = { order = -1 } } },
+        { text = "A fair judge is a fair judge, whatever his blood.", next = "w_road", reply = "The Warchief thinks the same, and it's why he's Warchief and I'm teaching grunts.", fx = { align = { order = -1 } } },
         { text = "Humans built the camps. I won't forget that.", next = "w_road", reply = "Don't forget it, then, but don't let it lose you a lesson either.", fx = { align = { order = 1 } } },
         { text = "Back to the road.", next = "w_road" },
       },
@@ -265,7 +265,7 @@ P:NPC {
         { id = "h_warrior", when = { class = "WARRIOR" }, text = "Another warrior come for lessons? Good, because the Horde can never have enough strong arms." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A druid on my training ground? Fine, because a tauren in bear form hits harder than most of my students, and I'm not too proud to say so." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman on my training ground! The Warchief swings the Doomhammer and calls the storm with the same arm, so don't tell me your kind are too soft for real fighting." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Back again, warrior? Show me your stance before you say a word, because your feet tell me more than your mouth ever will." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Warrior! Show me your stance before you say a word, because your feet tell me more than your mouth ever will." },
         { id = "h_orcwar", when = { race = "Orc", class = "WARRIOR" }, text = "An orc with an axe, come to the Valley of Honor. Your father's generation fought with demon fire in their blood, so you'll fight better than they did, or I'll know the reason why." },
         { id = "h_trollwar", when = { race = "Troll", class = "WARRIOR" }, text = "A Darkspear warrior! Vol'jin's people fight loose and laughing, and I'll make you fight tight and grim as well, and then nothing in Kalimdor will stand against you." },
         { id = "h_taurwar", when = { race = "Tauren", class = "WARRIOR" }, text = "A tauren in my yard, and the ground shakes to prove it. Cairne's people repaid our help a hundred times over, so I'll teach you as hard as I teach my own." },
@@ -341,7 +341,7 @@ P:NPC {
     { id = "g_hi", text = "Mind the beasts. Most of them bite, and the rest are thinking about it." },
     { id = "g_hunter", when = { class = "HUNTER", pet = { type = "Beast" } }, text = "Bring {pet} in where I can see it. I'll judge the beast first and you after, the same as always." },
     { id = "g_nopet", when = { class = "HUNTER", minLevel = 12, ["not"] = { pet = { type = "Beast" } } }, text = "A hunter walking in alone. Either your beast is with the stable master or you've lost it, and I'd like to know which before we talk." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and you came back smelling of somewhere I haven't hunted. Come and tell me where." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away}, and you came back smelling of somewhere I haven't hunted. Come and tell me where." },
   },
   start = "hello",
   nodes = {
@@ -369,7 +369,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "I'd trust anyone with steady hands and a calm voice, and most priests have both. The beasts can tell who means them well, and they know it long before my new hunters do." } },
       choices = {
         { text = "A wounded beast deserves the same care as any grunt.", next = "BACK", reply = "It's good to hear a priest say so. My students drag their beasts to me half dead, and I'm no healer.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I heal the Horde first, Ormak, and beasts after.", next = "BACK", reply = "Fair enough, the Horde first. But the beasts are part of the Horde too, in their way.", fx = { align = { light = -1 } } },
+        { text = "I heal the Horde first, Ormak, and beasts after.", next = "BACK", reply = "The Horde first, then. But the beasts are part of the Horde too, in their way.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "With food, with patience and with your own voice, every day, until it knows yours from any other. Your {pet} looks well kept, which is good, because I judge my students by their beasts more than by their aim." },
       },
       choices = {
-        { text = "A beast is my partner. I'll earn its trust.", next = "BACK", reply = "That's the hunter's way. It'll trust you back, in time, though cats take longer than wolves.", fx = { align = { honor = 1 } } },
+        { text = "A beast is my partner. I'll earn its trust.", next = "BACK", reply = "Good, earn it. It'll trust you back, in time, though cats take longer than wolves.", fx = { align = { honor = 1 } } },
         { text = "A beast obeys, or it goes back to the wild.", next = "BACK", reply = "Then it'll go back to the wild, and you'll be left with nothing. Earn its trust.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -441,8 +441,8 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The same way I judge a hunter's beast, by whether it fights well and trusts you, and yours hasn't looked at you once since you walked in. Keep it fed and keep it leashed, and get it away from my students' pets, because you can see them all pressed against the far wall." },
       },
       choices = {
-        { text = "I'll keep it leashed and away from your pets.", next = "BACK", reply = "Thank you. The last imp in my yard set a student's cat on fire, and she still hasn't forgiven me.", fx = { align = { order = 1 } } },
-        { text = "What serves me goes wherever I send it.", next = "BACK", reply = "Then it doesn't go near my students' pets, or we'll have words. Keep it close.", fx = { align = { order = -1 } } },
+        { text = "I'll keep it leashed and away from your pets.", next = "BACK", reply = "Good. The last imp in my yard set a student's cat on fire, and she still hasn't forgiven me.", fx = { align = { order = 1 } } },
+        { text = "What serves me goes wherever I send it.", next = "BACK", reply = "It doesn't go near my students' pets, or we'll have words. Keep it close.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -512,7 +512,7 @@ P:NPC {
     o_badlands = {
       lines = { { id = "obd_default", text = "In the Badlands there's a mountain cat the hunters call Broken Tooth, and he strikes quicker than any beast I've ever seen, so quick that some hunters say he's the best companion in the world. The road there is long and full of ogres, so be past forty before you go looking." } },
       choices = {
-        { text = "A swift beast is worth any journey.", next = "o_road", reply = "Then go and find him, and send me word of it. I've wanted to see that cat since before you were born.", fx = { align = { order = -1 } } },
+        { text = "A swift beast is worth any journey.", next = "o_road", reply = "Find him, and send me word of it. I've wanted to see that cat since before you were born.", fx = { align = { order = -1 } } },
         { text = "My beast has bled beside me. I'll not trade it.", next = "o_road", reply = "Good. Broken Tooth is a fast cat, but he's never once guarded your back, and yours has.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Back to the road.", next = "o_road" },
       },
@@ -673,7 +673,7 @@ P:NPC {
       choices = {
         { text = "I master the fel so it never masters our people again.", next = "BACK", reply = "Then I'll watch you, and I'll hope you're telling the truth. Master it, and never let it master you.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Power is power. Your spirits never freed us from the camps.", next = "BACK", reply = "The spirits didn't free us, but they waited for us, which is more than the fel ever did. Go, warlock.", fx = { align = { light = -1, order = -1 }, affinity = -1 } },
-        { text = "You're right; I'll leave the fel behind when I can.", next = "BACK", reply = "Then the spirits may yet come back to you, as they came back to us. I'll be glad to see it.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "You're right; I'll leave the fel behind when I can.", next = "BACK", reply = "The spirits may yet come back to you, as they came back to us. I'll be glad to see it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Watch me, then. I'm not Gul'dan's and I'm not the Blade's.", next = "prej_kardris_calm", fx = { affinity = 1 } },
         { text = "Were there warlocks in the camps too?", next = "prej_kardris_why" },
       },
@@ -722,7 +722,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "The spirits are not jealous, as the demons were; they ask only that we listen and give back what we take. Your prayers may go to the loa or to something in the shadow, but if they mend what was broken, the elements will not think less of you for it." } },
       choices = {
         { text = "Then the spirits and I want the same thing.", next = "BACK", reply = "We do, and the elements will welcome you for it. The Barrens alone could use a hundred of you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My prayers answer to me, not the elements.", next = "BACK", reply = "Then the elements will let you be, as long as you mend. That's all they ask.", fx = { align = { light = -1 } } },
+        { text = "My prayers answer to me, not the elements.", next = "BACK", reply = "The elements will let you be, as long as you mend. That's all they ask.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1021,7 +1021,7 @@ P:NPC {
     plague = {
       lines = { { id = "pl_default", text = "Kel'Thuzad's cult gave you the plague, and now you take up the craft that cult was built on. I don't pity you; I envy you a little, because you've seen the end of this road already and came back to walk it with your eyes open." } },
       choices = {
-        { text = "I walk it to burn the Scourge.", next = "BACK", reply = "Then the Dark Lady chose her warlocks well. Burn them thoroughly, and I'll teach you how." },
+        { text = "I walk it to burn the Scourge.", next = "BACK", reply = "The Dark Lady chose her warlocks well. Burn them thoroughly, and I'll teach you how." },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },

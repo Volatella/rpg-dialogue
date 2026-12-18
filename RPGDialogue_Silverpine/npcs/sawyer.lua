@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and holding that bow just the way I showed you. Come and try the new draw I've been stringing." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at you, holding that bow just the way I showed you. Come and try the new draw I've been stringing." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll string your bow and take your coin, but keep your hands well away from my drying rack." },
     { id = "g_shop", text = "Bows, strings and arrows, all made here, and all made properly. Mind the drying rack behind you." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Let me see how you've been holding that bow, because I can always tell." },

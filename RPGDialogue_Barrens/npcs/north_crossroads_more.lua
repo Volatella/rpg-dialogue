@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "hu_default", text = "That's the danger in it. The orcs who called on fel fire wanted power and got it, and look what it cost us, so a shaman must want the flame and still know when to let it go." } },
       choices = {
         { text = "Wanting power isn't wrong. I'll want it.", next = "BACK", reply = "Then want it, but know that the Horde once wanted it too, and we nearly drowned in it. Your hunger will be tested, and I hope it serves you better than ours served us.", fx = { align = { light = -1 } } },
-        { text = "I'll learn to let it go, before it takes me.", next = "BACK", reply = "That is the harder lesson, and you've said it before the flame taught you why. Hold to it when the fire roars loudest, because that's when it will ask you for everything.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll learn to let it go, before it takes me.", next = "BACK", reply = "Letting go is the harder lesson, and you've said it before the flame taught you why. Hold to it when the fire roars loudest, because that's when it will ask you for everything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -160,7 +160,7 @@ P:NPC {
       lines = { { id = "fl_default", text = "Some come back from the mountaintop burned and angry, and I sit them by this fire until the anger goes. A few never climb at all, and that's no shame, because the earth will still answer them. The fire only wants those it can trust." } },
       choices = {
         { text = "And the ones who want it too much?", next = "fail2" },
-        { text = "Fire trusting anyone sounds dangerous.", next = "BACK", reply = "It is, and that's why I choose my students carefully. Fire forgives nothing." },
+        { text = "Fire trusting anyone sounds dangerous.", next = "BACK", reply = "Dangerous, yes, and that's why I choose my students carefully. Fire forgives nothing." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

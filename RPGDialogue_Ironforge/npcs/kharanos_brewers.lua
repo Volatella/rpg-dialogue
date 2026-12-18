@@ -444,7 +444,7 @@ P:NPC {
     dwarf = {
       lines = { { id = "dw_default", text = "Then ye're the first today tae offer any. Folk come down, look at the barrels, look at me, an' laugh, but a dwarf knows there's nothin' funny in it at all." } },
       choices = {
-        { text = "I'll drink one for you upstairs.", next = "BACK", reply = "That's the cruellest kindness I've ever been offered, an' I'll take it. Make it a Thunder Ale.", fx = { affinity = 1 } },
+        { text = "I'll drink one for you upstairs.", next = "BACK", reply = "Cruellest kindness I've ever been offered, an' I'll take it. Make it a Thunder Ale.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -475,7 +475,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite taster! Come here, come here, I've a new batch that's almost good enough tae make ye weep, an' I want ye first." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'd offer ye a taste, but ye pulled a face at the last one, an' I've no' forgotten it." },
     { id = "g_default", text = "Ah, a visitor! Have ye ever tasted a stout so good it made ye weep? No? Neither have I, but I mean to brew one." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I'm closer, I swear it. Taste this. No, wait, don't, it's not ready." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are! I'm closer, I swear it. Taste this. No, wait, don't, it's not ready." },
   },
 
   notice = {
@@ -627,7 +627,7 @@ P:NPC {
       big = true,
       lines = { { id = "st_default", text = "Dangerous, aye, so I'd not go myself, an' that's why I'm askin' ye. I'd buy it off them if they'd trade, but the Frostmane would sooner put a spear in a dwarf than sell him anythin', so borrowin' it from their baskets is the only way." } },
       choices = {
-        { text = "They're trolls. Take what you need from them.", next = "BACK", reply = "That's the spirit, an' the Frostmane would do the same tae us without blinkin', so fetch me a basketful an' I'll name the first barrel after ye.", fx = { align = { light = -1 }, learn = { "frostmane" } } },
+        { text = "They're trolls. Take what you need from them.", next = "BACK", reply = "Aye, an' the Frostmane would do the same tae us without blinkin', so fetch me a basketful an' I'll name the first barrel after ye.", fx = { align = { light = -1 }, learn = { "frostmane" } } },
         { text = "It's their sacred plant. Stealing it is wrong.", next = "BACK", reply = "Och, I hadnae thought o' it like that, an' now I'll feel guilty every sip, though I'm no' sure I'll feel guilty enough tae give up the stout.", fx = { align = { light = 1 }, learn = { "frostmane" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -732,7 +732,7 @@ P:NPC {
       },
       choices = {
         { text = "Test it. Waiting helps no one down there.", next = "BACK", reply = "I know, I know, and I'll tell Razzle you agreed with him, which will make him insufferable for a week.", fx = { align = { light = -1 } } },
-        { text = "Take your time. A bad cure could be worse than none.", next = "BACK", reply = "Thank you, that's precisely the worry, though I suspect Razzle would call it an excuse with a monocle on.", fx = { align = { light = 1 } } },
+        { text = "Take your time. A bad cure could be worse than none.", next = "BACK", reply = "That's precisely the worry, though I suspect Razzle would call it an excuse with a monocle on.", fx = { align = { light = 1 } } },
         { text = "I couldn't make that choice either.", next = "BACK" },
       },
     },

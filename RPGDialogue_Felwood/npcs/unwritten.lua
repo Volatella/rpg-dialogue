@@ -173,7 +173,7 @@ P:NPC {
     third = "{name} honoured Elder Nightwind in Felwood at the Lunar Festival.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back, traveller, and even this poisoned wood seems a little gentler for it. Be welcome, friend." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, traveller, and even this poisoned wood seems a little gentler for it. Be welcome, friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The forest weeps around us, as always, and I would ask you not to add to its sorrows." },
     { id = "g_default", text = "Be welcome, traveller, though this is no glad place to meet. The forest weeps around us." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Another year turned and another festival come. Even in this poisoned wood, the ancestors find their way to those who remember them." },
@@ -262,7 +262,7 @@ P:NPC {
     council = {
       lines = { { id = "c_default", text = "Warlocks who serve the Burning Legion, the same who once raised the Horde for war. They hide in the ruins of Jaedenar and call more demons to them." } },
       choices = {
-        { text = "They must be destroyed, every one.", next = "BACK", reply = "Then go with strength, and with friends.", fx = { align = { honor = 1 } } },
+        { text = "They must be destroyed, every one.", next = "BACK", reply = "Go with strength, and with friends.", fx = { align = { honor = 1 } } },
         { text = "Better to avoid them entirely.", next = "BACK", reply = "Perhaps. But they will not avoid you.", fx = { align = { honor = -1 } } },
       },
     },
@@ -322,7 +322,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you see her, at the festival?", next = "w_love2" },
-        { text = "I'm sorry.", next = "BACK", reply = "Thank you, child. It was a long time ago, though it never feels so at the festival." },
+        { text = "I'm sorry.", next = "BACK", reply = "You are kind, child. It was a long time ago, though it never feels so at the festival." },
       },
     },
     w_love2 = {
@@ -412,7 +412,7 @@ P:NPC {
     rakaiah = {
       lines = { { id = "ra_default", text = "A satyr-loving warlock who thinks pain is a form of conversation. She cut Trey down and kept his weapon like a trophy. I want her dead, and I'm not ashamed to say it." } },
       choices = {
-        { text = "Vengeance is a fair price for what she did.", next = "BACK", reply = "Then we understand each other.", fx = { align = { honor = -1 } } },
+        { text = "Vengeance is a fair price for what she did.", next = "BACK", reply = "We understand each other.", fx = { align = { honor = -1 } } },
         { text = "Justice, not vengeance. Let it be clean.", next = "BACK", reply = "Clean or messy, I just want it done.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

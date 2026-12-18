@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your beast's been fed and grumbling. Wipe your boots and come under the roof, friend." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your beast's been fed and grumbling. Wipe your boots and come under the roof, friend." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Wipe your boots, say what you need, and keep your voice down, because the beasts don't like you." },
     { id = "g_default", text = "Wipe your boots before you come under my roof, because this is the only dry straw in the whole swamp and I mean to keep it that way." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Your beast's been fed and grumbling, which is how I like them." },
@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "What if it won't let me near the wound?", next = "x8_hurt2" },
-        { text = "Beasts first, then yourself. That's sound.", next = "BACK", reply = "It is, though the beast won't always thank you for it. If it won't let you near the wound, sit with it and say nothing until it does." },
+        { text = "Beasts first, then yourself. That's sound.", next = "BACK", reply = "Sound enough, though the beast won't always thank you for it. If it won't let you near the wound, sit with it and say nothing until it does." },
       },
     },
     x8_hurt2 = {
@@ -415,7 +415,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've thread, flux and dye fresh off the long road, and you're the first to see it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I've thread, flux and dye fresh off the long road, and you're the first to see it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Everything here came a long way and the price knows it, so don't waste my time haggling." },
     { id = "g_default", text = "Thread, flux, dye, salt and needles, and all of it came a long way to get here, so the prices know it." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! You'll be wanting more of the same, I suppose, and I've got it, at the same price as last time, near enough." },
@@ -556,7 +556,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listening, and I'm counting." },
       },
       choices = {
-        { text = "Goods carried this far deserve a fair price, not a gouging one.", next = "BACK", reply = "That's the balance I try to strike, and it's harder than it sounds out here.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Goods carried this far deserve a fair price, not a gouging one.", next = "BACK", reply = "The balance I try to strike, and it's harder than it sounds out here.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Nobody else out here sells thread, so name your price.", next = "BACK", reply = "I could, and then the caravans would stop coming, and nobody would sell anything at all.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What have you got?", next = "BUSINESS" },
         { text = "Where did an orc learn to haggle like you do?", next = "bn_learn" },
@@ -599,7 +599,7 @@ P:NPC {
       big = true,
       lines = { { id = "pr_default", text = "Follow that thread back with me: across the sea, down the coast, through the jungle and up the swamp road, with a toll on every leg. I could sell cheaper, I suppose, if I didn't want to eat." } },
       choices = {
-        { text = "A merchant has a right to his margin. Charge what you must.", next = "BACK", reply = "Thank you. You'd be amazed how many grunts think thread grows on trees in the swamp.", fx = { align = { honor = -1 } } },
+        { text = "A merchant has a right to his margin. Charge what you must.", next = "BACK", reply = "Finally. You'd be amazed how many grunts think thread grows on trees in the swamp.", fx = { align = { honor = -1 } } },
         { text = "The Horde's soldiers shouldn't pay a merchant's margin.", next = "BACK", reply = "They shouldn't, and I'd lower it if the tolls came down. Take it up with the trolls on the coast, not me.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

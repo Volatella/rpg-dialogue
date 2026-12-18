@@ -15,10 +15,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye've kept yer kit in fair order! Bring it here, friend, an' I'll give it the care it deserves." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've kept yer kit in fair order! Bring it here, friend, an' I'll give it the care it deserves." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand clear o' the anvil. I own every blow I strike, an' I'm no' inclined tae strike any for you today." },
     { id = "g_default", text = "Stand clear o' the anvil, unless ye've somethin' that needs hittin'. Most folk who come up this cliff do." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' I can hear yer buckles rattlin' from here, so ye've been usin' that kit hard. Good, for that's what it's for." },
+    { id = "g_back", when = { metBefore = true }, text = "I can hear yer buckles rattlin' from here, so ye've been usin' that kit hard. Good, for that's what it's for." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I'd wager ye've no' oiled a thing since. Let's have a look at the damage, then." },
   },
 
@@ -81,7 +81,7 @@ P:NPC {
       },
       choices = {
         { text = "Then take the seams from them.", next = "BACK", reply = "Aye, an' I'd swing the first pick if I thought we'd keep them. But the Firelord's people would be up the cliff by nightfall, so we bide.", fx = { align = { order = -1 } } },
-        { text = "Better to dig honest ore than start a war for it.", next = "BACK", reply = "That's the Brotherhood's way, an' it's kept us breathin'. I'll no' pretend I don't dream o' those seams, though.", fx = { align = { order = 1 } } },
+        { text = "Better to dig honest ore than start a war for it.", next = "BACK", reply = "The Brotherhood's way, an' it's kept us breathin'. I'll no' pretend I don't dream o' those seams, though.", fx = { align = { order = 1 } } },
         { text = "Who's Scrange?", next = "thorium_scrange" },
       },
     },
@@ -346,7 +346,7 @@ P:NPC {
         { id = "sf_default", text = "With what, a dozen smiths an' a blind lookout? If we stormed the Cauldron, the Firelord's people would come up the cliff after us, an' then there'd be no Point an' no Brotherhood, only more slaves." },
       },
       choices = {
-        { text = "Then you wait, and save the ones you can.", next = "BACK", reply = "That's the plan, an' it's a slow one, but it's the only one that doesnae end in more chains. Every one we save counts.", fx = { align = { order = 1 } } },
+        { text = "Then you wait, and save the ones you can.", next = "BACK", reply = "Slow, aye, but it's the only plan that doesnae end in more chains. Every one we save counts.", fx = { align = { order = 1 } } },
         { text = "Waiting is how slaves stay slaves. Someone has to strike.", next = "BACK", reply = "Aye, an' I've thought it in my cups. But I'll no' throw away the Point on a bad night's courage.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

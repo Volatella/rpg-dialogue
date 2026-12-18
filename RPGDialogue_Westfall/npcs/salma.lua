@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_welcome", text = "Come in, come in! There's always a pot on." },
     { id = "g_stew", when = { questActive = TODO_QUEST("Westfall Stew") }, text = "Here on stew business? Good, because the pot's getting impatient." },
     { id = "g_after", when = { questDone = TODO_QUEST("Westfall Stew") }, text = "There's my stew-gatherer! Sit down and eat something, you're far too thin." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and you look like you've not had a proper meal the whole time! Sit down, because the pot's on." },
+    { id = "g_away", when = { away = 14 }, text = "Not a proper meal in {away}, by the look of you! Sit down, because the pot's on." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "My, you've grown broad since you were fetching murloc eyes for my stew. It must have been the stew, whatever you tell me." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the neighbours has been saying lovely things about you, and I told them you've always eaten your stew without complaining." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk round the farms, and that warms me better than any stove. Come in and let me feed you for it." },
@@ -101,7 +101,7 @@ P:NPC {
         { id = "xrogue_more1", text = "If you're asking whether I'd feed you, the answer's the same, and I'll not ask where you've been." },
       },
       choices = {
-        { text = "Then your rule is a good one, and I'll respect it.", next = "BACK", reply = "Thank you, dear, and I can tell you mean it. Mind you wipe your feet on the way in.", fx = { align = { honor = 1 } } },
+        { text = "Then your rule is a good one, and I'll respect it.", next = "BACK", reply = "I can tell you mean it, dear. Mind you wipe your feet on the way in.", fx = { align = { honor = 1 } } },
         { text = "Fill them up, then. It makes them easier to rob.", next = "BACK", reply = "Oh, you cheeky thing, I've a wooden spoon for talk like that. Eat your stew and behave.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Salma.", next = "BACK" },
       },
@@ -110,7 +110,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every one that comes by, and some twice a day, and they never say no to seconds. A fighter on an empty belly is no use to anyone, so I feed them, and they keep the thieves off my doorstep." } },
       choices = {
-        { text = "I'll eat, and I'll keep the thieves away.", next = "BACK", reply = "That's a fair trade, and you'll get the best of it. Seconds are on the stove, dear.", fx = { align = { honor = 1 } } },
+        { text = "I'll eat, and I'll keep the thieves away.", next = "BACK", reply = "A fair trade, and you'll get the best of it. Seconds are on the stove, dear.", fx = { align = { honor = 1 } } },
         { text = "I'll eat, but the thieves aren't my problem.", next = "BACK", reply = "Then eat, dear, and I'll feed the ones who do care. A full belly might change your mind.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "They chose the mask. They're not our lads anymore.", next = "BACK",
-          reply = "Maybe so, and Saldean would agree with you over his pitchfork. I'll still feed the hungry one who comes down from the hills at night, and I'll not stop.",
+          reply = "Could be, and Saldean would agree with you over his pitchfork. I'll still feed the hungry one who comes down from the hills at night, and I'll not stop.",
           fx = { align = { light = -1 } } },
         { text = "Then I'll tell them otherwise in the city, Salma.", next = "BACK",
           reply = "Would you? Tell them about the stew, too, because nobody ever believes a farmer about the soup.",
@@ -416,7 +416,7 @@ P:NPC {
     priest_church = {
       lines = { { id = "pc_default", text = "Not since the roads went bad, so I pray at the stove. The Light knows where to find me; it's always warm here." } },
       choices = {
-        { text = "It does, and the Light always finds the warm places first.", next = "BACK", reply = "That's a sweet thing to say, dear, and I'll believe it. The stove's always on.", fx = { align = { light = 1 } } },
+        { text = "It does, and the Light always finds the warm places first.", next = "BACK", reply = "Oh, how sweet, dear, and I'll believe it. The stove's always on.", fx = { align = { light = 1 } } },
         { text = "Warm or not, I doubt the Light looks in kitchens.", next = "BACK", reply = "Well, I doubt you've looked in many kitchens, dear. The Light's been in mine every morning.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

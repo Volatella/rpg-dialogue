@@ -167,7 +167,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Elune-adore, friend! Tell me what you mean to catch, and I'll find you the very best hooks." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Tackle. Tell me what you mean to catch, and I'll sell you what you need. No more." },
     { id = "g_default", text = "Elune-adore, {class}. If you have come for tackle, tell me first what you mean to catch, and I will save you the price of three things you do not need." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I hope with a tale of the one that did not get away." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, and I hope you bring a tale of the one that did not get away." },
   },
   notice = {
     { id = "n_fisher", cat = "craft", when = { profession = "Fishing" },
@@ -306,7 +306,7 @@ P:NPC {
         { id = "yysav_naga_d", text = "Things with too many teeth and no eyes, by the look of what they leave on my hooks. The Sentinels want to drive the naga off the island entirely, but the naga were here before us, and I am not sure the sea is ours to claim." },
       },
       choices = {
-        { text = "Drive them off. The island is ours now.", next = "BACK", reply = "That is the General's answer, and I will not argue it. I only wonder.", fx = { align = { order = 1 } } },
+        { text = "Drive them off. The island is ours now.", next = "BACK", reply = "The General would say so, and I will not argue it. I only wonder.", fx = { align = { order = 1 } } },
         { text = "Leave them be. The sea is theirs too.", next = "BACK", reply = "Yes, I think so. Brannock thinks so too, though he will not say it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -399,8 +399,8 @@ P:NPC {
         { id = "h_again2", text = "Folding can wait. Talk freely." },
       },
       choices = {
-        { text = "Fine cloth has its place, even among soldiers.", next = "BACK", reply = "It does. The Sentinels need it more than they admit.", fx = { align = { order = 1 } } },
-        { text = "Silk is useless in a war.", next = "BACK", reply = "Then go and buy mail. You will be hot, and miserable.", fx = { align = { order = -1 } } },
+        { text = "Fine cloth has its place, even among soldiers.", next = "BACK", reply = "The Sentinels need it more than they admit.", fx = { align = { order = 1 } } },
+        { text = "Silk is useless in a war.", next = "BACK", reply = "Buy mail, then. You will be hot, and miserable.", fx = { align = { order = -1 } } },
         { text = "What did you weave in Ashenvale?", next = "ydul_ash" },
         { text = "My cloth needs your oils. Tell me how.", next = "ydul_tailor", when = { profession = "Tailoring" } },
         { text = "Who buys robes in a garrison?", next = "who" },
@@ -483,7 +483,7 @@ P:NPC {
         { id = "yydul_why_d", text = "Beauty was the first step they took toward ruin, and we should not forget it. The young ones call me old-fashioned, and they are right. But I have seen what pride in beautiful things can do to a people." },
       },
       choices = {
-        { text = "You're right. Some beauty is dangerous.", next = "BACK", reply = "Thank you. I feel very old when I say it, and very sure.", fx = { align = { light = 1 } } },
+        { text = "You're right. Some beauty is dangerous.", next = "BACK", reply = "I feel very old when I say it, and very sure.", fx = { align = { light = 1 } } },
         { text = "A pattern is only a pattern. Teach them.", next = "BACK", reply = "Perhaps you are right, and I am frightened of thread. I will think on it.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -519,7 +519,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend. Tell me where you're bound, and I'll make sure you leave with everything." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Tell me where you're bound, and I'll tell you what you lack. That is all." },
     { id = "g_default", text = "Well met, {class}. Tell me where in Feralas you are bound, and I will tell you what you have forgotten to pack." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back whole, so you must have packed well. What have you run short of?" },
+    { id = "g_back", when = { metBefore = true }, text = "In one piece, I see, so you must have packed well. What have you run short of?" },
   },
   notice = {
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
@@ -555,7 +555,7 @@ P:NPC {
       choices = {
         { text = "Into the highlands, after the Gordunni.", next = "BACK", reply = "Then take extra water and a second bowstring. The ogres do not stop to let you restring.", fx = { trait = { brave = 1 } } },
         { text = "To Dire Maul, to see what's left of Eldre'Thalas.", next = "x8_bound2" },
-        { text = "I'd rather not say.", next = "BACK", reply = "Then I will pack for anything, which costs you more.", fx = { trait = { discreet = 1 } } },
+        { text = "I'd rather not say.", next = "BACK", reply = "Fine. I will pack for anything, which costs you more.", fx = { trait = { discreet = 1 } } },
       },
     },
     x8_bound2 = {
@@ -576,7 +576,7 @@ P:NPC {
         { id = "h_again2", text = "I am listening while I count." },
       },
       choices = {
-        { text = "Good order keeps travelers alive.", next = "BACK", reply = "It does. Feralas forgives no carelessness.", fx = { align = { order = 1 } } },
+        { text = "Good order keeps travelers alive.", next = "BACK", reply = "Feralas forgives no carelessness.", fx = { align = { order = 1 } } },
         { text = "I'll go where the road takes me. Plans change.", next = "BACK", reply = "Then the road will take you to an early grave.", fx = { align = { order = -1 } } },
         { text = "What happens if the stores run out?", next = "yfar_out" },
         { text = "Pratt McGrubben, you say?", next = "yfar_dwarf", when = { race = "Dwarf" } },
@@ -737,7 +737,7 @@ P:NPC {
         { id = "x8_brew2_1", text = "She poured the rest into the sea, very carefully, and began again with a weaker venom. The fever cure works now, and nobody has asked about the table, and I have quietly ordered a thicker piece of wood." },
       },
       choices = {
-        { text = "A good assistant, Logannas.", next = "BACK", reply = "Thank you. I find that the best assistants are the ones nobody notices." },
+        { text = "A good assistant, Logannas.", next = "BACK", reply = "You are kind to notice. I find that the best assistants are the ones nobody notices." },
       },
     },
 
@@ -750,7 +750,7 @@ P:NPC {
         { id = "h_again2", text = "Please, go on, and mind your elbow; that crate beside you holds forty vials and every one of them is spoken for." },
       },
       choices = {
-        { text = "Supplying the students is important work.", next = "BACK", reply = "It is humble work, but they need it. Thank you.", fx = { align = { order = 1 } } },
+        { text = "Supplying the students is important work.", next = "BACK", reply = "Humble work, but they need it. I'm glad someone sees it.", fx = { align = { order = 1 } } },
         { text = "Glass is cheap. Let them break it.", next = "BACK", reply = "Not when it comes across the sea. Please mind the crates.", fx = { align = { order = -1 } } },
         { text = "How did you come to follow Kylanna?", next = "ylog_follow" },
         { text = "What vials does an alchemist need here?", next = "ylog_alch", when = { profession = "Alchemy" } },
@@ -886,7 +886,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the mainland meat any good?", next = "x8_meat2" },
-        { text = "Meat from across the water. That's a long road for supper.", next = "BACK", reply = "It is, and the meat complains about the journey less than the hunters do." },
+        { text = "Meat from across the water. That's a long road for supper.", next = "BACK", reply = "A long road, and the meat complains about the journey less than the hunters do." },
         { text = "I'll leave the hunting to them. Something else, Mardrack.", next = "BACK" },
       },
     },
@@ -1052,7 +1052,7 @@ P:NPC {
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "You have the look of one who has stepped between places without walking. Then you know how easy it is to forget where you left someone." },
+      text = "You carry the air of one who has stepped between places without walking. Then you know how easy it is to forget where you left someone." },
   },
   start = "hello",
   nodes = {
@@ -1102,7 +1102,7 @@ P:NPC {
         { id = "h_again2", text = "Yes? I am listening, mostly, though the wind keeps trying to tell me something too." },
       },
       choices = {
-        { text = "Watching over Feralas is a worthy duty.", next = "BACK", reply = "Thank you, though Kalin does the harder half.", fx = { align = { order = 1 } } },
+        { text = "Watching over Feralas is a worthy duty.", next = "BACK", reply = "Oh, that's kind, though Kalin does the harder half.", fx = { align = { order = 1 } } },
         { text = "Watching from a rock does nothing for anyone.", next = "BACK", reply = "We see what you cannot. Mind the wind.", fx = { align = { order = -1 } } },
         { text = "How old are you, Marli?", next = "ymarl_old" },
         { text = "My people remember the old days too.", next = "ymarl_elf", when = { race = "NightElf" } },
@@ -1276,7 +1276,7 @@ P:NPC {
         { id = "h_again2", text = "Louder, if you would; the wind takes half of every word." },
       },
       choices = {
-        { text = "Keeping watch from on high saves lives.", next = "BACK", reply = "It does. Feathermoon knows what comes long before it arrives.", fx = { align = { order = 1 } } },
+        { text = "Keeping watch from on high saves lives.", next = "BACK", reply = "Feathermoon knows what comes long before it arrives.", fx = { align = { order = 1 } } },
         { text = "You could see more by walking the forest floor.", next = "BACK", reply = "And you could die more quickly, too. Stay back from the edge.", fx = { align = { order = -1 } } },
         { text = "How long since you last came down?", next = "ykal_down" },
         { text = "A druid could help you down, Kalin.", next = "ykal_druid", when = { class = "DRUID" } },
@@ -1305,7 +1305,7 @@ P:NPC {
         { id = "w7_food2_l2", when = { class = "DRUID" }, text = "A boot. You might bring up something more useful next time, if you're passing; I would trade you the boot for a loaf, and I would think it a bargain." },
       },
       choices = {
-        { text = "Good luck with the second boot.", next = "BACK", reply = "Thank you. I live in hope, and in one boot." },
+        { text = "Good luck with the second boot.", next = "BACK", reply = "I live in hope, and in one boot." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -17,7 +17,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend, and my armor held, by the look of you. Good; I like it when my work comes home in one piece." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend, and my armor held, by the look of you. Good; I like it when my work comes home in one piece." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Among the anvils again? Speak up over them and say what you need, because I've no time to stand about." },
     { id = "g_hi", text = "Speak up, friend; the anvils don't stop for visitors, not even for the Earth Mother herself." },
     { id = "g_back", when = { metBefore = true }, text = "On your feet still, I see. Did my armor hold, or have you come to complain?" },
@@ -165,7 +165,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "My kinsman says you want things I don't agree with. I'll train you anyway." },
     { id = "o_dw_hate", when = { gossip = { topic = "dwarves", stance = "hate" } }, text = "My kinsman Taim says you want the dwarves out of Alterac! Good! Then train harder, because they hit like falling rocks!" },
     { id = "g_hi", text = "Shoulders back, like a bull facing the wind! Now, what do you want?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still standing. Good, that's the first lesson." },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, I see. Good, that's the first lesson." },
   },
 
   notice = {
@@ -563,7 +563,7 @@ P:NPC {
       lines = { { id = "uw2_default", text = "That he takes the weak from the herds quickly, before they suffer, and that he'll take a careless hunter just as quickly. Some say a beast like that should be left to do his work, and Sergra says her hunters have to eat. Which do you say?" } },
       choices = {
         { text = "Leave him be. The plains need their mercy.", next = "u_tales", reply = "Mercy, is it? My grandmother never blew a horn in her life, and you'd have liked her.", fx = { align = { order = -1 } } },
-        { text = "Sergra's hunters come first. He must be hunted.", next = "u_tales", reply = "That's the camp's answer, and a fair one. Thank him when he falls, at least.", fx = { align = { order = 1 } } },
+        { text = "Sergra's hunters come first. He must be hunted.", next = "u_tales", reply = "The camp would answer so, and a fair one. Thank him when he falls, at least.", fx = { align = { order = 1 } } },
         { text = "Back to the stories.", next = "u_tales" },
       },
     },
@@ -628,7 +628,7 @@ P:NPC {
 
     { id = "g_rep1", when = { rep = { faction = "Thunder Bluff", min = "Honored" } }, text = "The elders say you are a friend of the tauren. Then sit by my fire as kin would." },
     { id = "g_hi", text = "You've red dust all over you. Come up from the Barrens, have you?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Your tracks are cleaner than they were, at least." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, hunter. Your tracks are cleaner than they were, at least." },
   },
 
   notice = {
@@ -718,7 +718,7 @@ P:NPC {
       big = true,
       lines = { { id = "km2_default", text = "It is hunting them, and I won't dress it up. The Grimtotem move at night and the Venture Company cut where they please, and a tracker who refuses to follow people leaves her own people blind. Would you rather know who's coming, or be polite about it?" } },
       choices = {
-        { text = "Know. A tracker serves the tribe, whoever it follows.", next = "k_trail", reply = "That's how I see it, and Cairne's guards seem grateful enough.", fx = { align = { order = 1 } } },
+        { text = "Know. A tracker serves the tribe, whoever it follows.", next = "k_trail", reply = "I think the same, and Cairne's guards seem grateful enough.", fx = { align = { order = 1 } } },
         { text = "Some trails should be left alone, Kary.", next = "k_trail", reply = "Maybe, and you'll have to decide which, out there alone. I only ask you to decide on purpose.", fx = { align = { order = -1 } } },
         { text = "Back to the trail.", next = "k_trail" },
       },
@@ -738,7 +738,7 @@ P:NPC {
       lines = { { id = "ksk_default", text = "The ground here takes learning, because the wind on the plains lies about which way the herd went. I'd like to hear what the wind tells you, though, and whether it's ever told you something the ground didn't." } },
       choices = {
         { text = "It tells me when a storm is coming.", next = "k_trail", reply = "So does my knee, but I'll grant the wind is prettier about it.", fx = { trait = { witty = 1 } } },
-        { text = "Our spirits have been quiet. I hope they speak again.", next = "k_trail", reply = "Then I hope so too, and until they do, the ground will talk to you. It never stops.", fx = { affinity = 1 } },
+        { text = "Our spirits have been quiet. I hope they speak again.", next = "k_trail", reply = "I hope so too, and until they do, the ground will talk to you. It never stops.", fx = { affinity = 1 } },
       },
     },
     grim = {
@@ -899,7 +899,7 @@ P:NPC {
       big = true,
       lines = { { id = "te_default", text = "Let it go back to the wild, with thanks. Some hunters keep a beast that's unhappy with them, and I think less of them for it." } },
       choices = {
-        { text = "If it's unhappy, I'd set it free.", next = "BACK", reply = "Then the Earth Mother will smile on you, and so will the beast, in its way. Bring it to me the first time it refuses you, because they all do once.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "If it's unhappy, I'd set it free.", next = "BACK", reply = "The Earth Mother will smile on you, and so will the beast, in its way. Bring it to me the first time it refuses you, because they all do once.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A companion learns to obey, in time.", next = "BACK", reply = "Some do, and they're good beasts for it. But obedience isn't the same as trust, and a beast knows the difference better than any hunter.", fx = { align = { light = -1 } } },
       },
     },
@@ -1049,7 +1049,7 @@ P:NPC {
       big = true,
       lines = { { id = "we_default", text = "Not every one, and the High Chieftain would rather none were. But the dwarves started this one, and better they find tauren horns waiting for them than orc children." } },
       choices = {
-        { text = "Then I'll go. The Horde stands together.", next = "BACK", reply = "That's the spirit the Frostwolves need in the valley. Go with my blessing, and come back with your hide whole.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll go. The Horde stands together.", next = "BACK", reply = "The Frostwolves need that spirit in the valley. Go with my blessing, and come back with your hide whole.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll fight for myself, not for old debts.", next = "BACK", reply = "Then fight for yourself, and the valley won't care why you came. Only know that the orc beside you will be fighting for you, whatever you fight for.", fx = { align = { order = -1 } } },
       },
     },
@@ -1131,7 +1131,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Sit, if you have the time. The Hunter's Hall was built with patience. Learn some." },
     { id = "g_default", text = "Sit, if you have the time. The Hunter's Hall was built for resting between hunts, and too few use it that way." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A fellow hunter, and your companion with you. Let {pet} lie by the fire; the hall has seen muddier paws." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. Sit, and tell me which way the herds were moving." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, wanderer. Sit, and tell me which way the herds were moving." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
@@ -1144,7 +1144,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I have hunted Mulgore and the Barrens since before this city had bridges, and now I sit in the hall and tell the young ones where the game has gone. It is a good life for old knees." },
-        { id = "h_young", when = { maxLevel = 15 }, text = "You have the look of someone fresh from Camp Narache. Listen well, and you'll come home from more hunts than you would otherwise." },
+        { id = "h_young", when = { maxLevel = 15 }, text = "I can see you are fresh from Camp Narache. Listen well, and you'll come home from more hunts than you would otherwise." },
       },
       again = {
         { id = "h_again", text = "The young ones will be back soon wanting the fire, so speak now." },
@@ -1201,7 +1201,7 @@ P:NPC {
       big = true,
       lines = { { id = "o2_default", text = "My knees do not, I promise you. But we were wanderers for a long age, following the herds, and some of us still feel the stone is too still beneath us. The Grimtotem say we have grown soft living alongside outsiders. What do you say?" } },
       choices = {
-        { text = "The city and the Horde keep the tribes alive.", next = "BACK", reply = "That is Cairne's answer, and I think it is the true one, though it sits a little heavily on an old wanderer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The city and the Horde keep the tribes alive.", next = "BACK", reply = "Cairne would answer so, and I think it is the true one, though it sits a little heavily on an old wanderer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Grimtotem aren't wrong. Walls make a people forget.", next = "BACK", reply = "Careful who hears you say that on the bluff. Still, I have thought it myself on long nights, and I won't pretend otherwise.", fx = { align = { order = -1 }, learn = { "grimtotem" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1315,7 +1315,7 @@ P:NPC {
     rl_coin = {
       lines = { { id = "rl_coin_d", text = "My mother would like you very much. She says a hunter who gives everything away ends up eating grass, and I said I don't mind grass, and she didn't speak to me for a whole evening. Maybe you're both right; I'll sell half, and only feel bad about half." } },
       choices = {
-        { text = "Half the guilt sounds like progress.", next = "BACK", reply = "That's how I'm choosing to see it, yes." },
+        { text = "Half the guilt sounds like progress.", next = "BACK", reply = "I'm choosing to see it that way, yes." },
         { text = "Let me ask about something different.", next = "BACK" },
       },
     },

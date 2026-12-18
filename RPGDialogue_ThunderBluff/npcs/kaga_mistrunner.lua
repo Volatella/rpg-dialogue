@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_dead", when = { race = "Scourge" }, text = "You've come up from the Pools, have you? I sell meat for the living, but I suppose your coin spends the same." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "Earth Mother keep you, child of the plains. Come, look, and tell me what your family's cooking these days." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Keep whatever's crouched in your shadow away from my meat. I don't want it sniffing at anything I mean to sell." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Either you're hungry, or you've another question, and I hope it's the hunger." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome to my fire. Either you're hungry, or you've another question, and I hope it's the hunger." },
     { id = "g_thanked", priority = 20, when = { npcFlagBefore = "urged_thanks" },
       text = "There you are. I did what you told me, and I've been waiting for someone to say it to, so come here and listen." },
     { id = "g_away", when = { away = 14 }, text = "{away} away, and you've come back thinner. That's what the road does if nobody feeds you properly." },
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Ratchet's goblins aren't the Venture Company. You're right.", next = "BACK", reply = "I'm glad someone sees it, because half the bluff lumps them all together. A Ratchet goblin will cheat you on the price, but at least he won't cut down your trees.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A goblin is a goblin. Their coin all flows the same way.", next = "BACK", reply = "Maybe so, and I count my change twice with every one of them. But a trader who cheats me is not the same as a company that crushed my son's leg.", fx = { align = { light = -1 } } },
+        { text = "A goblin is a goblin. Their coin all flows the same way.", next = "BACK", reply = "Perhaps, and I count my change twice with every one of them. But a trader who cheats me is not the same as a company that crushed my son's leg.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -296,7 +296,7 @@ P:NPC {
         { id = "xn_default", text = "Doubt him? Never in my life. But a chieftain can be right about the Horde and still not see what's boiling in a bottle under his own city, and I'm the one living above it." },
       },
       choices = {
-        { text = "Cairne's word should be enough for any tauren.", next = "BACK", reply = "It is enough for me, in all things but this one. Loving a chieftain doesn't mean I stop using my own nose, and my nose smells the Pools of Vision.", fx = { align = { order = 1 } } },
+        { text = "Cairne's word should be enough for any tauren.", next = "BACK", reply = "Enough for me, in all things but this one. Loving a chieftain doesn't mean I stop using my own nose, and my nose smells the Pools of Vision.", fx = { align = { order = 1 } } },
         { text = "Then say it to him. A chieftain needs honest voices.", next = "BACK", reply = "Maybe I should, and maybe I'm too proud and too afraid to climb that rise. You've given an old meat seller something to chew on, and it isn't the jerky.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

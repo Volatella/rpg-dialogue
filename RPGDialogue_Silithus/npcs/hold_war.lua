@@ -130,7 +130,7 @@ P:NPC {
       lines = { { id = "dw_default", text = "The soldiers always say combat, and the quartermasters always say logistics, and the truth is that a war is lost the moment either one runs out. Still, I've seen more brave fools than good haulers come through this hold." } },
       choices = {
         { text = "Then I'll haul. Somebody has to keep the line fed.", next = "BACK", reply = "You have the patience of the old Sentinels. I carried water for the druids for longer than you have been alive before they let me call the winds, and I don't regret a single trip.", fx = { align = { order = 1 } } },
-        { text = "Hauling is for others. Send me where the fighting is.", next = "BACK", reply = "Then I will send you, but remember that a soldier with no water is a soldier lying in the sand, and someone has to carry it to you.", fx = { align = { order = -1 } } },
+        { text = "Hauling is for others. Send me where the fighting is.", next = "BACK", reply = "Very well, I'll send you, but remember that a soldier with no water is a soldier lying in the sand, and someone has to carry it to you.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite customer, back and still breathing! Come in, friend, and I'll even let you touch the vials on the right." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Keep your hands away from the vials, friend, and away from my pockets, if you please." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your hands away from the vials, friend, and away from my pockets, if you please." },
     { id = "g_default", text = "Hullo there. Don't touch the vials on the left, and I mean that kindly." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of ours, or near enough. I can always tell by the way you look at my pockets." },
     { id = "g_back", when = { metBefore = true }, text = "Ha! Still breathing, which is how I like my customers." },
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone here try to stab you?", next = "w9_cheer2" },
-        { text = "A smile hides a lot.", next = "BACK", reply = "It does, friend, and mine hides very little, which is its great charm." },
+        { text = "A smile hides a lot.", next = "BACK", reply = "A lot, friend, and mine hides very little, which is its great charm." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -443,7 +443,7 @@ P:NPC {
       },
       choices = {
         { text = "Hunt the hives dry. They'd do it to us.", next = "BACK", reply = "They would, and they do, so I'll not argue, but bring me hides with fewer holes in them, because the holes don't sell.", fx = { align = { light = -1 } } },
-        { text = "The druids are right. Take only what you need.", next = "BACK", reply = "Maybe so, and I'll buy what I need and grumble about the rest, which is the only thing in Silithus I never run short of.", fx = { align = { light = 1 } } },
+        { text = "The druids are right. Take only what you need.", next = "BACK", reply = "I'll buy what I need and grumble about the rest, which is the only thing in Silithus I never run short of.", fx = { align = { light = 1 } } },
         { text = "Sand worm hide? How big are these worms?", next = "worms" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

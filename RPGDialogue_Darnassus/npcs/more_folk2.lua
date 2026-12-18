@@ -69,7 +69,7 @@ P:NPC {
         { id = "x5_fee2_default", text = "It is a tax, of a kind, and I will not pretend otherwise. But the same rule binds the houses of Stormwind and Ironforge, and a bidder in Darnassus deserves the same fair house as a bidder anywhere." },
       },
       choices = {
-        { text = "A fair rule for all is worth a small fee.", next = "BACK", reply = "That is the whole of my belief, put more briefly than I could put it.", fx = { align = { order = 1 } } },
+        { text = "A fair rule for all is worth a small fee.", next = "BACK", reply = "The whole of my belief, put more briefly than I could put it.", fx = { align = { order = 1 } } },
         { text = "A free market wouldn't need such rules.", next = "BACK", reply = "A free market would be full of dust and broken promises. I prefer the rule.", fx = { align = { order = -1 } } },
         { text = "Very well. Something else, then.", next = "BACK" },
       },
@@ -103,7 +103,7 @@ P:NPC {
         { id = "quiet_default", text = "None at all. A bidder writes the sum, or speaks it to one of us, and it stands until it is bettered. I am told that in Ironforge the bidders bellow and bang their mugs. I do not doubt it is lively. I doubt that it is accurate." },
       },
       choices = {
-        { text = "A calm house keeps honest books.", next = "BACK", reply = "That is our whole philosophy, and you have put it in six words.", fx = { align = { order = 1 } } },
+        { text = "A calm house keeps honest books.", next = "BACK", reply = "Our whole philosophy, and you have put it in six words.", fx = { align = { order = 1 } } },
         { text = "A little noise makes a sale worth watching.", next = "BACK", reply = "Cazarez agrees with you. I have asked him to agree more quietly.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -419,7 +419,7 @@ P:NPC {
         { id = "h_again3", text = "Something more, my friend?" },
       },
       choices = {
-        { text = "Curiosity makes a good auctioneer.", next = "BACK", reply = "It does! Ask enough questions about a lot and you learn who will bid on it before they know it themselves.", fx = { align = { light = 1 } } },
+        { text = "Curiosity makes a good auctioneer.", next = "BACK", reply = "The best ones, yes! Ask enough questions about a lot and you learn who will bid on it before they know it themselves.", fx = { align = { light = 1 } } },
         { text = "An auctioneer should just sell.", next = "BACK", reply = "Then talk to Golothas.", fx = { align = { light = -1 } } },
         { text = "I'd like to see the auctions.", next = "BUSINESS" },
         { text = "Collecting the whole world?", next = "collect" },
@@ -635,7 +635,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Step back a little; I am swinging this one." },
       },
       choices = {
-        { text = "A two-handed weapon demands discipline.", next = "BACK", reply = "It does. A two-handed blade punishes every lazy step, and it punishes them at once.", fx = { align = { order = 1 } } },
+        { text = "A two-handed weapon demands discipline.", next = "BACK", reply = "Demands it and punishes its absence. A two-handed blade punishes every lazy step, and it punishes them at once.", fx = { align = { order = 1 } } },
         { text = "A big weapon just needs a strong arm.", next = "BACK", reply = "Then hit yourself with it.", fx = { align = { order = -1 } } },
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "You want to know what I'll do with it?", next = "why" },
@@ -855,7 +855,7 @@ P:NPC {
       },
       choices = {
         { text = "Speed. A quick blade decides the fight.", next = "BACK", reply = "A person of sense! Stand there where Ealyshia can hear you say it.", fx = { affinity = 1 } },
-        { text = "One heavy stroke, well placed.", next = "BACK", reply = "Then the stall you want is the next one along. I shall try not to hold it against you." },
+        { text = "One heavy stroke, well placed.", next = "BACK", reply = "The stall you want is the next one along. I shall try not to hold it against you." },
         { text = "Whatever's nearest to hand.", next = "BACK", reply = "That is Glorandiir's answer. Go and make him happy.", fx = { trait = { practical = 1 } } },
       },
     },
@@ -983,7 +983,7 @@ P:NPC {
       },
       choices = {
         { text = "Plain weapons are honest weapons.", next = "BACK", reply = "They are. A plain blade does not pretend to be more than it is, and neither should the one who carries it.", fx = { align = { honor = 1 } } },
-        { text = "Fancy weapons are better.", next = "BACK", reply = "Then go see Ealyshia.", fx = { align = { honor = -1 } } },
+        { text = "Fancy weapons are better.", next = "BACK", reply = "Ealyshia is the one you want.", fx = { align = { honor = -1 } } },
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "You send customers to your rivals?", next = "rivals" },
         { text = "Is plain truly better?", next = "plain" },
@@ -1037,7 +1037,7 @@ P:NPC {
         { id = "rivals_default", text = "Gladly. If a person wants an axe that will be handed on to their children, Glorandiir has it, and I should be lying if I said I did. They remember who sent them. Half my trade is people Merelyssa was too sharp with, coming back for something they can afford." },
       },
       choices = {
-        { text = "Honest dealing. It's rarer than it should be.", next = "BACK", reply = "It is only good sense, friend. A customer who was lied to does not come twice.", fx = { align = { honor = 1 } } },
+        { text = "Honest dealing. It's rarer than it should be.", next = "BACK", reply = "Only good sense, friend. A customer who was lied to does not come twice.", fx = { align = { honor = 1 } } },
         { text = "You'll never grow rich giving trade away.", next = "BACK", reply = "No, and I had not planned to. I planned to sleep well, and I do.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1226,7 +1226,7 @@ P:NPC {
         { id = "knot2_default", text = "We tried, on a festival night, with an apple at forty paces. She split it. I had already hit it, a breath before, and her arrow went through my knife's handle. We are both still claiming the apple. Jaeana, who had supplied it, declared the meat stall the winner." },
       },
       choices = {
-        { text = "I'd call it yours. First strike counts.", next = "BACK", reply = "Thank you! Say it loudly as you pass Landria's stall, would you?", fx = { affinity = 1 } },
+        { text = "I'd call it yours. First strike counts.", next = "BACK", reply = "Ha! Say it loudly as you pass Landria's stall, would you?", fx = { affinity = 1 } },
         { text = "Hers. She hit both the apple and your knife.", next = "BACK", reply = "You wound me, friend, and with some justice.", fx = { trait = { witty = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1237,7 +1237,7 @@ P:NPC {
       },
       choices = {
         { text = "If two blades fly truer, they should hear it.", next = "BACK", reply = "So I said, and I was younger then. I have a two-bladed one under the counter, all the same.", fx = { align = { order = -1 } } },
-        { text = "Some things aren't ours to improve.", next = "BACK", reply = "That is what the Sentinel captain told me, a little less gently.", fx = { align = { order = 1 } } },
+        { text = "Some things aren't ours to improve.", next = "BACK", reply = "The Sentinel captain told me the same, a little less gently.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1322,7 +1322,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Well met, friend! An axe, for you, and no jokes about elves with axes!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. Axes. Yes, in Darnassus. Buy or go." },
     { id = "g_hello", text = "Well met! Axes, for one hand or for two. Yes, in Darnassus, and yes, I have heard every remark there is to make about it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! The edge held, I trust. An axe is a forgiving thing, and you have not managed to offend it yet." },
+    { id = "g_back", when = { metBefore = true }, text = "Ho, my axe-friend! The edge held, I trust. An axe is a forgiving thing, and you have not managed to offend it yet." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf at my stall! Now I shall be judged by someone who knows. Go on, pick one up, and tell me the worst." },
   },
 
@@ -1410,7 +1410,7 @@ P:NPC {
       },
       choices = {
         { text = "You were right. A tool is no sin by itself.", next = "BACK", reply = "So I think. It is the hand and the tree that make the difference.", fx = { align = { order = -1 } } },
-        { text = "She had a point. Symbols matter to a people.", next = "BACK", reply = "That is why I keep a quiet stall and hang no axe above the door.", fx = { align = { order = 1 } } },
+        { text = "She had a point. Symbols matter to a people.", next = "BACK", reply = "She did, and it is why I keep a quiet stall and hang no axe above the door.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1538,7 +1538,7 @@ P:NPC {
       },
       choices = {
         { text = "A weapon that doesn't draw blood is still a weapon.", next = "BACK", reply = "It is. A mace does its work through the armor, and the armor never notices until too late.", fx = { align = { light = 1 } } },
-        { text = "Only blades matter in battle.", next = "BACK", reply = "Then go to Merelyssa.", fx = { align = { light = -1 } } },
+        { text = "Only blades matter in battle.", next = "BACK", reply = "Merelyssa sells blades. Go to her.", fx = { align = { light = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "The priestesses fight without an edge?", next = "edge" },
         { text = "You know them by their staves?", next = "know" },
@@ -1757,7 +1757,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Go on; I was only polishing." },
       },
       choices = {
-        { text = "Every staff carries a story.", next = "BACK", reply = "It does. This one walked from Ashenvale in an old druid's hand, and it still leans a little to the south.", fx = { align = { order = 1 } } },
+        { text = "Every staff carries a story.", next = "BACK", reply = "This one walked from Ashenvale in an old druid's hand, and it still leans a little to the south.", fx = { align = { order = 1 } } },
         { text = "A staff is just a stick.", next = "BACK", reply = "Then use a stick.", fx = { align = { order = -1 } } },
         { text = "Show me your staves.", next = "BUSINESS" },
         { text = "What do the carvings say?", next = "carve" },
@@ -1794,8 +1794,8 @@ P:NPC {
         { id = "carve3_default", text = "A child. She touched it with her thumb as people touch a sleeping infant's brow. But I may be only a sentimental carver who has been too long at his bench. What should you have carved at the head of your own?" },
       },
       choices = {
-        { text = "A blade. I am what I fight for.", next = "BACK", reply = "Then I should set it point downward, at rest. A staff should hope for peace.", fx = { trait = { brave = 1 } } },
-        { text = "A road. I haven't arrived anywhere yet.", next = "BACK", reply = "That is a fine thought. I should leave the far end of it unfinished.", fx = { trait = { curious = 1 } } },
+        { text = "A blade. I am what I fight for.", next = "BACK", reply = "In that case I would set it point downward, at rest. A staff should hope for peace.", fx = { trait = { brave = 1 } } },
+        { text = "A road. I haven't arrived anywhere yet.", next = "BACK", reply = "A fine thought. I should leave the far end of it unfinished.", fx = { trait = { curious = 1 } } },
         { text = "Nothing. Let it stay plain.", next = "BACK", reply = "Astarii Starseeker chose the same. You are in good company.", fx = { trait = { reserved = 1 } } },
       },
     },
@@ -2047,8 +2047,8 @@ P:NPC {
         { id = "w_teach2_w1", when = { class = "WARRIOR" }, text = "You stand in the line, warrior. Tell me honestly, would you rather your shieldmaker were beside you, or safe at home making the next one?" },
       },
       choices = {
-        { text = "Safe at home, making the next one.", next = "BACK", fx = { align = { order = 1 } }, reply = "Then I shall keep my bench, and think of you when I sand the rims." },
-        { text = "Beside us, where shields are needed.", next = "BACK", fx = { align = { order = -1 } }, reply = "That is what the young part of me hoped you would say. I shall think about it." },
+        { text = "Safe at home, making the next one.", next = "BACK", fx = { align = { order = 1 } }, reply = "I shall keep my bench, and think of you when I sand the rims." },
+        { text = "Beside us, where shields are needed.", next = "BACK", fx = { align = { order = -1 } }, reply = "The young part of me hoped you would say so. I shall think about it." },
         { text = "That's not for me to say.", next = "BACK" },
       },
     },
@@ -2126,7 +2126,7 @@ P:NPC {
       },
       choices = {
         { text = "A good craftsman learns from the enemy.", next = "BACK", reply = "So I believe, and so I tell Vinasia, who rolls her eyes.", fx = { align = { honor = -1 } } },
-        { text = "Orc work has no place in Darnassus.", next = "BACK", reply = "It doesn't, and it is in my storeroom under a cloth, where nobody need look at it.", fx = { align = { honor = 1 } } },
+        { text = "Orc work has no place in Darnassus.", next = "BACK", reply = "No place at all, and it is in my storeroom under a cloth, where nobody need look at it.", fx = { align = { honor = 1 } } },
         { text = "Under a cloth. Fair. Something else?", next = "BACK" },
       },
     },
@@ -2638,7 +2638,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. A pack for you, with room for everything." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "How often have you run out of room? Often, I think." },
     { id = "g_hello", text = "Good day. Pouches, satchels and packs. Before you choose, tell me how often you have had to leave something behind for want of room." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. You have filled it already, have you? Everyone does. I have a larger one." },
+    { id = "g_back", when = { metBefore = true }, text = "You have filled it already, have you? Everyone does. I have a larger one." },
     { id = "g_craft", when = { profession = { "Herbalism", "Mining", "Skinning" } }, text = "A gatherer. You will be carrying three times what an ordinary traveller does, and you will be folding hides in on top of herbs. Let us mend that." },
   },
 
@@ -2879,7 +2879,7 @@ P:NPC {
         { id = "h_again3", text = "Yes, dear?" },
       },
       choices = {
-        { text = "Being prepared keeps travelers safe.", next = "BACK", reply = "It does! A traveler with dry tinder and a full waterskin has already won half her battles.", fx = { align = { order = 1 } } },
+        { text = "Being prepared keeps travelers safe.", next = "BACK", reply = "Safe and warm! A traveler with dry tinder and a full waterskin has already won half the battles.", fx = { align = { order = 1 } } },
         { text = "I'll manage without supplies.", next = "BACK", reply = "Hungry, dear, that's how you'll manage.", fx = { align = { order = -1 } } },
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "Where is everything in this city?", next = "where" },
@@ -2967,7 +2967,7 @@ P:NPC {
         { id = "xnelf_default", text = "The old ones say so. I think we were quieter then, and I do not think that is the same thing. In the forest I knew forty people. Here I know four hundred, and a hundred of those are dwarves. I should not go back, though I should not say so to Anadyia." },
       },
       choices = {
-        { text = "Let each choose her own home, old or new.", next = "BACK", reply = "That is all I ask. And she may keep her sleeves.", fx = { align = { order = -1 } } },
+        { text = "Let each choose her own home, old or new.", next = "BACK", reply = "I ask no more than that. And she may keep her sleeves.", fx = { align = { order = -1 } } },
         { text = "The elders may be right. We've lost something.", next = "BACK", reply = "Perhaps we have. I think we have found a few things as well.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3178,7 +3178,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever talk anyway?", next = "w_bad2" },
-        { text = "That's a kindness.", next = "BACK", reply = "It is a small one, and small is what they need. A large kindness would only be one more thing to carry." },
+        { text = "That's a kindness.", next = "BACK", reply = "A small one, and small is what they need. A large kindness would only be one more thing to carry." },
       },
     },
     w_bad2 = {
@@ -3247,7 +3247,7 @@ P:NPC {
         { id = "x5_ulthir2_default", text = "The Temple knows everything and says nothing, which is the most comfortable arrangement in this city. I keep my shelves honest, and the priestesses keep their eyes politely elsewhere." },
       },
       choices = {
-        { text = "Discretion is a virtue in your trade.", next = "BACK", reply = "It is the whole of my trade, friend." },
+        { text = "Discretion is a virtue in your trade.", next = "BACK", reply = "Discretion is the whole of my trade, friend." },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
@@ -3281,7 +3281,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Keep your hands where I can see them, please." },
       },
       choices = {
-        { text = "Plain speech serves everyone.", next = "BACK", reply = "Then I will speak plainly: these vials are not toys, and I do not sell them to the careless.", fx = { align = { honor = 1 } } },
+        { text = "Plain speech serves everyone.", next = "BACK", reply = "Plainly, then: these vials are not toys, and I do not sell them to the careless.", fx = { align = { honor = 1 } } },
         { text = "Poison is a coward's weapon.", next = "BACK", reply = "Then don't buy it.", fx = { align = { honor = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "How does a night elf come to sell poison?", next = "come" },
@@ -3309,8 +3309,8 @@ P:NPC {
         { id = "come2_default", text = "No. A poisoned blade ends a fight sooner, and a fight that ends sooner leaves fewer dead on both sides. I have seen the long way done, with swords, at Hyjal. I do not think that it was cleaner. Does it trouble you, to buy from me?" },
       },
       choices = {
-        { text = "No. War isn't a duel, and I mean to win.", next = "BACK", reply = "Then we understand one another. I shall measure carefully for you.", fx = { align = { honor = -1 } } },
-        { text = "Yes. It's an ugly way to kill.", next = "BACK", reply = "It is ugly. I have never met a way that was not. But I respect that you asked yourself.", fx = { align = { honor = 1 } } },
+        { text = "No. War isn't a duel, and I mean to win.", next = "BACK", reply = "We understand one another. I shall measure carefully for you.", fx = { align = { honor = -1 } } },
+        { text = "Yes. It's an ugly way to kill.", next = "BACK", reply = "Ugly, yes. I have never met a way that was not. But I respect that you asked yourself.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -3414,7 +3414,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome to the Enclave, friend. I saved some fresh seeds for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome. Seeds, powders, candles. Buy, please." },
     { id = "g_hello", text = "Welcome to the Enclave, friend. I have seeds, powders, candles and the other small things that a working asks for. What is it you practise?" },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back, and so the last of them were spent. I hope that it was on something worth the spending." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned already? So the last of them were spent. I hope it was on something worth the spending." },
     { id = "g_druid", when = { class = "DRUID" }, text = "Ishnu-alah, friend. You will be wanting seeds for the calling back of the fallen. I keep them at the front, for those who come in a hurry." },
   },
 
@@ -3685,7 +3685,7 @@ P:NPC {
         { id = "sworn2_default", text = "I send them away to decide. Some are offended by that. But I have seen companies break apart within a season because half of them thought that they had joined for glory and the other half for coin. If my question makes them have that quarrel a little early, I have done them a service." },
       },
       choices = {
-        { text = "You have. A banner should mean something.", next = "BACK", reply = "Then I shall stitch it with care. A banner no one believes in is only a tablecloth on a pole.", fx = { align = { order = 1 } } },
+        { text = "You have. A banner should mean something.", next = "BACK", reply = "I shall stitch it with care. A banner no one believes in is only a tablecloth on a pole.", fx = { align = { order = 1 } } },
         { text = "It's only cloth. Let them wear what they like.", next = "BACK", reply = "They may. I shall draw it, and take their coin, and think my own thoughts.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

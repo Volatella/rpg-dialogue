@@ -48,7 +48,7 @@ P:NPC {
         { id = "dd_hn_default", text = "So you've stood where we stand. The night elves fight like the forest itself is angry at us, and maybe it is, because Grom killed their demigod and they've never forgiven any of us for it. Do you think the Warsong should keep cutting, or leave the forest be?" },
       },
       choices = {
-        { text = "Keep cutting. The Horde needs that timber to survive.", next = "BACK", reply = "That's the answer I give the Warchief every season, word for word. Lok'tar, and keep your axe sharp.", fx = { align = { order = 1 } } },
+        { text = "Keep cutting. The Horde needs that timber to survive.", next = "BACK", reply = "I give the Warchief that same answer every season, word for word. Lok'tar, and keep your axe sharp.", fx = { align = { order = 1 } } },
         { text = "We could take less and bleed less for it.", next = "BACK", reply = "Maybe, but the elves would call any axe at all an insult. You'll learn that on the next charge, I think, so watch your flanks.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Kadrak.", next = "BACK" },
       },

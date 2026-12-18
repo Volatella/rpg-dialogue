@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Greetin's, mon! De water be glad to see you, and so be Tiev, because you always bring de good spirits with you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You be back. De water be watchin' you, mon, and Tiev be watchin' too, so mind how you walk." },
     { id = "g_default", text = "Greetin's, mon! Tiev be watchin' de water, and de water be watchin' back." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, {g:brotha|sista}? De spirits remember you, and so does Tiev." },
+    { id = "g_back", when = { metBefore = true }, text = "Ey, {g:brotha|sista}, you return? De spirits remember you, and so does Tiev." },
     { id = "g_sapta", when = { questActive = TODO_QUEST("Call of Water") }, text = "Ya have de sapta? Bring it here and we go down to de shrine together." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "Another one walkin' de water path! Come, come, Tiev knows dis road." },
   },
@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "A smith should never sell a blade he knows is flawed.", next = "BACK", reply = "Never. A flawed blade breaks in a Deathguard's hand at the worst moment, and the shame of it belongs to the smith.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If it holds until the buyer leaves, it's good enough.", next = "BACK", reply = "Then go and learn the craft in the Undercity, from someone with lower standards. You will not learn it at my anvil.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If it holds until the buyer leaves, it's good enough.", next = "BACK", reply = "Go and learn the craft in the Undercity, from someone with lower standards. You will not learn it at my anvil.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me your craft.", next = "BUSINESS" },
         { text = "You and Meloche work side by side, I see.", next = "meloche" },
         { text = "A crypt is a strange place for a forge.", next = "crypt" },
@@ -340,7 +340,7 @@ P:NPC {
       lines = { { id = "me2_default", text = "That is the question, is it not? He would say that a rough plate on a soldier today is worth more than a perfect one next week. I would say that the perfect one is still on the soldier next year. Each of us has buried people who trusted the other's view." } },
       choices = {
         { text = "Meloche. A war is won with what's ready now.", next = "BACK", reply = "So the High Executor says, and so I am overruled. I shall go on doing it properly, and you may both be right in the short term.", fx = { align = { order = -1 } } },
-        { text = "You. Work done properly doesn't need doing twice.", next = "BACK", reply = "Thank you. I shall not repeat it to Sebastian, since he has a hammer and a short temper, but it is pleasant to hear.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You. Work done properly doesn't need doing twice.", next = "BACK", reply = "How rare. I shall not repeat it to Sebastian, since he has a hammer and a short temper, but it is pleasant to hear.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
       },
       choices = {
         { text = "The staff came from Shadowfang?", next = "d2_render2" },
-        { text = "That sounds like a dangerous hobby.", next = "BACK", reply = "It is, which is why I render what I'm brought instead of keeping it. The worst was a staff from under Shadowfang's walls, made by someone who studied the wrong books at Dalaran." },
+        { text = "That sounds like a dangerous hobby.", next = "BACK", reply = "Very, which is why I render what I'm brought instead of keeping it. The worst was a staff from under Shadowfang's walls, made by someone who studied the wrong books at Dalaran." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -685,7 +685,7 @@ P:NPC {
       lines = { { id = "dk2_default", text = "I do. Fish like a wreck, and that one went down with a full hold. Some say I ought to leave it be, because there were passengers aboard when it sank and it's as good as a grave. I say the fish have been at it for years already." } },
       choices = {
         { text = "Leave it be. The drowned deserve their quiet.", next = "BACK", reply = "Maybe they do. I'll move my lines to the pilings for a while and see whether I sleep any easier, in a manner of speaking.", fx = { align = { light = 1 } } },
-        { text = "A grave that feeds people is doing some good.", next = "BACK", reply = "That's how I've squared it. Nobody down there is using the wheelhouse, and my customers have to eat.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "A grave that feeds people is doing some good.", next = "BACK", reply = "So I've squared it. Nobody down there is using the wheelhouse, and my customers have to eat.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

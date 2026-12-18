@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_binding", when = { questActive = TODO_QUEST("The Binding") }, text = "You've come for the binding, and you look rested, which is good. I was not rested the first time, and I still have the marks." },
     { id = "g_seek", when = { questActive = TODO_QUEST("Seeking Strahad") }, text = "Your trainer's letter reached me before you did, which is usual. Come in and let me see what they've sent me." },
     { id = "g_back", when = { metBefore = true }, text = "You came back with all your fingers, which is more than some of my students manage, so sit down and tell me how." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the Nether hasn't claimed you yet. Good, because I dislike starting over with a new student." },
+    { id = "g_away", when = { away = 14 }, text = "Still breathing after {away} away, and the Nether hasn't claimed you yet. Good, because I dislike starting over with a new student." },
   },
 
   notice = {
@@ -134,7 +134,7 @@ P:NPC {
         { id = "cl_orc", when = { race = "Orc" }, text = "The Cleft sends its best to me because Thrall's shamans don't care for what I teach, and you of all people know why. Gul'dan's warlocks sold your fathers to the Legion, so learn the art, but never forget the price." },
       },
       choices = {
-        { text = "Gul'dan's mistakes won't be repeated. Not by me.", next = "BACK", reply = "Good, and see that you mean it when the whispers come, because they always come. Gul'dan meant it once too, before he found out what power tasted like.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Gul'dan's mistakes won't be repeated. Not by me.", next = "BACK", reply = "See that you mean it when the whispers come, because they always come. Gul'dan meant it once too, before he found out what power tasted like.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Gul'dan's only real mistake was losing.", next = "BACK", reply = "Now that's exactly the sort of answer that makes Thrall's shamans nervous, and I'd rather not give them a reason. Keep it behind your teeth, and keep it out of my classroom.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -260,7 +260,7 @@ P:NPC {
         { id = "xalt_wiley_other", when = { alt = { faction = "other" } }, text = "{alt}, the {altrace}, and the funny thing, pal, is that the same week I had half a Theramore crew in here and a table of Horde grunts, and {alt} drank between 'em like a wall nobody wanted to climb. Best night of quiet I've had all year, and it didn't cost me a single chair." },
       },
       choices = {
-        { text = "Ratchet's peace is worth keeping. Good for you, Wiley.", next = "BACK", reply = "That's the idea, pal, and it pays better than you'd think. Peace is just a room with a sticky window that both sides can rent.", fx = { align = { order = 1 } } },
+        { text = "Ratchet's peace is worth keeping. Good for you, Wiley.", next = "BACK", reply = "Peace pays, pal, better than you'd think. Peace is just a room with a sticky window that both sides can rent.", fx = { align = { order = 1 } } },
         { text = "That's not peace. That's goblins too greedy to pick a side.", next = "BACK", reply = "Greedy's a strong word, friend, I'd call it well-diversified. Besides, the day we pick a side is the day half my rooms go empty.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Wiley.", next = "BACK" },
       },
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "Ratchet's a good port for everyone.", next = "BACK", reply = "Neutral and proud, friend! Gazlowe'd kiss you for that.", fx = { align = { order = 1 } } },
-        { text = "Ratchet's just a goblin den of thieves.", next = "BACK", reply = "Then go elsewhere, pal.", fx = { align = { order = -1 } } },
+        { text = "Ratchet's just a goblin den of thieves.", next = "BACK", reply = "So go elsewhere, pal. Plenty of doors in Kalimdor.", fx = { align = { order = -1 } } },
         { text = "I drowned out there, Wiley. It wasn't pleasant.", next = "dd_drowned", when = { deathCause = "drowning" } },
         { text = "Who stays at your inn?", next = "guests" },
         { text = "The boat to Booty Bay doesn't look safe.", next = "boat" },
@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "so2_default", text = "Dead ones, pal, off the Merchant Coast and out of the Southsea fights, and their friends sell me the mail because they need the coin to bury 'em. It's a sad business, but a dent's a dent, and I hammer it out either way." } },
       choices = {
         { text = "Selling a dead man's armor is little better than grave robbing.", next = "BACK", reply = "Grave robbing's a free business, pal, and I pay full rate for every piece. The widows get coin for the burial, the fighters get armor that fits, and the dead don't file complaints.", fx = { align = { honor = 1 } } },
-        { text = "Dead men don't need mail. Good salvage.", next = "BACK", reply = "That's how I see it, friend, though I don't say it near the families. Good mail's good mail, and it'd be a waste to sink it twice.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Dead men don't need mail. Good salvage.", next = "BACK", reply = "Exactly, friend, though I don't say it near the families. Good mail's good mail, and it'd be a waste to sink it twice.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this another way, Grazlix.", next = "BACK" },
       },
     },
@@ -715,7 +715,7 @@ P:NPC {
     w5_pirate2 = {
       lines = { { id = "w5_pirate2_l", text = "It makes me a goblin who lives in Ratchet and likes Ratchet the way it is. A customer's business is his business, right up until he starts robbin' my neighbours. Then it's everybody's business, and mine first." } },
       choices = {
-        { text = "Good. A town only stands if folk look out for it.", next = "BACK", reply = "That's how I see it. Gazlowe gave me a free lunch for that one, too.", fx = { align = { order = 1 } } },
+        { text = "Good. A town only stands if folk look out for it.", next = "BACK", reply = "Right you are. Gazlowe gave me a free lunch for that one, too.", fx = { align = { order = 1 } } },
         { text = "A merchant should never rat on a customer.", next = "BACK", reply = "Go buy rope somewhere else, pal. Oh, wait, there isn't anywhere else.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

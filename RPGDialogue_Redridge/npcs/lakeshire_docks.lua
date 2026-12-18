@@ -412,7 +412,7 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "Somebody's got to keep the fish honest. The lake doesn't care about orcs or gnolls or broken bridges, and it's quiet out there. The marshal says every man should be on the wall." } },
       choices = {
-        { text = "The marshal's right. Lakeshire needs every man, with murlocs this close.", next = "wh_more", fx = { align = { order = 1 } }, reply = "Maybe so, but I'm no use on a wall, and the murlocs and I have come to an understanding." },
+        { text = "The marshal's right. Lakeshire needs every man, with murlocs this close.", next = "wh_more", fx = { align = { order = 1 } }, reply = "The marshal can say what he likes, but I'm no use on a wall, and the murlocs and I have come to an understanding." },
         { text = "A man's time is his own. Fish on, murlocs or not.", next = "wh_more", fx = { align = { order = -1 } }, reply = "That's my thinking exactly, and the murlocs seem to share it." },
         { text = "Do the murlocs bother you?", next = "wh_more" },
       },

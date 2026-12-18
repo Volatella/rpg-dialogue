@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "How does he wear through his sandals so fast?", next = "x8_orik2" },
-        { text = "A troll and a tauren trading stories. That's a fine camp.", next = "BACK", reply = "It is, though his stories last longer than his sandals do." },
+        { text = "A troll and a tauren trading stories. That's a fine camp.", next = "BACK", reply = "Fine enough, though his stories last longer than his sandals do." },
       },
     },
     x8_orik2 = {
@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "Good armor should let you move freely.", next = "BACK", reply = "Yes! That is what I make. Glad you see it.", fx = { align = { order = 1 } } },
-        { text = "Heavy armor is always better than light.", next = "BACK", reply = "Then go and clank about somewhere else.", fx = { align = { order = -1 } } },
+        { text = "Heavy armor is always better than light.", next = "BACK", reply = "Go and clank about somewhere else, then.", fx = { align = { order = -1 } } },
         { text = "Tell me about your mother.", next = "ywor_mother" },
         { text = "Can you teach me about leatherwork?", next = "ywor_leather", when = { profession = "Leatherworking" } },
         { text = "Do you make all of this yourself?", next = "make" },
@@ -241,7 +241,7 @@ P:NPC {
         { id = "w7_oldest2_l2", when = { race = "Tauren" }, text = "Away from the centaur, toward Mulgore, though none of us knew it then. You have walked there, I think; when you next stand on the high grass, remember a small calf holding a tail in the dark, and know the land was dearly bought." },
       },
       choices = {
-        { text = "I'll remember.", next = "BACK", reply = "Then the drum still beats a little, in you." },
+        { text = "I'll remember.", next = "BACK", reply = "So the drum still beats a little, in you." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -620,7 +620,7 @@ P:NPC {
       },
       choices = {
         { text = "Open it. You deserve to know what she said.", next = "BACK", reply = "Do I? Perhaps. I shall consider it, when I am feeling morbid.", fx = { align = { light = 1 } } },
-        { text = "Burn it. That man is gone.", next = "BACK", reply = "That is the Forsaken answer, and the sensible one. I shall think about it.", fx = { align = { light = -1 } } },
+        { text = "Burn it. That man is gone.", next = "BACK", reply = "A Forsaken answer, and the sensible one. I shall think about it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

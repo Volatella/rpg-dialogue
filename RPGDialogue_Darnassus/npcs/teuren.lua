@@ -112,7 +112,7 @@ P:NPC {
           text = "Wrong? Nothing, and that's the trouble! You humans grow lovelier in a single season than we manage in a century, which hardly seems fair, and I've decided I don't mind in the least." },
       },
       choices = {
-        { text = "A good haircut lifts the spirit.", next = "BACK", reply = "It does! Nobody ever faced a dragon feeling worse for a tidy braid.", fx = { align = { light = 1 } } },
+        { text = "A good haircut lifts the spirit.", next = "BACK", reply = "Lifts it high! Nobody ever faced a dragon feeling worse for a tidy braid.", fx = { align = { light = 1 } } },
         { text = "Haircuts are vanity.", next = "BACK", reply = "Then look shaggy.", fx = { align = { light = -1 } } },
         { text = "Then admire away, Teuren. I'll sit as long as you like.", next = "fl_stare2",
           fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "fl_muse" } } } },
@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "What made her want it cut?", next = "w_hard2" },
-        { text = "Four thousand years is a long time to grow.", next = "BACK", reply = "It is, and she wore it like a cloak of years. Cutting it felt like closing a chapter for her." },
+        { text = "Four thousand years is a long time to grow.", next = "BACK", reply = "A long time indeed, and she wore it like a cloak of years. Cutting it felt like closing a chapter for her." },
       },
     },
     w_hard2 = {

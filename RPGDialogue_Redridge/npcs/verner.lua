@@ -70,7 +70,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Not unless you've seen it lying about in the hills, so bring me any scrap you find on the gnolls. Your {pet} has better claws than my best horseshoe nails, {class}, and I'm a little jealous of it." },
       },
       choices = {
-        { text = "I'll bring you every scrap I find.", next = "BACK", reply = "That's a kindness, and the horses will thank you, or the smith will anyway. Even a rusted gnoll's blade is better than nothing in this forge.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring you every scrap I find.", next = "BACK", reply = "Every scrap helps, and the horses will thank you, or the smith will anyway. Even a rusted gnoll's blade is better than nothing in this forge.", fx = { align = { honor = 1 } } },
         { text = "I'll keep what I find. Iron's worth coin.", next = "BACK", reply = "Suit yourself, though iron's worth more on a soldier than in a purse. Sell it to someone who'll turn it into gnoll-killers, at least.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Verner?", next = "BACK" },
       },
@@ -78,7 +78,7 @@ P:NPC {
     xrogue = {
       lines = { { id = "xro_default", text = "If it's Guard iron, I'll know it by the stamp, and I'll not touch it, because Marris needs every scrap. But if it came off a Blackrock camp, I'll ask no questions and work it gladly." } },
       choices = {
-        { text = "Orc iron only. Nothing from the Guard.", next = "BACK", reply = "That's the right answer, and I'll take Blackrock iron any day of the week. Bring me their axes and I'll make horseshoes of them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Orc iron only. Nothing from the Guard.", next = "BACK", reply = "Right you are, and I'll take Blackrock iron any day of the week. Bring me their axes and I'll make horseshoes of them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Iron is iron, Verner. Don't fuss.", next = "BACK", reply = "It's not fussing when the Guard's lives hang off every nail. Bring me what you like, but anything with the stamp goes straight back.", fx = { align = { honor = -1 } } },
         { text = "Why is iron so short?", next = "iron_short" },
       },
@@ -109,7 +109,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "You can, if you think it'll reach them, though I'd sooner you prayed the gnolls choke. I named every foal until the third one went up the hill, and since then I just call them all lad." } },
       choices = {
-        { text = "Every creature deserves a prayer. I'll say one for them.", next = "BACK", reply = "That's a kinder thought than I've managed lately. Say one for the foals, and I'll say one for the gnolls, and we'll see whose is answered.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every creature deserves a prayer. I'll say one for them.", next = "BACK", reply = "Kinder than I've managed lately. Say one for the foals, and I'll say one for the gnolls, and we'll see whose is answered.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to pray the gnolls choke, as you say.", next = "BACK", reply = "Now there's a prayer I can get behind. Put a word in for my fences while you're at it.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Verner.", next = "BACK" },
       },
@@ -260,8 +260,8 @@ P:NPC {
       lines = { { id = "wr_default", text = "That animal came out of thin air, and it'll go back into it. It can find its own shoes. Mine are for horses that eat hay." } },
       choices = {
         { text = "Hay-eaters only. I'll tell the horse.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "It's a gift of the Light, smith.", next = "BACK", reply = "Then the Light can shoe it, friend. I've got real horses with real hooves going lame in the stable.", fx = { align = { light = 1 }, affinity = -1 } },
-        { text = "Then it can go unshod, for all I care.", next = "BACK", reply = "That's the spirit, and the horse won't mind, I expect, since it's not really there. My nails are for the living.", fx = { align = { light = -1 } } },
+        { text = "It's a gift of the Light, smith.", next = "BACK", reply = "The Light can shoe it, friend. I've got real horses with real hooves going lame in the stable.", fx = { align = { light = 1 }, affinity = -1 } },
+        { text = "Then it can go unshod, for all I care.", next = "BACK", reply = "As you like, and the horse won't mind, I expect, since it's not really there. My nails are for the living.", fx = { align = { light = -1 } } },
       },
     },
     warrior = {

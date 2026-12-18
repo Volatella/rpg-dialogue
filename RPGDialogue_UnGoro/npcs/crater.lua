@@ -29,7 +29,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I've watched one swallow a pterrordax whole, so I wouldn't bet against it, and I'd not let {pet} wander too far from you to find out. If your demon can keep the beasts busy while you get clear, use it, and don't be proud about it, because I've buried people who were sure of themselves." },
       },
       choices = {
-        { text = "Good advice. My demon will be a shield, not a show.", next = "BACK", reply = "That's the way of it. Let the beasts chew on your demon while you put a ridge between you and them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good advice. My demon will be a shield, not a show.", next = "BACK", reply = "Smart. Let the beasts chew on your demon while you put a ridge between you and them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My demon can handle anything this crater throws at it.", next = "BACK", reply = "I trusted my rifle that much once, so I did, and the crater taught me otherwise. Keep your demon close and your feet closer.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -76,7 +76,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Some days, more than another rifle would. A scout who can slip past a devilsaur without stirring it can warn a camp before the raptors reach it, and my last two scouts were brave and loud, and I buried them both." } },
       choices = {
-        { text = "A good scout slips past the beast. Fighting it is a fool's job.", next = "BACK", reply = "That's the scout I need, and the expedition will thank you. Slip past and bring back what you see.", fx = { align = { honor = -1 } } },
+        { text = "A good scout slips past the beast. Fighting it is a fool's job.", next = "BACK", reply = "You're the scout I need, and the expedition will thank you. Slip past and bring back what you see.", fx = { align = { honor = -1 } } },
         { text = "I'd rather face a beast than creep around it.", next = "BACK", reply = "A short career in this crater, so it'll be. Brave's grand, but a live scout's better.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Too many, and I count every one of them. We lost both base camps, and some of the folk who were there we never found, so I don't know whether to pray for them or keep looking." } },
       choices = {
         { text = "Keep looking, and pray as you search. Hope costs nothing.", next = "BACK", reply = "I'll keep looking, and I'll try the praying, for whatever good it does. Thank you for the hope, it's in short supply up here.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Mourn them and move on. The crater doesn't give back its dead.", next = "BACK", reply = "It doesn't, and I know it, but I can't stop counting all the same. Moving on is harder than it sounds.", fx = { align = { light = -1 } } },
+        { text = "Mourn them and move on. The crater doesn't give back its dead.", next = "BACK", reply = "I know it doesn't, but I can't stop counting all the same. Moving on is harder than it sounds.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -230,7 +230,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "There is, if the warrior learns to stand still, for the raptors of this crater test a line before they strike it. Lar'korwi's pack will circle you three times, and the one who breaks first and charges is the one they take." } },
       choices = {
         { text = "Holding firm wins. I'll let them break on my shield.", next = "BACK", reply = "You have the warrior's patience, and the raptors will not know what to make of it. Let them break, and then finish them.", fx = { align = { honor = 1 } } },
-        { text = "I'd charge the first raptor that showed itself.", next = "BACK", reply = "Then the second and third raptors would finish you, young one. Stand still, and let them come.", fx = { align = { honor = -1 } } },
+        { text = "I'd charge the first raptor that showed itself.", next = "BACK", reply = "And the second and third raptors would finish you, young one. Stand still, and let them come.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -277,7 +277,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The great raptor hides in the ferns and strikes from them, and no one calls him dishonorable. I would only ask that you take what you kill with respect, whether you killed it in the open or from behind a fern." } },
       choices = {
         { text = "A kill is a kill. The prey doesn't care how it died.", next = "BACK", reply = "The raptor hunts that way, and I will not call it shame. Only honor what you kill, as he does, and waste none of it.", fx = { align = { honor = -1 } } },
-        { text = "I'd rather meet my quarry face to face.", next = "BACK", reply = "Then we hunt alike, you and I. Face to face is the honest way.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd rather meet my quarry face to face.", next = "BACK", reply = "We hunt alike, you and I. Face to face is the honest way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Tell me something else.", next = "BACK" },
       },
     },
@@ -379,7 +379,7 @@ P:NPC {
       big = true,
       lines = { { id = "tl2_default", text = "It is a trick, and he would play the same one on me if he could, for raptors drive their prey into the open as well. The Earth Mother made us both hunters, and the honor is in the respect, not in pretending the hunt is fair." } },
       choices = {
-        { text = "Respect matters more than fairness. I see that.", next = "t_hunt", reply = "Then you will hunt well here, and come home. Thank him when he falls.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Respect matters more than fairness. I see that.", next = "t_hunt", reply = "You will hunt well here, and come home. Thank him when he falls.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather meet him in the open, on even terms.", next = "t_hunt", reply = "He will meet you on his terms, which are not even. I hope your bones are honored as you would honor his.", fx = { align = { honor = 1 } } },
         { text = "Back to the hunt.", next = "t_hunt" },
       },
@@ -493,7 +493,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Keep still in your boots and you're as safe as a stone! A bloodpetal feels the ground through its roots, and a nervous body shakes it far more than a steady one, so I always ask the steady ones to hold the basket." } },
       choices = {
-        { text = "Steadiness is a warrior's best armour. I won't flinch.", next = "BACK", reply = "That's the spirit, and the bloodpetals will respect you for it. Steady feet, steady hands, and no lashing.", fx = { align = { order = 1 } } },
+        { text = "Steadiness is a warrior's best armour. I won't flinch.", next = "BACK", reply = "Good, the bloodpetals will respect you for it. Steady feet, steady hands, and no lashing.", fx = { align = { order = 1 } } },
         { text = "If a plant lashes at me, I'll cut it to the roots.", next = "BACK", reply = "Cut them to the roots? Oh, please don't, they're only plants, and they're only hungry. Stand still instead.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -533,7 +533,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Only a little spell, and only on the small ones, because the big ones bite. Plants that eat meat shouldn't exist anywhere, so I can't help wondering if something odd was done to this crater long ago, and magic might be how we find out." } },
       choices = {
         { text = "Science should be careful. Larion's right to worry.", next = "BACK", reply = "Larion's always right to worry, that's his job. But science needs a little courage too.", fx = { align = { order = 1 } } },
-        { text = "Try it. You'll never learn anything by being timid.", next = "BACK", reply = "That's the spirit! Larion would faint to hear you, but I'll try it, very carefully.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Try it. You'll never learn anything by being timid.", next = "BACK", reply = "Oh, you're bold! Larion would faint to hear you, but I'll try it, very carefully.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll think about it. Something else.", next = "BACK" },
       },
     },
@@ -699,7 +699,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "I followed a pterrordax because I wanted to see where it nested, and nests have eggs, and eggs have buyers, which was foolish, and by the time I stopped running I couldn't see the Refuge at all. Spraggle will be frantic, buddy, and I'd much rather she didn't end up praying over me." } },
       choices = {
-        { text = "Nobody's praying over you today. Lean on me, Ringo.", next = "BACK", reply = "Thank you, buddy, I'll lean, I'll lean. My legs are grateful, and so am I.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Nobody's praying over you today. Lean on me, Ringo.", next = "BACK", reply = "I'll lean, buddy, I'll lean! My legs are grateful, and so am I.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Foolishness has a price. Walk, and pay it.", next = "BACK", reply = "Pay it, sure, buddy, I'm paying it every step. Slow down a little, would you?", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -795,7 +795,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hey, it's my favorite friend! The water's hot, but the company's warm too. Have a seat, careful of the vents." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hey, careful there. And stay careful. I can't afford the lawsuit, and you look like a lawsuit." },
     { id = "g_main", text = "Hey, careful there, friend! The water's hotter than it looks, and I can't afford the lawsuit." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, friend! Got any readings for me? Readings are money, and money's the only thing hotter than this water." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, friend! Got any readings for me? Readings are money, and money's the only thing hotter than this water." },
   },
   notice = {
     { id = "n_lock_soulstone", cat = "lock_soulstone", when = { carrying = { 5232, 16892, 16893, 16895, 16896 } },
@@ -876,7 +876,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not the spring, the idea! If the Venture Company hears there's bottled mineral water to be had in Un'Goro, they'll be down here with pumps before I've finished drawing the label, and you look like you'd know how they think." } },
       choices = {
-        { text = "A good idea belongs to whoever gets there first.", next = "BACK", reply = "That's the goblin way, friend! First come, first served, and I'm already here.", fx = { align = { order = -1 } } },
+        { text = "A good idea belongs to whoever gets there first.", next = "BACK", reply = "Now you're talkin' goblin, friend! First come, first served, and I'm already here.", fx = { align = { order = -1 } } },
         { text = "Stake your claim properly with the Cartel, then.", next = "BACK", reply = "Properly? Friend, the Cartel takes forty percent of everything. But fine, maybe I'll think about it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Never mind the water.", next = "BACK" },
       },

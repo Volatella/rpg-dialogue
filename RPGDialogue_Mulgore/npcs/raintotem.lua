@@ -137,7 +137,7 @@ P:NPC {
         { id = "dd_rites_2", text = "Some who finish them go up to the bluffs and never look back at the mesa, and some come here to sit with the dead and remember who walked first. I won't tell you which is wiser, only that the dead remember both kinds." },
       },
       choices = {
-        { text = "I'll remember the mesa wherever the road goes.", next = "BACK", reply = "Then the mesa will remember you, which is the only kind of debt the dead ever collect. Walk with the Earth Mother.", fx = { align = { order = 1 } } },
+        { text = "I'll remember the mesa wherever the road goes.", next = "BACK", reply = "The mesa will remember you, which is the only kind of debt the dead ever collect. Walk with the Earth Mother.", fx = { align = { order = 1 } } },
         { text = "The road ahead matters more than where I started.", next = "BACK", reply = "You are young, and there's no shame in that. The road will bring you back here someday, I think, when you are ready to look behind you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Lorekeeper.", next = "BACK" },
       },
@@ -169,7 +169,7 @@ P:NPC {
       lines = { { id = "q_default", text = "For the grave goods, I think, the weapons and charms we lay beside our warriors. Or perhaps only to shame us, because the Bristleback know where it hurts us most." } },
       choices = {
         { text = "They'll pay for it.", next = "BACK", reply = "They will, if the braves have anything to say about it, and I'll not ask them to stop. Only bring back what was taken, so the dead can sleep again.", fx = { align = { honor = -1 } } },
-        { text = "Drive them off, but don't add more graves.", next = "BACK", reply = "That is wisely said, and my old heart thanks you for it. Enough tauren lie in this ground already, and quilboar too.", fx = { align = { honor = 1 } } },
+        { text = "Drive them off, but don't add more graves.", next = "BACK", reply = "Wisely said, and my old heart thanks you for it. Enough tauren lie in this ground already, and quilboar too.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

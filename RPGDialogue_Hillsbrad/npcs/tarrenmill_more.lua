@@ -36,7 +36,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The humans who kept the camps called on the Light while my people sat in chains, and I learned to hate the sound of it. But you fight for the Horde with it, and a weapon is not guilty of the hand that held it before, so I will judge you by your deeds." } },
       choices = {
-        { text = "Then judge me by them. I'll fight for the Horde.", next = "BACK", reply = "Then I will, paladin, and gladly. An orc learns to watch the hands, not the prayer.", fx = { align = { honor = 1 } } },
+        { text = "Then judge me by them. I'll fight for the Horde.", next = "BACK", reply = "I will, paladin, and gladly. An orc learns to watch the hands, not the prayer.", fx = { align = { honor = 1 } } },
         { text = "The Light's past is not my burden to carry, Krusk.", next = "BACK", reply = "Maybe not, but I carry mine, and the sound of it still makes my shoulders tighten. Show me your axe and I'll forget the rest.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -407,10 +407,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I'm glad! You're the one visitor who's never once looked at my empty belt, and I'm grateful for that." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, and I'm glad! You're the one visitor who's never once looked at my empty belt, and I'm grateful for that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, yes, please don't look at my belt. I know there's nothing on it, and I don't need you to remind me." },
     { id = "g_default", text = "Ah, yes, please don't look at my belt; I know there's nothing on it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Have you seen my sword? I'm asking everyone." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, hello. Have you seen my sword? I'm asking everyone." },
     { id = "g_xknight", when = { origin = "forsaken_risen_knight" }, text = "You were a knight, weren't you, a real one, with an oath and everything? Then you'll understand a man missing his sword better than most, so if you see it, please do tell me." },
   },
 
@@ -428,7 +428,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Respect you? They'd shoot you twice to be sure, because a dwarf knows a paladin as one of their own and a Forsaken as a monster, and you're both. Better to come at them in plate with a hammer and let them sort out their feelings afterwards." } },
       choices = {
         { text = "I'd sooner face them openly, hammer raised.", next = "BACK", reply = "Brave, and very likely to get you shot. Still, I'd like to see a dwarf's face when a dead paladin charges his wall.", fx = { align = { honor = 1 } } },
-        { text = "I'll take your gear back quietly, by night.", next = "BACK", reply = "Thank you, and quiet is best, believe me. The High Executor's been asking questions I can't answer.", fx = { align = { honor = -1 } } },
+        { text = "I'll take your gear back quietly, by night.", next = "BACK", reply = "Quiet is best, believe me. The High Executor's been asking questions I can't answer.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -473,7 +473,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "They waited until I was relieving a patrol and crept past my tent in the dark, which I'll admit was well done. Dwarves from Dun Garok are better sneaks than anyone gives them credit for, and now I'm the joke of Tarren Mill." } },
       choices = {
         { text = "Then I'll take it back from them, quietly.", next = "BACK", reply = "You'd do that for me? I'll owe you a debt, and I always pay my debts, eventually.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A guard who loses his gear deserves the jokes.", next = "BACK", reply = "Thank you, that's very helpful. I'll be sure to tell Samsa you've joined his side.", fx = { align = { order = -1 } } },
+        { text = "A guard who loses his gear deserves the jokes.", next = "BACK", reply = "How very helpful. I'll be sure to tell Samsa you've joined his side.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Humbert.", next = "BACK" },
       },
     },
@@ -553,7 +553,7 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "I'd sooner have {pet} at my side than the sword the dwarves took off me, I'll tell you that. Take it into the hills and clear out the bears and lions, because the farmers can't work the fields while they're about." },
       },
       choices = {
-        { text = "I'll clear them for the farms.", next = "BACK", reply = "Thank you. The farmers will be grateful, and so will my stomach, if I still had much of one.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll clear them for the farms.", next = "BACK", reply = "Good. The farmers will be grateful, and so will my stomach, if I still had much of one.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll hunt them for my own purse, though.", next = "BACK", reply = "Your purse, my farms, it all works out the same. Bring the pelts back and I'll not ask about your reasons.", fx = { align = { order = -1 } } },
       },
     },
@@ -836,7 +836,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "You can call fire and close wounds, so you're more use than half the recruits I send to Hammerfall. What I don't trust is the talking, because the spirits never asked the dead what we wanted, and I don't see why I should care what they want now." } },
       choices = {
         { text = "The spirits mourn the dead too. They'd welcome you, given the chance.", next = "BACK", reply = "Maybe they would, and maybe I'm afraid to find out. Go and fight first, and we'll talk about the spirits later.", fx = { align = { light = 1 } } },
-        { text = "The spirits will keep. Hammerfall won't.", next = "BACK", reply = "That's the most sensible thing a shaman's ever said to me. Get to Hammerfall.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "The spirits will keep. Hammerfall won't.", next = "BACK", reply = "Most sensible thing a shaman's ever said to me. Get to Hammerfall.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -845,7 +845,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I'd like to know that myself, since they've been moving men around the Arathi Highlands like they mean to finish the orcs off for good. A rogue who came back with their plans would be worth a dozen warriors to me." } },
       choices = {
         { text = "I'll find their plans and bring them back.", next = "BACK", reply = "Good. Bring me something worth reading, and I'll make sure it gets to someone who can use it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let the orcs handle Hammerfall themselves.", next = "BACK", reply = "Then the orcs will die, and the Alliance will come for Tarren Mill next. Think that through before you walk away.", fx = { align = { order = -1 } } },
+        { text = "Let the orcs handle Hammerfall themselves.", next = "BACK", reply = "And the orcs will die, and the Alliance will come for Tarren Mill next. Think that through before you walk away.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Tallow.", next = "BACK" },
       },
     },
@@ -952,7 +952,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the bats are hungry, and they remember your smell fondly. Where shall they carry you tonight?" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the tower, living one? The bats remember your smell, and not fondly, so tell me where you're going and be quick." },
     { id = "g_default", text = "The bats are hungry and so is the wind. Where are you going?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The bats remember your smell, which is a compliment, mostly." },
+    { id = "g_back", when = { metBefore = true }, text = "The bats remember your smell, which is a compliment, mostly." },
   },
 
   notice = {
@@ -1023,7 +1023,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Southshore's gryphon riders have tried it over the river, and once a dwarf with a rifle got lucky. A rider who can throw something back at them is the best escort a bat could hope for, and the bats remember who looks after them." } },
       choices = {
-        { text = "I'll guard the flights, if the High Executor asks it.", next = "BACK", reply = "Thank you. A guard on the flights might save me more than one bat a month.", fx = { align = { order = 1 } } },
+        { text = "I'll guard the flights, if the High Executor asks it.", next = "BACK", reply = "Welcome news. A guard on the flights might save me more than one bat a month.", fx = { align = { order = 1 } } },
         { text = "I'll knock their gryphons down whether anyone asks or not.", next = "BACK", reply = "I'll not stop you, and I'll cheer when they fall. Just don't do it while you're on my bat.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1198,7 +1198,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Reagents, mostly, because the caravans from the Undercity come over the hills slowly and the Syndicate rob every third one. A spellcaster riding guard on the next one would be worth more to this town than any shipment I could order." } },
       choices = {
-        { text = "I'll guard the next caravan for the town's sake.", next = "BACK", reply = "Thank you. The Mill will be grateful, though they may not say so out loud.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll guard the next caravan for the town's sake.", next = "BACK", reply = "The Mill will be grateful, though they may not say so out loud.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll guard it, but I'll want a share of the goods.", next = "BACK", reply = "A share? We'll have to talk to the caravan master about that. I'll put in a good word, at least.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1207,7 +1207,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not many, though one came through last month and bought every flask on the shelf to fill at the well, and I didn't ask what he meant to do with them. He paid in full and said thank you, which is more than the Deathguards ever manage." } },
       choices = {
-        { text = "I'll buy here, and tell the Horde you treat the living fairly.", next = "BACK", reply = "Thank you. The living don't always believe it until they see it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll buy here, and tell the Horde you treat the living fairly.", next = "BACK", reply = "Do. The living don't always believe it until they see it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll gather what I need from the land, not a shelf.", next = "BACK", reply = "Suit yourself. The shelf will be here if the land runs short.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1217,7 +1217,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "More flash powder than anything else, since the fields between here and Southshore are full of human patrols. The rogues come back with stories, and I keep them, the way other merchants keep receipts." } },
       choices = {
         { text = "I'll bring you a story worth keeping.", next = "BACK", reply = "Good. I'll put it on the shelf with the others, and remember who told it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Stories are worthless. Just sell me the powder.", next = "BACK", reply = "Fair enough, then. The powder's on the shelf, and the stories are free.", fx = { align = { order = -1 } } },
+        { text = "Stories are worthless. Just sell me the powder.", next = "BACK", reply = "As you like. The powder's on the shelf, and the stories are free.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Kayren.", next = "BACK" },
       },
     },

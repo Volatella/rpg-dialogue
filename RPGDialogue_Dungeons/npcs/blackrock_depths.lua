@@ -25,7 +25,7 @@ P:NPC {
     { id = "dp_rep_tb_e", when = { rep = { faction = "Thorium Brotherhood", min = "Exalted" } }, text = "Exalted among the Brotherhood! I've a few things in my pack that I don't show just anyone." },
     { id = "g_default", text = "Keep yer voice down, outsider. The Brotherhood does its trading here because the Emperor's guards are too busy drinking to notice." },
     { id = "g_contract", when = { questActive = TODO_QUEST("A Binding Contract") }, text = "Ye've a contract to bind, have ye? Bring me the thorium and the Brotherhood will hold to its word, as it always does." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again with dark iron on yer hands, I hope. Talk's cheap down here, but ore isn't." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again, with dark iron on yer hands, I hope. Talk's cheap down here, but ore isn't." },
   },
 
   notice = {
@@ -614,7 +614,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you truly kill him?", next = "x6_windsor2" },
-        { text = "Honour finds strange friends in a prison.", next = "BACK", reply = "It does, and I respect the human for it. But if the warchief commanded it, I would still kill him, quickly and with respect." },
+        { text = "Honour finds strange friends in a prison.", next = "BACK", reply = "Honour does, and I respect the human for it. But if the warchief commanded it, I would still kill him, quickly and with respect." },
       },
     },
     x6_windsor2 = {
@@ -699,7 +699,7 @@ P:NPC {
         { id = "gowh_default", text = "I counted. The stones in the ceiling, the drips from the wall, the guards' steps. Two thousand and eleven stones. When the fire came, I counted them again. An orc who is counting is not an orc who is talking." },
       },
       choices = {
-        { text = "That's remarkable strength.", next = "BACK", reply = "It is stubbornness, and the Frostwolves taught it to me. Now get me out of here.", fx = { affinity = 1 } },
+        { text = "That's remarkable strength.", next = "BACK", reply = "Stubbornness, more like, and the Frostwolves taught it to me. Now get me out of here.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1269,7 +1269,7 @@ P:NPC {
       lines = { { id = "xha_default", text = "Forges the size of a town and rivers of fire, and a great black city built into the mountain's guts. They marched me past an arena where they make prisoners fight for the crowd's sport, and I'll not forget the cheering." } },
       choices = {
         { text = "The Dark Irons deserve to burn in their own fires.", next = "BACK", reply = "Aye, and I'd fan the flames myself, if I'd the hands free.", fx = { align = { light = -1 } } },
-        { text = "Not every Dark Iron chose this.", next = "BACK", reply = "Maybe so, but I've yet to meet the one who didn't. Show me him, and I'll think on it.", fx = { align = { light = 1 } } },
+        { text = "Not every Dark Iron chose this.", next = "BACK", reply = "Aye, maybe, but I've yet to meet the one who didn't. Show me him, and I'll think on it.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1422,7 +1422,7 @@ P:NPC {
       narr = "He glances down the corridor before he answers, lowering his voice.",
       lines = { { id = "xpr_default", text = "He found something, and they took it off him, notes and all, and scattered it among their own people. If you can find the pieces and get them back to him, he'll know what to do with them." } },
       choices = {
-        { text = "Then I'll find every page and bring them back.", next = "BACK", reply = "That's the spirit. The marshal will want to shake your hand, if they've left him one.", fx = { align = { order = 1 } } },
+        { text = "Then I'll find every page and bring them back.", next = "BACK", reply = "Every page, eh? The marshal will want to shake your hand, if they've left him one.", fx = { align = { order = 1 } } },
         { text = "Court intrigue isn't worth dying in a cell over.", next = "BACK", reply = "Maybe not, but he's already in the cell, and so am I. Might as well make it count.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1692,7 +1692,7 @@ P:NPC {
     jaz = {
       lines = { { id = "j_default", text = "Jaz, he is called, and he says the Horde will come for him one day. Ograbisi says the Horde does not come for anybody down here, and then Jaz is quiet for a while." } },
       choices = {
-        { text = "The Horde never forgets its own.", next = "BACK", reply = "Then the Horde is very slow, little one. Ograbisi has counted many gruels.", fx = { align = { order = 1 } } },
+        { text = "The Horde never forgets its own.", next = "BACK", reply = "Horde is very slow, then, little one. Ograbisi has counted many gruels.", fx = { align = { order = 1 } } },
         { text = "Nobody's coming for either of you.", next = "BACK", reply = "Ograbisi knows. That is why Ograbisi is so hungry and so angry.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1778,7 +1778,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the dead look like, up close?", next = "x6_scourge2" },
-        { text = "Burning the dead must haunt you.", next = "BACK", reply = "It does, stranger, every night. I knew the miller's face when I put the torch to him, and the Light gave me the strength to do it anyway." },
+        { text = "Burning the dead must haunt you.", next = "BACK", reply = "Every night, stranger. I knew the miller's face when I put the torch to him, and the Light gave me the strength to do it anyway." },
       },
     },
     x6_scourge2 = {
@@ -1795,7 +1795,7 @@ P:NPC {
         { id = "x6_test_l0", text = "Every traveller who comes to Tyr's Hand is examined, by a priest and a blade, and if there's any doubt, there is no doubt. Would you submit to it, stranger, if the Crusade asked you to bare your arms?" },
       },
       choices = {
-        { text = "Purity must be guarded, whatever the cost.", next = "BACK", reply = "Then the Light has not abandoned you yet. There may be a place for you in the Crusade.", fx = { align = { light = -1 } } },
+        { text = "Purity must be guarded, whatever the cost.", next = "BACK", reply = "So the Light has not abandoned you yet. There may be a place for you in the Crusade.", fx = { align = { light = -1 } } },
         { text = "The Light doesn't ask for murder, Crusader.", next = "BACK", reply = "The Light asks for whatever saves the living. You'll learn that, if the plague reaches your door.", fx = { align = { light = 1 } } },
         { text = "What happens to those who fail the test?", next = "x6_test2" },
       },

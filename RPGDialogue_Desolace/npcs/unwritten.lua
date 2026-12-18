@@ -108,7 +108,7 @@ P:NPC {
         { id = "y_y_stance", text = "My brother wants the Circle to send more druids here, to heal the land quickly. I think the land should heal at its own pace, or it will not heal truly. Who is right?" },
       },
       choices = {
-        { text = "Let it heal slowly. Haste won't help.", next = "BACK", reply = "Thank you. My brother will be cross, but you are right.", fx = { align = { order = 1 } } },
+        { text = "Let it heal slowly. Haste won't help.", next = "BACK", reply = "Slowly, then. My brother will be cross, but you are right.", fx = { align = { order = 1 } } },
         { text = "Send the druids. The land has waited enough.", next = "BACK", reply = "Perhaps. He would agree with you. I hope you are both right.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -150,7 +150,7 @@ P:NPC {
         { id = "w7_seed2_l2", when = { class = "DRUID" }, text = "You could, and you would know better than most which ones to bring. Seeds from the Moonglade would be a gift, though I fear they would grieve here; bring me something from Feralas's hills instead, something that has known a dry summer." },
       },
       choices = {
-        { text = "I'll keep an eye out.", next = "BACK", reply = "Then I will keep a place for them, by the stone shaped like a sleeping kodo." },
+        { text = "I'll keep an eye out.", next = "BACK", reply = "If you find them, I will keep a place for them, by the stone shaped like a sleeping kodo." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

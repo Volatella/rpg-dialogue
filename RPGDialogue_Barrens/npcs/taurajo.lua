@@ -48,7 +48,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_rfk_default", text = "So you've seen where the quilboar were born, or where they believe they were. The Kraul grew from the body of Agamaggan, the great boar, and the quilboar guard it like a temple while their crone Charlga whispers to powers that should never have been invited in. I've never once sent a student in there." } },
       choices = {
-        { text = "It's their sacred ground, Jorn. I went in with respect.", next = "BACK", reply = "Then the great boar's spirit may have noticed, and so have I. I've watched proud hunters walk into those thorns and not walk out.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "It's their sacred ground, Jorn. I went in with respect.", next = "BACK", reply = "The great boar's spirit may have noticed, and so have I. I've watched proud hunters walk into those thorns and not walk out.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sacred or not, the quilboar raid our caravans.", next = "BACK", reply = "I won't pretend otherwise when the caravans come in bleeding. Strike at the raiders if you must, but leave the thorns their sleep.", fx = { align = { honor = -1 } } },
         { text = "Charlga must be hiding something down there.", next = "xcl_rfk2" },
       },
@@ -79,7 +79,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That every fight starts long before the first blow, in the grass and the wind and the tracks. The quilboar of the Razormane learned to strike from the brush because they watched the lions, and a warrior who learns the same will not walk into their ambushes." } },
       choices = {
-        { text = "I'll watch the grass before I charge.", next = "BACK", reply = "Then the lions will have taught you, and the Razormane will find you waiting when they come. That's the whole lesson, young one, and it takes a lifetime.", fx = { align = { order = 1 } } },
+        { text = "I'll watch the grass before I charge.", next = "BACK", reply = "The lions will have taught you, then, and the Razormane will find you waiting when they come. That's the whole lesson, young one, and it takes a lifetime.", fx = { align = { order = 1 } } },
         { text = "A strong arm needs no patience. I'll charge.", next = "BACK", reply = "A strong arm with no eyes behind it feeds the lions, and I've seen it happen. Charge if you must, but don't say Jorn never warned you.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -88,7 +88,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The strongest I know belongs to Lakota'mani, the great kodo. He has walked the plains so long that the herders say the earth spirits walk with him, and when you face him you face something older than the tauren, so face him with respect." } },
       choices = {
-        { text = "I'll face him honorably, however old he is.", next = "BACK", reply = "Then the earth spirits will see it, and they'll judge you kindly whatever the outcome. Go well, and walk back to me with your bow and your honor whole.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll face him honorably, however old he is.", next = "BACK", reply = "The earth spirits will see it, and they'll judge you kindly whatever the outcome. Go well, and walk back to me with your bow and your honor whole.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A spirit's age won't save a beast from a careful hunter.", next = "BACK", reply = "Careful you may be, but Lakota'mani has outlived many careful hunters, and I knew some of them. Go with respect, and come back to tell me what you saw.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -122,7 +122,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Patience, if you'll take it, and I see your demon has none, because it hasn't stopped watching the herd since you arrived. Sit with me and watch the plain for an hour, and you'll learn more of the centaur than that thing at your heel could ever tell you." },
       },
       choices = {
-        { text = "I'll learn your stillness, Jorn. Power can wait.", next = "BACK", reply = "That's a rare thing to hear from one of your kind, and it gladdens me. Watch the herds tomorrow, and come tell me what they taught you.", fx = { align = { order = 1 } } },
+        { text = "I'll learn your stillness, Jorn. Power can wait.", next = "BACK", reply = "Rarely do I hear that from one of your kind, and it gladdens me. Watch the herds tomorrow, and come tell me what they taught you.", fx = { align = { order = 1 } } },
         { text = "I've no time for waiting. What I call answers now.", next = "BACK", reply = "And what answers quickly leaves quickly, or it stays and takes more than it gave. I hope your power is kinder to you than I fear.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "Vengeance. They took my uncle, and they'll pay for it.", next = "BACK", reply = "Then hunt them, and may your uncle's spirit guide your arrows. But vengeance burns hot and short, so take care it doesn't burn you as well.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "I want the trails safe for the next herder, nothing more.", next = "BACK", reply = "That is a herder's heart, and your uncle would be proud of it. The trails will be safer for your passing, and the herds will thank you.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I want the trails safe for the next herder, nothing more.", next = "BACK", reply = "You have a herder's heart, and your uncle would be proud of it. The trails will be safer for your passing, and the herds will thank you.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "I haven't decided yet, Jorn.", next = "BACK" },
       },
     },
@@ -553,7 +553,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your weapon tells me you shoot more than you clean, but your {pet} is the better weapon, and the one I can't study. Steel doesn't love its wielder." },
       },
       choices = {
-        { text = "I'll learn from every people's weapons, as you have.", next = "BACK", reply = "Then you think like a smith, whatever your trade is. Bring me anything strange you take off the dwarves or the quilboar, and I'll write down what it teaches.", fx = { align = { honor = 1 } } },
+        { text = "I'll learn from every people's weapons, as you have.", next = "BACK", reply = "You think like a smith, whatever your trade is. Bring me anything strange you take off the dwarves or the quilboar, and I'll write down what it teaches.", fx = { align = { honor = 1 } } },
         { text = "Only the Horde's weapons matter to me. The rest is junk.", next = "BACK", reply = "Junk that killed plenty of our grunts at Bael Modan, all the same. Look harder at what kills you, hunter, before you call it junk.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -564,7 +564,7 @@ P:NPC {
         { id = "xrogue_default", text = "They tell me you'd rather end a fight than win one, which is a different thing entirely. Plenty of orcs once called the dagger a coward's weapon, but I've seen what the Shattered Hand did with them, and nobody who saw that called them cowards twice." },
       },
       choices = {
-        { text = "Ending a fight fast is the only victory that matters.", next = "BACK", reply = "That's the Shattered Hand talking, and they had a point. I'll write it down, though I'd still not want to meet you in a dark camp.", fx = { align = { honor = -1 } } },
+        { text = "Ending a fight fast is the only victory that matters.", next = "BACK", reply = "You sound like the Shattered Hand, and they had a point. I'll write it down, though I'd still not want to meet you in a dark camp.", fx = { align = { honor = -1 } } },
         { text = "I'd still rather win it to their faces.", next = "BACK", reply = "More warrior than rogue at heart, and that's rarer than you'd think. I'll note it, and I'll keep an eye on your hands all the same.", fx = { align = { honor = 1 } } },
         { text = "What have you learned so far out here?", next = "learned" },
       },
@@ -585,7 +585,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Carefully, because the claws aren't forged and a bear's hide isn't armor I can weigh. So far I've written that a druid is their own weapon and the land is their smith, and I'd welcome a better line, if you've one to give me." } },
       choices = {
         { text = "Write that we fight openly, as the land's own guardians.", next = "BACK", reply = "A good line, and it's going in the book as you said it. The Warchief will like it, because it sounds like something Cairne would say.", fx = { align = { honor = 1 } } },
-        { text = "Write that we fight however we must, and that we win.", next = "BACK", reply = "That's the honest version, and I'll write it under the first. Win however you must, druid, just don't let the land smith you into something it can't take back.", fx = { align = { honor = -1 } } },
+        { text = "Write that we fight however we must, and that we win.", next = "BACK", reply = "Honest, at least, and I'll write it under the first. Win however you must, druid, just don't let the land smith you into something it can't take back.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -642,7 +642,7 @@ P:NPC {
     w5_pages2 = {
       lines = { { id = "w5_pages2_l", text = "Last moon they asked how the tauren arm themselves, and whether a kodo can be taught to charge a wall. I am an orc writing down the habits of our allies for the Warchief, and I know how that sounds. I write it all the same." } },
       choices = {
-        { text = "A wise chieftain knows his friends' weapons as well as his foes'.", next = "BACK", reply = "That is what I tell myself when the braves catch me measuring their spears.", fx = { align = { order = 1 } } },
+        { text = "A wise chieftain knows his friends' weapons as well as his foes'.", next = "BACK", reply = "I tell myself the same when the braves catch me measuring their spears.", fx = { align = { order = 1 } } },
         { text = "Some things between allies should stay unwritten.", next = "BACK", reply = "Perhaps. But a thing unwritten is a thing forgotten, and the Horde has forgotten too much already.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -729,7 +729,7 @@ P:NPC {
       lines = { { id = "xcl_rfd_default", text = "The dead walking among the quilboar, then. I'd never have believed it otherwise. Something cold came out of the north and made a nest in the Downs, and the quilboar there took it in like an honoured guest. The kodo won't graze within a day's walk of the place, and the kodo are wiser than most." } },
       choices = {
         { text = "The dead should be put back in the ground, every one.", next = "BACK", reply = "Yes, every one, and the Earth Mother will thank you for it. The Downs should hold quilboar and thorns, not the cold dead from the north.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Let the quilboar and the dead tear each other apart.", next = "BACK", reply = "That's a hard way to look at it, though the herders say the same some nights. Just be sure you're not standing between them when they start.", fx = { align = { light = -1 } } },
+        { text = "Let the quilboar and the dead tear each other apart.", next = "BACK", reply = "A hard way to look at it, though the herders say the same some nights. Just be sure you're not standing between them when they start.", fx = { align = { light = -1 } } },
         { text = "What did the herders see?", next = "xcl_rfd2" },
       },
     },
@@ -752,7 +752,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Every night, I'd say, because the hyenas follow the herds and nip at whoever walks last. A priest by my fire would do them more good than another bowl, though don't tell them I said so, because they're proud of their scars." } },
       choices = {
-        { text = "I'll sit by your fire and tend whoever limps in.", next = "BACK", reply = "Then the Earth Mother has sent you, and I'll bring you a bowl for your trouble. The herders will grumble and then they'll thank you, in that order.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll sit by your fire and tend whoever limps in.", next = "BACK", reply = "The Earth Mother has sent you, and I'll bring you a bowl for your trouble. The herders will grumble and then they'll thank you, in that order.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Scars teach herders to walk faster. Let them keep learning.", next = "BACK", reply = "They do learn, but some of them learn slowly, and I'd rather they lived long enough to finish. Be kinder than that, if you can.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Byula?", next = "BACK" },
       },
@@ -773,7 +773,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} can rest by the fire tonight, and so should you, because the lions are bolder down here and the quilboar set traps in the brush." },
       },
       choices = {
-        { text = "I'll take only what the land can spare.", next = "BACK", reply = "Then the land will spare you in return, I think. Walk gently, and you'll find the southern Barrens kinder than its reputation.", fx = { align = { honor = 1 } } },
+        { text = "I'll take only what the land can spare.", next = "BACK", reply = "The land will spare you in return, I think. Walk gently, and you'll find the southern Barrens kinder than its reputation.", fx = { align = { honor = 1 } } },
         { text = "The southern Barrens has plenty. I'll take what I like.", next = "BACK", reply = "There's plenty, until there isn't, and I've seen the herds thin like that once already. The lions notice who takes too much, traveller, and so do the herders.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -793,7 +793,7 @@ P:NPC {
         { id = "xrogue_default", text = "Once, a young orc tried it, and the kodo herders caught him halfway to Bael Modan and walked him back to settle his bill. We keep no guard at the door because the whole camp is the guard, and you'd do well to remember it while you're under my roof." },
       },
       choices = {
-        { text = "I always settle my debts, kodo herders or no.", next = "BACK", reply = "Then the herders will never need to walk you anywhere, and you're welcome back any time. Rest well, traveller.", fx = { align = { order = 1 } } },
+        { text = "I always settle my debts, kodo herders or no.", next = "BACK", reply = "The herders will never need to walk you anywhere, then, and you're welcome back any time. Rest well, traveller.", fx = { align = { order = 1 } } },
         { text = "A good thief wouldn't get caught halfway.", next = "BACK", reply = "A good thief wouldn't try it at Taurajo at all, because the whole camp is watching. Settle your bill like everyone else, and we'll stay friends.", fx = { align = { order = -1 } } },
         { text = "What's life like here in Taurajo?", next = "camp" },
       },
@@ -805,7 +805,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I said outside, and yet here it is, dripping sulphur on my floor where the kodo herders eat. The tauren of Taurajo have heard what the Burning Blade did in Durotar, so send your demon out to the hyenas, whatever the Warchief allows." },
       },
       choices = {
-        { text = "I'll leave it outside. Your hearth deserves that respect.", next = "BACK", reply = "Thank you, because the herders would have left otherwise, and I'd have lost a night's trade. The hyenas will keep it company.", fx = { align = { light = 1 } } },
+        { text = "I'll leave it outside. Your hearth deserves that respect.", next = "BACK", reply = "The herders thank you, and so do I, because they'd have left otherwise and I'd have lost a night's trade. The hyenas will keep it company.", fx = { align = { light = 1 } } },
         { text = "Where I go, it goes. The Warchief allows it.", next = "BACK", reply = "The Warchief allows it in Orgrimmar, and this is my hearth, not his. Keep it outside, or eat your supper outside with it.", fx = { align = { light = -1 } } },
         { text = "What's Taurajo like for travelers?", next = "camp" },
       },

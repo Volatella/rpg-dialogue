@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. Good. Pick this one up; I saved it for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Pick it up. Feel the weight. Don't wave it." },
     { id = "g_default", text = "Looking for steel? Pick it up, feel the weight, and don't wave it near my face." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Either you broke what I sold you, or you liked it enough to want another." },
+    { id = "g_back", when = { metBefore = true }, text = "Hm, a returning customer. Either you broke what I sold you, or you liked it enough to want another." },
   },
   notice = {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Orgrimmar's forges, mostly, carried down by kodo caravan, and some from Ratchet when the goblins have something worth buying. The goblins' steel is good, but they charge for the shipping as if they'd carried it on their backs." } },
       choices = {
         { text = "Goblin steel's worth the price if it holds.", next = "BACK", reply = "If it holds, aye, and most of it does, though I've snapped a goblin axe on a quilboar's skull before now. Test the edge before you pay, whatever the label says.", fx = { align = { order = -1 } } },
-        { text = "Horde steel from Horde forges. That's how it should be.", next = "BACK", reply = "That's how it should be, and someday it will be, when Orgrimmar's forges can feed every post from here to Taurajo. Until then I buy where the steel is.", fx = { align = { order = 1 } } },
+        { text = "Horde steel from Horde forges. That's how it should be.", next = "BACK", reply = "So it should, and someday it will be, when Orgrimmar's forges can feed every post from here to Taurajo. Until then I buy where the steel is.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -222,7 +222,7 @@ P:NPC {
     jw_fi_soft = {
       lines = { { id = "jw_fi_soft_l", text = "Some of the younger tauren say the same, and since the Horde came I hear it more. But the braves never go out unwatched, whatever they believe; an elder always follows at a distance. We simply never tell them until they return." } },
       choices = {
-        { text = "So the elders watch in secret. That's kind.", next = "BACK", reply = "It is the oldest kindness we have. Only don't tell the calves.", fx = { affinity = 1 } },
+        { text = "So the elders watch in secret. That's kind.", next = "BACK", reply = "The oldest kindness we have. Only don't tell the calves.", fx = { affinity = 1 } },
         { text = "Let's talk about something else, Jahan.", next = "BACK" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend. You may touch the cloth; your hands are always clean." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Wipe your hands before you touch the cloth." },
     { id = "g_default", text = "Wipe your hands before you touch the cloth, please. The dust in this place gets into everything." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, with the road on your boots. Stand there, on the mat, where the dust can't follow you in." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at you, with the road all over your boots. Stand there, on the mat, where the dust can't follow you in." },
     { id = "g_robe", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "A robe-wearer! Let me see the hem before you say anything, because I can always tell how a caster's been treating their clothes." },
   },
   notice = {
@@ -413,8 +413,8 @@ P:NPC {
       },
       choices = {
         { text = "Do you mend the Crossroads guards' tabards?", next = "wt_tabard" },
-        { text = "Clean cloth makes fine clothing.", next = "BACK", reply = "It does! Finally, someone listens.", fx = { align = { order = 1 } } },
-        { text = "A little dust never hurt cloth.", next = "BACK", reply = "It does! Wipe your hands.", fx = { align = { order = -1 } } },
+        { text = "Clean cloth makes fine clothing.", next = "BACK", reply = "Yes! Finally, someone listens.", fx = { align = { order = 1 } } },
+        { text = "A little dust never hurt cloth.", next = "BACK", reply = "Every speck of it hurts! Wipe your hands.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "Who buys cloth this far out on the road?", next = "why" },
         { text = "Those dyes didn't come from anywhere in the Barrens.", next = "dye" },
@@ -537,7 +537,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Come in, little one! The bread's just out, and I saved the warmest loaf." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in out of the sun. Bread, for a price." },
     { id = "g_default", text = "Come in out of the sun, little one. The bread's just out, baked from Mulgore grain the Earth Mother grew, and it smells better than anything else in the Barrens." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, little one? Good, because you still look too thin to me, and we'll see about that." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, little one! You still look too thin to me, and we'll see about that." },
     { id = "g_undead", when = { race = "Scourge" }, text = "Come in out of the sun, little one, though I suppose the sun doesn't trouble you much any more." },
   },
   notice = {
@@ -570,7 +570,7 @@ P:NPC {
     mh_co_trade = {
       lines = { { id = "mh_co_trade_l", text = "A little, I suppose, but bread is cheap to make and kindness is cheap to give, and both come back to you. The caravans hear about a baker who feeds the hungry, and they bring their grain to me first, before the orc cooks can bid for it." } },
       choices = {
-        { text = "So generosity is good business after all.", next = "BACK", reply = "It is good everything, little one. Business is only part of it.", fx = { affinity = 1 } },
+        { text = "So generosity is good business after all.", next = "BACK", reply = "Good everything, little one. Business is only part of it.", fx = { affinity = 1 } },
         { text = "Let me ask you something else.", next = "BACK" },
       },
     },
@@ -600,7 +600,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens when a traveller can't pay for bread?", next = "mh_coin" },
-        { text = "Mulgore grain makes the best bread.", next = "BACK", reply = "It does! The Earth Mother blesses it.", fx = { align = { light = 1 } } },
+        { text = "Mulgore grain makes the best bread.", next = "BACK", reply = "The best! The Earth Mother blesses it.", fx = { align = { light = 1 } } },
         { text = "Bread is bread, wherever it comes from.", next = "BACK", reply = "It is not. Pay, please.", fx = { align = { light = -1 } } },
         { text = "I'll buy some bread.", next = "BUSINESS" },
         { text = "Where do you get grain out here?", next = "grain" },
@@ -625,7 +625,7 @@ P:NPC {
       lines = { { id = "w5_first2_l", text = "The Horde pays in grain when the caravans come through, and in thanks when they don't. Most weeks it's thanks. I've learned to make good bread out of thanks, but it doesn't rise as well." } },
       choices = {
         { text = "The watch keeps us all alive. Feed them first.", next = "BACK", reply = "I tell the travellers the same, and they eat their grumbling with the second batch.", fx = { align = { order = 1 } } },
-        { text = "A paying traveller should eat before a soldier.", next = "BACK", reply = "Then the soldier falls asleep on the tower, and the paying traveller wakes up with a centaur in his bedroll.", fx = { align = { order = -1 } } },
+        { text = "A paying traveller should eat before a soldier.", next = "BACK", reply = "Feed the traveller first, and the soldier dozes on the tower while the traveller wakes up with a centaur in the bedroll.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -867,7 +867,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. Come right up, friend; no browsing for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Browsers to the left. Buyers to the right." },
     { id = "g_default", text = "Buying or browsing? Browsers stand to the left, and buyers come right up." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, our last haggle was too easy, and I've been sharpening my prices since." },
+    { id = "g_back", when = { metBefore = true }, text = "Come for a rematch? Good, our last haggle was too easy, and I've been sharpening my prices since." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "You'll know a fair fight when you see one, so come and haggle like you mean it." },
   },
   notice = {

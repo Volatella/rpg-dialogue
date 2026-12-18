@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! The rams have been lookin' for ye, an' so have I, if I'm honest. Come in, an' mind nothin' but the dung." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, it's you. Keep tae the path an' away from my herd, for I've counted them twice today an' I'll no' count them a third time." },
     { id = "g_ranch", text = "Mind the gate, and mind the dung while ye're at it. This is a workin' ranch, no' a sightseein' one." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? The rams remember ye, an' they dinnae bother remembering most travellers." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again? The rams remember ye, an' they dinnae bother remembering most travellers." },
   },
 
   notice = {
@@ -50,7 +50,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Somethin' big from the high snows, an' Tundra MacGrann swears it's a yeti, though he swears a lot o' things. It comes at night, takes one ram an' leaves the rest screamin', an' I've a ranch tae run in the mornin'." } },
       choices = {
         { text = "I'll stand by the pen tonight, and every night it comes.", next = "BACK", reply = "Then I'll put the kettle on an' leave the lantern lit, an' if the beast comes, ye'll have the whole ranch cheerin' ye on from behind the fence.", fx = { align = { order = 1 } } },
-        { text = "I'll go up into the snows and find its den.", next = "BACK", reply = "That's a bold plan, an' I'll no' stop ye, but take a coat an' a friend, because the high snows have swallowed braver dwarves than both of us.", fx = { align = { order = -1 } } },
+        { text = "I'll go up into the snows and find its den.", next = "BACK", reply = "Up intae the snows, is it? I'll no' stop ye, but take a coat an' a friend, for the high snows have swallowed braver dwarves than both of us.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -58,7 +58,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, at night, an' the ram carried him halfway tae Kharanos before it threw him in a snowbank. If ye want tae help, track whatever's killin' my herd instead, for that's a quieter sort o' work that'd suit ye." } },
       choices = {
-        { text = "I'll track the beast for you, Rudra. Your herd matters.", next = "BACK", reply = "That's a kinder offer than I expected, an' I'll take it, so go up past the ridge an' follow the tracks, an' mind they dinnae follow you back.", fx = { align = { honor = 1 } } },
+        { text = "I'll track the beast for you, Rudra. Your herd matters.", next = "BACK", reply = "Kinder than I expected, an' I'll take it, so go up past the ridge an' follow the tracks, an' mind they dinnae follow you back.", fx = { align = { honor = 1 } } },
         { text = "I'll track it, but a ram would make a fine payment.", next = "BACK", reply = "Ha, cheeky, an' I'll no' be givin' ye a ram for it, but track the beast an' I'll speak well o' ye in Kharanos, which is worth somethin'.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Tired an' scared, the both o' them, for they've been sittin' up nights wi' lanterns since the beast came down, an' one o' the lads saw it take a ram right in front o' him. He's no' said much since, an' I don't know what tae say tae him." } },
       choices = {
         { text = "Let me sit with him a while. Fear like that needs company.", next = "BACK", reply = "Bless ye for it, an' the lad would like that, though he'll pretend he doesnae need it, bein' a dwarf an' fourteen.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "He'll mend once the beast is dead. Words won't help.", next = "BACK", reply = "Maybe so. But he's only a lad, an' a kind word never killed anyone.", fx = { align = { light = -1 } } },
+        { text = "He'll mend once the beast is dead. Words won't help.", next = "BACK", reply = "Mebbe. But he's only a lad, an' a kind word never killed anyone.", fx = { align = { light = -1 } } },
         { text = "Tell me about the rams instead.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "It might, an' it might tell ye it's none o' yer business, which is what the earth's been tellin' me for sixty years. The old folk in these snows always said the mountain looks after its own. I just wish it counted me among its own, an' no' the bear." } },
       choices = {
         { text = "The bear's hungry too. Leave him what he needs.", next = "BACK", reply = "Aye, maybe ye're right, an' Ol' Sooty's a hungry old beast, so if ye leave him a wee bit o' cheese, I'll no' complain too loudly.", fx = { align = { light = 1 } } },
-        { text = "I'll find that den and take back every scrap.", next = "BACK", reply = "That's the spirit, an' I'll make ye a cup o' somethin' warm when ye come back, provided ye bring the kettle back with ye.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "I'll find that den and take back every scrap.", next = "BACK", reply = "Every scrap, bless ye! I'll make ye a cup o' somethin' warm when ye come back, provided ye bring the kettle back with ye.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -280,7 +280,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Forty years I've lived on these snows, an' I'll eat what I stored, thank ye. Conjured bread is no' my bread, an' it's no' my brandy either, so I'll wait till somebody gets it back from that black brute." } },
       choices = {
         { text = "I'll get your own stash back, Tundra. That's only right.", next = "BACK", reply = "Thank ye kindly, because a dwarf's stash is a dwarf's pride, an' I'll share a nip o' that brandy wi' ye once it's back where it belongs.", fx = { align = { honor = 1 } } },
-        { text = "Food's food, Tundra. Conjured bread would save you the bother.", next = "BACK", reply = "Maybe so, but I'll no' have it, an' there's an end to it, because I've never eaten anythin' that sparkled an' I'll no' start now.", fx = { align = { honor = -1 } } },
+        { text = "Food's food, Tundra. Conjured bread would save you the bother.", next = "BACK", reply = "Save me the bother, aye, but I'll no' have it, an' there's an end to it, because I've never eaten anythin' that sparkled an' I'll no' start now.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -309,7 +309,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "It's a bear, {g:lad|lass}, an' bears steal, same as dwarves drink, an' I'll no' blame it for it. I only want my stash back, an' if Ol' Sooty has tae go tae get it, well, I'll no' be weepin' at his funeral." } },
       choices = {
-        { text = "Get the stash and spare the bear if I can. That's fair.", next = "BACK", reply = "That's a fair way tae do it, an' Ol' Sooty would thank ye if he had the manners, which he doesnae, but I'll thank ye for him.", fx = { align = { light = 1 } } },
+        { text = "Get the stash and spare the bear if I can. That's fair.", next = "BACK", reply = "Done, an' Ol' Sooty would thank ye if he had the manners, which he doesnae, but I'll thank ye for him.", fx = { align = { light = 1 } } },
         { text = "A beast that raids camps will raid them again. It dies.", next = "BACK", reply = "Maybe, an' I'll no' fight ye on it, but I've lived next tae that bear for years, an' I'll miss the old thief when he's gone.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Tundra.", next = "BACK" },
       },
@@ -501,7 +501,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A troll, once, at Steelgrill's Depot, which was a very long and loud trip. I've fitted a lock since, but I suspect a clever rogue could open it, so I'm trusting you to be a nice rogue." } },
       choices = {
-        { text = "I'm a nice rogue, Pilot. Your flier is safe with me.", next = "BACK", reply = "Thank you, and I'll believe you, mostly, though I've moved the spare spanners somewhere a nice rogue wouldn't think to look.", fx = { align = { honor = 1 } } },
+        { text = "I'm a nice rogue, Pilot. Your flier is safe with me.", next = "BACK", reply = "I'll believe you, mostly, though I've moved the spare spanners somewhere a nice rogue wouldn't think to look.", fx = { align = { honor = 1 } } },
         { text = "Your lock's the weak point, Pilot. I'd fix it soon.", next = "BACK", reply = "Oh, bother, I knew it, I'll have to redo it, but thank you for telling me rather than proving it, which is very decent of you.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -519,7 +519,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I fly with gnome engines, so I trust gears and grease first, but I've crashed four times and walked away from every one, and I've started to wonder if somebody up there likes me. It can't hurt, and if it does, I'll write a very strongly worded report." } },
       choices = {
-        { text = "Then I'll say a blessing. Faith and gears can fly together.", next = "BACK", reply = "Thank you, and I'll keep it in my top pocket, right next to the spare bolts, because I need all the luck I can carry up there.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll say a blessing. Faith and gears can fly together.", next = "BACK", reply = "Oh, lovely! I'll keep it in my top pocket, right next to the spare bolts, because I need all the luck I can carry up there.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Trust your gears, pilot. Prayers don't hold a wing on.", next = "BACK", reply = "Fair point, and my gears are very good, but four crashes is a lot to walk away from, so I'll keep wondering if you don't mind.", fx = { align = { light = -1 } } },
         { text = "Tell me more about the depot instead.", next = "BACK" },
       },
@@ -540,7 +540,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Your servant is a very flammable sort of thing, and right now it's standing far too close to the nearest fuel cask! Steelgrill's Depot has had one explosion this season already, so would you kindly walk it backwards until I can't smell the sulphur anymore?" },
       },
       choices = {
-        { text = "Understood. It stays far from the fuel.", next = "BACK", reply = "Thank you, really, because I've done the sums, and the sums don't end well for anybody, least of all the flier.", fx = { align = { order = 1 } } },
+        { text = "Understood. It stays far from the fuel.", next = "BACK", reply = "Far from the fuel is perfect, because I've done the sums, and the sums don't end well for anybody, least of all the flier.", fx = { align = { order = 1 } } },
         { text = "A little fire never hurt a flier.", next = "BACK", reply = "It has never hurt a flier, no, because every flier it touched was immediately unavailable for comment, so please keep it away.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
@@ -658,7 +658,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Every dwarf has a use for a good rifle! Mind, I've heard the earth-talkers say the blast startles the spirits. If that's so, ye'll want a quieter barrel, an' I'll tell ye now that I dinnae make quiet barrels." } },
       choices = {
         { text = "A rifle should be fired fair, from the front, never at a back.", next = "BACK", reply = "That's how my da taught me to shoot, an' you'd have liked him.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A shot in the back kills as well as one in the front.", next = "BACK", reply = "Maybe so, and that's exactly why I'll nae drink with the dwarf who says so.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A shot in the back kills as well as one in the front.", next = "BACK", reply = "Aye, mebbe, and that's exactly why I'll nae drink with the dwarf who says so.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "A rifle has its place. Discipline's the same either way.", next = "BACK", reply = "A sensible answer. I'll find ye a quieter barrel, though I'll no' promise the spirits willnae jump now an' then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll trust the storm over powder any day, Hegnar.", next = "BACK", reply = "Aye, aye, the storm's a fine thing, I'll grant ye, but it doesnae always come when called, an' a gun always does.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },

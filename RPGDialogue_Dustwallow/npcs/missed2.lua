@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Precision is the heart of swordsmanship.", next = "BACK", reply = "It is. My father taught me that.", fx = { align = { order = 1 } } },
-        { text = "A sword is for hacking, not dancing.", next = "BACK", reply = "Then go and hack somewhere else.", fx = { align = { order = -1 } } },
+        { text = "A sword is for hacking, not dancing.", next = "BACK", reply = "Hack somewhere else, then.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -326,7 +326,7 @@ P:NPC {
         { id = "ybcaptainandrews2", when = { race = "Human" }, text = "You'd know the old kingdoms, then. We left Lordaeron with nothing but our swords, and we built this town with them, one plank at a time." },
       },
       choices = {
-        { text = "A bit of competition keeps the soldiers sharp.", next = "BACK", reply = "It does! The Reds are ahead, too.", fx = { align = { order = 1 } } },
+        { text = "A bit of competition keeps the soldiers sharp.", next = "BACK", reply = "Sharp as tacks! The Reds are ahead, too.", fx = { align = { order = 1 } } },
         { text = "Training games are a waste of time.", next = "BACK", reply = "You've never seen a real fight, then.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "Drill them hard. Discipline keeps soldiers alive.", next = "BACK", reply = "Aye, Criton would kiss you for that. I'll lean on them a little harder this week.", fx = { align = { order = 1 } } },
-        { text = "Trust first. Men fight for the man beside them.", next = "BACK", reply = "That's how I learned it, too. Thomas will say I'm soft, and Thomas can say what he likes.", fx = { align = { order = -1 } } },
+        { text = "Trust first. Men fight for the man beside them.", next = "BACK", reply = "I learned it the same way. Thomas will say I'm soft, and Thomas can say what he likes.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -500,8 +500,8 @@ P:NPC {
         { id = "ycaptainthomas3", text = "Memory is a soldier's duty too, deserters included. Some of the lads say a deserter's name should be struck from every record. I'm not sure I agree." },
       },
       choices = {
-        { text = "Strike them. A traitor's name shames the Guard.", next = "BACK", reply = "That's the regulation, and you'll find Vimes agrees. I'll keep my list private, then.", fx = { align = { order = 1 } } },
-        { text = "Keep them. Every name was a soldier once.", next = "BACK", reply = "Thank you. Some of those names trained in this yard, and I'll not pretend they didn't.", fx = { align = { order = -1 } } },
+        { text = "Strike them. A traitor's name shames the Guard.", next = "BACK", reply = "By the regulation, aye, and you'll find Vimes agrees. I'll keep my list private, then.", fx = { align = { order = 1 } } },
+        { text = "Keep them. Every name was a soldier once.", next = "BACK", reply = "Some of those names trained in this yard, and I'll not pretend they didn't.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -823,7 +823,7 @@ P:NPC {
       },
       choices = {
         { text = "A level head is worth more than a strong arm.", next = "BACK", reply = "It is. Jarad doesn't think so.", fx = { align = { order = 1 } } },
-        { text = "A strong arm beats a level head.", next = "BACK", reply = "Then go and talk to Jarad.", fx = { align = { order = -1 } } },
+        { text = "A strong arm beats a level head.", next = "BACK", reply = "Talk to Jarad, then.", fx = { align = { order = -1 } } },
         { text = "What did happen with the mud?", next = "mud" },
         { text = "Does the sparring make better guards?", next = "better" },
         { text = "How do you keep Jarad and Tark in line?", next = "xline" },
@@ -1676,7 +1676,7 @@ P:NPC {
         { id = "yguardlasiter3", text = "I'd ask your advice, if you've a mind to give it. I've asked Farran and he only says to do what I'd regret least." },
       },
       choices = {
-        { text = "Take the tower post. The Lady needs her best shots close.", next = "BACK", reply = "That's the sensible answer. I'll think on it, though the wall will miss me.", fx = { align = { order = 1 } } },
+        { text = "Take the tower post. The Lady needs her best shots close.", next = "BACK", reply = "Sensible answer. I'll think on it, though the wall will miss me.", fx = { align = { order = 1 } } },
         { text = "Stay on the wall. You belong where you're needed.", next = "BACK", reply = "My gut agrees with you. I'll tell the mages no, politely.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1814,7 +1814,7 @@ P:NPC {
     x7_stair2 = {
       lines = { { id = "x7_stair2_l", text = "That is the Lady's business and not yours, {class}. I will say that I stopped one man, once, a courier whose boots were dry on a wet night, and the Lady thanked me for it later and did not tell me why." } },
       choices = {
-        { text = "Dry boots on a wet night. Clever.", next = "BACK", reply = "It is not cleverness, only attention. Most people lack it." },
+        { text = "Dry boots on a wet night. Clever.", next = "BACK", reply = "Not cleverness, only attention. Most people lack it." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

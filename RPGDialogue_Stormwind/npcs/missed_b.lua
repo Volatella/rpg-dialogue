@@ -443,7 +443,7 @@ P:NPC {
         { id = "x_stance_l0", text = "Janey would say so, and it's how half of Dalaran's apprentices lost their eyebrows. I'd rather have a slow spell than a quick accident." },
       },
       choices = {
-        { text = "Caution is how good magic gets made. Keep your notes.", next = "BACK", reply = "Thank you! I'll tell Janey a passing {class} agreed with me.", fx = { align = { order = 1 } } },
+        { text = "Caution is how good magic gets made. Keep your notes.", next = "BACK", reply = "Exactly! I'll tell Janey a passing {class} agreed with me.", fx = { align = { order = 1 } } },
         { text = "You'll never discover anything by playing safe.", next = "BACK", reply = "Oh, don't say that where Janey can hear you.", fx = { align = { order = -1 } } },
       },
     },
@@ -478,7 +478,7 @@ P:NPC {
         { id = "q7_vote_l0", text = "Could you? Then go on, and I'll write it down exactly: is it a spell or a potion?" },
       },
       choices = {
-        { text = "A spell. Test it piece by piece.", next = "q7_vote2", reply = "Thank you! I'm writing that down with today's date and underlining it twice." },
+        { text = "A spell. Test it piece by piece.", next = "q7_vote2", reply = "Yes! I'm writing that down with today's date and underlining it twice." },
         { text = "A potion. Anyone can drink one.", next = "q7_vote2", reply = "Oh, Suzanne will be unbearable, and I'll have to write it down anyway." },
         { text = "Both. Prove the spell, then bottle it.", next = "q7_vote2", fx = { trait = { witty = 1 } }, reply = "Ugh, that's sensible, and I hate it when things are sensible." },
       },

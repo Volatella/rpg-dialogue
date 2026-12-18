@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend! Come, grab a hammer, an' let's go teach those troggs some manners." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm short o' arms, but I'm not that short. Go on, then." },
     { id = "g_post", text = "I hope ye're here tae lend us a hand, for we're short o' strong arms an' long on troggs." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Any sign o' them in the hills on yer way in?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ye're here again. Any sign o' them in the hills on yer way in?" },
     { id = "g_threat", when = { questActive = TODO_QUEST("A New Threat") }, text = "Tenacious wee buggers, these troggs, aren't they? Keep at it." },
     { id = "g_after", when = { questDone = TODO_QUEST("A New Threat") }, text = "The hills have been quieter since ye went through them. Quieter, I said, no' quiet." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The troggs weren't, I can tell ye that much." },

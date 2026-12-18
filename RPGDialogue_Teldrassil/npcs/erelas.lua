@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_feathers", when = { questActive = TODO_QUEST("Favored of Elune?") }, text = "Any luck in the Hinterlands? Bring the feathers carefully, if you can, and not too bloodied." },
     { id = "g_moon", when = { questActive = TODO_QUEST("Moontouched Wildkin") }, text = "Winterspring feathers, friend, the ones that have fallen in the snow. I can hardly sit still waiting for them." },
     { id = "g_answer", when = { questDone = TODO_QUEST("Wildkin of Elune") }, text = "I still think about what you found at that altar. Elune's own guardians, and we never knew!" },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and two of the chicks have flown their first circle of the harbour since. You missed it, I'm sorry to say." },
+    { id = "g_away", when = { away = 14 }, text = "Oh, what a time to be gone {away}! Two of the chicks have flown their first circle of the harbour since. You missed it, I'm sorry to say." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 10 }, text = "You've grown since we first spoke on this pier. Like the chicks, really, except you complain less about being fed." },
   },
 

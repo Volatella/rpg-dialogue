@@ -68,7 +68,7 @@ P:NPC {
         { id = "h_again2", text = "Please, go on. I collect every word from outlanders." },
       },
       choices = {
-        { text = "A fair auction serves everyone.", next = "BACK", reply = "It does. Every bid is honest here.", fx = { align = { honor = 1 } } },
+        { text = "A fair auction serves everyone.", next = "BACK", reply = "And so we keep it. Every bid is honest here.", fx = { align = { honor = 1 } } },
         { text = "An auction is just a game for the rich.", next = "BACK", reply = "Then do not play.", fx = { align = { honor = -1 } } },
         { text = "Show me what's on offer.", next = "BUSINESS" },
         { text = "You've never left Teldrassil?", next = "left" },
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "A cat as your judge?", next = "w_test2" },
-        { text = "That's a hard standard.", next = "BACK", reply = "It is meant to be. A Sentinel who is heard in the dark is a Sentinel who does not come home." },
+        { text = "That's a hard standard.", next = "BACK", reply = "Hard by design. A Sentinel who is heard in the dark is a Sentinel who does not come home." },
       },
     },
     w_test2 = {

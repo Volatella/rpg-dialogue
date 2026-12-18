@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "For weeks, and they'll drop you a little too fast over Chillwind to prove it. The Wildhammer say a gryphon remembers every kindness and every slight, and after a year at Light's Hope I'm inclined to agree." } },
       choices = {
-        { text = "I'll treat the bird as a comrade, not a beast of burden.", next = "BACK", reply = "That's the way o' it, an' ye'll get a smooth flight for yer trouble. The Wildhammer would like ye.", fx = { align = { light = 1 } } },
+        { text = "I'll treat the bird as a comrade, not a beast of burden.", next = "BACK", reply = "Aye, the bird'll love ye for it, an' ye'll get a smooth flight for yer trouble. The Wildhammer would like ye.", fx = { align = { light = 1 } } },
         { text = "A gryphon's a mount. If it sulks, let it sulk.", next = "BACK", reply = "Then ye'll get the sulk an' a fast drop over Chillwind. Don't say I didnae warn ye.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Khaelyn.", next = "BACK" },
       },
@@ -249,7 +249,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They can and they do, but they fly lower and grumble louder. I'm told the apothecaries bred them for strength rather than comfort, so you'll arrive with your teeth rattling and your armour full of fur." } },
       choices = {
-        { text = "I'll fly light, handler. Your bats, your rules.", next = "BACK", reply = "Thank you. The bats will thank you too, in their way, which is mostly by not dropping you.", fx = { align = { order = 1 } } },
+        { text = "I'll fly light, handler. Your bats, your rules.", next = "BACK", reply = "Much obliged. The bats will thank you too, in their way, which is mostly by not dropping you.", fx = { align = { order = 1 } } },
         { text = "My armour stays on. The bat can grumble all it likes.", next = "BACK", reply = "Your teeth will rattle the whole way, and you'll arrive with fur in your greaves. Your choice.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Georgia.", next = "BACK" },
       },
@@ -261,7 +261,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "So that's {pet}. It's watching my bats the way a cat watches a larder, {class}, so keep a hand on it, or I'll be writing to the Undercity for a new bat." },
       },
       choices = {
-        { text = "I'll keep my beast leashed near the roost.", next = "BACK", reply = "Thank you. My bats are clever, but they're not always kind, and they've eaten a cat or two that wandered too close.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my beast leashed near the roost.", next = "BACK", reply = "Wise. My bats are clever, but they're not always kind, and they've eaten a cat or two that wandered too close.", fx = { align = { order = 1 } } },
         { text = "A beast that can't roam freely isn't worth keeping.", next = "BACK", reply = "Then keep it well away from my roost, unless you'd like to lose it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Georgia.", next = "BACK" },
       },
@@ -362,8 +362,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They mind everything, but they mind demons least of all, and yours smells less of death than the rest of us, which is very nearly a compliment. Keep {pet} quiet in the air and don't let it bite, and I've no objection." },
       },
       choices = {
-        { text = "It'll behave in the air. I'll make sure of it.", next = "BACK", reply = "Thank you. The bats will settle easier for it, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "It bites when it likes. That's its nature.", next = "BACK", reply = "Then it can bite on the ground, and my bats will stay in the air without it.", fx = { align = { order = -1 } } },
+        { text = "It'll behave in the air. I'll make sure of it.", next = "BACK", reply = "See that it does. The bats will settle easier for it, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "It bites when it likes. That's its nature.", next = "BACK", reply = "It can bite on the ground, and my bats will stay in the air without it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
       lines = { { id = "xcl_strat_default", text = "Then I'll be making more soup than usual, because the Dawn will want to march in while the dead are still confused, and nobody fights well hungry. Most of the people who sat where you're sitting went in to find someone, a brother or a sweetheart, and most of them came back with only a ring or a buckle." } },
       choices = {
         { text = "Then I'll go back and bring out what I can.", next = "BACK", reply = "Bless you, {class}. Whatever you bring out, I'll find someone who needs it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I went in for its masters, not for keepsakes.", next = "BACK", reply = "Fair enough, and well done. I'll put a bowl aside for you either way.", fx = { align = { honor = -1 } } },
+        { text = "I went in for its masters, not for keepsakes.", next = "BACK", reply = "Well done, and fair enough. I'll put a bowl aside for you either way.", fx = { align = { honor = -1 } } },
         { text = "Did anyone ever bring back the person they sought?", next = "xcl_strat2" },
       },
     },
@@ -500,7 +500,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Some nights I think I hear more confessions than the chaplain does, because a bowl of soup loosens a tongue faster than any prayer. They tell me what they've seen in Stratholme or Darrowshire, and I listen, and I don't know what else to do with it." } },
       choices = {
-        { text = "Listening is holy work too. They leave your kitchen lighter.", next = "BACK", reply = "Thank you, love. I'll keep listening, then, and I'll keep the kettle on while I do.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Listening is holy work too. They leave your kitchen lighter.", next = "BACK", reply = "Bless you, love. I'll keep listening, then, and I'll keep the kettle on while I do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They need a priest, not a cook. Send them to the chapel.", next = "BACK", reply = "I send the ones who'll go, and keep the ones who won't. Somebody has to.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -596,7 +596,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, a soldier took a loaf and I let him, for he'd come back from Corin's Crossing with no company left. Nobody steals here, not really, they only take what they need, and I try to have enough." } },
       choices = {
-        { text = "Mercy before rules. You did right.", next = "BACK", reply = "Thank you. He sat in that corner and ate it without a word, and I'd do the same again, and I'd hope anyone would.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Mercy before rules. You did right.", next = "BACK", reply = "I'm glad you think so. He sat in that corner and ate it without a word, and I'd do the same again, and I'd hope anyone would.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let one take, and they all take. Be careful.", next = "BACK", reply = "I'll be careful, love, but I'd rather have empty shelves than hungry soldiers.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind, Jessica.", next = "BACK" },
       },
@@ -617,7 +617,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Everything makes them nervous, and a demon standing in the doorway of my common room has them reaching for their swords. Eat your soup and keep yours by your chair where they can see it, and they'll warm to you, slower than they'd like to admit." },
       },
       choices = {
-        { text = "I'll be civil. They've earned some peace.", next = "BACK", reply = "Thank you. They have, and I'll see you get a warm bowl for it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll be civil. They've earned some peace.", next = "BACK", reply = "They have, and I'll see you get a warm bowl for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They'll get used to me, or they won't. Either suits me.", next = "BACK", reply = "They will, love, given time and soup. Sit down, and let them watch you eat like a normal person.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -732,7 +732,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd sell to anyone with coin and the Dawn's good word, and I'll even sell to you with that thing peering over my counter. What I won't do is ask what it's for, since the last time I asked I got an answer, and I'd rather your demon didn't decide to give me another." },
       },
       choices = {
-        { text = "Sensible of you, Jase. I'll pay honestly.", next = "BACK", reply = "Thank you. Honest coin is all I need to know about anyone.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Sensible of you, Jase. I'll pay honestly.", next = "BACK", reply = "Honest coin is all I need to know about anyone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Best not to ask. Ignorance keeps you breathing.", next = "BACK", reply = "I'm happy in my ignorance. Thread and dye, and nothing else, and I sleep fine.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Jase.", next = "BACK" },
       },

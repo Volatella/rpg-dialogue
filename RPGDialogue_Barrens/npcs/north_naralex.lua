@@ -81,7 +81,7 @@ P:NPC {
     woken = {
       lines = { { id = "w_default", text = "One of us believes so, and he's gone down to try. If someone strong enough walks with him past the Druids of the Fang and the beasts, he says he can call Naralex back, though I've buried enough hope in those caves not to count on it." } },
       choices = {
-        { text = "Then I'll help him try.", next = "BACK", reply = "Then go with him, and may Elune guide your steps through the dark. If you bring Naralex back, I'll dig up all that buried hope and plant it again.", fx = { align = { light = 1 }, learn = { "naralex" } } },
+        { text = "Then I'll help him try.", next = "BACK", reply = "Go with him, and may Elune guide your steps through the dark. If you bring Naralex back, I'll dig up all that buried hope and plant it again.", fx = { align = { light = 1 }, learn = { "naralex" } } },
         { text = "Some sleepers are better left alone.", next = "BACK", reply = "Some are, and I've wondered whether he is one of them. But whatever he dreams is spilling into our world, so leaving him alone has stopped being a choice.", fx = { align = { light = -1 }, learn = { "naralex" } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "naralex" } } },
       },
@@ -495,7 +495,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back into the dark again, friend. Elune bless you for it; I am a little less afraid with you beside me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. I would be gladder of it if I knew your heart better, but the caverns leave me little choice in my company." },
     { id = "g_default", text = "You made it this far, stranger. Then perhaps, Elune willing, you can make it further, with me." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back into the dark for him. I had not let myself count on it." },
+    { id = "g_back", when = { metBefore = true }, text = "You returned to the dark for him. I had not let myself count on it." },
     { id = "g_druid", when = { class = "DRUID" }, text = "You carry the Dream's touch, I can feel it even here. Then you understand what has been done to this place, and what it will take to undo it." },
     { id = "g_elf", when = { race = "NightElf" }, text = "Elune-adore, child of the stars. I did not think to see one of our own in these tunnels again, unless it was with a serpent's eyes." },
   },
@@ -562,7 +562,7 @@ P:NPC {
     blame = {
       lines = { { id = "b_default", text = "I blame what got into them. They went down for love of him, as I did, and the only difference between us is that the dream chose them first." } },
       choices = {
-        { text = "Then they deserve pity.", next = "BACK", reply = "Thank you, friend, because they were my brothers and sisters in the circle. If any part of them is left inside, I hope it finds rest when Naralex wakes.", fx = { align = { light = 1 } } },
+        { text = "Then they deserve pity.", next = "BACK", reply = "Bless you for that, friend, because they were my brothers and sisters in the circle. If any part of them is left inside, I hope it finds rest when Naralex wakes.", fx = { align = { light = 1 } } },
         { text = "They chose to stay. They deserve what's coming.", next = "BACK", reply = "Perhaps they did, at the very end, and perhaps the dream did the choosing for them. Either way, you'll meet them in the dark, so strike as you must and leave the judging to Elune.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -592,8 +592,8 @@ P:NPC {
       big = true,
       lines = { { id = "wr3_default", text = "Fight it, and I will not stop singing, whatever you see happen to me. If the song breaks he sinks deeper than before, and no one will reach him again. I am asking you to guard a stranger who may not be able to thank you. I know what that asks." } },
       choices = {
-        { text = "Sing. Nothing will reach you while I stand.", next = "BACK", reply = "Then I can begin without fear, for the first time since the others turned. Elune's light on you, friend.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "If it goes badly, I'll save myself first.", next = "BACK", reply = "That is honest, and I will not reproach you for it. Stay as long as you can, and I will sing as fast as the rite allows.", fx = { align = { honor = -1 } } },
+        { text = "Sing. Nothing will reach you while I stand.", next = "BACK", reply = "I can begin without fear, for the first time since the others turned. Elune's light on you, friend.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "If it goes badly, I'll save myself first.", next = "BACK", reply = "An honest answer, and I will not reproach you for it. Stay as long as you can, and I will sing as fast as the rite allows.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

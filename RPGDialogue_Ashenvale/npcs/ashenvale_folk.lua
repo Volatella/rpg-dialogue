@@ -21,9 +21,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Oh, I'm glad, even if you've no word of Kerlonian; sit with me a while and help me wait." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. No sign of him, I suppose, and no point asking, so say what you need and let me get back to waiting." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello, traveller. No sign of him, I suppose, and no point asking, so say what you need and let me get back to waiting." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") } }, text = "You came up the north road? Did you see a druid asleep under a tree, by any chance?" },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") }, metBefore = true }, text = "Back again. Any sign of him? No, of course not, why would there be." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Sleeper Has Awakened") }, metBefore = true }, text = "Good morning, or evening; I've lost track. Any sign of him? No, of course not, why would there be." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Sleeper Has Awakened") },
       text = "He's here, and awake, mostly, and it's your doing. Kerlonian hasn't stopped talking about you between naps." },
   },
@@ -475,7 +475,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "Me, the trees, and the wisps that come out at night, which are better company than most Sentinels. The shrine belongs to Aessina, the Mother of Wisps, who's said to have woken this whole forest a long time ago. I just keep the satyrs from spitting in it." } },
       choices = {
         { text = "Do the wisps talk to you?", next = "shrine2" },
-        { text = "Aessina woke the whole forest? That's quite a tale.", next = "BACK", reply = "It is, and the wisps remember it better than any of us. They were there." },
+        { text = "Aessina woke the whole forest? That's quite a tale.", next = "BACK", reply = "So the wisps say, and they remember it better than any of us. They were there." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -537,7 +537,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Welcome back to my so-called camp; nothing's tried to eat me since you left, and I've you to thank for that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you startled me. Well, you're back, and I suppose you'll want something, so say it quickly." },
     { id = "g_hello", text = "Oh! You startled me. Welcome, welcome, to what I'm generously calling a camp." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and nothing's tried to drag you into the sea. Good, good." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who's walked up from the shore, and nothing's tried to drag you into the sea. Good, good." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ruuzel") },
       text = "The Ring of Zoram, in my hands! I keep looking at it to make sure it's still there." },
   },
@@ -701,7 +701,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, it's you. The animals know your step and stay calm for it. Come in; I've a quiet stall ready." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Quietly. The animals are resting. Say what you need, and let them be." },
     { id = "g_hello", text = "Quietly, please. The animals are resting, and so am I." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Come for a companion, or to leave one with me?" },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back to the stables. Come for a companion, or to leave one with me?" },
   },
 
   notice = {
@@ -725,7 +725,7 @@ P:NPC {
         { id = "h_again2", text = "Before the next rider comes in, may I do anything more for you?" },
       },
       choices = {
-        { text = "A companion left in good hands rests easier.", next = "BACK", reply = "It does. I treat each one as my own.", fx = { align = { light = 1 } } },
+        { text = "A companion left in good hands rests easier.", next = "BACK", reply = "They rest easier, and so do I. I treat each one as my own.", fx = { align = { light = 1 } } },
         { text = "A beast doesn't care who feeds it.", next = "BACK", reply = "They care a great deal. Speak more quietly, please.", fx = { align = { light = -1 } } },
         { text = "I'd like to see the stables.", next = "BUSINESS" },
         { text = "What sort of beasts do you keep?", next = "beasts" },
@@ -760,7 +760,7 @@ P:NPC {
       lines = { { id = "go_default", text = "One who thinks of the beast as a companion and not a weapon. You can tell the difference in the way they call them back; one sort calls, the other sort commands." } },
       choices = {
         { text = "A companion is an equal. I call mine.", next = "BACK", reply = "Your beast is lucky, and you'll find it comes back gladly. That's how it should be.", fx = { align = { order = -1 } } },
-        { text = "A beast needs a firm hand. I command.", next = "BACK", reply = "Then it will obey, and you'll never know what it might have given you freely. Think on that.", fx = { align = { order = 1 } } },
+        { text = "A beast needs a firm hand. I command.", next = "BACK", reply = "Command it, and it will obey, and you'll never know what it might have given you freely. Think on that.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

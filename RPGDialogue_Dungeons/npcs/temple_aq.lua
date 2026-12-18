@@ -178,7 +178,7 @@ P:NPC {
       lines = { { id = "sd_default", text = "Doubt is a mortal habit, and I have caught it from your kind as one catches a cold. Yes, I doubted, but Nozdormu had seen this day among the threads, and so I waited on his word rather than my own." } },
       choices = {
         { text = "Faith in the bronze kept you here.", next = "BACK", reply = "Faith, and duty, which for a dragon are nearly the same thing.", fx = { align = { order = 1 } } },
-        { text = "I'd have left long ago.", next = "BACK", reply = "Then it is fortunate you are not a dragon. Though perhaps the young races are right to be restless.", fx = { align = { order = -1 } } },
+        { text = "I'd have left long ago.", next = "BACK", reply = "It is fortunate, then, that you are not a dragon. Though perhaps the young races are right to be restless.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -282,9 +282,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I find I am glad of it. You waste less of my time than most, mortal." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Do not stand gawking, mortal, for the qiraji do not wait for idle talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Do not stand gawking, mortal, for the qiraji do not wait for idle talk." },
     { id = "g_default", text = "Do not stand gawking, mortal. Every moment you waste is one the qiraji use." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Good. I prefer allies who keep returning to ones who must be mourned." },
+    { id = "g_back", when = { metBefore = true }, text = "Still alive, I see. Good. I prefer allies who keep returning to ones who must be mourned." },
   },
 
   notice = {
@@ -480,7 +480,7 @@ P:NPC {
       lines = { { id = "w8_sky_a", text = "Not Grim Batol, little one, for that place is a cage to my flight. I miss the open sky over the Wetlands' lakes before the orcs came, and the smell of rain, which never falls in this place." } },
       choices = {
         { text = "Will the red flight ever be free of the orcs?", next = "w8_sky2" },
-        { text = "This dry place must weigh on you.", next = "BACK", reply = "It does, for a red dragon was made for rain and open sky. When the temple's darkness is broken, I will fly north and feel rain on my wings again." },
+        { text = "This dry place must weigh on you.", next = "BACK", reply = "Every day, for a red dragon was made for rain and open sky. When the temple's darkness is broken, I will fly north and feel rain on my wings again." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

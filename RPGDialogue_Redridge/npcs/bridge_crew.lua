@@ -59,7 +59,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Gnolls, mostly, with their dogs, and a great boar the children call Bellygrub, who's knocked over two of my scaffolds already. Your {pet} is eyeing my lunch, {class}, and I'll not share it with a beast, though I might share it with you." },
       },
       choices = {
-        { text = "I'll keep the gnolls off your stone piles.", next = "BACK", reply = "Thank you, and keep an eye on the piles at dusk, that's when the dogs come sniffing. The tools are worth more than gold to us.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep the gnolls off your stone piles.", next = "BACK", reply = "Much obliged, and keep an eye on the piles at dusk, that's when the dogs come sniffing. The tools are worth more than gold to us.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt Bellygrub. The gnolls can steal what they like.", next = "BACK", reply = "Ha, Bellygrub's earned it, and the children will make a song about you. The gnolls are another matter, but I'll take what I can get.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Dmitri.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "You weren't meant to know that, friend, and I'll ask you not to tell the crew either, since they're nervous enough with orcs across the water. Every stone on this bridge I've laid true and clean, and that's how it'll stay." } },
       choices = {
-        { text = "Clean stone is good stone. I'll leave it be.", next = "BACK", reply = "Good, and I'll sleep better for hearing it. Thirty years of clean stone, and I'd like to make it thirty-one.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Clean stone is good stone. I'll leave it be.", next = "BACK", reply = "I'll sleep better for hearing it. Thirty years of clean stone, and I'd like to make it thirty-one.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A cursed stone or two would keep the orcs off.", next = "BACK", reply = "They would, and they'd keep my crew off as well, I'd wager. Clean stone, friend, or none at all.", fx = { align = { light = -1 } } },
         { text = "Who's on the crew?", next = "crew" },
       },
@@ -173,7 +173,7 @@ P:NPC {
       lines = { { id = "w_default", fx = { learn = { "blackrock" } }, text = "The Blackrock, when they came over the hills. They burned the old span so Lakeshire couldn't send for help, and they'd do it again if they could, so we keep one eye on the far shore while we work." } },
       choices = {
         { text = "Then the town should wall the bridge and guard it.", next = "BACK", reply = "I've told Oslow that for a year, and he agrees, and then the Marshal can't spare the men. Maybe you'll have better luck asking.", fx = { align = { order = 1 } } },
-        { text = "Then strike the Blackrock first, before they strike again.", next = "BACK", reply = "Then go and strike them, and I'll set the stones faster for knowing you're up there. Just come back down in one piece.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Then strike the Blackrock first, before they strike again.", next = "BACK", reply = "Strike them, then, and I'll set the stones faster for knowing you're up there. Just come back down in one piece.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

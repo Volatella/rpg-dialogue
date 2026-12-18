@@ -84,7 +84,7 @@ P:NPC {
       big = true,
       lines = { { id = "tbn_default", text = "A little, I imagine, though I've only the stories to go on, and you've the memory of your whole people behind you. The difference is that I take a cupful and the Highborne took the whole well, and I'd ask you to remember that the next time you're very thirsty." } },
       choices = {
-        { text = "A cupful at a time. I'll remember.", next = "BACK", reply = "Good, and come back for tea whenever the thirst gets bad. I've kept a good few mages honest that way.", fx = { align = { order = 1 } } },
+        { text = "A cupful at a time. I'll remember.", next = "BACK", reply = "Come back for tea whenever the thirst gets bad. I've kept a good few mages honest that way.", fx = { align = { order = 1 } } },
         { text = "My people drank once. I won't fear the water forever.", next = "BACK", reply = "No, and you shouldn't, dear, but fear and respect are different things, and the marsh only asks for the second.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Tabetha.", next = "BACK" },
       },
@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll drive those whelps back toward the Wyrmbog for you.", next = "BACK", reply = "Would you? That would be a kindness, and a brave one, because they burn hotter than they look. Come back and tell me how many you turned.", fx = { align = { honor = 1 } } },
-        { text = "Your hut's your problem, Tabetha. I hunt what pays.", next = "BACK", reply = "Fair enough, and the whelps don't pay, I'm afraid. I'll keep my wards up and hope they get bored of me.", fx = { align = { honor = -1 } } },
+        { text = "Your hut's your problem, Tabetha. I hunt what pays.", next = "BACK", reply = "Suit yourself, though the whelps don't pay, I'm afraid. I'll keep my wards up and hope they get bored of me.", fx = { align = { honor = -1 } } },
         { text = "Back to other matters, then.", next = "BACK" },
       },
     },
@@ -152,7 +152,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "The ley energy pools here whether I touch it or not, and I only ever take a cupful. Still, I know your Circle frowns on my sort tapping wild places, and I've never quite decided whether they're wrong." } },
       choices = {
         { text = "Take only what you need, and the marsh will forgive you.", next = "BACK", reply = "That's my rule too, and I'm glad to hear it from a druid. A cupful, and no more, and the marsh and I get along.", fx = { align = { light = 1 } } },
-        { text = "Mana is there to be used. Take all you like.", next = "BACK", reply = "That's how the pools fester, as I said. I'll keep my cupful and leave the rest for wiser heads.", fx = { align = { light = -1 } } },
+        { text = "Mana is there to be used. Take all you like.", next = "BACK", reply = "And that's how the pools fester, as I said. I'll keep my cupful and leave the rest for wiser heads.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -172,7 +172,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It sours it, the way salt sours a well, and you can see the water going cloudy where your demon is standing. I've no quarrel with you personally, but the marsh is my home, so I'd be grateful if it stood on the dry ground, and I'll be choosy about who casts what on my doorstep." },
       },
       choices = {
-        { text = "Your home, your rules. I'll do my work elsewhere.", next = "BACK", reply = "Thank you, that's more courtesy than I expected. Come for tea, if you like, and leave the little one behind.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your home, your rules. I'll do my work elsewhere.", next = "BACK", reply = "That's more courtesy than I expected, dear. Come for tea, if you like, and leave the little one behind.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Mana is mana. It'll forgive a little fel.", next = "BACK", reply = "It won't, and I've seen the pools to prove it. Cast elsewhere, warlock, and we'll stay friends.", fx = { align = { order = -1 } } },
         { text = "Menara Voidrender in Ratchet says you're the better theorist.", next = "tmenara" },
         { text = "Fel and arcane aren't so far apart, surely.", next = "xlock2" },
@@ -349,7 +349,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They might, or they might just stare long enough for you to leave. Nobody in Theramore listens to old Jarl, and nobody there would listen to you either, so we've got that in common, you and me." } },
       choices = {
-        { text = "I'll keep the peace and stay clear of Theramore.", next = "BACK", reply = "That's the sensible thing, and I'll not tell anyone you were here. Nobody listens to old Jarl anyway.", fx = { align = { order = 1 } } },
+        { text = "I'll keep the peace and stay clear of Theramore.", next = "BACK", reply = "Sensible, that. I'll not tell anyone you were here. Nobody listens to old Jarl anyway.", fx = { align = { order = 1 } } },
         { text = "Let them try. I'll answer any blade.", next = "BACK", reply = "A great many of them will want answering, I'd wager. Sit on my porch a while, and let them forget you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -406,7 +406,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "A young one out of Theramore, chasing something across the bog that he swore was a will-o'-the-wisp. It was a lantern on a pole I'd put out myself, and he roasted half my patch before he noticed, so now I don't trust any of you near my garden." } },
       choices = {
         { text = "That's a fool's mistake. I'd make it right with you.", next = "BACK", reply = "That's decent of you, and I'll not forget it. Just keep your fire away from my turnips.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A few turnips is the price of living near Theramore.", next = "BACK", reply = "Then the price is too high, and I'm the one paying it. Mind your spells around my garden, please.", fx = { align = { honor = -1 } } },
+        { text = "A few turnips is the price of living near Theramore.", next = "BACK", reply = "The price is too high, and I'm the one paying it. Mind your spells around my garden, please.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Jarl.", next = "BACK" },
       },
     },
@@ -426,7 +426,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Deserters from Theramore, mostly, slinking off along the road with their heads down and their tabards stuffed in a sack. Now and then I see a light out in the reeds that I can't explain, and I've learned not to go looking for it." } },
       choices = {
-        { text = "Deserters should be reported to Theramore. That's the law.", next = "BACK", reply = "Maybe so, but I'm not the one who'll do it. Report them yourself, if you must.", fx = { align = { order = 1 } } },
+        { text = "Deserters should be reported to Theramore. That's the law.", next = "BACK", reply = "The law, aye, but I'm not the one who'll do it. Report them yourself, if you must.", fx = { align = { order = 1 } } },
         { text = "Leave them be. A man has the right to walk away.", next = "BACK", reply = "That's my thinking, and I've never once reported one. The marsh will judge them, if anyone does.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Jarl.", next = "BACK" },
       },
@@ -444,7 +444,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not much, no, thanks to patience, a good window and not sleeping much. Swamp Eye watches the reeds move, and he knows a crocolisk from a soldier from a sneak like you, because each one moves the reeds a different way." } },
       choices = {
-        { text = "I'll leave your house alone, Jarl. You've earned that.", next = "BACK", reply = "Thank you, that's kind of you. Swamp Eye will be glad to hear it, too.", fx = { align = { order = 1 } } },
+        { text = "I'll leave your house alone, Jarl. You've earned that.", next = "BACK", reply = "Kind of you. Swamp Eye will be glad to hear it, too.", fx = { align = { order = 1 } } },
         { text = "Then I'll just have to move the reeds more cleverly.", next = "BACK", reply = "Then Swamp Eye will see you coming, as he always does. Good luck to you, sneak.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -568,7 +568,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Ogres fight like hungry, mostly, and then they fight like tired, and then they run away. Ogron watch human soldiers in Theramore with their shields all in a line, and Ogron think that very clever, because nobody in a line has to fight alone." } },
       choices = {
-        { text = "The line is everything. Nobody fights alone in it.", next = "BACK", reply = "That is it, yes! Ogron want to stand in line someday, if they let Ogron.", fx = { align = { order = 1 } } },
+        { text = "The line is everything. Nobody fights alone in it.", next = "BACK", reply = "Yes, yes, that it! Ogron want to stand in line someday, if they let Ogron.", fx = { align = { order = 1 } } },
         { text = "A line is slow. Strike hard and strike first.", next = "BACK", reply = "Ogres say that too, and ogres always end up tired and running. Ogron like the line better.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -581,7 +581,7 @@ P:NPC {
       },
       choices = {
         { text = "You've earned my trust, Ogron. Fish and all.", next = "BACK", reply = "Ogron happy to hear it! Ogron share turtle with you, if you hungry.", fx = { align = { honor = 1 } } },
-        { text = "I'll trust you when Reethe's caught, and not before.", next = "BACK", reply = "That is fair, and Ogron understand. Ogron will help catch Reethe, and then you trust Ogron.", fx = { align = { honor = -1 } } },
+        { text = "I'll trust you when Reethe's caught, and not before.", next = "BACK", reply = "Fair, fair. Ogron understand. Ogron will help catch Reethe, and then you trust Ogron.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -705,7 +705,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Many people say Ogron can never be anything but ogre. Ogron says they wrong, but Ogron still have to prove it." } },
-      choices = { { text = "Anyone can change. I believe you.", next = "BACK", reply = "Thank you, friend. Ogron keep trying, and maybe someday everyone believe.", fx = { affinity = 1, align = { light = 1 } } }, { text = "An ogre is an ogre. Prove it first.", next = "BACK", fx = { affinity = -1, align = { light = -1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
+      choices = { { text = "Anyone can change. I believe you.", next = "BACK", reply = "You good friend. Ogron keep trying, and maybe someday everyone believe.", fx = { affinity = 1, align = { light = 1 } } }, { text = "An ogre is an ogre. Prove it first.", next = "BACK", fx = { affinity = -1, align = { light = -1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
   topics = {
@@ -753,7 +753,7 @@ P:NPC {
       },
       choices = {
         { text = "Report it to Theramore. They need to know.", next = "BACK", reply = "I have, and they've told me to keep watching. I'll send another, for what good it does.", fx = { align = { order = 1 } } },
-        { text = "Forget the reports. I'll hunt the thing down tonight.", next = "BACK", reply = "Then go careful, and bring a torch. I'd not want your death on my report either.", fx = { align = { order = -1 } } },
+        { text = "Forget the reports. I'll hunt the thing down tonight.", next = "BACK", reply = "Go careful, and bring a torch. I'd not want your death on my report either.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -787,7 +787,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Raptors out of the fens, and deserters creeping north toward the Barrens, and Horde riders we're ordered to wave past. The lads up here haven't had a proper rest in weeks, and I'd be lying if I said all of them still believe Theramore remembers we're out here." } },
       choices = {
-        { text = "Theramore remembers. I'll say a prayer for every soldier here.", next = "BACK", reply = "Thank you, that means more than you'd think. The lads need someone to remember them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Theramore remembers. I'll say a prayer for every soldier here.", next = "BACK", reply = "That means more than you'd think. The lads need someone to remember them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith won't hold this tower. Sharpen your swords, Private.", next = "BACK", reply = "We do, every night, and they're sharp enough. It's the men holding them who are tired.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -964,7 +964,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Need magic to kill black dragon that killed old chief! Mok'Morokk want big fire, bigger than Draz'Zilb's, and then Stonemaul go home." } },
       choices = {
         { text = "I'll help the Stonemaul, Overlord. Your people deserve a home.", next = "BACK", reply = "Good, small one! Bring big fire, and Stonemaul go home and sing about you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A dragon? Find someone else to get eaten.", next = "BACK", reply = "Then go away, small coward one. Mok'Morokk find someone braver.", fx = { align = { honor = -1 } } },
+        { text = "A dragon? Find someone else to get eaten.", next = "BACK", reply = "Go away, small coward one. Mok'Morokk find someone braver.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1193,7 +1193,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "It feels them as a wound feels the knife, small one. Since Onyxia's brood took the Wyrmbog, the beasts of the south marsh have grown savage, and even my spells taste of smoke down there." } },
       choices = {
-        { text = "Then drive the brood out, and the marsh will heal.", next = "BACK", reply = "That is the plan, small one, though plans are easy and dragons are not. I will help however I can.", fx = { align = { light = 1 } } },
+        { text = "Then drive the brood out, and the marsh will heal.", next = "BACK", reply = "Such is the plan, small one, though plans are easy and dragons are not. I will help however I can.", fx = { align = { light = 1 } } },
         { text = "Power is power. Learn what the dragons know.", next = "BACK", reply = "A dangerous thought, and an interesting one. Be careful what you learn from dragons, because they teach very expensive lessons.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1215,7 +1215,7 @@ P:NPC {
       },
       choices = {
         { text = "The root is the strength. Embrace what Gul'dan gave you.", next = "BACK", reply = "I have heard that argument before, small one, and it ended in Gul'dan's ruin. I will tend my own root, thank you.", fx = { align = { light = -1 } } },
-        { text = "You've grown past it. That takes more strength than power does.", next = "BACK", reply = "Thank you, small one, it does, and few ever notice. I will keep growing, and hope it never needs watering.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You've grown past it. That takes more strength than power does.", next = "BACK", reply = "Few ever notice that, small one. I will keep growing, and hope it never needs watering.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },

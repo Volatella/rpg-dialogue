@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Your vault is where you left it, friend, and so is everything in it, as always." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Your vault is where you left it, {class}, and I've counted everything in it." },
     { id = "g_hi", text = "Your vault is where you left it, {class}, and so is everything in it, because I'd know if a single coin of yours went missing." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Put it in or take it out, and I'll write it down either way. If it's another sack of murloc eyes, though, I'm charging you for the smell." },
+    { id = "g_back", when = { metBefore = true }, text = "The vault opens for you once more. Put it in or take it out, and I'll write it down either way. If it's another sack of murloc eyes, though, I'm charging you for the smell." },
     { id = "g_goblin", when = { race = "Goblin" }, text = "A goblin at an orc's counter. Count it twice if you like, but you'll find I counted it three times." },
   },
 
@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "The bank trusts the ledger. In the camps the Silver Hand counted us like stock, and now an orc counts gold for whoever walks in, even a knight of the Light. I'd call that progress, and I write it down." } },
       choices = {
         { text = "Fair dealing for everyone is the right way.", next = "BACK", reply = "The ledger agrees with you. A peon's copper and a chieftain's gold go in the same column here.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Your ledger matters less than what I do.", next = "BACK", reply = "Maybe so, but the ledger outlasts us all. I'll write down what you do, too.", fx = { align = { order = -1 } } },
+        { text = "Your ledger matters less than what I do.", next = "BACK", reply = "I've heard that before, but the ledger outlasts us all. I'll write down what you do, too.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "Iron and stone, then. I'll not argue with a banker.", next = "BACK", reply = "You'd be the first this week. Most visitors want to lecture me about runes.", fx = { align = { order = 1 } } },
-        { text = "Wards would serve you better than tired grunts.", next = "BACK", reply = "Maybe so, but the Warchief wouldn't trust wards he can't see, and neither would I. Grunts and iron it is, as it's always been.", fx = { align = { order = -1 } } },
+        { text = "Wards would serve you better than tired grunts.", next = "BACK", reply = "The Warchief wouldn't trust wards he can't see, and neither would I. Grunts and iron it is, as it's always been.", fx = { align = { order = -1 } } },
         { text = "How can every bank reach the same vault?", next = "vault" },
       },
     },
@@ -263,8 +263,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Well enough if they're whole, and the leatherworkers pay best for raptor hides and scorpid scales out of the Barrens. Your {pet} doesn't go on the lists, though, before you ask, because somebody always asks." },
       },
       choices = {
-        { text = "I sell only what the hunt leaves over.", next = "BACK", reply = "That's a good hunter, and the leatherworkers will be glad. Bring them whole.", fx = { align = { honor = 1 } } },
-        { text = "I'll hunt whatever sells best, and keep hunting.", next = "BACK", reply = "Then the house will be glad of you, but bring them whole. Nobody bids on a hide that looks chewed.", fx = { align = { honor = -1 } } },
+        { text = "I sell only what the hunt leaves over.", next = "BACK", reply = "A good hunter, then, and the leatherworkers will be glad. Bring them whole.", fx = { align = { honor = 1 } } },
+        { text = "I'll hunt whatever sells best, and keep hunting.", next = "BACK", reply = "The house will be glad of you, but bring them whole. Nobody bids on a hide that looks chewed.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -434,7 +434,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They'll carry anyone who sits still and doesn't kick, and the beasts don't care what you pray to. The riders are another matter; a few of them flew against human knights in the Second War and still flinch at that glow." } },
       choices = {
-        { text = "I'll ride quietly and give no one cause to flinch.", next = "BACK", reply = "Thank you. Half my riders came from the Barrens and still flinch at strangers, so they'll be grateful too.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll ride quietly and give no one cause to flinch.", next = "BACK", reply = "Appreciated. Half my riders came from the Barrens and still flinch at strangers, so they'll be grateful too.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Riders who flinch at me should find other work.", next = "BACK", reply = "They won't, and you'll be walking. Ride quietly anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -452,7 +452,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "To the Crossroads, aye, which is as near a front line as the Barrens has, with the Kolkar and the quilboar raiding the roads. Grunts fly out with their axes strapped tight and walk back covered in centaur dust, and the riders always seem pleased to see them go." } },
       choices = {
-        { text = "Then send me wherever the Horde needs blades.", next = "BACK", reply = "Then the riders will carry you gladly. The Crossroads first, I'd say, since the centaur have been busy.", fx = { align = { honor = 1 } } },
+        { text = "Then send me wherever the Horde needs blades.", next = "BACK", reply = "The riders will carry you gladly. The Crossroads first, I'd say, since the centaur have been busy.", fx = { align = { honor = 1 } } },
         { text = "I'll fly wherever the coin is best, Doras.", next = "BACK", reply = "Climb up, then, and fly often, because the coin's good out there.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -473,8 +473,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Better than their riders do. Before a storm comes in off the sea every wind rider on this tower goes quiet and tucks its head, and I've learned to cancel the flights when they do, whatever the passengers say." } },
       choices = {
-        { text = "You're right to keep that rule, Doras.", next = "BACK", reply = "Thank you. Passengers grumble less when they hear it from someone who isn't me, so say it loudly.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd fly straight into it. The air spirits wouldn't harm me.", next = "BACK", reply = "Then the beasts will refuse you, and they'll be right. Wait it out.", fx = { align = { order = -1 } } },
+        { text = "You're right to keep that rule, Doras.", next = "BACK", reply = "Good. Passengers grumble less when they hear it from someone who isn't me, so say it loudly.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'd fly straight into it. The air spirits wouldn't harm me.", next = "BACK", reply = "The beasts will refuse you, and they'll be right. Wait it out.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -496,7 +496,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "No, and thank the ancestors for that, because my wind riders are already pulling at their chains just from smelling it. Send your demon away before you climb up, and call it back when you land, somewhere far from my tower." },
       },
       choices = {
-        { text = "As you say. The beasts come first.", next = "BACK", reply = "Thank you, friend. The beasts can tell who respects them, and they'll carry you gently for it.", fx = { align = { order = 1 } } },
+        { text = "As you say. The beasts come first.", next = "BACK", reply = "The beasts can tell who respects them, friend, and they'll carry you gently for it.", fx = { align = { order = 1 } } },
         { text = "It goes where I go. Your beasts should learn.", next = "BACK", reply = "Then they'll buck you off over Durotar, and I'll not be sorry. Send it away.", fx = { align = { order = -1 } } },
         { text = "Where do the wind riders come from?", next = "beasts" },
       },
@@ -505,7 +505,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They mind a bear on the tower more than anything else, because a bear weighs twice what a rider should and smells like something to fight. Change on the ground and climb up as yourself, and they'll carry you anywhere the Horde has a roost." } },
       choices = {
-        { text = "Your tower, your rules. I'll keep to my own shape up here.", next = "BACK", reply = "Thank you. A druid once turned into a bear halfway over Durotar, and the poor beast still won't fly east.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your tower, your rules. I'll keep to my own shape up here.", next = "BACK", reply = "Much appreciated. A druid once turned into a bear halfway over Durotar, and the poor beast still won't fly east.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A wind rider should learn to carry whatever a druid becomes.", next = "BACK", reply = "They should, maybe, but they won't. Climb up as yourself, druid.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -603,7 +603,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend! Come to found a clan? You'd make a fine leader, I think." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come to found a clan? Or have you come to see if anyone would join you?" },
     { id = "g_hi", text = "Come to found a clan of your own? Or have you come to see what one costs?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Have you gathered your names yet, or are you still persuading them?" },
+    { id = "g_back", when = { metBefore = true }, text = "Well, {class}? Have you gathered your names yet, or are you still persuading them?" },
     { id = "g_warsong", when = { origin = "orc_warsong_kin" }, text = "Warsong, by the look of you, and that's one clan that never needed me to tell it what it was. Hellscream's people never waited for anyone's charter, I know, but sign one anyway so the Horde knows who stands with you." },
   },
 
@@ -675,7 +675,7 @@ P:NPC {
         { id = "xrogue_default", text = "A guild of anything can register, so long as it fights for the Horde and pays its fee. I've had warriors, shaman and once a band of goblin engineers, and I never asked what any of them did after dark." },
       },
       choices = {
-        { text = "Then we'll register properly, under the Warchief's law.", next = "BACK", reply = "Good, and the Warchief will hear of it. Now, the fee, if you please.", fx = { align = { order = 1 } } },
+        { text = "Then we'll register properly, under the Warchief's law.", next = "BACK", reply = "The Warchief will hear of it. Now, the fee, if you please.", fx = { align = { order = 1 } } },
         { text = "A thieves' guild should stay off your books.", next = "BACK", reply = "It should, and it will, as long as I don't know about it. Pay the fee anyway.", fx = { align = { order = -1 } } },
         { text = "What makes a good guild?", next = "good" },
       },
@@ -720,7 +720,7 @@ P:NPC {
         { id = "hum_s_default", text = "It's why I do anything at all, {class}. Every clan written in my ledger is one more name the humans couldn't take, and I'd like the whole world to see the Horde gathering itself back together under its own banners." },
       },
       choices = {
-        { text = "Then every new clan is a blow against them.", next = "BACK", reply = "That's how I see it, though I'd never say it to a Theramore envoy. Write your name in my ledger, and let them count it.", fx = { align = { order = -1 }, opinion = { humans = "hate" } } },
+        { text = "Then every new clan is a blow against them.", next = "BACK", reply = "I think the same, though I'd never say it to a Theramore envoy. Write your name in my ledger, and let them count it.", fx = { align = { order = -1 }, opinion = { humans = "hate" } } },
         { text = "The clans should serve the Warchief, not old grudges.", next = "BACK", reply = "They serve, every one of them, and the Warchief signs the charters himself. But a grudge keeps a clan's name warm on cold nights, and I won't apologize for that.", fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -850,7 +850,7 @@ P:NPC {
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You've stood your post in this city as well as any orc I command, and I've stopped counting your fingers. Don't make me start again, Forsaken." },
     { id = "g_hi", text = "Keep moving, citizen, and keep your weapon sheathed in the Warchief's city. And mind the kodo dung by the gate, because nobody's been paid to shovel it this week." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the field, {name}? Still in one piece, I see. Good; the Horde needs you that way." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, citizen, and nobody filed a report. Next time you vanish from the Warchief's city, at least tell a guard." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, citizen, and nobody filed a report. Next time you vanish from the Warchief's city, at least tell a guard." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "The last time I saw you, you couldn't hold a shield level, and now you walk like a veteran. The Horde makes warriors out of the ones who keep at it." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you stared somebody down in the city and they backed off. Good; a soldier of the Horde should be able to settle things without drawing steel inside these walls." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word in the Valley is that you told somebody a lie and got caught at it. I'll be watching you, and I don't miss much." },
@@ -870,7 +870,7 @@ P:NPC {
         { id = "dd_hn_default", text = "So I hear, and I'm glad of it, because every grunt who fights at Warsong or the Alterac front is one less grunt brawling in my valley. Just remember that the battlemasters count kills, but the Warchief counts the soldiers who come home." },
       },
       choices = {
-        { text = "I fight to win. Coming home is a bonus.", next = "BACK", reply = "That's how the young ones talk, until they bury a friend. I hope you never have to learn it the way I did.", fx = { align = { order = -1 } } },
+        { text = "I fight to win. Coming home is a bonus.", next = "BACK", reply = "The young ones all talk like that, until they bury a friend. I hope you never have to learn it the way I did.", fx = { align = { order = -1 } } },
         { text = "I bring my companions home first, then count kills.", next = "BACK", reply = "No list counts that, and it's worth more than any of them. Keep it, and you'll make an officer one day.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, Overlord.", next = "BACK" },
       },
@@ -949,8 +949,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Durotar's thin on game and thick on teeth, so go south past Razor Hill for boar and scorpids, or cross the Southfury for the raptors of the Barrens. That {pet} of yours stands straighter than half my recruits, by the way." },
       },
       choices = {
-        { text = "I hunt to feed the Horde, Overlord, not for sport.", next = "BACK", reply = "That's the hunter's way. Durotar's a hard land, and the city eats every scrap you bring in.", fx = { align = { honor = 1 } } },
-        { text = "I hunt for the challenge. The meat is a bonus.", next = "BACK", reply = "Then the raptors will give you a challenge. Bring back the meat anyway.", fx = { align = { honor = -1 } } },
+        { text = "I hunt to feed the Horde, Overlord, not for sport.", next = "BACK", reply = "Good, feed the Horde. Durotar's a hard land, and the city eats every scrap you bring in.", fx = { align = { honor = 1 } } },
+        { text = "I hunt for the challenge. The meat is a bonus.", next = "BACK", reply = "The raptors will give you a challenge. Bring back the meat anyway.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -988,7 +988,7 @@ P:NPC {
         { id = "xmage_default", text = "It trains loud ones, and I've had to put out two fires in the Drag this month already. The trolls say it's all part of learning, and I say learning can happen outside the walls." },
       },
       choices = {
-        { text = "Fair. I'll practice outside the walls.", next = "BACK", reply = "Thank you, and the Drag thanks you too. Practice outside the walls and you'll never hear another word from me.", fx = { align = { order = 1 } } },
+        { text = "Fair. I'll practice outside the walls.", next = "BACK", reply = "The Drag will be grateful. Practice outside the walls and you'll never hear another word from me.", fx = { align = { order = 1 } } },
         { text = "Learning needs room. The Drag can spare a little.", next = "BACK", reply = "The Drag can't spare anything, mage, because it's half wood and half grog. Take your fire outside the gate.", fx = { align = { order = -1 } } },
         { text = "How do I find my way around?", next = "around" },
       },
@@ -1153,7 +1153,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Some will and some won't, the same as orcs. A wolf that's been hurt in a fight remembers who held it down, so if you'd mend one, let it see your hands first and speak to it the whole while, because they trust a voice before they trust a touch." } },
       choices = {
-        { text = "I'll mend them gently, the way you'd want.", next = "BACK", reply = "Thank you. Let them see your hands before you touch them, and they'll lie still for you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll mend them gently, the way you'd want.", next = "BACK", reply = "Let them see your hands before you touch them, and they'll lie still for you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A wolf that bites its healer deserves to limp.", next = "BACK", reply = "Then they'll limp, and they'll remember you. Be gentler, friend.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1171,7 +1171,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every one, and a stubborn one at that. The shamans say a wolf's spirit is part beast and part wind off the old plains of Draenor, and when one of mine dies I sit with it until the spirit has gone, because a wolf should never run alone." } },
       choices = {
-        { text = "A wolf that served the Horde deserves that kindness.", next = "BACK", reply = "It does. I buried my first wolf out by the Southfury, and I still go and sit with her.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A wolf that served the Horde deserves that kindness.", next = "BACK", reply = "Every one of them does. I buried my first wolf out by the Southfury, and I still go and sit with her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A wolf is a mount, and mourning it seems a waste.", next = "BACK", reply = "A waste? Then you'll never have a wolf that loves you, and that's your loss, not mine.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1314,7 +1314,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Sit, friend. You know how to sit still. Come, let's fish together." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Sit if you like. Fishing teaches patience. You could use some." },
     { id = "g_hi", text = "Sit if you like. Fishing teaches you to sit still before it teaches you anything else." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Caught anything, or only weeds and old boots?" },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome to the river. Caught anything, or only weeds and old boots?" },
     { id = "g_camp", when = { origin = "orc_camp_born" }, text = "Sit down, camp child. You'll not remember a river from behind the fence either, I'd guess, only the trough, so let me show you what water is for when nobody's guarding it." },
   },
 
@@ -1331,7 +1331,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "It does. The guards had a priest who glowed like that when he blessed them, and never once did he bless us. But you didn't stand on that wall, and the fish don't know the difference, so cast your line and we'll leave the past on the bank." } },
       choices = {
-        { text = "I'll leave it there with you, then.", next = "BACK", reply = "Thank you, friend. Cast your line, then, and let the river do the talking.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll leave it there with you, then.", next = "BACK", reply = "Good, friend. Cast your line, then, and let the river do the talking.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The past is the past. It's not my concern.", next = "BACK", reply = "It's mine, though, and I carry it. Cast your line anyway.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1546,7 +1546,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take what ore I need and leave the rest.", next = "BACK", reply = "Good. The hills around this city have given enough for its walls already.", fx = { align = { honor = 1 } } },
-        { text = "Every vein I pass is coin. I'll strip them all.", next = "BACK", reply = "Then the hills will run dry, and so will your coin. Take what you need.", fx = { align = { honor = -1 } } },
+        { text = "Every vein I pass is coin. I'll strip them all.", next = "BACK", reply = "The hills will run dry, and so will your coin. Take what you need.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1555,7 +1555,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Not in words, but I listen before I swing the pick, and stone tells you when it's angry if you're quiet enough. The shamans say the earth spirits of Durotar are hard and slow to forgive, and every vein I've worked agrees with them." } },
       choices = {
         { text = "Ask first and dig carefully. That's the right way.", next = "BACK", reply = "The stone will be kinder to you for it. I've seen what happens to the ones who don't listen.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The ore is there to be taken, so I'll take it.", next = "BACK", reply = "Then the stone will remember, and it doesn't forgive. Dig carefully.", fx = { align = { order = -1 } } },
+        { text = "The ore is there to be taken, so I'll take it.", next = "BACK", reply = "The stone will remember, and it doesn't forgive. Dig carefully.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1757,7 +1757,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "My teacher thought so, and he never lit a forge without a word to the flame first. I'm less sure, but I still do it, because the one morning I forgot, my best blade cracked in the quench and I never found another reason why." } },
       choices = {
         { text = "The old rites at the forge are worth keeping.", next = "BACK", reply = "I'll keep doing it. The flame seems to like it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Good steel needs skill, not rituals.", next = "BACK", reply = "Maybe so, but I'll keep speaking to the flame anyway, just in case. A cracked blade is a hard lesson to learn twice.", fx = { align = { order = -1 } } },
+        { text = "Good steel needs skill, not rituals.", next = "BACK", reply = "Skill matters most, I'll grant, but I'll keep speaking to the flame anyway, just in case. A cracked blade is a hard lesson to learn twice.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1975,7 +1975,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Sure they can, as long as the wild doesn't mind the occasional explosion, and I'll admit it usually does. The tauren kept asking me to stop testing rockets out by the cactus fields, and I kept telling them it was for science, but I did move the test range." } },
       choices = {
-        { text = "Good. Build what you like, but keep it out of the wild.", next = "BACK", reply = "Fair enough, pal, I'll keep it to the testing range, mostly, and the cactus fields can have a rest.", fx = { align = { order = 1 } } },
+        { text = "Good. Build what you like, but keep it out of the wild.", next = "BACK", reply = "Deal, pal, I'll keep it to the testing range, mostly, and the cactus fields can have a rest.", fx = { align = { order = 1 } } },
         { text = "Progress always costs something. Test wherever you need to.", next = "BACK", reply = "Ha! I keep tellin' the tauren that, pal. Science waits for nobody.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2098,7 +2098,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They smell death and see Light, and those two don't sit together in nature. Trolls watch the dead careful, and so do I. But you speak soft, and I don't hear the Scourge in your voice, so maybe you be somethin' new." } },
       choices = {
-        { text = "Something new, and I'll prove it good.", next = "BACK", reply = "Then the beasts will learn it from you, mon. Something new in the world be no bad thing, if it speak soft.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Something new, and I'll prove it good.", next = "BACK", reply = "The beasts will learn it from you, mon. Something new in the world be no bad thing, if it speak soft.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm what I am. They'll get used to it.", next = "BACK", reply = "They will, mon, slowly. Speak soft, and it go faster.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

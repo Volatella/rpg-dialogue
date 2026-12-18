@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, traveller, and welcome. Lord Barov's peace holds, so pass freely, and good day to you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt. I remember you, traveller, and I'll be watching you closely while you're in Caer Darrow." },
     { id = "g_default", text = "Halt, in the name of Lord Barov! State your business in Caer Darrow, traveller." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, traveller? Strange, I can't remember the last time anyone came twice." },
+    { id = "g_back", when = { metBefore = true }, text = "Traveller? Strange, I can't remember the last time anyone came twice." },
   },
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
@@ -180,7 +180,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend! Stand by me awhile; she's quiet today, and I'd like the company while I watch the water." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my battery? Stand well clear of my gun, and I mean well clear, because I don't trust you near the powder." },
     { id = "g_default", text = "Stand clear of the gun, friend! She's loaded and she's touchy, and so am I." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Stand clear, same as before, and keep your torch away from the powder." },
+    { id = "g_back", when = { metBefore = true }, text = "Stand clear, same as before, and keep your torch away from the powder." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
@@ -705,7 +705,7 @@ P:NPC {
     apothecary = {
       lines = { { id = "a_default", text = "Ingredients, mostly, and they are not particular about where those ingredients were walking yesterday. Master Apothecary Faranell's people are working on something for the Dark Lady, and they'll tell you as much as they think you need." } },
       choices = {
-        { text = "Whatever they brew, the Scourge deserve it.", next = "BACK", reply = "Then you will get along with the Society.", fx = { align = { order = -1 } } },
+        { text = "Whatever they brew, the Scourge deserve it.", next = "BACK", reply = "You will get along with the Society, then.", fx = { align = { order = -1 } } },
         { text = "Secret brews make me uneasy.", next = "BACK", reply = "They make me uneasy too, but I keep that between myself and the road.", fx = { align = { order = 1 } } },
       },
     },
@@ -948,7 +948,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite spectator. Brother Malach's students are bleeding nicely today, so do come closer and enjoy it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my favourite volunteer. I keep the somethings the students hit, and I've been wondering whether you'd do as one." },
     { id = "g_default", text = "Come to watch the sparring, have you? Brother Malach's students need something to hit, and I keep the somethings." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. You do enjoy a show, don't you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Another visit. You do enjoy a show, don't you?" },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" }, text = "I could bring you out something with teeth, warrior, if you've a mind to practise." },
@@ -1105,7 +1105,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'm a messenger too. Something else, elder.", next = "BACK" },
-        { text = "I'll carry your patience on to her.", next = "BACK", when = { questActive = TODO_QUEST("Moonstrike the Elder") }, reply = "Then go carefully, child, for her doorstep is a darker place than mine. Tell her the grass still remembers us here." },
+        { text = "I'll carry your patience on to her.", next = "BACK", when = { questActive = TODO_QUEST("Moonstrike the Elder") }, reply = "Go carefully, child, for her doorstep is a darker place than mine. Tell her the grass still remembers us here." },
       },
     },
     x3_honor = {
@@ -1157,7 +1157,7 @@ P:NPC {
     w9_tell2 = {
       lines = { { id = "w9_tell2_d", text = "I stood at Hyjal and saw my own people burned, and I learned that the only cruelty worse than death is being forgotten after it. Grief needs a witness, and I have no living kin left who need my watching." } },
       choices = {
-        { text = "Then I'll remember them too.", next = "BACK", reply = "That is a gift, child. Carry it gently." },
+        { text = "Then I'll remember them too.", next = "BACK", reply = "A gift, child. Carry it gently." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1335,14 +1335,14 @@ P:NPC {
     w9_dark2 = {
       lines = { { id = "w9_dark2_d", text = "Once, in the first year, when I heard a child weeping beyond those doors and could not go to it. That was the closest the dark came, for grief opens doors that fear does not, and I learned to grieve with my eyes on the sky." } },
       choices = {
-        { text = "You bear a heavy vigil.", next = "BACK", reply = "It is lighter for being shared, even for a moment." },
+        { text = "You bear a heavy vigil.", next = "BACK", reply = "Lighter for being shared, even for a moment." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why = {
       lines = { { id = "wh_default", text = "While I keep vigil, the necromancers cannot claim that every soul here belongs to them. Someone must remember the dead properly in a place that only uses them." } },
       choices = {
-        { text = "That is a noble vigil.", next = "BACK", reply = "It is only a quiet one. But thank you.", fx = { affinity = 1 } },
+        { text = "That is a noble vigil.", next = "BACK", reply = "Only a quiet one. But I am grateful you see it so.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1397,7 +1397,7 @@ P:NPC {
         { id = "yelderm_ysaved_d", text = "Some, perhaps, if they were taken out before the Cult finished its work. The Argent Dawn says every student is lost. I say a weeping child is not yet lost, though I do not know how to reach them." },
       },
       choices = {
-        { text = "Save the weeping ones. They're not lost yet.", next = "BACK", reply = "Then go carefully, and watch their eyes. The lost ones do not weep.", fx = { align = { light = 1 } } },
+        { text = "Save the weeping ones. They're not lost yet.", next = "BACK", reply = "Watch their eyes, then, and go carefully. The lost ones do not weep.", fx = { align = { light = 1 } } },
         { text = "The Dawn is right. Better to purge it all.", next = "BACK", reply = "Perhaps. But I will keep listening, all the same.", fx = { align = { light = -1 } } },
       },
     },

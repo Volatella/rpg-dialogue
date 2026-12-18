@@ -15,7 +15,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The birds know your step by now, and they've been fussing for a flight all morning." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll fly you, since that's my post, but I'd rather the birds weren't near you longer than they must be." },
     { id = "g_default", text = "Need a gryphon? They're fed, rested and only a little bad-tempered today." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Stormwind, Westfall or somewhere farther this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Need a bird? Stormwind, Westfall or somewhere farther this time?" },
   },
   start = "hello",
   nodes = {
@@ -35,7 +35,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They'll fly anyone who pays, but not with that thing in the saddle, and the birds already know it, the way they're clawing at the posts. I fly the wounded out of here as well, so keep it away from the litters, because they've seen enough of gnolls and orcs without demons besides." },
       },
       choices = {
-        { text = "I'll keep my distance from the wounded.", next = "BACK", reply = "Thank you, and they'll thank you too, if they notice at all. Most of them are too far gone to notice anything.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep my distance from the wounded.", next = "BACK", reply = "They'd be grateful, if they noticed at all. Most of them are too far gone to notice anything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The wounded have bigger worries than me.", next = "BACK", reply = "You'd not be one of them if you'd seen their faces. Keep it out of sight all the same.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Ariena?", next = "BACK" },
       },
@@ -90,7 +90,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "No, and not because I doubt your courage, but because the Blackrock have archers on the walls and my birds won't fly low through that smoke. I'll set you down at the edge of it, and from there you'll walk, same as the Marshal's scouts." } },
       choices = {
-        { text = "Fair. Your birds and your rules come first.", next = "BACK", reply = "That's the only way I'll do it, and I'm glad you understand. The edge of the smoke, then.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fair. Your birds and your rules come first.", next = "BACK", reply = "My birds, my rules, and I'm glad you understand. The edge of the smoke, then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then I'll find another way in, rules or not.", next = "BACK", reply = "Then I'll not be the one to pick you up afterward. Good luck to you, truly.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Ariena.", next = "BACK" },
       },
@@ -198,7 +198,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I never am, because the gnolls keep coming. Your lightning saves arrows, so I'm glad to see you." } },
       choices = {
-        { text = "The watch should get its arrows first, even if travellers pay more.", next = "BACK", reply = "That's how I sell them. My cousin's on that wall, and every arrow counts.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The watch should get its arrows first, even if travellers pay more.", next = "BACK", reply = "I sell them that way already. My cousin's on that wall, and every arrow counts.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell to whoever pays most; the watch can fend for itself.", next = "BACK", reply = "The watch is all that stands between this town and the Blackrock. I'll not sell them short.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll fight beside the watch, Kimberly. Count on me.", next = "BACK", reply = "Good, because the watch needs every hand and every bolt of lightning. I'll keep the arrows coming.", fx = { align = { honor = 1 } } },
         { text = "Make fewer arrows. Let the gnolls come.", next = "BACK", reply = "Fewer arrows and the gnolls are in the square by nightfall. I'll keep at it, thanks.", fx = { align = { honor = -1 } } },
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "It should matter where a spell comes from.", next = "BACK", reply = "Maybe it should, and maybe after the war we'll ask. For now, I only care where the gnolls fall.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You're right. Only whether it lands matters.", next = "BACK", reply = "That's the way of it on the wall, and I'm glad you see it. Come up when the horn sounds.", fx = { align = { light = -1 } } },
+        { text = "You're right. Only whether it lands matters.", next = "BACK", reply = "On the wall, that's all that counts, and I'm glad you see it. Come up when the horn sounds.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Kimberly?", next = "BACK" },
       },
     },
@@ -270,7 +270,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "They should spend them however keeps them alive, and I'll keep feathering till my fingers bleed. I only wish someone would take the fight to the gnoll camps, so the watch could shoot at something besides the dark." } },
       choices = {
         { text = "Then I'll take the fight to the camps myself.", next = "BACK", reply = "Then the watch will cheer you, and so will I. Bring back some feathers if you find any.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The watch can hold the walls. The camps aren't my concern.", next = "BACK", reply = "Fair enough, and the watch will hold. They're good lads, if tired.", fx = { align = { honor = -1 } } },
+        { text = "The watch can hold the walls. The camps aren't my concern.", next = "BACK", reply = "As you like, and the watch will hold. They're good lads, if tired.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Kimberly?", next = "BACK" },
       },
     },
@@ -376,7 +376,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Always, friend, because measured to the grain, it never fails. A shaman's fire might be wilder, but powder's predictable." } },
       choices = {
         { text = "A gunsmith should tell a buyer every flaw in the barrel.", next = "BACK", reply = "Every one. A hidden flaw in a gun takes a man's hand off, and I'd not have that on me.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If it fires once at the counter, sell it.", next = "BACK", reply = "That's how you end up with customers who come back missing fingers. I'll pass.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If it fires once at the counter, sell it.", next = "BACK", reply = "Sell like that and you end up with customers who come back missing fingers. I'll pass.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Predictable is safe, Henry. Measure carefully.", next = "BACK", reply = "Carefully, always, and I've all my fingers to prove it. You'd be surprised how few gunsmiths can say that.", fx = { align = { order = 1 } } },
         { text = "Wild fire wins battles. Let it burn.", next = "BACK", reply = "Wild fire wins battles and loses gunsmiths, friend. I'll keep measuring, thank you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -417,7 +417,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Plenty of dwarves do, and they're the best fighters I know, so I'll say yes. A blunderbuss to open the fight and an axe to finish it is how the Ironforge mountaineers do it, and they've not lost a pass yet." } },
       choices = {
         { text = "I'll stick to steel. A blade never misfires.", next = "BACK", reply = "That it doesn't, and I'll not argue with a warrior's steel. Come back if you change your mind.", fx = { align = { order = 1 } } },
-        { text = "Sell me a blunderbuss. I'll open every fight with it.", next = "BACK", reply = "That's the spirit, and the mountaineers would approve. Measure your powder, mind.", fx = { align = { order = -1 } } },
+        { text = "Sell me a blunderbuss. I'll open every fight with it.", next = "BACK", reply = "Bold, and the mountaineers would approve. Measure your powder, mind.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Henry.", next = "BACK" },
       },
     },
@@ -455,7 +455,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Every shot sends the birds up and the deer running, so a hunter with a rifle gets one clean chance before the whole valley knows he's there. That's why the good ones learn to shoot once and shoot true, and I teach that with every gun I sell." } },
       choices = {
-        { text = "One clean shot is the hunter's duty. I respect that.", next = "BACK", reply = "That's the only way I'll teach it. A good rifle should be respected.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "One clean shot is the hunter's duty. I respect that.", next = "BACK", reply = "I'll teach it no other way. A good rifle should be respected.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fire as often as you like. The beasts will learn.", next = "BACK", reply = "They will, and they'll learn to run before you fire. One shot, friend, or none.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

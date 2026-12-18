@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's ye! Pull up a plank, friend, and I'll pour ye a wee drop o' the good stuff before the lads drink it all." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's ye again. I'll just keep me jug on this side o' the span, if it's all the same tae ye." },
     { id = "g_default", text = "Well, hello there! Ye found yer way out here, an' that's the easy part; the way back's a tricky wee path after a dram or two." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I'd offer ye a seat, but there's only the one, an' it's a long way down." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye climbed all the way up again! I'd offer ye a seat, but there's only the one, an' it's a long way down." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I'm still here, which tells ye how the rescue's goin'." },
     { id = "g_active", when = { questActive = TODO_QUEST("MacKreel's Moonshine") }, text = "Take that moonshine tae Bilger in Southshore, an' hurry! He's countin' the minutes, an' so am I." },
     { id = "g_drunk", when = { drunk = true }, text = "Ye've had a nip yerself, I see! Good, then ye'll understand me better than most." },

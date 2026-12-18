@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I mend what's bent and make what's needed, and I don't hold with miracles. If your fire burns hot and steady, it can stand by my anvil, but it won't touch the work." } },
       choices = {
-        { text = "Good. Honest work should come from honest hands.", next = "BACK", reply = "That's how I've always worked, and I'm too old to change now. Hand me your blade.", fx = { align = { honor = 1 } } },
+        { text = "Good. Honest work should come from honest hands.", next = "BACK", reply = "Always have, and I'm too old to change now. Hand me your blade.", fx = { align = { honor = 1 } } },
         { text = "My spirits could do it faster. Your pride slows you down.", next = "BACK", reply = "Faster, maybe, but I'll still be here mending whatever your spirits break, and charging you for it.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

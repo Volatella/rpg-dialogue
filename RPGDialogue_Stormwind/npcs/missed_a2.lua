@@ -378,7 +378,7 @@ P:NPC {
       choices = {
         { text = "What are you delivering?", next = "delivery" },
         { text = "Tell me about your family.", next = "family" },
-        { text = "You have the look of a man headed for cheese.", next = "cheese" },
+        { text = "You look like a man headed for cheese.", next = "cheese" },
         { text = "Why are folk buying sturdy clothes, do you think?", next = "x_why" },
         { text = "What does Rema think of the Defias trouble?", next = "x_rema" },
         { text = "Your wife's stitching is said to be fine work.", next = "x_tailor", when = { profession = "Tailoring" } },
@@ -439,7 +439,7 @@ P:NPC {
       },
       choices = {
         { text = "Rema's right. The nobles brought this on themselves.", next = "BACK", reply = "Don't tell her you said so, or I'll never hear the end of it.", fx = { align = { order = -1 } } },
-        { text = "You're right, Corbett. No grievance excuses banditry.", next = "BACK", reply = "Thank you, friend, though I'll keep it to myself at home.", fx = { align = { order = 1 } } },
+        { text = "You're right, Corbett. No grievance excuses banditry.", next = "BACK", reply = "I'm glad you see it, friend, though I'll keep it to myself at home.", fx = { align = { order = 1 } } },
       },
     },
     x_tailor = {

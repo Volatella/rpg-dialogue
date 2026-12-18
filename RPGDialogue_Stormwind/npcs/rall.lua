@@ -188,7 +188,7 @@ P:NPC {
         { id = "h_again2", text = "I've time for questions, though not for excuses." },
       },
       choices = {
-        { text = "The Forsaken deserve the Light as much as anyone.", next = "BACK", reply = "That is a generous thought, and I'm not certain the Light agrees. But I'll pray on it.", fx = { align = { light = 1 } } }, -- dp_stance
+        { text = "The Forsaken deserve the Light as much as anyone.", next = "BACK", reply = "A generous thought, and I'm not certain the Light agrees. But I'll pray on it.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "Some things are beyond the Light's reach.", next = "BACK", reply = "Nothing is, though some things refuse to be reached. That's a different sorrow.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "The Light must ask much of a paladin.", next = "ask" },
         { text = "Why test us at all?", next = "why" },
@@ -233,7 +233,7 @@ P:NPC {
         fx = { learn = { "scarlet_crusade" } } } },
       choices = {
         { text = "I've heard.", next = "BACK", reply = "So you understand why I ask. Never let the Light become an excuse for cruelty.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
-        { text = "Someone has to burn out the plague, compassion or not.", next = "BACK", reply = "That is precisely what they say, and that is why I fear them. Watch yourself, and remember why you took up the hammer.", fx = { align = { light = -1 } } },
+        { text = "Someone has to burn out the plague, compassion or not.", next = "BACK", reply = "Precisely what they say, and precisely why I fear them. Watch yourself, and remember why you took up the hammer.", fx = { align = { light = -1 } } },
       },
     },
 

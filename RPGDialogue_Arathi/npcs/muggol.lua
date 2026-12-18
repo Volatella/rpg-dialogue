@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite writ-filler! Come in, come in, and I'll let ye stroke the beard for luck, just this once." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, aye, it's you. The writs are on the board, and the beard's not for admirin' today." },
     { id = "g_default", text = "Ho there! Come tae fill a writ, or just tae admire the beard?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! The wind told me ye were comin', or maybe that was the smell o' yer cookfire." },
+    { id = "g_back", when = { metBefore = true }, text = "Ho, there ye are! The wind told me ye were comin', or maybe that was the smell o' yer cookfire." },
     { id = "g_elixir", when = { questDone = TODO_QUEST("Craftsman's Writ: Elixir of Wisdom") }, text = "There's my alchemist! The shamans back home are still thankin' ye, in their quiet way." },
     { id = "g_rod", when = { questDone = TODO_QUEST("Craftsman's Writ: Golden Rod") }, text = "Ah, the one who brought me the golden rod! Fine work, an' I've told everyone it was mine." },
   },

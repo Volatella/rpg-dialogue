@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_magram", when = { questActive = TODO_QUEST("Magram Alliance") }, text = "You've chosen the Magram, then. Every Gelkis you cut down is a word in the Magram's ear, and they are listening." },
     { id = "g_gelkis", when = { questActive = TODO_QUEST("Gelkis Alliance") }, text = "You walk with the Gelkis now. The Magram will learn to fear your name, and the Gelkis will learn to trust it." },
     { id = "g_done", when = { any = { { questDone = TODO_QUEST("Magram Alliance") }, { questDone = TODO_QUEST("Gelkis Alliance") } } }, text = "One clan calls you friend and the other calls you butcher, and both of them are talking to us now. That is how the Horde wins in Desolace." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}. Three kodo came to the graveyard while you were away, and I sang for each of them." },
+    { id = "g_away", when = { away = 14 }, text = "It has been {away}. Three kodo came to the graveyard while you were away, and I sang for each of them." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The braves speak well of you, {name}. Words travel fast across grey land." },
   },
 
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "They're centaur. I'll kill as many as it takes.", next = "BACK", reply = "Then go, but remember that a Magram bag full of foals will shame you before Warug, and before me.", fx = { align = { light = -1 } } },
-        { text = "I'll kill warriors, not their young.", next = "BACK", reply = "That is the line I would draw too, and I think the Earth Mother draws it there as well.", fx = { align = { light = 1 } } },
+        { text = "I'll kill warriors, not their young.", next = "BACK", reply = "I would draw the line there too, and I think the Earth Mother draws it there as well.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You! Sit, sit; I saved a slice of the good cheese for you. Don't tell the others." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bread and water, the usual price. Pay up, please." },
     { id = "g_default", text = "Have you eaten? You haven't; I can see it. Sit, and let me sell you something that isn't trail bread." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still thin. Desolace does that to everyone, so let's fix it." },
+    { id = "g_back", when = { metBefore = true }, text = "Still thin, I see. Desolace does that to everyone, so let's fix it." },
     { id = "g_back2", when = { metBefore = true }, text = "You came back, and in time for the pot. Sit, sit." },
     { id = "g_away", when = { away = 14 }, text = "{away} out there, and I can see without asking that you did not eat properly." },
   },
@@ -435,7 +435,7 @@ P:NPC {
         { id = "mulgore_d", text = "Every morning, when I open my eyes and the first thing I see is grey. I tell the young braves that the grass at home is still growing whether we look at it or not, and that seems to help them." },
       },
       choices = {
-        { text = "We hold this land so Mulgore stays green.", next = "BACK", reply = "That is exactly what I say over the stew. You may take my place if I ever lose my voice.", fx = { affinity = 1, trait = { brave = 1 } } },
+        { text = "We hold this land so Mulgore stays green.", next = "BACK", reply = "Exactly what I say over the stew! You may take my place if I ever lose my voice.", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

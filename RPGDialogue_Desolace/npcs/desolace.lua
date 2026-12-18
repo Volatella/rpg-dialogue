@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_post", text = "Another sword for Nijel's Point, good. I've more ground to hold than men to hold it." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the valley? Which clan did you run into this time?" },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and in that time the Kolkar moved twice and the Gelkis once, so you've some catching up to do. Sit down and I'll show you the map." },
+    { id = "g_away", when = { away = 14 }, text = "Since you rode out {away} ago, the Kolkar moved twice and the Gelkis once, so you've some catching up to do. Sit down and I'll show you the map." },
     { id = "g_away_long", when = { away = 60 }, text = "You've been away {away}, and I'd struck you off my list of swords, which I don't do lightly with so few to hold this ridge. I'll gladly write you back on, if you're staying." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal since we last talked, and I can see it from here. A fighter like you is worth a squad on this ridge, and I mean to use you that way." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone at the Point round to your way of thinking, and I'd like that knack on my side when I next deal with the clans. The Gelkis enjoy a good argument, and the Magram don't." },
@@ -66,7 +66,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Which clan is moving and which way, mostly, because the Kolkar, the Gelkis and the Magram spend more time watching each other than watching us. Keep {pet} low in the scrub. Centaur scouts know a wild animal from a trained one, and they'll come looking for whoever's holding the leash." },
       },
       choices = {
-        { text = "I'll scout them, but I won't help set clan against clan.", next = "BACK", reply = "Fair enough, and I'll take the scouting gladly, because I need to know who's coming even if you won't help me steer them.", fx = { align = { honor = 1 } } },
+        { text = "I'll scout them, but I won't help set clan against clan.", next = "BACK", reply = "I'll take the scouting gladly, because I need to know who's coming even if you won't help me steer them.", fx = { align = { honor = 1 } } },
         { text = "I'll find their weak point, and you can use it.", next = "BACK", reply = "Find it, and I'll make use of it, and my men will live longer for it.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "Make peace while they're shaken, Captain, not more war.", next = "BACK", reply = "Peace with three clans who hate each other? I'd like to see it, but I'd be very surprised.", fx = { align = { honor = 1 } } },
-        { text = "Stoke it, then. Let them bleed each other dry.", next = "BACK", reply = "That's the plan, and it's a grim one, but it's the one that keeps my ridge standing.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Stoke it, then. Let them bleed each other dry.", next = "BACK", reply = "Bleed them dry, aye. It's a grim plan, but it's the one that keeps my ridge standing.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "The centaur all seem to call Theradras their mother.", next = "xcl_mara2" },
       },
     },
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "r_default", text = "I don't doubt it, and that's exactly why I'll be watching you while you do it. No offence; it's the job." } },
       choices = {
         { text = "None taken.", next = "BACK", reply = "We'll get along, then, and you'll understand when I still check the gate after you've passed.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Watch all you like, because I've nothing to hide.", next = "BACK", reply = "Then you won't mind me watching, and I'll not mind being wrong about you.", fx = { align = { honor = 1 } } },
+        { text = "Watch all you like, because I've nothing to hide.", next = "BACK", reply = "You won't mind me watching, then, and I'll not mind being wrong about you.", fx = { align = { honor = 1 } } },
       },
     },
     anton = {
@@ -442,7 +442,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the grove, and Elune's light seems kinder for it. Come, the Circle has need of friends like you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The grove has not forgotten your last visit, and neither have I, so speak and then go." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. The grove has not forgotten your last visit, and neither have I, so speak and then go." },
     { id = "g_keeper", text = "You stand before a keeper of the grove, under Elune's eye. Speak carefully; my time is the Circle's, not mine." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Legion burned my people's forests with the very fire you carry. Speak from where you stand, and come no nearer to the grove." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not call you welcome here, and I will not pretend to. Say what you must, and then go." },
@@ -485,7 +485,7 @@ P:NPC {
         { id = "hmd_default", text = "Wrong is a kind word for it. The earth here is poisoned from below, and what grazes on it sickens, and what hunts what grazes sickens after; you may be the first to notice, because you are the last link in that chain." },
       },
       choices = {
-        { text = "Then I'll hunt only what's already dying.", next = "BACK", reply = "That is a hunter's mercy, and the land will be grateful for it, in whatever way it can.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then I'll hunt only what's already dying.", next = "BACK", reply = "A hunter's mercy, and the land will be grateful for it, in whatever way it can.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A hunter eats what's there, sick or not.", next = "BACK", reply = "Then eat it, but watch for the sickness, because it does not stay in the meat.", fx = { align = { order = -1 } } },
       },
     },
@@ -503,7 +503,7 @@ P:NPC {
       lines = { { id = "xlock_default", text = "Walk the ground around the Mannoroc Coven sometime, where nothing grows straight even now, and you will know. Whatever pact you have made, the land pays for it sooner or later, even if you never see the bill." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I have walked the corrupted ground around the Mannoroc Coven, and that thing beside you carries its smell: the same burnt air that has hung over that valley since the Legion came. Whatever pact you have made, the land pays for it sooner or later, even if you never see the bill." } },
       choices = {
         { text = "I'll turn it against the demons themselves. It's a weapon.", next = "BACK", reply = "The fel is a weapon that cuts both ways, and I have seen the ground it leaves behind, so please be careful.", fx = { align = { light = -1 } } },
-        { text = "You're right to be wary. I'll keep what I carry away from the green.", next = "BACK", reply = "Thank you, and the green will thank you, though it cannot speak, and I will speak for it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right to be wary. I'll keep what I carry away from the green.", next = "BACK", reply = "The green will thank you, though it cannot speak, and I will speak for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let us speak of something else.", next = "BACK" },
       },
     },
@@ -521,7 +521,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "There is corruption, certainly, among the demons of Mannoroc Coven and the Burning Blade at Thunder Axe Fortress. The Circle would ask you to judge each thing you meet with care, because not everything frightening in Desolace is wicked." } },
       choices = {
         { text = "Evil hiding in the wilds must be rooted out by force.", next = "BACK", reply = "Some of it, yes, but please judge carefully, because not everything strange here is evil.", fx = { align = { order = 1 } } },
-        { text = "The wild has its own balance. I'll tread carefully.", next = "BACK", reply = "Thank you, that is all the Circle asks, and more than most who walk through here give us.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The wild has its own balance. I'll tread carefully.", next = "BACK", reply = "That is all the Circle asks, and more than most who walk through here give us.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -529,7 +529,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Perhaps. The Gelkis and the Magram both send scouts close to our camp, and I would know which clan watches us, and why, before either decides we are worth the trouble. A druid in the shape of a cat can do it, but my sisters are few and Desolace is wide." } },
       choices = {
-        { text = "I'll watch them for you, and tell you only the truth.", next = "BACK", reply = "Thank you, and I will trust what you tell me, because the Circle needs truth more than it needs comfort.", fx = { align = { order = 1 } } },
+        { text = "I'll watch them for you, and tell you only the truth.", next = "BACK", reply = "Do that, and I will trust what you tell me, because the Circle needs truth more than it needs comfort.", fx = { align = { order = 1 } } },
         { text = "I'll watch them, but I'll decide what you need to know.", next = "BACK", reply = "Then decide wisely, because the Circle will act on what you tell us, and it will not know what you kept back.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -607,7 +607,7 @@ P:NPC {
     earth_heal = {
       lines = { { id = "eh_default", text = "Everything can be healed, given time, and the Circle has time. It is the people of Desolace who do not." } },
       choices = {
-        { text = "Then the land comes first, and the people must wait.", next = "BACK", reply = "That is the Circle's way, and I hold to it, though I see the cost of it in every face that passes.", fx = { align = { order = -1 } } },
+        { text = "Then the land comes first, and the people must wait.", next = "BACK", reply = "The Circle teaches the same, and I hold to it, though I see the cost of it in every face that passes.", fx = { align = { order = -1 } } },
         { text = "The people can't wait, so heal them first and the land after.", next = "BACK", reply = "You speak with a mortal's urgency, and perhaps you are right, but a healed people on dead land will not stay healed.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -696,7 +696,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Centaur spears, ogre clubs as long as I am, an' once a dwarven axe frae afore the Second War, still sharp under the rust. I cleaned it up an' hung it above the stall, because some things ye don't sell, no matter what the Reclaimers' ledger says." } },
       choices = {
         { text = "Right. A fallen warrior's axe deserves a wall, not a price.", next = "BACK", reply = "Aye, that's how I see it, an' it's stayin' right there above the stall until the day I die.", fx = { align = { honor = 1 } } },
-        { text = "A good axe should be swung, not hung up for show.", next = "BACK", reply = "Maybe so, but I'd never sell it, so it'll hang there, an' ye can look at it for free.", fx = { align = { honor = -1 } } },
+        { text = "A good axe should be swung, not hung up for show.", next = "BACK", reply = "Aye, mebbe, but I'd never sell it, so it'll hang there, an' ye can look at it for free.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -744,7 +744,7 @@ P:NPC {
       lines = { { id = "xlock_default", text = "Soul shards I'll not touch, an' I'll thank ye not to leave any lyin' about, but I've candles, chalk an' good thick string, which is more than ye'll find down in the valley. The Burning Blade at Thunder Axe have their own suppliers, an' I'd like to keep it that way." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Soul shards I'll not touch, an' I'll thank ye to keep yer demon from pokin' at my shelves, for it's had its nose in the candles twice already. I've chalk an' good thick string besides, but the Burning Blade at Thunder Axe have their own suppliers, an' I'd like to keep it that way." } },
       choices = {
         { text = "I'll buy honestly and keep my business tidy.", next = "BACK", reply = "That's all I ask, an' I'll throw in an extra candle for the courtesy.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My business is mine. Sell me the chalk and ask nothing.", next = "BACK", reply = "Fair enough, friend, but I'll still be watchin' for soul shards, an' I'll not be shy about askin' then.", fx = { align = { order = -1 } } },
+        { text = "My business is mine. Sell me the chalk and ask nothing.", next = "BACK", reply = "Suit yerself, friend, but I'll still be watchin' for soul shards, an' I'll not be shy about askin' then.", fx = { align = { order = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -890,7 +890,7 @@ P:NPC {
       lines = { { id = "xpt_anton_default", text = "Ask yourself who is still fighting the Scourge, Brother. The Silver Hand scattered and argued over who should lead it; the Crusade never stopped. Our methods are hard, I admit, but the dead don't negotiate, and neither do we." } },
       choices = {
         { text = "Hard methods in the Light's name are still wrong, Brother.", next = "BACK", reply = "Perhaps you are right, and I have heard the stories too, but I have not yet seen them with my own eyes.", fx = { align = { light = 1 } } },
-        { text = "The Crusade does what must be done. I respect that.", next = "BACK", reply = "Thank you, friend, it is rare to hear that from anyone outside the order, and I will remember it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "The Crusade does what must be done. I respect that.", next = "BACK", reply = "Light bless you, friend; it is rare to hear that from anyone outside the order, and I will remember it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -908,7 +908,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Obedience, courage and a heart that will not hesitate when the dead wear the faces of people you knew. Brother Crowley says hesitation has cost more lives in Lordaeron than any plague, and I've no reason to doubt him." } },
       choices = {
         { text = "Obedience and courage, then. I'd stand against the Scourge.", next = "BACK", reply = "The Crusade would welcome you, I'm sure of it, and I would be glad to send word to Brother Crowley of your heart.", fx = { align = { order = 1 } } },
-        { text = "I don't follow orders blindly, not even the Crusade's.", next = "BACK", reply = "That is your right, and some of the brothers would call it weakness, but I am not sure I agree with them.", fx = { align = { order = -1 } } },
+        { text = "I don't follow orders blindly, not even the Crusade's.", next = "BACK", reply = "It is your right, and some of the brothers would call it weakness, but I am not sure I agree with them.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -919,8 +919,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Follow the silence, the brothers say, because no bird sings where the dead walk and no fox will den near a plague pit. Your {pet} will know them before you do. A beast's hackles rise at the dead long before any of us can smell the rot." },
       },
       choices = {
-        { text = "Then I'll hunt the dead wherever they walk.", next = "BACK", reply = "Then the Light walk with you, and may every grave you find be one you can close for good.", fx = { align = { light = 1 } } },
-        { text = "I hunt beasts, Brother. Your crusade isn't my trail.", next = "BACK", reply = "That is fair, and I will not press you, but if the trail ever leads you to the dead, I hope you follow it.", fx = { align = { light = -1 } } },
+        { text = "Then I'll hunt the dead wherever they walk.", next = "BACK", reply = "The Light walk with you, and may every grave you find be one you can close for good.", fx = { align = { light = 1 } } },
+        { text = "I hunt beasts, Brother. Your crusade isn't my trail.", next = "BACK", reply = "I will not press you, but if the trail ever leads you to the dead, I hope you follow it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -956,8 +956,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The Crusade welcomes anyone who will put the dead back in their graves, friend. Still, there are brothers in Lordaeron who would call your moon goddess a heresy, and I pray you never have to meet them." } },
       choices = {
-        { text = "Then I'll fight the Scourge, but never under your banner.", next = "BACK", reply = "That is fair, and I will not argue, as long as the dead go back into the ground.", fx = { align = { order = -1 } } },
-        { text = "The dead are a common enemy. I'll stand with you.", next = "BACK", reply = "Thank you, friend, the Light will bless that choice, whatever moon you pray to.", fx = { align = { order = 1 } } },
+        { text = "Then I'll fight the Scourge, but never under your banner.", next = "BACK", reply = "Never under our banner? So be it. I will not argue, as long as the dead go back into the ground.", fx = { align = { order = -1 } } },
+        { text = "The dead are a common enemy. I'll stand with you.", next = "BACK", reply = "Then stand with us, friend; the Light will bless that choice, whatever moon you pray to.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1082,7 +1082,7 @@ P:NPC {
         { id = "rto_default", key = true, text = "I told you the rumors were only rumors. I've been saying it a long time, out here where it was easy. Pray with me; I don't know yet what for." },
       },
       choices = {
-        { text = "I'll pray with you.", next = "BACK", reply = "Thank you, and I do not know what we are praying for yet, but I am glad not to be doing it alone.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 } } },
+        { text = "I'll pray with you.", next = "BACK", reply = "I do not know what we are praying for yet, but I am glad not to be doing it alone.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 } } },
         { text = "Take off the tabard, Brother.", next = "BACK", reply = "I know, I know, and I have thought of it every night since, but I am not ready yet, and I am ashamed of that.", fx = { affinity = -1, align = { honor = 1 }, trait = { stern = 1 } } },
       },
     },
@@ -1135,7 +1135,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You may rest here, as anyone may. I will not refuse a traveler, but I will not pretend to be glad." },
     { id = "g_inn", text = "Ishnu-alah. Rest here; there's little enough comfort in Desolace, and this land has been grey since long before my grandmother's grandmother walked it." },
     { id = "g_home", when = { homeInn = { "Nijel's Point" } }, text = "You've come back to the Point. Your bed's made, though the dust got in anyway." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the dust has had all that time to settle in your room, though I swept it as often as I could. Come in, and rest." },
+    { id = "g_away", when = { away = 14 }, text = "The dust has had {away} to settle in your room, though I swept it as often as I could. Come in, and rest." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone came in this evening still smiling about a talk with you, and that's rare enough at the Point that I noticed. Whatever you said, it helped." },
     { id = "g_word_angered", when = { word = "angered" }, text = "One of our folk has been sour since speaking with you, and sat by the fire muttering till the lamps burned out. I won't ask what happened, but I'd mend it if I were you." },
   },
@@ -1155,7 +1155,7 @@ P:NPC {
       },
       choices = {
         { text = "The dead don't need cargo. The living do.", next = "BACK", reply = "Perhaps you're right, and the sea takes what it takes. I'll leave a candle in the window for them anyway.", fx = { align = { light = -1 } } },
-        { text = "Someone should. I'll say a word for them.", next = "BACK", reply = "Thank you; that's kind of you, and rarer than it should be. Elune keep them, wherever they are now.", fx = { align = { light = 1 } } },
+        { text = "Someone should. I'll say a word for them.", next = "BACK", reply = "That's kind of you, and rarer than it should be. Elune keep them, wherever they are now.", fx = { align = { light = 1 } } },
         { text = "Let me take this another way, Lyshaerya.", next = "BACK" },
       },
     },
@@ -1172,7 +1172,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Most who go down into Desolace stop here first, and the warriors sleep soundest, because they've stopped worrying about what they can't fight. It's the ones who come back up that I watch, because the centaur and the Burning Blade leave marks you can't see." } },
       choices = {
-        { text = "I'll rest while I can. The fight will wait.", next = "BACK", reply = "That is wise, and I will make sure your bed is the quietest one I have.", fx = { align = { order = 1 } } },
+        { text = "I'll rest while I can. The fight will wait.", next = "BACK", reply = "Wisely chosen. I will make sure your bed is the quietest one I have.", fx = { align = { order = 1 } } },
         { text = "I don't rest before a fight. Sleep comes after.", next = "BACK", reply = "I will keep a bowl warm for when you come back, then. You will want it more after.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1184,8 +1184,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Thunder lizards on the open plain, scorpids in the sand and the hyenas that trail the old kodos toward the Graveyard. {pet} can lie by the fire with the others, if it doesn't mind the dust. There's no keeping it out of anything here, so the beasts and I have made our peace with it." },
       },
       choices = {
-        { text = "I'll hunt the hyenas and leave the old kodos in peace.", next = "BACK", reply = "Thank you, and the old kodos thank you too, though they will never know who to thank.", fx = { align = { light = 1 } } },
-        { text = "I'll hunt whatever pays, kodo or not.", next = "BACK", reply = "That is your choice, but the tauren will remember it, and so will the old kodos' spirits.", fx = { align = { light = -1 } } },
+        { text = "I'll hunt the hyenas and leave the old kodos in peace.", next = "BACK", reply = "The Earth Mother sees it, and the old kodos are grateful, though they will never know who to thank.", fx = { align = { light = 1 } } },
+        { text = "I'll hunt whatever pays, kodo or not.", next = "BACK", reply = "The choice is yours, but the tauren will remember it, and so will the old kodos' spirits.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1201,7 +1201,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Everyone passes through eventually, because there is no other roof between Stonetalon and Feralas. I've fed Reclaimers, Crusaders, Sentinels and a few who gave three names in one night, and I've found that a full plate keeps most of them honest while they're under mine." } },
       choices = {
-        { text = "Then I'll be honest under your roof, at least.", next = "BACK", reply = "Thank you, and that is all I ask of anyone, whatever names they give at the door.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll be honest under your roof, at least.", next = "BACK", reply = "That is all I ask of anyone, whatever names they give at the door.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Three names is careful, not shady. Desolace is a hard road.", next = "BACK", reply = "I will not argue with you, but I will still remember all three, and I will know which one is true by spring.", fx = { align = { order = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -1219,7 +1219,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Grief, mostly, and the kind of silence that follows a person to bed. Some have lost companions to the centaur and some have only stared too long at the bones in the Kodo Graveyard, but they all sit closer to the fire than they need to." } },
       choices = {
-        { text = "Then I'll sit with them tonight. No one should carry that alone.", next = "BACK", reply = "Thank you, and they will thank you too, in the morning, when the silence has eased a little.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll sit with them tonight. No one should carry that alone.", next = "BACK", reply = "They will be grateful, in the morning, when the silence has eased a little.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Grief passes. They need rest and a hot meal, not sermons.", next = "BACK", reply = "Perhaps it does, but it passes faster with someone to sit beside, and sermons are not what I meant.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1228,7 +1228,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Most come back thinner and quieter, and some don't come back at all. The soldiers lose friends to the Kolkar and the Magram, and Brother Anton tells them the Light is with them, though I've noticed he never sits by the fire long enough to hear what they say back." } },
       choices = {
-        { text = "I'll sit by the fire with them, then, and listen.", next = "BACK", reply = "Thank you, and they will be glad of it, because the Brother's words do not reach them anymore.", fx = { align = { light = 1 } } },
+        { text = "I'll sit by the fire with them, then, and listen.", next = "BACK", reply = "They will be glad of it, because the Brother's words do not reach them anymore.", fx = { align = { light = 1 } } },
         { text = "Soldiers need orders and steel, not someone to talk to.", next = "BACK", reply = "They need those, yes. But I have had a soldier cry into his stew at this table, and no order on earth was going to help him.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1239,7 +1239,7 @@ P:NPC {
         { id = "xlock_default", text = "Vahlarriel, the night elf who hunts the Burning Blade, came up from Thunder Axe Fortress with stories that kept the whole Point awake for a week, and the same cult took a woman named Dalinda Malem. Someone with your smell walking in here reminds them of all that, however polite you are about it." },
       },
       choices = {
-        { text = "I'll keep my companion out of sight, for their sake.", next = "BACK", reply = "Thank you, and they will sleep easier for it, as will I.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my companion out of sight, for their sake.", next = "BACK", reply = "They will sleep easier for it, as will I.", fx = { align = { order = 1 } } },
         { text = "They'll have to get used to me. I've earned my place.", next = "BACK", reply = "Perhaps you have. Give them a season, and keep your temper while they stare.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1329,7 +1329,7 @@ P:NPC {
 
   greetings = {
     { id = "g_post", text = "You're in Desolace now, and the demons' servants are thick here, as they were in our clans before Thrall freed us. Are you here to fight them?" },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Burning Blade did not rest while you were away. If you're here to fight, there are more of them now than when you left." },
+    { id = "g_away", when = { away = 14 }, text = "You left {away} ago, and the Burning Blade has not rested since. If you're here to fight, there are more of them now than when you left." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown stronger since we last spoke, and I've no use for small talk about it. Thunder Axe Fortress is where I'd see that strength spent, for the Horde." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you put fear into someone at the post, and I don't mind that, so long as it was the right someone. Save your threats for the cultists, because they've earned them." },
   },
@@ -1349,7 +1349,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes. You use every weapon you have against the Blade.", next = "BACK", reply = "Maybe you're right. I'll keep watching him, but I'll keep using him too.", fx = { align = { light = -1 } } },
-        { text = "No. Some weapons cost more than the victory.", next = "BACK", reply = "Then we agree, though I can't send him home without Keldran's leave. Watch him for me when I'm not around.", fx = { align = { light = 1 } } },
+        { text = "No. Some weapons cost more than the victory.", next = "BACK", reply = "We agree, though I can't send him home without Keldran's leave. Watch him for me when I'm not around.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind, Takata.", next = "BACK" },
       },
     },
@@ -1369,7 +1369,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They take the satyrs' paths and the satyrs' caves, and the satyrs take their coin and their demons in return. Keep {pet} downwind of the camps. Satyrs smell beasts better than they smell men, and one warning growl costs us the whole ambush." },
       },
       choices = {
-        { text = "I'll hunt the cultists, but satyrs who keep away can live.", next = "BACK", reply = "That is fair. My quarrel is with the Blade, and the satyrs who stay in their hills are not my concern today.", fx = { align = { honor = 1 } } },
+        { text = "I'll hunt the cultists, but satyrs who keep away can live.", next = "BACK", reply = "Agreed. My quarrel is with the Blade, and the satyrs who stay in their hills are not my concern today.", fx = { align = { honor = 1 } } },
         { text = "Every satyr dies. They chose their company.", next = "BACK", reply = "They did, and I'll not argue, but finish the Blade first and the satyrs after.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1392,14 +1392,14 @@ P:NPC {
           text = "Razor Hill sends its grunts a long way these days. The Blade was in Durotar too, you'll remember, in the Skull Rock caves; this is the same rot, only older." },
       },
       choices = {
-        { text = "None of them will walk away.", next = "BACK", reply = "Then the next one won't know you're coming, and that is how this war is won.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "None of them will walk away.", next = "BACK", reply = "Good. The next one won't know you're coming, and that is how this war is won.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "I'll leave one alive, to follow home.", next = "BACK", reply = "Clever. Let it run home, and then you'll know where home is, and so will I.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
     druid_q = {
       lines = { { id = "dq_default", text = "Everywhere they camp, the ground goes black and the water turns bitter. The Burning Blade feeds them and they feed the rot, and I don't care which came first." } },
       choices = {
-        { text = "Strike the satyrs, but spare the land your fire.", next = "BACK", reply = "That is right. The land has suffered enough from the Blade without our fire as well.", fx = { align = { light = 1 } } },
+        { text = "Strike the satyrs, but spare the land your fire.", next = "BACK", reply = "Rightly said. The land has suffered enough from the Blade without our fire as well.", fx = { align = { light = 1 } } },
         { text = "Burn their camps and everything around them.", next = "BACK", reply = "And burn the land with them? I will not thank you for that.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1427,7 +1427,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "They rot from the edges inward, and no poultice we brought from Orgrimmar slows it. Maurin says it's fel, and he would know, so I need healers who will close a wound first and ask whose fault it was afterward." } },
       choices = {
         { text = "I'll heal anyone who bleeds for the Horde here.", next = "BACK", reply = "You will be welcome at every fire in this camp, and my warriors will remember you.", fx = { align = { light = 1 } } },
-        { text = "I'll heal those who pull their weight. The careless can wait.", next = "BACK", reply = "Then the careless will die, and I will have to bury them, so heal them anyway and curse them after.", fx = { align = { light = -1 } } },
+        { text = "I'll heal those who pull their weight. The careless can wait.", next = "BACK", reply = "And the careless will die, and I will have to bury them, so heal them anyway and curse them after.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1579,7 +1579,7 @@ P:NPC {
       choices = {
         { text = "You sound like you've seen it happen.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "Then I'll guard my spirit.", next = "BACK", reply = "Guard it well. The pain will come, and the offer right behind it, and they always come together.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Power is power, whoever offers it.", next = "BACK", reply = "That is what the Blade said, and that is how the Blade began, so think on it.", fx = { align = { light = -1 } } },
+        { text = "Power is power, whoever offers it.", next = "BACK", reply = "The Blade said those very words once, and that is how the Blade began, so think on it.", fx = { align = { light = -1 } } },
       },
     },
 
@@ -1800,7 +1800,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you look well! Sit down, friend, the fish are biting and I've saved you a good spot." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Sit if you must, but please don't scare the fish; they're the only good company out here." },
     { id = "g_post", text = "Desolace isn't such a bad place, once you stop expecting the Earth Mother to grow anything in it. Sit down." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Are the centaur still out there? They always are." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome home, little one! Are the centaur still out there? They always are." },
     { id = "g_away", when = { away = 14 }, text = "Ah, you've been gone {away}, and the fish have been biting the whole time, which is how I measure such things. Sit down and tell me where you went." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown like spring grass since we last sat together, and I'm glad the road was good to you. I've only grown older, and a little better at fishing." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in camp told me you gave them good words and a lighter heart, and I was glad to hear it, because Desolace has little enough of either." },
@@ -1842,7 +1842,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The thunder lizards on the plains, if you have the stomach for it, and the kodo herds if you have the patience. {pet} has the look of a beast that knows the land it's walking on. That's more than I can say for most hunters who come through this post." },
       },
       choices = {
-        { text = "The old kodos walk in peace. I'll leave them be.", next = "BACK", reply = "Thank you, and my elders will thank you too, if they ever hear of it.", fx = { align = { honor = 1 } } },
+        { text = "The old kodos walk in peace. I'll leave them be.", next = "BACK", reply = "My elders will be grateful, if they ever hear of it.", fx = { align = { honor = 1 } } },
         { text = "A kodo is meat. Old or young, I hunt what's there.", next = "BACK", reply = "Then hunt, but do not let the tauren see you do it, or you will find the road a lonelier place.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1880,7 +1880,7 @@ P:NPC {
       lines = { { id = "xlock_default", text = "Ground where nothing grows, and kodos that will not walk past the fortress walls even when I lead them by the horn. My elders say the land remembers wounds, and Desolace has more of them than any place I know, so I ask you to add no new ones." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Ground where nothing grows, and kodos that will not walk past the fortress walls, and mine are pulling at their tethers now that your servant has come close. My elders say the land remembers wounds, and Desolace has more than any place I know, so I ask you to add no new ones." } },
       choices = {
         { text = "Their fire is a tool. I don't answer to the Legion.", next = "BACK", reply = "Perhaps not, but the land does not know that, and it will remember you all the same.", fx = { align = { light = -1 } } },
-        { text = "I'll leave the land as I found it. You have my word.", next = "BACK", reply = "Thank you, and the land will thank you, in its slow way, which is by not getting worse.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll leave the land as I found it. You have my word.", next = "BACK", reply = "The land will thank you, in its slow way, which is by not getting worse.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's speak of something else, Nataka.", next = "BACK" },
       },
     },
@@ -2032,7 +2032,7 @@ P:NPC {
         { id = "xhcast_default", text = "That the land remembers whatever is done to it, and much has been done to this one. The Burning Blade foul the ground near Thunder Axe, and the Kodo Graveyard has a heaviness to it that no spell could lift, so walk softly and you'll do better than most." },
       },
       choices = {
-        { text = "I'll walk softly and leave the land as I found it.", next = "BACK", reply = "Thank you, that is all the land asks, and more than most who come through here give it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll walk softly and leave the land as I found it.", next = "BACK", reply = "Softly is all the land asks, and more than most who come through here give it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The Burning Blade need burning, whatever it costs the ground.", next = "BACK", reply = "I will not argue, but the land will remember the fire as well as the cult.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2041,7 +2041,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhrogue_default", text = "There are the Kolkar and the Magram, who'll kill each other or you without much preference. The Burning Blade watch the roads too, and they're cleverer than the centaur, so don't trust an orc on the road just because he's an orc." } },
       choices = {
-        { text = "I'll scout their camps and bring the elders word.", next = "BACK", reply = "Thank you, and the elders will be glad of it, because the roads have grown more dangerous every season.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll scout their camps and bring the elders word.", next = "BACK", reply = "The elders will be glad of it, because the roads have grown more dangerous every season.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the centaur bleed each other. I'll pick the bones.", next = "BACK", reply = "Then pick carefully, because the bones out here have a way of biting back.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2050,7 +2050,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They have reason to be. The Kodo Graveyard is full of ancient bones, the Burning Blade foul the ground around Thunder Axe Fortress, and the centaur clans spill blood over every spring. I fish and I let the land be, because I think it's done enough for one age." } },
       choices = {
-        { text = "Then we should help it rest, and heal what we can.", next = "BACK", reply = "That is all I ask, and the Earth Mother would ask the same.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then we should help it rest, and heal what we can.", next = "BACK", reply = "It is all I ask, and the Earth Mother would ask the same.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tired land is still land, and the Horde should take what it gives.", next = "BACK", reply = "Perhaps it should, but tired land gives less each year, and one year it will give nothing at all.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

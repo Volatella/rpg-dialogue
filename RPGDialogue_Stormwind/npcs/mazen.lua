@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Good day. I'll ask you to keep your hands where I can see them while you're among the shelves, and I'll ask it politely, because I'm a polite man." },
     { id = "g_active", when = { questActive = Q }, text = "Any word of the essays? Please tell me they're not still lying in a bog somewhere with a plant reading them." },
     { id = "g_done", when = { questDone = Q }, text = "My rescuer of Khadgar! Come in, come in; Mahar Ba's letter of thanks arrived, and it ran to six pages, which for him is restraint." },
-    { id = "g_away", when = { away = 21, metBefore = true }, text = "You've been gone {away}, and in that time I've received forty-one requests and answered nine. Don't tell anyone that number." },
+    { id = "g_away", when = { away = 21, metBefore = true }, text = "Gone {away}, and in that time I've received forty-one requests and answered nine. Don't tell anyone that number." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come on a good deal since last we spoke. I can see it in how you stand, while the shelves in the east alcove are still leaning like drunkards." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the Quarter spoke well of you this week, which in a district full of mages is very nearly a medal." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I've heard you upset someone in the Quarter. I've no time to take sides, so please don't upset me as well." },
@@ -152,7 +152,7 @@ P:NPC {
       choices = {
         { text = "Were any of them edible?", next = "library_edible" },
         { text = "Knowledge should be open to anyone who asks.", next = "BACK", reply = "In principle I agree, but in practice the last person who asked took Lord Ebonlocke's atlas to Duskwood and left it in a puddle. Open, yes, but careful.", fx = { align = { order = -1 } } },
-        { text = "A library needs rules, or it's just a pile.", next = "BACK", reply = "Thank you! I'll embroider that on a cushion and set it on the reading bench, where the apprentices will ignore it as usual.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A library needs rules, or it's just a pile.", next = "BACK", reply = "Yes, exactly! I'll embroider that on a cushion and set it on the reading bench, where the apprentices will ignore it as usual.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
     library_edible = {
@@ -457,7 +457,7 @@ P:NPC {
       },
       choices = {
         { text = "Power belongs to those willing to master it.", next = "BACK", reply = "I've heard that before, from people who weren't here a year later to repeat it. The shelf stays locked, and I'll sleep easier for it.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "That's fair. Some things should stay shut.", next = "BACK", reply = "Thank you, truly. It's not often someone with your sort of power agrees with me on that, and it makes my keys feel a little lighter.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's fair. Some things should stay shut.", next = "BACK", reply = "It's not often someone with your sort of power agrees with me on that, and it makes my keys feel a little lighter.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },
     xdone = {

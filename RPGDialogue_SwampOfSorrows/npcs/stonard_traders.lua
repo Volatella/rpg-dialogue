@@ -398,7 +398,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your blade's still bright! You listened about the oil, and I don't forget a customer who listens." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your blade's still bright! You listened about the oil, and I don't forget a customer who listens." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Pick what you want off the rack and go; I've steel to oil before the swamp eats it." },
     { id = "g_default", text = "Looking for steel? Everything on this rack is oiled this morning, because the swamp eats it otherwise." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "You've a warrior's grip! Come and pick up the Great Axe, and tell me it doesn't feel like it belongs in your hands." },
@@ -624,11 +624,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still alive! Proper armor will do that, so come and see the platemail I've brought in." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive! Proper armor will do that, so come and see the platemail I've brought in." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The prices are what they are, and you can go and haggle with Thralosh if you don't like them." },
     { id = "g_default", text = "Plate and mail, brigandine and platemail, and a shield or two. Don't listen to Thralosh across the square, who sells leather." },
     { id = "g_plate", when = { class = { "WARRIOR", "PALADIN" } }, text = "Now there's someone built to wear proper armor. Come and try the platemail on." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still alive, which I'll put down to good armor whether or not you bought it here." },
+    { id = "g_back", when = { metBefore = true }, text = "Still alive, which I'll put down to good armor whether or not you bought it here." },
   },
 
   notice = {
@@ -646,7 +646,7 @@ P:NPC {
           text = "Thralosh has buried more customers than I have, and you can ask him about that if you like. He won't tell you the number, but I will." },
       },
       choices = {
-        { text = "Good plate saves lives, so it should be sold honestly.", next = "BACK", reply = "That's the truth of it. A cheat in armor kills more orcs than the Alliance does.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Good plate saves lives, so it should be sold honestly.", next = "BACK", reply = "True words. A cheat in armor kills more orcs than the Alliance does.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell a fool that leather's plate and he'll pay double.", next = "BACK", reply = "That's Thralosh's trade, not mine. I sell iron, and iron doesn't lie.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "You're right. I'll buy heavier armor.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Thralosh is right. Speed keeps you alive.", next = "BACK", fx = { align = { order = -1 } } },
@@ -798,11 +798,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still nimble, I see! Come and look; Grimnal's customers never move this well." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still nimble, I see! Come and look; Grimnal's customers never move this well." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look, buy and go, and if you want to waste someone's time, go and waste Grimnal's." },
     { id = "g_default", text = "Light armor for a heavy swamp. Come and see something you can actually move in." },
     { id = "g_cloth", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "A spellcaster! You'll want cloth, and I've cloth that won't rot on your back by the end of the week." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still nimble, I see. Grimnal's customers should be so lucky." },
+    { id = "g_back", when = { metBefore = true }, text = "Light on your feet as ever. Grimnal's customers should be so lucky." },
   },
 
   notice = {

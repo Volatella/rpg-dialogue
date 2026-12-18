@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_road", text = "Walk with me, if you like. I don't stop moving on this road, and the quilboar have learned to respect that." },
     { id = "g_active", when = { questActive = TODO_QUEST("Break Sharptusk!") }, text = "Sharptusk is in Brambleblade Ravine, east of here, and he keeps to the middle of his camp like a coward." },
     { id = "g_done", when = { questDone = TODO_QUEST("Break Sharptusk!") }, text = "The ravine's quieter since Sharptusk fell. I still walk this road, though, because quiet never lasts." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}! I wondered if you'd gone back to Narache or gone on to Bloodhoof." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}! I wondered if you'd gone back to Narache or gone on to Bloodhoof." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "Look at you! You were a newcomer when you went into that ravine for me, and now you walk like a proper brave." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp says you've been helping wherever you're asked. That's what a brave does, and it's good to hear." },
   },

@@ -16,10 +16,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and dry! My birds have been asking for you, or at least they've stopped biting when I say your name." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at you, and dry! My birds have been asking for you, or at least they've stopped biting when I say your name." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll put you on a bird, but don't expect me to pick the gentle one." },
     { id = "g_default", text = "Looking for a gryphon out of this swamp? I can't blame you; even the birds won't land in the mud if they can help it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and dry, while my poor birds haven't been dry since spring." },
+    { id = "g_back", when = { metBefore = true }, text = "Still dry, I see, while my poor birds haven't been dry since spring." },
   },
 
   notice = {
@@ -68,7 +68,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They mind everything in this swamp, and a hunter's beast is one more thing to hiss at. {pet} stays on the ground while you fly, though, and it'll be waiting when you land." },
       },
       choices = {
-        { text = "I'll keep my beast well clear of the roost.", next = "BACK", reply = "Thank you, truly, for the birds are skittish enough in this damp without a wolf sniffing at their tails. Old Stormbeak once dropped a hunter in the bay over less.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my beast well clear of the roost.", next = "BACK", reply = "Much obliged, for the birds are skittish enough in this damp without a wolf sniffing at their tails. Old Stormbeak once dropped a hunter in the bay over less.", fx = { align = { order = 1 } } },
         { text = "My beast goes where I go. The birds will cope.", next = "BACK", reply = "They'll cope by throwing you off over the mountains, most likely. A gryphon doesn't take kindly to a beast it can't see the bottom of.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -207,10 +207,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' yer barrel's dry! Somebody's been listenin' tae me, an' I'll no' forget it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Yer barrel's dry! Somebody's been listenin' tae me, an' I'll no' forget it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy yer shot an' oil, an' dinnae come back complainin' about rust." },
     { id = "g_default", text = "Guns, an' shot for them, an' oil, for ye'll need plenty o' that in this swamp." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Is yer barrel still dry? I'll wager it isnae." },
+    { id = "g_back", when = { metBefore = true }, text = "Here, let me see. Is yer barrel still dry? I'll wager it isnae." },
   },
 
   notice = {
@@ -397,7 +397,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've a fresh loaf and a fresh keg in, and I kept them on separate shelves just for you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome in! I've a fresh loaf and a fresh keg in, and I kept them on separate shelves just for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Bread or powder, choose, and then be on your way." },
     { id = "g_default", text = "Bread or blasting powder? I sell both, and I keep them on separate shelves." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Did that powder stay dry? I sealed the jar myself." },
@@ -430,7 +430,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Heavy cloth and good thread, mostly, and candles, for your kind always wants a great many candles, and your demon is watching me count them out. Whatever you do with them, do it outside town, please, because the last fellow who did it in his room upset the whole Deepwater, and he didn't bring his creature into my shop." },
       },
       choices = {
-        { text = "I'll keep my work outside the walls, Neal.", next = "BACK", reply = "Thank you, truly, for the last fellow set the curtains alight. My insurance man won't come back to Menethil at all now.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my work outside the walls, Neal.", next = "BACK", reply = "Bless you, for the last fellow set the curtains alight. My insurance man won't come back to Menethil at all now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Where I work is my own business.", next = "BACK", reply = "Yours, so long as it isn't my curtains on fire. Do as you like outside, but inside this shop I'll ask you to behave.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Neal.", next = "BACK" },
       },
@@ -462,7 +462,7 @@ P:NPC {
       },
       choices = {
         { text = "Nothing in Menethil. You have my word.", next = "BACK", reply = "That's all I need to hear, and I'll take you at your word. The rest of the world, I'm afraid, is your affair.", fx = { align = { honor = 1 } } },
-        { text = "Best you don't ask, then.", next = "BACK", reply = "Then I won't, and I'll sleep the better for it. Just mind the guard; they ask what I don't.", fx = { align = { honor = -1 } } },
+        { text = "Best you don't ask, then.", next = "BACK", reply = "I won't, and I'll sleep the better for it. Just mind the guard; they ask what I don't.", fx = { align = { honor = -1 } } },
         { text = "How's business with the harbour?", next = "business" },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
         { id = "xma_gnome", when = { race = "Gnome" }, text = "Not a thing, I'm sorry to say, though you'd know better than me how your people manage. Most of the gnomes through here came out of Gnomeregan with nothing, and they've learned to make do with what's on my shelves." },
       },
       choices = {
-        { text = "Ironforge has what I need. I'll go properly.", next = "BACK", reply = "That's the safe way, and I'd do the same in your boots. Ironforge isn't far by gryphon, if you've the coin.", fx = { align = { order = 1 } } },
+        { text = "Ironforge has what I need. I'll go properly.", next = "BACK", reply = "Safest way, and I'd do the same in your boots. Ironforge isn't far by gryphon, if you've the coin.", fx = { align = { order = 1 } } },
         { text = "I'll get by on my own wits, like they do.", next = "BACK", reply = "The gnomes did, and they're still standing, so maybe there's something in it. Good luck to you.", fx = { align = { order = -1 } } },
         { text = "How did you end up selling here, of all places?", next = "why" },
       },
@@ -500,7 +500,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Some of it, when the dwarves clear rock near the Span or Whelgar's crew blow a new trench, and the frogs downstream don't thank them for it. I sell it all the same, because a harbour that can't build can't hold." } },
       choices = {
         { text = "Then sell it with care. The marsh feeds this harbour too.", next = "BACK", reply = "With care, yes, and I'll try. Though I'll admit it's hard to keep track of where every grain of powder ends up.", fx = { align = { honor = 1 } } },
-        { text = "Sell whatever pays. The marsh will get by.", next = "BACK", reply = "That's the merchant's view, and I've held it myself. But the marsh is all we've got, and I'd rather not poison it.", fx = { align = { honor = -1 } } },
+        { text = "Sell whatever pays. The marsh will get by.", next = "BACK", reply = "A merchant's view, and I've held it myself. But the marsh is all we've got, and I'd rather not poison it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

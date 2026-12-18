@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Mount Hyjal |cff8a8a8a1.24.0|r
+## Title: RPG Dialogue: Mount Hyjal |cff8a8a8a1.25.0|r
 ## Notes: Mount Hyjal after Archimonde: the wounded World Tree and the people healing the mountain.
 ## Author: RPG Dialogue
-## Version: 1.24.0
+## Version: 1.25.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.hyjal

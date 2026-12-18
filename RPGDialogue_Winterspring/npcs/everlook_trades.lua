@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I sell whatever comes through the door with a fair reserve on it, friend, and I don't check the pedigree. Steamwheedle's neutral, which means a hammer is just a hammer here, whoever swung it last and whatever they believed while they did." } },
       choices = {
         { text = "A weapon's history matters. I'll not buy a fanatic's hammer.", next = "BACK", reply = "Suit yourself, friend, and somebody less picky will walk out with a fine hammer at a fine price. Conscience is a luxury item, and I don't stock it.", fx = { align = { honor = 1 } } },
-        { text = "Good steel is good steel. I'll bid on it.", next = "BACK", reply = "That's the spirit, and the reserve is reasonable, I promise you. Whatever it smashed before, it's your hammer now, and nobody's asking.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Good steel is good steel. I'll bid on it.", next = "BACK", reply = "Smart bid, and the reserve is reasonable, I promise you. Whatever it smashed before, it's your hammer now, and nobody's asking.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -120,7 +120,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The Cartel doesn't ask where things come from, druid, that's how we keep the peace. If a hunter brings me pelts, I sell 'em, and if your Circle wants fewer pelts on the market, it can come and outbid the buyers. That's not cruelty, it's business, and business is the only law in Everlook." } },
       choices = {
-        { text = "Business without conscience is still cruelty, Grizzlin.", next = "BACK", reply = "Maybe so, druid, but cruelty's not on the ledger, so I can't price it. Bring the Circle round with a better offer and I'll listen, I promise.", fx = { align = { light = 1 } } },
+        { text = "Business without conscience is still cruelty, Grizzlin.", next = "BACK", reply = "Could be, druid, but cruelty's not on the ledger, so I can't price it. Bring the Circle round with a better offer and I'll listen, I promise.", fx = { align = { light = 1 } } },
         { text = "The Cartel keeps the peace up here. I'll take that trade.", next = "BACK", reply = "Smart folks, you druids, when you want to be. Peace is the best product the Cartel's got, and it's the only one I can't put up for auction.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Never mind the pelts.", next = "BACK" },
       },
@@ -460,7 +460,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every winter, without fail, and nobody believes me until it happens to them. I sell thread and leather and runecloth by the bolt, and I tell every paladin who comes through to oil their straps, and the ones who listen come back to thank me, and the ones who don't come back to buy more." } },
       choices = {
-        { text = "I'll take your advice and oil the straps tonight.", next = "BACK", reply = "Good, and you'll thank me when your shoulder plate doesn't fall off halfway up the pass. Oil is cheap, and frozen leather is very expensive to replace.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll take your advice and oil the straps tonight.", next = "BACK", reply = "You'll be grateful when your shoulder plate doesn't fall off halfway up the pass. Oil is cheap, and frozen leather is very expensive to replace.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My armour has held through worse than snow.", next = "BACK", reply = "I'm sure it has, and every paladin who's said so has come back holding a strap in one hand. I'll keep the oil on the counter for when you do.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -481,7 +481,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Frostsaber and chimaera, and the bear pelts from the shardtooths, because the leatherworkers pay well for anything thick enough to keep the wind out. If {pet} drags in anything with fur on it, I won't ask whose it was, only how fresh." },
       },
       choices = {
-        { text = "I'll skin only what I kill cleanly, and waste none of it.", next = "BACK", reply = "That's the way, and the leatherworkers pay best for a clean hide anyway. I've had hides come in so hacked about I couldn't sell 'em as boot liners.", fx = { align = { light = 1 } } },
+        { text = "I'll skin only what I kill cleanly, and waste none of it.", next = "BACK", reply = "Smart. The leatherworkers pay best for a clean hide anyway. I've had hides come in so hacked about I couldn't sell 'em as boot liners.", fx = { align = { light = 1 } } },
         { text = "I'll strip every beast in the valley if the price is right.", next = "BACK", reply = "I'll buy what comes through the door, pal, as long as it's not a cub. But you strip that valley bare this year, and next winter I'll have nothing to buy from you.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -654,7 +654,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Warriors shout, pal; it's in the training. Every time one of you bellows a war cry by the gate, my bears wake up and my cats go under the hay. A beast that's frightened in the stable is a beast that bites its own hunter later, and I don't refund for bites." } },
       choices = {
         { text = "I'll save my war cry for the furbolgs, then.", next = "BACK", reply = "I'd appreciate that, pal, more than you know. My bears would too, if they could talk, and some days I think they nearly can.", fx = { align = { order = 1 } } },
-        { text = "A beast that can't stand a shout won't last in Winterspring.", next = "BACK", reply = "Maybe so, pal, but they don't have to last out there, they have to sleep in here. Shout outside the gate, and we'll all get along fine.", fx = { align = { order = -1 } } },
+        { text = "A beast that can't stand a shout won't last in Winterspring.", next = "BACK", reply = "Out there, sure, pal, but they don't have to last out there, they have to sleep in here. Shout outside the gate, and we'll all get along fine.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Azzleby.", next = "BACK" },
       },
     },
@@ -662,8 +662,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The wild ones manage, with fur thicker than a goblin's purse and the hot springs to drink from when everything else freezes. It's the ones that wander too near the Winterfall camps that worry me, pal, because some of 'em come back wrong somehow. I don't know what's poisoning 'em, but I'd thank any shaman who found out." } },
       choices = {
-        { text = "I'll look into it. The beasts deserve that much.", next = "BACK", reply = "Thank you, pal, truly, and I'll give you whatever I've noticed. A sick beast in my stable can take the whole place down with it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Sick beasts are weak beasts. Better they're culled.", next = "BACK", reply = "That's a hard thing to say in a stable, pal, and I'll not hear it twice. I've seen sick beasts get better with a little care.", fx = { align = { honor = -1 } } },
+        { text = "I'll look into it. The beasts deserve that much.", next = "BACK", reply = "Appreciate it, pal, truly, and I'll give you whatever I've noticed. A sick beast in my stable can take the whole place down with it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Sick beasts are weak beasts. Better they're culled.", next = "BACK", reply = "Whoa, pal, hard thing to say in a stable, and I'll not hear it twice. I've seen sick beasts get better with a little care.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -675,7 +675,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right. A beast's loyalty is the honest kind.", next = "BACK", reply = "You get it, pal, and my bears get it too, which is why they growl at you. A beast that loves you will follow you into a blizzard.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fear works just as well as love.", next = "BACK", reply = "Maybe so, pal, but fear doesn't wait by the gate when you're gone. You'll find that out one day, and I hope it's somewhere safe.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Fear works just as well as love.", next = "BACK", reply = "Works for a while, pal, but fear doesn't wait by the gate when you're gone. You'll find that out one day, and I hope it's somewhere safe.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll keep my demon away from the bears.", next = "BACK" },
       },
     },

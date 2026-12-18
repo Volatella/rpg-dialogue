@@ -34,7 +34,7 @@ P:NPC {
     { id = "g_recruit", when = { questDone = TODO_QUEST("The Night Watch") }, text = "You're one of mine now, or near enough, so report." },
     { id = "g_hero", when = { townStanding = { town = "darkshire", min = 55 } }, text = "There's the reason half my watchers are still alive. Sit down, if only for a moment." },
     { id = "g_ladim", when = { questActive = TODO_QUEST("Mor'Ladim") }, text = "If you're going after Mor'Ladim, take friends with you, and I mean that." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the woods haven't got any quieter. Report, then, and tell me what you saw on the road." },
+    { id = "g_away", when = { away = 14 }, text = "Welcome in off the road. You've been out there {away}, and the woods haven't got any quieter. Report, then, and tell me what you saw on the road." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come a long way since I first put your name near the roster. I'd trust you with a watch post now, and I trust very few with those." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "One of my watchers says you've been putting the fear into folk in town. They're frightened enough of what's in the woods, so leave that work to the woods." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told someone in Darkshire caught you in a lie. The Watch lives on honest reports, so mind you give me nothing else." },
@@ -142,7 +142,7 @@ P:NPC {
     druid_talk = {
       lines = { { id = "dt_default", text = "The Scythe of Elune broke something here when the Worgen came, and the undead from Raven Hill have done the rest. I am a soldier; I can only hold the line. If there is a cure, it will come from your Circle, not my Watch." } },
       choices = {
-        { text = "Then I'll find what poisoned it and root it out.", next = "BACK", reply = "Then the Watch will hold the line while you look. Find it soon, druid, because the line isn't as long as it used to be.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll find what poisoned it and root it out.", next = "BACK", reply = "The Watch will hold the line while you look. Find it soon, druid, because the line isn't as long as it used to be.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some wounds are better burned clean than healed.", next = "BACK", reply = "Burned clean, you say, and a forest full of farms and graves along with it. I'll keep my line, and you keep your torches out of Duskwood.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -483,7 +483,7 @@ P:NPC {
         { id = "pa_default", text = "Tell them whatever's true, because they'll know if it isn't. Watchers can smell a lie; Stormwind's been feeding them comfortable ones for years." },
       },
       choices = {
-        { text = "Then they'll get the truth.", next = "BACK", reply = "Good, and they'll thank you for it in their own way, which is mostly silence. Watchers don't say much anymore.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
+        { text = "Then they'll get the truth.", next = "BACK", reply = "They'll be grateful in their own way, which is mostly silence. Watchers don't say much anymore.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "Sometimes a kind lie is what lets a man sleep.", next = "BACK", reply = "It might, for a night, and then it'd cost him every night after. Tell them the truth, priest, or tell them nothing.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -556,7 +556,7 @@ P:NPC {
       choices = {
         { text = "I'd have thought dawn was the safest hour.", next = "warrior_dawn" },
         { text = "Orders are orders. Tell me where to stand.", next = "BACK", reply = "Good, that's what I like to hear from a warrior. The south gate at dusk, and don't leave it till I send someone.", fx = { affinity = 2, align = { order = 1 }, standing = { darkshire = 1 } } },
-        { text = "I'd rather hunt them in the woods than wait at a wall.", next = "BACK", reply = "Then go and hunt them, but don't come running back to the wall when the woods hunt you. Plenty have.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "I'd rather hunt them in the woods than wait at a wall.", next = "BACK", reply = "Go and hunt them, then, but don't come running back to the wall when the woods hunt you. Plenty have.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
     warrior_dawn = {

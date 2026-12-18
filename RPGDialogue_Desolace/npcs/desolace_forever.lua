@@ -45,7 +45,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am Aka'rai of the Darkspear. Shadowprey is quiet, mon, quiet like a blade in the dark, but up north at Sargeron the Hatefury satyrs play with demons, and I hate them more than I hate the centaur." },
         { id = "h_before", when = { questBefore = QAK },
-          text = "You have the look of somebody who can kill, mon. The Hatefury satyrs at Sargeron serve the demons and the Burning Blade both, and I want their numbers cut so deep that they never grow back." },
+          text = "I know a killer when one walks up to me, mon. The Hatefury satyrs at Sargeron serve the demons and the Burning Blade both, and I want their numbers cut so deep that they never grow back." },
         { id = "h_active", tags = { "news" }, when = { questActive = QAK },
           text = "Sargeron's in the northeast, mon, north past the Kodo Graveyard and up into the ruins. The Hatefury are thick there, so take care, because they like to play tricks before they kill." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { QAK, days = 3 } },
@@ -328,7 +328,7 @@ P:NPC {
         { id = "wo_default", text = "I have slept two nights without hearing him laugh. Whether that is worth a khan's life, you must judge, outsider, because you are the one who took it." },
       },
       choices = {
-        { text = "It was worth it. He earned his end.", next = "BACK", reply = "Then I will take your word for it, outsider, and I will sleep a third night, and perhaps a fourth.", fx = { align = { light = -1 } } },
+        { text = "It was worth it. He earned his end.", next = "BACK", reply = "I will take your word for it, outsider, and I will sleep a third night, and perhaps a fourth.", fx = { align = { light = -1 } } },
         { text = "I did it, but I take no joy in killing for a grudge.", next = "BACK", reply = "That is a strange thing for a killer to say, but I think I understand it, and I will not ask more of you.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

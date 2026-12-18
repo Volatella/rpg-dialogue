@@ -24,7 +24,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, thank the Titans, I've been jumping at every shadow since you left, and it's a relief to see a friendly face." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I thought you might be a golem for a moment, and I'm not sure which I'd have preferred." },
     { id = "g_hello", text = "Oh! You're not a golem, thank the Titans. Sorry, I've been jumpy ever since the dig." },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") }, metBefore = true }, text = "Back again! Have you any word from the south? Please say you've word from the south." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Absent Minded Prospector") }, metBefore = true }, text = "You've returned! Have you any word from the south? Please say you've word from the south." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Absent Minded Prospector") },
       text = "You found him alive, and still digging, I'd wager. I could hug you, though I'd get mud on you." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A face from home! You've no idea how good it is to hear a proper accent among all these tall, quiet elves." },
@@ -45,7 +45,7 @@ P:NPC {
       },
       choices = {
         { text = "The elves might not want strangers digging there.", next = "BACK", reply = "They don't, and Tysha has told me so in very polite and very firm words. I only look, I promise, and I take nothing that's nailed down.", fx = { align = { order = 1 } } },
-        { text = "History belongs to whoever is brave enough to dig.", next = "BACK", reply = "That's the League's motto in all but name! Don't say it in front of the Sentinels, though.", fx = { align = { order = -1 } } },
+        { text = "History belongs to whoever is brave enough to dig.", next = "BACK", reply = "Ha! It's the League's motto in all but name! Don't say it in front of the Sentinels, though.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -701,7 +701,7 @@ P:NPC {
       lines = { { id = "ce_default", text = "That is Cerellean Whiteclaw, and he has stood there since before I took this post. He looks south toward Ameth'Aran, where someone he loved is said to walk still, and he asks the same favour of every traveler with a kind face. I bring him water and I do not ask." } },
       choices = {
         { text = "Someone should tell him to let go.", next = "BACK", reply = "Perhaps, friend, but it will not be me. A dock is a place for waiting, and he harms no one by it.", fx = { align = { light = -1 } } },
-        { text = "Let him keep his vigil. Grief has no tide.", next = "BACK", reply = "That is well said, and I think I shall borrow it. He would thank you, if he looked round.", fx = { align = { light = 1 } } },
+        { text = "Let him keep his vigil. Grief has no tide.", next = "BACK", reply = "Well said, and I think I shall borrow it. He would thank you, if he looked round.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -747,7 +747,7 @@ P:NPC {
     danger = {
       lines = { { id = "da_default", text = "There are things under the Great Sea that could swallow a ship whole, and every sailor here has seen a shadow pass under the hull that was longer than the hull. They've never come up for the Bravery, and I say a word to Elune each time she leaves, just to keep it that way." } },
       choices = {
-        { text = "Elune keeps the ships. That's good enough for me.", next = "BACK", reply = "It is good enough for me, too, and for every sailor on this dock. We have never lost a ship on either crossing.", fx = { align = { order = 1 } } },
+        { text = "Elune keeps the ships. That's good enough for me.", next = "BACK", reply = "Good enough for me, too, and for every sailor on this dock. We have never lost a ship on either crossing.", fx = { align = { order = 1 } } },
         { text = "Prayers don't patch hulls. I'll trust the carpenters.", next = "BACK", reply = "They do not, I know, and the carpenters are very good. But I pray anyway.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -818,7 +818,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, it's you. Good. Pull up a crate; I'll show ye a trick wi' the pick that I don't show the soft ones." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ye want to learn? Pay up and listen. I'll no' repeat myself today." },
     { id = "g_hello", text = "Ye want to learn the pick? Good, because nobody else in this soggy town does." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and with dirt on yer hands, I hope." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye're here again, and with dirt on yer hands, I hope." },
   },
 
   notice = {

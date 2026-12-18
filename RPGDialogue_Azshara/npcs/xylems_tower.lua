@@ -169,7 +169,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Your Circle buries what frightens it, druid. I write it down. The Highborne's work lies all along this coast whether I study it or not, and I would rather understand it than let some fool of a satyr stumble onto it first; one day you'll be glad someone did." } },
       choices = {
         { text = "Some things should stay buried. You play with old fire.", next = "BACK", reply = "Old fire warms as well as burns, druid, and I've been very careful with my matches. Mostly.", fx = { align = { order = 1 } } },
-        { text = "Better a scholar holds it than a satyr. Study on.", next = "BACK", reply = "Thank you, and I'll quote you to the next druid who comes up those stairs. Better a scholar than a satyr indeed.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Better a scholar holds it than a satyr. Study on.", next = "BACK", reply = "I'll quote you to the next druid who comes up those stairs. Better a scholar than a satyr indeed.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -676,7 +676,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "My master would let a kodo into the tower if it brought him a relic, but I would not, and I am the one who sends you up. I suppose {pet} is better company than most of my master's visitors, if only because it doesn't talk." },
       },
       choices = {
-        { text = "Fine. My beast will wait here, as you ask.", next = "BACK", reply = "Thank you, and I'll keep an eye on it, though I'd rather not. Tell it not to shed.", fx = { align = { order = 1 } } },
+        { text = "Fine. My beast will wait here, as you ask.", next = "BACK", reply = "Much obliged. I'll keep an eye on it, though I'd rather not. Tell it not to shed.", fx = { align = { order = 1 } } },
         { text = "My beast goes where I go, servant.", next = "BACK", reply = "Not up my master's stairs, it doesn't. Wait down here, then, both of you.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -694,7 +694,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Several, and my master turned them into something unpleasant and left them for the drakes. I find it tedious to clean up afterwards, so I'd thank you not to add to my work." } },
       choices = {
-        { text = "I'm not here to steal. Your master's safe.", next = "BACK", reply = "Good, and I'll take you at your word, since the drakes are full this week. Off you go.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'm not here to steal. Your master's safe.", next = "BACK", reply = "I'll take you at your word, since the drakes are full this week. Off you go.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every ward has a weakness, servant.", next = "BACK", reply = "And my master knows every one of them better than you. Please, spare me the cleaning.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll keep my hands to myself.", next = "BACK" },
       },

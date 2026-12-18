@@ -271,7 +271,7 @@ P:NPC {
       lines = { { id = "scr_default", text = "Kept him, and he's the best flier in the roost now. A rider that bites once has spirit, and a rider that bites twice goes back to the Barrens, so he learned quickly, and so did I." } },
       choices = {
         { text = "Spirit is worth a scar. Strength earns loyalty.", next = "BACK", fx = { align = { honor = 1 } },
-          reply = "That's the orc way, and the wind rider way too. Good." },
+          reply = "Orc way, wind rider way too. Good." },
         { text = "I'd have put him down. A beast that bites can't be trusted.", next = "BACK", fx = { align = { honor = -1 } },
           reply = "And lose a rider and a friend both? I'd have a lot less to tell you, then." },
         { text = "I would rather hear about something else.", next = "BACK" },

@@ -369,7 +369,7 @@ P:NPC {
     m_teach = {
       lines = { { id = "mt_default", text = "In a cell? Well, why not. The Citadel teaches every first-year that a ward is a question you ask the world, and that the world answers honestly if you ask precisely, and Arugal asked his very precisely indeed, which is why this door has taken me a month." } },
       choices = {
-        { text = "Then I'll learn to ask precise questions.", next = "BACK", reply = "Good, and write the answers down. I wish I'd had ink in here.", fx = { affinity = 1 } },
+        { text = "Then I'll learn to ask precise questions.", next = "BACK", reply = "And write the answers down. I wish I'd had ink in here.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

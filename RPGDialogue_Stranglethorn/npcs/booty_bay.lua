@@ -27,7 +27,7 @@ P:NPC {
     { id = "g_balcony", text = "From this balcony I can count every ship in the cove and most of the coins coming off them, and my time up here runs about a gold piece a minute. So state your business, friend, and keep it profitable." },
     { id = "g_back", when = { metBefore = true }, text = "A returning customer? Good, good; repeat business is the only kind I trust, and it's the only kind that pays the overhead." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde colors on my balcony? That doesn't trouble me in the least, pal, because gold doesn't wear a tabard and neither does my ledger." },
-    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You've been gone {away}, and I counted every ship in the cove while you were. Now I'll count you too, so state your business before the meter starts." },
+    { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "You sailed off for {away}, and I counted every ship in the cove while you were gone. Now I'll count you too, so state your business before the meter starts." },
     { id = "g_away_long", when = { away = 60 }, text = "After {away} away I'd marked you down as a lost account and written you off at a loss. Repeat business is still the only kind I trust, so consider the account reopened, with interest." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown a good deal more valuable since we last spoke, and I've adjusted your entry upward. I notice these things, since it's my job to know what everyone's worth to the copper." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "I'm told someone in the Bay was taken in by your tongue. I don't object to a clever deal, by my last copper I don't, but I'd rather it weren't done in my harbour without my cut." },
@@ -138,7 +138,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "When the Bloodsail get bold, I hire anyone who can hold a gangplank, and I pay by the day rather than by the head, because heads are far too easy to fake. What I cannot abide is a sellsword who changes ships halfway through the fight, since that's a breach of contract and I always collect on those." } },
       choices = {
-        { text = "Once I take a contract, I hold it to the end.", next = "BACK", reply = "That's the kind of contract I like to sign, friend. Hold the gangplank to the last and the Cartel remembers your name fondly.", fx = { align = { honor = 1 } } },
+        { text = "Once I take a contract, I hold it to the end.", next = "BACK", reply = "Music to my ears, friend. Hold the gangplank to the last and the Cartel remembers your name fondly.", fx = { align = { honor = 1 } } },
         { text = "I fight for the best offer, and offers change.", next = "BACK", reply = "That attitude fits right in on these docks, and I'll make sure my offer is always the best one, until it isn't. That's business.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "A port that treats both sides the same keeps the peace. Good.", next = "BACK", reply = "Keeps my coffers full too, friend, which keeps the peace, which keeps the coffers full. A beautiful cycle, really.", fx = { align = { order = 1 } } },
-        { text = "Fees and ledgers. My kin and I go where we please, Baron.", next = "BACK", reply = "Then go where you please, friend, and pay the fee when you get here. Booty Bay welcomes everyone, at a price.", fx = { align = { order = -1 } } },
+        { text = "Fees and ledgers. My kin and I go where we please, Baron.", next = "BACK", reply = "Go where you please, friend, and pay the fee when you get here. Booty Bay welcomes everyone, at a price.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -315,7 +315,7 @@ P:NPC {
         { id = "h_ledger", when = { metBefore = true }, text = "Eleven ships in, nine out, and two the Bloodsail will want to know about. The ledger never sleeps, friend, and on a good quarter neither do I." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "Lanterns on every deck, music on every pier, and somebody about to fall in and sue. It's the same every night, and I'd miss it if it stopped, mostly for the dock fees." },
         { id = "h_cold", when = { disposition = { max = 34 } },
-          text = "Back again, and still not spending much. My balcony is for paying customers, friend, so make your question worth the climb and the overhead." },
+          text = "Still not spending much, I see. My balcony is for paying customers, friend, so make your question worth the climb and the overhead." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage, on my balcony. I've had three of your kind offer to ward my vault, and each one quoted a price that made Viznik weep, so I'll hear your offer with a straight face and a firm hand on my purse." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "All plate and patience, I see. The Bruisers keep the peace on my piers, but I always find room in my ledger for someone who can hold a line when the Bloodsail come calling, at day rates." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "You've the jungle still on your boots, hunter. Kebok downstairs deals in pelts and tusks, and somehow a sliver of every deal finds its way into my ledger, so happy hunting, and hunt big." },
@@ -760,7 +760,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Loud, wet and over before the powder smoke clears, because whoever holds the rail in the first minute holds the ship. I once watched one stubborn warrior with a shield keep a whole crew of buccaneers on their own deck until our cannons finished the argument." } },
       choices = {
-        { text = "Hold the rail and keep the line. That's how it's done.", next = "BACK", reply = "That's the way of it, friend, and you'd do well on my deck. Hold that rail and the Bloodsail break on you like surf on a rock.", fx = { align = { order = 1 } } },
+        { text = "Hold the rail and keep the line. That's how it's done.", next = "BACK", reply = "Aye, friend, and you'd do well on my deck. Hold that rail and the Bloodsail break on you like surf on a rock.", fx = { align = { order = 1 } } },
         { text = "Forget the line. I'd leap in among them and start swinging.", next = "BACK", reply = "Brave and wet, and probably dead by the second minute, friend! I like you, but I'd want you holding the rail, not swimming.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -781,7 +781,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "We take on anyone who can climb a rope and keep their mouth shut, and a rogue does both without being taught. The Bloodsail have spies in every tavern on this coast, so a sharp pair of eyes on our side is worth a full share to me." } },
       choices = {
-        { text = "I'll keep your secrets and hunt the Bloodsail spies.", next = "BACK", reply = "That's the kind of rogue I want aboard, friend! Keep our secrets and find theirs, and the fleet will drink to you every night.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep your secrets and hunt the Bloodsail spies.", next = "BACK", reply = "Now there's a rogue I want aboard, friend! Keep our secrets and find theirs, and the fleet will drink to you every night.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll work for whoever pays best, Fleet Master.", next = "BACK", reply = "My coin's yours, friend, and the Bloodsail's coin too if you're careless. Just remember who pays your share.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Fleet Master.", next = "BACK" },
       },
@@ -799,7 +799,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Faith in the Light, faith in the tides and a great deal of faith in the Baron's coin, in roughly that order when the weather turns. Most of my crews will pray to anything that listens when the Bloodsail come over the horizon, and they forget all about it the moment the guns go quiet." } },
       choices = {
-        { text = "Even a forgotten prayer is heard. The Light remembers your crews.", next = "BACK", reply = "Then I hope it remembers, friend, because I've forgotten more prayers than I've said. The Earth Mother hears them too, I'm sure of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Even a forgotten prayer is heard. The Light remembers your crews.", next = "BACK", reply = "May it remember, friend, because I've forgotten more prayers than I've said. The Earth Mother hears them too, I'm sure of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then trust the guns. Prayer won't sink a Bloodsail ship.", next = "BACK", reply = "Ha! Guns it is, friend, and the guns never need a priest. Still, a prayer or two before the cannons never hurt.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Fleet Master?", next = "BACK" },
       },
@@ -1171,7 +1171,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the cove was stolen, and someone should say so.", next = "BACK", reply = "Maybe it was, friend, and I'll not pretend otherwise. But the Baron bought it fair, from those who had it last.", fx = { align = { honor = 1 } } },
-        { text = "The trolls lost it. That's how the world works.", next = "BACK", reply = "That's how the world works, aye, and the sea works the same. Today's winners are tomorrow's wrecks.", fx = { align = { honor = -1 } } },
+        { text = "The trolls lost it. That's how the world works.", next = "BACK", reply = "Aye, the world works that way, and the sea works the same. Today's winners are tomorrow's wrecks.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1264,8 +1264,8 @@ P:NPC {
       },
       choices = {
         { text = "Pirate or privateer, Fleet Master? Which are you?", next = "op_pirates" },
-        { text = "Good. Gold should be the only flag at sea.", next = "BACK", reply = "That's the Baron's flag, friend, and I sail under it gladly. Gold's never sunk a ship yet.", fx = { align = { honor = -1 } } },
-        { text = "A sailor should choose a side and stand by it.", next = "BACK", reply = "Maybe so, friend, and I've chosen mine, the Baron's. That's side enough for me.", fx = { align = { honor = 1 } } },
+        { text = "Good. Gold should be the only flag at sea.", next = "BACK", reply = "Gold's the Baron's flag, friend, and I sail under it gladly. Gold's never sunk a ship yet.", fx = { align = { honor = -1 } } },
+        { text = "A sailor should choose a side and stand by it.", next = "BACK", reply = "I've chosen mine, friend, the Baron's. That's side enough for me.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1596,7 +1596,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The Mosh'Ogg ogres up in the hills, the Kurzen men in the north, and the Gurubashi Arena, where every few hours a chest gets dropped in the pit and everybody kills each other for it, and I take bets. Personally I'd take the ogres, because they don't hold grudges past supper." } },
       choices = {
         { text = "I'd rather fight ogres for the town than brawl for a chest.", next = "BACK", reply = "A hero for the town, pal, I love it! The ogres are up the hill and the Baron'll be grateful, and grateful's good for business.", fx = { align = { honor = 1 } } },
-        { text = "The Arena sounds right. I'll take that chest however I can.", next = "BACK", reply = "That's the spirit, pal! Arena's every three hours, and the chest goes to whoever's standing at the end.", fx = { align = { honor = -1 } } },
+        { text = "The Arena sounds right. I'll take that chest however I can.", next = "BACK", reply = "Now you're talkin', pal! Arena's every three hours, and the chest goes to whoever's standing at the end.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1920,7 +1920,7 @@ P:NPC {
       },
       choices = {
         { text = "Give them a better price.", next = "rebels_price", fx = { align = { light = 1 }, trait = { generous = 1 } } },
-        { text = "A fairish price is fair enough for deserters.", next = "BACK", reply = "Fair enough for deserters, sure, and fair enough for me, pal. Silver's silver, even Stormwind's.", fx = { align = { light = -1 } } },
+        { text = "A fairish price is fair enough for deserters.", next = "BACK", reply = "Fair for deserters, sure, and fair for me, pal. Silver's silver, even Stormwind's.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "kurzen" } } },
       },
     },
@@ -2063,7 +2063,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Bloodsail only want gold, and gold I can find. A demon wants something you can't get back once it's spent. That one's been staring at me since you walked up, and I'd swear it's measuring what I've got left to give." },
       },
       choices = {
-        { text = "A deal made with care can be kept. It's all in the terms.", next = "BACK", reply = "That's the trick of it, aye, and few manage it. I'd want to read those terms with a lawyer and a priest beside me.", fx = { align = { order = 1 } } },
+        { text = "A deal made with care can be kept. It's all in the terms.", next = "BACK", reply = "Aye, there's the trick of it, and few manage it. I'd want to read those terms with a lawyer and a priest beside me.", fx = { align = { order = 1 } } },
         { text = "Demons don't keep deals. That's why I master them instead.", next = "BACK", reply = "Master them, is it? I've heard that said by men whose debts I collected from their widows. Careful, friend.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -2091,7 +2091,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I trust a paladin's word because your lot feel guilty when you break it, and guilt collects better than any Bruiser. A pirate's word is only good until the tide turns, and I've a book full of pirates to prove it, most of them sleeping on the sea floor now." } },
       choices = {
         { text = "A debt fairly made should be paid, MacKinley.", next = "BACK", reply = "It should, and I'm glad a paladin thinks so. Guilt and coin, both collected in full.", fx = { align = { order = 1 } } },
-        { text = "Debts owed to a man like you aren't worth honoring.", next = "BACK", reply = "That's a dangerous thing to say to a man with a long memory, paladin. I'll not lend to ye, then, and we'll both sleep easy.", fx = { align = { order = -1 } } },
+        { text = "Debts owed to a man like you aren't worth honoring.", next = "BACK", reply = "Careful, that's a dangerous thing to say to a man with a long memory, paladin. I'll not lend to ye, then, and we'll both sleep easy.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2320,7 +2320,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Nothing that's yours to worry about, friend, just goods the trolls would rather I didn't have. A druid who can walk past a raptor without being eaten could earn a fortune off me, a real fortune, and I'd never ask how you did it." } },
       choices = {
-        { text = "I'll not use the wild's gifts to smuggle your goods.", next = "BACK", reply = "Fair enough, buddy, I'll find someone with fewer principles and less moss. No hard feelings.", fx = { align = { honor = 1 } } },
+        { text = "I'll not use the wild's gifts to smuggle your goods.", next = "BACK", reply = "Suit yourself, buddy, I'll find someone with fewer principles and less moss. No hard feelings.", fx = { align = { honor = 1 } } },
         { text = "A fortune's a fortune. Show me the route and I'll walk it.", next = "BACK", reply = "Now we're talking, buddy! The route's through the troll country, so step lightly and keep the crates dry.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -2735,7 +2735,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, are you? Sit down, sit down, friend, and I'll tell you about the sea giants, because you're the only one who listens." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite listener! Sit down, sit down, friend, and I'll tell you about the sea giants, because you're the only one who listens." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back aboard, are you? Unless you've come with news of my chest or my crews, I've sea giants to brood on and no time for you." },
     { id = "g_giants", text = "Sea giants, three of 'em! You can ask me about them or not, for I'll tell you anyway." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are you? If you've found my chest, my cutlass or my sash, out with it; if not, sit down and I'll tell you the whole sorry tale again." },
@@ -2767,7 +2767,7 @@ P:NPC {
       },
       choices = {
         { text = "Revenge isn't hunting, Captain. You should let them go.", next = "BACK", reply = "Let them go? Friend, they took my ships and my crews, and I'll not let them go while I've breath. Hunting or not, I want them.", fx = { align = { light = 1 } } },
-        { text = "Then we'll hunt them down and take every one.", next = "BACK", reply = "That's the spirit I've been waiting for! Bring me their heads and I'll toast you every night.", fx = { align = { light = -1 } } },
+        { text = "Then we'll hunt them down and take every one.", next = "BACK", reply = "Now we're talking! Bring me their heads and I'll toast you every night.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2805,7 +2805,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Maybe it hasn't, and maybe it simply doesn't sail this far south. Gorlash, Negolash and Mok'rash took two crews of good men, and if the Light wants me back on its side, it can start by helping me put a harpoon through one of them." } },
       choices = {
-        { text = "The Light stands with you, Captain, giants or no.", next = "BACK", reply = "Then I hope it's a strong Light, because those giants are very strong. Thank you, paladin.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Light stands with you, Captain, giants or no.", next = "BACK", reply = "A strong Light, I hope, because those giants are very strong. My thanks, paladin.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then leave the Light out of it and keep your harpoon sharp.", next = "BACK", reply = "My harpoon's sharp, friend, and I'll keep it that way. The Light can catch up when it's ready.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Captain.", next = "BACK" },
       },
@@ -3102,7 +3102,7 @@ P:NPC {
         { text = "You seem afraid for your life, Shaky. What happened?", next = "xapriest", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") }, class = "PRIEST", faction = "Alliance" } },
         { text = "Shall I tell you whose tracks are outside your door, Shaky?", next = "xhuntcl", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") }, class = "HUNTER" } },
         { text = "Who wants to break your legs, Shaky?", next = "xapala", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") }, class = "PALADIN" } },
-        { text = "Your secret's safe, for now.", next = "END", reply = "Thank you, oh, thank you, you're a good soul! I'll try to stay out of sight, which shouldn't be hard.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Your secret's safe, for now.", next = "END", reply = "Oh, you're a good soul! I'll try to stay out of sight, which shouldn't be hard.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Pay whatever you owe, and you'll stop shaking.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") } }, reply = "If only it were that easy, I'd have stopped shaking years ago. Light keep you, and don't tell anyone where I am.", fx = { align = { honor = 1 } } },
         { text = "Want me to lean on this gambler for you?", next = "k_warrior", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") }, class = "WARRIOR" } },
         { text = "Somebody must be looking for you, Shaky.", next = "xmage", when = { ["not"] = { questDone = TODO_QUEST("Scaring Shaky") }, class = "MAGE" } },
@@ -3258,7 +3258,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The Bloodsail scouts who land at night down the coast, creep toward town, then vanish before morning. Find where they come ashore and I'll know where they're anchored, and the Raiders can pay them a visit with a few kegs of blasting powder. Your {pet} could sniff them out quicker than any of us." },
       },
       choices = {
-        { text = "I'll track them, but I won't lead you to murder them asleep.", next = "BACK", reply = "Fair enough, friend, I'll not ask you to slit throats. Find their landing spots and leave the rest to the Raiders.", fx = { align = { honor = 1 } } },
+        { text = "I'll track them, but I won't lead you to murder them asleep.", next = "BACK", reply = "No throats, then, friend, I'll not ask it. Find their landing spots and leave the rest to the Raiders.", fx = { align = { honor = 1 } } },
         { text = "Show me where they land. I'll take them myself, quietly.", next = "BACK", reply = "Quiet's the best way, friend, and I'll owe you a drink for every scout who doesn't reach the town. Show me their tracks.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -3315,7 +3315,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Openly when we can, because a Bloodsail ship at the bottom of the bay can't plot anything. Still, they've spies in every tavern on this coast, so I'm not above a bit of sneaking myself when it gets us the news we need at a good price." } },
       choices = {
-        { text = "Fight them in the open. Let them see who's coming.", next = "BACK", reply = "That's the fleet's way, friend, out in the open where they can see the Raiders coming. Let them sweat.", fx = { align = { honor = 1 } } },
+        { text = "Fight them in the open. Let them see who's coming.", next = "BACK", reply = "Aye, the fleet's way, friend, out in the open where they can see the Raiders coming. Let them sweat.", fx = { align = { honor = 1 } } },
         { text = "Turn their spies against them, and let them stab each other.", next = "BACK", reply = "Clever, friend, very clever, and the Baron would approve. A Bloodsail with a knife in his back is one less to fight.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -3717,7 +3717,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Shards and crystals from the jungle, mostly, the kind that come out of places the trolls would rather we left alone. The Baron takes his cut on everything that crosses the docks, so I've found ways to keep some of it from crossing them at all, which I call tax planning." } },
       choices = {
         { text = "Cheating the Baron is a fool's game. I'll stay honest.", next = "BACK", reply = "Honest, buddy? In Booty Bay? You'll starve, but you'll starve proud. I respect it, a little.", fx = { align = { order = 1 } } },
-        { text = "The Baron has enough gold. I'll take the deal.", next = "BACK", reply = "That's the spirit, buddy! The Baron won't miss a few shards, and we'll both be richer.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Baron has enough gold. I'll take the deal.", next = "BACK", reply = "Smart move, buddy! The Baron won't miss a few shards, and we'll both be richer.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else, Crank.", next = "BACK" },
       },
     },
@@ -4373,7 +4373,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "We had a goblin with a wand aboard, and he got off one bolt before the first giant put a hand through the hull. I don't think it was a matter of magic; the sea wanted that ship, and the sea usually gets what it wants." } },
       choices = {
-        { text = "Negolash will answer for your crew. I'll see to it.", next = "BACK", reply = "Thank you, friend, and the captain will thank you too. He'll want to know when it's done.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Negolash will answer for your crew. I'll see to it.", next = "BACK", reply = "The captain will want to know when it's done, friend, and so will I.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your captain took the risk for profit and paid for it.", next = "BACK", reply = "For profit, aye, and for pride, and he paid more than either was worth. I'll not argue with you, but I'll not agree either.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -4403,7 +4403,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He talks about it at night, after the rum, and in the morning he pretends he never said it. Now you've brought that thing right up to my galley door, smelling of sulphur and watching me like I'm on the menu, so I'll ask you plainly to take it and leave him be." },
       },
       choices = {
-        { text = "I'll leave him be. He deserves peace.", next = "BACK", reply = "Thank you, he does, and so do I. I'll keep him from making a deal he'll regret.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll leave him be. He deserves peace.", next = "BACK", reply = "He does, and so do I. I'll keep him from making a deal he'll regret.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If he wants a demon, that's his choice.", next = "BACK", reply = "His choice, maybe, but I'll not let him make it without telling him what I think. Somebody has to.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -4888,7 +4888,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I count everything, because the Cartel taxes everything, and that includes the brimstone-stinking thing standing at your heel. It's under livestock, at the livestock rate, and I'll thank you to stop it breathing on my ledger before I add a surcharge." },
       },
       choices = {
-        { text = "Count it how you like. Rules keep the port running.", next = "BACK", reply = "Thank you, friend, at last somebody understands. The port runs on counts.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Count it how you like. Rules keep the port running.", next = "BACK", reply = "At last somebody understands! The port runs on counts.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My demon is no one's livestock. Leave it off your books.", next = "BACK", reply = "No one's livestock, eh? Then it's cargo, friend, and cargo's taxed too. Everything goes on the books.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },

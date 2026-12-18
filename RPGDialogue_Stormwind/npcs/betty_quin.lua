@@ -64,7 +64,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Oh, I've got all afternoon and only one rod to polish. Ask me anything." },
         { id = "h_again2", text = "Another question? I like questions; they make me feel like a proper teacher." },
-        { id = "h_again3", text = "Back again? Just don't touch the blue jar. Nobody knows what's in the blue jar." },
+        { id = "h_again3", text = "Oh, hello, dear. Just don't touch the blue jar. Nobody knows what's in the blue jar." },
       },
       choices = {
         { text = "Teach me enchanting.", next = "BUSINESS" },
@@ -348,7 +348,7 @@ P:NPC {
         { id = "xp_default", text = "Of course I could! Though I always wonder if the Light minds sharing a sword with arcane dust. Lucan says the Light's never complained, which isn't quite an answer." },
       },
       choices = {
-        { text = "The Light welcomes any honest help.", next = "BACK", reply = "That's a lovely way to put it, and I'm going to steal it for the next paladin who frowns at my rods. Lucan will say he thought of it first.", fx = { align = { light = 1 } } },
+        { text = "The Light welcomes any honest help.", next = "BACK", reply = "Oh, what a lovely way to put it, and I'm going to steal it for the next paladin who frowns at my rods. Lucan will say he thought of it first.", fx = { align = { light = 1 } } },
         { text = "My faith carries the sword. Your dust just sharpens it.", next = "BACK", reply = "Just sharpens it? I'll have you know that dust took me three hours to grind, but I suppose a good whetstone doesn't need the credit.", fx = { align = { light = -1 } } },
       },
     },

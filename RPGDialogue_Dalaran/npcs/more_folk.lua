@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a hero o' the Stormpike, back again! Come in, friend, for ye've recovered more treasures for me than my whole crew." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Any word from the valley? No? Then I'll thank ye tae stop leanin' on my shovels an' get back tae it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Any word from the valley? No? Then I'll thank ye tae stop leanin' on my shovels an' get back tae it." },
     { id = "g_default", text = "Ye've the look o' someone who could reach Frostwolf Keep. Good, I've need o' that." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Any word from the valley, or are the orcs still sittin' on my dig?" },
     { id = "g_battle", when = { questActive = TODO_QUEST("The Battle of Alterac") }, text = "Go on, then, an' bloody that orc general's nose. My shovels are waitin'." },
@@ -142,7 +142,7 @@ P:NPC {
         { id = "aw_default", text = "To me they do. To Vanndar, it's thorium an' supplies, an' tae the orcs it's just their valley. I'll take whatever's left when the soldiers are done shoutin'." },
       },
       choices = {
-        { text = "Knowledge outlasts any war. Dig it up.", next = "BACK", reply = "That's the League talkin', an' I'm glad tae hear it from a soldier. Bring me a quiet week an' I'll show ye.", fx = { align = { order = -1 } } },
+        { text = "Knowledge outlasts any war. Dig it up.", next = "BACK", reply = "Hah! The League's own words, an' I'm glad tae hear them from a soldier. Bring me a quiet week an' I'll show ye.", fx = { align = { order = -1 } } },
         { text = "The war comes first. The digging can wait.", next = "BACK", reply = "Aye, aye, Vanndar says the same, an' louder. Win it fast, then, so I can get on.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -220,7 +220,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more orders, an' welcome! Ye've done the Stormpike proud, soldier, an' I've the best jobs saved for ye." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I've three jobs an' nae enough hands, but I'm no' sure yers are the ones I'd pick." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Lookin' for work? I've three jobs an' nae enough hands, but I'm no' sure yers are the ones I'd pick." },
     { id = "g_default", text = "Ye've come tae fight? Good. I've three jobs an' nae enough hands." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more orders, soldier? The line's moved twice since ye left." },
     { id = "g_mine", when = { questActive = TODO_QUEST("Capture a Mine") }, text = "Ye've no' captured the mine yet! Find one we dinnae hold an' put down its leader." },
@@ -761,7 +761,7 @@ P:NPC {
     home = {
       lines = { { id = "ho_default", text = "Elune-adore. Little reaches me here but dispatches, and those speak only of Warsong axes in Ashenvale. Tell me instead whether the boughs of Teldrassil are in leaf, for no report ever thinks to mention it." } },
       choices = {
-        { text = "They are, and the moonwells are bright.", next = "BACK", reply = "Then I will carry that through another month of snow. Thank you.", fx = { affinity = 1 } },
+        { text = "They are, and the moonwells are bright.", next = "BACK", reply = "Elune be praised, and I will carry that through another month of snow. Thank you.", fx = { affinity = 1 } },
       },
     },
   },
@@ -901,7 +901,7 @@ P:NPC {
       },
       choices = {
         { text = "They took you in. You owe them loyalty.", next = "BACK", reply = "Perhaps I do. It is an odd thing to find at the end of one's death, a debt one does not resent.", fx = { align = { honor = 1 } } },
-        { text = "Serve your queen. The orcs are only useful.", next = "BACK", reply = "That is the Undercity's view, and it is tidy. I find the valley makes tidy views harder to hold.", fx = { align = { honor = -1 } } },
+        { text = "Serve your queen. The orcs are only useful.", next = "BACK", reply = "The Undercity's view, and a tidy one. I find the valley makes tidy views harder to hold.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1029,7 +1029,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Holiday cheer, pal! Folk like to look festive, and Smokywood likes folk walking about in our colours. Everybody wins." } },
       choices = {
         { text = "That's just walking advertising.", next = "BACK", reply = "Shh! Don't say it so loud.", fx = { align = { order = 1 } } },
-        { text = "Clever marketing. I'll take a zap.", next = "BACK", reply = "That's the spirit! Hold still.", fx = { align = { order = -1 } } },
+        { text = "Clever marketing. I'll take a zap.", next = "BACK", reply = "Great choice! Hold still.", fx = { align = { order = -1 } } },
       },
     },
     smokywood = {
@@ -1076,7 +1076,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell the Kirin Tor. Better safe than sheep.", next = "BACK", reply = "Yeah, yeah, you're right. I'll tell 'em, and Smokywood can sue me.", fx = { align = { order = 1 } } },
-        { text = "Keep quiet. It's not your problem.", next = "BACK", reply = "That's the spirit, pal! What they don't know won't polymorph 'em.", fx = { align = { order = -1 } } },
+        { text = "Keep quiet. It's not your problem.", next = "BACK", reply = "Smart, pal! What they don't know won't polymorph 'em.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

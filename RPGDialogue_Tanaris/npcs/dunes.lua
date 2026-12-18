@@ -10,10 +10,10 @@ P:NPC {
     third = "{name} met Prospector Ironboot at Steamwheedle Port in Tanaris.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' by my beard, I'm glad o' it! Shake the sand off an' come sit, friend, for I've a tale tae tell ye." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "By my beard, it's you, an' I'm glad o' it! Shake the sand off an' come sit, friend, for I've a tale tae tell ye." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Shake the sand off yer boots, an' keep yer hands off my maps while ye're at it." },
     { id = "g_main", text = "Well met, friend! Shake the sand off yer boots before ye come any closer." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? The desert didn't swallow ye, then, and by my beard I'm glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "The desert didn't swallow ye, then? I'm glad of it, truly." },
   },
   notice = {
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 10 } },
@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "There's old magic down there, I'd stake my beard on it, because nobody builds walls like the ones at Eastmoon for no reason. The trolls of Zul'Farrak won't say what came before them, and the sand won't either, so I keep digging and hoping." } },
       choices = {
         { text = "Some old power should stay buried, Ironboot.", next = "BACK", reply = "I've thought the same on a bad night, but a dwarf who leaves a door shut forever never learns why it was locked in the first place.", fx = { align = { order = 1 } } },
-        { text = "Dig it all up. Knowledge belongs to the finders.", next = "BACK", reply = "That's the League's own motto near enough, and I'll drink to it, though I'd like tae be the finder who comes home with all his fingers.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Dig it all up. Knowledge belongs to the finders.", next = "BACK", reply = "Near enough the League's own motto, an' I'll drink to it, though I'd like tae be the finder who comes home with all his fingers.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Someone to stand between my diggers and whatever we wake, mostly, because a shovel's no use against a troll with a spear. The League pays in maps and gratitude, I'm afraid, but there's honest work in keeping good folk alive." } },
       choices = {
         { text = "I'll guard your diggers. That's what a paladin is for.", next = "BACK", reply = "By the forge, that's a weight off my shoulders, and my diggers will sleep a deal easier knowing there's a paladin on the ridge.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The Light doesn't serve the League. I go where I'm needed.", next = "BACK", reply = "Then go where ye're needed, and no hard feelings, though I'll say my diggers are good folk and they need the Light as much as anyone.", fx = { align = { order = -1 } } },
+        { text = "The Light doesn't serve the League. I go where I'm needed.", next = "BACK", reply = "Go where ye're needed, and no hard feelings, though I'll say my diggers are good folk and they need the Light as much as anyone.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -110,7 +110,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Bones, mostly, an' some of them far too big for any beast I know. There's petrified wood down there as well, whole trunks of it, so there was a forest here once, an' I'd give a lot to know what killed it." } },
       choices = {
-        { text = "Dig it up. The past should be known.", next = "BACK", reply = "That's the spirit, and I'll have ye know I keep every bone labelled and every trunk mapped, so whatever killed that forest won't stay a mystery long.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Dig it up. The past should be known.", next = "BACK", reply = "Aye, it should, an' I'll have ye know I keep every bone labelled and every trunk mapped, so whatever killed that forest won't stay a mystery long.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let the dead forest rest. Not every secret needs digging.", next = "BACK", reply = "A druid would say that, and maybe ye're wiser than me, but I can't look at a stone tree and not want tae know what turned it so.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -246,7 +246,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Tooga would like a prayer for shade, and one for water, and one more that Torta is not too cross that Tooga wandered off. The sand is very big and Tooga is very slow, so the prayers had better be strong ones." } },
       choices = {
         { text = "Keep to the road this time, Tooga, and don't stray from it.", next = "BACK", reply = "Tooga will try very hard, but the road is long and there are interesting rocks beside it, so Tooga cannot make any promises.", fx = { align = { order = 1 } } },
-        { text = "Wander as you please, Tooga. The best paths are never on a map.", next = "BACK", reply = "That is what Tooga thinks too, but Torta says that is how Tooga got lost, so maybe do not tell Torta you said it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Wander as you please, Tooga. The best paths are never on a map.", next = "BACK", reply = "Tooga thinks so too, but Torta says that is how Tooga got lost, so maybe do not tell Torta you said it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -264,7 +264,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Tooga only went for a little walk, and then the little walk became a big walk! Now Torta is far away and probably cross. Torta is Tooga's, and Tooga is Torta's, and that is how it has been for a very long time." } },
       choices = {
         { text = "Then I'll carry you to her myself if I must.", next = "BACK", reply = "Tooga is very heavy, and Tooga is very grateful, and Torta will be so surprised to see Tooga arrive on somebody's back.", fx = { align = { light = 1 } } },
-        { text = "You wandered off, Tooga. You can walk yourself home.", next = "BACK", reply = "That is true, and it is a little bit sad, but Tooga will walk, and Tooga will think about wandering less on the way.", fx = { align = { light = -1 } } },
+        { text = "You wandered off, Tooga. You can walk yourself home.", next = "BACK", reply = "True, and a little bit sad, but Tooga will walk, and Tooga will think about wandering less on the way.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -282,7 +282,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Tooga asked a goblin once, and he wanted a lot of gold, and Tooga does not have gold, only a shell. Also Tooga thinks Torta would want Tooga to walk, so that Tooga learns not to wander off so much." } },
       choices = {
         { text = "Torta's right. Walking home will teach you something.", next = "BACK", reply = "Tooga thinks so too, though Tooga's feet do not agree, and Tooga's feet have been walking for a very long time.", fx = { align = { order = 1 } } },
-        { text = "Forget the lesson. I'd rush you home if I could.", next = "BACK", reply = "That is a nice thing to say, and Tooga will not tell Torta you said it, because Torta likes lessons very much.", fx = { align = { order = -1 } } },
+        { text = "Forget the lesson. I'd rush you home if I could.", next = "BACK", reply = "A nice thing to say, and Tooga will not tell Torta you said it, because Torta likes lessons very much.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -388,7 +388,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back, how wonderful! I've finished three new experiments and I've been dying to tell somebody about them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you again. I'm rather in the middle of some science, so please don't stand in front of the scorpions." },
     { id = "g_main", text = "Oh! A visitor, how wonderful. Do you have a moment for some science? Five minutes, say, or seven if the scorpids cooperate?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I've been thinking about what we discussed, and I've revised my estimate by at least twelve percent." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, good, you're here! I've been thinking about what we discussed, and I've revised my estimate by at least twelve percent." },
   },
   notice = {
     { id = "n_lock_armor", cat = "lock_armor", when = { class = "WARLOCK", aura = { 687, 696, 706, 1086, 11733, 11734, 11735 } },
@@ -466,7 +466,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Only on myself, and only a very little, and I couldn't feel my left foot for a week. The goblins laughed, but I learned that the stone begins at the skin and works inward, which is more than anyone in Gadgetzan knew before." } },
       choices = {
-        { text = "Science is worth a numb foot. Keep at it.", next = "BACK", reply = "Thank you, I intend to, and I've already found a volunteer for the other foot, which is my right foot, so the volunteer is also me.", fx = { align = { order = -1 } } },
+        { text = "Science is worth a numb foot. Keep at it.", next = "BACK", reply = "Oh, I intend to, and I've already found a volunteer for the other foot, which is my right foot, so the volunteer is also me.", fx = { align = { order = -1 } } },
         { text = "Be careful, Curgle. No discovery is worth your life.", next = "BACK", reply = "I'll take that kindly, and I'll be careful, though I can't promise I'll be sensible, which isn't quite the same thing at all.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -615,7 +615,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Depends who's talking. The caravan folk swear the dust devils out past the Noonshade Ruins follow wagons on purpose, and one fellow told me the wind stole his hat and gave it back a mile on, though I sold him a new one anyway, just in case, full price." } },
       choices = {
         { text = "The wind keeps its own accounts. Respect it.", next = "BACK", reply = "Jabbey respects it too, especially when it sells hats, so you go right on respectin' and Jabbey will go on stockin'.", fx = { align = { order = 1 } } },
-        { text = "Dust devils are just hot air, like most travellers' tales.", next = "BACK", reply = "Maybe so, pal, but hot air sells hats, and hats sell waterskins, so Jabbey won't be the one tellin' the travellers different.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Dust devils are just hot air, like most travellers' tales.", next = "BACK", reply = "Hot air, sure, pal, but hot air sells hats, and hats sell waterskins, so Jabbey won't be the one tellin' the travellers different.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -624,7 +624,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Jabbey cares that the coin is real and the Bruisers don't see the blinding happen inside the walls. What happens in the dunes is between you and whoever you're blinding, and Jabbey sleeps very well, thank you." } },
       choices = {
         { text = "A merchant should care where his goods end up.", next = "BACK", reply = "Jabbey cares plenty, friend, about where the coin ends up, and that's right here in Jabbey's pocket where it belongs.", fx = { align = { order = 1 } } },
-        { text = "Good. I don't want my business known either.", next = "BACK", reply = "Then we understand each other perfectly, pal, and Jabbey never saw you, never sold to you and never heard your name.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Good. I don't want my business known either.", next = "BACK", reply = "Perfect. We understand each other, pal, and Jabbey never saw you, never sold to you and never heard your name.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -752,7 +752,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, there you are, dearie! I've been saving the nicest cloth for you, the bolt that hasn't got sand in it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you, dearie. Well, the robes are on the shelf. Do mind the sand, and mind your manners." },
     { id = "g_main", text = "Welcome, welcome, dearie! Oh dear, look at the state of your robes, and look at the state of my shelves, which are full of exactly what you need." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, dearie! And still in those clothes, I see, which is a lost sale every single day you wear them." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again, dearie! And still in those clothes, I see, which is a lost sale every single day you wear them." },
   },
   notice = {
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
@@ -817,7 +817,7 @@ P:NPC {
       },
       choices = {
         { text = "Then your squeamishness costs you good customers.", next = "BACK", reply = "Good customers, dearie, are the ones whose cloth doesn't hum, and I'll lose a few sales before I lose a night's sleep.", fx = { align = { light = -1 } } },
-        { text = "Sensible. Fel taints whatever it touches, even me.", next = "BACK", reply = "Thank you, sweetie, someone understands, and I'll be keeping a pair of tongs by that shelf from now on.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Sensible. Fel taints whatever it touches, even me.", next = "BACK", reply = "Finally, sweetie, someone understands, and I'll be keeping a pair of tongs by that shelf from now on.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd like to talk about something else, please.", next = "BACK" },
       },
     },

@@ -507,7 +507,7 @@ P:NPC {
       },
       choices = {
         { text = "Should the Silver Hand be raised again?", next = "opn_hand" },
-        { text = "I will.", next = "BACK", reply = "Thank you. They need it more than they'll ever say, and so does this town.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I will.", next = "BACK", reply = "Bless you. They need it more than they'll ever say, and so does this town.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Men who ran when Uther fell don't deserve much kindness.", next = "BACK", reply = "You weren't there when the Hand broke, friend. I'd hold my tongue around them, if I were you.", fx = { align = { light = -1 } } },
       },
     },
@@ -750,7 +750,7 @@ P:NPC {
     { id = "g_hu", when = { race = "Human" }, priority = 5,
       text = "Ah, a Stormwind subject, and I can tell because you've the look of someone waiting for a form. Sit; I've plenty." },
     { id = "g_office", text = "Sit, sit, and don't mind the papers. The Syndicate keep me in reading." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, if my ledger's right, and it usually is. Sit down, for the Syndicate certainly didn't take any time off." },
+    { id = "g_away", when = { away = 14 }, text = "By my ledger it's been {away}, and my ledger is usually right. Sit down, for the Syndicate certainly didn't take any time off." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "A complaint crossed my desk suggesting someone in town was talked into something they now regret. I won't ask if it was you, but I'll be reading the fine print while you're here." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I'm told you talked someone round to your way of thinking. Most useful, and if you can do the same for the treasury, my door is always open." },
   },
@@ -820,7 +820,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_rogue_default", text = "There's no such creature in my experience, though I'll grant there are useful ones, and Southshore has needed a few of those since Ravenholdt started sending its people down the hill. Keep yours on a short leash, and I'll pretend I didn't see them standing by the strongbox." } },
       choices = {
-        { text = "You're right to be careful. I'll keep an eye on them.", next = "BACK", reply = "Thank you. I'd rather know who I'm dealing with before something goes missing from my office.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right to be careful. I'll keep an eye on them.", next = "BACK", reply = "Much obliged. I'd rather know who I'm dealing with before something goes missing from my office.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I trust my companions. Their past is their own business.", next = "BACK", reply = "I'm sure you do, and I'm sure their past is very interesting. Still, I'll keep a quill handy, just in case.", fx = { align = { order = -1 } } },
         { text = "What does Ravenholdt want with Southshore?", next = "xpt_rogue2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -836,7 +836,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I'd have to file you under 'other', I'm afraid, which never feels like the right answer for anyone. Southshore's law doesn't care what you pray to, only whether you pay your dues and stay clear of the Syndicate's business, and I'd be grateful if you did both." } },
       choices = {
-        { text = "The law's the law. I'll keep to it, Magistrate.", next = "BACK", reply = "Thank you; you'd be surprised how rare that answer is. Most people tell me the law doesn't apply to them, and then I have to write it down.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The law's the law. I'll keep to it, Magistrate.", next = "BACK", reply = "Good; you'd be surprised how rare that answer is. Most people tell me the law doesn't apply to them, and then I have to write it down.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forms are for clerks. The earth keeps no ledgers.", next = "BACK", reply = "Clerks keep this town running, I'll have you know, and the earth would keep better ledgers if it had a magistrate.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -884,7 +884,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Nobody, because the families fled south years ago and the Syndicate leaves its dead wherever they fall. I've written to the Cathedral twice asking for a priest, and both times they wrote back very kindly to say they hadn't one to spare." } },
       choices = {
-        { text = "I'll say the words over them myself, if I find them.", next = "BACK", reply = "Thank you. The Cathedral may not send anyone, but you've done more than they have.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll say the words over them myself, if I find them.", next = "BACK", reply = "The Cathedral may not send anyone, but you've done more than they have.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The living need justice more than the dead need words.", next = "BACK", reply = "Justice, yes, and I'm trying to give them that too. Still, I'd like someone to say a word over the poor souls.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -916,7 +916,7 @@ P:NPC {
       },
       choices = {
         { text = "Perenolde betrayed us, not every soul in Alterac.", next = "BACK",
-          reply = "That's the law's view too, though the law is quieter about it than it ought to be. Plenty of Alterac's farmers fight the Syndicate harder than we do.",
+          reply = "The law agrees, though it's quieter about it than it ought to be. Plenty of Alterac's farmers fight the Syndicate harder than we do.",
           fx = { align = { light = 1 }, opinion = { alterac = "pity" } } },
         { text = "Hang every Alterac lord. Treachery runs in that blood.", next = "BACK",
           reply = "I can't sign that, and I won't, though some mornings I'd like to. Blood is a poor witness, and I've seen honest men hanged on worse.",
@@ -1090,7 +1090,7 @@ P:NPC {
         { id = "ro_default", text = "I'd rather you didn't tell me how. I'm a magistrate; there are things I'd have to write down. Bring me what you find, and I won't ask about the rest." },
       },
       choices = {
-        { text = "Understood. You won't hear how I did it.", next = "BACK", reply = "Thank you. My ledger and my conscience are both obliged to you.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Understood. You won't hear how I did it.", next = "BACK", reply = "My ledger and my conscience are both obliged to you.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll do it cleanly, so there's nothing you'd need to write down.", next = "BACK", reply = "Cleanly is all I could ask. Do it so well I never have to wonder.", fx = { align = { honor = 1 } } },
       },
     },
@@ -1114,7 +1114,7 @@ P:NPC {
       },
       choices = {
         { text = "Sometimes a bigger fire is the only cure.", next = "BACK", reply = "And sometimes the bigger fire takes the town with it. I'd rather we didn't find out which.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Then I'll do it with a sword instead.", next = "BACK", reply = "Thank you. A sword I can write into a report without losing my post.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll do it with a sword instead.", next = "BACK", reply = "Better. A sword I can write into a report without losing my post.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd like to talk about something else, Magistrate.", next = "BACK" },
       },
     },
@@ -1584,7 +1584,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Uther did, hic, an' he'd sit wi' a cutpurse in the stocks an' talk to him like a brother. I thought he was soft, an' then I found out the cutpurse fought beside us at Hearthglen an' died there, an' I've been less sure about a great many things ever since." } },
       choices = {
         { text = "Uther was right. Anyone can choose a better road.", next = "BACK", reply = "He'd have liked ye, I think. I'm glad someone still believes what he believed.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Uther was soft. A thief serves himself first.", next = "BACK", reply = "Maybe so, an' I thought the same, once. The cutpurse proved me wrong, an' I've never been so glad to be wrong.", fx = { align = { light = -1 } } },
+        { text = "Uther was soft. A thief serves himself first.", next = "BACK", reply = "Aye, I thought the same once. The cutpurse proved me wrong, an' I've never been so glad to be wrong.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Bilger.", next = "BACK" },
       },
     },
@@ -1832,7 +1832,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Rarely, because most thieves can't imagine anyone paying for paper, but the Syndicate once took a whole crate thinking it held Alterac deeds. I found half of it in an ogre camp being used as kindling, which was a bitter day." } },
       choices = {
-        { text = "I'll recover what I can from the ogres. History deserves saving.", next = "BACK", reply = "Thank you, truly. The ogres don't read, so whatever you bring back will at least be unspoiled by scholarship.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll recover what I can from the ogres. History deserves saving.", next = "BACK", reply = "Splendid, truly. The ogres don't read, so whatever you bring back will at least be unspoiled by scholarship.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Old books burn the same as new. Let the past go.", next = "BACK", reply = "Burn the same, yes, but they don't remember the same. I'll keep fighting for my books, if no one else will.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Loremaster.", next = "BACK" },
       },
@@ -2111,7 +2111,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Oh, I've tried. Every time I patch one leak the rain finds another, and the carpenters are all busy shoring up the farms against the Forsaken. I've started to think the roof's just tired, and I can't say I blame it." } },
       choices = {
         { text = "I'll lend a hand with the roof. Magic isn't everything.", next = "BACK", reply = "Would you? I'd be grateful, and I'll find you a hammer. The rain's not stopped for a week.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A leaky roof is the innkeeper's problem, not mine.", next = "BACK", reply = "Fair enough, it is my problem. I'll keep my buckets and you keep your coin.", fx = { align = { light = -1 } } },
+        { text = "A leaky roof is the innkeeper's problem, not mine.", next = "BACK", reply = "True, it is my problem. I'll keep my buckets and you keep your coin.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -2122,7 +2122,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "One or two a season, and they mostly have the decency to leave their companions outside, unlike some I could name. They pay on time and tip better than the soldiers, but I can smell sulphur on the stair already, so if {pet} stays the night it stays on the floor." },
       },
       choices = {
-        { text = "I'll leave the room as I found it, Anderson.", next = "BACK", reply = "Thank you. The last one left a smell in the walls, and the fishermen still complain.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll leave the room as I found it, Anderson.", next = "BACK", reply = "Much appreciated. The last one left a smell in the walls, and the fishermen still complain.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The fishermen can sleep somewhere else, then.", next = "BACK", reply = "Not in my inn, they can't. I'll find you a room at the far end, if you don't mind the draught.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

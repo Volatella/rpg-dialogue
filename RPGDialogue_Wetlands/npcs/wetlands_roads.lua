@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "Then Ironforge should send an army to burn it out.", next = "BACK", reply = "An army, aye, if Ironforge had one to spare, and if it would come back. I've seen what that place does to brave dwarves.", fx = { align = { light = -1 } } },
-        { text = "Some places are best left to the dead.", next = "BACK", reply = "That's the wisest thing anyone's said to me this month. I'll hold Dun Modr and leave the mountain to its curse.", fx = { align = { light = 1 } } },
+        { text = "Some places are best left to the dead.", next = "BACK", reply = "Wisest thing anyone's said to me this month. I'll hold Dun Modr and leave the mountain to its curse.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -99,7 +99,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_warrior_default", text = "Aye, it was, and it still is when the Dark Irons come down out of Dun Modr, though my knees have their own opinions now. A warrior's whole trade is standing between the ones behind him and whatever's in front, and if your friend understands that, you're in good hands." } },
       choices = {
-        { text = "A good shield wall beats any hero. We fight as one.", next = "BACK", reply = "That's the right of it, and it's what kept us alive at the Span longer than we had any right to live. Bring that thinking up the hill and you'll be welcome in my line.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A good shield wall beats any hero. We fight as one.", next = "BACK", reply = "Aye, the right of it, and it's what kept us alive at the Span longer than we had any right to live. Bring that thinking up the hill and you'll be welcome in my line.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Heroes win wars. Shield walls only hold them off.", next = "BACK", reply = "Tell that to the heroes I buried at the Span, friend. Every one of them was brave, and every one of them died because he stepped out of the wall.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Powder broke the Span, I'm told, but I saw what came after, an' it wasnae powder. They came through the smoke callin' fire like their grandsires under Thaurissan, an' good dwarves burned. If ye can talk tae that fire, tell it Longbraid wants Dun Modr back." } },
       choices = {
-        { text = "I'll stand with your soldiers and win it back properly.", next = "BACK", reply = "That's the answer of someone who's seen a war, an' I thank ye for it. The lads need tae see the hill won by dwarves standin' together, no' handed back by magic.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll stand with your soldiers and win it back properly.", next = "BACK", reply = "Ye've seen a war, I can tell, an' I thank ye for it. The lads need tae see the hill won by dwarves standin' together, no' handed back by magic.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go in alone and burn them out myself.", next = "BACK", reply = "Alone? Ye'd be one more name for Rhag tae carve, an' I've enough o' those. Burn them if ye must, but take some o' my lads tae watch yer back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -526,7 +526,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Some say the dig's on their nestin' grounds, an' some say they've just a taste for dwarf. Whelgar's diggers say the raptors grow wilder the deeper they dig, an' I've half a mind tae believe them. If the earth's tellin' the beasts tae drive us off, I'd like tae know." } },
       choices = {
         { text = "Then maybe the dig should respect their nesting grounds.", next = "BACK", reply = "Maybe, aye, an' I'll grant there's sense in that. But try sayin' it tae Whelgar wi' his bones an' his League papers, an' see how far ye get.", fx = { align = { honor = 1 } } },
-        { text = "Beasts don't own the ground. Keep digging.", next = "BACK", reply = "That's how I'd have it, too, but they keep comin', an' they've taken good dwarves. If ye're stayin', keep yer axe handy.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Beasts don't own the ground. Keep digging.", next = "BACK", reply = "I'd have it so, too, but they keep comin', an' they've taken good dwarves. If ye're stayin', keep yer axe handy.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -545,7 +545,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "In threes an' fours, circlin' till one o' them finds a gap, an' then the rest pile in after it. Stand yer ground an' keep yer shield up, an' they'll lose interest before ye do, though my diggers always lose their nerve first." } },
       choices = {
-        { text = "I'll hold the gap so none get through.", next = "BACK", reply = "That's a warrior's answer, an' I'll take it gladly. Hold the gap, an' I'll take care o' whatever slips round the side.", fx = { align = { order = 1 } } },
+        { text = "I'll hold the gap so none get through.", next = "BACK", reply = "A warrior's answer, an' I'll take it gladly. Hold the gap, an' I'll take care o' whatever slips round the side.", fx = { align = { order = 1 } } },
         { text = "I'll charge the pack before they finish circling.", next = "BACK", reply = "Charge them? Ye'll have three on yer back before ye reach the first, but I'll grant ye've the nerve for it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -583,7 +583,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "In front o' the diggers wi' yer back tae the trench, for the raptors go for whatever runs. Stand firm an' they'll circle, but run an' they'll have ye down." } },
       choices = {
-        { text = "Then I'll stand in front and hold, Ormer.", next = "BACK", reply = "That's the way tae do it, an' ye've the sense for it. Stand firm, an' the diggers will stand wi' ye.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll stand in front and hold, Ormer.", next = "BACK", reply = "Aye, the way tae do it, an' ye've the sense for it. Stand firm, an' the diggers will stand wi' ye.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll hunt them in the grass before they reach the dig.", next = "BACK", reply = "Huntin' them in the grass is their game, no' ours. Ye'll find more teeth than ye bargained for, but go if ye must.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Ormer.", next = "BACK" },
       },
@@ -721,7 +721,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Great bones, bigger than any beast walkin' the Wetlands now, an' the deeper we go, the bigger they get. My diggers say the ground's uneasy an' the raptors seem tae agree, so if the earth wants its dead left alone, ye'd tell me, would ye no'?" } },
       choices = {
         { text = "I'd tell you. The dead deserve their rest, Prospector.", next = "BACK", reply = "Then ye've the shaman's sense, an' I respect it, though I've diggin' tae finish. I'll ask the lads tae bury the bones we've done wi'.", fx = { align = { honor = 1 } } },
-        { text = "Dig on. Knowledge is worth a little unease.", next = "BACK", reply = "That's the League talkin', an' I'm glad tae hear it. I've dug under worse than a few odd noises in the night.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Dig on. Knowledge is worth a little unease.", next = "BACK", reply = "Ha, the League talkin', an' I'm glad tae hear it. I've dug under worse than a few odd noises in the night.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -782,7 +782,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Fossils, mostly, and bones far bigger than any beast living now, which aren't the sort you bury. There's a strangeness in a few of them that makes the diggers uneasy, and they're not easily made uneasy." } },
       choices = {
         { text = "Some things are better left in the ground, Prospector.", next = "BACK", reply = "Ye sound like my diggers, an' maybe ye're right. But the League pays me tae dig, so dig I will, uneasy or no'.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Dig it all up. Knowledge shouldn't fear the dark.", next = "BACK", reply = "That's the League's own creed, near enough, an' it's good tae hear it from someone wi' faith. We'll keep at it, then.", fx = { align = { light = -1 } } },
+        { text = "Dig it all up. Knowledge shouldn't fear the dark.", next = "BACK", reply = "Near enough the League's own creed, an' it's good tae hear it from someone wi' faith. We'll keep at it, then.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Prospector.", next = "BACK" },
       },
     },

@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Who got the bars?", next = "q4_brawl2" },
-        { text = "Your voice must be useful in a fight.", next = "BACK", reply = "It is, an' it's louder than any mug they can throw. I sent the bars back tae the seller tae list in two halves, an' the pair o' them went for an ale after." },
+        { text = "Your voice must be useful in a fight.", next = "BACK", reply = "Useful an' loud, louder than any mug they can throw. I sent the bars back tae the seller tae list in two halves, an' the pair o' them went for an ale after." },
       },
     },
     q4_brawl2 = {
@@ -176,7 +176,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, {class}! Yer box and I have both been waitin' for ye, and only one of us was gettin' impatient." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yer box is safe, as every box here is safe. That's the Vault's promise, and it's the only one ye'll get from me today." },
     { id = "g_default", text = "Welcome to the Vault of Ironforge, {class}! There's a mountain between yer gold and any thief, and a Stonemantle between the thief and the door." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Yer box is right where ye left it, and I'd be ashamed if it weren't." },
+    { id = "g_back", when = { metBefore = true }, text = "Come for yer box? It's right where ye left it, and I'd be ashamed if it weren't." },
   },
   notice = {
     { id = "n_rich", cat = "purse", when = { money = { min = 1000000 } },
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "What if he fell ill?", next = "q4_brombar2" },
-        { text = "That's a lot of trust in one dwarf.", next = "BACK", reply = "It is, an' Brombar says a door that can open wi'out the Keymaster is a door that can open wi'out anyone. I've never thought of a good answer tae that." },
+        { text = "That's a lot of trust in one dwarf.", next = "BACK", reply = "Aye, a lot, an' Brombar says a door that can open wi'out the Keymaster is a door that can open wi'out anyone. I've never thought of a good answer tae that." },
       },
     },
     q4_brombar2 = {
@@ -498,7 +498,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my fellow angler! Tell me ye've been practisin' yer cast, for Stranglethorn's waters are full o' tastyfish just waitin' for a sure hand." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ye? Take a flier if ye must, but dinnae stand there blockin' the folk who actually mean tae fish." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again, are ye? Take a flier if ye must, but dinnae stand there blockin' the folk who actually mean tae fish." },
     { id = "g_default", text = "Hold there, {class}! Have ye heard about the Fishin' Extravaganza down in Stranglethorn, or must I tell ye the whole glorious thing?" },
     { id = "g_back", when = { metBefore = true }, text = "Ye came back, so ye must be thinkin' about it. Good, for the tastyfish will nae wait for the timid." },
   },
@@ -542,7 +542,7 @@ P:NPC {
       },
       choices = {
         { text = "Thanks, Barrus. I'll try it.", next = "BACK", reply = "Do! An' bring me back a story, win or lose." },
-        { text = "I'd rather fish in peace.", next = "BACK", reply = "Then go the day after, when it's just you an' the waves. Still grand." },
+        { text = "I'd rather fish in peace.", next = "BACK", reply = "Go the day after, then, when it's just you an' the waves. Still grand." },
       },
     },
     w2_won = {
@@ -829,7 +829,7 @@ P:NPC {
         { id = "q4_gerrig2_l", text = "I did, a lovely little bolt with a counterweight, and I didn't ask what it was for. He pays promptly and never haggles, which makes him the best customer in the Forlorn Cavern, though I do try not to look at the back shelf when I deliver." },
       },
       choices = {
-        { text = "Wise not to look.", next = "BACK", reply = "That's the cavern's whole philosophy, really. I fit right in." },
+        { text = "Wise not to look.", next = "BACK", reply = "Very wise. It's the cavern's whole philosophy, really. I fit right in." },
         { text = "I'd want to know what it's for.", next = "BACK", reply = "Ha! You'd never sell anything down here!" },
       },
     },
@@ -930,7 +930,7 @@ P:NPC {
         { id = "xyr_default", text = "Well, he says folk down here need an edge today, not a perfect one next year. I say a blade that bites its owner isn't an edge at all. We've been arguing it for a month, and the hilt is still in pieces on my lap." },
       },
       choices = {
-        { text = "Wait until it's perfect. People's hands depend on it.", next = "BACK", reply = "Thank you! I'll quote you to Hjoldir, and he'll grunt, and I'll take that as a win.", fx = { align = { honor = 1 } } },
+        { text = "Wait until it's perfect. People's hands depend on it.", next = "BACK", reply = "Oh, good! I'll quote you to Hjoldir, and he'll grunt, and I'll take that as a win.", fx = { align = { honor = 1 } } },
         { text = "Sell it now and warn buyers. Let them choose.", next = "BACK", reply = "Hm, that's a very cavern sort of answer. I suppose folk here do like to choose their own risks.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

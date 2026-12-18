@@ -74,7 +74,7 @@ P:NPC {
     w9_day2 = {
       lines = { { id = "w9_day2_d", text = "What he's lost, I think, and what he means to take back, though he's never told me plainly. A squire doesn't need to be told, only to be there when his master decides, and I will be there, whatever it costs." } },
       choices = {
-        { text = "Loyalty like that is rare.", next = "BACK", reply = "It is the only thing I have that's worth anything to him." },
+        { text = "Loyalty like that is rare.", next = "BACK", reply = "Rare? It is the only thing I have that's worth anything to him." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

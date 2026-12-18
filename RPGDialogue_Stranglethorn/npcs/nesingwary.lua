@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_camp", text = "Quiet, now, you'll scare the game. Sit, if you must, and then make yourself useful." },
     { id = "g_back", when = { metBefore = true }, text = "You came back with all your limbs, good. The jungle doesn't give many second chances." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? That doesn't matter, for a good shot's a good shot, whatever colors it's wearing." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the game's been jumpy the whole while. Sit quiet, now, and tell me what you bagged out there." },
+    { id = "g_away", when = { away = 14 }, text = "The game's been jumpy for {away} without you. Sit quiet, now, and tell me what you bagged out there." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've become a far better hunter since we last spoke, I can see it in how you hold your weapon. You'll make the list yet." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp's been saying you've done right by us. That's a trophy of sorts, and one I'd hang on the wall." },
   },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Aye, when the beast turns, which a great cat sometimes does, and then you want someone who'll stand and take the charge while the rest of us reload. I lost a bearer to a panther once because nobody would hold the line, so I'll not mock a stout shield." } },
       choices = {
-        { text = "I'd hold the line so the hunters can take their shot.", next = "BACK", reply = "That's the warrior I want when the cat turns, and I'll buy you a drink for it. Stand fast, and the rifles will do the rest.", fx = { align = { order = 1 } } },
+        { text = "I'd hold the line so the hunters can take their shot.", next = "BACK", reply = "You're the warrior I want when the cat turns, and I'll buy you a drink for it. Stand fast, and the rifles will do the rest.", fx = { align = { order = 1 } } },
         { text = "I'd charge the beast first and finish it myself.", next = "BACK", reply = "Ha! Brave, and maybe a little bit daft, but I've seen worse. Just don't spoil the hide, or Barnil will have words.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -276,7 +276,7 @@ P:NPC {
       choices = {
         { text = "And what are you?", next = "what" },
         { text = "Seems a lot of killing just to find that out.", next = "why_killing", fx = { align = { light = 1 } } },
-        { text = "I'll find out, then.", next = "BACK", reply = "Good, and I hope you like what's looking back. Most do, in the end, once they've had a fright or two.", fx = { align = { light = -1 }, affinity = 2, trait = { brave = 1 } } },
+        { text = "I'll find out, then.", next = "BACK", reply = "Splendid! I hope you like what's looking back. Most do, in the end, once they've had a fright or two.", fx = { align = { light = -1 }, affinity = 2, trait = { brave = 1 } } },
       },
     },
     what = {
@@ -561,7 +561,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there ye are, friend! Come in, an' mind the pages, though I ken ye always do. The master'll be glad tae see ye." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ye? Mind where ye step, an' don't touch the master's book, for I've no wish tae chase pages after ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again, are ye? Mind where ye step, an' don't touch the master's book, for I've no wish tae chase pages after ye." },
     { id = "g_op_alliance", when = { gossip = { topic = "alliance", stance = "broken" } }, text = "Hemet says ye reckon the Alliance is a name an' nothin' more. He sulked over his supper about it, an' I had tae wash the plates, so I hope ye're happy." },
     { id = "g_pages", when = { ["not"] = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") } }, text = "Mind where ye step, friend. If ye see a loose page anywhere, it's ours, so don't step on it; pick it up." },
     { id = "g_after", when = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") }, text = "Mind where ye step, friend, for the master's book is whole again, an' I mean tae keep it that way." },
@@ -604,7 +604,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "He doesnae say much, for he's a hunter first an' a politician never. He'll look at ye long an' hard, the way he looks at a cat he hasnae made up his mind about, an' then he'll decide." } },
       choices = {
         { text = "I'll earn his trust the proper way, Barnil.", next = "BACK", reply = "Aye, that's the way, an' he'll see it in time. The master trusts what he watches, no' what he's told.", fx = { align = { order = 1 } } },
-        { text = "His trust doesn't matter. I know what I am.", next = "BACK", reply = "That's a proud answer, an' maybe a true one. Still, he'll look at ye long an' hard, so stand straight while he does.", fx = { align = { order = -1 } } },
+        { text = "His trust doesn't matter. I know what I am.", next = "BACK", reply = "A proud answer, an' maybe a true one. Still, he'll look at ye long an' hard, so stand straight while he does.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -879,7 +879,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "No, because Sin'Dall is mine to take with the bow, alone, the way my father would have done it. But the tigers and stalkers along the way don't care about my oaths, so a sword at my back on the way there would be welcome." } },
       choices = {
-        { text = "Then the kill is yours alone. I respect that.", next = "BACK", reply = "Thank you, I wasn't sure you'd understand. My father would have, and that's what matters to me.", fx = { align = { honor = 1 } } },
+        { text = "Then the kill is yours alone. I respect that.", next = "BACK", reply = "I wasn't sure you'd understand. My father would have, and that's what matters to me.", fx = { align = { honor = 1 } } },
         { text = "A kill's a kill. I'd help bring him down, oath or not.", next = "BACK", reply = "You would, I'm sure, and you'd ruin it for me. Help me with the young tigers if you must help, but leave Sin'Dall to me.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -906,7 +906,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Mine, friend, and nobody else's. I've tracked that cat longer than I care to admit. A rogue might get close, but close isn't enough with a cat like Sin'Dall, and I'll not have anyone else taking my kill." } },
       choices = {
-        { text = "Then I'll stay out of your way. The hunt is yours.", next = "BACK", reply = "Thank you, it isn't often anyone gives way out here. I'll find him myself, and I'll find him clean.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll stay out of your way. The hunt is yours.", next = "BACK", reply = "It isn't often anyone gives way out here. I'll find him myself, and I'll find him clean.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The jungle doesn't care who claims what.", next = "BACK", reply = "The jungle doesn't, but I do, and so did my father. Stay off his trail, if you'd do me a kindness.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Ajeck?", next = "BACK" },
       },
@@ -1138,7 +1138,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They fear anything they can't price or marry, so yes, I should think so. I left all that behind for the jungle, and I'd sooner trust someone who listens to the land than someone who owns it." } },
       choices = {
         { text = "I serve the Alliance, nobles and all.", next = "BACK", reply = "Better than they deserve, and I mean that kindly. Mind your back in their halls, all the same.", fx = { align = { order = 1 } } },
-        { text = "Let the nobles fear. The land doesn't answer to them.", next = "BACK", reply = "It doesn't, and that's why I prefer it out here. The land answers only to rain and sun, and it never once asked me my rank.", fx = { align = { order = -1 } } },
+        { text = "Let the nobles fear. The land doesn't answer to them.", next = "BACK", reply = "Not to them, no, and that's why I prefer it out here. The land answers only to rain and sun, and it never once asked me my rank.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1349,7 +1349,7 @@ P:NPC {
       },
       choices = {
         { text = "You're not the one who burned the fields.", next = "BACK", reply = "No, but I sat with the men who did nothing to stop it, and that's near enough. I'll carry that, whatever you say.", fx = { affinity = 2, align = { light = 2 }, trait = { kind = 1 } } },
-        { text = "I won't.", next = "BACK", reply = "Good, and thank you. Pardon given too freely is worth nothing, and I'd rather earn it slowly.", fx = { align = { light = -1 }, affinity = 1, trait = { stern = 1 } } },
+        { text = "I won't.", next = "BACK", reply = "Much obliged. Pardon given too freely is worth nothing, and I'd rather earn it slowly.", fx = { align = { light = -1 }, affinity = 1, trait = { stern = 1 } } },
       },
     },
     priest_forgive = {

@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's a proper Stormpike soldier, back for another tour! Dun Baldar's glad o' ye, an' so am I, so come in." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The valley's still Ironforge's by right, an' I'll take any axe, but I'll be watchin' how ye swing yers." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Reportin' in, are ye? The valley's still Ironforge's by right, an' I'll take any axe, but I'll be watchin' how ye swing yers." },
     { id = "g_default", text = "Hail, {race}! Ye've arrived just in time, for the Frostwolves are at it again." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another tour, soldier? Good. Dun Baldar needs every axe." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the valley's changed hands three times since. Get in there an' change it back." },
@@ -135,7 +135,7 @@ P:NPC {
           text = "Between us, aye, they've a better claim tae the snow than we do, but we've a better claim tae the iron under it. Wars have started over less, an' this one's no' stoppin' for my opinion." },
       },
       choices = {
-        { text = "Ironforge's claim is just. We hold the valley.", next = "BACK", reply = "That's the spirit! Ye'll make a fine Stormpike. Take yer insignia, an' keep yer head down when the Frostwolf riders come over the ridge.", fx = { align = { honor = 1 } } },
+        { text = "Ironforge's claim is just. We hold the valley.", next = "BACK", reply = "Hah, good! Ye'll make a fine Stormpike. Take yer insignia, an' keep yer head down when the Frostwolf riders come over the ridge.", fx = { align = { honor = 1 } } },
         { text = "Claims aside, iron is iron. Take what we can.", next = "BACK", reply = "Hmph, Ironforge didnae send us up there for iron alone, but I'll not turn down a strong arm for the sake of a speech, so sign your name an' get warm.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -246,7 +246,7 @@ P:NPC {
       lines = { { id = "dd_rank_default", text = "It is a dangerous thing, and a good one. A soldier the enemy knows is a soldier they fear, and they will send their best against you, so you will either grow stronger or fall, and the clan will honour you either way." } },
       choices = {
         { text = "Then let them send their best. I'll be waiting in the snow.", next = "BACK", reply = "There speaks a Frostwolf. Lok'tar, {rank}, and die with honour if you must.", fx = { align = { honor = 1 } } },
-        { text = "I'd rather they didn't know me. A hidden blade lives longer.", next = "BACK", reply = "That is a rogue's wisdom, and the snow has room for it. But the clan sings of the ones they saw.", fx = { align = { honor = -1 } } },
+        { text = "I'd rather they didn't know me. A hidden blade lives longer.", next = "BACK", reply = "A rogue's wisdom, and the snow has room for it. But the clan sings of the ones they saw.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Warmaster.", next = "BACK" },
       },
     },

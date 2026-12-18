@@ -165,7 +165,7 @@ P:NPC {
       lines = { { id = "bll_default", text = "By trusting a man with a lovely smile and a red sash he kept in his pocket instead of on his waist. He was quicker than I gave him credit for and I was drunker than I'd admit, and that's the whole sad tale." } },
       choices = {
         { text = "A thief who smiles is still a thief. He'll answer for it.", next = "BACK", reply = "He will, if I've anything to say about it, and I usually do. Smiles are cheap, and I'll be sure he pays full price for this one.", fx = { align = { honor = 1 } } },
-        { text = "Every blade's fair game. You'll win it back the same way.", next = "BACK", reply = "That's the pirate's answer, and I'm a pirate, so I can hardly argue. I'll have it back by fair means or foul, and foul is quicker.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Every blade's fair game. You'll win it back the same way.", next = "BACK", reply = "A pirate's answer, and I'm a pirate, so I can hardly argue. I'll have it back by fair means or foul, and foul is quicker.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
       choices = {
         { text = "What do you make of the Kirin Tor, then?", next = "op_kirintor" },
         { text = "A daughter's place is with her family and her duty.", next = "BACK", reply = "You sound like my father's letters, and he writes a great many of them. Duty lives under the violet dome, and I'd sooner live where I can see the stars.", fx = { align = { order = 1 } } },
-        { text = "You chose your own course. That's worth any title.", next = "BACK", reply = "Thank you, truly, because Dalaran never once said so. A title is only a pretty word, and the sea doesn't care what I'm called.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "You chose your own course. That's worth any title.", next = "BACK", reply = "Dalaran never once said so, and I'm grateful someone has. A title is only a pretty word, and the sea doesn't care what I'm called.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -232,7 +232,7 @@ P:NPC {
       lines = { { id = "rjc_default", text = "The Baron ruled them salvage and billed them for their own rescue, which is how things are done here. I paid off the cook's fee myself, though, because he made the only decent biscuit south of Westfall." } },
       choices = {
         { text = "Billing rescued sailors is plain robbery.", next = "BACK", reply = "Robbery's a strong word in a pirate port, though I won't say you're wrong. That's why I paid the cook's fee, and why I don't toast the Baron at dinner.", fx = { align = { honor = 1 } } },
-        { text = "Rescue costs ships and blood. Somebody has to pay.", next = "BACK", reply = "That's the Baron's argument, and it isn't a stupid one. Still, I paid the cook's fee myself, so you can tell where my heart sits on it.", fx = { align = { honor = -1 }, learn = { "steamwheedle" } } },
+        { text = "Rescue costs ships and blood. Somebody has to pay.", next = "BACK", reply = "The Baron argues the same, and it isn't a stupid one. Still, I paid the cook's fee myself, so you can tell where my heart sits on it.", fx = { align = { honor = -1 }, learn = { "steamwheedle" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -375,7 +375,7 @@ P:NPC {
       lines = { { id = "xpala_default", text = "They do in Booty Bay, because the rum is the same for everybody and the Bloodsail don't care who they're stabbing. I'd take a paladin on a boarding party any day, so long as you didn't preach at the prisoners." } },
       choices = {
         { text = "Even a Bloodsail prisoner deserves mercy.", next = "BACK", reply = "A paladin to the core, I see, and I'll not mock you for it. Just keep your blade up while you're being merciful, because they won't return the favour.", fx = { align = { light = 1 } } },
-        { text = "I'd save my sermons for the ones worth saving.", next = "BACK", reply = "That's the sense I'd want on a boarding party. Most of them are past saving, and the ones who aren't usually tell you so before the steel comes out.", fx = { align = { light = -1 } } },
+        { text = "I'd save my sermons for the ones worth saving.", next = "BACK", reply = "Sense like that I'd want on a boarding party. Most of them are past saving, and the ones who aren't usually tell you so before the steel comes out.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -403,10 +403,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Sit yerself down, friend, an' I'll pour ye a pinch of the good stuff, if the Bloodsail have left me any." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome! Sit yerself down, friend, an' I'll pour ye a pinch of the good stuff, if the Bloodsail have left me any." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Aye, you again. Speak up, an' then leave me be, because I've crates tae count an' no time for idle chatter." },
     { id = "g_bar", when = { ["not"] = { questDone = TODO_QUEST("Up to Snuff") } }, text = "Aye, what is it? Speak up, friend, because my ears are full of sea salt and my nose is empty, and both have me in a temper." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
+    { id = "g_back", when = { metBefore = true }, text = "Come in, come in! Sit yerself down, and don't lean on that crate, because it's the last one I've got." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, were ye? The Bloodsail took two more crates while ye were off, so ye picked a fine time to come home." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? Aye, well, the Bloodsail steal from us both, so I'll call it a truce if you will." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A {g:son|daughter} of Khaz Modan, in this sweatbox! Come here and let me hear a proper accent before I forget what one sounds like." },
@@ -522,7 +522,7 @@ P:NPC {
     theft_spy = {
       lines = { { id = "ths_default", text = "There's always a spy in the Bay, friend, because the Bloodsail keep a man in every tavern on this coast. I've my suspicions about a few of the faces in here, but I'll keep them to myself until I've proof, since a wrong accusation in this town gets ye thrown in the bay." } },
       choices = {
-        { text = "Find him and hand him to the Bruisers.", next = "BACK", reply = "That's the honest way, and the Bruisers would thank ye for it. I'll not name names till I'm sure, mind, because a wrong guess ends in the harbour.", fx = { align = { order = 1 }, learn = { "bloodsail" } } },
+        { text = "Find him and hand him to the Bruisers.", next = "BACK", reply = "Honest of ye, and the Bruisers would thank ye for it. I'll not name names till I'm sure, mind, because a wrong guess ends in the harbour.", fx = { align = { order = 1 }, learn = { "bloodsail" } } },
         { text = "Find him and feed him lies instead.", next = "BACK", reply = "Ha! Now there's a sly trick if ever I heard one, and I wish I'd thought of it first. Lies cost nothing to feed a spy, and they spoil the whole Bloodsail table.", fx = { align = { order = -1 }, learn = { "bloodsail" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -633,7 +633,7 @@ P:NPC {
         { id = "h_priest", when = { class = "PRIEST" },
           text = "Ye speak so gentle, ye must be a priest. I've asked the Light for my eyes back plenty of times, but it never answers, and I suppose it's busy." },
         { id = "h_seen", when = { ["not"] = { questDone = TODO_QUEST("Keep An Eye Out") }, metBefore = true },
-          text = "Back again! I'd say it's good to see ye, but ye know how that is with me. It's good to hear ye, anyway." },
+          text = "Is that you? I'd say it's good to see ye, but ye know how that is with me. It's good to hear ye, anyway." },
       },
       again = {
         { id = "h_again", text = "Listening's all I'm good for these days, so I'm listening." },
@@ -784,7 +784,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still breathing; you're my favourite sort of customer, the careful sort. What are you after today?" },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still breathing, I see; you're my favourite sort of customer, the careful sort. What are you after today?" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for poisons, then. I'll sell to you, since I sell to anyone, but I'll not explain the labels twice." },
     { id = "g_counter", text = "Shady goods, as the sign says, and I'll never pretend they're anything else. What are you after?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still breathing, so I assume you've been careful with what you bought last time. Good." },
@@ -813,7 +813,7 @@ P:NPC {
       lines = { { id = "x7_cure2_l", text = "Me, and I sleep fine. If you want better, there's a troll at Grom'gol called Kin'weelay who knows the jungle venoms better than any apothecary in Lordaeron ever did, though you'll have to walk past the Horde to ask him." } },
       choices = {
         { text = "Selling both is just good sense.", next = "BACK", reply = "Skindle says the same. I'd rather it were said by someone who doesn't own the building.", fx = { align = { order = -1 } } },
-        { text = "A man who sells cures shouldn't sell the sickness.", next = "BACK", reply = "Maybe so, but if I stopped, the goblins on the docks would sell worse of both.", fx = { align = { order = 1 } } },
+        { text = "A man who sells cures shouldn't sell the sickness.", next = "BACK", reply = "Shouldn't, eh? If I stopped, the goblins on the docks would sell worse of both.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else, Garrett?", next = "BACK" },
       },
     },
@@ -968,7 +968,7 @@ P:NPC {
       lines = { { id = "xpala_default", text = "Vile, and I've never said otherwise. But the Bloodsail would burn this town to the waterline if the Blackwater didn't stop them, and the Blackwater fight a little better with my oil on their blades." } },
       choices = {
         { text = "Some trades can't be justified, whatever the cause.", next = "BACK", reply = "Some can't, and I'm not saying mine can. I'm saying the Bloodsail would burn this town, and I'd rather it was them who drank the poison.", fx = { align = { light = 1 } } },
-        { text = "If it keeps the Bay safe, I can live with it.", next = "BACK", reply = "That's the trade I made with myself too, {class}. You'd be surprised how many of your kind reach the same answer with their eyes closed.", fx = { align = { light = -1 } } },
+        { text = "If it keeps the Bay safe, I can live with it.", next = "BACK", reply = "I made the same trade with myself, {class}. You'd be surprised how many of your kind reach the same answer with their eyes closed.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1027,7 +1027,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" },
           text = "A dwarf, and dwarves always pay on time, which makes you my favorite customer already, friend. What are you looking for?" },
         { id = "h_seen", when = { metBefore = true },
-          text = "Back again, and you've still got money, I hope, because I've got new stock and it's not gonna buy itself." },
+          text = "Hey, sweetheart, you've still got money, I hope, because I've got new stock and it's not gonna buy itself." },
       },
       again = {
         { id = "h_again", text = "Time's tickin', pal, and every minute's a minute I'm not selling." },
@@ -1084,7 +1084,7 @@ P:NPC {
       lines = { { id = "mnb_default", text = "Sure I did, and he said that what happens on the water is the Blackwater's business, and the Blackwater said it was the Bruisers', and the Bruisers asked me to fill out a form in triplicate. I've learned more about Booty Bay's paperwork in a week than about its customers." } },
       choices = {
         { text = "The Baron should protect every merchant in his port.", next = "BACK", reply = "You'd think so, pal, wouldn't ya? But the Baron protects the Baron's merchants, and I'm just new enough to be nobody's merchant yet.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
-        { text = "In a pirate port, you look after yourself.", next = "BACK", reply = "That's the lesson I paid for, sweetheart, and it cost me every copper we had. Now I lock the chest and sleep on top of it.", fx = { align = { order = -1 }, learn = { "steamwheedle" } } },
+        { text = "In a pirate port, you look after yourself.", next = "BACK", reply = "I paid for that lesson, sweetheart, and it cost me every copper we had. Now I lock the chest and sleep on top of it.", fx = { align = { order = -1 }, learn = { "steamwheedle" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

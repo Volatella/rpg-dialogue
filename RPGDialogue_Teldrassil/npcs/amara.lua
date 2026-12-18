@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_active", when = { questActive = TODO_QUEST("The Road to Darnassus") }, text = "Their den lies up the northern path, {class}. The road will not clear itself." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Road to Darnassus") }, text = "The merchants have stopped asking for escorts since you cleared the ambushers. Elune's light on you, {class}." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A fine night for the road, with the moon this high. She watches it with me." },
-    { id = "g_away", when = { away = 14 }, text = "You have been away {away}, and the road has missed a friend. Welcome back to it." },
+    { id = "g_away", when = { away = 14 }, text = "A friend returns to the road after {away}. Welcome back to it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "You were new to the road when you first cleared it for me, and now you carry yourself like a Sentinel. Elune has been generous with you." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I hear there were sharp words with someone in Dolanaar. Settle it, {class}, because a quarrel on the road is how ambushes begin." },
   },
@@ -125,7 +125,7 @@ P:NPC {
         { id = "bs_default", text = "Some of them, gently, in the way priestesses disapprove of things. The High Priestess has never told me to come in from the road, and I take that as her answer." },
       },
       choices = {
-        { text = "Faith should be lived where the danger is.", next = "BACK", reply = "That is what I have always believed, and I am glad to hear it from someone who walks this road too. Elune's light shines best in the dark.", fx = { align = { order = -1 } } },
+        { text = "Faith should be lived where the danger is.", next = "BACK", reply = "I have always believed the same, and I am glad to hear it from someone who walks this road too. Elune's light shines best in the dark.", fx = { align = { order = -1 } } },
         { text = "The Temple's ways exist for good reasons.", next = "BACK", reply = "I honour them, even from out here. I only think the Temple is wherever someone needs it.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK", fx = { learn = { "sisterhood_of_elune" } } },
       },

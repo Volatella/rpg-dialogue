@@ -189,7 +189,7 @@ P:NPC {
         { id = "w_default", text = "Wise? No! But a warrior who can't fight half-cut and half-blind will meet a day when he has to, and better he meets it in my Gauntlet than on a battlefield." },
       },
       choices = {
-        { text = "A clear head wins fights. Not brew.", next = "BACK", reply = "Maybe so, friend, until the day it doesnae. I'll keep pourin' for those who want to find out.", fx = { align = { order = 1 } } },
+        { text = "A clear head wins fights. Not brew.", next = "BACK", reply = "Aye, mebbe, friend, until the day it doesnae. I'll keep pourin' for those who want to find out.", fx = { align = { order = 1 } } },
         { text = "Hah! Fight drunk, fight anything. I like it.", next = "BACK", reply = "Now ye're talkin' like a Barleybrew! Sit down, and I'll tell ye about the time I fought a gnoll in my socks.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -291,7 +291,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Plenty, and they all think a lock is a puzzle to be solved with a fireball. Come back when you can open a door without leaving a scorch mark, and we'll talk." } },
       choices = {
-        { text = "Fine. Finesse over force, then.", next = "BACK", reply = "That's the way, and you'll find doors open easier for it. Come back and show me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fine. Finesse over force, then.", next = "BACK", reply = "Good choice, and you'll find doors open easier for it. Come back and show me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A scorched door opens just as well.", next = "BACK", reply = "So does a broken one, and the guards hear both. Finesse, mage, finesse.", fx = { align = { order = -1 } } },
         { text = "Who are you, really?", next = "who" },
       },
@@ -690,8 +690,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It wasn't, friend; it was peaceful once, like an old friend, and now it's full of murlocs and worse. Your water spirits might know how to cleanse it." } },
       choices = {
-        { text = "A good catch comes from patience, not from luck or tricks.", next = "BACK", reply = "That's the whole of it, friend. The lake rewards the ones who wait, and nobody else.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "I'd throw a bit of blasting powder in and scoop them up.", next = "BACK", reply = "That's how you empty a lake for a generation, friend, and you'll learn nothing from it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A good catch comes from patience, not from luck or tricks.", next = "BACK", reply = "You've got it, friend. The lake rewards the ones who wait, and nobody else.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "I'd throw a bit of blasting powder in and scoop them up.", next = "BACK", reply = "You'd empty a lake for a generation that way, friend, and you'll learn nothing from it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then let's restore it, Matthew. The lake deserves peace.", next = "BACK", reply = "Let's, and I'll fish it every morning until it's peaceful again. Thank you, friend.", fx = { align = { order = 1 } } },
         { text = "The lake's ruined. Fish somewhere else.", next = "BACK", reply = "Somewhere else? There's no other water I'd rather fish. I'll stay with my old friend.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -731,7 +731,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A fair bit, because both are about waiting for the right moment and then not hesitating. The murlocs taught me that, since they hit the line fast and you've got to be faster, or they'll take your rod as well." } },
       choices = {
-        { text = "Patience first, then the strike. I like that.", next = "BACK", reply = "That's the way of it, and you'd make a fair angler. Grab a rod and see.", fx = { align = { order = 1 } } },
+        { text = "Patience first, then the strike. I like that.", next = "BACK", reply = "Just so, and you'd make a fair angler. Grab a rod and see.", fx = { align = { order = 1 } } },
         { text = "I'll stick to fighting. Fish don't fight back.", next = "BACK", reply = "Murlocs do. Mind your fingers.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Matthew.", next = "BACK" },
       },
@@ -744,7 +744,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll find what's breaking your lines.", next = "BACK", reply = "Would you? Then I'll sleep easier, and so will the trout. It was a big one.", fx = { align = { honor = 1 } } },
-        { text = "Let the lake keep its secrets. I've enough to hunt.", next = "BACK", reply = "Fair enough, though I'd like to know. Maybe someday I'll find out myself.", fx = { align = { honor = -1 } } },
+        { text = "Let the lake keep its secrets. I've enough to hunt.", next = "BACK", reply = "Suit yourself, though I'd like to know. Maybe someday I'll find out myself.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Matthew?", next = "BACK" },
       },
     },
@@ -753,7 +753,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "In a way, every morning, when I cast the first line and hope something's still alive down there besides murlocs. My father taught me that a lake has a soul, same as a man, and Everstill's has been troubled since the war came." } },
       choices = {
         { text = "Then I'll pray with you for the lake's healing.", next = "BACK", reply = "That would mean a great deal to me, and maybe to the lake. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A lake has no soul, Matthew. It's only water.", next = "BACK", reply = "Maybe so, friend, but my father would have argued with you. I'll keep my soul and the lake's both.", fx = { align = { light = -1 } } },
+        { text = "A lake has no soul, Matthew. It's only water.", next = "BACK", reply = "Could be, friend, but my father would have argued with you. I'll keep my soul and the lake's both.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Matthew.", next = "BACK" },
       },
     },
@@ -761,7 +761,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Driven back, aye, but not all the way, because they were here before Lakeshire was and they'll be here after. It's the new ones that worry me, the poachers, because they fish like someone's paying them." } },
       choices = {
-        { text = "Leave the old ones in peace. They have their place too.", next = "BACK", reply = "That's how I see it, and the lake was theirs first. The poachers are another matter.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Leave the old ones in peace. They have their place too.", next = "BACK", reply = "I see it the same, and the lake was theirs first. The poachers are another matter.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Clear them all. A murloc is a murloc, Matthew.", next = "BACK", reply = "Quieter, maybe, with the old ones and the poachers both gone. I'm not sure it'd be better.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Matthew.", next = "BACK" },
       },
@@ -872,10 +872,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still not asking for ale! Come up to the counter, friend, and have your pick of today's cheese." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still not asking for ale, I see! Come up to the counter, friend, and have your pick of today's cheese." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bread, cheese and milk, same as always. Buy what you need, and I'll get back to my other customers." },
     { id = "g_default", text = "Bread, cheese, a good cut of meat, and milk. No, not ale; Daniels does the ale." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! And you didn't ask for ale. Light bless you, friend." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, welcome! And you didn't ask for ale. Light bless you, friend." },
     { id = "g_dry", when = { questActive = TODO_QUEST("Dry Times") }, text = "Running Daniels's errand? Then you'll know why everyone keeps asking me for drink, since he's got none." },
   },
 
@@ -912,7 +912,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every warrior thinks so, and they all ask me, and I tell them all the same thing: bread and milk will carry you further than ale. The ones who listen tend to come back, and the ones who don't tend to ask Daniels." } },
       choices = {
-        { text = "Bread and milk, then. I'll fight with a clear head.", next = "BACK", reply = "That's the way, and you'll come back, I'd wager. Milk's on the counter.", fx = { align = { order = 1 } } },
+        { text = "Bread and milk, then. I'll fight with a clear head.", next = "BACK", reply = "Clear heads live longer, and you'll come back, I'd wager. Milk's on the counter.", fx = { align = { order = 1 } } },
         { text = "I'll see Daniels. A warrior needs some courage.", next = "BACK", reply = "He's out, I'm afraid. Come back for bread when you're done.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Wental?", next = "BACK" },
       },
@@ -925,14 +925,14 @@ P:NPC {
       },
       choices = {
         { text = "I'll hunt for the soldiers' stew.", next = "BACK", reply = "That's good of you, and the soldiers will be grateful. Bring it to the back.", fx = { align = { honor = 1 } } },
-        { text = "I'll hunt, but I'll eat the best cuts myself.", next = "BACK", reply = "Fair enough. You'll eat well, and the soldiers will eat stew.", fx = { align = { honor = -1 } } },
+        { text = "I'll hunt, but I'll eat the best cuts myself.", next = "BACK", reply = "Suit yourself. You'll eat well, and the soldiers will eat stew.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Wental.", next = "BACK" },
       },
     },
     xrogue = {
       lines = { { id = "xro_default", text = "Don't tempt me, friend, because I'd be first in line and Bailiff Conacher would be second. The Magistrate's ruled no ale till the road's clear, and I've got to live here after you've gone." } },
       choices = {
-        { text = "Laws are laws. I'll keep to them.", next = "BACK", reply = "That's the spirit, and Conacher will be pleased. Bread and milk, then?", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Laws are laws. I'll keep to them.", next = "BACK", reply = "Conacher will be pleased. Bread and milk, then?", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Rules bend for ale, Wental.", next = "BACK", reply = "Not in this inn, friend, and not today. Sorry.", fx = { align = { honor = -1 } } },
         { text = "Why no ale, then?", next = "noale" },
       },
@@ -940,7 +940,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "Does it now? Well, drink it quick, then, before it notices you. I've had stranger customers this month, though not many, and none of them complained about the cheese." } },
       choices = {
-        { text = "Sorry. I'll keep it to myself.", next = "BACK", reply = "Thank you, friend. The cheese and I appreciate it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Sorry. I'll keep it to myself.", next = "BACK", reply = "Much obliged, friend. The cheese and I appreciate it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A little sourness never killed anyone.", next = "BACK", reply = "No, but it ruins good milk. Drink it quick, please.", fx = { align = { light = -1 } } },
         { text = "Who eats here these days?", next = "eaters" },
       },
@@ -1072,7 +1072,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and with clean cuts on your stems, I'd wager. Come in, and let's see what you've learned." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wipe your boots, if you must come in. I'll teach you what's owed, but I've not forgotten how you've behaved." },
     { id = "g_default", text = "Wipe your boots, please; I've seedlings drying by the door." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Show me your hands, and tell me you've been cutting the stems, not tearing them." },
+    { id = "g_back", when = { metBefore = true }, text = "Come here, dear. Show me your hands, and tell me you've been cutting the stems, not tearing them." },
   },
 
   notice = {
@@ -1109,7 +1109,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Peacebloom for the bruises and silverleaf for the cuts, and a good poultice will have you back on your feet before the healer's finished his prayer. You'd be surprised how many warriors don't know a single plant that could save their life." } },
       choices = {
         { text = "Teach me a few. A warrior should know how to tend wounds.", next = "BACK", reply = "Gladly, and you'll thank me for it. Peacebloom first, then silverleaf.", fx = { align = { order = 1 } } },
-        { text = "That's what healers are for. I'll swing the sword.", next = "BACK", reply = "Then I hope there's always a healer nearby. There usually isn't.", fx = { align = { order = -1 } } },
+        { text = "That's what healers are for. I'll swing the sword.", next = "BACK", reply = "Pray there's always a healer nearby. There usually isn't.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Alma?", next = "BACK" },
       },
     },
@@ -1120,7 +1120,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Briarthorn under the trees and earthroot in the open, and torn-up patches mean boars or gnolls. Your {pet} has been sniffing my peacebloom, {class}, and it's a good nose, because that patch is the best in Lakeshire." },
       },
       choices = {
-        { text = "I'll gather gently and leave the roots.", next = "BACK", reply = "That's the way, and the hills will thank you. Leave a little for next year.", fx = { align = { order = 1 } } },
+        { text = "I'll gather gently and leave the roots.", next = "BACK", reply = "Gently is best, and the hills will thank you. Leave a little for next year.", fx = { align = { order = 1 } } },
         { text = "I'll gather what I need. The hills can regrow.", next = "BACK", reply = "They can, but slower than you'd think. Take what you need, and no more.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Alma.", next = "BACK" },
       },
@@ -1294,7 +1294,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll watch the hills while you build.", next = "BACK", reply = "That's good of you, and the crew will work faster for it. Mind the far bank.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'm not here to mind a bridge, Trent.", next = "BACK", reply = "Fair enough, nobody is but us. I'll keep one eye on the hills myself.", fx = { align = { order = -1 } } },
+        { text = "I'm not here to mind a bridge, Trent.", next = "BACK", reply = "Nobody is but us, I suppose. I'll keep one eye on the hills myself.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Trent.", next = "BACK" },
       },
     },

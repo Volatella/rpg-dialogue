@@ -402,7 +402,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep your hands off my knives; I clean them, and I don't care to clean them twice." },
     { id = "g_default", text = "Knife, steady hand, and no stomach for nonsense. That's all skinning needs, and two of those I can teach." },
     { id = "g_skinner", when = { profession = "Skinning" }, text = "A skinner. Let's see how your cuts are coming along." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and with all your fingers. That's a better record than some of my students keep." },
+    { id = "g_back", when = { metBefore = true }, text = "All ten fingers still attached, I see. That's a better record than some of my students keep." },
   },
 
   notice = {
@@ -701,7 +701,7 @@ P:NPC {
       big = true,
       lines = { { id = "r2_default", text = "I showed him the ledger, and he went away very quietly. Some say I should have helped him look for whatever he lost. I say a bank that bends its rules for a sad story is no bank at all. Wouldn't you agree?" } },
       choices = {
-        { text = "Rules are rules. You were right.", next = "BACK", reply = "Thank you. Not everyone at this counter appreciates a ledger.", fx = { align = { order = 1 } } },
+        { text = "Rules are rules. You were right.", next = "BACK", reply = "At last. Not everyone at this counter appreciates a ledger.", fx = { align = { order = 1 } } },
         { text = "You could have helped him. It costs nothing.", next = "BACK", reply = "It costs time, which I have plenty of, admittedly. I'll consider it, should he come back.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1420,7 +1420,7 @@ P:NPC {
         { id = "h_again3", text = "Yes, dear? I'm only pinning, and I can pin and listen at once." },
       },
       choices = {
-        { text = "A robe should be cut to the wearer, not to the fashion.", next = "BACK", reply = "Thank you. The fashion is mostly dreadful, and the wearer often worse.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A robe should be cut to the wearer, not to the fashion.", next = "BACK", reply = "Precisely. The fashion is mostly dreadful, and the wearer often worse.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Cut every robe the same, and let the buyer make it fit.", next = "BACK", reply = "And then they slouch to hide it. I won't have it, darling.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your robes.", next = "BUSINESS" },
         { text = "What did Lordaeron's mages wear?", next = "court" },
@@ -1567,7 +1567,7 @@ P:NPC {
         { id = "x3_gloves_1", text = "Hands and heads, {class}, are what a gentleman notices first, and I know what a good glove should feel like on the inside. Let me see yours, and tell me honestly: were those bought, made, or taken from someone who no longer needed them?" },
       },
       choices = {
-        { text = "Bought, honestly, from a merchant.", next = "BACK", reply = "Then the merchant cut the thumb too short, which merchants do, and you've been wearing his error with great patience." },
+        { text = "Bought, honestly, from a merchant.", next = "BACK", reply = "The merchant cut the thumb too short, which merchants do, and you've been wearing his error with great patience." },
         { text = "Taken. He didn't need them any more.", next = "BACK", reply = "Then they've had at least two owners, and they fit the second rather better than the first, I suspect.", fx = { trait = { practical = 1 } } },
         { text = "Can you really tell from looking?", next = "x3_gloves2" },
       },
@@ -2956,7 +2956,7 @@ P:NPC {
         { id = "wh_active", when = { questActive = TODO_QUEST("To Steal From Thieves") }, text = "North and east of Refuge Point, as I told you. Kenata keeps to the house, and her whelps work the fields. Bring me all three heads." },
       },
       choices = {
-        { text = "The Alliance will defend them.", next = "BACK", reply = "Then go around the Alliance. I'm told that people of your sort are good at that." },
+        { text = "The Alliance will defend them.", next = "BACK", reply = "Go around the Alliance. I'm told that people of your sort are good at that." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -3602,7 +3602,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr2_default", text = "Greed and a long memory. He's an old Horde warlock who never stopped studying, and he'd rather trade what he knows than take it to the grave. I don't trust him, but I trust his greed, which is steadier. Some say a warlock should stop before a thing like that. Do you?" } },
       choices = {
-        { text = "No. I'll ride it, and it'll know who's master.", next = "BACK", reply = "Then go and ask Mor'zul, and come back and let me look at it. I've only ever read about them.", fx = { align = { light = -1 } } },
+        { text = "No. I'll ride it, and it'll know who's master.", next = "BACK", reply = "Go and ask Mor'zul, and come back and let me look at it. I've only ever read about them.", fx = { align = { light = -1 } } },
         { text = "Perhaps. Some power is better left unridden.", next = "BACK", reply = "There's a thought I don't hear in this hall very often. Keep it, whatever you decide.", fx = { align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -4250,7 +4250,7 @@ P:NPC {
       },
       choices = {
         { text = "Something in between works. Something else.", next = "BACK" },
-        { text = "The wearer, always. You're right.", next = "BACK", reply = "Thank you, dear! Don't tell Angela you said so, or she'll double her prices on you out of spite.", fx = { affinity = 1 } },
+        { text = "The wearer, always. You're right.", next = "BACK", reply = "Oh, dear, don't tell Angela you said so, or she'll double her prices on you out of spite.", fx = { affinity = 1 } },
       },
     },
     x3_needle = {
@@ -4302,7 +4302,7 @@ P:NPC {
       },
       choices = {
         { text = "A tailor should finish every seam, even the ones nobody sees.", next = "BACK", reply = "Thirty years of palace livery taught me that, and so did my sister.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Rush the hidden seams. Only the outside ever matters.", next = "BACK", reply = "Then the whole garment unravels, and you'll wonder what happened.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Rush the hidden seams. Only the outside ever matters.", next = "BACK", reply = "And the whole garment unravels, and you'll wonder what happened.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to sew.", next = "BUSINESS" },
         { text = "Do you hum while you sew? What's the tune?", next = "tune" },
         { text = "Tell me about the other tailors here.", next = "tailors" },
@@ -4353,8 +4353,8 @@ P:NPC {
       big = true,
       lines = { { id = "n2_default", text = "For any who fall and are brought home. The apothecaries would sooner have the bodies for their studies, and they say a shroud is sentiment. I say that anyone who died twice for this city has earned a clean hem. What would you say?" } },
       choices = {
-        { text = "Sew the shroud. They've earned their rest.", next = "BACK", reply = "Thank you. I'll go on doing it, then, with a lighter heart.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead can still serve. Give them to the Society.", next = "BACK", reply = "That's the Society's argument, and it's a tidy one. I'll go on sewing all the same, if it's all one to you.", fx = { align = { light = -1 } } },
+        { text = "Sew the shroud. They've earned their rest.", next = "BACK", reply = "I'll go on doing it, then, with a lighter heart.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The dead can still serve. Give them to the Society.", next = "BACK", reply = "The Society argues just that, and it's a tidy argument. I'll go on sewing all the same, if it's all one to you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

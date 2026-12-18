@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "Kill him cleanly. We're better than he is.", next = "BACK", reply = "Cleanly, then, because you're right that I'd shame that peon by becoming the beast that ate him. Bring me the head, and I'll bury the rest of my anger with it.", fx = { align = { light = 1 } } },
-        { text = "Make him suffer the way that peon did.", next = "BACK", reply = "That's the blood talking, and I know it well, because it's been talking to me every night since. Bring me his head, then, and let the Ravener's last hour be a long one.", fx = { align = { light = -1 } } },
+        { text = "Make him suffer the way that peon did.", next = "BACK", reply = "Your blood is talking, and I know its voice well, because it's been talking to me every night since. Bring me his head, then, and let the Ravener's last hour be a long one.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -229,7 +229,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. Nothing broken? Good, for once I'm glad. Sit, and let me talk to someone who listens." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Something broken? No? Then I have nothing for you." },
     { id = "g_default", text = "Something broken? No? Pity. I'm always looking for practice." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. How disappointing for me." },
+    { id = "g_back", when = { metBefore = true }, text = "Not a single fracture on you, I see. How disappointing for me." },
   },
   notice = {
     { id = "n_wounds", cat = "wounds", when = { durability = { max = 0.3 } },
@@ -310,7 +310,7 @@ P:NPC {
         { id = "g_default2", text = "Should they? Most of them have good reason to fear the dead, and I'm not going to argue them out of it. I'd rather they learned slowly, and I'm in no hurry." },
       },
       choices = {
-        { text = "Fear is fair. Earn their trust, and they'll give it.", next = "BACK", reply = "That's the way of it, and it's kinder advice than I usually get from the living. I have time, which is the one thing the grave gave me in plenty, so I'll mend their bones and let them decide.", fx = { align = { order = 1 } } },
+        { text = "Fear is fair. Earn their trust, and they'll give it.", next = "BACK", reply = "Earned trust, yes, and it's kinder advice than I usually get from the living. I have time, which is the one thing the grave gave me in plenty, so I'll mend their bones and let them decide.", fx = { align = { order = 1 } } },
         { text = "They're allies. They should treat you like one.", next = "BACK", reply = "Allies, yes, on parchment signed in Orgrimmar and Undercity. A grunt who's watched the dead rise against him doesn't read parchment, though, and I'd rather he trusted my hands than a treaty.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -459,7 +459,7 @@ P:NPC {
         { id = "fi_default", text = "One, maybe, or two. But there were more than two, and a brave who dies alone in a field doesn't help anyone, so I climbed. Was that cowardly, do you think?" },
       },
       choices = {
-        { text = "No. Living to fight again is wise.", next = "BACK", reply = "Thank you, because I've been asking myself that every hour I've hung up here. The Earth Mother didn't make me to die in a field for nothing, and I'd like to prove it once I'm down.", fx = { align = { honor = -1 } } },
+        { text = "No. Living to fight again is wise.", next = "BACK", reply = "I needed to hear that, because I've been asking myself that every hour I've hung up here. The Earth Mother didn't make me to die in a field for nothing, and I'd like to prove it once I'm down.", fx = { align = { honor = -1 } } },
         { text = "A tauren should face the beasts, whatever the odds.", next = "BACK", reply = "You're right, and I knew it when I started climbing, which is the worst part. When I'm on the ground again, I'll face them properly, though perhaps not all at once.", fx = { align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -765,22 +765,22 @@ P:NPC {
       lines = { { id = "w5_drivers2_l", text = "I make them something small. A faint warmth in the bell's metal, a stone that glows a little at dusk. It does nothing against arrows. But Okamache says the drivers who carry them sit straighter and watch the hills, and perhaps that is worth more than any rune." } },
       choices = {
         { text = "Tell them the truth. False comfort gets drivers killed.", next = "BACK", reply = "You are right, and I have told them. They buy the charms regardless, and I cannot decide whether that is wisdom or folly.", fx = { align = { honor = 1 } } },
-        { text = "If it makes them braver, let them believe.", next = "BACK", reply = "That is what I tell myself on the nights the wind will not speak to me.", fx = { align = { honor = -1 } } },
+        { text = "If it makes them braver, let them believe.", next = "BACK", reply = "I tell myself so on the nights the wind will not speak to me.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     people = {
       lines = { { id = "p_default", text = "We are the Skyborne, and the Windshapers among us came to the Horde through the Earthen Ring. We owe a debt to the spirits of the wind, and they have gone quiet, so we came down to a world our ancestors left a very long time ago." } },
       choices = {
-        { text = "The Horde is glad to have you.", next = "BACK", reply = "That is generous, and more than some of the grunts have said. I will try to earn it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Strangers from the sky should prove themselves before they're trusted.", next = "BACK", reply = "That is fair, and it is what I would say in your place. I am trying, one enchanted bracer at a time.", fx = { align = { honor = -1 } } },
+        { text = "The Horde is glad to have you.", next = "BACK", reply = "Generous words, and more than some of the grunts have said. I will try to earn it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Strangers from the sky should prove themselves before they're trusted.", next = "BACK", reply = "A fair demand, and it is what I would say in your place. I am trying, one enchanted bracer at a time.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     work = {
       lines = { { id = "w_default", text = "Every blade and boot that leaves this camp goes to someone who will fight with it, and a little enchantment can be the difference between a wound and a grave. Gor'mak makes the steel, and I make it remember it was meant to protect someone." } },
       choices = {
-        { text = "Enchanting serves those who will fight.", next = "BACK", reply = "It does. Every blade I bless might save a life.", fx = { align = { light = 1 } } },
+        { text = "Enchanting serves those who will fight.", next = "BACK", reply = "Every blade I bless might save a life, so I bless them carefully.", fx = { align = { light = 1 } } },
         { text = "Enchanting is just making things shiny.", next = "BACK", reply = "Spoken by someone who has never seen a blade fail.", fx = { align = { light = -1 } } },
         { text = "What does Gor'mak think of you?", next = "gormak" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -812,7 +812,7 @@ P:NPC {
       big = true,
       lines = { { id = "qs_default", text = "Some of my people say we should keep our troubles to ourselves until we understand them. Others say a people alone in a strange land is a people waiting to vanish. What would you tell them?" } },
       choices = {
-        { text = "Stand with the Horde. It honours those who stand with it.", next = "BACK", reply = "That is what I told my brother, and he called me hopeful. I will tell him a stranger agreed.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Stand with the Horde. It honours those who stand with it.", next = "BACK", reply = "I told my brother those very words, and he called me hopeful. I will tell him a stranger agreed.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep your secrets. Allies are useful, not family.", next = "BACK", reply = "A cold counsel, and perhaps a wise one. I will remember both halves of it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -943,7 +943,7 @@ P:NPC {
     caravans = {
       lines = { { id = "c_default", text = "Antivenom, chiefly, because every snake and scorpid between here and Ratchet seems to want a bite of a kodo driver. After that, healing draughts, and after that, something to keep the grunts awake on the night watch." } },
       choices = {
-        { text = "Antivenom saves the caravans.", next = "BACK", reply = "It does. The snakes are relentless.", fx = { align = { light = 1 } } },
+        { text = "Antivenom saves the caravans.", next = "BACK", reply = "The snakes are relentless. So am I.", fx = { align = { light = 1 } } },
         { text = "Poison is more useful than medicine.", next = "BACK", reply = "For some. Mind the bench.", fx = { align = { light = -1 } } },
         { text = "Does Aza'bek's cooking count as poison?", next = "azabek" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1022,7 +1022,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, the one with sense. Good. Stand close; I'll show you a plan worth having." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand back from the sparks." },
     { id = "g_default", text = "Stand back from the sparks, unless you want a new scar to brag about." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Is that blade still holding its edge, or did you come to tell me it broke?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hah, it's the one who bought my blade. Is that blade still holding its edge, or did you come to tell me it broke?" },
   },
   notice = {
     { id = "n_bs", cat = "craft", when = { profession = "Blacksmithing" },
@@ -1061,7 +1061,7 @@ P:NPC {
     gm_obey = {
       lines = { { id = "gmobey_default", text = "Yes. The forge does not forgive a careless hand, and neither do I. Zan'jo questioned everything, and twice it nearly cost him an eye." } },
       choices = {
-        { text = "Discipline keeps the smith alive.", next = "BACK", reply = "It does. And it keeps alive the grunt who carries his work.", fx = { affinity = 1 } },
+        { text = "Discipline keeps the smith alive.", next = "BACK", reply = "Right, and it keeps alive the grunt who carries his work.", fx = { affinity = 1 } },
         { text = "I'll ask about something else now.", next = "BACK" },
       },
     },
@@ -1113,7 +1113,7 @@ P:NPC {
     past = {
       lines = { { id = "p_default", text = "In the camps, under human guards, mending their chains because they'd let no orc near a real forge. When Thrall broke us out I swore I'd never make another chain, and I've kept that oath, so now I make the things that keep chains off us." } },
       choices = {
-        { text = "Then forge well, and let no orc wear chains again.", next = "BACK", reply = "That's the oath, and every blade I make is a piece of it. Lok'tar.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then forge well, and let no orc wear chains again.", next = "BACK", reply = "No chains, ever again; every blade I make is a piece of that oath. Lok'tar.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The humans earned what's coming from your steel.", next = "BACK", reply = "Some of them did, and some are dead already. The Warchief says peace, and I make steel either way.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1577,7 +1577,7 @@ P:NPC {
     hides = {
       lines = { { id = "hi_default", text = "Zhevra, thunder lizard and plainstrider, mostly, and the odd raptor when the hunters are brave. Every hide was a life, so I say a word for each before the blade goes in, and I make sure none of it is wasted." } },
       choices = {
-        { text = "That's the right way to treat the hunt.", next = "BACK", reply = "It is the only way I know. Thank you for seeing it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's the right way to treat the hunt.", next = "BACK", reply = "That is the only way I know. I am glad you see it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hide is a hide. The beast doesn't care anymore.", next = "BACK", reply = "Perhaps not, but I do, and the hide is better for it. Careless hands make careless leather.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1590,7 +1590,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "Soft boots that don't creak, vests that don't shine, and gloves thin enough to feel a bowstring. A scout who is heard is a scout who doesn't come back, and I would rather lose sleep stitching than lose a scout." } },
       choices = {
         { text = "Leather should honor the beast.", next = "BACK", reply = "It should. The Earth Mother watches.", fx = { align = { light = 1 } } },
-        { text = "Leather is just hide. Sell it.", next = "BACK", reply = "Then it will not last.", fx = { align = { light = -1 } } },
+        { text = "Leather is just hide. Sell it.", next = "BACK", reply = "Sell it as hide, and it will not last.", fx = { align = { light = -1 } } },
         { text = "Do they come back to thank you?", next = "scouts_back" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2029,7 +2029,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Only the gnome stuff, mostly, and one time a crate of somebody's fireworks that my cousin was sittin' on. He's fine, his eyebrows came back, and the sender got billed for the eyebrows." } },
       choices = {
         { text = "Then charge them extra. Danger costs.", next = "BACK", reply = "Hazard surcharge, now that's a smart idea, friend! I'll pitch it to the boss and take the credit.", fx = { align = { order = -1 } } },
-        { text = "The rules are the rules. Deliver it like any parcel.", next = "BACK", reply = "That's the Cartel way, sure, and the Cartel pays my wages. Fine, fine, but I'm holdin' it at arm's length.", fx = { align = { order = 1 } } },
+        { text = "The rules are the rules. Deliver it like any parcel.", next = "BACK", reply = "Rules are rules, sure, and the Cartel pays my wages. Fine, fine, but I'm holdin' it at arm's length.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2195,7 +2195,7 @@ P:NPC {
     w5_rivals2 = {
       lines = { { id = "w5_rivals2_l", text = "Gagsprocket sent me a note. It said \"enjoy the dust.\" Liv sent me a crate of powder at cost, which I'm still trying to figure out the angle on. Either she's being nice, which is suspicious, or the crate's gonna blow, which is also suspicious." } },
       choices = {
-        { text = "Open it very slowly, from a long way off.", next = "BACK", reply = "That's the plan, pal. I got a very long stick." },
+        { text = "Open it very slowly, from a long way off.", next = "BACK", reply = "Way ahead of ya, pal. I got a very long stick." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

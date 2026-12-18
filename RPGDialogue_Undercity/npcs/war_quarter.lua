@@ -244,7 +244,7 @@ P:NPC {
         { id = "fzfl_default", text = "So I tell myself, and so I do it, even when the bier is empty and my voice is the only thing in the chapel. If the Light is listening, it hears the names, and if it isn't, well, I've had worse audiences." },
       },
       choices = {
-        { text = "It's listening, Father.", next = "BACK", reply = "Then I hope it's taking notes, because some of those names are hard to spell.", fx = { affinity = 1 } },
+        { text = "It's listening, Father.", next = "BACK", reply = "I hope it's taking notes, because some of those names are hard to spell.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -499,7 +499,7 @@ P:NPC {
       lines = { { id = "te_default", text = "By the plague, by the Lich King's chains, and now by the hatred of the living. Every trial strips away something we didn't need, and what remains is purer for it." } },
       choices = {
         { text = "Suffering has a purpose. I believe that.", next = "BACK", reply = "You've already passed the hardest trial, which is believing it. Hold on to that.", fx = { align = { light = 1 } } },
-        { text = "Suffering is just suffering, Father.", next = "BACK", reply = "Then it will strip you bare and leave nothing behind. I pray you find the purpose in it before then.", fx = { align = { light = -1 } } },
+        { text = "Suffering is just suffering, Father.", next = "BACK", reply = "It will strip you bare and leave nothing behind. I pray you find the purpose in it before then.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -916,8 +916,8 @@ P:NPC {
         { id = "wa_low", when = { maxLevel = 19 }, text = "Later, perhaps. For now learn the sword and shield, because a great weapon in green hands is a long way to swing and a long time to recover, and the Scarlets know it." },
       },
       choices = {
-        { text = "One clean blow beats a dozen pretty ones.", next = "BACK", reply = "That's the whole of it, and you said it shorter than I would have.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd rather two blades and a storm of blows.", next = "BACK", reply = "Then go and talk to Fowler, and may the Dark Lady help you both.", fx = { align = { order = -1 } } },
+        { text = "One clean blow beats a dozen pretty ones.", next = "BACK", reply = "Exactly so, and you said it shorter than I would have.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'd rather two blades and a storm of blows.", next = "BACK", reply = "Talk to Fowler, and may the Dark Lady help you both.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1100,7 +1100,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "That I'm a terrible soldier, and he's right, and I love the miserable old pikeman for saying it! He hasn't smiled since the Second War, but I'm working on him, and I reckon I'll crack him by midsummer." } },
       choices = {
         { text = "Leave him be. Some men have earned their silence.", next = "BACK", reply = "He's earned it, aye, but he's got plenty to spare. I'll leave him a little and take the rest.", fx = { align = { order = 1 } } },
-        { text = "Keep at him. Everyone needs a laugh.", next = "BACK", reply = "That's the spirit! Come and help me crack him; two of us might do it by spring.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Keep at him. Everyone needs a laugh.", next = "BACK", reply = "HA! Yes! Come and help me crack him; two of us might do it by spring.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

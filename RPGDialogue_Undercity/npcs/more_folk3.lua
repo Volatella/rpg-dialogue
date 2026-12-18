@@ -138,8 +138,8 @@ P:NPC {
       big = true,
       lines = { { id = "gone2_1", text = "I keep a tally, on the back of the stall. A mark for each one I've armed, and a second stroke through it if they come back. There are a great many single strokes. Gordon says it's morbid and I should scrape it off. What do you say?" } },
       choices = {
-        { text = "Keep it. Someone should remember them.", next = "BACK", reply = "Then I shall. It's little enough, a chalk mark.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Scrape it off. You sell swords, not graves.", next = "BACK", reply = "Maybe so. I'll think on it, though I expect I'll go on marking.", fx = { align = { light = -1 } } },
+        { text = "Keep it. Someone should remember them.", next = "BACK", reply = "I shall. It's little enough, a chalk mark.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Scrape it off. You sell swords, not graves.", next = "BACK", reply = "You may be right. I'll think on it, though I expect I'll go on marking.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -370,7 +370,7 @@ P:NPC {
       },
       choices = {
         { text = "Paladins, in the Undercity?", next = "d2_buyers2" },
-        { text = "The Bulwark must go through a lot of plate.", next = "BACK", reply = "It does, and Mr. Ellingson says every dent comes back with a story." },
+        { text = "The Bulwark must go through a lot of plate.", next = "BACK", reply = "A great deal, and Mr. Ellingson says every dent comes back with a story." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "Who was it made for?", next = "d2_heavy2" },
-        { text = "It sounds like a monument.", next = "BACK", reply = "It does, rather, and I polish it like one." },
+        { text = "It sounds like a monument.", next = "BACK", reply = "A monument, rather, and I polish it like one." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -463,7 +463,7 @@ P:NPC {
       lines = { { id = "fight_1", key = true, text = "No. I'd just been sworn to the Brill militia when the sickness came, and I never drew my sword. Now I hand armour to people going to the Bulwark, and I stay here with a rag. Sometimes I think I ought to put a suit on and go. Should I?" } },
       choices = {
         { text = "Yes. A man should test himself once.", next = "BACK", reply = "Then I'll confess something. I've a suit set by, in my size. I just haven't told Mr. Ellingson.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "No. Your post is here, and it matters.", next = "BACK", reply = "Thank you. It's easier to hear from a stranger, somehow.", fx = { align = { order = 1 } } },
+        { text = "No. Your post is here, and it matters.", next = "BACK", reply = "It's easier to hear from a stranger, somehow.", fx = { align = { order = 1 } } },
         { text = "Tell me about something else.", next = "BACK" },
       },
     },
@@ -684,7 +684,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The spices are where Eunice put them. You can find them yourself." },
     { id = "g_1", text = "Good day. If Eunice sent you, the answer is that the flour came in this morning and yes, I did sift it." },
     { id = "g_2", when = { profession = "Cooking" }, text = "A cook. You'll want salt, and spice, and somebody to complain to about the price of both, and I'm the man for all three." },
-    { id = "g_3", when = { metBefore = true }, text = "Back again. You must be cooking for a crowd, or burning a great deal." },
+    { id = "g_3", when = { metBefore = true }, text = "More spices, is it? You must be cooking for a crowd, or burning a great deal." },
   },
 
   notice = {
@@ -868,7 +868,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever wonder?", next = "d2_demand2" },
-        { text = "Sounds exhausting.", next = "BACK", reply = "It is, but it pays, and the apothecaries never once dispute a bill." },
+        { text = "Sounds exhausting.", next = "BACK", reply = "Quite, but it pays, and the apothecaries never once dispute a bill." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -952,8 +952,8 @@ P:NPC {
       big = true,
       lines = { { id = "read3_1", text = "They've asked. A polite man in soft boots wanted a weekly list of who buys what. I told him I'd think about it. My customers trust me with their shortages, which is a small trust, but it's mine. What would you have told him?" } },
       choices = {
-        { text = "Yes. The Dark Lady's safety comes first.", next = "BACK", reply = "That's the sensible answer, and I expect I'll give it in the end.", fx = { align = { order = 1 } } },
-        { text = "No. A shopkeeper keeps her customers' secrets.", next = "BACK", reply = "That's the answer I'd like to give. He's coming back on Friday.", fx = { align = { order = -1 } } },
+        { text = "Yes. The Dark Lady's safety comes first.", next = "BACK", reply = "Sensible, and I expect I'll give that answer in the end.", fx = { align = { order = 1 } } },
+        { text = "No. A shopkeeper keeps her customers' secrets.", next = "BACK", reply = "I'd like to give that answer. He's coming back on Friday.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1012,7 +1012,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and you look well. Come in, come in, and have a drink before you go out again." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, dear? Buy what you need, but I'll not be fussing over you today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again, dear. Buy what you need, but I'll not be fussing over you today." },
     { id = "g_1", text = "Come in, pet, and let me look at you. You've not been eating, or whatever it is you do instead." },
     { id = "g_2", when = { race = { "Orc", "Troll", "Tauren" } }, text = "A living one, bless you, and you'll be parched after that lift. I've water that came down from Brill this morning and never went near the canal." },
     { id = "g_3", when = { metBefore = true }, text = "There you are again. I was only saying I hadn't seen you, though I forget to whom." },
@@ -1460,7 +1460,7 @@ P:NPC {
       big = true,
       lines = { { id = "worst2_1", text = "Every time, so far. The zeppelin always comes. The road always opens. Felicia says that proves I'm wrong. I say it only proves it hasn't happened yet. Which of us would you sooner be standing beside when it does?" } },
       choices = {
-        { text = "You. Readiness is never wasted.", next = "BACK", reply = "Thank you. You're the first to say so, and I expect you'll be the last.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "You. Readiness is never wasted.", next = "BACK", reply = "You're the first to say so, and I expect you'll be the last.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Her. Dread is no way to spend eternity.", next = "BACK", reply = "Perhaps not. But I've eternity's worth of thread, and she hasn't.", fx = { align = { order = -1 } } },
         { text = "Let me turn to another matter.", next = "BACK" },
       },
@@ -1959,7 +1959,7 @@ P:NPC {
       big = true,
       lines = { { id = "history3_1", text = "I am, to strangers, for coin. I tell myself a fine blade should be carried, and not left to rust under a fallen roof, and that Lord So-and-so would prefer it. I do not, in truth, know what he would prefer. What is your view of it?" } },
       choices = {
-        { text = "Better carried with honour than left to rust.", next = "BACK", reply = "That is my own argument, and I am relieved to hear it from another mouth.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Better carried with honour than left to rust.", next = "BACK", reply = "My own argument, precisely, and I am relieved to hear it from another mouth.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "You're a well-dressed grave robber, Eliot.", next = "BACK", reply = "{g:Sir|Madam}, I have been called worse by better. But the remark has landed, I admit it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -2195,7 +2195,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come back to scoff, have you? I suppose you're here to tell me guns are loud and unreliable, like the rest." },
     { id = "g_1", text = "Before you say it, yes, they're loud, and no, they don't blow up in your hand if you load them properly." },
     { id = "g_2", when = { class = "HUNTER" }, text = "Bow or gun, hunter? Tell me you shoot. Tell me you don't only pull a string like everyone else in this city." },
-    { id = "g_3", when = { metBefore = true }, text = "Back again. Have you come round to powder yet, or are you still thinking it over?" },
+    { id = "g_3", when = { metBefore = true }, text = "Greetings, {class}. Have you come round to powder yet, or are you still thinking it over?" },
   },
 
   notice = {
@@ -2360,7 +2360,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Coal by the scuttle, full price, and don't take more than you've paid for." },
     { id = "g_1", text = "Good day. Coal's by the scuttle, flux by the tin, and nothing's on account, whoever you are." },
     { id = "g_2", when = { profession = "Blacksmithing" }, text = "A smith. Then you know what you want, and I shan't need to explain flux to you, which is a relief." },
-    { id = "g_3", when = { metBefore = true }, text = "Back again. You burn through coal faster than James does, and he's got the big forge." },
+    { id = "g_3", when = { metBefore = true }, text = "More coal? You burn through coal faster than James does, and he's got the big forge." },
   },
 
   notice = {
@@ -3221,7 +3221,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever found an error?", next = "d2_books2" },
-        { text = "That's a great deal of work.", next = "BACK", reply = "It is, and it's the only work in this hall that nobody can sing their way through." },
+        { text = "That's a great deal of work.", next = "BACK", reply = "A great deal, and the only work in this hall that nobody can sing their way through." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3286,7 +3286,7 @@ P:NPC {
       lines = { { id = "fail_1", text = "They go to the house, and from the house to the Royal Quarter's treasury, less our keep. I enter each in a book with the date and the name. People say I never forget a failed deposit. They are mistaken only in thinking I rely on memory." } },
       choices = {
         { text = "Has anyone ever talked you out of a forfeit?", next = "fail2" },
-        { text = "The book forgets nothing.", next = "BACK", reply = "It does not, and unlike me it cannot be argued with." },
+        { text = "The book forgets nothing.", next = "BACK", reply = "Nothing, and unlike me it cannot be argued with." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

@@ -173,7 +173,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Small jobs, friend, carrying a letter, losing a crate, finding a berth for somebody who'd rather not be asked his name. Never anything that ends up in Stormwind's ears, or so I thought." } },
       choices = {
         { text = "Even a rogue needs lines he won't cross.", next = "BACK", reply = "I had them, friend, I swear I did, and I'd have sworn I'd never cross them. Then somebody waved a fat purse in front of one, and I couldn't see it any more.", fx = { align = { honor = 1 } } },
-        { text = "Every job's just a job. Your mistake was getting caught.", next = "BACK", reply = "That's a cold way to see it, though I'll admit I thought the same a month ago. Getting caught isn't what keeps me up at night, though.", fx = { align = { honor = -1 } } },
+        { text = "Every job's just a job. Your mistake was getting caught.", next = "BACK", reply = "A cold way to see it, though I'll admit I thought the same a month ago. Getting caught isn't what keeps me up at night, though.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, my best patient! You've fewer cuts than last time, so either you're learning or the raptors are getting lazy." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Sit down and bleed quietly, then, and I'll get to you when I get to you." },
     { id = "g_default", text = "Hold still, hold still, is that blood or swamp water? Either way, sit down and let me look." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, mostly! I'll take some of the credit, if you don't mind." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, mostly! I'll take some of the credit, if you don't mind." },
   },
 
   notice = {
@@ -522,7 +522,7 @@ P:NPC {
         { id = "h_again", text = "Is there something more? The herbs on the racks dry slowly, and I have learned to keep their pace." },
       },
       choices = {
-        { text = "An herbalist takes only what the marsh can spare.", next = "BACK", reply = "That is the Kaldorei way, and it is good to hear it in a human harbor.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "An herbalist takes only what the marsh can spare.", next = "BACK", reply = "So the Kaldorei have always taught, and it is good to hear it in a human harbor.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "The swamp is endless. Take everything you can carry.", next = "BACK", reply = "Nothing is endless, as my people learned at great cost. Even the swamp has its limits.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me herbalism.", next = "BUSINESS" },
         { text = "How does a night elf come to live in Menethil?", next = "why" },
@@ -636,7 +636,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you, an' ye've wiped yer boots! Bring yer beast in, an' I'll find it the dry stall at the back." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Leave yer beast an' wait outside, for I've only just swept." },
     { id = "g_default", text = "Wipe yer boots before ye come in, an' yer beast's too, if it has boots." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' muddier than last time. I'll take the beast, but ye can stand outside." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at ye, muddier than last time. I'll take the beast, but ye can stand outside." },
   },
 
   notice = {
@@ -959,7 +959,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you believe him?", next = "sf_believe" },
-        { text = "Every fisherman has a story like that.", next = "sf_believe", reply = "Maybe so, but mine's true, and that's the difference." },
+        { text = "Every fisherman has a story like that.", next = "sf_believe", reply = "Every one of them, but mine's true, and that's the difference." },
       },
     },
     sf_believe = {
@@ -1193,7 +1193,7 @@ P:NPC {
       lines = { { id = "bu_default", text = "The harbor guard, the Mountaineers passin' through tae Dun Algaz, an' fools headed tae Grim Batol wi' more courage than sense. I sell tae all of them, an' I worry about the last lot." } },
       choices = {
         { text = "Sell them your best. Courage deserves good mail.", next = "BACK", reply = "Aye, that's how I see it too, an' I'll fit it maself so the straps dinnae fail. If they're goin' tae Grim Batol, they'll need every link.", fx = { align = { honor = 1 } } },
-        { text = "Fools pay full price. Sell them whatever's on the rack.", next = "BACK", reply = "That's a merchant's answer, an' a cold one. I'll no' send a dwarf intae Grim Batol in shoddy mail just tae make a quick coin.", fx = { align = { honor = -1 } } },
+        { text = "Fools pay full price. Sell them whatever's on the rack.", next = "BACK", reply = "A merchant's answer, an' a cold one. I'll no' send a dwarf intae Grim Batol in shoddy mail just tae make a quick coin.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "grim_batol" } } },
       },
     },

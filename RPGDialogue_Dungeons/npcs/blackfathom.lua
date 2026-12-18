@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "They speak Darnassian?", next = "x6_naga2" },
-        { text = "Highborne, twisted by the sea. That's a dark tale.", next = "BACK", reply = "It is, and darker to hear. They still speak an old, cruel form of our tongue, like a voice from the bottom of a well." },
+        { text = "Highborne, twisted by the sea. That's a dark tale.", next = "BACK", reply = "Darker still to hear. They speak an old, cruel form of our tongue, like a voice from the bottom of a well." },
       },
     },
     x6_naga2 = {

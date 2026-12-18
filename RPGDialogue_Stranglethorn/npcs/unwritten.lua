@@ -365,7 +365,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite friend of de tribe returns! De Zandalar speak well of you, and Rin'wosho always listens to what de Zandalar say." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you come back. De tribe tells me who has earned what, stranger, and today dey have told me nothin' good about you." },
     { id = "g_default", text = "Welcome, welcome! De Zandalar reward dose who fight Hakkar, and Rin'wosho is de one who hands out de rewards, so you want to be friends with me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, friend of de Zandalar! Let me see how much de tribe trusts you now." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, friend of de Zandalar! Let me see how much de tribe trusts you now." },
   },
   notice = {
     { id = "n_goblin", cat = "race", when = { race = "Goblin" },
@@ -865,7 +865,7 @@ P:NPC {
       choices = {
         { text = "Wasn't he angry?", next = "w8_fix2" },
         { text = "Taking his coin and cheating him is still crooked.", next = "w8_fix2", reply = "Maybe it was, kid, and I'll not pretend otherwise.", fx = { align = { order = 1 } } },
-        { text = "Good. A bookmaker who cheats deserves cheating back.", next = "w8_fix2", reply = "That's how I saw it, kid, and I'd do it again.", fx = { align = { order = -1 } } },
+        { text = "Good. A bookmaker who cheats deserves cheating back.", next = "w8_fix2", reply = "Saw it the same way, kid, and I'd do it again.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -982,7 +982,7 @@ P:NPC {
         { id = "xxwar_0", text = "All the time, and that's half the show! Some say I'm stirring up the war for my own amusement. Others say I'm giving the brave a fair shot. What do you think?" },
       },
       choices = {
-        { text = "It's a fair shot for anyone brave enough.", next = "BACK", reply = "That's the spirit! The Arena rewards courage, and the occasional lucky fool.", fx = { align = { order = -1 } } },
+        { text = "It's a fair shot for anyone brave enough.", next = "BACK", reply = "Brave words! The Arena rewards courage, and the occasional lucky fool.", fx = { align = { order = -1 } } },
         { text = "You're making a spectacle of bloodshed.", next = "BACK", reply = "Spectacle? Absolutely! Bloodshed? Only for the clumsy.", fx = { align = { order = 1 } } },
       },
     },
@@ -1009,7 +1009,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, me trusted matey! There's nobody in Booty Bay I'd sooner send after a debt, and that's high praise from an old sea wolf." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. I've jobs for them as keep their word, matey, and I'm not yet sure ye're one of them." },
     { id = "g_default", text = "Ahoy, matey! Ye've the look of someone who can collect a debt and keep {g:his|her} mouth shut after, and old MacKinley's got just the job." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, good, there's always another debt to collect in this town." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, perfect timing, there's always another debt to collect in this town." },
   },
   notice = {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
@@ -1271,7 +1271,7 @@ P:NPC {
         { id = "xxcoward_0", text = "Some say a man ought to fight to the end, and others say living is the whole point. I've argued it with myself every night since. What do you say?" },
       },
       choices = {
-        { text = "Living isn't cowardice. You did what you had to.", next = "BACK", reply = "Thank you. I'll sleep a bit better tonight, I think.", fx = { align = { honor = -1 } } },
+        { text = "Living isn't cowardice. You did what you had to.", next = "BACK", reply = "I'll sleep a bit better tonight, I think.", fx = { align = { honor = -1 } } },
         { text = "A sailor stands by his crew, whatever comes.", next = "BACK", reply = "Aye. That's what I tell myself, too, and it's why I can't sleep.", fx = { align = { honor = 1 } } },
       },
     },
@@ -1437,7 +1437,7 @@ P:NPC {
         { id = "sgh_default", text = "A blood god, the Soulflayer. Long ago, the trolls themselves cast him out, so terrible was his hunger. Now some fool of a high priest wants him back. The Zandalar have come to stop it, and I pray they are enough." },
       },
       choices = {
-        { text = "So do I.", next = "BACK", reply = "Then go to Yojamba Isle and lend them your sword. The night is short.", fx = { affinity = 1 } },
+        { text = "So do I.", next = "BACK", reply = "Go to Yojamba Isle and lend them your sword. The night is short.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2664,7 +2664,7 @@ P:NPC {
       },
       choices = {
         { text = "Warn your buyers. It's the honest thing.", next = "BACK", reply = "Fine, fine. I'll print a warning. Very small print.", fx = { align = { honor = 1 } } },
-        { text = "Mystery sells. Keep it quiet.", next = "BACK", reply = "That's the goblin way! You'd make a fine merchant.", fx = { align = { honor = -1 } } },
+        { text = "Mystery sells. Keep it quiet.", next = "BACK", reply = "Now you're thinkin' like a goblin! You'd make a fine merchant.", fx = { align = { honor = -1 } } },
       },
     },
   },
@@ -2702,7 +2702,7 @@ P:NPC {
       lines = { { id = "w8_sea_a", text = "In long canoes, many nights on open water, with de priests singin' to keep de sea calm. Two canoes did not reach Yojamba, and we do not speak of what took dem." } },
       choices = {
         { text = "Do you know what took them?", next = "w8_sea2" },
-        { text = "I'm sorry for the ones you lost.", next = "BACK", reply = "Thank you, friend. Molthor says dey paid de first price of dis war, and every blade you bring de Hand honours what dey gave." },
+        { text = "I'm sorry for the ones you lost.", next = "BACK", reply = "Dey be remembered, friend. Molthor says dey paid de first price of dis war, and every blade you bring de Hand honours what dey gave." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

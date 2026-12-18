@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my promising student returns. The Altar has been quiet, and I confess I've missed your ambition." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I tolerate you, as one tolerates a draught. Speak, and then go." },
     { id = "g_default", text = "The Altar of Storms receives few visitors, and fewer still who leave the way they came. Speak, and let us see which kind you are." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still whole, with your blood where it belongs. How encouraging." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned, and still whole, with your blood where it belongs. How encouraging." },
     { id = "g_away", when = { away = 14 }, text = "You have been gone {away}. The circle doesn't care, but I confess I noticed." },
     { id = "g_lock_back", when = { metBefore = true, class = "WARLOCK" }, text = "Ah, my student returns, and I do hope you've brought me something red." },
     { id = "g_summit_resolved", when = { class = "WARLOCK", thread = { id = "lock_summit", state = "resolved" } }, text = "The sensible one returns. Still holding everything you've bound, I trust, and nothing more?" },

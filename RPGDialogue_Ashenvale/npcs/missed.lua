@@ -151,7 +151,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend, and here of all places. Come close; I am stronger now, and it is a joy to see a kind face." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. I cannot speak loudly, and I'd rather not speak long, so please, tell me what you need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You came back to me. I cannot speak loudly, and I'd rather not speak long, so please, tell me what you need." },
     { id = "g_default", text = "Oh, a friendly face, here of all places. Come close, please, for I cannot speak loudly any more." },
     { id = "g_illiyana", when = { questActive = TODO_QUEST("Vile Satyr! Dryads in Danger!") }, text = "Illiyana sent you? Dear Illiyana, I knew she would not forget me. Come close, for there is little time." },
     { id = "g_branch", when = { questActive = TODO_QUEST("The Branch of Cenarius") }, text = "Do not stay with me, kind one. Find Geltharis and take back the Branch, for that is all I ask." },

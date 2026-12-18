@@ -21,7 +21,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, and your beast looks well fed and watered. I like you, {class}, so bring it here to the deep trough." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back with that beast, and it looks thirsty. I'll care for it, but I won't say a kind word to you." },
     { id = "g_default", text = "Bring the beast into the shade, and let it drink before you do, because out here the beast comes first." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and your beast's still alive, so you're doing something right." },
+    { id = "g_back", when = { metBefore = true }, text = "Your beast's still alive, I see, so you're doing something right." },
     { id = "g_noon", when = { timeOfDay = "day" }, text = "The sun's high, so keep the beast out of it, or you'll be carrying it home." },
   },
 
@@ -274,7 +274,7 @@ P:NPC {
     sq_quarter = {
       lines = { { id = "sq_quarter_d", text = "Straight to the Warlord, every piece, first thing. He takes what the grunts need and sells me the rest, and I sell it back to them, and everyone pretends that's an efficient way to run a war. It is, more or less, because nobody fights over a dead orc's boots." } },
       choices = {
-        { text = "Order keeps the peace, even over boots.", next = "BACK", reply = "It does. Kargath has enough fights without starting them over the dead.", fx = { affinity = 1 } },
+        { text = "Order keeps the peace, even over boots.", next = "BACK", reply = "Right. Kargath has enough fights without starting them over the dead.", fx = { affinity = 1 } },
         { text = "Let me ask about something different.", next = "BACK" },
       },
     },

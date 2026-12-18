@@ -84,7 +84,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "We burned what was left and sang over the ashes as the elders taught us, but it was hurried, and I fear it was not enough. If your prayers can reach the dead, say one on the road where the wagons fell, because I still feel them watching it." } },
       choices = {
-        { text = "I'll pray on that road, Morin, and stay until they rest.", next = "BACK", reply = "Thank you, friend, and the dead thank you, I hope. I'll stand watch beside you while you pray.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll pray on that road, Morin, and stay until they rest.", next = "BACK", reply = "The dead will be grateful, friend, I hope. I'll stand watch beside you while you pray.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead have had their rites. Watch the living instead.", next = "BACK", reply = "I'll watch the living, as I always do, but the dead still watch me. If you change your mind, you know where the road is.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Morin.", next = "BACK" },
       },
@@ -93,7 +93,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The dwarves, I believe, or the beasts they've driven off their land, for they blast the earth at Bael'dun and the plains shake for miles. A warrior who goes there will find guns waiting, so stay low and strike quickly, and come back to me before you go too deep." } },
       choices = {
-        { text = "I'll scout first, and fight only if I must.", next = "BACK", reply = "Good, and the dwarves won't see you coming, not with all the noise their machines make. Come back with what you find, and we'll decide together.", fx = { align = { order = 1 } } },
+        { text = "I'll scout first, and fight only if I must.", next = "BACK", reply = "Wise. The dwarves won't see you coming, not with all the noise their machines make. Come back with what you find, and we'll decide together.", fx = { align = { order = 1 } } },
         { text = "I'll charge their camp and break them.", next = "BACK", reply = "Their guns will be waiting, as I said, and they will not be kind. Come back alive if you can, and tell me how far you got.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -105,7 +105,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Boots, heavy ones, and the marks of carts dragged north toward Bael'dun, though the beasts came afterward to pick at what was left. Your {pet} can follow a scent where my eyes can't. Let it lead you up the north road, and stay close behind it." },
       },
       choices = {
-        { text = "I'll follow the tracks and judge fairly.", next = "BACK", reply = "Good, and I'll trust your judgement when you come back. The truth is more use to me than another dead dwarf.", fx = { align = { honor = 1 } } },
+        { text = "I'll follow the tracks and judge fairly.", next = "BACK", reply = "I'll trust your judgement when you come back. The truth is more use to me than another dead dwarf.", fx = { align = { honor = 1 } } },
         { text = "Dwarves are guilty enough. I'll hunt them anyway.", next = "BACK", reply = "Guilty, then, as you wanted, and I will never know the truth. I would rather know, friend, before I blame them.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -128,7 +128,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "My road was safer before you walked onto it with that thing beside you, and it hasn't taken its eyes off my wagon since. I'll not stop you, because the Warchief's word is our word now, but I've seen caravans burned, and I can feel the wrong fire in it from here." },
       },
       choices = {
-        { text = "I understand. I'll keep it far from your caravans.", next = "BACK", reply = "Thank you, that's all I'll ask of you. The caravans have suffered enough without that thing frightening the kodo.", fx = { align = { light = 1 } } },
+        { text = "I understand. I'll keep it far from your caravans.", next = "BACK", reply = "That's all I'll ask of you. The caravans have suffered enough without that thing frightening the kodo.", fx = { align = { light = 1 } } },
         { text = "Wrong fire burns your enemies just the same.", next = "BACK", reply = "Burns the grass just as quickly, too. Keep it off my road, and use it where the dwarves are.", fx = { align = { light = -1 } } },
         { text = "What happened to the caravan?", next = "caravan" },
       },
@@ -137,7 +137,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They dig into the hills looking for something old, and they leave the spoil heaped where the grass used to grow. The Earth Mother does not ask much of anyone, but she does ask that we not tear her open for treasure, and the dwarves have never learned that." } },
       choices = {
-        { text = "Then we drive them out openly, with the braves beside us.", next = "BACK", reply = "Then the braves will be glad to go with you, and so will I. Openly, so they know who sent them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then we drive them out openly, with the braves beside us.", next = "BACK", reply = "The braves will be glad to go with you, and so will I. Openly, so they know who sent them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Spoil their dig quietly, and let the hills swallow their work.", next = "BACK", reply = "I'll not ask how you did it, friend. But if their drills start breaking, I'll sleep better than I have all season.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -226,7 +226,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Mend what can be mended, and remember what can't. The dwarves dig at Bael'dun and the goblins dig at their mine, and neither asks the earth's leave, so someone must ask its pardon for them, and someone must make them stop." } },
       choices = {
-        { text = "I would ask its pardon first, and help it heal.", next = "BACK", reply = "Then the earth will thank you, and so will I. If the dwarves had asked even once, we might not be standing here.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I would ask its pardon first, and help it heal.", next = "BACK", reply = "The earth will thank you, and so will I. If the dwarves had asked even once, we might not be standing here.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I would make them stop, and let the earth have them.", next = "BACK", reply = "That's the harder way, and maybe the needed one. Make them stop, then, but let the earth decide what's left of them.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -271,7 +271,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Not quite, I think, because a druid asks the land to mend itself and a priest asks something greater to mend it for them. Both are still asking, though, and I have never thought the land minded who did the asking, so long as it was asked kindly." } },
       choices = {
         { text = "Then we're kin in the asking, Gennia.", next = "BACK", reply = "We are, and it's good to find kin in strange places. Ask kindly, and the land will answer us both.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My prayers don't ask. They command.", next = "BACK", reply = "Then I hope whatever you command is a kind master. The land does not like being commanded, and I suspect your Light doesn't either.", fx = { align = { light = -1 } } },
+        { text = "My prayers don't ask. They command.", next = "BACK", reply = "I hope whatever you command is a kind master. The land does not like being commanded, and I suspect your Light doesn't either.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Gennia.", next = "BACK" },
       },
     },
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "My beast and I share the hunt as equals.", next = "BACK", reply = "As equals is right. The beast will thank you in its way; that is the respect I spoke of, and it is rarer than you would think.", fx = { align = { honor = 1 } } },
-        { text = "I command my beast. That's the way of it.", next = "BACK", reply = "Then I hope it never decides otherwise, child. I would not want to be standing next to you on that day.", fx = { align = { honor = -1 } } },
+        { text = "I command my beast. That's the way of it.", next = "BACK", reply = "I hope it never decides otherwise, child. I would not want to be standing next to you on that day.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -314,7 +314,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Balance needs two things that belong to the world, and the creature standing beside you does not, which the grass knows too, because it's wilting where it stands. I won't turn you away from my fire, but a druid feels a demon like a thorn under the skin, and this one is close." },
       },
       choices = {
-        { text = "I understand. I'll keep it from your students.", next = "BACK", reply = "Thank you, that's kind of you, and my students will rest easier for it. They are young, and they jump at shadows.", fx = { align = { light = 1 } } },
+        { text = "I understand. I'll keep it from your students.", next = "BACK", reply = "That's kind of you, and my students will rest easier for it. They are young, and they jump at shadows.", fx = { align = { light = 1 } } },
         { text = "Then your balance is too narrow for this world.", next = "BACK", reply = "Perhaps it is, and I've wondered that myself on long nights. Still, I'll keep my balance, and you keep that creature close.", fx = { align = { light = -1 } } },
         { text = "What does a druid do, exactly?", next = "druid" },
       },
@@ -428,7 +428,7 @@ P:NPC {
       lines = { { id = "d_default", text = "A druid keeps the balance between growth and decay, and between the wild and the people who live within it. We heal, and we take the shapes of beasts, and sometimes we must let things die." } },
       choices = {
         { text = "Balance means accepting hard things.", next = "BACK", reply = "The hardest thing a druid learns. I'm glad to hear you understand it so young.", fx = { align = { order = 1 } } },
-        { text = "I'd save what I could, balance or not.", next = "BACK", reply = "That's a kind heart speaking, and I would never fault it. But the land sometimes needs things to end, child, and a druid must learn to let them.", fx = { align = { order = -1 } } },
+        { text = "I'd save what I could, balance or not.", next = "BACK", reply = "A kind heart speaks, and I would never fault it. But the land sometimes needs things to end, child, and a druid must learn to let them.", fx = { align = { order = -1 } } },
       },
     },
     xhsham = {
@@ -547,7 +547,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep it bound tightly, Yaw.", next = "BACK", reply = "Good, that's wise, and the beasts will be glad of it. My hawk won't come down while it's near.", fx = { align = { order = 1 } } },
-        { text = "I'll treat it however serves me best.", next = "BACK", reply = "Then I hope what serves you best is never letting it go. If it ever slips loose on these plains, I'll be hunting it.", fx = { align = { order = -1 } } },
+        { text = "I'll treat it however serves me best.", next = "BACK", reply = "I hope what serves you best is never letting it go. If it ever slips loose on these plains, I'll be hunting it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -635,7 +635,7 @@ P:NPC {
       lines = { { id = "yt2_default", text = "A rod and an afternoon on the plains will not make a companion. The first beast that walks beside you is only your lesson. A companion must be chosen, and it must choose you." } },
       choices = {
         { text = "Then I'll wait for the beast that chooses me.", next = "y_road", reply = "The Earth Mother will send it, when you are both ready. Watch for the one that does not run.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll choose the strongest. Choosing is the hunter's right.", next = "y_road", reply = "It is your right, and many hunters use it. But the strongest beast may not stay, and the faithful one always does.", fx = { align = { light = -1 } } },
+        { text = "I'll choose the strongest. Choosing is the hunter's right.", next = "y_road", reply = "Your right, yes, and many hunters use it. But the strongest beast may not stay, and the faithful one always does.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "y_road" },
       },
     },
@@ -698,7 +698,7 @@ P:NPC {
     y_sky = {
       lines = { { id = "ysk_default", text = "I have heard so, and I have seen your people at Camp Gev'rek giving thanks to the wind before they draw. The Earth Mother and the winds are not strangers to each other, I think, so tell me, what do your hunters say over a kill?" } },
       choices = {
-        { text = "We give the kill's thanks to the wind spirits.", next = "y_road", reply = "Then the wind carries it to the Earth Mother, and she hears it all the same. Hunt well beside us.", fx = { affinity = 1 } },
+        { text = "We give the kill's thanks to the wind spirits.", next = "y_road", reply = "The wind carries it to the Earth Mother, and she hears it all the same. Hunt well beside us.", fx = { affinity = 1 } },
         { text = "Nothing. Our spirits have gone quiet.", next = "y_road", reply = "Then say the words of the plains until yours wake again. She will not mind the borrowing.", fx = { trait = { kind = 1 } } },
       },
     },

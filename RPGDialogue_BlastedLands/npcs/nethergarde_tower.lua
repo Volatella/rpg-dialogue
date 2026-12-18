@@ -48,7 +48,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Healing, always, and something against fire, because the Shadowsworn don't fight fair. I'd tell you to carry an elixir of strength as well, but I've seen what the bloodmages put in theirs, and I'll stick to selling you something honest." } },
       choices = {
-        { text = "Preparation wins fights. I'll carry what you recommend.", next = "BACK", reply = "That's the kind of soldier I like to supply, and the kind who comes back up these stairs. Healing first, fire ward second.", fx = { align = { order = 1 } } },
+        { text = "Preparation wins fights. I'll carry what you recommend.", next = "BACK", reply = "You're the kind of soldier I like to supply, and the kind who comes back up these stairs. Healing first, fire ward second.", fx = { align = { order = 1 } } },
         { text = "I don't fight with bottles. Steel is enough.", next = "BACK", reply = "Steel's fine until the Shadowsworn set you alight, and then you'll be glad of a bottle. Take one anyway, for my peace of mind.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "A good many, because the plants here grew up beside the Portal's taint and learned to live with it. The mages downstairs call them corrupted, but I've brewed better salves from Blasted Lands roots than anything that grows in Elwynn." } },
       choices = {
         { text = "Then the land isn't lost. Something good still grows.", next = "BACK", reply = "Something does, though the mages frown when I say so. A thistle that lives beside the Portal is braver than most of the garrison.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Tainted things are tainted. I'd rather not risk it.", next = "BACK", reply = "That's the sensible view, and I'll not blame you for it. I wear two pairs of gloves for the same reason.", fx = { align = { order = 1 } } },
+        { text = "Tainted things are tainted. I'd rather not risk it.", next = "BACK", reply = "Sensible, and I'll not blame you for it. I wear two pairs of gloves for the same reason.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -79,7 +79,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I trust whatever works, and both work, in their way. A soldier with a fever wants a potion, and a soldier who can't sleep beside the Portal wants a priest, and I'd never pretend one could do the other's job." } },
       choices = {
         { text = "Both are gifts, but the Light comes first.", next = "BACK", reply = "The Light's a fine thing, and I'll not argue its place. I only ask it to leave a little room on the shelf for my bottles.", fx = { align = { light = 1 } } },
-        { text = "Well said. Use whatever works and waste no time.", next = "BACK", reply = "That's how a field medic thinks, and it's how I stay useful up here. Whatever keeps the soldiers on their feet.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Well said. Use whatever works and waste no time.", next = "BACK", reply = "A field medic's creed, and it's how I stay useful up here. Whatever keeps the soldiers on their feet.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -117,7 +117,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Mana potions and anything that settles the stomach, mostly, since summoning near the Portal leaves people green for days. I did say keep your demon downstairs, though, and the Watchers on the landing are already reaching for their swords, so buy what you need and walk it back down." },
       },
       choices = {
-        { text = "It stays downstairs, Nina. Rules are rules.", next = "BACK", reply = "Thank you, the Watchers will be grateful, and so will my stomach. The stairs are narrow enough without that thing on them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "It stays downstairs, Nina. Rules are rules.", next = "BACK", reply = "Oh, bless you, the Watchers will be grateful, and so will my stomach. The stairs are narrow enough without that thing on them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "What's mine stays with me, Watchers or no Watchers.", next = "BACK", reply = "The stairs are where you'll drink your potions, then. The Watchers have rules, and so do I.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

@@ -1106,7 +1106,7 @@ P:NPC {
       },
       choices = {
         { text = "Trust the Sentinels. They know the land.", next = "BACK", reply = "Perhaps you are right. I will offer my help, but I will not go alone.", fx = { align = { order = 1 } } },
-        { text = "Go. A forest needs everyone who loves it.", next = "BACK", reply = "Thank you. I needed to hear that, I think.", fx = { align = { order = -1 } } },
+        { text = "Go. A forest needs everyone who loves it.", next = "BACK", reply = "Ishnu-alah. I needed to hear that, I think.", fx = { align = { order = -1 } } },
       },
     },
     ysurprise = {

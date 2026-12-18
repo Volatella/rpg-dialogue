@@ -76,7 +76,7 @@ P:NPC {
     vs_alive2 = {
       lines = { { id = "vsa2_1", text = "Not one, and that is the only victory I have to take with me. As for helping, I ask nothing for the Dark Lady; I ask only that someone tell Monika, and that Vishas stop singing his hymns over the next one on this table." } },
       choices = {
-        { text = "No one deserves that table. I'll see to Vishas.", next = "BACK", reply = "Then I will rest a little easier, if the Forsaken are permitted to rest." },
+        { text = "No one deserves that table. I'll see to Vishas.", next = "BACK", reply = "That lets me rest a little easier, if the Forsaken are permitted to rest." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

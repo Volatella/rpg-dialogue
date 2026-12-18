@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Battlegrounds |cff8a8a8a1.14.0|r
+## Title: RPG Dialogue: Battlegrounds |cff8a8a8a1.15.0|r
 ## Notes: Alterac Valley, Warsong Gulch and Arathi Basin: the people who hold the line between fights.
 ## Author: RPG Dialogue
-## Version: 1.14.0
+## Version: 1.15.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.battlegrounds

@@ -167,7 +167,7 @@ P:NPC {
     council = {
       lines = { { id = "co_default", text = "Elders of the Sentinels and the druids, who see to the forest's laws while Darnassus sees to the city's. The Arch Druid and the High Priestess have the final word, but the Council has the first, and the first is the one most people hear." } },
       choices = {
-        { text = "The forest needs its laws. I'll respect them.", next = "BACK", reply = "Good, and the Council will be glad of it. The forest has kept its own laws longer than any city.", fx = { align = { order = 1 } } },
+        { text = "The forest needs its laws. I'll respect them.", next = "BACK", reply = "The Council will be glad of it. The forest has kept its own laws longer than any city.", fx = { align = { order = 1 } } },
         { text = "A forest has no use for councils.", next = "BACK", reply = "You are new to Teldrassil, {class}. The forest has a great use for them, and so do the Sentinels.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -714,7 +714,7 @@ P:NPC {
     sign = {
       lines = { { id = "si_default", text = "It's a sign she noticed me enough to ignore me, and that's a start. Love is patient, isn't it? I've got a few thousand years to wait." } },
       choices = {
-        { text = "Then keep trying. She may come round yet.", next = "BACK", reply = "Thank you, friend, I knew you would understand! I have three new poems already, and one of them almost rhymes.", fx = { align = { order = -1 } } },
+        { text = "Then keep trying. She may come round yet.", next = "BACK", reply = "I knew you would understand, friend! I have three new poems already, and one of them almost rhymes.", fx = { align = { order = -1 } } },
         { text = "She's said no. Respect it and move on.", next = "BACK", reply = "Perhaps you are right, though it is very hard to hear. I will think about it, after one more poem.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -821,7 +821,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, hello, friend! And hello to your companion! You're both my favorites!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hello. And hello to your companion. I'll look after them, at least." },
     { id = "g_hello", text = "Hello, hello! And hello to whoever's with you, too." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Your companions ask after you, you know." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, hello! Your companions ask after you, you know." },
   },
 
   notice = {

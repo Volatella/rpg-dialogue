@@ -21,7 +21,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, my very best friend, back at last! Come, come, the wine has been waiting for you, and so have I, I confess." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my friend. Back again. Yes, yes, the wine is still here, though perhaps you'd care to pay for it this time." },
     { id = "g_wine", text = "My friend! You have the look of someone who knows a good glass of wine when it's put in front of them." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did my sister treat you well? Tell everyone you meet, and tell them twice." },
+    { id = "g_back", when = { metBefore = true }, text = "My friend! Did my sister treat you well? Tell everyone you meet, and tell them twice." },
     { id = "g_away", when = { away = 14 }, text = "My friend, you've been gone {away}! The wine has aged without you, and I confess it aged rather well, so you must come and taste it." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone round in the city! A silver tongue, my friend, and I could use one like it shouting for the winery." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "There's talk in the square that somebody bought a fine story from you. In my trade we call that salesmanship, but my sister calls it something worse." },
@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Ruin it? It's building it! Every hero who drinks a free Gallina tells ten friends, and those ten pay full price, or so I keep telling Suzetta, who doesn't believe me." } },
       choices = {
         { text = "I'll pay for my bottle, Renato. Your sister deserves fair dealing.", next = "BACK", reply = "Ah, an honest hero! Suzetta will put your name in her good book, which is a very small book.", fx = { align = { honor = 1 } } },
-        { text = "A free bottle's a free bottle. I'll take it gladly.", next = "BACK", reply = "That's the spirit, friend! Tell ten friends, and tell them it was worth every copper.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A free bottle's a free bottle. I'll take it gladly.", next = "BACK", reply = "Wonderful, friend! Tell ten friends, and tell them it was worth every copper.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -200,7 +200,7 @@ P:NPC {
     best_nobles = {
       lines = { { id = "bn_default", text = "Nothing, if you like paying for the label. The House of Nobles would drink vinegar from a gold cup and call it a vintage, and my family would rather sell honest wine to honest people." } },
       choices = {
-        { text = "Honest wine for honest people. Well said.", next = "BACK", reply = "That's the Gallina family motto, friend, or it would be if Suzetta let me have one.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Honest wine for honest people. Well said.", next = "BACK", reply = "The Gallina family motto, friend, or it would be if Suzetta let me have one.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The nobles keep this city running, wine and all.", next = "BACK", reply = "Running it and drinking vinegar while they're at it, friend. I'll pour them something better.", fx = { align = { order = 1 } } },
       },
     },
@@ -301,7 +301,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Nothing that concerns cheese buyers. I make the cheese, Elling sells it, and the rest is our business. Your spirits can keep out." } },
       choices = {
-        { text = "Your business is your own, Elaine. I'll respect that.", next = "BACK", reply = "Thank you. That's more respect than most people manage on these stairs.", fx = { align = { order = 1 } } },
+        { text = "Your business is your own, Elaine. I'll respect that.", next = "BACK", reply = "That's more respect than most people manage on these stairs.", fx = { align = { order = 1 } } },
         { text = "Secrets on the stairs? Someone ought to look.", next = "BACK", reply = "Then they'll find a stockroom and a very cross cheesemaker. I'd not bother.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -370,7 +370,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "My family's business, which is cheese, and a few other things that are none of yours. Let's say we help the kingdom in our own way, and leave it there, shall we?" } },
       choices = {
-        { text = "I'll ask no more. A family's secrets are its own.", next = "BACK", reply = "Thank you. That's the right answer, and the only one I'll accept.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll ask no more. A family's secrets are its own.", next = "BACK", reply = "The right answer, and the only one I'll accept.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If it's lawful, you'd have no reason to hide it.", next = "BACK", reply = "Lawful and quiet aren't opposites, dear. Leave it there.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -479,7 +479,7 @@ P:NPC {
     shipment_contents = {
       lines = { { id = "sc_default", text = "Things for the Gatehouse, which is all the label says and all I need to know. If you need to know more, there's a man in Old Town who'll ask you why." } },
       choices = {
-        { text = "Then I don't need to know.", next = "BACK", reply = "That's the right answer. You'll get along in this shop.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I don't need to know.", next = "BACK", reply = "Right answer. You'll get along in this shop.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I carry things I can't see; I'll look if I like.", next = "BACK", reply = "Look if you like, but you'll answer to the man in Old Town, and he's much less pleasant than I am.", fx = { align = { order = -1 } } },
       },
     },
@@ -561,7 +561,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Coin, mostly, because a bear has no pockets, and you'd be amazed how many of your people reach my counter with nothing but leaves in their hands. Rope, too, because even a druid has to tie something down eventually." } },
       choices = {
         { text = "Fair point. Even a druid needs a little forethought.", next = "BACK", reply = "That's all it takes, friend. A little rope and a little coin.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The land gives me all I need. I'll keep carrying nothing.", next = "BACK", reply = "Then the land had better carry your rope too. I'll be here when you change your mind.", fx = { align = { order = -1 } } },
+        { text = "The land gives me all I need. I'll keep carrying nothing.", next = "BACK", reply = "The land had better carry your rope too. I'll be here when you change your mind.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -570,7 +570,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "For walls, windows and getting out of the places you shouldn't have got into, which is most of them. I sell it to adventurers and burglars alike, and I've stopped asking which is which, because they all say adventurer." } },
       choices = {
         { text = "I'm an adventurer, Thurman, and that's the honest truth.", next = "BACK", reply = "Of course you are, friend, and I'm the King of Stormwind. Here's your rope.", fx = { align = { honor = 1 } } },
-        { text = "Most of us are a bit of both, I reckon.", next = "BACK", reply = "That's the most honest thing anyone's said at this counter all week. Here's your rope.", fx = { align = { honor = -1 } } },
+        { text = "Most of us are a bit of both, I reckon.", next = "BACK", reply = "Most honest thing anyone's said at this counter all week. Here's your rope.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -599,7 +599,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "And food for {pet}, of course, if you're not hunting enough for two. Don't forget it; nobody wants to share a camp with a hungry beast." },
       },
       choices = {
-        { text = "My pet eats before I do, every time.", next = "BACK", reply = "That's a good hunter. Your pet's lucky to have you.", fx = { align = { light = 1 } } },
+        { text = "My pet eats before I do, every time.", next = "BACK", reply = "A good hunter, then. Your pet's lucky to have you.", fx = { align = { light = 1 } } },
         { text = "My pet can hunt its own dinner.", next = "BACK", reply = "It can, friend, but it'll like you better if you feed it.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -964,7 +964,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Gnolls in Redridge, orcs in the Blackrock passes and the Defias in Westfall, and each of them begs for strong arms! Lakeshire's magistrate sends a new notice every week, and every week fewer volunteers answer it." } },
       choices = {
-        { text = "Then I'll answer it. Lakeshire won't be forgotten.", next = "BACK", reply = "That's the spirit, friend! I'll cry your name when the magistrate writes back.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll answer it. Lakeshire won't be forgotten.", next = "BACK", reply = "Bless you, friend! I'll cry your name when the magistrate writes back.", fx = { align = { honor = 1 } } },
         { text = "Notices don't pay much. I'll wait for better work.", next = "BACK", reply = "Better work? Friend, those notices are the work. Lakeshire's waiting.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1152,7 +1152,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the roost, {g:lad|lass}, an' the gryphons know ye now. Tell me where ye're bound, an' I'll pick ye the best of them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ye? Tell me where ye're bound, an' no, before ye ask, I'm human, an' I'll no' explain the name twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need a bird again? Tell me where ye're bound, an' no, before ye ask, I'm human, an' I'll no' explain the name twice." },
     { id = "g_roost", text = "Need a gryphon, {g:lad|lass}? Tell me where you're bound, and I'll tell you if they know the way." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the roost! Good, you've learned not to walk." },
   },
@@ -1205,7 +1205,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Not while the Sanctum's portals only reach the capitals, and not while a portal costs more than a bird. Gryphons have been carrying Alliance riders since the Second War, and I'd like to think some things are too good to be replaced." } },
       choices = {
         { text = "Some traditions are worth keeping, Dungar. Your birds are one.", next = "BACK", reply = "Aye, they are, an' they'll still be flyin' long after the Mage Quarter's portals fizzle out.", fx = { align = { order = 1 } } },
-        { text = "Everything gets replaced in time, even gryphons.", next = "BACK", reply = "Maybe so, but no' in my lifetime, an' no' while I've a roost tae keep.", fx = { align = { order = -1 } } },
+        { text = "Everything gets replaced in time, even gryphons.", next = "BACK", reply = "Mebbe, but no' in my lifetime, an' no' while I've a roost tae keep.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1300,7 +1300,7 @@ P:NPC {
       lines = { { id = "rw_default", text = "Once, no. You walk a road once so you never have to walk it twice. Anyone who walks it twice is just being stubborn, and I don't hold with stubborn." } },
       choices = {
         { text = "Some roads are worth walking twice.", next = "BACK", reply = "Maybe they are, but I've never found one. Fly an' see.", fx = { align = { order = -1 }, trait = { stubborn = 1 } } },
-        { text = "Then I'll fly, and try to keep my breakfast down.", next = "BACK", reply = "That's the spirit! Mind ye lean intae the turns.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then I'll fly, and try to keep my breakfast down.", next = "BACK", reply = "Good! Mind ye lean intae the turns.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
 
@@ -1397,7 +1397,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The same as on anyone, though my brother in Goldshire would claim otherwise, and he claims a lot. A shaman's body is still a body." } },
       choices = {
-        { text = "You measure fairly, Morgan. I trust your work.", next = "BACK", reply = "Thank you. My brother says I measure like a miser, so it's nice to hear it called fair.", fx = { align = { honor = 1 } } },
+        { text = "You measure fairly, Morgan. I trust your work.", next = "BACK", reply = "My brother says I measure like a miser, so it's nice to hear it called fair.", fx = { align = { honor = 1 } } },
         { text = "Your brother may know something. Don't dismiss him.", next = "BACK", reply = "He knows something, I'm sure. Mostly about cutting herbs wrong.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1427,7 +1427,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd say no, politely, and then I'd tell the Watch, less politely, and I'd mention the demon standing in my shop while it was asked. William thinks I'm too strict, but William doesn't live a short walk from the Slaughtered Lamb, and William doesn't have that thing watching him across his own counter." },
       },
       choices = {
-        { text = "You're right to refuse. Some things shouldn't be sold.", next = "BACK", reply = "Thank you. William doesn't live near the Lamb; I do.", fx = { align = { light = 1 } } },
+        { text = "You're right to refuse. Some things shouldn't be sold.", next = "BACK", reply = "William doesn't live near the Lamb; I do.", fx = { align = { light = 1 } } },
         { text = "The Watch can't stop what it doesn't understand, Morgan.", next = "BACK", reply = "It can stop me selling, which is all I'm asking. That's enough.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1436,7 +1436,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Whatever you think you'll need, and then one more for the friend who forgot his. My brother William in Goldshire sells half his stock to soldiers bound for Westfall, and he says it's never enough." } },
       choices = {
-        { text = "I'll carry extra for anyone who needs it.", next = "BACK", reply = "That's the way. Your friends will thank you.", fx = { align = { honor = 1 } } },
+        { text = "I'll carry extra for anyone who needs it.", next = "BACK", reply = "Kindly done. Your friends will thank you.", fx = { align = { honor = 1 } } },
         { text = "I'll carry what I need. Others can buy their own.", next = "BACK", reply = "Your friends will die without, and you'll be sorry. Carry extra.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1467,7 +1467,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "It's far more reliable than my brother, and less reliable than a well-brewed potion. I've never once had a potion refuse to work because I'd been sinning, and I'm not certain the Light can say as much." } },
       choices = {
         { text = "The Light doesn't fail, Morgan. People do.", next = "BACK", reply = "Then I'll take your word for it. The potions are still in stock.", fx = { align = { light = 1 } } },
-        { text = "Then I'll stuff my pack with potions and pray a bit less.", next = "BACK", reply = "That's a sensible paladin. I'll pack them for you.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then I'll stuff my pack with potions and pray a bit less.", next = "BACK", reply = "A sensible paladin. I'll pack them for you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1634,7 +1634,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Twice this year, and both times the thief got stuck halfway, because I had it built narrow on purpose. The Watch found the second one asleep there in the morning, and I let him finish his nap before I called them over." } },
       choices = {
-        { text = "Kind of you. A night's mercy costs nothing.", next = "BACK", reply = "It doesn't, and it got me a very grateful thief. He's paid me back twice.", fx = { align = { light = 1 } } },
+        { text = "Kind of you. A night's mercy costs nothing.", next = "BACK", reply = "Nothing at all, and it got me a very grateful thief. He's paid me back twice.", fx = { align = { light = 1 } } },
         { text = "You should've left him there a week, Harlan.", next = "BACK", reply = "Ha! I thought about it, but the smell would have driven the customers away.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1674,7 +1674,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Merchants' guards, noble houses, men heading to Westfall and men heading north, and none of them say why. I sell fair and ask nothing, but I'd like to know what's coming as much as anyone." } },
       choices = {
         { text = "Whatever comes, the Silver Hand will stand against it.", next = "BACK", reply = "I hope so. I'd sleep better knowing it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Sell to the highest bidder, Harlan. That's how trade works.", next = "BACK", reply = "That's how it works for some. I'll keep trading honestly anyway, and sleep better for it.", fx = { align = { honor = -1 } } },
+        { text = "Sell to the highest bidder, Harlan. That's how trade works.", next = "BACK", reply = "For some it does. I'll keep trading honestly anyway, and sleep better for it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

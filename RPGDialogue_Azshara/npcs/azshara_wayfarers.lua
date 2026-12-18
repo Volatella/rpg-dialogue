@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Oh, it's you! Good, come up. I found the most marvellous fragment yesterday, and you're the only one who'll care." },
     { id = "g_disp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I suppose Sanath let you in again. Don't touch anything, and don't stay long." },
     { id = "g_default", text = "Oh. You came up. The Archmage doesn't usually let visitors past Sanath at the door." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Mind the books, they're older than your kingdom." },
+    { id = "g_back", when = { metBefore = true }, text = "Up the stairs once more? Mind the books, they're older than your kingdom." },
   },
 
   notice = {
@@ -203,7 +203,7 @@ P:NPC {
         { id = "h_again2", text = "I've only just refilled the ink, so take your time." },
       },
       choices = {
-        { text = "Copying them is the only way to keep them safe.", next = "BACK", reply = "That is my belief too. Stone breaks, but a careful copy can outlive us all.", fx = { align = { order = 1 } } },
+        { text = "Copying them is the only way to keep them safe.", next = "BACK", reply = "I believe the same. Stone breaks, but a careful copy can outlive us all.", fx = { align = { order = 1 } } },
         { text = "Some old secrets should be left buried.", next = "BACK", reply = "Perhaps. But that is not for us to decide by breaking them. Excuse me.", fx = { align = { order = -1 } } },
         { text = "What do the inscriptions say?", next = "inscriptions" },
         { text = "Is it dangerous out in the ruins?", next = "danger" },

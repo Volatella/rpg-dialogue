@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "gr3_default", text = "Nests and bones and more raptors than any sane hunter would count, south of Ratchet along the coast. Sunscale, Takk's kin, the big ones with the bright hides. The goblins won't go near it, and the goblins will go near anything for coin." } },
       choices = {
         { text = "Takk? Who's that?", next = "grounds2" },
-        { text = "Raptors with a lair full of silver. I'd go.", next = "BACK", reply = "Then go carefully, {class}. Those raptors like to come down on you from the high rocks." },
+        { text = "Raptors with a lair full of silver. I'd go.", next = "BACK", reply = "Careful, {class}. Those raptors like to come down on you from the high rocks." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

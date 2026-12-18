@@ -36,7 +36,7 @@ P:Pool {
   },
   choices = {
     { text = "Lok'tar.", next = "END", fx = { standing = { crossroads = 1 } } },
-    { text = "The Horde should push the quilboar back hard.", next = "END", reply = "That's the talk. Thork would have you on the wall tonight.", fx = { align = { order = 1 } } },
+    { text = "The Horde should push the quilboar back hard.", next = "END", reply = "Now you're talking. Thork would have you on the wall tonight.", fx = { align = { order = 1 } } },
     { text = "Maybe the Horde should share the Barrens.", next = "END", reply = "Share? With the Razormane? Tell that to the grunts they've buried.", fx = { align = { order = -1 } } },
     { text = "How long have you held the Crossroads?", next = "END", reply = "Since the first palisade went up. I've seen it grow from a camp to a town." },
   },

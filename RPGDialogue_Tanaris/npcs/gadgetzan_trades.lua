@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh, you. The auction's open to everyone, more's the pity. Place your bid and step back." },
     { id = "o_sw_admire", when = { gossip = { topic = "steamwheedle", stance = "admire" } }, text = "I hear you're a fan of the Cartel! Smart customer, and smart customers get the best seats at the auction, figuratively speakin'." },
     { id = "g_default", text = "Buying or selling, friend? Either way the Cartel takes its little slice, and either way I'm happy to see you, because happy auctioneers get better prices." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Something of yours sold while you were out, or it didn't, and either way I've got a listing with your name on it." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey hey! Something of yours sold while you were out, or it didn't, and either way I've got a listing with your name on it." },
   },
 
   notice = {
@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "I auction off anything the Cartel doesn't forbid, friend, and the Cartel only forbids what it can't sell. The troll who consigned it swore it was harmless, the Forsaken who outbid everyone swore it was anything but, and I took fifteen percent from both of them." } },
       choices = {
         { text = "If the Cartel allows the sale, I won't argue with it.", next = "BACK", reply = "A sensible customer, pal, and sensible customers make my favourite kind of money, the quiet, regular kind.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some things belong to the loa, whatever the Cartel says.", next = "BACK", reply = "Then the loa are welcome to come and bid like everybody else, friend, though I'd want to see their coin before I let them near the gavel.", fx = { align = { order = -1 } } },
+        { text = "Some things belong to the loa, whatever the Cartel says.", next = "BACK", reply = "The loa are welcome to come and bid like everybody else, friend, though I'd want to see their coin before I let them near the gavel.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Pelts from beasts that had no business being hunted, eggs from nests that should have hatched, that sort of thing. I don't hunt them, I only sell them. Turn them away and they'd be on a counter in Booty Bay by Tuesday, with someone else keeping the commission." } },
       choices = {
         { text = "Trade's trade. You didn't kill anything yourself.", next = "BACK", reply = "Exactly what I tell myself every night, pal, and most nights I even believe it before the lamp goes out.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "If no one bought them, no one would hunt them.", next = "BACK", reply = "Maybe so, friend, but folks always buy, because that's what folks do, and I'd rather the commission stayed in Gadgetzan.", fx = { align = { light = 1 } } },
+        { text = "If no one bought them, no one would hunt them.", next = "BACK", reply = "Sure, friend, but folks always buy, because that's what folks do, and I'd rather the commission stayed in Gadgetzan.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -328,7 +328,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Too often, because the heat gets into them, and some of the hunters leave them longer than they should. I've buried two this year whose masters never came back from the desert, and I didn't know whether to feel sorry for the beasts or the hunters." } },
       choices = {
-        { text = "Both deserve mourning. I'll pray for them.", next = "BACK", reply = "Thank you, friend, and if you've a prayer to spare for the old Water Company accountant, he could use one too.", fx = { align = { light = 1 } } },
+        { text = "Both deserve mourning. I'll pray for them.", next = "BACK", reply = "Nice of you, friend, and if you've a prayer to spare for the old Water Company accountant, he could use one too.", fx = { align = { light = 1 } } },
         { text = "They're only beasts. You did all you could.", next = "BACK", reply = "I did what I could, pal, and it's kind of you to say, though they still look at me from the back pens like I owe them something.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -517,7 +517,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Only me, friend, and only by accident, and only when I'm working too fast. I teach every student the same thing: measure twice, light once, and stand behind something heavy, because that's the only way to get old in this trade." } },
       choices = {
-        { text = "Good advice. Care keeps everyone safe.", next = "BACK", reply = "That's the lesson, friend, and if you ever take a class, you'll hear it from me about twelve times before lunch.", fx = { align = { order = 1 } } },
+        { text = "Good advice. Care keeps everyone safe.", next = "BACK", reply = "Lesson one, friend, and if you ever take a class, you'll hear it from me about twelve times before lunch.", fx = { align = { order = 1 } } },
         { text = "Risk is the price of progress. Light the fuse.", next = "BACK", reply = "Whoa, whoa, pal, that's the kind of talk that ends with a hole in my roof, so let's measure first and light second, all right?", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -539,7 +539,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Burns, mostly, and the odd broken finger, and once a gnome who blew himself clear over the town wall and landed in a cactus. They all come back, though, and pay for the next lesson, and that's engineers for you: they never learn, and I never run short of students." } },
       choices = {
         { text = "I'll keep bandages ready for your students.", next = "BACK", reply = "Bless you for it, friend, and keep plenty, because I've got three new students this month and none of them read the safety pamphlet.", fx = { align = { light = 1 } } },
-        { text = "They choose the risk. Let them learn from it.", next = "BACK", reply = "That's the spirit, pal, and it's the only lesson in engineering you can't buy, so it comes free with every course.", fx = { align = { light = -1 } } },
+        { text = "They choose the risk. Let them learn from it.", next = "BACK", reply = "Heh, sure, pal, and it's the only lesson in engineering you can't buy, so it comes free with every course.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -710,7 +710,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not much lives in the hills where the ore is, just a few lizards and the odd basilisk, and they move along when I come. I fill the holes back in, mostly, because a rich vein is no good if the next fellow falls into it." } },
       choices = {
-        { text = "Fill every hole. Leave the land as you found it.", next = "BACK", reply = "That's the plan, friend, and not just for the land's sake, because a filled hole doesn't get me sued.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fill every hole. Leave the land as you found it.", next = "BACK", reply = "Every hole, friend, and not just for the land's sake, because a filled hole doesn't get me sued.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Ore is ore. The land can mend itself.", next = "BACK", reply = "Maybe it can, pal, but a fellow fell in one of my holes last spring, and the land didn't pay his medical bill, I did.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -740,7 +740,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "It's hard everywhere, but out here it's hot too, and the sand gets into the tunnels faster than you can clear it. I lost a student last year to a collapse, a good kid, and I've made everyone mine in pairs ever since, whatever it costs in shares." } },
       choices = {
-        { text = "I'll pray for him, and dig carefully.", next = "BACK", reply = "Thank you, friend, and if you dig careful and dig in pairs, he'd say you'd learned the only lesson that matters.", fx = { align = { light = 1 } } },
+        { text = "I'll pray for him, and dig carefully.", next = "BACK", reply = "Appreciate it, friend, and if you dig careful and dig in pairs, he'd say you'd learned the only lesson that matters.", fx = { align = { light = 1 } } },
         { text = "Accidents happen. You can't save everyone.", next = "BACK", reply = "Maybe not, pal, but I can stop sending them down alone, and that's the least a fellow can do for his own kids.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -799,7 +799,7 @@ P:NPC {
     danger = {
       lines = { { id = "d_default", text = "The rock won't hurt you, but the bandits will, because the Wastewanders like a miner who's already done the digging for them. Bring a friend, pal, or dig fast, or both, and split the profits after." } },
       choices = {
-        { text = "I'll dig where I please and fight who comes.", next = "BACK", reply = "That's a warrior's answer, friend, and you'll want to dig quick between fights, because the bandits won't wait for a rest.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll dig where I please and fight who comes.", next = "BACK", reply = "A warrior's answer, friend, so dig quick between fights, because the bandits won't wait for a rest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd sooner sneak in, grab the ore and run.", next = "BACK", reply = "Now there's a plan I can respect, pal, and it's half of how I got rich, though I'll never admit which half.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

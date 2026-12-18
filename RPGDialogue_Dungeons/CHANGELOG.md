@@ -1,5 +1,8 @@
 # RPG Dialogue: Dungeons changelog
 
+## 1.17.0 (2026-12-18): Plain Speech
+- Replies and greetings open in each NPC's own voice instead of stock phrases.
+
 ## 1.16.0 (2026-12-18): Many Mouths
 - Class lines open in each NPC's own voice instead of 'A <class>.'
 

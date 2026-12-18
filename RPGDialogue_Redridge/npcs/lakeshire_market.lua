@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Some of them do, now the cart can't get through from the old orchards every week. A barrel goes soft in the heat if it sits too long, and I've half a mind to ask a mage for a little frost in the cellar, if one ever stayed in Lakeshire long enough." } },
       choices = {
         { text = "I'll chill a barrel or two before I go.", next = "BACK", reply = "Would you really? Then you'll be my favourite customer this month, and there's competition from the man who thought he was king.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My frost is for gnolls, Lamar, not fruit.", next = "BACK", reply = "Fair enough, and the gnolls deserve it more than my apples do. I'll take my chances with the cellar.", fx = { align = { honor = -1 } } },
+        { text = "My frost is for gnolls, Lamar, not fruit.", next = "BACK", reply = "The gnolls deserve it more than my apples do, I'll grant. I'll take my chances with the cellar.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Lamar.", next = "BACK" },
       },
     },
@@ -228,7 +228,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Cages, chains, I couldn't say, and with that thing breathing heat on my anvil I care to know even less. Every bar I have is promised to Verner for the bridge or the watch's blades, so whatever you're building will have to wait until the gnolls are gone." },
       },
       choices = {
-        { text = "The bridge comes first. I'd never take from it.", next = "BACK", reply = "Good, and you'll find me a fair seller once the gnolls are gone. The bridge needs every bar.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The bridge comes first. I'd never take from it.", next = "BACK", reply = "You'll find me a fair seller once the gnolls are gone. The bridge needs every bar.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Promises can be broken for the right coin.", next = "BACK", reply = "Not my promises, friend, and not for any coin. Go and find your iron elsewhere.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Karen.", next = "BACK" },
       },
@@ -292,8 +292,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not lately, since the gnolls took the Rethban seam and most of my miners took fright. Before that, aye, we dug wherever the iron showed, and I'll not pretend anyone asked the hill's permission." } },
       choices = {
-        { text = "A town needs iron. Dig where it's needed and be thankful.", next = "BACK", reply = "That's how I see it, and the town's been grateful enough. Iron makes swords, and swords keep the gnolls on their own side of the hill.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The hills aren't yours to empty. Take only what you need.", next = "BACK", reply = "Maybe so, druid, but the hills have plenty and Lakeshire has none. I'll take what's needed.", fx = { align = { order = -1 } } },
+        { text = "A town needs iron. Dig where it's needed and be thankful.", next = "BACK", reply = "I see it the same, and the town's been grateful enough. Iron makes swords, and swords keep the gnolls on their own side of the hill.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The hills aren't yours to empty. Take only what you need.", next = "BACK", reply = "The hills may not be mine, druid, but they have plenty and Lakeshire has none. I'll take what's needed.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -403,7 +403,7 @@ P:NPC {
       choices = {
         { text = "A shield sold to a guard should never hide a flaw.", next = "BACK", reply = "Never. Every one of those is somebody's life on the wall, and I sleep better knowing they're sound.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Patch the cracked ones with paint and sell them to travellers.", next = "BACK", reply = "And watch some poor traveller die with my mark on his arm? Not from this shop, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Then I'll trust your shields, Kara. Good work.", next = "BACK", reply = "Thank you, and you'll find they don't crack. I strike every one, remember.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll trust your shields, Kara. Good work.", next = "BACK", reply = "You'll find they don't crack. I strike every one, remember.", fx = { align = { honor = 1 } } },
         { text = "My spirits protect me well enough.", next = "BACK", reply = "Maybe they do, but I've never seen a spirit stop a gnoll's axe. The shields will be here if you ever change your mind.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -424,8 +424,8 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not a big one, but a buckler on the arm has saved more throats than any trick I know. The gnolls fight dirty, and a rogue who gets caught in the open needs something between them and a rusty blade." } },
       choices = {
-        { text = "I'll take your advice and carry one.", next = "BACK", reply = "Good, and you'll come home with your throat intact. Pick one off the wall that sits easy on your arm.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A rogue who's caught has already failed.", next = "BACK", reply = "Maybe so, but even good rogues have bad days. A buckler's cheap insurance.", fx = { align = { order = -1 } } },
+        { text = "I'll take your advice and carry one.", next = "BACK", reply = "You'll come home with your throat intact. Pick one off the wall that sits easy on your arm.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A rogue who's caught has already failed.", next = "BACK", reply = "Could be, but even good rogues have bad days. A buckler's cheap insurance.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Kara.", next = "BACK" },
       },
     },
@@ -463,8 +463,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Mine will, if you hold it high and let the edge take the blow, because an orc swings down like he's chopping wood. The Light can keep you standing, but it's the shield that keeps your arm on." } },
       choices = {
-        { text = "I'll stand in front and take the blows for the guard.", next = "BACK", reply = "That's the paladin's way, and the guard will thank you for it. Hold it high.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A shield's for my own skin. The guard can fend for itself.", next = "BACK", reply = "Then the guard's lost a good shield, and you've gained a heavy one. Your choice.", fx = { align = { honor = -1 } } },
+        { text = "I'll stand in front and take the blows for the guard.", next = "BACK", reply = "A true paladin's answer, and the guard will thank you for it. Hold it high.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A shield's for my own skin. The guard can fend for itself.", next = "BACK", reply = "So the guard's lost a good shield, and you've gained a heavy one. Your choice.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Kara.", next = "BACK" },
       },
     },
@@ -614,7 +614,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They steal tackle, nets, catches and the odd boot, and nobody's managed to stop them. If you're quick and quiet, you might creep up on their camps and take some of it back, because the murlocs are poachers and I'd like to see them poached." } },
       choices = {
-        { text = "I'll take back what they stole, Vernon.", next = "BACK", reply = "That's the spirit, and I'd love to see a murloc's face when it finds its stash gone. Bring the rest back to the fishermen it came from.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll take back what they stole, Vernon.", next = "BACK", reply = "Ha, good, and I'd love to see a murloc's face when it finds its stash gone. Bring the rest back to the fishermen it came from.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever I take from them, I'll keep.", next = "BACK", reply = "As much a poacher as they are, friend. Suit yourself.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Vernon?", next = "BACK" },
       },
@@ -635,7 +635,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The same fish and more besides, and they'll take a catch straight off your line if you're slow reeling in. Your {pet} is watching the water like it wants to dive in, {class}, so keep hold of it, because the murlocs bite." },
       },
       choices = {
-        { text = "I'll thin the murlocs so the anglers can fish.", next = "BACK", reply = "Then the anglers will love you, and so will I. Mind the big ones.", fx = { align = { honor = 1 } } },
+        { text = "I'll thin the murlocs so the anglers can fish.", next = "BACK", reply = "The anglers will love you, and so will I. Mind the big ones.", fx = { align = { honor = 1 } } },
         { text = "Fish your own lake, Vernon. I hunt bigger prey.", next = "BACK", reply = "Bigger prey, eh? Then go and find it, and leave me to my hooks.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Vernon.", next = "BACK" },
       },
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "One, last autumn, a young fellow who went out at dusk because that's when the big ones bite. We found his rod and his hat on the shore, and I've kept the rod behind the counter ever since, because I can't sell it and I can't throw it away." } },
       choices = {
-        { text = "I'll say words for him, Vernon, and you keep the rod.", next = "BACK", reply = "Thank you, and I'll keep it behind the counter, as I have. He'd have liked the words.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll say words for him, Vernon, and you keep the rod.", next = "BACK", reply = "I'll keep it behind the counter, as I have. He'd have liked the words.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fools who fish at dusk pay for it. Sell the rod.", next = "BACK", reply = "He was young and he was keen, that's all. I'll not sell it, and that's that.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Vernon.", next = "BACK" },
       },
@@ -801,7 +801,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They steal the meat, not the knives, and it's always the gnolls. They come down from the hills at night and take whatever's hanging in the yard, so if you're a sneak, go and sneak around their camps and see how they like it." } },
       choices = {
-        { text = "I'll take the fight to the gnolls for you.", next = "BACK", reply = "Good, and give them one from me while you're there. They've had enough of my meat.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll take the fight to the gnolls for you.", next = "BACK", reply = "Give them one from me while you're there. They've had enough of my meat.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hang your meat higher. That's not my trouble.", next = "BACK", reply = "Higher? They'd climb a tree for a ham, friend. It's everyone's trouble.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Sherman.", next = "BACK" },
       },
@@ -822,7 +822,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "One arrow behind the shoulder, and none of this hacking at the haunch, because it ruins the meat. Your {pet} looks like a fine hunter, {class}, and I'd wager it knows more about a clean kill than half the men who bring me meat." },
       },
       choices = {
-        { text = "One clean arrow, and nothing wasted.", next = "BACK", reply = "That's the way, and you'll bring me meat I can sell instead of a sack of splinters and bone.", fx = { align = { order = 1 } } },
+        { text = "One clean arrow, and nothing wasted.", next = "BACK", reply = "Good, then you'll bring me meat I can sell instead of a sack of splinters and bone.", fx = { align = { order = 1 } } },
         { text = "As long as it's dead, the meat's good enough.", next = "BACK", reply = "Not to me it isn't. One clean arrow, or bring it somewhere else.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Sherman.", next = "BACK" },
       },
@@ -849,7 +849,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The condors have grown fat on the battlefields, and the bears have moved down toward the lake where the orcs don't go. I've cut tarantulas twice the size they used to be, too, which I'd rather not think about." } },
       choices = {
-        { text = "Then thin the fattened condors. Keep their numbers in check.", next = "BACK", reply = "That's a thought, and the condors would make decent stew if they weren't so stringy. I'll take them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then thin the fattened condors. Keep their numbers in check.", next = "BACK", reply = "Now there's a thought, and the condors would make decent stew if they weren't so stringy. I'll take them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The hills will balance themselves. Let the beasts be.", next = "BACK", reply = "Maybe they will, but I'd rather not wait for the tarantulas to get any bigger.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -900,8 +900,8 @@ P:NPC {
     meat_spider = {
       lines = { { id = "ms_default", text = "Ask Chef Breanna; she puts it in her goulash and the soldiers have never once complained. I don't tell them, and neither should you." } },
       choices = {
-        { text = "They deserve to know what they're eating.", next = "BACK", reply = "Maybe so, but they'd stop eating it, and then they'd starve. I'll keep my mouth shut.", fx = { align = { honor = 1 } } },
-        { text = "Meat is meat, and your secret's safe with me.", next = "BACK", reply = "Good, and Breanna thanks you. Spider's good meat, once you stop thinking about it.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "They deserve to know what they're eating.", next = "BACK", reply = "They might, but they'd stop eating it, and then they'd starve. I'll keep my mouth shut.", fx = { align = { honor = 1 } } },
+        { text = "Meat is meat, and your secret's safe with me.", next = "BACK", reply = "Breanna's grateful. Spider's good meat, once you stop thinking about it.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -964,7 +964,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The ones posted out by Alther's Mill and the ridge past it, and that's not like them, because they always come for supper. I'd go myself, but Chef Breanna would skin me, so I'm asking anyone with a sword." } },
       choices = {
-        { text = "I'll check on them, and bring you word.", next = "BACK", reply = "Thank you, truly, and come back quick, if you can. They always come for supper.", fx = { align = { honor = 1 } } },
+        { text = "I'll check on them, and bring you word.", next = "BACK", reply = "Bless you for it, and come back quick, if you can. They always come for supper.", fx = { align = { honor = 1 } } },
         { text = "Soldiers go missing in war. I'll not chase them.", next = "BACK", reply = "I know, but these are mine. I'll keep asking.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Gretchen?", next = "BACK" },
       },
@@ -984,8 +984,8 @@ P:NPC {
     xrogue = {
       lines = { { id = "xro_default", text = "Would you? There's a whole list, and I've stopped reading it out loud because Breanna cries. Most of them went east toward Render's Valley and never came back down." } },
       choices = {
-        { text = "I'll look for them, Gretchen, as many as I can.", next = "BACK", reply = "Thank you, and bring them home if you can. Breanna would stop crying.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Lost soldiers have lost purses. I'll look.", next = "BACK", reply = "That's a cold way to look at it. Bring them home anyway, purses or not.", fx = { align = { honor = -1 } } },
+        { text = "I'll look for them, Gretchen, as many as I can.", next = "BACK", reply = "Bring them home if you can. Breanna would stop crying.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Lost soldiers have lost purses. I'll look.", next = "BACK", reply = "What a cold way to look at it. Bring them home anyway, purses or not.", fx = { align = { honor = -1 } } },
         { text = "How bad is it for the soldiers?", next = "soldiers_dying" },
       },
     },
@@ -1066,7 +1066,7 @@ P:NPC {
       big = true,
       lines = { { id = "sd_default", fx = { learn = { "blackrock" } }, text = "Some, in the hills, and some just go home and don't come back. Stormwind promised more men, and the magistrate keeps asking, and the Blackrock keep coming whether anyone answers or not." } },
       choices = {
-        { text = "Those who left are deserters. They should be punished.", next = "BACK", reply = "Maybe so, but they're tired and frightened, and some of them are just boys. I can't blame them.", fx = { align = { order = 1 } } },
+        { text = "Those who left are deserters. They should be punished.", next = "BACK", reply = "The law says so, but they're tired and frightened, and some of them are just boys. I can't blame them.", fx = { align = { order = 1 } } },
         { text = "I can't blame a man for going home.", next = "BACK", reply = "Nor can I, and I'll not say otherwise to Breanna. They had mothers too.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

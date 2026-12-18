@@ -86,7 +86,7 @@ P:NPC {
     fail_harder = {
       lines = { { id = "fail_harder_d", text = "A stone in the chest, that is what failure leaves behind. The elements test the heart before they test the hands, and no heart is harder to calm than a frightened one." } },
       choices = {
-        { text = "Then I'll calm my heart first.", next = "BACK", reply = "That is the whole of the lesson, said in a breath." },
+        { text = "Then I'll calm my heart first.", next = "BACK", reply = "The whole of the lesson, said in a breath." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -426,7 +426,7 @@ P:NPC {
     w5_worst2 = {
       lines = { { id = "w5_worst2_l", text = "Bashana took it to the druids, who studied it for three weeks and pronounced it \"a very large centipede\". Three weeks, Private. I could have told them that in the time it took to climb my leg. That is the Cenarion Circle for you." } },
       choices = {
-        { text = "A tactical noise is a perfectly good response.", next = "BACK", reply = "Thank you, Private. You may go far, if you keep away from the dirt piles." },
+        { text = "A tactical noise is a perfectly good response.", next = "BACK", reply = "Well said, Private. You may go far, if you keep away from the dirt piles." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

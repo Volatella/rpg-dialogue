@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You came back from the glades on your own feet, and this season that counts for something." },
     { id = "g_hero", when = { townStanding = { town = "rogmar", min = 55 } }, text = "Make way for this one; Rog'mar owes them blood and remembers it." },
     { id = "g_distrust", when = { townStanding = { town = "rogmar", max = -20 } }, text = "You again. Say what you want, and say it from over there." },
-    { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, and Krol'dok did not rest while you were away, so neither did we." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and Krol'dok did not rest while you were away, so neither did we." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You are stronger than when you first came to Rog'mar, and I can use that strength at Krol'dok, where the ogres will feel the difference before you do." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made someone in Rog'mar back down, and I would rather you saved that for the Twilight's Hammer, because they are the ones who have earned fear." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Rog'mar speaks well of you at more than one fire, and Rog'mar does not speak well of many." },
@@ -482,10 +482,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece, so I was right about you. Sit, if you like." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, so I was right about you. Sit, if you like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand still a moment. I want to see if you've changed since you last annoyed me." },
     { id = "g_default", text = "Stand still a moment, so I can see what you are." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, so I estimated you correctly." },
+    { id = "g_back", when = { metBefore = true }, text = "In one piece again, so I estimated you correctly." },
   },
 
   notice = {
@@ -522,7 +522,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't that risk a war with Farholde?", next = "x8_camp2" },
-        { text = "Holding ground against walls is the orc way.", next = "BACK", reply = "It is, and Krom'rosh is more orc than most." },
+        { text = "Holding ground against walls is the orc way.", next = "BACK", reply = "The orc way, and Krom'rosh is more orc than most." },
       },
     },
     x8_camp2 = {
@@ -580,7 +580,7 @@ P:NPC {
       },
       choices = {
         { text = "You've never fought them?", next = "w9_humans2" },
-        { text = "Never looking up is a fatal habit.", next = "BACK", reply = "It is, and one day the Hammer will teach it to them before I do." },
+        { text = "Never looking up is a fatal habit.", next = "BACK", reply = "Fatal, and one day the Hammer will teach it to them before I do." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -697,7 +697,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, {g:boss-mon|boss-lady}, ya back! Come sit with ol' Tan'jani, mon, and tell me all ya been up to." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it be you again. Ol' Tan'jani be busy, mon, so you make it quick and keep ya hands where I see dem." },
     { id = "g_default", text = "'Ey, {g:boss-mon|boss-lady}, ya come to see ol' Tan'jani?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Ya still got all ya fingers, I see." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, mon! Ya still got all ya fingers, I see." },
   },
 
   notice = {
@@ -916,7 +916,7 @@ P:NPC {
       },
       choices = {
         { text = "Would sturdier spears not serve him better?", next = "x8_tan2" },
-        { text = "A good arm deserves a good point.", next = "BACK", reply = "It does, and Neza's arm gets the best points I make, bent or not." },
+        { text = "A good arm deserves a good point.", next = "BACK", reply = "Neza's arm gets the best points I make, bent or not." },
         { text = "Leave the troll to his rocks. Ask you something else.", next = "BACK" },
       },
     },
@@ -935,7 +935,7 @@ P:NPC {
       },
       choices = {
         { text = "Could it be some kind of enchantment?", next = "x8_cult2" },
-        { text = "A puzzle you can't solve. That must sting.", next = "BACK", reply = "It does. A smith who can't name a metal sleeps badly." },
+        { text = "A puzzle you can't solve. That must sting.", next = "BACK", reply = "Stings like a burn. A smith who can't name a metal sleeps badly." },
       },
     },
     x8_cult2 = {

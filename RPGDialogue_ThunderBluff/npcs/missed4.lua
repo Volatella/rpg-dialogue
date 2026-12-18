@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Steel early makes warriors who fear nothing.", next = "BACK", reply = "Fearing nothing is how my brother died. I want warriors who fear the right things.", fx = { align = { order = -1 } } },
-        { text = "Wood first is the wise way.", next = "BACK", reply = "It is the Ragetotem way, and we are still here to argue about it.", fx = { align = { order = 1 } } },
+        { text = "Wood first is the wise way.", next = "BACK", reply = "The Ragetotem way, and we are still here to argue about it.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
@@ -93,7 +93,7 @@ P:NPC {
     w5_promise2 = {
       lines = { { id = "w5_promise2_l", text = "Losing well is the rarest gift in a warrior. Sark praises the ones who win, and they grow proud and stop learning. I watch the ones who lose and stay standing. In a season or two, she will start winning, and none of them will understand why." } },
       choices = {
-        { text = "You watch the ones the teachers miss.", next = "BACK", reply = "That is the whole of my work. Do not tell Sark. He thinks I am only resting." },
+        { text = "You watch the ones the teachers miss.", next = "BACK", reply = "You have named the whole of my work. Do not tell Sark. He thinks I am only resting." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -209,7 +209,7 @@ P:NPC {
     x7_down2 = {
       lines = { { id = "x7_down2_l", text = "Safer than they were. The Venture Company's machines came close enough last summer that I could hear them from her grave, and the braves of Bloodhoof drove them back toward the Rolling Plains, but the noise still comes on the wind some nights." } },
       choices = {
-        { text = "The dead should rest in quiet. I'm sorry.", next = "BACK", reply = "Thank you. She would have said the dead are patient, and the goblins are not, and patience wins.", fx = { affinity = 1 } },
+        { text = "The dead should rest in quiet. I'm sorry.", next = "BACK", reply = "The Earth Mother hears your kindness. She would have said the dead are patient, and the goblins are not, and patience wins.", fx = { affinity = 1 } },
         { text = "Let me take this another way, Kon.", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
         { id = "xs1", text = "Perhaps. Cairne has sent braves against them, and still they come back with more machines. Is force the only answer you see?" },
       },
       choices = {
-        { text = "Yes. They only understand strength.", next = "BACK", reply = "Then go and show them. I will watch from here.", fx = { align = { light = -1 } } },
+        { text = "Yes. They only understand strength.", next = "BACK", reply = "Show them, then. I will watch from here.", fx = { align = { light = -1 } } },
         { text = "No. We should outlast them, as the land does.", next = "BACK", reply = "A patient thought. My grandmother would like you.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -364,7 +364,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "The spirits are close today, friend, and they're glad you're here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The spirits are close today, {class}. Walk gently, for they're watching you." },
     { id = "g_hi", text = "The spirits are close today, {class}. Walk gently, and you are welcome here." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the rise, friend. It draws some people that way." },
+    { id = "g_back", when = { metBefore = true }, text = "The rise calls you back again, friend. It draws some people that way." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
@@ -690,7 +690,7 @@ P:NPC {
       },
       choices = {
         { text = "War drums keep warriors brave. That's a fine use.", next = "BACK", reply = "Perhaps. I'll make one for the Barrens, then.", fx = { align = { light = -1 } } },
-        { text = "Prayer and council are better than war.", next = "BACK", reply = "That is my heart, too.", fx = { align = { light = 1 } } },
+        { text = "Prayer and council are better than war.", next = "BACK", reply = "My heart says the same.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -949,7 +949,7 @@ P:NPC {
         { id = "x7_hunt2_l", text = "One that ends quickly and wastes nothing. I take the swoop's feathers to the fletchers and the meat to my mother's fire, and I leave the bones for the coyotes, because they have hunted there longer than I have." },
       },
       choices = {
-        { text = "A hunt should waste nothing.", next = "BACK", reply = "That is the Sagewind way, and the Earth Mother's too, I think.", fx = { align = { light = 1 } } },
+        { text = "A hunt should waste nothing.", next = "BACK", reply = "The Sagewinds live by that, and the Earth Mother's too, I think.", fx = { align = { light = 1 } } },
         { text = "A hunter takes what he needs and leaves the rest.", next = "BACK", reply = "Taking only what you need is not the same as using all that you take, but perhaps you have not lived lean winters.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },

@@ -28,7 +28,7 @@ P:NPC {
       },
       choices = {
         { text = "What is it like, flying that far?", next = "x8_fly2" },
-        { text = "A road through the sky is a fine thing to keep.", next = "BACK", reply = "It is, and I keep it gladly. Every rider who lands safely is a thanks to the Earth Mother." },
+        { text = "A road through the sky is a fine thing to keep.", next = "BACK", reply = "I keep it gladly. Every rider who lands safely is a thanks to the Earth Mother." },
         { text = "I'll keep my feet on the ground today. Something else.", next = "BACK" },
       },
     },
@@ -46,7 +46,7 @@ P:NPC {
       },
       choices = {
         { text = "And if the Timbermaw don't trust you?", next = "x8_foot2" },
-        { text = "Making friends to reach a holy place seems fitting.", next = "BACK", reply = "It is, and the Timbermaw remember a kindness as long as they remember a wrong." },
+        { text = "Making friends to reach a holy place seems fitting.", next = "BACK", reply = "Fitting indeed, and the Timbermaw remember a kindness as long as they remember a wrong." },
       },
     },
     x8_foot2 = {
@@ -81,7 +81,7 @@ P:NPC {
     xdream2 = {
       lines = { { id = "xdream2_default", text = "One day, when I am ready. Some here say druids should spend more time in the Dream and less in the world. I think the world needs us more. Where should a druid stand, do you think?" } },
       choices = {
-        { text = "In the world, where people suffer.", next = "BACK", reply = "That is my heart's answer as well.", fx = { align = { order = -1 } } },
+        { text = "In the world, where people suffer.", next = "BACK", reply = "My heart answers the same.", fx = { align = { order = -1 } } },
         { text = "In the Dream, guarding what the world grows from.", next = "BACK", reply = "The elders would agree. Perhaps they see further than I do.", fx = { align = { order = 1 } } },
       },
     },
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they really need guarding?", next = "x8_barrow2" },
-        { text = "Sleeping that long sounds like a kind of death.", next = "BACK", reply = "It is not death, though it can look like it. A sleeper's body is as helpless as a newborn fawn, and so we guard them." },
+        { text = "Sleeping that long sounds like a kind of death.", next = "BACK", reply = "Not death, though it can look like it. A sleeper's body is as helpless as a newborn fawn, and so we guard them." },
       },
     },
     x8_barrow2 = {
@@ -370,7 +370,7 @@ P:NPC {
       lines = { { id = "lore2_default", text = "We do not forget, but we can lose our way, which is worse. An ancient who stands too long in bitter ground drinks the bitterness up through his roots, and in time he remembers only his anger." } },
       choices = {
         { text = "Can such an ancient be brought back?", next = "lore3" },
-        { text = "That sounds like a warning, not a story.", next = "BACK", reply = "It is both, little one. Ancients tell no stories that are not also warnings." },
+        { text = "That sounds like a warning, not a story.", next = "BACK", reply = "Both, little one. Ancients tell no stories that are not also warnings." },
       },
     },
     lore3 = {
@@ -457,7 +457,7 @@ P:NPC {
     outsider = {
       lines = { { id = "out_default", text = "As a seed from another wind, carried far from where it fell. The glade does not ask which banner you march under, only whether you come here to grow or to burn, and so far you have done neither." } },
       choices = {
-        { text = "I came to learn, not to burn anything.", next = "BACK", reply = "Then the glade will learn you in return. Walk gently, and it will make room." },
+        { text = "I came to learn, not to burn anything.", next = "BACK", reply = "The glade will learn you in return. Walk gently, and it will make room." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

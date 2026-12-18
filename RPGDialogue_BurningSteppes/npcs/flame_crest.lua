@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_op_blackrock", when = { gossip = { topic = "blackrock_clan", stance = "redeemable" } }, text = "Vahgruk says ye think some o' the Blackrock could come home. Ye've no' seen them close, have ye, for I have, an' I ran." },
     { id = "g_default", text = "What'll ye be wantin', then? *hic* Pardon me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Ye must like my stories, or my ale, and I'll take either one as a compliment." },
+    { id = "g_back", when = { metBefore = true }, text = "Ha, it's you! Ye must like my stories, or my ale, and I'll take either one as a compliment." },
     { id = "g_found", when = { questDone = TODO_QUEST("Marshal Windsor") }, text = "Ye found him, didn't ye? I told 'em he weren't dead, and nobody listens to old John." },
     { id = "g_away", when = { away = 14 }, text = "Well, I'll be, ye're back after {away} away! *hic* Sit down, for I've a new story, or an old one I've forgot tellin' ye." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've come on a fair way since we last talked, ain't ye? *hic* Ye'll be in my stories one day, an' I'll tell 'em right." },
@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "The worgs aren't to blame. Rend's orcs made them cruel.", next = "BACK", reply = "Aye, ye're right, an' that's the saddest part. The beasts were never the trouble; it's the hands that feed 'em.", fx = { align = { light = 1 } } },
-        { text = "A worg's a worg. I'll kill every one I see.", next = "BACK", reply = "That's the way, an' the worgs'd say the same o' you. Mind the big ones by the altar.", fx = { align = { light = -1 } } },
+        { text = "A worg's a worg. I'll kill every one I see.", next = "BACK", reply = "Aye, an' the worgs'd say the same o' you. Mind the big ones by the altar.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, John.", next = "BACK" },
       },
     },
@@ -332,7 +332,7 @@ P:NPC {
     neutral = {
       lines = { { id = "ne_default", text = "The goblins only care if ye pay, an' who else'd drink with me? I'm nobody's soldier now, friend; sit down and have one, and we'll both forget whose side we're on." } },
       choices = {
-        { text = "One drink, then. Sides can wait until morning.", next = "BACK", reply = "That's the way, friend! *hic* Sit, drink, an' we'll forget the war till sunrise.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "One drink, then. Sides can wait until morning.", next = "BACK", reply = "Now ye're talkin', friend! *hic* Sit, drink, an' we'll forget the war till sunrise.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "I remember whose side I'm on, John.", next = "BACK", reply = "Then ye're wiser than me, an' I'll drink to ye anyway. Sides are for sober folk.", fx = { affinity = -1, align = { order = 1 } } },
       },
     },
@@ -545,7 +545,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I don't see why not, buddy, since Kibler swears his worg pups can find meat under a yard of ash, and meat's not so different from a buried coffer. Let {pet} sniff at this old Dark Iron coin, would you? If its tail wags, I'll know it's the real thing." },
       },
       choices = {
-        { text = "My beast won't dig up the dead for coin, Maxwort.", next = "BACK", reply = "Fair enough, buddy, I'll not push your beast. But if it happens to sniff somethin' shiny, you know where I live.", fx = { align = { light = 1 } } },
+        { text = "My beast won't dig up the dead for coin, Maxwort.", next = "BACK", reply = "No harm askin', buddy, an' I'll not push your beast. But if it happens to sniff somethin' shiny, you know where I live.", fx = { align = { light = 1 } } },
         { text = "If it can find gold, it'll find gold. Show me the coin.", next = "BACK", reply = "Ha! Now you're talkin' my language, friend. The coin comes after the gold, which is how it always works.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Maxwort.", next = "BACK" },
       },
@@ -573,7 +573,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I don't know, buddy, I've never had one try, but I've seen your kind find water in a desert, and gold can't be any harder. The Seven buried their secrets in the ash, and I'd cut a fair share for anyone who could find them faster than my shovel." } },
       choices = {
         { text = "My gifts aren't for treasure-hunting, Maxwort. Find another partner.", next = "BACK", reply = "Your loss, buddy, and probably the Seven's gain. I'll keep shovelin'.", fx = { align = { honor = 1 } } },
-        { text = "A fair share is a fair share. I'll keep my nose open.", next = "BACK", reply = "That's the spirit, friend, and the nose of a natural. A fair share it is, minus commission.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A fair share is a fair share. I'll keep my nose open.", next = "BACK", reply = "Atta buddy, and the nose of a natural too. A fair share it is, minus commission.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -775,7 +775,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "For study, of course, and because my patron wants them kept fresh, very fresh, for reasons he says are scholarly and I'm not paid to question. Frozen eggs don't hatch, you see, which is the only thing that makes collecting them safe, or insurable." } },
       choices = {
         { text = "Dragon eggs for a stranger? Be careful, Tinkee.", next = "BACK", reply = "I am being careful, very careful, pal, I've got three locks on the egg box. It's the patron part I'm less sure about.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Science first. What your patron wants is his own affair.", next = "BACK", reply = "That's how I see it, mostly, on the good days. On the bad days I count the eggs twice.", fx = { align = { light = -1 } } },
+        { text = "Science first. What your patron wants is his own affair.", next = "BACK", reply = "Science first, yes, mostly, on the good days. On the bad days I count the eggs twice.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Tinkee.", next = "BACK" },
       },
     },
@@ -1003,7 +1003,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you, pal. Prices went up, and they went up a little more when you walked in, so buy or move on." },
     { id = "g_default", text = "Supplies in hot demand at rock-bottom prices, pal! Well, rock-bottom for a volcano, and the volcano's not charging rent." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Course you are, sweetheart, everybody runs out of blasting powder up here, and I'm the only one who sells it." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, pal, and blasting powder's gone up twice since! For you, though, I'll only charge the first increase, because loyalty's good for repeat business." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away} without so much as a postcard, pal, and blasting powder's gone up twice since! For you, though, I'll only charge the first increase, because loyalty's good for repeat business." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is somebody up here got taken for a ride, and your name came up. I don't judge, pal, but I do count my coins twice and my fingers once." },
   },
 
@@ -1034,7 +1034,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every crate of it comes up through Searing Gorge, past more Dark Irons than you'd believe, and each cart I lose goes on the price of the rest. And don't let {pet} chew on the blasting powder, sweetheart; the last beast that tried it learned to fly, very briefly." },
       },
       choices = {
-        { text = "A fair price for a hard road. I'll pay it.", next = "BACK", reply = "That's the spirit, and a customer like you keeps the carts runnin'. Shot's on the counter.", fx = { align = { honor = 1 } } },
+        { text = "A fair price for a hard road. I'll pay it.", next = "BACK", reply = "Music to my ears, and a customer like you keeps the carts runnin'. Shot's on the counter.", fx = { align = { honor = 1 } } },
         { text = "I'll loot my shot off the Dark Iron dead, thanks.", next = "BACK", reply = "Free shot off the dead, eh? Smart, and cheap, and I hate it, but I'll admit it's good business.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Yuka.", next = "BACK" },
       },
@@ -1073,7 +1073,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Could it? Maybe, but then I'd owe a demon a favour, and from the way yours is lookin' at me it already thinks I do. The Screwspigots don't owe anybody anything, least of all somethin' that charges in souls, so find Ribbly yourself, pal, and keep that thing out of the family business." },
       },
       choices = {
-        { text = "Then I'll find him myself, no demons involved.", next = "BACK", reply = "Good, and I'll take your word on it. Leave the imp outside, pal.", fx = { align = { light = 1 } } },
+        { text = "Then I'll find him myself, no demons involved.", next = "BACK", reply = "Sounds good, and I'll take your word on it. Leave the imp outside, pal.", fx = { align = { light = 1 } } },
         { text = "Use every tool you've got, Yuka. Demons included.", next = "BACK", reply = "Demons, pal? I've got enough debts without owin' something that lives in a fire. No, thanks.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1091,7 +1091,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Only near the stock, friend, because one spark in the wrong place and Flame Crest gets a new crater and I get a new shop. Otherwise I'd sell to a shaman as happily as anybody, since your coin spends like everybody's, and my dear brother Ribbly never paid me in anything but excuses." } },
       choices = {
-        { text = "I'll keep my lightning to myself in here, Yuka.", next = "BACK", reply = "Thank you, pal, my stock and my eyebrows both appreciate it. Have a look around.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my lightning to myself in here, Yuka.", next = "BACK", reply = "Appreciate it, pal, my stock and my eyebrows both. Have a look around.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If your stock can't take a spark, that's your trouble.", next = "BACK", reply = "It's everybody's trouble when it blows, pal, and you'd be standin' right next to it. Keep it to yourself.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1294,7 +1294,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I reckon they smell the wolves on you, friend, since your people ride 'em, and a pup knows its betters by the smell. These are Blackrock worgs, though, bred mean by Rend's handlers, so if you can gentle one with a look, I'll want to know how you do it and what you'd charge to teach it." } },
       choices = {
         { text = "Pups taken from their pack shouldn't be sold, Kibler.", next = "BACK", reply = "They'd end up worse with the orcs, friend. I'm the best thing that happens to 'em.", fx = { align = { honor = 1 } } },
-        { text = "A pup's a pup. Sell them to whoever pays.", next = "BACK", reply = "That's the market, friend, and the market loves a worg pup. Opus agrees.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A pup's a pup. Sell them to whoever pays.", next = "BACK", reply = "Now you're speakin' market, friend, and the market loves a worg pup. Opus agrees.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1514,7 +1514,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "To sell it, of course, to someone like me, for more than it is worth to anyone but me. Your kind have picked over the ruins of Quel'Thalas since the Scourge came through, so I know exactly what you are, and I pay accordingly." } },
       choices = {
         { text = "I'd sooner see them returned to your people.", next = "BACK", reply = "Returned to whom? My people are scattered, and most of them are dead. But I thank you for the thought.", fx = { align = { honor = 1 } } },
-        { text = "Then we understand each other. Name your price.", next = "BACK", reply = "Then we do, and I will pay what it is worth to me, which is a great deal. Bring me what you find.", fx = { align = { honor = -1 } } },
+        { text = "Then we understand each other. Name your price.", next = "BACK", reply = "We do, and I will pay what it is worth to me, which is a great deal. Bring me what you find.", fx = { align = { honor = -1 } } },
         { text = "Let's leave that there.", next = "BACK" },
       },
     },
@@ -1627,7 +1627,7 @@ P:NPC {
     priest = {
       lines = { { id = "pr_default", text = "Your Light warms, and I am not cold, I am starving. Keep your prayers for the dying; I am only diminished, and that is worse." } },
       choices = {
-        { text = "The offer stands, Mathredis.", next = "BACK", reply = "It is kind of you, and I will not refuse it forever. But not today.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The offer stands, Mathredis.", next = "BACK", reply = "You are kind to keep it open, and I will not refuse it forever. But not today.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then I'll save my prayers for someone who wants them.", next = "BACK", reply = "Then save them, and I will not miss them. We understand each other.", fx = { align = { light = -1 } } },
         { text = "As you wish.", next = "BACK" },
       },
@@ -1698,7 +1698,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, friend! The riders know you now, and so do I. Climb up, and I'll send you home on the strongest one." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The riders will carry you because you wear the Horde's colours, but I will not pretend to like it." },
     { id = "g_default", text = "Lok'tar, {class}. Do you need a rider, or are you lost?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The riders are rested, and so am I, almost, though I still cough up black every morning from the ash." },
+    { id = "g_back", when = { metBefore = true }, text = "You return. The riders are rested, and so am I, almost, though I still cough up black every morning from the ash." },
   },
 
   notice = {
@@ -1759,7 +1759,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep them apart, as you do.", next = "BACK", reply = "That's wise. Nobody gets eaten, and I don't have to write to Orgrimmar explaining where a wind rider went.", fx = { align = { order = 1 } } },
-        { text = "Let them settle it themselves. That's how the wild works.", next = "BACK", reply = "That's how you lose a wolf, hunter. I've seen a wind rider take one off the rocks here and drop the pieces on the goblins' roof. Keep them apart.", fx = { align = { order = -1 } } },
+        { text = "Let them settle it themselves. That's how the wild works.", next = "BACK", reply = "Do that and you'll lose a wolf, hunter. I've seen a wind rider take one off the rocks here and drop the pieces on the goblins' roof. Keep them apart.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1767,7 +1767,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "A mage who has flown over this valley spends fire more carefully. You see how far the Blackrock reach, right to the edge of the mountain, and how few of us hold Flame Crest." } },
       choices = {
-        { text = "Careful fire wins wars. I'll remember that.", next = "BACK", reply = "It does. Every mage I've flown out of here who burned through his mana in the first camp came back strapped across the saddle.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Careful fire wins wars. I'll remember that.", next = "BACK", reply = "Remember it well. Every mage I've flown out of here who burned through his mana in the first camp came back strapped across the saddle.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll burn every Blackrock between here and the Spire.", next = "BACK", reply = "The Spire's a long way off, mage, and you'll burn out first. I hope I'm wrong.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1779,7 +1779,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and they've no Thrall to tell them no, and a demon at your side on this perch looks exactly like one of theirs from the air. Keep it on a short chain while you're at Flame Crest, so nobody mistakes you for one of Rend's and puts a spear through you both." },
       },
       choices = {
-        { text = "I'll never kneel the way Rend's casters do. Mark that.", next = "BACK", reply = "Good, and I'll take your word on it. The riders will too.", fx = { align = { light = 1 } } },
+        { text = "I'll never kneel the way Rend's casters do. Mark that.", next = "BACK", reply = "I'll mark it, and I'll take your word on it. The riders will too.", fx = { align = { light = 1 } } },
         { text = "Rend's casters have power worth learning from.", next = "BACK", reply = "They have power, and they've paid for it in their souls. Learn carefully, if you must.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Vahgruk.", next = "BACK" },
       },

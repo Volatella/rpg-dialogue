@@ -20,11 +20,11 @@ P:NPC {
     { id = "o_cairne_soft", when = { opinion = { cairne = "soft" } }, text = "I hear you've been telling people the Chieftain has grown soft. I write down who says that, you know, and I write down who they say it to." },
     { id = "o_sylv_trust", when = { gossip = { topic = "sylvanas", stance = "trust" } }, text = "They tell me you'd trust the Dark Lady with the Horde. I'd very much like to know what you've seen of her that I haven't." },
     { id = "g_hi", text = "Sit if you like, but keep your voice low. Everyone on this mesa listens for a living." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Good, I had a question I meant to ask someone who travels." },
+    { id = "g_back", when = { metBefore = true }, text = "Traveller, welcome; I had a question I meant to ask someone who travels." },
     { id = "g_comp", when = { questActive = TODO_QUEST("Compendium of the Fallen") }, text = "The Compendium is in the monastery's library wing, if the Scarlet zealots haven't burned it for being too honest." },
     { id = "g_comp_done", when = { questDone = TODO_QUEST("Compendium of the Fallen") }, text = "I've read the Compendium twice now, and I sleep worse for it, which is how I know it was worth having." },
     { id = "g_discs", when = { questActive = TODO_QUEST("The Platinum Discs") }, text = "The discs from Uldaman? Bring them to me before anyone on Elder Rise hears of them." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the council has changed its mind twice since. Sit down and tell me what the roads say." },
+    { id = "g_away", when = { away = 14 }, text = "The council has changed its mind twice since you left {away} ago. Sit down and tell me what the roads say." },
   },
 
   notice = {
@@ -646,7 +646,7 @@ P:NPC {
         { id = "dd_razorfen_1", text = "Enough? The Stonespire hunted the southern Barrens since before the orcs came over the sea, and the quilboar took it with fire and thorns while the other tribes were busy forgiving. Every quilboar you kill is a debt paid, but it will never bring back the ones I buried." },
       },
       choices = {
-        { text = "Then I'll keep paying that debt, Auld.", next = "BACK", reply = "Good, and don't let anyone on Elder Rise tell you to stop. They didn't watch the thorns grow over our camps.", fx = { align = { light = -1 } } },
+        { text = "Then I'll keep paying that debt, Auld.", next = "BACK", reply = "And don't let anyone on Elder Rise tell you to stop. They didn't watch the thorns grow over our camps.", fx = { align = { light = -1 } } },
         { text = "Killing them won't bring your people back, Auld.", next = "BACK", reply = "You sound like the elders, and I've had my fill of them. I know it won't, young one, but it lets me sleep, and that's something.", fx = { align = { light = 1 } } },
         { text = "Let me take this another way, Auld.", next = "BACK" },
       },
@@ -744,7 +744,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Show me your hands, friend, and I'll bet they've been working; you've a leatherworker's patience, I always said so." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, careful. Step over the hides, and mind where your hooves go this time; the kodo who gave them deserve better." },
     { id = "g_hi", text = "Come in, come in, and step over the hides. They're drying, and the kodo who gave them deserve better than a careless hoof." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Let me see your hands, and I'll tell you whether you've been working." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome. Let me see your hands, and I'll tell you whether you've been working." },
     { id = "g_bag", when = { questDone = TODO_QUEST("Kodo Hide Bag") }, text = "Still carrying that kodo hide bag you made? Good. The first one's always ugly and always the one you keep." },
   },
 

@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do the broken shields go?", next = "w3_broken" },
-        { text = "Four shields, and he's still standing.", next = "BACK", reply = "That's the best advertising there is. I tell every customer about it, loudly." },
+        { text = "Four shields, and he's still standing.", next = "BACK", reply = "Best advertising there is! I tell every customer about it, loudly." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -462,7 +462,7 @@ P:NPC {
     rw_stance = {
       lines = { { id = "rw_s_default", text = "Malach takes his own cut, so the church can hardly object. I never bet on whether the captives die, mind. Only on how long the fighters take. A man has to draw a line somewhere, even if it's a thin one." } },
       choices = {
-        { text = "A line's a line. I respect that you keep one.", next = "BACK", reply = "Thank you. Nobody's said that to me since I was breathing.", fx = { align = { honor = 1 } } },
+        { text = "A line's a line. I respect that you keep one.", next = "BACK", reply = "Nobody's said that to me since I was breathing.", fx = { align = { honor = 1 } } },
         { text = "Lines are for the living. Bet on whatever pays.", next = "BACK", reply = "You'd do well down here, then. Better than me, I expect.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -685,7 +685,7 @@ P:NPC {
     yarthas = {
       lines = { { id = "yarthas_x", text = "His letters as a boy, to his father. Polite, eager, full of horses. I keep them in a box in Gutterspeak translation so no one can read them easily. Should I burn them, do you think, or keep them for history?" } },
       choices = {
-        { text = "Keep them. History must remember everything.", next = "BACK", reply = "That is the archivist's answer, and I'm glad to hear someone else give it.", fx = { align = { order = 1 } } },
+        { text = "Keep them. History must remember everything.", next = "BACK", reply = "An archivist's answer, and I'm glad to hear someone else give it.", fx = { align = { order = 1 } } },
         { text = "Burn them. He doesn't deserve to be remembered kindly.", next = "BACK", reply = "Perhaps not. I'll hold the match a little longer, but I'll hold it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

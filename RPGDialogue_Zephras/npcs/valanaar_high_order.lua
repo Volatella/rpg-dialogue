@@ -482,7 +482,7 @@ P:NPC {
         { id = "bl_default", text = "Some in the hall are already saying it was the Windshapers, because a High Order magister died on the road not long ago and nobody's forgotten who was waiting for him. I don't know, and I won't name an enemy until I'm sure, but I'm in the minority." },
       },
       choices = {
-        { text = "Don't blame the Windshapers without proof.", next = "BACK", reply = "Thank you, and I'll keep saying it in the hall, for whatever it's worth. Proof first.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Don't blame the Windshapers without proof.", next = "BACK", reply = "I'll keep saying it in the hall, for whatever it's worth. Proof first.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The Windshapers have earned the suspicion.", next = "BACK", reply = "Perhaps they have, and I'll not pretend they're innocent. But suspicion isn't proof.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -687,7 +687,7 @@ P:NPC {
       },
       choices = {
         { text = "Recover the old formulas exactly. That's our inheritance.", next = "BACK", reply = "That's the High Order's view, and some weeks it's mine too. This week, perhaps.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Invent new ones. The Highborne didn't have our problems.", next = "BACK", reply = "That's the other side, and some weeks I'd agree. Leave me to my vials, please.", fx = { affinity = 1, align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Invent new ones. The Highborne didn't have our problems.", next = "BACK", reply = "The other side, and some weeks I'd agree. Leave me to my vials, please.", fx = { affinity = 1, align = { order = -1 }, trait = { curious = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -717,7 +717,7 @@ P:NPC {
         { id = "v2_default", text = "I don't much care how, so long as they're gone, though I suppose you'll want me to say something wise about it. Some would say drive them off and give them a chance, and some would say anything that comes back twice should be made not to come back at all." },
       },
       choices = {
-        { text = "Drive them off. They're only doing what they must.", next = "BACK", reply = "That's the gentler answer, and I suppose I'll try it. They'd better not come back three times.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Drive them off. They're only doing what they must.", next = "BACK", reply = "Gentler, I suppose, and I'll try it. They'd better not come back three times.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Finish them. Mercy just means they come back.", next = "BACK", reply = "Practical, and I'll not argue. I've vials to finish.", fx = { affinity = 1, align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -908,7 +908,7 @@ P:NPC {
         { id = "c2_default", text = "More than the High Order thinks, and they call it sentimental nonsense from someone who should be studying runes. I think a people that's lost as much as we have needs small comforts as much as it needs spells." },
       },
       choices = {
-        { text = "Keep making it. A warm cloak matters on a cold island.", next = "BACK", reply = "Thank you, and I will, whatever the High Order says. Feel the cloth before you go.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Keep making it. A warm cloak matters on a cold island.", next = "BACK", reply = "I will, whatever the High Order says. Feel the cloth before you go.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Comfort won't hold the island up. The order's right.", next = "BACK", reply = "It won't, no, but it'll keep a few spirits up, and that's not nothing. Off you go, then.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -29,8 +29,8 @@ P:NPC {
     { id = "g_court", text = "Speak plainly. The court has enough of the other kind." },
     { id = "g_hero", when = { townStanding = { town = "stormwind", min = 55 } }, text = "Ah. I've read your name in more reports than I can count. Good reports, mostly." },
     { id = "g_distrust", when = { townStanding = { town = "stormwind", max = -20 } }, text = "The Watch has spoken of you. Be brief, and be careful." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away from the city {away}, and the reports kept coming without you. It's good to see you back in the Keep." },
-    { id = "g_away_long", when = { away = { min = 60, levels = 5 } }, text = "You've been gone {away}, and you come back carrying yourself like a veteran. Whatever you faced out there, it seems you met it squarely." },
+    { id = "g_away", when = { away = 14 }, text = "The city has gone {away} without you, and the reports kept coming without you. It's good to see you back in the Keep." },
+    { id = "g_away_long", when = { away = { min = 60, levels = 5 } }, text = "After {away} in the field, you come back carrying yourself like a veteran. Whatever you faced out there, it seems you met it squarely." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I'm told you've been doing honest work for the city's people these past days. That's the kind of report I'm glad to read." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word reached the Keep that someone in the city caught you in a lie. Speak plainly with me, then, because I've no patience left for the other kind." },
   },
@@ -101,7 +101,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_bwl_default", text = "The Blackrock orcs have lost their master, and the Dark Irons below them have lost an ally, so for a season the Burning Steppes may be quieter than they've been since the Second War. I'd send men to hold the passes if I had them, but the honest answer is that I'll send letters and hope Lakeshire holds." } },
       choices = {
-        { text = "Hold the passes with what you have. The kingdom mustn't overreach.", next = "BACK", reply = "That's the counsel I'd give myself, and the one I'll likely follow. A kingdom that overreaches gives the Horde nothing to do but wait.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Hold the passes with what you have. The kingdom mustn't overreach.", next = "BACK", reply = "I'd give myself the same counsel, and I'll likely follow it. A kingdom that overreaches gives the Horde nothing to do but wait.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget the passes. Let free blades clean out the mountain.", next = "BACK", reply = "Free blades are welcome to try, and I'll gladly sign the bounties. But I've buried enough brave fools in the Steppes to know the mountain fights back.", fx = { align = { order = -1 } } },
         { text = "What was Nefarian building up there?", next = "xcl_bwl2" },
       },
@@ -164,7 +164,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Redridge and Duskwood, if you ask me plainly. That {pet} of yours looks keen enough to follow a worg into Duskwood. Keep it fed and keep it close, and the Light will watch over you both." },
       },
       choices = {
-        { text = "I'll go where the roads are worst, Highlord.", next = "BACK", reply = "Then the kingdom owes you, and so do I. Tell Magistrate Solomon in Lakeshire I sent you, and he'll point you at the worst of it.", fx = { align = { order = 1 } } },
+        { text = "I'll go where the roads are worst, Highlord.", next = "BACK", reply = "The kingdom owes you, and so do I. Tell Magistrate Solomon in Lakeshire I sent you, and he'll point you at the worst of it.", fx = { align = { order = 1 } } },
         { text = "I hunt for my own reasons, not the crown's.", next = "BACK", reply = "That's your right, and I'll not ask more. But if your reasons take you to Redridge, the people there won't ask what they were.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -229,7 +229,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the Alliance carries its share, or we let it go.", next = "BACK",
-          reply = "That's how Gilneas and Stromgarde talked, and look where it left them, alone behind their walls. I'll not have Stormwind join them, but I hear the anger, and it's honest.",
+          reply = "Gilneas and Stromgarde talked the same way, and look where it left them, alone behind their walls. I'll not have Stormwind join them, but I hear the anger, and it's honest.",
           fx = { align = { order = -1 } } },
         { text = "We hold the Alliance together because nobody else will.", next = "BACK",
           reply = "That's the hard truth of it, and I'm glad to hear a citizen say it without being ordered to. Some nights it's the only reason I sleep.",
@@ -363,7 +363,7 @@ P:NPC {
         { id = "bvat_default", text = "That his father's ship has not been found, and that Stormwind's best are searching still. Both of those things are true. What I do not tell him is how long it has been since the searching turned up anything at all." },
       },
       choices = {
-        { text = "That must weigh on you, Highlord.", next = "BACK", reply = "It does. But I would rather carry it than set it on a boy's shoulders.", fx = { affinity = 1 } },
+        { text = "That must weigh on you, Highlord.", next = "BACK", reply = "Every day. But I would rather carry it than set it on a boy's shoulders.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -562,7 +562,7 @@ P:NPC {
     highorder_ask = {
       lines = { { id = "hoa_default", text = "Only what you'd tell a friend: whether your people came to us out of need or out of choice. I ask because Stormwind has been both kinds of ally, and the second kind lasts longer." } },
       choices = {
-        { text = "Need brought us. Choice will keep us.", next = "BACK", reply = "That's the best answer I've heard in a year of asking, and I mean to repeat it at the next council, with or without your leave.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Need brought us. Choice will keep us.", next = "BACK", reply = "The best answer I've heard in a year of asking, and I mean to repeat it at the next council, with or without your leave.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Need, plainly. We go where we must.", next = "BACK", reply = "Honest, and I thank you for it. Need is a sound foundation, if we build on it carefully.", fx = { align = { honor = -1 } } },
       },
     },

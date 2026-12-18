@@ -105,7 +105,7 @@ P:NPC {
         { id = "gn_default", text = "They were a peaceful tribe once, and we believed the new tree would keep them so. That this madness has taken them means Teldrassil is not as whole as we told ourselves." },
       },
       choices = {
-        { text = "Then they're victims. Spare those you can.", next = "BACK", reply = "Thank you for seeing it, friend. Every Gnarlpine you spare is one the forest may yet heal.", fx = { align = { light = 1 } } },
+        { text = "Then they're victims. Spare those you can.", next = "BACK", reply = "You see it truly, friend. Every Gnarlpine you spare is one the forest may yet heal.", fx = { align = { light = 1 } } },
         { text = "Victims or not, they nearly killed you. Cut them down.", next = "BACK", reply = "They did, and I bear no grudge for your anger on my behalf. Still, I would rather they were healed than slain.", fx = { align = { light = -1 } } },
         { text = "What is making them mad?", next = "gnarlpine_moss" },
       },
@@ -162,7 +162,7 @@ P:NPC {
         { id = "dg_default", text = "Perhaps, if the Circle asks it and you are willing. It is not a rest, whatever the young think, but a long watch in a place where the paths move under your feet." },
       },
       choices = {
-        { text = "I would be honoured to keep that watch.", next = "BACK", reply = "Then the Circle would be glad of you, and the Dream will welcome you when the time comes. It is a great honour, and a great burden.", fx = { align = { order = 1 } } },
+        { text = "I would be honoured to keep that watch.", next = "BACK", reply = "The Circle would be glad of you, and the Dream will welcome you when the time comes. It is a great honour, and a great burden.", fx = { align = { order = 1 } } },
         { text = "I'd rather walk this world while I can.", next = "BACK", reply = "Many young druids feel the same, and there is no shame in it. The world has need of watchers on this side too.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

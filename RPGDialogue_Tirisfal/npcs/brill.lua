@@ -28,7 +28,7 @@ P:NPC {
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "I had you marked as a Scarlet spy when you first came to Brill. I was wrong, and I don't say that often, so remember it." },
     { id = "g_brill", text = "State your business. The Crusade keeps me busy, and I prefer to stay that way." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and with results, I hope; the Dark Lady has little patience for the other kind." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Crusade did not take that time off. I trust you return with something worth reporting." },
+    { id = "g_away", when = { away = 14 }, text = "You left {away} ago, and the Crusade did not take a single day off. I trust you return with something worth reporting." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You were barely fit to hold a blade when I first sent you after the Scarlets, and now you look like someone they should fear. Good; make them fear you." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I'm told you made someone in Brill back down without drawing steel. That is efficient, and I value efficiency." },
   },
@@ -50,7 +50,7 @@ P:NPC {
       big = true,
       lines = { { id = "prej_zygand_default", text = "The Crusade trained you to hate what you now are, and that kind of training doesn't rot away with the flesh. Their scouts come into Tirisfal wearing our faces more often than you'd like to know, and each of them swore they were done with the red." } },
       choices = {
-        { text = "The Crusade burned me. I'll burn them back, every last one.", next = "BACK", reply = "That's the answer I want to hear, and you'll get your chance soon enough at Solliden. Burn them back, but burn them where I can see it.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "The Crusade burned me. I'll burn them back, every last one.", next = "BACK", reply = "Exactly what I want to hear, and you'll get your chance soon enough at Solliden. Burn them back, but burn them where I can see it.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I still think some of them were right about the Scourge.", next = "BACK", reply = "Right about the Scourge, perhaps, and wrong about everything else, including you. Say that a little more quietly in Brill, corpse.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "Give me orders against them and judge me by the results.", next = "prej_zygand_calm", fx = { affinity = 1 } },
         { text = "How many Scarlet spies have you caught here?", next = "prej_zygand_why" },
@@ -489,7 +489,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day. If you're here for work, take it; if not, I've no time to spare for conversation." },
     { id = "g_hall", text = "Ah, you. There's work, and it's important, and it needs doing more than it needs discussing." },
     { id = "g_back", when = { metBefore = true }, text = "Back in the town hall? Excellent, because I've more for you." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the work has piled up on my desk in the meantime. I'm glad you're back, since I'd rather you did it than discussed it." },
+    { id = "g_away", when = { away = 14 }, text = "Work has been piling up on my desk for {away}. I'm glad you're back, since I'd rather you did it than discussed it." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The town has been telling me about the work you've done for Brill. It was a plague town once, and people like you are why it isn't now." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I hear one of your stories was found out in Brill. I keep a tidy town, so keep your lies tidy too, or better yet, keep them elsewhere." },
   },
@@ -636,7 +636,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Outside the town limits, if you please, and well clear of the graveyard. I've spent two years teaching Brill to look like a town again, and a ring of totems by the well makes it look like a war camp." } },
       choices = {
-        { text = "Outside the limits, then. Brill's order comes first.", next = "BACK", reply = "Thank you, and do tell the next shaman who comes through. I've had to pull up three totems this month.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Outside the limits, then. Brill's order comes first.", next = "BACK", reply = "Good, and do tell the next shaman who comes through. I've had to pull up three totems this month.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Brill is a war camp, Magistrate, whatever your ledgers say.", next = "BACK", reply = "It's both, and I'd rather it looked like a town. Humour an old magistrate, and keep your totems outside the limits.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -892,7 +892,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Worse? It was the Scourge's grain that poisoned these fields, and my work is meant to answer it, not add to it. If the earth complains to you about a little runoff, do tell it the Royal Apothecary Society is terribly sorry, and very busy." } },
       choices = {
-        { text = "Then answer the Scourge, and let the fields heal.", next = "BACK", reply = "That's the plan, and the earth will thank us once the Scourge stops walking on it. Very sensible of you, shaman.", fx = { align = { light = 1 } } },
+        { text = "Then answer the Scourge, and let the fields heal.", next = "BACK", reply = "Answer them we shall, and the earth will thank us once the Scourge stops walking on it. Very sensible of you, shaman.", fx = { align = { light = 1 } } },
         { text = "The fields are already lost. Use them as you need.", next = "BACK", reply = "Excellent, because I've already got half the fields in my ledger. They're of no use to anyone else.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1096,7 +1096,7 @@ P:NPC {
       },
       choices = {
         { text = "The demon goes where I send it, and no further.", next = "BACK", reply = "Good, because Brill has had enough of masters, and it doesn't need a demon for a new one.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Whatever it devours on the way is its own business.", next = "BACK", reply = "Then I hope it's hungry for Agamands and nothing else. I'd hate to have to explain it to Sevren.", fx = { align = { order = -1 } } },
+        { text = "Whatever it devours on the way is its own business.", next = "BACK", reply = "Let's hope it's hungry for Agamands and nothing else. I'd hate to have to explain it to Sevren.", fx = { align = { order = -1 } } },
         { text = "You carry a heavy grudge, Coleman.", next = "grudge" },
       },
     },
@@ -1258,7 +1258,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Would you? Only a little, dear, by the hearth where nobody will mind. I won't feel it, I expect, but I'd like to see the frost creep over my teacup, and I'd like to pretend for a moment." } },
       choices = {
-        { text = "I'll call it gently. Pretending is no sin.", next = "BACK", reply = "Thank you, dear, and I'll watch every bit of it. Pretending is all some of us have left.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll call it gently. Pretending is no sin.", next = "BACK", reply = "Gently, yes, dear, and I'll watch every bit of it. Pretending is all some of us have left.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It won't help, Gretchen. Better to let the cold go.", next = "BACK", reply = "Perhaps, but I've let go of so much already. I'd like to keep just one small thing, if you don't mind.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1279,7 +1279,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "I used to bolt my door against folk like you, back when I had a door and something worth taking. Now I'd almost welcome a thief to worry about, because worrying was such a living sort of feeling." },
       },
       choices = {
-        { text = "I'll keep out of sight and come back quietly.", next = "BACK", reply = "That's the way, dear, and do mind the archers by the fence. Come back in one piece and I'll pour you a tea.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll keep out of sight and come back quietly.", next = "BACK", reply = "Quietly is best, dear, and do mind the archers by the fence. Come back in one piece and I'll pour you a tea.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "If the Crusade stops me, they'll see me coming.", next = "BACK", reply = "Then they'll see you coming and shoot you full of arrows, dear, and you'll have to explain that to Renee. Do try to be careful.", fx = { align = { honor = 1 } } },
         { text = "What do you miss most, Gretchen?", next = "miss" },
       },
@@ -1292,8 +1292,8 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "That's kind, and your demon is standing close enough that I ought to feel something, but I don't, and I doubt I ever will. Do move it away from the hearth, please; Innkeeper Renee has only just got the soot off the stones." },
       },
       choices = {
-        { text = "I'll keep the demon well away from the hearth.", next = "BACK", reply = "Thank you, dear, and Renee will thank you too. She's very fond of that hearth.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The imp sits where it likes, Gretchen. I wouldn't argue with it.", next = "BACK", reply = "Then it can sit on the floor and keep its claws off my knitting. I'll be watching it, dear.", fx = { align = { order = -1 } } },
+        { text = "I'll keep the demon well away from the hearth.", next = "BACK", reply = "Renee will be grateful, dear. She's very fond of that hearth.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The imp sits where it likes, Gretchen. I wouldn't argue with it.", next = "BACK", reply = "It can sit on the floor and keep its claws off my knitting. I'll be watching it, dear.", fx = { align = { order = -1 } } },
         { text = "What do you miss most, Gretchen?", next = "miss" },
       },
     },
@@ -1329,7 +1329,7 @@ P:NPC {
     { id = "g_home", when = { homeInn = { "Brill", "Gallows' End Tavern" } }, text = "Your room's kept. Don't mind the bats; they pay rent in silence." },
     { id = "g_xbrill", when = { origin = "forsaken_brill_farmer" }, text = "A Brill face come home! You'll have drunk in this room when everyone in it still breathed, I'd wager, so sit anywhere you like and pretend it's harvest night." },
     { id = "g_away", when = { away = 14 }, text = "Look who's back after {away}! Your room's kept, and the bats have been on their best behaviour, apart from what they did to the rug." },
-    { id = "g_away_long", when = { away = 60 }, text = "You've been gone {away}, and I was starting to think you'd found yourself a better tavern. Sit down, and the first drink's on the house for coming home." },
+    { id = "g_away_long", when = { away = 60 }, text = "Gone {away}, and I was starting to think you'd found yourself a better tavern. Sit down, and the first drink's on the house for coming home." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "One of my regulars couldn't stop talking about you last night, and they don't usually talk at all. Whatever you said to them, it did some good." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Somebody came in here last week muttering about you, and muttering's bad for business. Keep your quarrels out of the Gallows' End, if you please." },
     { id = "g_fl", when = { flirt = true, chance = 0.4, ["not"] = { npcFlagBefore = "ren_fl_no" } }, text = "Well, aren't you a welcome sight? Sit near the bar, love, where I can keep an eye on you, and I promise it's purely for your own safety." },
@@ -1351,7 +1351,7 @@ P:NPC {
     dd_maggot = {
       lines = { { id = "dd_maggot_default", text = "They were, and you'd think it was a wedding. Half the folk in that graveyard were somebody's mother before the plague, and the gnolls were dragging them off like mutton, so to Brill you did a kindness, not a chore." } },
       choices = {
-        { text = "The dead deserve their rest, whatever they are now.", next = "BACK", reply = "That's a soft thing to say in Brill, love, and I'll not tell anyone you said it. Come back when you want a quiet corner.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The dead deserve their rest, whatever they are now.", next = "BACK", reply = "A soft thing to say in Brill, love, and I'll not tell anyone you said it. Come back when you want a quiet corner.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I did it for Zygand's bounty. Kindness didn't come into it.", next = "BACK", reply = "Well, the gravediggers needn't know that, and I won't spoil their evening by telling them. Coin's honest enough, I suppose.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Renee.", next = "BACK" },
       },
@@ -1416,7 +1416,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Give me someone who still wonders, love. The sure ones do terrible things and sleep fine afterwards, and you're dead and the Light still answers you, so I'd think you'd have more questions than anyone in this room." } },
       choices = {
-        { text = "I'm sure of the Light. That certainty keeps me standing.", next = "BACK", reply = "Then I hope it keeps you standing a long while, love. Just don't be surprised if you meet someone just as sure on the other side of a Scarlet blade.", fx = { align = { order = 1 } } },
+        { text = "I'm sure of the Light. That certainty keeps me standing.", next = "BACK", reply = "May it keep you standing a long while, love. Just don't be surprised if you meet someone just as sure on the other side of a Scarlet blade.", fx = { align = { order = 1 } } },
         { text = "I'm not sure of anything, and I think that's wiser.", next = "BACK", reply = "Oh, I like you better already. Sit down, love, and I'll pour you something you can't taste.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1528,14 +1528,14 @@ P:NPC {
       },
       choices = {
         { text = "It'll mind its manners, I promise you.", next = "BACK", reply = "Then it's welcome by the fire, love, and I'll find it a scrap or two. The bats may still sulk.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It goes where I go, whether the bats like it or not.", next = "BACK", reply = "Fair enough, love, but if the bats start a fight, I'll be sending the bill to you. Mind it doesn't eat my guests.", fx = { align = { honor = -1 } } },
+        { text = "It goes where I go, whether the bats like it or not.", next = "BACK", reply = "As you like, love, but if the bats start a fight, I'll be sending the bill to you. Mind it doesn't eat my guests.", fx = { align = { honor = -1 } } },
       },
     },
     xhsham = {
       big = true,
       lines = { { id = "xhsham_default", text = "Some do, love, because the last voice in their heads belonged to the Lich King. Keep your spirits quiet by the bar and nobody will mind them, and if a guest flinches, buy him a drink and let him be." } },
       choices = {
-        { text = "I'll keep them quiet. Your guests have suffered enough.", next = "BACK", reply = "Thank you, love, and they'll thank you too, even if they don't know it. Some of them still wake up shaking.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep them quiet. Your guests have suffered enough.", next = "BACK", reply = "Bless you, love, they'll be grateful even if they don't know it. Some of them still wake up shaking.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My spirits aren't the Lich King. Your guests can learn that.", next = "BACK", reply = "They'll learn, I expect, but it'll take longer than a drink. Go gently with them, love, and they'll come round.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1544,7 +1544,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "There's some, love, up by Brightwater Lake, where the plague didn't settle so thick, and there are still a few apple trees behind the old farms that nobody's burned. I walk up there sometimes, though I can't smell the blossom anymore, because I like to know it's there." } },
       choices = {
-        { text = "Then I'll guard those trees from the Crusade's torches.", next = "BACK", reply = "That's a good use of a sword, love, and a better one than most I see in here. I'll think of you next time I walk up there.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll guard those trees from the Crusade's torches.", next = "BACK", reply = "A good use of a sword, love, and a better one than most I see in here. I'll think of you next time I walk up there.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A few apple trees won't win this war, Renee.", next = "BACK", reply = "No, but they might make it worth winning, love. You'll forgive me if I keep walking up there anyway.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1620,8 +1620,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Better I say it first than have it said for me: anyone travelling these roads alive is taken for a Scarlet sooner or later. And a paladin of the Forsaken would know better than anyone what the Crusade does to the people it decides are unclean." } },
       choices = {
-        { text = "I believe you, Eleanor. The road's hard enough without suspicion.", next = "BACK", reply = "Thank you, and I'll admit it's a relief to hear it from someone with a sword. Sit by the fire a while, if you like.", fx = { align = { light = 1 } } },
-        { text = "Saying it first is exactly what a Scarlet spy would do.", next = "BACK", reply = "Then I suppose I can't win, can I? Watch me as long as you like, {class}, and you'll see nothing but a woman and her campfire.", fx = { align = { light = -1 } } },
+        { text = "I believe you, Eleanor. The road's hard enough without suspicion.", next = "BACK", reply = "I'll admit it's a relief to hear it from someone with a sword. Sit by the fire a while, if you like.", fx = { align = { light = 1 } } },
+        { text = "Saying it first is exactly what a Scarlet spy would do.", next = "BACK", reply = "So I can't win, can I? Watch me as long as you like, {class}, and you'll see nothing but a woman and her campfire.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1650,7 +1650,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} would make a fine camp companion, because nothing creeps up on a fire that a beast can smell first. Feed it from the deer by Brightwater Lake, but look closely at the liver, because the plague shows there." },
       },
       choices = {
-        { text = "I take only what I'll eat, and waste nothing.", next = "BACK", reply = "That's the hunter's way, and my father's too. He used to say the deer could tell the difference, and I never caught him wrong.", fx = { align = { honor = 1 } } },
+        { text = "I take only what I'll eat, and waste nothing.", next = "BACK", reply = "The hunter's way, and my father's too. He used to say the deer could tell the difference, and I never caught him wrong.", fx = { align = { honor = 1 } } },
         { text = "I take what I can carry, and sell the rest.", next = "BACK", reply = "Practical, and I can't fault it with prices what they are. Just check the livers first, before you sell anything that'll make someone sick.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1662,7 +1662,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The Crusade patrols the roads past Brill, and they'd see a warlock's fire from the monastery, and that thing of yours even sooner. Keep it down behind a small fire, well banked and out of the wind, and it keeps all three of us out of their sight." },
       },
       choices = {
-        { text = "Then I'll keep my fires small and hidden.", next = "BACK", reply = "Good, and you'll find it keeps you warmer than you'd think. The Crusade's scouts look for smoke, not warmth.", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep my fires small and hidden.", next = "BACK", reply = "Wise, and you'll find it keeps you warmer than you'd think. The Crusade's scouts look for smoke, not warmth.", fx = { align = { order = 1 } } },
         { text = "Let the Crusade come. My fire wants feeding.", next = "BACK", reply = "Brave, perhaps, but they come in dozens and they don't tire. I'd much rather you lived to camp another night.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1718,7 +1718,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Flint and dry tinder, the way my mother taught me, and I've never once asked a fire's permission. I'd be curious to watch you do it, though, because a fire that comes when it's called would spare me a lot of cursing in this drizzle." } },
       choices = {
-        { text = "Fire is a spirit. I ask, and I thank it after.", next = "BACK", reply = "That's a lovely way of doing it, and I think my mother would have liked you. Show me sometime, if you're willing.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Fire is a spirit. I ask, and I thank it after.", next = "BACK", reply = "How lovely, and I think my mother would have liked you. Show me sometime, if you're willing.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I don't ask it. I tell it, and it burns.", next = "BACK", reply = "Then it's no different from my flint, really, and I'll take my flint. At least it doesn't argue.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

@@ -54,7 +54,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Aye, the grandsires o' these very birds, droppin' riders an' storm hammers on the Horde while the Alliance footmen held the ground below. A gryphon remembers a battle in its blood, an' ye'll feel it in the saddle when ye fly over the Vilebranch." } },
       choices = {
-        { text = "Then I'll honour them by flying into the fight bravely.", next = "BACK", reply = "That's the way tae do it. Old Stormclaw went down over Jintha'Alor wi' his rider still swingin', an' every bird in the aerie screamed for him that night.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll honour them by flying into the fight bravely.", next = "BACK", reply = "Aye, the way tae do it. Old Stormclaw went down over Jintha'Alor wi' his rider still swingin', an' every bird in the aerie screamed for him that night.", fx = { align = { honor = 1 } } },
         { text = "Gryphons are weapons of war, Guthrum. Nothing more.", next = "BACK", reply = "Weapons? Ye've never flown one, have ye? They'll teach ye different, an' quick.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Guthrum.", next = "BACK" },
       },
@@ -260,7 +260,7 @@ P:NPC {
       choices = {
         { text = "Coal carried up a mountain earns its price, fair and square.", next = "BACK", reply = "My back would thank ye for sayin' so, if it could talk.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the flux a bit; nobody up here will notice.", next = "BACK", reply = "Every smith at the Peak would notice by the next blade, an' they'd come lookin' for me wi' hammers.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Hard work honours the earth more than any favour, Harggan.", next = "BACK", reply = "Maybe so, but the earth's a stubborn listener. I'll keep askin' anyway.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Hard work honours the earth more than any favour, Harggan.", next = "BACK", reply = "Mebbe, but the earth's a stubborn listener. I'll keep askin' anyway.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time, just steal a mule from the trolls.", next = "BACK", reply = "Steal a mule from the trolls? Ha! I'd lose an arm an' the mule both. Still, it's a thought.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -498,7 +498,7 @@ P:NPC {
     gz_skiff = {
       lines = { { id = "gzskiff_default", text = "Salt, mostly, and spices, and once a crate the captain swore was fireworks that turned out to be very angry crabs. I sold the crabs to the Revantusk anyway, and they were delighted, which tells you something about trolls." } },
       choices = {
-        { text = "Turning crabs into profit takes real talent.", next = "BACK", reply = "Thank you! I filed it in the ledger under miscellaneous triumphs.", fx = { affinity = 1 } },
+        { text = "Turning crabs into profit takes real talent.", next = "BACK", reply = "Appreciate it, pal! I filed it in the ledger under miscellaneous triumphs.", fx = { affinity = 1 } },
         { text = "I've another thing to ask you.", next = "BACK" },
       },
     },

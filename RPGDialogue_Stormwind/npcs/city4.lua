@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Out in the provinces, frankly, where the army can't go because I'm ordered to keep it here. Lakeshire, Westfall and Duskwood are all crying for help, and every paladin who answers them is one less letter I have to write saying no." } },
       choices = {
         { text = "Then I'll go where the army can't. The provinces won't stand alone.", next = "BACK", reply = "Then the provinces owe you more than the army can say. Tell them Stormwind hasn't forgotten them, even if it's only me who remembers.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The city comes first, General. The provinces must hold themselves.", next = "BACK", reply = "That's the Keep's view, and I follow orders. But I've a cousin in Lakeshire, and he'd not thank you for it.", fx = { align = { honor = -1 } } },
+        { text = "The city comes first, General. The provinces must hold themselves.", next = "BACK", reply = "The Keep agrees, and I follow orders. But I've a cousin in Lakeshire, and he'd not thank you for it.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Walk the wall at dusk, when the watch changes, and say whatever priests say. They'll pretend not to listen, but they'll listen." } },
       choices = {
         { text = "I'll be there at dusk.", next = "BACK", reply = "They'll pretend not to notice, and they'll stand straighter for it. Thank you.", fx = { affinity = 2, align = { light = 1 }, standing = { stormwind = 1 } } },
-        { text = "The watch has heard enough sermons, so I'll let them be.", next = "BACK", reply = "Fair enough. Most of them would agree with you, but it doesn't hurt to have someone there.", fx = { align = { light = -1 } } },
+        { text = "The watch has heard enough sermons, so I'll let them be.", next = "BACK", reply = "Your choice. Most of them would agree with you, but it doesn't hurt to have someone there.", fx = { align = { light = -1 } } },
       },
     },
     duty = {
@@ -352,7 +352,7 @@ P:NPC {
       choices = {
         { text = "Then what should a soldier do?", next = "duty_what" },
         { text = "Guarding warehouses is still duty, General.", next = "BACK", reply = "Duty, and the warehouses are grateful, after their fashion. I'll find you something better when I can.", fx = { align = { order = 2 } } },
-        { text = "Then I'll fight where I'm needed, not where I'm posted.", next = "BACK", reply = "That's the spirit the Second War was won on, and I'll not stop you. Write to me when you've found it.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Then I'll fight where I'm needed, not where I'm posted.", next = "BACK", reply = "The Second War was won on that spirit, and I'll not stop you. Write to me when you've found it.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
     duty_what = {
@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Sometimes we need a distraction, pal, and nobody's more distracting than somebody big yellin' in a courtyard, and you come cheaper than a barrel of blasting powder. While you're gettin' stabbed at the front, Renzik's people slip in the back, and everybody wins except the guy who was guardin' the back." } },
       choices = {
         { text = "I'll make the noise, if it gets the job done for the kingdom.", next = "BACK", reply = "There ya go, pal! Loud and patriotic, that's what Renzik likes. It's the cheapest kind of brave.", fx = { align = { order = 1 } } },
-        { text = "I'm nobody's distraction. Find someone else to get stabbed.", next = "BACK", reply = "Fair enough, but you ain't gettin' stabbed, pal, that's the point. You're just gettin' looked at, real hard.", fx = { align = { order = -1 } } },
+        { text = "I'm nobody's distraction. Find someone else to get stabbed.", next = "BACK", reply = "Easy, pal, you ain't gettin' stabbed, that's the point. You're just gettin' looked at, real hard.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -610,7 +610,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "When we need somebody watched from a long way off, sure, and Renzik pays by the hour, not by the arrow. And that {pet} of yours, does it bark when somebody sneaks up? Good, keep it that way, kid, 'cause the boss hates surprises and Renzik hates payin' for 'em." },
       },
       choices = {
-        { text = "I'll watch for SI:7 if the kingdom needs it.", next = "BACK", reply = "That's a deal, chum, and Renzik pays real good for real good eyes. Kingdom'll be grateful, Renzik too.", fx = { align = { order = 1 } } },
+        { text = "I'll watch for SI:7 if the kingdom needs it.", next = "BACK", reply = "Deal, chum, and Renzik pays real good for real good eyes. Kingdom'll be grateful, Renzik too.", fx = { align = { order = 1 } } },
         { text = "I don't spy on people. Hire someone else.", next = "BACK", reply = "Suit yourself, pal. Renzik's got a hundred rooftops and only so many hunters to put on 'em.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -785,7 +785,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Every bit of it, and it's forbidden the same as any fireball, because I don't care whether the magic comes from a book or a goddess. You walked in on two legs and you'll leave on them." } },
       choices = {
-        { text = "The king's hall has its laws, Major, and I'll keep them.", next = "BACK", reply = "Thank you. That's all the Major asks.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The king's hall has its laws, Major, and I'll keep them.", next = "BACK", reply = "Good. That's all the Major asks.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My shape is my own, Major, not a spell for you to forbid.", next = "BACK", reply = "Then keep it outside the throne room, and we'll both be satisfied.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -996,7 +996,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A fair bit, because the folk from the Lamb come up hungry and pale and buy six rolls at once, though none has brought the thing along to stare at my loaves. I sell to the Cathedral at noon and the Lamb at dusk, and if yours keeps breathing on the crust, I'll not be selling these to either." },
       },
       choices = {
-        { text = "Then I'll pay for my roll and keep your secret.", next = "BACK", reply = "Thank you, friend. Some secrets taste better with butter.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll pay for my roll and keep your secret.", next = "BACK", reply = "Much obliged, friend. Some secrets taste better with butter.", fx = { align = { honor = 1 } } },
         { text = "Six rolls? I'll take them, and pay you next time.", next = "BACK", reply = "Next time, is it? That's what the last one said, friend, and the one before. Still, take them.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Thomas.", next = "BACK" },
       },
@@ -1014,7 +1014,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A few a day, mostly to canal children, and I've stopped chasing them because my feet won't take it. I count it as charity, and I tell myself the Light keeps a tally." } },
       choices = {
-        { text = "That's a good heart, Thomas. Let them eat.", next = "BACK", reply = "Thank you, friend. The Light's been kind to me, so I'll be kind to them.", fx = { align = { light = 1 } } },
+        { text = "That's a good heart, Thomas. Let them eat.", next = "BACK", reply = "The Light's been kind to me, friend, so I'll be kind to them.", fx = { align = { light = 1 } } },
         { text = "Chase them down, because theft is theft, even of bread.", next = "BACK", reply = "My feet won't take it, friend, and neither will my heart. Let the Light judge them.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1045,7 +1045,7 @@ P:NPC {
       },
       choices = {
         { text = "A fair swap between working folk. I like that.", next = "BACK", reply = "So do I, friend, and my wife's pies prove it. Bring me rabbits anytime.", fx = { align = { honor = 1 } } },
-        { text = "I'll buy my bread with coin. Rabbits are for me.", next = "BACK", reply = "Fair enough, friend. Coin's welcome too, and it doesn't need skinning.", fx = { align = { honor = -1 } } },
+        { text = "I'll buy my bread with coin. Rabbits are for me.", next = "BACK", reply = "Suit yourself, friend. Coin's welcome too, and it doesn't need skinning.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

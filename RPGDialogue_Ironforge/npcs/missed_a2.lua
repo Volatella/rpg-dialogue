@@ -169,7 +169,7 @@ P:NPC {
       big = true,
       lines = { { id = "l_default", text = "Nae losin', but nae winnin' either, and that's a dangerous place to sit. Every post I carry word from is holdin' by its fingernails, and Ironforge is warm and far away from all of them." } },
       choices = {
-        { text = "Then every post deserves an answer.", next = "BACK", reply = "That's the oath I start each mornin' with, and it sounds better from another mouth. Light speed ye, wherever ye choose to go.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Then every post deserves an answer.", next = "BACK", reply = "Every post, aye. I start each mornin' with that oath, and it sounds better from another mouth. Light speed ye, wherever ye choose to go.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Let the far posts fend for themselves.", next = "BACK", reply = "They are fendin' for themselves, and that's the trouble. I'll keep walkin', and I'll find someone with more heart.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -398,7 +398,7 @@ P:NPC {
       },
       choices = {
         { text = "Whose beard, do you think?", next = "q4_strange2" },
-        { text = "That's oddly touching.", next = "BACK", reply = "It is, an' I've never looked at the name on the ledger line. Whoever pays for that box hasnae given up yet, an' that's their business." },
+        { text = "That's oddly touching.", next = "BACK", reply = "Touchin', aye, an' I've never looked at the name on the ledger line. Whoever pays for that box hasnae given up yet, an' that's their business." },
       },
     },
     q4_strange2 = {
@@ -529,7 +529,7 @@ P:NPC {
     third = "{name} met Dolkin Craghelm, who sells mail at Craghelm's Plate and Chain in Ironforge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {class}! Let me see the old shirt, for ye always bring it back with the best stories in its links." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite {class}! Let me see the old shirt, for ye always bring it back with the best stories in its links." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye chain, for it's my trade. But ye'll pay before I fetch it, and that's that." },
     { id = "g_default", text = "Craghelm's Plate and Chain, {class}. I'm the chain, and Olthran yonder is the plate, so tell me how far ye mean to walk in it and I'll tell ye which of us ye want." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Let me see the old shirt, for I can tell a great deal from where the links have gone." },

@@ -702,7 +702,7 @@ P:NPC {
     ybest = {
       lines = { { id = "ybest_x", text = "A Scarlet captain at two hundred paces, near the Monastery wall, as he raised his hand to burn a captured Forsaken. The Deathguard called it murder from cover. I called it a rescue. What would you call it?" } },
       choices = {
-        { text = "A rescue. He was about to burn one of ours.", next = "BACK", reply = "Thank you. I'll count that one twice. Eleven.", fx = { align = { honor = -1 } } },
+        { text = "A rescue. He was about to burn one of ours.", next = "BACK", reply = "I'll count that one twice. Eleven.", fx = { align = { honor = -1 } } },
         { text = "Murder, honestly. You never gave him a chance.", next = "BACK", reply = "Then I'm a murderer who saved a life. I can live with that. Eleven.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

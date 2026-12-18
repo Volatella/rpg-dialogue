@@ -185,8 +185,8 @@ P:NPC {
     },
     spirits = {
       lines = { { id = "sp_default", text = "You would do that for an old ogre? Tharg does not know if spirits listen to ogres, but if they do, tell her Tharg is still angry, and Tharg is still waiting, and Tharg did not forget." } },
-      choices = { { text = "I'll ask them, Tharg.", next = "BACK", reply = "Thank you, small friend. Tharg does not know words for this, so Tharg will just say thank you again.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Some words are best kept for yourself.", next = "BACK", reply = "Maybe so, and Tharg will keep them, then. Tharg has kept them a long time already, and they are heavy, but Tharg is strong.", fx = { align = { light = -1 } } },
+      choices = { { text = "I'll ask them, Tharg.", next = "BACK", reply = "Small friend is good. Tharg does not know words for this, so Tharg will just say thank you again.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Some words are best kept for yourself.", next = "BACK", reply = "Then Tharg will keep them. Tharg has kept them a long time already, and they are heavy, but Tharg is strong.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" } },
     },
     after = {

@@ -272,7 +272,7 @@ P:NPC {
         { id = "ywi_orc", when = { race = "Orc" }, text = "Odd, asking that of an orc. Fifty more bows, or a strike on Stonewatch. Your Horde has nothing to do with the Blackrock, I'm told. Well then, which would you choose?" },
       },
       choices = {
-        { text = "Wait for Stormwind's soldiers. Hold the wall.", next = "BACK", reply = "That's the Marshal's answer. Sensible, and slow.", fx = { align = { order = 1 } } },
+        { text = "Wait for Stormwind's soldiers. Hold the wall.", next = "BACK", reply = "You sound like the Marshal. Sensible, and slow.", fx = { align = { order = 1 } } },
         { text = "Go now. Waiting is how towns burn.", next = "BACK", reply = "Finally, someone with sense. Find me when you're ready.", fx = { align = { order = -1 } } },
       },
     },

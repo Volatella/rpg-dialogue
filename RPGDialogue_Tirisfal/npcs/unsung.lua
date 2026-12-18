@@ -20,7 +20,7 @@ P:NPC {
     third = "{name} met Dannal Stern, the warrior trainer of Deathknell.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your sword's still in your hand, which I always look for first. Come here and show me what you've learned." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your sword's still in your hand, which I always look for first. Come here and show me what you've learned." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for your drills? Stand where I can see you, and keep your blade sheathed until I tell you otherwise." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "You came back with your sword still in your hand, and most fresh ones drop theirs in the first ditch. Come here and let me see how you hold it." },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "You are not one of my students, but stand where I can see you all the same. The mindless ones wander in sometimes." },
@@ -139,7 +139,7 @@ P:NPC {
       big = true,
       lines = { { id = "wm2_default", text = "So would we all, at first. I spent my first month searching every face in Brill for someone who knew me, and nobody did, and the sword in my hand was the only thing that recognized me. Choose what you are now, and let the past keep its own counsel." } },
       choices = {
-        { text = "The past is gone. I'll be what I choose.", next = "BACK", reply = "That's how the Dark Lady's soldiers think. You'll do well here.", fx = { align = { order = -1 } } },
+        { text = "The past is gone. I'll be what I choose.", next = "BACK", reply = "The Dark Lady's soldiers think the same. You'll do well here.", fx = { align = { order = -1 } } },
         { text = "I'll find out who I was, however long it takes.", next = "BACK", reply = "Then look, but keep your sword arm busy while you do. The Scourge doesn't wait for the curious.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -167,7 +167,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I hold nothing against anyone, because death left me very little to hold with. Your Warchief made peace with the Dark Lady and I teach whoever she sends me, so stand where I can see you and keep your lightning off my practice dummies." } },
       choices = {
-        { text = "The old war is done. We fight the Scourge together now.", next = "BACK", reply = "That's the way I see it too. Stand where I can see you, and we'll get along fine.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The old war is done. We fight the Scourge together now.", next = "BACK", reply = "I see it the same way. Stand where I can see you, and we'll get along fine.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I keep my own counsel about old wars, Dannal.", next = "BACK", reply = "Then keep it, and keep your weapon pointed at the Scourge. That's all the counsel I need from you.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -436,7 +436,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "They need someone to tell them they're still people, I think, and the priests seem to be the ones doing it. I just sell the bread, but I notice the ones who've spoken to Sarvis or Duesten walk out a bit straighter than they came in." } },
       choices = {
-        { text = "Then I'll tell them they're still people.", next = "BACK", reply = "Good, and they'll walk out a little straighter, I expect. Bread for the belly and words for the rest.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll tell them they're still people.", next = "BACK", reply = "They'll walk out a little straighter, I expect. Bread for the belly and words for the rest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bread is more use to them than comfort.", next = "BACK", reply = "Perhaps, but I sell both, in a manner of speaking. The bread's just easier to price.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -446,7 +446,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Bread, water and a little thread to stitch your tabard, because the Crusade will cut it and the Scourge will tear it. I sell everything a soldier forgets until the moment they need it, and I sell it at an honest price." } },
       choices = {
         { text = "I'll pay your honest price, Kien.", next = "BACK", reply = "Thank you, and I'll try to keep it honest. Soldiers have little enough as it is.", fx = { align = { honor = 1 } } },
-        { text = "I'll take what I need from the Crusade's packs.", next = "BACK", reply = "Then the Crusade will come looking for its packs, and I'd rather they didn't find you in my shop.", fx = { align = { honor = -1 } } },
+        { text = "I'll take what I need from the Crusade's packs.", next = "BACK", reply = "The Crusade will come looking for its packs, and I'd rather they didn't find you in my shop.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -457,7 +457,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I don't, I'm afraid, because most of the freshly risen can't stomach fresh meat yet, though your {pet} looks like it could. It's better fed than my customers, I'll say that." },
       },
       choices = {
-        { text = "Then I'll share my catch with whoever's hungry.", next = "BACK", reply = "That's a good heart, and someone will be glad of it. The living travellers especially.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll share my catch with whoever's hungry.", next = "BACK", reply = "A good heart, and someone will be glad of it. The living travellers especially.", fx = { align = { honor = 1 } } },
         { text = "Then I'll sell my catch in Brill, for a better price.", next = "BACK", reply = "Brill's prices are better, I'll grant you, and the living there are hungrier. Off you go, then.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -470,7 +470,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll buy what I need and leave the imp outside.", next = "BACK", reply = "That's thoughtful of you, and I'll be sure to keep a crust for it on the step.", fx = { align = { order = 1 } } },
-        { text = "My imp eats whatever it likes, Joshua. Pray it likes bread.", next = "BACK", reply = "Then it eats whatever it likes outside my shop, if you please. The bread's for customers.", fx = { align = { order = -1 } } },
+        { text = "My imp eats whatever it likes, Joshua. Pray it likes bread.", next = "BACK", reply = "It eats whatever it likes outside my shop, if you please. The bread's for customers.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -543,7 +543,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "I had a {g:boy|girl} lift apples off my cart in the old days, and I chased him three streets before I gave up. If that was you, I'm glad to see you've come down in the world as far as I have." },
       },
       choices = {
-        { text = "I'll pay, Kien. Shopkeepers deserve that much.", next = "BACK", reply = "Thank you, and it's nice to hear. I still count the change twice, though nobody's cheated me since I died.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll pay, Kien. Shopkeepers deserve that much.", next = "BACK", reply = "Nice to hear. I still count the change twice, though nobody's cheated me since I died.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Principle is reason enough to steal.", next = "BACK", reply = "Then do it somewhere else, please, because I'll know, and I'll be very disappointed.", fx = { align = { order = -1 } } },
         { text = "I'd not have thought the dead needed to eat.", next = "eat" },
       },
@@ -811,7 +811,7 @@ P:NPC {
     third = "{name} met Carolai Anise, the alchemy trainer of Brill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Come and tell me what you've been up to, and mind the biting vials." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome. Come and tell me what you've been up to, and mind the biting vials." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need a potion? Mind the vials, touch nothing, and tell me what you want without making a fuss of it." },
     { id = "g_shop", text = "Mind the vials; some of them bite, and the rest only eat through skin, which you'll hardly miss. What can I do for you?" },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "Another alchemist, good. Come and tell me what you've been brewing." },
@@ -829,9 +829,9 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I trust what I can bottle and hand to someone who's bleeding, which is a potion. The Light may well be more powerful, but I've seen it fail to come, and I've never once seen a properly brewed healing draught refuse to work." } },
       choices = {
         { text = "An alchemist should test every brew herself before she sells it.", next = "BACK", reply = "She should, though you'll forgive me if I test the deadly ones on rats. That's simply good sense.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Let the buyers test it. If it kills them, they'll stop complaining.", next = "BACK", reply = "That's how the apothecaries talk, and it's exactly why I don't care for them. Get out of my workroom.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Let the buyers test it. If it kills them, they'll stop complaining.", next = "BACK", reply = "The apothecaries talk like that, and it's exactly why I don't care for them. Get out of my workroom.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Light comes when it's needed. I trust it.", next = "BACK", reply = "When it comes, perhaps it does, but I've watched it not come, and I'll keep my shelves stocked all the same.", fx = { align = { light = 1 } } },
-        { text = "Right. More draughts, fewer prayers.", next = "BACK", reply = "That's the sensible view, and the one my bottles would agree with. Peacebloom never once failed to show up.", fx = { align = { light = -1 } } },
+        { text = "Right. More draughts, fewer prayers.", next = "BACK", reply = "Sensible, and my bottles would agree. Peacebloom never once failed to show up.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -848,7 +848,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Healing draughts first, and a strength elixir if you can afford one, though I'd rather you kept your coin for the draughts. Peacebloom and silverleaf are all you need for the basics, and they grow by the roads if you can be bothered to look." } },
       choices = {
-        { text = "I'll carry draughts, Carolai, and learn to brew them.", next = "BACK", reply = "Good, and do it properly, with clean vials and fresh leaves. A sloppy draught is worse than none, because you'll trust it.", fx = { align = { order = 1 } } },
+        { text = "I'll carry draughts, Carolai, and learn to brew them.", next = "BACK", reply = "Do it properly, then, with clean vials and fresh leaves. A sloppy draught is worse than none, because you'll trust it.", fx = { align = { order = 1 } } },
         { text = "I'll take my chances. Draughts are for the timid.", next = "BACK", reply = "The timid are the ones still walking, {class}, and I've watched the brave ones carried in. Buy one anyway.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -860,7 +860,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} won't care for the smell of my workroom, I'm afraid. Still, you'll pass peacebloom and silverleaf on every road you hunt, and earthroot in the hills, which is enough for a draught or two." },
       },
       choices = {
-        { text = "I'll pick only what I need, and leave the rest to grow.", next = "BACK", reply = "That's the way to do it, and the patches will thank you next season.", fx = { align = { honor = 1 } } },
+        { text = "I'll pick only what I need, and leave the rest to grow.", next = "BACK", reply = "Good. The patches will be the better for it next season.", fx = { align = { honor = 1 } } },
         { text = "I'll strip every patch I find. Herbs grow back.", next = "BACK", reply = "Slowly, and the next alchemist after you will curse your name. Leave a little, if you can bear it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -873,7 +873,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll buy healing draughts for the recruits too.", next = "BACK", reply = "That's generous of you, and the recruits will need them more than you think. Bless your coin purse.", fx = { align = { light = 1 } } },
-        { text = "I'll buy for myself. The recruits can bleed for themselves.", next = "BACK", reply = "Fair enough, and I'll sell to them myself when they come in bleeding. Somebody always pays in the end.", fx = { align = { light = -1 } } },
+        { text = "I'll buy for myself. The recruits can bleed for themselves.", next = "BACK", reply = "Suit yourself, and I'll sell to them myself when they come in bleeding. Somebody always pays in the end.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -926,7 +926,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "The healing draughts do, and so do most of the rest, since a wound is a wound whether it bleeds or not. Your spirits mend the living by asking, and I mend the dead with peacebloom and patience, and I think mine is the more reliable." } },
       choices = {
         { text = "Reliable suits me. I'll carry your draughts.", next = "BACK", reply = "Then I'll stock an extra one for you. A wound is a wound, and a draught is a draught.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The spirits haven't failed me yet. I'll trust them.", next = "BACK", reply = "Then I hope they keep that record, shaman. If they ever falter, my shelves will be here.", fx = { align = { order = -1 } } },
+        { text = "The spirits haven't failed me yet. I'll trust them.", next = "BACK", reply = "May they keep that record, shaman. If they ever falter, my shelves will be here.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1020,7 +1020,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "You don't, dear, not in the middle of it, so you step back when there's a breath and wrap it tight and quick. The dead can't feel how badly they're hurt, so check yourself after every scrap, whether it smarts or not." } },
       choices = {
-        { text = "I'll check after every fight, Nurse. I promise.", next = "BACK", reply = "Good, and I'll be checking too, whether you like it or not. Come and see me after the next one.", fx = { align = { order = 1 } } },
+        { text = "I'll check after every fight, Nurse. I promise.", next = "BACK", reply = "I'll be checking too, whether you like it or not. Come and see me after the next one.", fx = { align = { order = 1 } } },
         { text = "I'll bleed later, Nurse. The fight comes first.", next = "BACK", reply = "Later in my chair, dear, and I'll scold you for every stitch. Do be careful.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1032,7 +1032,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Now and then, dear, and I'd tend {pet} if it came to that, though a hurt animal doesn't understand you're helping. Keep it fed and rested, and it'll mend faster than either of us." },
       },
       choices = {
-        { text = "I'll look after it, as it looks after me.", next = "BACK", reply = "That's the right way round, dear, and your beast will be the better for it. Bring it in if it's hurt.", fx = { align = { honor = 1 } } },
+        { text = "I'll look after it, as it looks after me.", next = "BACK", reply = "Right way round, dear, and your beast will be the better for it. Bring it in if it's hurt.", fx = { align = { honor = 1 } } },
         { text = "It's a beast, Nurse. It'll heal or it won't.", next = "BACK", reply = "It might not, dear, and then you'll be walking alone. Feed it, rest it, and let me look at it sometime.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1096,7 +1096,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Of course I would, dear, because spirits get tired and busy just like priests do. A bandage in your pack never needs asking twice, and when your healing runs dry halfway across Silverpine, you'll thank me." } },
       choices = {
-        { text = "A healer should know every way to mend, Neela.", next = "BACK", reply = "That's the spirit, dear, and the bandage won't mind being asked. Come and practise on Deathguard Saltain's arm.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A healer should know every way to mend, Neela.", next = "BACK", reply = "Quite right, dear, and the bandage won't mind being asked. Come and practise on Deathguard Saltain's arm.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll learn it to save my own skin, nothing more.", next = "BACK", reply = "That's reason enough to learn, dear, and I'll teach you anyway. Your skin is worth saving too.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1234,7 +1234,7 @@ P:NPC {
         { id = "xmage_default", text = "To a Forsaken mage, gladly, and to a troll once the Undercity's said yes, which it does slowly. They never tire, never need feeding and never mind a mage's cold, which a living horse certainly would." },
       },
       choices = {
-        { text = "I'll earn the Undercity's trust, then.", next = "BACK", reply = "Good, and they'll come round, given time. I'll keep a horse saddled for you.", fx = { align = { order = 1 } } },
+        { text = "I'll earn the Undercity's trust, then.", next = "BACK", reply = "They'll come round, given time. I'll keep a horse saddled for you.", fx = { align = { order = 1 } } },
         { text = "Respect's a slow road. I'll find my own way.", next = "BACK", reply = "Your own way, then, and I'll be here when you change your mind. They always do.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1285,7 +1285,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They don't mind anything, which is their chief selling point. A living horse would shy from your lightning, but mine have been struck by worse and dead for longer, so if the Undercity vouches for you, I'll put you on one." } },
       choices = {
-        { text = "Then I'll earn the Undercity's trust first.", next = "BACK", reply = "Good, and they'll come round soon enough, given a few dead Crusaders. The horses will wait.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll earn the Undercity's trust first.", next = "BACK", reply = "They'll come round soon enough, given a few dead Crusaders. The horses will wait.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my own mount. I want no favours.", next = "BACK", reply = "Your choice, shaman, and a proud one. Your wolf, or whatever you ride, will get along fine without mine.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

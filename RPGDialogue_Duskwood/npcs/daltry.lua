@@ -57,7 +57,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than I care to count, and the Nightbane worgs from the east of the wood are cleverer than wolves have any right to be. Keep your {pet} close, {class}, because the worgs out there don't take kindly to rivals." },
       },
       choices = {
-        { text = "I'll hunt the worgs down and balance your ledger.", next = "BACK", reply = "That's the finest offer my ledger's had in a year, and I mean that as a clerk and a coward both. Do mind the eastern trails, though.", fx = { align = { honor = 1 } } },
+        { text = "I'll hunt the worgs down and balance your ledger.", next = "BACK", reply = "Finest offer my ledger's had in a year, and I mean that as a clerk and a coward both. Do mind the eastern trails, though.", fx = { align = { honor = 1 } } },
         { text = "The worgs are the wood's business. I hunt what pays.", next = "BACK", reply = "Practical of you, and practicality is something I respect, from behind a nice thick door. I'll keep counting, then, and hoping.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Daltry?", next = "BACK" },
       },
@@ -73,7 +73,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Would they? Then they'd outlast the people they're about, which in Darkshire isn't much of a feat. The fog gets into everything, mage, so I'd not say no to anything that keeps the damp off." } },
       choices = {
-        { text = "Records deserve care. They should be kept properly.", next = "BACK", reply = "Thank you; it's a rare day someone takes ink and paper as seriously as I do. If you find a spell for the mildew, I'd be grateful to the end of my days.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Records deserve care. They should be kept properly.", next = "BACK", reply = "It's a rare day someone takes ink and paper as seriously as I do. If you find a spell for the mildew, I'd be grateful to the end of my days.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the damp take them. The dead won't mind.", next = "BACK", reply = "The dead won't, perhaps, but their widows come asking, and I'd rather have an answer than a damp smudge. I'll keep them dry myself, then.", fx = { align = { order = -1 } } },
         { text = "What do your records hold?", next = "records" },
       },

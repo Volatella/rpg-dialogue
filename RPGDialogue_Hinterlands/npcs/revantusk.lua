@@ -1531,7 +1531,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Ask away, but tell it I'm grateful already, because it never let me down, even when the Vilebranch took my tools. The trolls here leave little offerings by the coals, and I've stopped sweeping them up, since the steel's come out cleaner ever since." } },
       choices = {
-        { text = "I'll bless it for the whole village. Revantusk's forge serves everyone.", next = "BACK", reply = "Then the village thanks you, and so do I. Every spear and fishhook on this beach came out of that fire.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll bless it for the whole village. Revantusk's forge serves everyone.", next = "BACK", reply = "The village thanks you, and so do I. Every spear and fishhook on this beach came out of that fire.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The fire answers whoever feeds it. You don't need a blessing.", next = "BACK", reply = "It's always answered me. Bless it anyway, if you like.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

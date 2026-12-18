@@ -19,9 +19,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I'm glad o' it, friend. Ye've been kinder tae me than I'd any right tae expect, wi' all my grievin'." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If ye've news o' the hills, tell it, an' if ye've none, I'd rather sit wi' my own thoughts for a while." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If ye've news o' the hills, tell it, an' if ye've none, I'd rather sit wi' my own thoughts for a while." },
     { id = "g_hi", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") } }, text = "Ye've come through the North Gate, then. Did ye see any wreckage out there, any sign o' a gyrocopter?" },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") }, metBefore = true }, text = "Back again. Ye've the look o' someone who's been up in the hills; did ye see anythin' that glinted like a rotor?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") }, metBefore = true }, text = "Ye've the look o' someone who's been up in the hills. Did ye see anythin' that glinted like a rotor?" },
     { id = "g_after", when = { ["not"] = { questDone = TODO_QUEST("A Pilot's Revenge") }, questDone = TODO_QUEST("The Lost Pilot") }, text = "Ye're back. I've been thinkin' on that bear every hour since ye brought me the news, an' I've no' slept much for it." },
     { id = "g_lost", when = { questActive = TODO_QUEST("The Lost Pilot") }, text = "Have ye found him yet? I know what ye'll likely find, but I need tae hear it." },
     { id = "g_revenge", when = { questActive = TODO_QUEST("A Pilot's Revenge") }, text = "Mangeclaw's still out there, I can feel it. Bring me its claw, an' I'll sleep again." },
@@ -205,7 +205,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back at the Lodge. Did ye hit what ye aimed at, or what was standin' next tae it?" },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Nae shootin' in this light. Sit by the fire an' I'll talk, if talk's what ye're after." },
     { id = "g_hi", text = "Mind the trophies; Marek's very proud o' them. What brings ye tae the Lodge?" },
-    { id = "g_hunt", when = { class = "HUNTER" }, text = "Back again, hunter! Come in, an' let's see how yer aim's improved." },
+    { id = "g_hunt", when = { class = "HUNTER" }, text = "Well met, hunter! Come in, an' let's see how yer aim's improved." },
   },
   notice = {
     { id = "n_pet", cat = "class", when = { pet = { type = "Beast" } },
@@ -339,7 +339,7 @@ P:NPC {
     trophies = {
       lines = { { id = "tp_default", text = "Marek's, mostly, an' he'll tell ye the story o' every one if ye stand still. The big crocolisk is his pride, though the one that hangs there is no' the one he's still after." } },
       choices = {
-        { text = "A hunter should take only what he needs.", next = "BACK", reply = "That's the old Farstrider way, an' I hold tae it. Marek would say a trophy is a kind o' need, an' we've argued it for years.", fx = { align = { light = 1 } } },
+        { text = "A hunter should take only what he needs.", next = "BACK", reply = "Aye, the old Farstrider way, an' I hold tae it. Marek would say a trophy is a kind o' need, an' we've argued it for years.", fx = { align = { light = 1 } } },
         { text = "A wall like that is worth the powder.", next = "BACK", reply = "Marek'll like ye. I'll only say the wall doesnae feed anybody.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -505,7 +505,7 @@ P:NPC {
     edge = {
       lines = { { id = "ed_default", text = "Do I? I suppose I do. It's a very long way down on the north side, and when you know exactly how much water is leaning on the south side, the comparison is hard to stop thinking about." } },
       choices = {
-        { text = "Best not to think about it, then.", next = "BACK", reply = "That's the dwarven approach, and it seems to work for them. I'll try it for an afternoon." },
+        { text = "Best not to think about it, then.", next = "BACK", reply = "The dwarven approach! It seems to work for them. I'll try it for an afternoon." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -544,7 +544,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bread's for sale, but I'll no' be walkin' wi' ye today." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Ye're on the road late! So am I, mind. Have a heel o' bread an' walk wi' me as far as the next post." },
     { id = "g_hi", text = "Bread! Fresh bread, or as fresh as it gets after a day on the road. Hungry?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Ye must like my bread, or ye're just hungry." },
+    { id = "g_back", when = { metBefore = true }, text = "Hungry again? Ye must like my bread, or ye're just starvin'." },
   },
   notice = {
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
@@ -825,7 +825,7 @@ P:NPC {
       big = true,
       lines = { { id = "cc_default", text = "Then I wait, or I pay a couple o' the Lodge's hunters tae ride along. Marek says I should raise my prices tae cover it, an' I say a hunter who cannae afford rations goes out wi'out them. What would ye do?" } },
       choices = {
-        { text = "Hold your prices. People need what you sell.", next = "BACK", reply = "That's how I see it. I'll no' get rich, but nobody starves on the east shore on my account.", fx = { align = { light = 1 } } },
+        { text = "Hold your prices. People need what you sell.", next = "BACK", reply = "Just so. I'll no' get rich, but nobody starves on the east shore on my account.", fx = { align = { light = 1 } } },
         { text = "Raise them. Your risk deserves its price.", next = "BACK", reply = "Marek'll be pleased somebody agrees wi' him. I'll think on it, though I doubt I'll do it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1178,7 +1178,7 @@ P:NPC {
     third = "{name} met Kat Sampson, who sells leather armour at the Farstrider Lodge in Loch Modan.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece. I'll take that as proof my stitching holds." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, I see. I'll take that as proof my stitching holds." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Pick what you want and pay for it, because I've no time for chatter." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Good, a hunter, then you'll have hides for me, or you'll want something to keep yours whole. Which is it?" },
     { id = "g_night", when = { timeOfDay = "night" }, text = "I'm stitching by lamplight, so mind you don't stand in it. What do you need?" },
@@ -1341,7 +1341,7 @@ P:NPC {
     { id = "g_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "A robe! Come in, come in, an' dinnae mind the hunters starin'. They've never seen cloth that reaches the floor." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Still up? I'm only pressin' tomorrow's shirts. Come in, an' mind the iron." },
     { id = "g_hi", text = "Ah, a customer! Stand still a moment. Aye, ye've a button hangin' by a thread, an' I cannae talk tae ye till that's seen tae." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! An' ye've been through a bramble since, by the state o' that hem." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at ye! Ye've been through a bramble since, by the state o' that hem." },
   },
   notice = {
     { id = "n_naked", cat = "kit", when = { nearlyNaked = true },
@@ -1585,7 +1585,7 @@ P:NPC {
       big = true,
       lines = { { id = "mp_default", text = "Ironforge pays for the first set, an' after that it comes out o' the mountaineer's own wage. I've been known tae lose a bill or two for a lad wi' a family, an' Magistrate Bluntnose says I'll ruin myself. What d'ye say tae that?" } },
       choices = {
-        { text = "Keep losing them. They guard your town.", next = "BACK", reply = "That's how I reckon it. A mountaineer wi' good mail is a wall I dinnae have tae build.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Keep losing them. They guard your town.", next = "BACK", reply = "Right ye are. A mountaineer wi' good mail is a wall I dinnae have tae build.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A debt is a debt. Charge them all the same.", next = "BACK", reply = "The magistrate would shake yer hand. I'll keep my own counsel on it, all the same.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1636,11 +1636,11 @@ P:NPC {
     third = "{name} met Nillen Andemar, a macecrafter who sells his work on the Stonewrought Dam in Loch Modan.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've a new hammer wi' a head like a boulder, an' I was waitin' for ye tae try it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Just the one I wanted! I've a new hammer wi' a head like a boulder, an' I was waitin' for ye tae try it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Pick a mace an' pay, for I'll no' talk hammers wi' ye today." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Maces an' hammers! A dwarf kens what a hammer's for, in the forge an' out o' it. Have a heft o' this one." },
     { id = "g_hi", text = "Maces an' hammers, friend! Pick one up an' feel the head pull. That's what a trogg feels, only faster." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! How did she swing? Dinnae tell me ye've chipped the flanges already." },
+    { id = "g_back", when = { metBefore = true }, text = "So, how did she swing? Dinnae tell me ye've chipped the flanges already." },
   },
   notice = {
     { id = "n_pal", cat = "class", when = { class = "PALADIN" },

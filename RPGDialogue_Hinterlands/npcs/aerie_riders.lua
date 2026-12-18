@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've flown against the Vilebranch an' brought nothin' foul back wi' ye. I'll drink wi' ye, but I'll no' sit wi' my back tae ye." },
     { id = "g_default", text = "Another face at the Peak. If ye're here tae fight trolls, ye're welcome, an' if ye're here tae sightsee, ye're in the way." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "Ye're a warrior, by the look o' that shield! Good, we've trolls enough for everyone." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? How many trolls this time? Round up, I won't check." },
+    { id = "g_back", when = { metBefore = true }, text = "Landed again? How many trolls this time? Round up, I won't check." },
   },
 
   notice = {
@@ -666,14 +666,14 @@ P:NPC {
     hk_view = {
       lines = { { id = "hkview_default", text = "Like a toy keep on a toy mountain, an' I could see every door I'd ever said hello at. That was the only good bit, mind. The rest was wind in my teeth an' Claira laughin' so hard she nearly fell off herself." } },
       choices = {
-        { text = "It sounds like a fine memory, all the same.", next = "BACK", reply = "It is now! It wasnae at the time.", fx = { affinity = 1 } },
+        { text = "It sounds like a fine memory, all the same.", next = "BACK", reply = "Aye, now! It wasnae at the time.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hk_wind = {
       lines = { { id = "hkwind_default", text = "She thought I was a sack o' turnips that had learned tae scream, an' she wasnae wrong. After that she'd hiss at me every time I walked past the roost. I brought her a fish every mornin' for a month before she forgave me." } },
       choices = {
-        { text = "A fish a day is a fair apology.", next = "BACK", reply = "It is for a gryphon! Claira wanted flowers, which was harder up here.", fx = { affinity = 1 } },
+        { text = "A fish a day is a fair apology.", next = "BACK", reply = "Fair for a gryphon, aye! Claira wanted flowers, which was harder up here.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

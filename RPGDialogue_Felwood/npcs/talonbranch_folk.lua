@@ -15,9 +15,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace to you, friend, and welcome back to the Sanctuary. Sit a while; the Earth Mother is glad of your return, and so am I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. The Earth Mother is patient, and so am I, but I'd ask you to speak plainly and quickly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome, traveller. The Earth Mother is patient, and so am I, but I'd ask you to speak plainly and quickly." },
     { id = "g_default", text = "Peace to you, traveler, and welcome to the Sanctuary. Sit a while; the Earth Mother is patient, and so am I." },
-    { id = "g_active", when = { questActive = TODO_QUEST("Verifying the Corruption") }, text = "You have come back from Shatter Scar Vale. Tell me what the craters showed you, and leave nothing out, even the small things." },
+    { id = "g_active", when = { questActive = TODO_QUEST("Verifying the Corruption") }, text = "You walked out of Shatter Scar Vale on your own feet. Tell me what the craters showed you, and leave nothing out, even the small things." },
     { id = "g_secrets", when = { questActive = TODO_QUEST("Culling the Corrupted") }, text = "The corrupted beasts still walk, I think. I do not ask this lightly, and I will not hurry you." },
     { id = "g_done", when = { questDone = TODO_QUEST("Culling the Corrupted") }, text = "There you are, the one who gave the sick beasts their rest. I spoke their names to Mu'sha that night, as many as I knew." },
     { id = "g_back", when = { metBefore = true }, text = "You walk this path again, friend. Come, the fire is warm and the forest can wait a little longer." },
@@ -37,7 +37,7 @@ P:NPC {
         { id = "ddd_default", text = "I know, and I know why it had to be. The Deadwood ate and drank what this land gave them, and the fel took them from the inside, so now they turn on the Timbermaw and on us alike. I grieve for them as I would for a herd lost to bad water." },
       },
       choices = {
-        { text = "Then the corrupted should be put down before it spreads.", next = "BACK", reply = "That is the hunter's answer, and some days I cannot argue with it. I only pray we can still tell the sick from the lost.", fx = { align = { light = -1 } } },
+        { text = "Then the corrupted should be put down before it spreads.", next = "BACK", reply = "A hunter's answer, and some days I cannot argue with it. I only pray we can still tell the sick from the lost.", fx = { align = { light = -1 } } },
         { text = "If they were poisoned, maybe they can be cured.", next = "BACK", reply = "The Circle believes so, and I hold to that hope as well. Speak with Kelek Skykeeper here; he knows the furbolgs better than anyone.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind, Taronn.", next = "BACK" },
       },
@@ -120,7 +120,7 @@ P:NPC {
         { id = "mt_default", text = "If we cannot heal the land yet, then at least we can end the suffering of the creatures it has twisted. I hate to ask it, but a quick death is a kinder thing than what Felwood gives them." },
       },
       choices = {
-        { text = "I'll do it, and I'll make it quick for them.", next = "BACK", reply = "Thank you, friend. Their spirits will return to the Earth Mother, and she will make them whole again.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll do it, and I'll make it quick for them.", next = "BACK", reply = "The Earth Mother sees your mercy, friend. Their spirits will return to her, and she will make them whole again.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Twisted beasts are just monsters now. I'll cut through them.", next = "BACK", reply = "I will not stop you, but I wish you would remember what they were. The forest was their home long before it was a battlefield.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -185,7 +185,7 @@ P:NPC {
         { id = "xh_default", text = "Every hunter of my tribe learns that, and learns to give thanks for the life he takes. The beasts here are sick, not wicked, and I would ask you to remember that before you loose an arrow." },
       },
       choices = {
-        { text = "I'll remember. Some creatures deserve more care than others.", next = "BACK", reply = "Thank you, and I will rest easier knowing it. The Earth Mother sees how a hunter kills, and not only what.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll remember. Some creatures deserve more care than others.", next = "BACK", reply = "I will rest easier knowing it. The Earth Mother sees how a hunter kills, and not only what.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast that kills is a beast that dies. That's all.", next = "BACK", reply = "Perhaps it is, out in the wider world, but these were not born killers. I would ask you to remember that when you meet one.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -259,7 +259,7 @@ P:NPC {
         { id = "h_again2", text = "While the glade is quiet, I have the time." },
       },
       choices = {
-        { text = "A hunter guards the glade before chasing the glory.", next = "BACK", reply = "That is how we have kept Talonbranch alive, and how a Sentinel thinks.", fx = { align = { order = 1 } } },
+        { text = "A hunter guards the glade before chasing the glory.", next = "BACK", reply = "So we have kept Talonbranch alive, and so a Sentinel thinks.", fx = { align = { order = 1 } } },
         { text = "I hunt for myself, not for the Sentinels.", next = "BACK", reply = "Then hunt somewhere else, and do not come running here when the satyrs chase you.", fx = { align = { order = -1 } } },
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Tell me about Shi'alune.", next = "cat" },

@@ -17,7 +17,7 @@ P:Pool {
     { id = "b_goldshire_8", when = { ghost = true }, text = "Light preserve us, a spirit in Goldshire! The graveyard's that way, and I'll pray you find your body." },
     { id = "b_goldshire_9", when = { mounted = true }, text = "Slow that mount down in the square, if you please; the children play right in the road." },
     { id = "b_goldshire_10", when = { class = "PALADIN" }, text = "Light be with you, {class}. It eases the heart to see one of the Church's own passing through." },
-    { id = "b_goldshire_11", when = { timesTalked = { min = 5 } }, text = "Back again, {name}? You'll be wearing a rut in our road at this rate, though I don't mind it." },
+    { id = "b_goldshire_11", when = { timesTalked = { min = 5 } }, text = "Hello once more, {name}. You'll be wearing a rut in our road at this rate, though I don't mind it." },
     { id = "b_goldshire_12", when = { disposition = { min = 65 } }, text = "Good to see you, {name}; you're one of the few strangers I'd trust to watch my cart." },
   },
 }
@@ -264,7 +264,7 @@ P:Pool {
     { id = "b_kharanos_9", when = { maxLevel = 10 }, text = "Ye're a wee one, so stay clear of the Frostmane caves till ye've grown a bit." },
     { id = "b_kharanos_10", when = { ghost = true }, text = "A spirit in Kharanos? That's bad luck; go an' find yer body before it freezes." },
     { id = "b_kharanos_11", when = { pet = { type = "Beast" } }, text = "That {pet} looks like it'd fight a yeti! Keep it fed an' it'll keep ye safe." },
-    { id = "b_kharanos_12", when = { timesTalked = { min = 5 } }, text = "Back again, {name}? Ye'll be a regular at the Thunderbrew soon enough." },
+    { id = "b_kharanos_12", when = { timesTalked = { min = 5 } }, text = "Hullo again, {name}! Ye'll be a regular at the Thunderbrew soon enough." },
   },
 }
 

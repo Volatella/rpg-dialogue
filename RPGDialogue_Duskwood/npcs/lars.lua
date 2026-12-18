@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend! Sit by the fire; I've saved you a rabbit, and the snare only took a little of my finger this time." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the snare, and mind your manners too, while you're at it." },
     { id = "g_camp", text = "Mind the snare by the log, friend. It's for rabbits, but it isn't fussy." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did you bring meat, or are you hoping I did?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hungry again? Did you bring meat, or are you hoping I did?" },
     { id = "g_wolves", when = { questActive = TODO_QUEST("Wolves at Our Heels") }, text = "Still hunting wolves? I can hear them, so I'd say you've a few left." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've been chased home by wolves at least twice for every day of it. Welcome back." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you thinned those wolves for us. I'd let you hunt my side of the river now." },

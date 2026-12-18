@@ -296,7 +296,7 @@ P:NPC {
       },
       choices = {
         { text = "A good blade in good hands keeps the peace.", next = "BACK", reply = "Most days I believe that. The rest of the time I hope the Keeper is watching.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Blades make fights. Don't fool yourself.", next = "BACK", reply = "Maybe so, but a fight will start whether I sell the blade or not. At least mine are well made, and they end things quickly.", fx = { align = { order = -1 } } },
+        { text = "Blades make fights. Don't fool yourself.", next = "BACK", reply = "True enough, but a fight will start whether I sell the blade or not. At least mine are well made, and they end things quickly.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -396,7 +396,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "There's my favorite hungry face! Sit, sit. I've kept back a sweet roll for you, still warm from the oven." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Food's on the counter, priced as it always is. Take what you need, and don't make a mess." },
     { id = "g_default", text = "Hungry? You look hungry. Everybody who comes up the path looks hungry." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and you're thinner, I'm sure of it. Sit, sit." },
+    { id = "g_away", when = { away = 14 }, text = "Look at you, gone {away} and thinner for it, I'm sure of it. Sit, sit." },
   },
 
   notice = {
@@ -459,7 +459,7 @@ P:NPC {
         { id = "m_default", text = "Some do and some don't, and you'd be surprised how heated a dinner gets over it. A druid who spends half his life as a bear finds it hard to say no to fish, and a druid who spends it as a stag finds that hard to watch." },
       },
       choices = {
-        { text = "Take only what you need from the wild.", next = "BACK", reply = "That's the druid way, or so they keep telling me over supper. I just make sure there's enough of both on the table.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Take only what you need from the wild.", next = "BACK", reply = "Druid wisdom, or so they keep telling me over supper. I just make sure there's enough of both on the table.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A meal is a meal. Nature eats nature.", next = "BACK", reply = "You'd fit right in at my table, then, though I'd sit you between the bears and the vegetarians. That always livens things up.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -736,7 +736,7 @@ P:NPC {
       },
       choices = {
         { text = "Who gathers it, then?", next = "w_dye2" },
-        { text = "That sounds hard to get.", next = "BACK", reply = "It is, but a young tauren druid climbs up for it and won't take payment. I dye her a scarf every year instead." },
+        { text = "That sounds hard to get.", next = "BACK", reply = "Hard indeed, but a young tauren druid climbs up for it and won't take payment. I dye her a scarf every year instead." },
       },
     },
     w_dye2 = {

@@ -132,7 +132,7 @@ P:NPC {
       lines = { { id = "sw_default", text = "The council would sit on it for a month arguing, and Trias moves faster; this is bigger than Darkshire. Tell me straight, do you think I'm doing wrong?" },
       },
       choices = {
-        { text = "Yes. Your oath is to the Watch first.", next = "BACK", reply = "Maybe so, and if the commander ever finds out, I'll tell her the same thing I told you. But the Defias don't wait on oaths, and I'd rather be wrong and useful.", fx = { align = { order = 1 } } },
+        { text = "Yes. Your oath is to the Watch first.", next = "BACK", reply = "There's sense in that, and if the commander ever finds out, I'll tell her the same thing I told you. But the Defias don't wait on oaths, and I'd rather be wrong and useful.", fx = { align = { order = 1 } } },
         { text = "No. Do what works, and let the council argue.", next = "BACK", reply = "That's what keeps me walking out here, and it's good to hear it from someone else. Just keep my name out of it, as we agreed.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'm not one to judge.", next = "BACK" },
       },

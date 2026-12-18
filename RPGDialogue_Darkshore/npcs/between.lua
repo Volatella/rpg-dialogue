@@ -12,8 +12,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to me again, friend. I am still here, as always, but I am gladder of it when you visit." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back. I am still bound to these pillars, and so I must listen to you, but I'd rather you were brief." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend, you return to me again. I am still here, as always, but I am gladder of it when you visit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you return. I am still bound to these pillars, and so I must listen to you, but I'd rather you were brief." },
     { id = "g_default", text = "Do not be afraid, traveller, though I know how I must look to you. I am only a shade, and these pillars hold me as surely as any cell." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to me, which no one has done in longer than I care to count. I am still here, as you see; I am always here." },
   },
@@ -29,7 +29,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I believe I can, faintly, and it is mourning. Your spirits might hear it more clearly than I do." } },
       choices = {
-        { text = "Then we should honour it, Asterion.", next = "BACK", reply = "Then I thank you, shaman, for I can do nothing for it myself. You are the first visitor in an age to think of the city's grief.", fx = { align = { light = 1 } } },
+        { text = "Then we should honour it, Asterion.", next = "BACK", reply = "I thank you, shaman, for I can do nothing for it myself. You are the first visitor in an age to think of the city's grief.", fx = { align = { light = 1 } } },
         { text = "Ruins are ruins. Let them be.", next = "BACK", reply = "They are ruins to you, but they were homes to my people. The satyrs would be glad to hear you say it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -38,7 +38,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "You can, by breaking every satyr you find among the stones and taking back whatever they have dug up. They are cowards in the open and vicious in the dark, so fight them where the moon can see them." } },
       choices = {
-        { text = "I'll drive them out and leave the stones in peace.", next = "BACK", reply = "That is all I ask, warrior, and more care than most blades show. I watched these halls raised, and I would rather not watch them broken twice.", fx = { align = { honor = 1 } } },
+        { text = "I'll drive them out and leave the stones in peace.", next = "BACK", reply = "Leave the stones in peace, yes. It is more care than most blades show. I watched these halls raised, and I would rather not watch them broken twice.", fx = { align = { honor = 1 } } },
         { text = "Whatever they dug up is mine. Spoils of war.", next = "BACK", reply = "No better than the satyrs, warrior. Some spoils curse their keepers, and I would know; one of them keeps me.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll kill them, and listen to nothing.", next = "BACK", reply = "Good, for their whispers have undone better minds than yours. I watched my whole order lend them its ear.", fx = { align = { light = 1 } } },
-        { text = "There's knowledge in their whispers, if you're careful.", next = "BACK", reply = "That is exactly what the Highborne said, and look where they are now. Careful is never careful enough.", fx = { align = { light = -1 } } },
+        { text = "There's knowledge in their whispers, if you're careful.", next = "BACK", reply = "Careful? The Highborne said exactly that, and look where they are now. Careful is never careful enough.", fx = { align = { light = -1 } } },
         { text = "What do the satyrs want?", next = "satyrs" },
       },
     },
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Old sorrow, and old magic that the Deth'ryll want badly, and anything a satyr craves is magic no one should hold. Pray over these stones, if you would, in whatever name you pray." } },
       choices = {
-        { text = "I'll pray over the stones. Your people deserve peace.", next = "BACK", reply = "Thank you, priest. No one has prayed among these stones since before the sea rose over Zin-Azshari.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll pray over the stones. Your people deserve peace.", next = "BACK", reply = "Elune bless you for it, priest. No one has prayed among these stones since before the sea rose over Zin-Azshari.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Stones don't need prayer. The satyrs need killing.", next = "BACK", reply = "The satyrs do, I will not argue it. But the stones remember, and a prayer would not hurt them.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -331,7 +331,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Fascinated, {g:lad|lass}! The old stone talks to us through runes, and maybe your spirits hear what the runes leave out. Come and dig with me sometime!" } },
       choices = {
-        { text = "I'll dig with you honestly, Prospector, and share what I find.", next = "BACK", reply = "That's the spirit, {g:lad|lass}, and the League'll thank ye for it! Grab that brush and mind the wee bits.", fx = { align = { honor = 1 } } },
+        { text = "I'll dig with you honestly, Prospector, and share what I find.", next = "BACK", reply = "Och, now ye're talkin', {g:lad|lass}, and the League'll thank ye for it! Grab that brush and mind the wee bits.", fx = { align = { honor = 1 } } },
         { text = "Runes are enough. Spirits only muddy the record.", next = "BACK", reply = "Aye, they're enough for me too, mostly. But I'll not turn down a good guess from a spirit, if ye've one handy.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -362,7 +362,7 @@ P:NPC {
       },
       choices = {
         { text = "Let the old beasts rest. Some ground should stay undug.", next = "BACK", reply = "Aye, maybe some should, and I'll leave the biggest ones be. But the wee ones have a lot tae teach us.", fx = { align = { light = 1 } } },
-        { text = "Dig them all up. The past belongs to the living.", next = "BACK", reply = "That's the League's motto, near enough, and I'll drink tae it. Dig 'em all up!", fx = { align = { light = -1 } } },
+        { text = "Dig them all up. The past belongs to the living.", next = "BACK", reply = "Ha! The League's motto, near enough, and I'll drink tae it. Dig 'em all up!", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -422,7 +422,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "remtravel_human_soft" } },
           text = "Prospector Remtravel, Explorers' League! Welcome, welcome, only please don't touch anything; the last humans I had on a dig broke something terribly old." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "remtravel_human_soft" },
-          text = "Back again! I've told the whole of Auberdine there's a human who looks before {g:he|she} digs, and nobody believed me." },
+          text = "There's my careful digger! I've told the whole of Auberdine there's a human who looks before {g:he|she} digs, and nobody believed me." },
         { id = "o_explorers_league_wrong", tags = { "news" }, when = { opinion = { topic = "explorers_league", stance = "wrong" } },
           text = "You're the one who thinks the League should leave the ruins be, aren't you? You're welcome to the opinion, so long as you keep it out of my trenches." },
         { id = "h_default", text = "Remtravel's the name, prospector for the Explorers' League, and these old elven ruins are the finest dig I've had in years. If only I could remember where I left the bloody fossil." },
@@ -658,7 +658,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "There is something there that was not there a season ago, and it gathers others to it in the dark. When it is ready it will come north, and the grove will need roots that hold and blades that do not break." } },
       choices = {
         { text = "I'll wait, and hold when it comes north.", next = "BACK", reply = "Wise. The young rarely wait, and you will be glad of your patience when it comes north and finds you ready.", fx = { align = { order = 1 } } },
-        { text = "I'll go to the Glaive and strike first.", next = "BACK", reply = "Then go with care, for what gathers at the Glaive is older than your anger. Strike true, and come back to tell me of it.", fx = { align = { order = -1 } } },
+        { text = "I'll go to the Glaive and strike first.", next = "BACK", reply = "Take care, for what gathers at the Glaive is older than your anger. Strike true, and come back to tell me of it.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -699,7 +699,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "A sickness that walks up from the south, from the Master's Glaive, where something waits that I cannot name. The trees feel it in their roots, and so do I, and I would have you pray against it before it reaches us." } },
       choices = {
-        { text = "I'll pray for the grove and its roots.", next = "BACK", reply = "Then the roots will feel it, priest, even if they cannot answer you. Prayer is a kind of rain, and they are very thirsty.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll pray for the grove and its roots.", next = "BACK", reply = "The roots will feel it, priest, even if they cannot answer you. Prayer is a kind of rain, and they are very thirsty.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Trees can't be healed by prayer, Onu.", next = "BACK", reply = "Perhaps not healed, but comforted, and comfort is no small thing to a tree that is afraid. Say it anyway, for my sake.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -897,7 +897,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I have asked myself that every night since they took me, and I do not know, because something is driving them that is not their own anger. They were our friends once, and I would rather see them cured than cut down, though I will fight them if I must to reach the road." } },
       choices = {
-        { text = "They're sick, not wicked. I'll spare them where I can.", next = "BACK", reply = "Thank you for that, druid, for they were friends of mine before the madness. Spare who you can, and I will follow your lead.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They're sick, not wicked. I'll spare them where I can.", next = "BACK", reply = "They were friends of mine before the madness, druid, and I am grateful you see it. Spare who you can, and I will follow your lead.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sick or not, they'll kill us. I'll cut us a path.", next = "BACK", reply = "Then cut it, and I will keep close behind you. I only pray it is quick, for all our sakes.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -906,7 +906,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Too many to count when they're all howling, but they come in twos and threes along the path, if we're quick. Stay in front of me and don't stop to finish the stragglers, because we're here for the road, not the furbolgs." } },
       choices = {
-        { text = "I'll stay in front and keep you safe.", next = "BACK", reply = "Then I will stay at your shoulder and keep my head down. Lead on, and I will do my best not to slow you.", fx = { align = { honor = 1 } } },
+        { text = "I'll stay in front and keep you safe.", next = "BACK", reply = "I'll stay at your shoulder and keep my head down. Lead on, and I will do my best not to slow you.", fx = { align = { honor = 1 } } },
         { text = "I'll finish every one. No stragglers behind us.", next = "BACK", reply = "Then finish them, and I will not stop you, though it hurts to watch. They used to share their fires with us.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -928,7 +928,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Quickly, then, because the Blackwood patrol this ground and they won't wait for a priest to finish. Mend what you can and I'll manage the rest, as I have been." } },
       choices = {
         { text = "I won't leave you hurt. Hold still.", next = "BACK", reply = "Your hands are steadier than mine, priest, so I will hold as still as I can. Quickly, though, I hear them howling.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "We've no time. Walk on it until we're clear.", next = "BACK", reply = "Then I will walk on it and pray it holds until we reach the road. I have walked on worse, I think.", fx = { align = { light = -1 } } },
+        { text = "We've no time. Walk on it until we're clear.", next = "BACK", reply = "If I must, I will walk on it and pray it holds until we reach the road. I have walked on worse, I think.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -947,7 +947,7 @@ P:NPC {
         { id = "xmage_default", text = "Quickly, if you can, because they're fierce in a pack and I'm in no shape to hold any of them off. Don't burn the trees, though, because the Blackwood were my friends before the madness took them, and this was their forest too." },
       },
       choices = {
-        { text = "I'll spare them if I can. They were your friends.", next = "BACK", reply = "Thank you, mage, and mind the trees too, for they were good to us before all this. Quickly, now.", fx = { align = { light = 1 } } },
+        { text = "I'll spare them if I can. They were your friends.", next = "BACK", reply = "Spare who you can, mage, and mind the trees too, for they were good to us before all this. Quickly, now.", fx = { align = { light = 1 } } },
         { text = "They're mad now. I'll burn them where they stand.", next = "BACK", reply = "Then burn them if you must, and I will grieve them after we are safe. Only keep the flames off the woods.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -1088,7 +1088,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "That's about the size of it, I'm afraid, and the furbolgs on the road have worked out that I'm an easy meal while I'm dreaming. Wake me with the horn if you can and keep them off me if you can't, and I'll see Liladris again." } },
       choices = {
         { text = "I'll guard you. You'll see Liladris again.", next = "BACK", reply = "Thank you, warrior, and I will try very hard to stay on my feet. Liladris will be so glad to see us both.", fx = { align = { honor = 1 } } },
-        { text = "I'll guard you, but I won't carry you.", next = "BACK", reply = "That is fair, and I would not ask it of you. I will walk as far as I can and nap only when I must.", fx = { align = { honor = -1 } } },
+        { text = "I'll guard you, but I won't carry you.", next = "BACK", reply = "That is more than fair, and I would not ask it of you. I will walk as far as I can and nap only when I must.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1099,7 +1099,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some of them sniff at me and wander off, which is kind of them, and some of them don't, which is why I'm glad of company. Your {pet} looks as if it would wake me before anything nasty arrived. I'd be very grateful, and so would Liladris." },
       },
       choices = {
-        { text = "My companion and I will keep watch over you.", next = "BACK", reply = "Thank you, and your companion too, for beasts seem to sense when I drift off. I will feel much safer for both of you.", fx = { align = { honor = 1 } } },
+        { text = "My companion and I will keep watch over you.", next = "BACK", reply = "You and your companion both have my gratitude, for beasts seem to sense when I drift off. I will feel much safer with you near.", fx = { align = { honor = 1 } } },
         { text = "Sleep on the road and you take your chances.", next = "BACK", reply = "I do take my chances, and I have lost a few of them already. Company is a great deal better than luck.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -1109,7 +1109,7 @@ P:NPC {
         { id = "xro_default", text = "That is a kind thought, and a strange one, though I don't think you could carry me far. Keep watch for the furbolgs while I walk, and if I nod off, a horn blown in my ear works better than a gentle shake." },
       },
       choices = {
-        { text = "I'll get you home safely, Kerlonian.", next = "BACK", reply = "That is all I ask, and more than I expected from a stranger. Liladris will want to thank you herself.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll get you home safely, Kerlonian.", next = "BACK", reply = "Home is all I ask, and more than I expected from a stranger. Liladris will want to thank you herself.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll watch the road, and help myself to what furbolgs drop.", next = "BACK", reply = "Watch the road, then, and I will not ask about the rest. The furbolgs will hardly miss it.", fx = { align = { honor = -1 } } },
         { text = "Who is Liladris?", next = "liladris" },
       },
@@ -1119,7 +1119,7 @@ P:NPC {
         { id = "xma_default", text = "Perhaps, but I am a druid, and the Dream is not something to fight with a spell. It calls to all of us who walked it, and I would rather wake slowly than be torn from it." },
       },
       choices = {
-        { text = "Then we'll do it your way.", next = "BACK", reply = "Thank you, for the Dream is a delicate thing and does not like to be hurried. We will get there, slowly.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then we'll do it your way.", next = "BACK", reply = "The Dream is a delicate thing and does not like to be hurried, so I am glad you understand. We will get there, slowly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Torn is better than lost forever.", next = "BACK", reply = "Perhaps, though I have seen druids torn from it who never quite came back whole. I would rather be slow than broken.", fx = { align = { order = -1 } } },
         { text = "Why can't you stay awake?", next = "sleep" },
       },
@@ -1149,8 +1149,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A little, because things from the Twisting Nether leave a sort of shadow in the Dream, and yours is standing in it right now, which makes my head swim. If you're to see me home to Liladris, could you keep it on the far side of the road, where I can't feel it?" },
       },
       choices = {
-        { text = "Of course. Your rest matters more than its comfort.", next = "BACK", reply = "That is very kind of you, and kinder than I expected. The Dream will be gentler without that shadow in it.", fx = { align = { light = 1 } } },
-        { text = "It goes where I go. You'll have to dream around it.", next = "BACK", reply = "Then I will try, but the shadow follows me down into it every time. Please, at least walk a little ahead.", fx = { align = { light = -1 } } },
+        { text = "Of course. Your rest matters more than its comfort.", next = "BACK", reply = "How very kind of you, and kinder than I expected. The Dream will be gentler without that shadow in it.", fx = { align = { light = 1 } } },
+        { text = "It goes where I go. You'll have to dream around it.", next = "BACK", reply = "I can try, but the shadow follows me down into it every time. Please, at least walk a little ahead.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
     },

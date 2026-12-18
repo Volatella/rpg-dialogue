@@ -154,7 +154,7 @@ P:NPC {
       lines = { { id = "nd_default", text = "Write it down, argue about it, and do nothing until he kills someone important. I'd go after him myself tonight if Bolvar gave me leave, and he won't." } },
       choices = {
         { text = "Then go without leave. He killed your people.", next = "BACK", reply = "Don't tempt me, {class}, because I've thought about it every night this week. I'll go when the orders come, and not a day before.", fx = { align = { order = -1 } } },
-        { text = "Wait for orders. A lone hunt gets agents killed.", next = "BACK", reply = "That's the sensible answer, and I hate it. Keep saying it, so I keep listening.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Wait for orders. A lone hunt gets agents killed.", next = "BACK", reply = "Sensible, and I hate it. Keep saying it, so I keep listening.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "Tae see them, first, because I've an eye for a well-made thing. After that, I'd sooner they were in honest hands than rustin' in some Scarlet vault, or worse, pointed at us." } },
       choices = {
         { text = "Honest hands like yours, I take it.", next = "BACK", reply = "Ha! Aye, honest enough, an' I'd treat them better than any Scarlet ever did. But I'll not argue if the Dawn wants them.", fx = { align = { honor = -1 } } },
-        { text = "If you find them, give them to the Dawn.", next = "BACK", reply = "Fair enough, an' it's the proper thing. Just let me have a wee look first, eh?", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "If you find them, give them to the Dawn.", next = "BACK", reply = "Aye, it's the proper thing. Just let me have a wee look first, eh?", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

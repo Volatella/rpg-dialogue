@@ -258,7 +258,7 @@ P:NPC {
       },
       choices = {
         { text = "A master who trusts no one trains no one.", next = "BACK", reply = "Morgan tells me the same thing, and look at him, gathering recipes in Theramore instead of standing at my side. Perhaps I've proved your point, curse you.", fx = { align = { order = -1 } } },
-        { text = "Quite right. A kitchen needs one firm hand.", next = "BACK", reply = "Thank you! Write that on a card and pin it above the scullery door, because my staff seem to believe a kitchen runs itself.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Quite right. A kitchen needs one firm hand.", next = "BACK", reply = "At last, someone who understands! Write that on a card and pin it above the scullery door, because my staff seem to believe a kitchen runs itself.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

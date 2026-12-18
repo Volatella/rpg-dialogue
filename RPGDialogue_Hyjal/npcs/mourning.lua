@@ -179,7 +179,7 @@ P:NPC {
         { id = "wm_default", text = "To me? No. Dead is dead, and it should stay so, whoever stirred it. To you, perhaps; you two-legged things always want a name to blame, and you never stop at just one." },
       },
       choices = {
-        { text = "It matters. Whoever did this must answer.", next = "BACK", reply = "Then go and find your name, little meat, and drag it here by the ankle if you like, but put the bodies down on your way so I can get on with my work.", fx = { align = { order = 1 } } },
+        { text = "It matters. Whoever did this must answer.", next = "BACK", reply = "Go and find your name, little meat, and drag it here by the ankle if you like, but put the bodies down on your way so I can get on with my work.", fx = { align = { order = 1 } } },
         { text = "Put them down first. Blame can wait.", next = "BACK", reply = "Finally, a two-legged thing with sense, and I may even remember your smell kindly, which is the warmest thing a vulture has to give.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -275,7 +275,7 @@ P:NPC {
     intimidate = {
       success = {
         { id = "s1", text = "Now that is interesting. I am the thing that comes after the frightening is done, little meat, and yet you made my feathers lift, so I shall hop back a step and reconsider you." },
-        { id = "s2", text = "You have the look of something that makes a great many corpses, and I have a professional respect for that. Very well, I'll mind my manners, since you are clearly good for business." },
+        { id = "s2", text = "Something about you makes a great many corpses, and I have a professional respect for that. Very well, I'll mind my manners, since you are clearly good for business." },
       },
       fail = {
         { id = "f1", text = "You are threatening death's own housekeeper, little meat, and I find it rather sweet. What exactly do you imagine you could do to me that the mountain hasn't tried?" },

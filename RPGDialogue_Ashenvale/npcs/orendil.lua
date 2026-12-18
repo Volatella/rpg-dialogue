@@ -39,7 +39,7 @@ P:NPC {
         { id = "x5_ask_default", text = "Forgive me, I was hoping you'd been near Bathran's Haunt, because I need a few strands of the hair-like moss that grows on the stones there. Have you passed that way?" },
       },
       choices = {
-        { text = "I've seen the ruins. The Forsaken were digging there.", next = "BACK", reply = "Then you know the way already. If the Forsaken are digging there, something in those ruins matters to them." },
+        { text = "I've seen the ruins. The Forsaken were digging there.", next = "BACK", reply = "You know the way already, then. If the Forsaken are digging there, something in those ruins matters to them." },
         { text = "Not yet. Where exactly is it?", next = "x5_ask2" },
       },
     },
@@ -168,7 +168,7 @@ P:NPC {
         { id = "fo_default", text = "The Undercity's dead, digging about in our ruins this far north? Whatever they want there, it isn't Bathran's Hair. I'll send word to Astranaar tonight." },
       },
       choices = {
-        { text = "Let me drive them out before they settle in.", next = "BACK", reply = "Thank you, and be careful, for they don't fight like the living. Astranaar will want to know what you find.", fx = { align = { honor = -1 } } },
+        { text = "Let me drive them out before they settle in.", next = "BACK", reply = "Be careful, then, for they don't fight like the living. Astranaar will want to know what you find, and it will owe you.", fx = { align = { honor = -1 } } },
         { text = "Find out what they want before anyone strikes.", next = "BACK", reply = "That's wise, and the Sentinels will be grateful for it. Knowing what they want might save a great deal of blood.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

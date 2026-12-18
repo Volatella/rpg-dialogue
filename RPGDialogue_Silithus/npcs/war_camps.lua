@@ -19,7 +19,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and one o' my best! Good to see ye, soldier; the Alliance is better for yer work out here." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "One o' my best returns! Good to see ye, soldier; the Alliance is better for yer work out here." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. There's silithyst out there an' an extractor waitin', so get to it an' stop wastin' daylight." },
     { id = "g_default", text = "Another recruit! Good, the Alliance needs every able body, and the desert's been eating them." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more sand? Good {g:lad|lass}, there's always more silithyst out there." },
@@ -112,7 +112,7 @@ P:NPC {
     w9_kirika2 = {
       lines = { { id = "w9_kirika2_d", text = "Respect her, aye, the way ye'd respect a rival miner who found the seam first. If the truce at the Hold ever broke, I'd want her on the far side of a very wide dune, and I'd want every rifle I've got pointed at it." } },
       choices = {
-        { text = "Then we'd better gather faster.", next = "BACK", reply = "That's the spirit! Back to the desert with ye." },
+        { text = "Then we'd better gather faster.", next = "BACK", reply = "Faster it is! Off to the desert with ye." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -199,11 +199,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye're one o' Kaldon's best! Come on, then, I've work fer a proper soldier like yerself." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "One o' Kaldon's best! Come on, then, I've work fer a proper soldier like yerself." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Kaldon must be runnin' low on strays, so do yer work at the hive an' don't waste my time." },
     { id = "g_default", text = "Another of Kaldon's strays! Come on, then, let's see if you're good for anything." },
     { id = "g_duty", when = { questActive = TODO_QUEST("Field Duty") }, text = "You'll want your papers signed, aye? Do some proper work at the hive first, and then we'll talk." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Kaldon must like you, or he's run out of better ones." },
+    { id = "g_back", when = { metBefore = true }, text = "Kaldon must like you, or he's run out of better ones." },
   },
 
   notice = {
@@ -524,9 +524,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and you've earned a word from me. Few of my soldiers fight as well as you do, warrior." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The dwarves haven't stopped, so neither do we, and neither should you be standing here." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The dwarves haven't stopped, so neither do we, and neither should you be standing here." },
     { id = "g_default", text = "You're here. Good. There's no time to waste making small talk." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The dwarves haven't stopped, so neither do we." },
+    { id = "g_back", when = { metBefore = true }, text = "The dwarves haven't stopped, so neither do we." },
     { id = "g_scour", when = { questActive = TODO_QUEST("Scouring the Desert") }, text = "The silithyst won't walk to the extractor. Get out there, and kill any dwarf who tries to take it from you." },
   },
 

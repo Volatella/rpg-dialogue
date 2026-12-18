@@ -488,7 +488,7 @@ P:NPC {
         { id = "h_again2", text = "I will answer what I may." },
       },
       choices = {
-        { text = "A ranger's oath holds, even this far from Quel'Thalas.", next = "BACK", reply = "It does. We are few here, and our word is all that keeps the lodge standing.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A ranger's oath holds, even this far from Quel'Thalas.", next = "BACK", reply = "It must. We are few here, and our word is all that keeps the lodge standing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Promise the dwarves anything; they're not your people.", next = "BACK", reply = "You know little of the lodge, then. We have lived on Wildhammer goodwill longer than you have lived.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What became of Quel'Thalas?", next = "quel" },
         { text = "Who threatens the lodge?", next = "threat" },

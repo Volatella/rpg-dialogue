@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they say, when they hear you?", next = "x6_nobles2" },
-        { text = "A whole day waiting? That's an insult to Darkshire.", next = "BACK", reply = "It is, and I swallow it every time, for Darkshire's sake. They tell me the realm is stretched, which is true, and none of which buries our dead." },
+        { text = "A whole day waiting? That's an insult to Darkshire.", next = "BACK", reply = "An insult I swallow every time, for Darkshire's sake. They tell me the realm is stretched, which is true, and none of which buries our dead." },
       },
     },
     x6_nobles2 = {
@@ -110,7 +110,7 @@ P:NPC {
       big = true,
       lines = { { id = "i_default", text = "Darkshire does what it can, {g:sir|madam}, with lamps and a handful of farmers in the Watch's colours. But we are subjects of the crown and we pay its taxes, and a crown that takes and gives nothing is no crown worth the name." } },
       choices = {
-        { text = "You're right. The crown owes you its protection.", next = "BACK", reply = "Thank you! Would you put that in writing? I'd attach it to my next letter.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "You're right. The crown owes you its protection.", next = "BACK", reply = "At last, someone agrees! Would you put that in writing? I'd attach it to my next letter.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Waiting on nobles won't save anyone. Act yourselves.", next = "BACK", reply = "We do act, but a council can't hold a sword, and I can only write letters.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -147,7 +147,7 @@ P:NPC {
         { id = "carry_1", text = "Would you? A letter handed over by someone the nobles have already seen is worth ten sent by courier, because a courier can be left waiting in a hall. I must warn you that they will be polite to you, and that politeness is the whole of what Darkshire has had from them." },
       },
       choices = {
-        { text = "I'll make them listen. Darkshire is owed an answer.", next = "BACK", reply = "Then the council is in your debt, and I do not say that lightly.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "I'll make them listen. Darkshire is owed an answer.", next = "BACK", reply = "If you can, the council is in your debt, and I do not say that lightly.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Letters are wasted ink. Hire swords with the tax money instead.", next = "BACK", reply = "Withhold the crown's taxes? {g:Sir|Madam}, that is how a town stops being a town and becomes a camp.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -510,7 +510,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the towns should help each other.", next = "BACK", reply = "We'd like to, {class}, but neither one has a watcher to spare.", fx = { align = { light = 1 } } },
-        { text = "Each town must look to its own gate first.", next = "BACK", reply = "That's how the Commander runs Darkshire, and she's kept us alive so far.", fx = { align = { light = -1 } } },
+        { text = "Each town must look to its own gate first.", next = "BACK", reply = "The Commander runs Darkshire just so, and she's kept us alive so far.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -642,7 +642,7 @@ P:NPC {
       big = true,
       lines = { { id = "y_default", text = "I'm old enough to hold a lamp and a sword, and that's all the Watch needs. The worgen don't ask how old you are before they come for you." } },
       choices = {
-        { text = "Fair enough. You've got courage.", next = "BACK", reply = "Thank you, {class}. I'll need it.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Fair enough. You've got courage.", next = "BACK", reply = "Appreciated, {class}. I'll need it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Courage won't save you out there.", next = "BACK", reply = "Then what will? I'll take my chances.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1063,7 +1063,7 @@ P:NPC {
     { id = "g_y1", when = { race = "Human", origin = "human_city_guard" }, text = "A Stormwind guardsman! Welcome to the posting they threaten you with when you've been caught asleep at the gate." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Evening! Or it might be morning, since nobody's been able to tell the two apart here in years." },
     { id = "g_default", text = "Welcome to Darkshire, where the nights are long and the days are longer! Mind the dead; they're grumpy." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! You must like it here. Nobody likes it here." },
+    { id = "g_back", when = { metBefore = true }, text = "Still alive, are you? You must like it here. Nobody likes it here." },
   },
   notice = {
     { id = "n_x1", cat = "watch", when = { race = "Dwarf" },
@@ -1145,7 +1145,7 @@ P:NPC {
     joke = {
       lines = { { id = "j_default", text = "Why don't the dead in Raven Hill ever win at cards? Because they've got no skin in the game, and Morbent Fel keeps the deck." } },
       choices = {
-        { text = "That's terrible.", next = "BACK", reply = "Thank you! I've got worse." },
+        { text = "That's terrible.", next = "BACK", reply = "Much obliged! I've got worse." },
         { text = "Who's Morbent Fel?", next = "fel" },
       },
     },
@@ -1508,8 +1508,8 @@ P:NPC {
         { id = "lonely_1", text = "It is. Watcher Backus is further up the west road and Darkshire's an hour east, and between them there's me and this lamp. The Commander says a crossroads with nobody on it is a door left open." },
       },
       choices = {
-        { text = "She's right. Somebody has to stand in the door.", next = "BACK", reply = "That's how I see it, most nights. It's good to hear it from someone else.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "One watcher can't hold a crossroads. She's wasting you.", next = "BACK", reply = "Maybe so, but I'd sooner be wasted here than missed here.", fx = { align = { order = -1 } } },
+        { text = "She's right. Somebody has to stand in the door.", next = "BACK", reply = "Most nights I'd say the same. It's good to hear it from someone else.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "One watcher can't hold a crossroads. She's wasting you.", next = "BACK", reply = "Could be, but I'd sooner be wasted here than missed here.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1757,7 +1757,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your tracks are in my mud again. I'll read them, {class}, but I'll not be glad about it." },
     { id = "g_y1", when = { class = "HUNTER" }, text = "Well met. You've noticed the mud already, I see, so we'll get on." },
     { id = "g_default", text = "Morning, or near enough. Step around that patch of mud, would you? I've not finished reading it." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again, and by the same path as last time. You're a creature of habit, {class}, and so is everything else that walks here." },
+    { id = "g_2", when = { metBefore = true }, text = "Same path as last time, I see. You're a creature of habit, {class}, and so is everything else that walks here." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = "HUNTER" },
@@ -2599,7 +2599,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! Let me see the string; you're one of the few who looks after a bow properly in this damp." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Try any bow you like, and then pay for it, and don't loose a string dry while you're about it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Try any bow you like, and then pay for it, and don't loose a string dry while you're about it." },
     { id = "g_y1", when = { class = "HUNTER" }, text = "Now that's a proper bow arm. Come in and try the yew, and tell me honestly what you think of the draw." },
     { id = "g_default", text = "Good day. Try the draw on any bow you like, only don't loose a string dry; I can hear it from across the square." },
     { id = "g_2", when = { metBefore = true }, text = "Welcome back. How has the string held, in this damp?" },
@@ -3672,7 +3672,7 @@ P:NPC {
       },
       choices = {
         { text = "A master's house deserves its rules kept. I'll respect them.", next = "BACK",
-          reply = "That is most gracious of you, and rarer than you might think. Most callers try the windows next.",
+          reply = "Most gracious of you, and rarer than you might think. Most callers try the windows next.",
           fx = { affinity = 2, align = { order = 1 } } },
         { text = "No door keeps me out forever, ghost.", next = "BACK",
           reply = "Many have said so, and I have swept up after a few of them. I do hope you're not one, because the house is not as forgiving as I am.",

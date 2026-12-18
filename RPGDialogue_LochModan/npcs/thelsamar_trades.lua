@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, my best student! Come in, come in, an' tell me what seam ye've found, for I'm always glad tae hear it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Brock's School o' Mining's open tae all, but I'll thank ye tae listen this time, an' no' just nod." },
     { id = "g_default", text = "I'm Brock Stoneseeker, o' Brock's School o' Mining an' Surveying, an' aye, the name on the sign is mine. Come in, an' wipe yer boots, for the students have only just swept." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Either ye've found a seam ye cannae make sense of, or ye've come tae tell me about one. Both are welcome." },
+    { id = "g_back", when = { metBefore = true }, text = "Come in, come in! Either ye've found a seam ye cannae make sense of, or ye've come tae tell me about one. Both are welcome." },
     { id = "g_away", when = { away = 14 }, text = "There ye are, after {away} away! I'd half decided ye'd fallen down a shaft somewhere, an' I was writin' ye intae my safety lecture." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at the shoulders on ye now! Ye've been swingin' somethin' heavier than a pick, I'd say, or swingin' a pick at somethin' that swung back." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Thelsamar says ye've been a help tae folk. I tell my students that a good miner shores up the tunnel for whoever comes after, an' it seems ye do the same above ground." },
@@ -242,10 +242,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! The briarthorn's in flower, an' I've been savin' the best patch for ye." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good timin'! The briarthorn's in flower, an' I've been savin' the best patch for ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The herbs are for sale, but I'll no' be tellin' ye where they grow." },
     { id = "g_default", text = "I'm Kali Healtouch, an' if ye've come for Ghak, he's next door makin' smoke. If ye've come for herbs, ye've found the right one o' us." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did ye find the briarthorn where I told ye, or did ye find the nettles?" },
+    { id = "g_back", when = { metBefore = true }, text = "Well? Did ye find the briarthorn where I told ye, or did ye find the nettles?" },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' the silverleaf's come up an' gone over in that time. Ye missed the best o' it." },
   },
 

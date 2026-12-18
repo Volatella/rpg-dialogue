@@ -121,7 +121,7 @@ P:NPC {
       big = true,
       lines = { { id = "ww_default", text = "Not much worries a man who's already been buried. The Society says it's for the war on the Scourge, and the Scourge killed me, so I'm happy to pass the apothecary whatever he likes and let him get on with it." } },
       choices = {
-        { text = "Whatever hurts the Scourge, I'll carry it.", next = "BACK", reply = "That's the spirit, corpse, and the apothecary will be glad of a pair of hands that doesn't ask questions. Take it up the hill and don't drop anything that sloshes.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Whatever hurts the Scourge, I'll carry it.", next = "BACK", reply = "Good, corpse, and the apothecary will be glad of a pair of hands that doesn't ask questions. Take it up the hill and don't drop anything that sloshes.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to know what he's brewing first.", next = "BACK", reply = "You can ask him, but I'd stand well back while you do, because the Society doesn't care for curious couriers. Some of us find it easier not to know.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -184,7 +184,7 @@ P:NPC {
       lines = { { id = "fm_default", text = "Some nights, when the wind comes off the fields smelling of earth. Mostly I think whoever I was would hate what I am, and I'd rather not meet him, so the forgetting suits us both." } },
       choices = {
         { text = "You're more than what the plague left you.", next = "BACK", reply = "Kind words, and I'll wear them a while, though I doubt they'll fit for long. Whatever I am now, at least I know where I'm standing and who's coming down the road.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Forget him. The man who died is gone.", next = "BACK", reply = "That's the Undercity's answer and I suppose it's the right one. Still, I'd sooner you didn't say it with quite such ease, corpse.", fx = { align = { light = -1 } } },
+        { text = "Forget him. The man who died is gone.", next = "BACK", reply = "The Undercity's answer, and I suppose it's the right one. Still, I'd sooner you didn't say it with quite such ease, corpse.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -227,7 +227,7 @@ P:NPC {
     { id = "g_duties", when = { questActive = TODO_QUEST("Forsaken Duties") }, text = "Magistrate Sevren sent you for a report, did he? He'll have one, and it's not a cheerful one." },
     { id = "g_patrol", when = { questActive = TODO_QUEST("Rear Guard Patrol") }, text = "Balnir Farmstead is east of here, full of horrors and spirits both, and they don't stop coming because you've killed a few." },
     { id = "g_done", when = { questDone = TODO_QUEST("Rear Guard Patrol") }, text = "The road's been quieter since your patrol. I sent your name on to Executor Zygand, so don't make me regret it." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and I've been here the whole time, in case you wondered, and I've counted every one of the dead that came down the road." },
+    { id = "g_away", when = { away = 14 }, text = "You were off for {away}, and I've been here the whole time, in case you wondered, and I've counted every one of the dead that came down the road." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown into your armor. When you first came out here, I'd have bet a week's pay on the horrors." },
   },
 
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "wk_default", text = "I know it is. If I told volunteers the whole truth, I'd get no volunteers, and then I'd be walking it alone again. I'm sorry for it, and I'd do the same tomorrow." } },
       choices = {
         { text = "I'd have gone anyway. Tell the next one straight.", next = "BACK", reply = "You would have, I believe that. I'll try the truth on the next one and see whether they stay.", fx = { affinity = 1 } },
-        { text = "It got the road cleared. I'll not complain.", next = "BACK", reply = "That's a soldier's answer, and I'm glad of it. The road thanks you, in its way." },
+        { text = "It got the road cleared. I'll not complain.", next = "BACK", reply = "A soldier's answer, and I'm glad of it. The road thanks you, in its way." },
       },
     },
     spirits = {

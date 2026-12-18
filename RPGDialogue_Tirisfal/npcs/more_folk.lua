@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Sit, if you like; you're one of the few people who never asks me about Agamand Mills, and I'm grateful for that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're looking for my father, he's over there. If you're looking for me, I'm not in the mood." },
     { id = "g_default", text = "If you're looking for my father, he's the one with the pipe and the long face. If you're looking for me, I can't think why." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Sit, if you like; the chairs here are no use to anyone who can't feel them." },
+    { id = "g_back", when = { metBefore = true }, text = "Sit, if you like; the chairs here are no use to anyone who can't feel them." },
     { id = "g_letter", when = { questActive = TODO_QUEST("A Letter Undelivered") }, text = "You're holding something out to me. What is it, then? Don't make me guess." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Letter Undelivered") }, text = "The one who brought me Thurman's letter. I've put it away, and I'd thank you not to ask where." },
   },
@@ -199,7 +199,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "At my shelf again? Hands off it, buy what you mean to buy, and let me get back to my books." },
     { id = "g_default", text = "Keep your hands off the shelf unless you mean to buy. Some of these books bite, and the rest are worse." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A warlock, and a customer, I hope. I was beginning to think Rupert had frightened all the custom away." },
-    { id = "g_back", when = { class = "WARLOCK", metBefore = true }, text = "Back again, I see. How is your servant behaving?" },
+    { id = "g_back", when = { class = "WARLOCK", metBefore = true }, text = "And how is your servant behaving?" },
     { id = "g_summons", when = { questActive = TODO_QUEST("Halgar's Summons") }, text = "Still in Brill? Halgar does not send for a student twice, so I would take the road to the Undercity before he decides you were not worth the message." },
   },
 
@@ -313,7 +313,7 @@ P:NPC {
         { text = "You and Rupert Boch seem to share a trade.", next = "rupert" },
         { text = "I'll leave you to your books.", next = "END" },
         { text = "A leash. Nothing that hates you deserves more.", next = "BACK", reply = "Sensible, and your fingers will thank you for it. Tell Gina I said so, if you want to see her smile.", fx = { align = { order = 1 } } },
-        { text = "Gina's way sounds wiser to me.", next = "BACK", reply = "Then go upstairs and buy her books, and come back to me when the bargain goes sour.", fx = { align = { order = -1 } } },
+        { text = "Gina's way sounds wiser to me.", next = "BACK", reply = "Buy her books upstairs, then, and come back to me when the bargain goes sour.", fx = { align = { order = -1 } } },
         { text = "Back to the books, then.", next = "BACK" },
       },
     },
@@ -421,7 +421,7 @@ P:NPC {
       lines = { { id = "wb2_default", text = "And I close the door behind them, and I think that is the last kindness anyone in the Glades can still offer. Undertaker Mordo calls it a waste of good limbs, and perhaps you agree with him." } },
       choices = {
         { text = "A choice to lie down is still a choice. Honor it.", next = "BACK", reply = "You understand the work better than Mordo does. Free will that can only say yes is no freedom at all.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The Forsaken are too few to let anyone quit.", next = "BACK", reply = "That is the argument I hear from the Executor's people, and it is not a foolish one. I only notice that the Lich King reasoned the same way.", fx = { align = { honor = -1 } } },
+        { text = "The Forsaken are too few to let anyone quit.", next = "BACK", reply = "The Executor's people argue the same, and it is not a foolish argument. I only notice that the Lich King reasoned the same way.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -799,7 +799,7 @@ P:NPC {
       },
       choices = {
         { text = "Forms in triplicate?", next = "w3_forms" },
-        { text = "A clerk makes a thorough guard.", next = "BACK", reply = "Thank you. I have often thought so, and nobody else has ever said it." },
+        { text = "A clerk makes a thorough guard.", next = "BACK", reply = "I have often thought so, and nobody else has ever said it." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -841,7 +841,7 @@ P:NPC {
       big = true,
       lines = { { id = "ot2_default", text = "I have submitted my observations in writing, on three occasions, and Executor Zygand has thanked me for them each time. The others no longer sit with me off watch, and I am told the two facts are connected." } },
       choices = {
-        { text = "A watch only works if someone reports the gaps.", next = "BACK", reply = "That is precisely my position, and I am glad to hear it said by someone who is not me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A watch only works if someone reports the gaps.", next = "BACK", reply = "Precisely my position, and I am glad to hear it said by someone who is not me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Nobody loves an informer, Cyrus. Ease off them.", next = "BACK", reply = "I do not require to be loved. Still, I will consider whether Lawrence's posture is truly a matter for the Executor.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -849,7 +849,7 @@ P:NPC {
     living = {
       lines = { { id = "lv_default", text = "I am told that it looks like a funeral that nobody has thought to end. You will find the people civil enough, {race}, provided you do not stare, do not wrinkle your nose, and do not ask anyone how they died." } },
       choices = {
-        { text = "I'll keep my nose still, then.", next = "BACK", reply = "That is appreciated. Innkeeper Renee keeps a room for your kind, and the food there is fit for a stomach that still works." },
+        { text = "I'll keep my nose still, then.", next = "BACK", reply = "Appreciated. Innkeeper Renee keeps a room for your kind, and the food there is fit for a stomach that still works." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1258,7 +1258,7 @@ P:NPC {
       lines = { { id = "g2_default", text = "Once, and I came out quicker than I went in. Some places should be burned, {class}, and some should be left to rot by themselves. I've never decided which that one is." } },
       choices = {
         { text = "Burn it. Leave nothing for the Scourge.", next = "BACK", reply = "Maybe. Though fire spreads, and Brill's no stranger to burning. I'll mention it to the Executor, if I ever see him.", fx = { align = { light = 1 } } },
-        { text = "Leave it. Rot is what this land does now.", next = "BACK", reply = "That's the Forsaken way of looking at it, and maybe the wiser one. Let the Glades eat it slowly.", fx = { align = { light = -1 } } },
+        { text = "Leave it. Rot is what this land does now.", next = "BACK", reply = "The Forsaken way of looking at it, and maybe the wiser one. Let the Glades eat it slowly.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1481,11 +1481,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your boots are holding up. That's my leather, and that's the best compliment you could pay me." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your boots are holding up, I see. That's my leather, and that's the best compliment you could pay me." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The same scuffed boots, I see. Buy what you need, and don't make me look at them too long." },
     { id = "g_default", text = "Leather, cured and stitched. It won't stop a Crusader's sword, but it'll make him work for it." },
     { id = "g_rogue", when = { class = { "ROGUE", "HUNTER", "DRUID", "SHAMAN" } }, text = "You've the look of someone who'd rather move than stand and be hit. Good; I sell to people like you." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I can see how the last lot has been treating you. Turn about and let me look at the seams." },
+    { id = "g_back", when = { metBefore = true }, text = "I can see how the last lot has been treating you. Turn about and let me look at the seams." },
     { id = "g_plate", when = { class = { "WARRIOR", "PALADIN" } }, text = "You'll want Abe Winters for mail, {class}, but stay a moment anyway. Even a soldier needs a decent belt and a pair of boots that don't squeak." },
   },
 
@@ -1662,11 +1662,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and holding that blade like you mean it. Come and pick something heavier; you've earned it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Holding that blade like you mean it now. Come and pick something heavier; you've earned it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for a blade? The weapons are on the rack, and they're honestly made, so pick one and let me be." },
     { id = "g_default", text = "Swords, axes, maces and staves. Plain work, honestly made, and none of it will snap on you." },
     { id = "g_warrior", when = { class = { "WARRIOR", "PALADIN" } }, text = "You hold yourself like someone who swings for a living. Come and pick something heavy." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Let me see the edge on that before you say anything, because I can tell a lot from how a customer has kept it." },
+    { id = "g_back", when = { metBefore = true }, text = "Let me see the edge on that before you say anything, because I can tell a lot from how a customer has kept it." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Daggers are on the left, {class}, and I've sharpened every one of them myself. Marion Call sends her pupils to me, so I know what you're after." },
   },
 
@@ -1993,7 +1993,7 @@ P:NPC {
       lines = { { id = "w2_default", text = "Some of them, for things I'd rather not know about. I sell to whoever asks, mind, but I'd sooner my mushrooms were eaten than boiled down for whatever they brew in the Undercity. What do you think, should a farmer care where his crop goes?" } },
       choices = {
         { text = "A crop's a crop. Sell to whoever pays.", next = "BACK", reply = "Coin spends the same from any hand, I know, and fussy farmers go hungry. Still, I wonder.", fx = { align = { honor = -1 } } },
-        { text = "Yes. A farmer answers for his harvest.", next = "BACK", reply = "Thank you! I'll sell the apothecaries the small ones, then, and keep the good ones for eating.", fx = { align = { honor = 1 } } },
+        { text = "Yes. A farmer answers for his harvest.", next = "BACK", reply = "Right you are! I'll sell the apothecaries the small ones, then, and keep the good ones for eating.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2172,7 +2172,7 @@ P:NPC {
       big = true,
       lines = { { id = "me2_default", text = "There's iron in it, which is what I care about. But I'll admit I enjoy the hammering more when I know whose helm it was. Is that wrong of me, {class}?" } },
       choices = {
-        { text = "Not at all. Let them arm the people they burn.", next = "BACK", reply = "That's how I see it. Every Crusader helm I melt is one more of us who walks out of here protected.", fx = { align = { light = -1 } } },
+        { text = "Not at all. Let them arm the people they burn.", next = "BACK", reply = "My thinking exactly. Every Crusader helm I melt is one more of us who walks out of here protected.", fx = { align = { light = -1 } } },
         { text = "Iron is iron. Hate makes for bad work.", next = "BACK", reply = "Maybe it does. I'll try hammering calmer, and we'll see if the greaves come out any straighter.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2206,7 +2206,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Did my wife send you? Never mind, I'm glad she did. Come and see the new mail." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Did my wife send you? Never mind, I'm glad she did. Come and see the new mail." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. My wife sent you, I suppose, though I can't think why. Buy something and go." },
     { id = "g_default", text = "Mail and plate, made in Brill. Nothing fancy, but it'll keep your insides in." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Did my wife send you? She sends everyone." },
@@ -2248,7 +2248,7 @@ P:NPC {
       },
       choices = {
         { text = "There's someone, far from here.", next = "BACK", reply = "Then write to them if you can, because I'd have given a great deal for a letter those first weeks after I rose.", fx = { trait = { kind = 1 } } },
-        { text = "I travel alone, and I like it.", next = "BACK", reply = "Fair enough. Not everybody's made for a bench and a bowl of stew, and the road needs folk too.", fx = { trait = { reserved = 1 } } },
+        { text = "I travel alone, and I like it.", next = "BACK", reply = "Suit yourself. Not everybody's made for a bench and a bowl of stew, and the road needs folk too.", fx = { trait = { reserved = 1 } } },
         { text = "No one now. Is it the same marriage, after death?", next = "x3_waiting2" },
       },
     },
@@ -2319,7 +2319,7 @@ P:NPC {
     rivets = {
       lines = { { id = "ri_default", text = "There, along the shoulder. I peen them cold because I'm afraid of spoiling the plate, and I know a proper smith would do it hot, but I've ruined three pauldrons finding out how hot is too hot." } },
       choices = {
-        { text = "Cold is honest work. They'll hold.", next = "BACK", reply = "That's a weight off, coming from someone who knows. I'll stop lying awake over it, or I would if I slept.", fx = { affinity = 1 } },
+        { text = "Cold is honest work. They'll hold.", next = "BACK", reply = "A weight off, coming from someone who knows. I'll stop lying awake over it, or I would if I slept.", fx = { affinity = 1 } },
         { text = "Heat them, Abe. A dull red and no more.", next = "BACK", reply = "A dull red. I'll try it on the next piece, and if I spoil a fourth pauldron I'll know who to blame." },
       },
     },
@@ -2501,7 +2501,7 @@ P:NPC {
       lines = { { id = "ch2_default", text = "I give those a mace, because you can't hold a mace wrong, and I send them to Executor Arren like the rest. Some weeks I wonder whether I ought to, since half of them barely know their own names and I'm putting a weapon in their hands." } },
       choices = {
         { text = "They've a right to defend themselves. Arm them.", next = "BACK", reply = "That's how I settle it, most nights. Nobody asked them if they wanted to wake up, and the least we owe them is a fighting chance.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Arm them all. The Dark Lady needs every hand.", next = "BACK", reply = "That's the Executor's view, and it keeps my rack empty. I only wish the hands knew what they were being spent on.", fx = { align = { honor = -1 } } },
+        { text = "Arm them all. The Dark Lady needs every hand.", next = "BACK", reply = "The Executor's view, and it keeps my rack empty. I only wish the hands knew what they were being spent on.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2739,7 +2739,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, now. Don't lean on the table, because the rack is balanced, and I'll not rebalance it for you." },
     { id = "g_default", text = "Vials, herbs and clean glass. Please don't lean on the table, because the rack is balanced and I've only just got it level." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist. Good, then I needn't explain why you want the leaded vials and not the cheap ones." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. I hope you rinsed the last lot before you corked them, though I know better than to ask." },
+    { id = "g_back", when = { metBefore = true }, text = "I hope you rinsed the last lot before you corked them, though I know better than to ask." },
   },
 
   notice = {
@@ -2872,8 +2872,8 @@ P:NPC {
       big = true,
       lines = { { id = "vi2_default", text = "By the crate, and they pay on the day. I know roughly what Johaan is working toward, because one can't sell a man that much gloom weed without drawing conclusions, and I have decided that a plague aimed at the Scourge is a tool like any other. Some of my customers disagree." } },
       choices = {
-        { text = "A plague is a plague. It won't stop at the Scourge.", next = "BACK", reply = "That is what the careful ones say, and I can't call them fools. I shall go on selling, but I'll admit I count the crates.", fx = { align = { light = 1 } } },
-        { text = "The Scourge made us with one. Let them taste their own.", next = "BACK", reply = "That is very nearly what the Society says, word for word. It has a pleasing symmetry, which is not the same as being wise, but it will do.", fx = { align = { light = -1 } } },
+        { text = "A plague is a plague. It won't stop at the Scourge.", next = "BACK", reply = "The careful ones say so, and I can't call them fools. I shall go on selling, but I'll admit I count the crates.", fx = { align = { light = 1 } } },
+        { text = "The Scourge made us with one. Let them taste their own.", next = "BACK", reply = "Very nearly what the Society says, word for word. It has a pleasing symmetry, which is not the same as being wise, but it will do.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2952,7 +2952,7 @@ P:NPC {
         { id = "x3_look_1", text = "Forgive me, it is a habit I find hard to break. That piece you're wearing has a faint pull to it, a little magic caught in the weave or the metal, so would you let me look closer, or are you the sort who'd rather not know what you carry?" },
       },
       choices = {
-        { text = "Look all you like, Vance.", next = "BACK", reply = "Thank you. A modest charm, honestly set, and rather better than its maker was paid for, I suspect, so keep it and don't let anyone talk you into unmaking it.", fx = { affinity = 1 } },
+        { text = "Look all you like, Vance.", next = "BACK", reply = "Hm. A modest charm, honestly set, and rather better than its maker was paid for, I suspect, so keep it and don't let anyone talk you into unmaking it.", fx = { affinity = 1 } },
         { text = "I'd rather keep my things to myself.", next = "BACK", reply = "Quite right, and I'd think less of you if you handed your gear to every stranger in a tavern who asked politely.", fx = { trait = { reserved = 1 } } },
         { text = "Can you tell what a thing is just by looking?", next = "x3_look2" },
       },
@@ -3057,7 +3057,7 @@ P:NPC {
     supply2 = {
       lines = { { id = "su2_default", text = "The magic has no allegiance. A Crusader's ward against the undead yields the same strange dust as a farmer's lucky buckle, and I admit to a small satisfaction when the first becomes a protection on a Deathguard's shield." } },
       choices = {
-        { text = "That's a neat kind of justice.", next = "BACK", reply = "It is merely thrift, but I allow myself to enjoy it.", fx = { affinity = 1 } },
+        { text = "That's a neat kind of justice.", next = "BACK", reply = "Justice? It is merely thrift, but I allow myself to enjoy it.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, Vance.", next = "BACK" },
       },
     },
@@ -3091,7 +3091,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend, and you came round the right side without being told. Sit, and let's see what's biting." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Evening, friend, and you came round the right side without being told. Sit, and let's see what's biting." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "On the shore again, are you? Mind your shadow on the water, and stay on your own side, if you please." },
     { id = "g_default", text = "Mind your shadow on the water, friend. Come round this side and I'll gladly talk." },
     { id = "g_fisher", when = { profession = "Fishing" }, text = "There's a rod on your back that's seen some water. Sit down and tell me what they're biting on where you come from." },
@@ -3133,7 +3133,7 @@ P:NPC {
         { id = "x3_think_1", text = "Nothing, if I'm lucky, and that's the gift of it. But I'll ask you the same, since you've stood here long enough: when you get a quiet moment, friend, which isn't often by the look of you, where does your mind go?" },
       },
       choices = {
-        { text = "Home, and the people there.", next = "BACK", reply = "That's a good place for it to go. Let it stay there a while; the float won't mind.", fx = { trait = { kind = 1 } } },
+        { text = "Home, and the people there.", next = "BACK", reply = "A good place for it to go. Let it stay there a while; the float won't mind.", fx = { trait = { kind = 1 } } },
         { text = "The next fight. Always the next fight.", next = "BACK", reply = "A poor fisherman and a good soldier, you'd make, and I'll not hold either against you.", fx = { trait = { stern = 1 } } },
         { text = "I can't stand still long enough to wonder.", next = "x3_think2" },
       },
@@ -3391,7 +3391,7 @@ P:NPC {
       big = true,
       lines = { { id = "cl2_default", text = "I would, and I've the buyer waiting. Apothecary Johaan pays silver for fish oil and more for the livers, and that soft-headed man catches a basket a day and tips it back in the lake. I say the Forsaken can't afford to throw away anything of use." } },
       choices = {
-        { text = "You're right. Sentiment won't feed the war.", next = "BACK", reply = "Thank you! Say it to him on your way past, and say it slowly. I've been saying it for a year.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "You're right. Sentiment won't feed the war.", next = "BACK", reply = "At last! Say it to him on your way past, and say it slowly. I've been saying it for a year.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "It's his catch. Let the man have his peace.", next = "BACK", reply = "Oh, I do, I do. I only complain about it, which is my peace, and he's never begrudged me that.", fx = { align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3451,7 +3451,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come in, but stay clear of the frames, and don't touch my husband's knives, because he's particular." },
     { id = "g_default", text = "Come in, but keep clear of the stretching frames. If you've come to learn, find a stool, and if you've come to gawp, be quick." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "That's a stitching awl in your belt, and you carry it where you can reach it. Good. Show me the last thing you made." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see your hands, I want to know whether you've been practising or only meaning to." },
+    { id = "g_back", when = { metBefore = true }, text = "Let me see your hands; I want to know whether you've been practising or only meaning to." },
   },
 
   notice = {
@@ -3620,7 +3620,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and keeping your knife sharp! Come and look at this duskbat, and tell me where I went wrong at the shoulder." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Keeping your knife sharp, I see! Come and look at this duskbat, and tell me where I went wrong at the shoulder." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for the knife, then? Mind the pegged hide, and if you want to learn it, learn it quietly for once." },
     { id = "g_default", text = "Mind where you step, there's a hide pegged out just there. Have you come to learn the knife, or to talk? I can manage both at once." },
     { id = "g_skin", when = { profession = "Skinning" }, text = "That's a skinner's knife, and you keep it sharp. Good! Come and look at this one, and tell me where I went wrong at the shoulder." },
@@ -3760,7 +3760,7 @@ P:NPC {
       lines = { { id = "be2_default", text = "It spoils everything, sooner or later. Each year the hides come in thinner and the beasts come in fewer, and Shelene and I have talked about whether the hunters ought to hold off a season and let the packs breed back. The Executor won't hear of it while there's a war on." } },
       choices = {
         { text = "Hold off. A land hunted bare feeds nobody.", next = "BACK", reply = "My own words, and I'm a man who makes his living off the hunting. If I can see it, I don't know why Zygand can't.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The war comes first. Take what the land has.", next = "BACK", reply = "That's the Executor's answer, and I'll not call it wrong. I only wonder what we'll be skinning in five years.", fx = { align = { light = -1 } } },
+        { text = "The war comes first. Take what the land has.", next = "BACK", reply = "The Executor's answer, and I'll not call it wrong. I only wonder what we'll be skinning in five years.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -3835,7 +3835,7 @@ P:NPC {
         { id = "x3_nervous_1", text = "A first-timer! Sweetheart, you're gonna love it, and if you don't, you're gonna love the ground at the other end, so it's a winner both ways. Lemme guess, though, you're the nervous type, huh?" },
       },
       choices = {
-        { text = "Not at all. I'm looking forward to it.", next = "BACK", reply = "That's the spirit! Stand by the rail, look down once, and then don't, and you'll have a great time.", fx = { trait = { brave = 1 } } },
+        { text = "Not at all. I'm looking forward to it.", next = "BACK", reply = "Ha! Stand by the rail, look down once, and then don't, and you'll have a great time.", fx = { trait = { brave = 1 } } },
         { text = "Terrified. Is that normal?", next = "BACK", reply = "Totally normal, pal, and I'll let you in on somethin': I was terrified my first ten flights, and I built half of her.", fx = { trait = { honest = 1 } } },
         { text = "Will she carry a tauren, Zapetta?", next = "BACK", when = { race = "Tauren" }, reply = "Will she carry ya? Big fella, she'll carry ya, I just gotta move a few crates and maybe a gnome. Stand amidships, though, please." },
         { text = "What should I do if something goes wrong?", next = "x3_nervous2" },
@@ -3951,7 +3951,7 @@ P:NPC {
     engine = {
       lines = { { id = "en_default", text = "Rivets, optimism and about forty feet of copper pipe I ain't supposed to mention. Nah, listen, she's sound where it matters, the boiler's double walled and the gas bag's sewn in cells, so if one goes you only lose a little altitude and a little dignity." } },
       choices = {
-        { text = "Cells in the bag. That's clever work.", next = "BACK", reply = "Thank you! Finally, somebody who appreciates the engineering and don't just ask if it's gonna explode.", fx = { affinity = 1 } },
+        { text = "Cells in the bag. That's clever work.", next = "BACK", reply = "Clever, right? Finally, somebody who appreciates the engineering and don't just ask if it's gonna explode.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -4098,7 +4098,7 @@ P:NPC {
       lines = { { id = "cb2_default", text = "Not enough, and it bugs me, I ain't gonna lie. Some stay down there, sure, but some just don't show up in either column. I been thinkin' I oughta turn the green ones away at the ramp, only it ain't my call who rides, and a refused fare's still a refused fare." } },
       choices = {
         { text = "Turn them away. A life is worth more than a fare.", next = "BACK", reply = "Yeah. Yeah, all right, maybe I start with a real stern talkin'-to and work up from there. Don't tell Zapetta, he'll say I've gone soft.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fly them. Where they go is their own affair.", next = "BACK", reply = "That's the contract talkin', and the contract ain't wrong. I just fly the ship, right? I just fly the ship.", fx = { align = { light = -1 } } },
+        { text = "Fly them. Where they go is their own affair.", next = "BACK", reply = "The contract talkin', and the contract ain't wrong. I just fly the ship, right? I just fly the ship.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

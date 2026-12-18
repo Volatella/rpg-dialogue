@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hunt cleanly, and waste nothing.", next = "BACK", reply = "The Light will see it, even if the boar doesnae thank ye. Bring the hide home whole, an' eat the meat wi' a grateful heart.", fx = { align = { light = 1 } } },
-        { text = "A hunt's a hunt. I'll leave the Light to priests.", next = "BACK", reply = "Fair enough, the priests have plenty tae do, but ye'll find the Light walks the hills whether ye've asked it along or no'.", fx = { align = { light = -1 } } },
+        { text = "A hunt's a hunt. I'll leave the Light to priests.", next = "BACK", reply = "The priests have plenty tae do, but ye'll find the Light walks the hills whether ye've asked it along or no'.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Then judge me by what I do, Brandur. I'll prove it.", next = "BACK", reply = "I will, gladly, an' I hope ye prove it, because nothin' would please me more than tae be wrong about fel in front o' my students.", fx = { align = { light = 1 } } },
-        { text = "The Light has its uses. So does the darkness.", next = "BACK", reply = "That's the kind o' talk that's put a few o' my friends in the ground, so ye'll forgive me if I keep my hammer handy while we talk.", fx = { align = { light = -1 } } },
+        { text = "The Light has its uses. So does the darkness.", next = "BACK", reply = "I've buried a few friends who talked like that, so ye'll forgive me if I keep my hammer handy while we talk.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -157,8 +157,8 @@ P:NPC {
         { id = "xrogue_default", text = "The Light has use for anyone who does right by their neighbours, an' I've known a rogue or two who did more good in the dark than a dozen paladins in the open. Mind ye, I've known a few who did the opposite, so I'll keep one eye on the candlesticks all the same." },
       },
       choices = {
-        { text = "I'll do right by my neighbours, Brandur.", next = "BACK", reply = "Then the Light will do right by ye, an' I'll be glad tae see ye at my door whenever ye like, though ye'll knock first, I hope.", fx = { align = { light = 1 } } },
-        { text = "Right and wrong depend on who's paying.", next = "BACK", reply = "That's the sort o' answer that ends wi' a rogue at the bottom o' the canal, so I'd find a better paymaster if I were you.", fx = { align = { light = -1 } } },
+        { text = "I'll do right by my neighbours, Brandur.", next = "BACK", reply = "The Light will do right by ye, an' I'll be glad tae see ye at my door whenever ye like, though ye'll knock first, I hope.", fx = { align = { light = 1 } } },
+        { text = "Right and wrong depend on who's paying.", next = "BACK", reply = "Answers like that end wi' a rogue at the bottom o' the canal, so I'd find a better paymaster if I were you.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -249,8 +249,8 @@ P:NPC {
           text = "Everythin' ye've got, same as us. Ye'll have heard it said grander in Stormwind, but Duthorian Rall an' I agree on that much, an' we agree on very little." },
       },
       choices = {
-        { text = "The oath comes before my own life.", next = "BACK", reply = "That's the heart o' it. But live a good long while first, for the oath gets more use from a livin' paladin.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "The oath serves people. When it doesn't, I'll choose people.", next = "BACK", reply = "That's a dangerous thought, an' maybe a true one, an' I've had it myself on the bad days, so just make sure it's people ye're choosin', an' no' yerself.", fx = { align = { order = -1 } } },
+        { text = "The oath comes before my own life.", next = "BACK", reply = "The heart o' it, aye. But live a good long while first, for the oath gets more use from a livin' paladin.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "The oath serves people. When it doesn't, I'll choose people.", next = "BACK", reply = "Dangerous thought, an' maybe a true one, an' I've had it myself on the bad days, so just make sure it's people ye're choosin', an' no' yerself.", fx = { align = { order = -1 } } },
         { text = "And when I fail it?", next = "owe_fail" },
       },
     },
@@ -269,7 +269,7 @@ P:NPC {
       },
       choices = {
         { text = "The stone doesn't judge. That's why I trust it.", next = "BACK", reply = "Maybe that's a comfort, an' maybe it's a lack, for I'd want somethin' that tells me when I've done wrong, but I'll no' judge yer stone for it.", fx = { align = { light = -1 }, affinity = -1 } },
-        { text = "Kindness is mine to bring. The stone gives strength.", next = "BACK", reply = "That's a fine answer, an' it means ye'd make a decent paladin if ye ever got tired o' talkin' tae rocks, so keep bringin' it.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "Kindness is mine to bring. The stone gives strength.", next = "BACK", reply = "Fine answer! It means ye'd make a decent paladin if ye ever got tired o' talkin' tae rocks, so keep bringin' it.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "I have another question for you, trainer.", next = "BACK" },
       },
     },
@@ -323,7 +323,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Afraid? No, they'd ask you a hundred questions and want to see you call lightning. A few of the older ones lost parents to the orcs, though, and I'd want to tell them first that not every shaman ends up a warlock in a wolf pelt. The Church would want that said gently." } },
       choices = {
-        { text = "Tell them gently. I'd gladly visit and answer kindly.", next = "BACK", reply = "Thank you, truly, because they'd remember a gentle answer from you far longer than any lesson I could give them about the war.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Tell them gently. I'd gladly visit and answer kindly.", next = "BACK", reply = "Oh, would you? They'd remember a gentle answer from you far longer than any lesson I could give them about the war.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "They'll learn the difference themselves. I won't soften it.", next = "BACK", reply = "Perhaps they will, but some of them still wake shouting in the night, and I'd hoped you might be the one to show them that not every shaman is the same.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -342,7 +342,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Half of them, at least, and they practise with broom handles in the yard until Stephanie takes the brooms away. A good many of their fathers were soldiers who never came home, so I suppose it's natural, though it breaks my heart a little." } },
       choices = {
         { text = "Tell them a warrior's first duty is to protect.", next = "BACK", reply = "I tell them so, and they nod and then hit each other with broom handles anyway, but hearing it from a real warrior might help.", fx = { align = { light = 1 } } },
-        { text = "Tell them a warrior fights to win, nothing more.", next = "BACK", reply = "That's a hard thing to teach a child who lost his father to a war somebody else won, so I think I'll keep that lesson for when they're older.", fx = { align = { light = -1 } } },
+        { text = "Tell them a warrior fights to win, nothing more.", next = "BACK", reply = "A hard thing to teach a child who lost his father to a war somebody else won, so I think I'll keep that lesson for when they're older.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -373,7 +373,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think coin is coin, and the children need it badly, though I'd rather your demon didn't watch me drop it in the box, if it's all the same to you. What worries me is the children, who've seen enough of shadows already, so give if you like, but don't ever bring that thing near the orphanage." },
       },
       choices = {
-        { text = "I'll give quietly, John, and keep my shadows away.", next = "BACK", reply = "Thank you, and I'll see it goes to bread and blankets and nothing that frightens anybody, which is the best use I know for coin.", fx = { align = { light = 1 } } },
+        { text = "I'll give quietly, John, and keep my shadows away.", next = "BACK", reply = "Bless you. I'll see it goes to bread and blankets and nothing that frightens anybody, which is the best use I know for coin.", fx = { align = { light = 1 } } },
         { text = "Shadows will find them anyway. Better they learn to face them.", next = "BACK", reply = "Maybe they will, but not from me, and not while they're small enough to need a night's sleep without nightmares.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -434,7 +434,7 @@ P:NPC {
       lines = { { id = "c_default", text = "They're growing out of everything we give them, which is good news, really. It's just expensive good news." } },
       choices = {
         { text = "What do they need most?", next = "need" },
-        { text = "Ha. I'll keep them in mind.", next = "BACK", reply = "Thank you, and if you see Stephanie in Stormwind, tell her I'm still asking, so she doesn't think I've forgotten the boots.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Ha. I'll keep them in mind.", next = "BACK", reply = "Do, and if you see Stephanie in Stormwind, tell her I'm still asking, so she doesn't think I've forgotten the boots.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Best not to take in more children than you can feed.", next = "BACK", reply = "And which of them would you send back, then, because I've looked at every face and I couldn't choose a single one.", fx = { align = { light = -1 } } },
       },
     },
@@ -485,7 +485,7 @@ P:NPC {
         { id = "rf_default", text = "Then you know where most of mine come from. Lordaeron's children came south with nothing, and some of them still have nothing but us." },
       },
       choices = {
-        { text = "Thank you for them.", next = "BACK", reply = "Thank you for saying it, and I'll tell them a traveller remembered them, because they don't hear that nearly often enough.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Thank you for them.", next = "BACK", reply = "I'll tell them a traveller remembered them, because they don't hear that nearly often enough.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Ironforge has enough mouths to feed without Lordaeron's.", next = "BACK", reply = "Maybe it does, and I'm grateful to every dwarf who's given anyway, but the children didn't choose where they were born or where the plague came.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
@@ -495,7 +495,7 @@ P:NPC {
       },
       choices = {
         { text = "I will.", next = "BACK", reply = "Then I'll tell them to expect you, and I'll make sure they're washed, which is something of a miracle in itself.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "I'll bring the sweets, but you can keep the prayers.", next = "BACK", reply = "Fair enough, the sweets are the part they'll remember anyway, and I'll say the prayers myself when you've gone.", fx = { align = { light = -1 } } },
+        { text = "I'll bring the sweets, but you can keep the prayers.", next = "BACK", reply = "Done; the sweets are the part they'll remember anyway, and I'll say the prayers myself when you've gone.", fx = { align = { light = -1 } } },
       },
     },
     canals = {
@@ -505,7 +505,7 @@ P:NPC {
           text = "You've the quick hands of a canal child; I've had a few of those through the orphanage, and each of them lifted my purse in the first week. Did anybody ever take you in?" },
       },
       choices = {
-        { text = "I'll send them your way.", next = "BACK", reply = "Thank you, and if you see a ragged little one near the canals who looks hungry, a word about the orphanage might keep them out of worse company.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "I'll send them your way.", next = "BACK", reply = "Good of you, and if you see a ragged little one near the canals who looks hungry, a word about the orphanage might keep them out of worse company.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Some of them are better off on the streets, John.", next = "BACK", reply = "Some of them think so, and they're wrong, and I've buried enough of them to know it, so please don't tell them that if you meet them.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -599,7 +599,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know, and with your demon standing this close to the anvil I'd rather not learn today, so I'll ask you both to step back. Every piece I forge for the paladins carries a prayer, and I'll not risk a prayer on a guess, nor on the heat that's coming off that thing." },
       },
       choices = {
-        { text = "I'll step back, Jordan. Your prayers deserve respect.", next = "BACK", reply = "Thank you, truly, because most of your sort wouldn't have cared, and I'll forge a little easier knowing you're mindful of it.", fx = { align = { light = 1 } } },
+        { text = "I'll step back, Jordan. Your prayers deserve respect.", next = "BACK", reply = "Much obliged, because most of your sort wouldn't have cared, and I'll forge a little easier knowing you're mindful of it.", fx = { align = { light = 1 } } },
         { text = "If a prayer can't withstand me, it's a weak prayer.", next = "BACK", reply = "Perhaps, but I'm not willing to test it on a paladin's hammer, so step back from the anvil, please, before we fall out.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -742,7 +742,7 @@ P:NPC {
         { id = "wa_default", text = "I forge for whoever stands between the Alliance and its enemies, and the Light doesn't ask me to check. A paladin's hammer gets my prayers along with the steel, but yours gets the same steel." },
       },
       choices = {
-        { text = "Keep the prayers. The steel's what counts.", next = "BACK", reply = "Fair enough, the steel's the part that'll save you, but I'll say a word over it anyway, because I can't seem to help myself.", fx = { align = { light = -1 } } },
+        { text = "Keep the prayers. The steel's what counts.", next = "BACK", reply = "True, the steel's the part that'll save you, but I'll say a word over it anyway, because I can't seem to help myself.", fx = { align = { light = -1 } } },
         { text = "I'll take the prayers too, if you're offering.", next = "BACK", reply = "Gladly, and I'll make sure the edge is as good as the prayer, because neither does much good without the other.", fx = { align = { light = 1 }, affinity = 2 } },
       },
     },

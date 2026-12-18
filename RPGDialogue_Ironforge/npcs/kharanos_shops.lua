@@ -35,7 +35,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Mair than the old folk like, an' fewer than the young ones claim. Every year there's a lad or lass who's been listenin' at the rocks since they were wee, an' now Teo Hammerstorm, the shaman trainer, is tellin' them it isnae daft after all. It's their grandparents who come in here complainin'." } },
       choices = {
-        { text = "A traveller who finds a lost pack should bring it back here.", next = "BACK", reply = "That's a good neighbour's thinkin', an' I keep a shelf behind the counter for just that.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A traveller who finds a lost pack should bring it back here.", next = "BACK", reply = "Good neighbour's thinkin', an' I keep a shelf behind the counter for just that.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A pack left in the snow belongs to whoever digs it out.", next = "BACK", reply = "Aye, that's what the troggs think as well, an' ye'll forgive me for no' admirin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The grandparents deserve patience. Change is hard on old dwarves.", next = "BACK", reply = "Aye, that's my thinkin' too, for my own granddad still calls the shamans rock-whisperers, an' he'll no' change his mind for a few more winters yet.", fx = { align = { light = 1 } } },
         { text = "The grandparents had their turn. The young can choose now.", next = "BACK", reply = "Maybe they can, but the grandparents built this town, an' I'd want the young ones tae ask their blessin' before they go talkin' tae the stones.", fx = { align = { light = -1 } } },
@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Now an' then, an' usually the young ones who think a shopkeeper doesnae notice. I've kept this shop through the Second War an' the troll raids, so a cutpurse doesnae frighten me much." } },
       choices = {
         { text = "I'll pay my way, Kreg. You've earned that respect.", next = "BACK", reply = "Thank ye kindly, an' I'll remember that, for it's rarer than ye'd think among yer sort, an' I've a long memory for faces.", fx = { align = { honor = 1 } } },
-        { text = "Every shopkeeper says that until the till is empty.", next = "BACK", reply = "Maybe so, but I've kept mine full through two wars an' a dozen cutpurses, so try yer luck an' see how ye like my broom.", fx = { align = { honor = -1 } } },
+        { text = "Every shopkeeper says that until the till is empty.", next = "BACK", reply = "Do they now? I've kept mine full through two wars an' a dozen cutpurses, so try yer luck an' see how ye like my broom.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -222,7 +222,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's the one who keeps my steel honest! Let's see that blade, for I'd wager it's carried ye well." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye a blade, for steel doesnae choose its owner. I'd sooner it did, mind." },
     { id = "g_default", text = "Need somethin' with an edge? Ye've come tae the right forge." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. How's that blade holdin' up?" },
+    { id = "g_back", when = { metBefore = true }, text = "Returned, eh? How's that blade holdin' up?" },
   },
 
   notice = {
@@ -248,7 +248,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "No, for both do the same work, an' both should be kept sharp. But a blade ye can hand tae yer bairns when ye're done, an' that's worth somethin'." } },
       choices = {
         { text = "A weapon's worth is in the hand that holds it.", next = "BACK", reply = "Aye, true enough, an' a good blade in a fool's hand is still a fool, so I'll sell ye somethin' worth the hand that holds it.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Any weapon that wins is a good one.", next = "BACK", reply = "That's a soldier's talk, an' maybe a true one, but I'd still rather sell ye a blade ye'd be proud tae pass on tae yer bairns.", fx = { align = { honor = -1 } } },
+        { text = "Any weapon that wins is a good one.", next = "BACK", reply = "Soldier's talk, an' maybe a true one, but I'd still rather sell ye a blade ye'd be proud tae pass on tae yer bairns.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -277,8 +277,8 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I'd refuse tae sell it tae a cutthroat, an' I'd know one if I saw one. Ye look like ye've a reason for yer trade, so I'll trust ye this once, an' I'll hear about it if I'm wrong." } },
       choices = {
-        { text = "My blades are for the troggs and the trolls.", next = "BACK", reply = "That's a good answer, an' if it's a true one, ye'll have my best dagger an' my thanks, for every trogg ye kill is one less at my door.", fx = { align = { honor = 1 } } },
-        { text = "A dagger doesn't care whose back it's in, Grawn.", next = "BACK", reply = "That's the sort o' talk that gets ye thrown out o' my shop, so take yer coin an' yer back an' go elsewhere for yer daggers.", fx = { align = { honor = -1 } } },
+        { text = "My blades are for the troggs and the trolls.", next = "BACK", reply = "Troggs an' trolls, good! If it's true, ye'll have my best dagger an' my thanks, for every trogg ye kill is one less at my door.", fx = { align = { honor = 1 } } },
+        { text = "A dagger doesn't care whose back it's in, Grawn.", next = "BACK", reply = "Talk like that gets ye thrown out o' my shop, so take yer coin an' yer back an' go elsewhere for yer daggers.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -287,7 +287,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Only the clever ones, for a mage wi' a dagger can still fight when the mana's gone. I've seen a gnome mage hold off a trogg wi' a carvin' knife after his spells ran dry, an' that's no' a sight ye forget." } },
       choices = {
         { text = "A good mage prepares for every fight. I'll buy one.", next = "BACK", reply = "Clever, an' I'll find ye a light one, for I'd like tae think the next gnome mage I hear about held off a trogg wi' my steel.", fx = { align = { order = 1 } } },
-        { text = "If I need a blade, I've already lost the fight.", next = "BACK", reply = "That's a proud answer, an' maybe a true one, but I've known proud mages who lost fights they'd planned perfectly.", fx = { align = { order = -1 } } },
+        { text = "If I need a blade, I've already lost the fight.", next = "BACK", reply = "Proud answer, an' maybe a true one, but I've known proud mages who lost fights they'd planned perfectly.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -365,7 +365,7 @@ P:NPC {
         { id = "ch_default", text = "An axe, every time, for it's a dwarf's weapon an' it'll chop wood as well as trolls. But if ye've a gun an' good aim, ye might never need tae get close enough tae use it." },
       },
       choices = {
-        { text = "I prefer to fight up close.", next = "BACK", reply = "Then the axe is yours, an' it's the right choice, for a dwarf's place is close enough tae see the whites o' the troll's eyes.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
+        { text = "I prefer to fight up close.", next = "BACK", reply = "The axe is yours, then, an' it's the right choice, for a dwarf's place is close enough tae see the whites o' the troll's eyes.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
         { text = "I'd rather they never get near me.", next = "BACK", reply = "Then ye'll want a gun, an' Hegnar down the road sells good ones, but keep an axe at yer belt for when the gun goes quiet.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
       },
     },
@@ -420,7 +420,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in! Ye wear my mail better than anyone in Kharanos, an' I'll say so tae anyone who'll listen." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The mail's for sale an' so's the plate. Pick yer piece, pay for it, an' dinnae linger by the door." },
     { id = "g_default", text = "Come in, come in! Ye look like ye could use a bit more iron about ye." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did the mail keep the teeth out?" },
+    { id = "g_back", when = { metBefore = true }, text = "There's my customer! Did the mail keep the teeth out?" },
   },
 
   notice = {
@@ -446,7 +446,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I've no idea, an' I'd love tae see it tried, though I'd rather it wasnae my best mail that tore. Leather's yer friend, I'd say, for it gives a little, an' mail's as stubborn as a dwarf." } },
       choices = {
         { text = "Good armor is wisdom. Even a bear can use more.", next = "BACK", reply = "Ha, that's what I like tae hear, an' I'll find ye a coat that stretches, for I'd rather lose a seam than a customer.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "I trust my own hide more than any mail.", next = "BACK", reply = "Fair enough, it's a fine hide, I'll grant ye, but even a bear wears out eventually, so come back when yers needs a patch.", fx = { align = { order = -1 } } },
+        { text = "I trust my own hide more than any mail.", next = "BACK", reply = "It's a fine hide, I'll grant ye, but even a bear wears out eventually, so come back when yers needs a patch.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -454,7 +454,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A good mail coat an' a shield wi' an iron rim, for a trogg's club comes down hard an' a wooden shield splits. Most recruits want the light stuff so they can run, but a warrior isnae meant tae run, so he might as well be heavy." } },
       choices = {
-        { text = "A warrior stands. Give me the heavy coat.", next = "BACK", reply = "That's a proper warrior, an' I'll fit ye in the heaviest coat I've got, so the troggs can break their clubs on ye an' weep.", fx = { align = { order = 1 } } },
+        { text = "A warrior stands. Give me the heavy coat.", next = "BACK", reply = "Now there's a proper warrior! I'll fit ye in the heaviest coat I've got, so the troggs can break their clubs on ye an' weep.", fx = { align = { order = 1 } } },
         { text = "I'll take the light stuff. Speed wins fights too.", next = "BACK", reply = "Speed's a fine thing. But a trogg's club is faster than ye think, so take a helm at least.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -467,7 +467,7 @@ P:NPC {
       },
       choices = {
         { text = "The warm lining, then. Patience in the cold wins hunts.", next = "BACK", reply = "I'll line it extra thick at the shoulders. Ye'll thank me the first mornin' ye wake up in the snow.", fx = { align = { order = 1 } } },
-        { text = "Keep it light. I don't sit still for hours.", next = "BACK", reply = "Fair enough, an' I'll cut it light, but I'll still line the shoulders, for even a hunter in a hurry gets cold sometime.", fx = { align = { order = -1 } } },
+        { text = "Keep it light. I don't sit still for hours.", next = "BACK", reply = "Light it is, an' I'll cut it so, but I'll still line the shoulders, for even a hunter in a hurry gets cold sometime.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -476,7 +476,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Try swingin' yer arms in a hauberk sometime, an' ye'll see. My mail would weigh ye down like an anvil, an' ye need yer hands free. Stick tae cloth, an' let the warriors stand in front o' ye, for that's what they're there for." } },
       choices = {
         { text = "I'll trust the warriors to stand in front of me.", next = "BACK", reply = "They'll be glad tae have ye behind them. A warrior wi' a mage at his back is a warrior who comes home.", fx = { align = { order = 1 } } },
-        { text = "I'd sooner stand alone than rely on anyone else.", next = "BACK", reply = "That's a lonely way tae fight, an' a short one, so I'll sell ye a good cloak, because ye'll need it when the warriors are gone.", fx = { align = { order = -1 } } },
+        { text = "I'd sooner stand alone than rely on anyone else.", next = "BACK", reply = "Lonely way tae fight, an' a short one, so I'll sell ye a good cloak, for ye'll need it when the warriors are gone.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -488,7 +488,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight my own battles, Boran. My servant only helps.", next = "BACK", reply = "Glad tae hear it, an' I'll find ye somethin' that fits, for anyone who fights their own battles needs armour as much as anybody.", fx = { align = { light = 1 } } },
-        { text = "My servant bleeds so I don't have to. That's the point.", next = "BACK", reply = "That's a cold way tae see it. Still, it means ye'll need less armour than most, so I cannae fault the sums.", fx = { align = { light = -1 } } },
+        { text = "My servant bleeds so I don't have to. That's the point.", next = "BACK", reply = "Cold way tae see it. Still, it means ye'll need less armour than most, so I cannae fault the sums.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -620,7 +620,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look at ye now! I remember ye shiverin' in my doorway, an' now half the valley's talkin' about ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll still keep ye warm, for that's my trade, but the valley's been sayin' things about ye that I dinnae like." },
     { id = "g_default", text = "Ye look cold, recruit. Let's find ye somethin' warm before ye catch yer death." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? Ye're lookin' tougher already, so the valley must be treatin' ye rough in the right ways." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again, are ye? Ye're lookin' tougher already, so the valley must be treatin' ye rough in the right ways." },
   },
 
   notice = {
@@ -683,8 +683,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Somethin' soft at the knees an' tough at the shoulders, for a hunter kneels a lot an' carries a lot. An' look after yer {pet}, mind, for I've seen hunters come back wi'out their beasts, an' it's a sadder thing than ye'd think." },
       },
       choices = {
-        { text = "I'll look after my beast before myself.", next = "BACK", reply = "That's the right way, an' yer beast will love ye for it, an' I'll find ye somethin' soft at the knees for all the kneelin' ye'll do.", fx = { align = { honor = 1 } } },
-        { text = "A beast can be tamed again. I'll look after myself.", next = "BACK", reply = "Fair enough. But a beast that's been wi' ye a while is worth more than a fresh one, whatever ye think now.", fx = { align = { honor = -1 } } },
+        { text = "I'll look after my beast before myself.", next = "BACK", reply = "Good on ye. Yer beast will love ye for it, an' I'll find ye somethin' soft at the knees for all the kneelin' ye'll do.", fx = { align = { honor = 1 } } },
+        { text = "A beast can be tamed again. I'll look after myself.", next = "BACK", reply = "Ye'd think so. But a beast that's been wi' ye a while is worth more than a fresh one, whatever ye think now.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

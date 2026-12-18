@@ -34,7 +34,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Tough enough when they're sitting in a shredder, and soft as a cream puff when they're not, so hit 'em on their lunch break. The blueprints are on their belts, and I'll want those in one piece, so try not to cut them in half along with the operator." } },
       choices = {
         { text = "I'll fight them fair, shredder and all.", next = "BACK", reply = "Fair, shredder and all? Pal, you're braver than my accountant, and he's very brave. Just bring back the blueprints in one piece.", fx = { align = { honor = 1 } } },
-        { text = "I'll catch them on their lunch break, like you said.", next = "BACK", reply = "That's the spirit, pal, catch 'em with a sandwich in one hand. The blueprints are on their belts, so mind the mustard.", fx = { align = { honor = -1 } } },
+        { text = "I'll catch them on their lunch break, like you said.", next = "BACK", reply = "Atta pal, catch 'em with a sandwich in one hand. The blueprints are on their belts, so mind the mustard.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Ziz?", next = "BACK" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Your Light burns, and I distrust all things that burn, yet it does not hunger the way fire hungers. If it will stand against the flame spirits in the vale, then let it shine beside the rain for a while." } },
       choices = {
-        { text = "My Light will stand beside the rain, Tsunaman.", next = "BACK", reply = "Then go into the vale and let the flames see you shining. Water and Light together may drown a fire neither could alone.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "My Light will stand beside the rain, Tsunaman.", next = "BACK", reply = "Go into the vale and let the flames see you shining. Water and Light together may drown a fire neither could alone.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My Light serves me, not your Duke's war.", next = "BACK", reply = "Then serve yourself, but the fire spirits will not ask whom you serve before they burn you. Remember that in the vale.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -376,7 +376,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "My aunt told me the Forsaken were our allies, but she never said anything about the Light. I don't care, though, not really. If you'll walk me home to Sun Rock, you can glow all you like." } },
       choices = {
-        { text = "I'll walk you home and keep you safe.", next = "BACK", reply = "Thank you, thank you, I knew you were kind the moment I saw you. I'll walk right behind you the whole way.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll walk you home and keep you safe.", next = "BACK", reply = "Oh, I knew you were kind the moment I saw you! I'll walk right behind you the whole way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep up. I won't wait for stragglers.", next = "BACK", reply = "I'll keep up, I promise, I'm faster than I look. Please don't leave me behind, though.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -385,7 +385,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I did, before the Grimtotem came, because I wanted to run with the plainstriders and listen to the land. Now I only want to get home to Sun Rock, and I'll think about everything else when I'm not afraid any more." } },
       choices = {
-        { text = "I'll keep you safe, and you can dream again tomorrow.", next = "BACK", reply = "Thank you, and maybe tomorrow I'll think about the plainstriders again. Tonight I'd just like to see my uncle's tent.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep you safe, and you can dream again tomorrow.", next = "BACK", reply = "Maybe tomorrow I'll think about the plainstriders again. Tonight I'd just like to see my uncle's tent.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Dreams get you killed out here. Stay quiet and stay close.", next = "BACK", reply = "I will, I'll be quiet as a mouse. I don't want to dream about anything right now anyway.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -394,7 +394,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "I don't know, ten, maybe more, and they came at night with axes and torches. I hid in the rocks and listened to them, and I can still hear it, so if you walk me home, please walk in front." } },
       choices = {
-        { text = "I'll walk in front, Kaya. Nothing will touch you.", next = "BACK", reply = "Thank you, oh, thank you, I'll stay right behind you. The Earth Mother sent you, I think.", fx = { align = { honor = 1 } } },
+        { text = "I'll walk in front, Kaya. Nothing will touch you.", next = "BACK", reply = "I'll stay right behind you, I promise. The Earth Mother sent you, I think.", fx = { align = { honor = 1 } } },
         { text = "I'll walk you home, but you'll need to keep up.", next = "BACK", reply = "I'll keep up, I promise, even if my legs are shaking. Just don't walk too fast.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Kaya.", next = "BACK" },
       },
@@ -406,7 +406,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and they set snares the way my father taught me, because they're tauren and they learned the same as we did. Your {pet} makes me feel safer, {class}, because it would hear the Grimtotem before I would. May I walk on its side?" },
       },
       choices = {
-        { text = "We'll go around the snares, and keep you safe.", next = "BACK", reply = "Thank you, because I've seen what those snares do. My father would be glad you listened.", fx = { align = { honor = 1 } } },
+        { text = "We'll go around the snares, and keep you safe.", next = "BACK", reply = "Good, because I've seen what those snares do. My father would be glad you listened.", fx = { align = { honor = 1 } } },
         { text = "We'll cut through the snares. Speed matters more.", next = "BACK", reply = "But the Grimtotem will hear us, I know they will. Please, can we at least go quietly?", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Kaya?", next = "BACK" },
       },
@@ -489,7 +489,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "They had shamans chanting before the braves came, and something made the ground shake under our tents. If you can do magic too, I think the Grimtotem might think twice about following us, and I would be very grateful for that." } },
       choices = {
-        { text = "I'll protect you, Kaya. No one will hurt you on the road.", next = "BACK", reply = "Thank you, oh, thank you, and I'll stay close the whole way. I feel braver already.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll protect you, Kaya. No one will hurt you on the road.", next = "BACK", reply = "I'll stay close the whole way. I feel braver already.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll get you home, but I'm not risking my neck needlessly.", next = "BACK", reply = "That's fair, I don't want you hurt either. Just get me to Sun Rock, and I'll be the bravest I can.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -498,7 +498,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhrogue_default", text = "Up toward the hills, I think, carrying everything they could take from our camp. I don't want you to go after them alone, but if you find anything of ours up there, I'd like it back." } },
       choices = {
-        { text = "Let Sun Rock's braves handle them. I'll take you home.", next = "BACK", reply = "Thank you, because I'd worry about you all night if you went. Maggran's braves will find them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Let Sun Rock's braves handle them. I'll take you home.", next = "BACK", reply = "Good, because I'd worry about you all night if you went. Maggran's braves will find them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go after them myself, tonight.", next = "BACK", reply = "Please be careful, and come back. If you find anything from our camp, I'd like it back more than anything.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

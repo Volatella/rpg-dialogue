@@ -43,7 +43,7 @@ P:NPC {
         { id = "x4_grim2_1", text = "He is my chieftain, and I will not call him wrong in a hall full of orcs. I will say that the Grimtotem believe the land belongs to the tauren alone, and that they count no orc as a friend. What would you do with such a neighbour, young one?" },
       },
       choices = {
-        { text = "Hold her to her word. Honor binds even the Grimtotem.", next = "BACK", reply = "That is Cairne's answer, and I pray it is the right one.", fx = { align = { honor = 1 } } },
+        { text = "Hold her to her word. Honor binds even the Grimtotem.", next = "BACK", reply = "Cairne answers the same, and I pray he is right.", fx = { align = { honor = 1 } } },
         { text = "Cast her out before she strikes the first blow.", next = "BACK", reply = "Many braves would agree with you, and they say it more quietly every year.", fx = { align = { honor = -1 } } },
         { text = "I would not judge it from this far away.", next = "BACK" },
       },
@@ -148,7 +148,7 @@ P:NPC {
         { id = "xowe_default", text = "A debt between friends is not counted, young one, it is lived. Yet some of the young braves ask why we march in orc wars far from Mulgore. What would you tell them?" },
       },
       choices = {
-        { text = "A promise made is kept, however far it leads.", next = "BACK", reply = "That is what Cairne would say, and what the Earth Mother asks.", fx = { align = { honor = 1 } } },
+        { text = "A promise made is kept, however far it leads.", next = "BACK", reply = "Cairne would say so, and the Earth Mother asks it.", fx = { align = { honor = 1 } } },
         { text = "Our first duty is to Mulgore, not to the orcs.", next = "BACK", reply = "A fair answer, and one I hear often. The Grimtotem say it too, which troubles me.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -239,7 +239,7 @@ P:NPC {
       },
       choices = {
         { text = "The Warchief's own clan deserves the Horde's blood.", next = "BACK", reply = "Then come north and prove it on the ice. The Frostwolves will take your blood, and your sweat with it.", fx = { align = { honor = 1 } } },
-        { text = "Every clan must hold its own ground.", next = "BACK", reply = "That is how the clans died before Thrall, one valley at a time. I hope you learn better.", fx = { align = { honor = -1 } } },
+        { text = "Every clan must hold its own ground.", next = "BACK", reply = "Clans died that way before Thrall, one valley at a time. I hope you learn better.", fx = { align = { honor = -1 } } },
         { text = "I'll leave that to the Warchief.", next = "BACK" },
       },
     },

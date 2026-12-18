@@ -146,7 +146,7 @@ P:NPC {
     mesa_centaur = {
       lines = { { id = "mc_default", text = "I don't know. Cliffwatcher Longhorn doesn't think so, and he's buried more of our people than I have, but I'd like to think the Earth Mother wants something better for us all." } },
       choices = {
-        { text = "Peace is worth hoping for.", next = "BACK", reply = "Then we hope together, and perhaps the Earth Mother hears two voices louder than one.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Peace is worth hoping for.", next = "BACK", reply = "We hope together, and perhaps the Earth Mother hears two voices louder than one.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The centaur only understand the spear.", next = "BACK", reply = "The spear is all they've ever been shown, so how would we know? I will keep hoping all the same.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -231,7 +231,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not the good ones, because a warrior at peace with their strength moves gently, and the animals feel it. It's the angry ones they shy from, and I've seen a kodo back itself into a corner rather than stand near someone carrying a grudge." } },
       choices = {
-        { text = "Strength should be calm. I keep my anger leashed.", next = "BACK", reply = "Then the beasts will know you, and you will find even the shyest kodo comes to your hand.", fx = { align = { order = 1 } } },
+        { text = "Strength should be calm. I keep my anger leashed.", next = "BACK", reply = "The beasts will know you, and you will find even the shyest kodo comes to your hand.", fx = { align = { order = 1 } } },
         { text = "Anger is a warrior's fire. The beasts will learn.", next = "BACK", reply = "They will learn to fear it, and a frightened beast is the most dangerous thing on this mesa.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -239,7 +239,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Most are, though the cats pace at night when the Galak drums start below. I sit with them until it stops, which is not a stable master's work, but what else can I do?" } },
       choices = {
-        { text = "That's kindness, and kindness is never wasted.", next = "BACK", reply = "Thank you. The little one in the far stall jumps at every drumbeat, and she has only just started letting me hold her head while they play.", fx = { align = { light = 1 } } },
+        { text = "That's kindness, and kindness is never wasted.", next = "BACK", reply = "Kind words, and true. The little one in the far stall jumps at every drumbeat, and she has only just started letting me hold her head while they play.", fx = { align = { light = 1 } } },
         { text = "Leave them be. They'll get used to the drums.", next = "BACK", reply = "They may, in time, but I would rather they learned with a friend nearby than alone in the dark.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -248,7 +248,7 @@ P:NPC {
       big = true,
       lines = { { id = "xlock_default", text = "That's a mercy for both of us, I think. The animals here are gentle, and they've done nothing to deserve the fear your servants bring, so keep them on your side of the mesa and we'll stay friends." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's a mercy for both of us, I think, though look, the mesa's gone quiet since your servant came up the path. The animals here are gentle and have done nothing to deserve that fear, so keep it on your side of the mesa and we'll stay friends." } },
       choices = {
-        { text = "Your beasts are safe. I'll keep my distance.", next = "BACK", reply = "Then we are friends, and I will keep a pail of water for you whenever you come up the lift.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your beasts are safe. I'll keep my distance.", next = "BACK", reply = "We are friends, then, and I will keep a pail of water for you whenever you come up the lift.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What serves me goes where I go. That's final.", next = "BACK", reply = "Wait at the edge of the mesa, then, because my beasts were here first and they have done no wrong.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Only every other heat, and usually over who borrowed whose spanner without asking. I sell to both teams, so I stand behind the counter and let the goblins and the gnomes shout until somebody remembers there's a race on." } },
       choices = {
         { text = "Somebody should keep the peace before it turns nasty.", next = "BACK", reply = "I've tried, I have, but the moment I step out from behind the counter, someone throws a spanner and I duck back in.", fx = { align = { order = 1 } } },
-        { text = "A good brawl clears the air. Let them settle it.", next = "BACK", reply = "It does clear the air, though it also clears my shelves, so I'd prefer they settled it somewhere with fewer bolts.", fx = { align = { order = -1 } } },
+        { text = "A good brawl clears the air. Let them settle it.", next = "BACK", reply = "Sure, it clears the air, though it also clears my shelves, so I'd prefer they settled it somewhere with fewer bolts.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -444,7 +444,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Often enough that I keep bandages next to the bolts, and I sell more of them on race days. Gnome or goblin, they all come limping back to my stall with a scorched beard and a story, and most of them are back on the track by morning." } },
       choices = {
         { text = "Somebody should set proper safety rules for that track.", next = "BACK", reply = "I've drawn up seventeen, actually, but the crews keep using the drafts as napkins, so I'm on version eighteen.", fx = { align = { order = 1 } } },
-        { text = "Let them race. A little danger makes it worth watching.", next = "BACK", reply = "It does make for a lively afternoon, and good sales, though I'd like everyone to still have their beards by sundown.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let them race. A little danger makes it worth watching.", next = "BACK", reply = "Makes for a lively afternoon, sure, and good sales, though I'd like everyone to still have their beards by sundown.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

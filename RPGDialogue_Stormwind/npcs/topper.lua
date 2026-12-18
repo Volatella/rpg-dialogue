@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "lbs_default", text = "Is it, though? They give me a copper, they feel blessed, the priest feels holy, and I eat. I'd say that's the most honest bargain struck in the Trade District all week, and I've watched the auction house." } },
       choices = {
         { text = "Lying for coppers is still lying, Topper.", next = "BACK", reply = "Lying? I prefer to call it theatre, friend, and nobody calls the players at the Gilded Rose liars. Still, I'll take your point under my hat.", fx = { align = { honor = 1 } } },
-        { text = "Everyone walks away happy. That's a fine trick.", next = "BACK", reply = "That's the spirit! You've a beggar's heart under all that gear, friend, and I mean it kindly.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Everyone walks away happy. That's a fine trick.", next = "BACK", reply = "Ha! You've a beggar's heart under all that gear, friend, and I mean it kindly.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let's leave it there.", next = "BACK" },
       },
     },
@@ -482,7 +482,7 @@ P:NPC {
       lines = { { id = "lc_default", text = "There's soup in the Cathedral square of an evening, and a bed for the night if you'll sit through a sermon first, which I do in the worst weeks. But a man likes his own bridge, friend, and a cold roof I picked suits me better than a warm one I was given." } },
       choices = {
         { text = "Pride won't keep you warm. Take the bed.", next = "BACK", reply = "You're probably right, and my back agrees with you. It's only that the sermon's long, and the Light makes me feel very small.", fx = { align = { order = 1 } } },
-        { text = "A man should choose his own roof. I understand.", next = "BACK", reply = "Thank you, friend, that's a kindness most don't spare. The canal arches aren't much, but they don't ask me to repent.", fx = { align = { order = -1 } } },
+        { text = "A man should choose his own roof. I understand.", next = "BACK", reply = "A kindness most don't spare, friend. The canal arches aren't much, but they don't ask me to repent.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -502,7 +502,7 @@ P:NPC {
       lines = { { id = "lgs_default", text = "Oh, I do, friend, I respect it no end, especially the part where they don't do it very hard. A city needs its guards and it needs its beggars, because otherwise who would the guards have to chase?" } },
       choices = {
         { text = "Order is what keeps this city standing, Topper.", next = "BACK", reply = "I'd not want the guards gone, not with what's down in the Stockade. Only I'd like them to remember I'm part of the city too.", fx = { align = { order = 1 } } },
-        { text = "A city that chases its poor has its priorities wrong.", next = "BACK", reply = "That's a sentiment I'll drink to, friend, if you're buying. Not that I'd ask, you understand.", fx = { align = { order = -1 } } },
+        { text = "A city that chases its poor has its priorities wrong.", next = "BACK", reply = "I'll drink to that, friend, if you're buying. Not that I'd ask, you understand.", fx = { align = { order = -1 } } },
       },
     },
     lv_stockade = {
@@ -564,7 +564,7 @@ P:NPC {
       lines = { { id = "sk2_default", text = "He wanted it more than I did, friend, and he had a pick. I've always thought a lot of trouble in this world would go away if people gave the kobolds their candles and walked home in the dark." } },
       choices = {
         { text = "Give way to every threat and you'll lose everything.", next = "BACK", reply = "You're likely right, and I've lost a farm and a lantern to prove it. Perhaps I'll stand my ground next time, friend, if the kobold's small.", fx = { align = { honor = 1 } } },
-        { text = "Sometimes the lantern's not worth the fight. You were wise.", next = "BACK", reply = "Thank you, friend! You're the first to say so, and it's the best review that story's ever had.", fx = { align = { honor = -1 } } },
+        { text = "Sometimes the lantern's not worth the fight. You were wise.", next = "BACK", reply = "Wise! You're the first to say so, friend, and it's the best review that story's ever had.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "kobolds" } } },
       },
     },
@@ -1024,7 +1024,7 @@ P:NPC {
       lines = { { id = "og_default", text = "One of the stove-builders! I've a debt to your people, friend, or a burn, depending how you look at it. Do you think you'll ever get it back, your city?" } },
       choices = {
         { text = "We will. Gnomeregan will be ours again.", next = "o_gnomeregan2", fx = { align = { light = 1 } } },
-        { text = "No. Some things are gone for good.", next = "o_gnomeregan2", reply = "That's a hard thing to say out loud, friend, and you said it without a wobble.", fx = { align = { light = -1 } } },
+        { text = "No. Some things are gone for good.", next = "o_gnomeregan2", reply = "Hard to say out loud, friend, and you said it without a wobble.", fx = { align = { light = -1 } } },
         { text = "I don't know, Topper. I hope so.", next = "o_gnomeregan2" },
       },
     },

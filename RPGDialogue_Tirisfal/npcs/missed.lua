@@ -174,10 +174,10 @@ P:NPC {
     third = "{name} met Deathguard Oliver, a dry-humoured guard of the Deathknell watch.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {class}, and still not in an open grave. That's a fine habit to keep, and I'm glad to see it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still not in an open grave, {class}? That's a fine habit to keep, and I'm glad to see it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Among the graves again, are you? Mind the open ones, and do us both a favour by not falling into one near me." },
     { id = "g_default", text = "Welcome to Deathknell, {class}, where the air is foul and the company is worse. Mind the open graves on your way through." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Most people only need to visit a graveyard once, and I include myself in that." },
+    { id = "g_back", when = { metBefore = true }, text = "Another visit? Most people only need to visit a graveyard once, and I include myself in that." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -369,7 +369,7 @@ P:NPC {
         { id = "x3_order_1", text = "Easy to say on a quiet road. So here's an order I'd give, recruit: you find a Scarlet boy of seventeen wounded in a ditch, and he begs you to let him crawl home, so do you take him to Brill or let him go?" },
       },
       choices = {
-        { text = "I take him to Brill. Orders are orders.", next = "BACK", reply = "That's the answer I'd train into you, and the one I'd hate you for a little. Good.", fx = { align = { order = 1 } } },
+        { text = "I take him to Brill. Orders are orders.", next = "BACK", reply = "The answer I'd train into you, and the one I'd hate you for a little. Good.", fx = { align = { order = 1 } } },
         { text = "I let him crawl home. He's a boy.", next = "BACK", reply = "You'd break my order and maybe save a life, and he might come back with a torch. I'd not report you, though I'd watch you.", fx = { align = { order = -1 } } },
         { text = "Is there a right answer, sergeant?", next = "x3_order2" },
       },
@@ -812,7 +812,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come to check on me? You're the only one who stops to ask after the hole in my side. Do what you came to do, friend." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Mind the dogs, mind the plague, and leave me to bleed in peace, if you don't mind." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the dogs, mind the plague, and leave me to bleed in peace, if you don't mind." },
     { id = "g_default", text = "Mind where you tread, {class}. The dogs out here have the plague, and they don't care whose leg they take." },
     { id = "g_active", when = { questActive = TODO_QUEST("Garments of Darkness") }, text = "Beryl sent you, did she? Then do what you came to do, priest, because I've a hole in my side that's letting the wind in." },
     { id = "g_done", when = { questDone = TODO_QUEST("Garments of Darkness") }, text = "The priest who patched me up. I'm holding together well enough, and I told Beryl so." },

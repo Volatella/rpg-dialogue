@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see; the Hunt hasn't eaten you yet, and that is good." },
     { id = "g_axes_resolved", when = { thread = { id = "ashenvale_axes", state = "resolved" } }, text = "Kuray'bin says you went to Orgrimmar and learned that the Warchief himself reads Mastok's wagon counts. I'm glad someone does, though I wish someone in Orgrimmar would also count the trees." },
     { id = "g_narache", when = { origin = "tauren_narache_hunter" }, text = "A Narache hunter's child, I'd know that careful step anywhere. Your mother would have said her thanks over every beast in this forest, and I try to do the same, though the Warsong's axes make it hard to hear myself." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the forest has turned its colors a little since then, though I doubt the Warsong noticed. I'm glad you came back to see it." },
+    { id = "g_away", when = { away = 14 }, text = "The forest has turned its colors a little in {away}, though I doubt the Warsong noticed. I'm glad you came back to see it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much stronger since we last spoke, and I can see it in the way you move. Strength is a fine thing, so long as you remember to look up at the trees now and then." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone in the camp is angry with you, and in a place this tense it doesn't take much to start a fire. I'd let it cool, and perhaps think about what was said." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp says you've done good work for Splintertree, and I'm glad of it, even if I wish more of that work were about sparing the forest than cutting it." },
@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Patience more than power, I think. The Sentinels say the trees remember every wound, so if you must cast fire among them, aim it carefully, and do not leave the forest more scars than the axes already have." } },
       choices = {
-        { text = "I'll fight carefully. The forest isn't my enemy.", next = "BACK", reply = "Then the forest will be grateful, and so will I. Walk around the young groves if you can, because they bruise easily.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll fight carefully. The forest isn't my enemy.", next = "BACK", reply = "The forest will be grateful, and so will I. Walk around the young groves if you can, because they bruise easily.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "War is war. The trees will have to endure it.", next = "BACK", reply = "They will, as they always have. But I would ask you not to make it harder for them.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -96,7 +96,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhrogue_default", text = "I have, and they have seen me, and so far we have each pretended not to. They take only what they need from the deer, the same as I do, so I leave them to their watching, though the Warsong would call that treason." } },
       choices = {
-        { text = "Leave them be. Your truce keeps arrows out of us.", next = "BACK", reply = "Thank you. The truce is small, but it is the only one in this forest, and I would keep it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Leave them be. Your truce keeps arrows out of us.", next = "BACK", reply = "The truce is small, but it is the only one in this forest, and I would keep it. I am glad you see that.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll report them to the Warsong. That's my duty.", next = "BACK", reply = "That is your duty, I know, and I will not stop you. But you may find fewer deer on the path afterwards.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They blame the axes, and the axes are ours, so I suppose they blame us all. The Earth Mother teaches that we take only what we need, and I have watched the Warsong take far more than that, and I grieve for it." } },
       choices = {
-        { text = "Then the Horde must take less and make peace with the forest.", next = "BACK", reply = "That is my hope too, and I'll keep praying for it. The Earth Mother is patient with her children.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the Horde must take less and make peace with the forest.", next = "BACK", reply = "I hope for the same, and I'll keep praying for it. The Earth Mother is patient with her children.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Horde needs timber to survive. The forest will grow back.", next = "BACK", reply = "It will, in time, if we let it. I only ask that we let it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -208,7 +208,7 @@ P:NPC {
       lines = { { id = "hta_d", text = "Not wrong, if the beast chose you as much as you chose it. The Earth Mother made the hunter and the hunted to walk together sometimes, and a beast that leaves this forest beside you is still a child of it, so let it rest under trees when you can and it will thank you." } },
       choices = {
         { text = "It came to me freely. I'm sure of it.", next = "BACK", reply = "Blessed, both of you. Walk with the Earth Mother.", fx = { affinity = 1 } },
-        { text = "I took it because I needed it.", next = "BACK", reply = "That is honest, and honesty is a beginning. Need can become friendship, if you feed it well and ask little.", fx = { trait = { stern = 1 } } },
+        { text = "I took it because I needed it.", next = "BACK", reply = "An honest reason, and honesty is a beginning. Need can become friendship, if you feed it well and ask little.", fx = { trait = { stern = 1 } } },
       },
     },
     hnt_elves = {
@@ -287,7 +287,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "All of them, though Splintertree never has warriors to spare. Seventeen wagons this week and three of them burned, and if a warrior rode with each, I'd have fewer things to count and fewer people to be angry at." } },
       choices = {
         { text = "I'll guard your wagons. Splintertree needs them.", next = "BACK", reply = "Good. That's two fewer wagons on my burned list, if you hold. Splintertree thanks you.", fx = { align = { honor = 1 } } },
-        { text = "Wagons are your problem. I came for the fighting.", next = "BACK", reply = "Then go and find it, and leave the wagons to me. There's plenty of fighting on the road anyway.", fx = { align = { honor = -1 } } },
+        { text = "Wagons are your problem. I came for the fighting.", next = "BACK", reply = "Go and find it, and leave the wagons to me. There's plenty of fighting on the road anyway.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -298,7 +298,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The ghostpaw wolves follow the wagons at night for scraps, and the kodos hate them. Thin the pack along the road for me, and keep your {pet} on the far side of the road from my kodos while you do." },
       },
       choices = {
-        { text = "I'll thin the wolves along the road.", next = "BACK", reply = "Good, and I'll write it down. The kodos will be grateful, and so will I.", fx = { align = { order = 1 } } },
+        { text = "I'll thin the wolves along the road.", next = "BACK", reply = "Do that, and I'll write it down. The kodos will be grateful, and so will I.", fx = { align = { order = 1 } } },
         { text = "The wolves were here first. Your wagons can manage.", next = "BACK", reply = "Maybe they were, but the wagons are here now. I'll find someone else.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },

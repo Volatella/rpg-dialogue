@@ -77,7 +77,7 @@ P:NPC {
     w8_keep = {
       lines = { { id = "w8_keep_a", text = "By giving them a reason each morning, and the reason is always the same: the qiraji are still here, and so are we. Kaldorei have long lives and longer memories, and I remind them of every friend we lost at the Scarab Wall." } },
       choices = {
-        { text = "That's a heavy reason to carry.", next = "BACK", reply = "It is, and my soldiers carry it with me. On the hard days I take the watch myself and let them sleep." },
+        { text = "That's a heavy reason to carry.", next = "BACK", reply = "Heavy, yes, and my soldiers carry it with me. On the hard days I take the watch myself and let them sleep." },
         { text = "Do they ever want to give up?", next = "w8_keep2" },
         { text = "I'm a Sentinel's kin. We'll fight beside you.", next = "w8_keep2_g", when = { race = "NightElf" } },
         { text = "I have another question for you, General.", next = "BACK" },

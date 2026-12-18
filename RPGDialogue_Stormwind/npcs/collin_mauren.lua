@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes. Understanding first, power after.", next = "BACK", reply = "I'm glad to hear it, and gladder that you said it without hesitating. Come back when you've a strange reagent, and we'll understand it together.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "No. Power first; understanding catches up.", next = "BACK", reply = "Then I hope it catches up before the spell does, friend. In my experience it usually arrives just in time to help write the apology.", fx = { align = { order = -1 } } },
+        { text = "No. Power first; understanding catches up.", next = "BACK", reply = "Let's hope it catches up before the spell does, friend. In my experience it usually arrives just in time to help write the apology.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -193,8 +193,8 @@ P:NPC {
       lines = { { id = "vt_default", text = "I'm sure that's right, but I get seasick on the boat to Auberdine and lost in Elwynn. I'm a man who reads about mountains, and I've decided to be at peace with it." },
       },
       choices = {
-        { text = "Knowledge you haven't earned with your own feet is only borrowed.", next = "BACK", reply = "That's a hard thing to hear from someone with mud on their boots, because it's true. Still, my feet and the Vale disagree about almost everything.", fx = { align = { honor = 1 } } },
-        { text = "Others can fetch it for you. That's only sensible.", next = "BACK", reply = "Thank you, that's my opinion too, and you're welcome to fetch me a basilisk scale or two while you're out there being sensible.", fx = { align = { honor = -1 } } },
+        { text = "Knowledge you haven't earned with your own feet is only borrowed.", next = "BACK", reply = "Hard to hear from someone with mud on their boots, because it's true. Still, my feet and the Vale disagree about almost everything.", fx = { align = { honor = 1 } } },
+        { text = "Others can fetch it for you. That's only sensible.", next = "BACK", reply = "My opinion exactly, and you're welcome to fetch me a basilisk scale or two while you're out there being sensible.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

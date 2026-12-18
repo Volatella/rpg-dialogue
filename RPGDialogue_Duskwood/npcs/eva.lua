@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "They saw a shadow with a purse that wasn't its own, dearie, and then they saw a choice. I don't tell people which choice they make, because that spoils the cards." } },
       choices = {
         { text = "Then I'll choose the honest road.", next = "BACK", reply = "The honest road through Duskwood is a long and dark one, dearie, but the cards smiled a little when you said it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Purses don't choose; I do, and gladly.", next = "BACK", reply = "Then the cards were right about you, and I'll keep my own purse close while you're on my stairs.", fx = { align = { honor = -1 } } },
+        { text = "Purses don't choose; I do, and gladly.", next = "BACK", reply = "The cards were right about you, then, and I'll keep my own purse close while you're on my stairs.", fx = { align = { honor = -1 } } },
         { text = "Read my cards, then.", next = "cards" },
       },
     },
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That {g:he|she} walks into the dark carrying {g:his|her} own light, and that the light flickers whenever {g:he|she} is tempted to show mercy. The cards don't say whether he should, child, only that he will have to choose." } },
       choices = {
         { text = "Then I'll choose mercy, whenever I can.", next = "BACK", reply = "Mercy will cost you, child, and you'll pay it gladly or you'll pay it bitterly. The cards will be watching which.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Justice comes first. Mercy is for those who earn it.", next = "BACK", reply = "That is the road most paladins take, and it is a straight one. Mind it doesn't run straight past someone who needed you.", fx = { align = { light = -1 } } },
+        { text = "Justice comes first. Mercy is for those who earn it.", next = "BACK", reply = "The road most paladins take, and it is a straight one. Mind it doesn't run straight past someone who needed you.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, madame.", next = "BACK" },
       },
     },

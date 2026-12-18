@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They have, in older days, and they would again if Darnassus called for it. For now I keep them for messengers and travellers, and I watch the smoke from the vale so I'll know when that day is coming." } },
       choices = {
         { text = "If that day comes, I'll answer it alongside the Sentinels.", next = "BACK", reply = "Then I'll know your face when the day comes, and I'll be glad of it. Elune keep your blade sharp until then.", fx = { align = { honor = 1 } } },
-        { text = "Your wars aren't mine. I fight for my own cause.", next = "BACK", reply = "Then go with your own cause, and may it be a good one. The Sentinels will fight for the mountain whether or not you stand with them.", fx = { align = { honor = -1 } } },
+        { text = "Your wars aren't mine. I fight for my own cause.", next = "BACK", reply = "Go with your own cause, and may it be a good one. The Sentinels will fight for the mountain whether or not you stand with them.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Teloren.", next = "BACK" },
       },
     },
@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Often, because the Venture Company sends scouts up the cliffs to see what the druids are planting, and my birds can't follow them into the rocks. If you find one, tell me where he climbed, so I can watch that path from the air." } },
       choices = {
-        { text = "I'll find the path and tell you, nothing more.", next = "BACK", reply = "That is all I ask. I'll keep a bird watching that path from first light, and we'll see who uses it.", fx = { align = { honor = 1 } } },
+        { text = "I'll find the path and tell you, nothing more.", next = "BACK", reply = "Enough, and thank you. I'll keep a bird watching that path from first light, and we'll see who uses it.", fx = { align = { honor = 1 } } },
         { text = "I'll find the scout, and he won't climb back down.", next = "BACK", reply = "I didn't ask for that, and I'd rather not hear of it. But I won't pretend to weep for a Venture scout, either.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -114,7 +114,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The smoke in the vale, and the Venture Company's saws at Windshear, because the mountain has not been quiet since they came. I watch and count, but someone has to go down and do something about it." } },
       choices = {
-        { text = "I'll go down and put a stop to the burning.", next = "BACK", reply = "Then the mountain has a friend, and it needs every one. I'll watch for you from the roost; a smoke-stained traveller is easy to spot.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll go down and put a stop to the burning.", next = "BACK", reply = "The mountain has a friend in you, and it needs every one. I'll watch for you from the roost; a smoke-stained traveller is easy to spot.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The fires aren't my concern. I'm only passing through.", next = "BACK", reply = "Then pass through quickly, because the smoke follows travellers. I'll fly you onward when you're ready.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll dismiss it before I fly.", next = "BACK", reply = "Thank you. My birds will carry you gently, now that they can't smell it.", fx = { align = { light = 1 } } },
-        { text = "What walks with me rides where I ride.", next = "BACK", reply = "Then it will ride alone, because no hippogryph of mine will take it. Dismiss it, or walk down the mountain.", fx = { align = { light = -1 } } },
+        { text = "What walks with me rides where I ride.", next = "BACK", reply = "It will ride alone, because no hippogryph of mine will take it. Dismiss it, or walk down the mountain.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -213,7 +213,7 @@ P:NPC {
         { id = "po2_default", text = "The Horde holds Sun Rock to the east, and their wind riders cross our sky now and then, though they've never come to the Peak. I watch them as they watch me, and so far neither of us has done more than watch." },
       },
       choices = {
-        { text = "Keep watching, and let the peace hold as long as it can.", next = "BACK", reply = "That is my hope, and I'm glad you share it. Sun Rock has kept to its rock so far, and I'd like it to stay that way.", fx = { align = { honor = 1 } } },
+        { text = "Keep watching, and let the peace hold as long as it can.", next = "BACK", reply = "I hope the same, and I'm glad you share it. Sun Rock has kept to its rock so far, and I'd like it to stay that way.", fx = { align = { honor = 1 } } },
         { text = "Watching isn't enough. One day they'll come, so prepare.", next = "BACK", reply = "Perhaps they will, and I've told the Sentinels the same. Still, I would rather be ready and wrong than unready and right.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -66,7 +66,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_mcbride_default", text = "At length, and they'll also want you to stay for vespers. My own concern is simpler: so long as there are kobolds in Echo Ridge and Defias in the vineyards, I'll welcome anyone who can hold a blade." } },
       choices = {
-        { text = "The monks' prayers do as much good as any blade.", next = "BACK", reply = "Maybe so, and I'd never say otherwise in their hearing. But prayer doesn't stand watch on the vineyard wall at night, recruit, and my guards do.", fx = { align = { light = 1 } } },
+        { text = "The monks' prayers do as much good as any blade.", next = "BACK", reply = "I'd never say otherwise in their hearing. But prayer doesn't stand watch on the vineyard wall at night, recruit, and my guards do.", fx = { align = { light = 1 } } },
         { text = "Blades keep the abbey safe, Marshal. Prayer comes after.", next = "BACK", reply = "That's my view, though I'll thank you not to say it near Brother Sammuel. Keep your blade sharp and your mouth shut at vespers.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Fewer than I'd lose without the Abbey, and more than I'd like to write home about. The kobolds in the mine aren't much, but a recruit who panics is worse than any kobold, and I can't train the panic out of them fast enough." } },
       choices = {
         { text = "Then I'll help steady them when the panic comes.", next = "BACK", reply = "I'd be grateful for it, because a calm voice saves more lives than a sharp blade. Stay close to the new ones.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Panic culls the weak, Marshal. Better here than at the front.", next = "BACK", reply = "That's a hard view, and I don't share it. Every recruit I lose here is one less man at the front, so I'll train them, not cull them.", fx = { align = { light = -1 } } },
+        { text = "Panic culls the weak, Marshal. Better here than at the front.", next = "BACK", reply = "A hard view, and I don't share it. Every recruit I lose here is one less man at the front, so I'll train them, not cull them.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Marshal.", next = "BACK" },
       },
     },
@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "On the line, between the recruits and whatever's coming at them, because that's where the Light does the most good. I've read the old histories, and the Silver Hand never won a fight from a pew." } },
       choices = {
         { text = "Then I'll stand on the line, Marshal.", next = "BACK", reply = "Good, then I'll know where to find you when it counts. The recruits fight better with a paladin beside them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll serve where my conscience sends me, Marshal.", next = "BACK", reply = "Then I hope your conscience sends you to the line, because that's where I need you. I'll not order a paladin, but I'll ask.", fx = { align = { order = -1 } } },
+        { text = "I'll serve where my conscience sends me, Marshal.", next = "BACK", reply = "Let's hope your conscience sends you to the line, because that's where I need you. I'll not order a paladin, but I'll ask.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },

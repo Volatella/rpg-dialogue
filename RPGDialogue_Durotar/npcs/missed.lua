@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "mg_inn_l", text = "Lively after the patrols come in, and loud enough that you can hear it from the barracks. Grosk keeps the fire going and the stew warm, and the grunts argue about whose kill was bigger until he throws them out." } },
       choices = {
         { text = "Is it safe to sleep there?", next = "mg_inn2" },
-        { text = "I could use a warm stew.", next = "BACK", reply = "Then go and see Grosk, and get there before the patrols come in and eat it all." },
+        { text = "I could use a warm stew.", next = "BACK", reply = "Grosk's your orc. Get there before the patrols come in and eat it all." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -130,7 +130,7 @@ P:NPC {
         { id = "yyyoung_d", text = "They're brave and loud and foolish, and some of them die too soon. I tell them to be careful, and they never listen. Some say we should send them out to fight young, to make them strong. Others say we should keep them home a little longer." },
       },
       choices = {
-        { text = "Send them out. They learn by fighting.", next = "BACK", reply = "That is Gar'Thok's view. He was young once too.", fx = { align = { honor = -1 } } },
+        { text = "Send them out. They learn by fighting.", next = "BACK", reply = "Gar'Thok says the same. He was young once too.", fx = { align = { honor = -1 } } },
         { text = "Keep them home. Teach them first.", next = "BACK", reply = "I agree. Though they never listen to me.", fx = { align = { honor = 1 } } },
       },
     },

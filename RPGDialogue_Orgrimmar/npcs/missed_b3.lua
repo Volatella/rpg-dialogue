@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Poles, line and bait, friend. And a tip: the big ones bite at dusk." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Poles, line and bait. The pond is behind you. Go fish." },
     { id = "g_default", text = "Poles, line and bait, {class}. The pond is behind you, and what you pull out of it is your own affair." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Then either they were biting or you lost another hook to the bottom." },
+    { id = "g_back", when = { metBefore = true }, text = "Done fishing already? Then either they were biting or you lost another hook to the bottom." },
   },
   notice = {
     { id = "n_fish", cat = "profession", when = { profession = "Fishing" },
@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm a cook. I'll bring her something worth smoking.", when = { profession = "Cooking" }, next = "BACK", reply = "Then catch it here and cook it there, and you will have done the Horde two good turns.", fx = { affinity = 1 } },
-        { text = "A full belly wins more battles than glory.", next = "BACK", reply = "That is what I keep telling Lumak, and he keeps agreeing with his mouth full." },
+        { text = "A full belly wins more battles than glory.", next = "BACK", reply = "I keep telling Lumak so, and he keeps agreeing with his mouth full." },
         { text = "I'd still rather carry the axe.", next = "BACK", reply = "Most do. Somebody still has to feed you." },
       },
     },
@@ -202,7 +202,7 @@ P:NPC {
         { id = "x4_warr2_1", text = "To the roach, aloud, with the whole valley watching. Nobody has kicked one since, and the grunt comes by now and then to see that it is still alive, which I did not expect. Some say I shamed him too much for a jest." },
       },
       choices = {
-        { text = "Cruelty to the small deserves shame.", next = "BACK", reply = "That is what I told his sergeant, who did not disagree.", fx = { align = { light = 1 } } },
+        { text = "Cruelty to the small deserves shame.", next = "BACK", reply = "I told his sergeant the same, and he did not disagree.", fx = { align = { light = 1 } } },
         { text = "You went too far over a roach.", next = "BACK", reply = "Perhaps. But the next one will think twice, and that is worth a grunt's pride.", fx = { align = { light = -1 } } },
         { text = "I'd have laughed, I think.", next = "BACK" },
       },
@@ -471,7 +471,7 @@ P:NPC {
         { id = "xwild_default", text = "Some would, and some of these could not live a day out there with a broken wing or a gnawed leg. What do you think, {class}?" },
       },
       choices = {
-        { text = "The strong survive. Coddling them makes them weak.", next = "BACK", reply = "Maybe so, but the weak ones make Orgrimmar smile, and that is worth something.", fx = { align = { light = -1 } } },
+        { text = "The strong survive. Coddling them makes them weak.", next = "BACK", reply = "That is the old way, but the weak ones make Orgrimmar smile, and that is worth something.", fx = { align = { light = -1 } } },
         { text = "Caring for the weak is worthy work.", next = "BACK", reply = "Tell that to Tharl, and watch his face try not to agree.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -514,7 +514,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they take no for an answer?", next = "w2venom2" },
-        { text = "Venom fetches a good price, though.", next = "BACK", reply = "It does, mon, but my snakes not for milkin' by strangers." },
+        { text = "Venom fetches a good price, though.", next = "BACK", reply = "Good price, sure, mon, but my snakes not for milkin' by strangers." },
         { text = "Let me take this another way, Xan'tish.", next = "BACK" },
       },
     },
@@ -651,7 +651,7 @@ P:NPC {
         { id = "x4_tharr2_1", text = "I trust his eyes and I check his conclusions, and he does the same to me, and between us we miss very little. He thinks I see enemies in every shadow, and I think he sees friends in too many of them." },
       },
       choices = {
-        { text = "Better to see enemies than miss them.", next = "BACK", reply = "That is my whole trade in one breath. You would make a scout." },
+        { text = "Better to see enemies than miss them.", next = "BACK", reply = "Sharp eyes are my whole trade. You would make a scout." },
         { text = "Maybe he's right about the shadows.", next = "BACK", reply = "Maybe. Then I will have wasted a few nights, and nobody will have died." },
       },
     },
@@ -670,7 +670,7 @@ P:NPC {
         { id = "x4_zep2_1", text = "A human with his face painted grey, once, who thought the Forsaken would not look at him closely. They looked, and they knew him at once by the smell of warm blood, and they were less gentle than I would have been. Should a spy be given mercy, {class}?" },
       },
       choices = {
-        { text = "Yes. Even a spy can be traded or turned.", next = "BACK", reply = "That is what the officers said, too late for that one.", fx = { align = { order = -1 } } },
+        { text = "Yes. Even a spy can be traded or turned.", next = "BACK", reply = "The officers said so, too late for that one.", fx = { align = { order = -1 } } },
         { text = "No. A spy in our city chose his end.", next = "BACK", reply = "The Forsaken would agree with you, and they would show you how.", fx = { align = { order = 1 } } },
         { text = "I'd want to hear his story first.", next = "BACK" },
       },
@@ -961,7 +961,7 @@ P:NPC {
       lines = { { id = "w2br_default", text = "The Crossroads stands, and it will stand as long as there are grunts to hold it! The centaur raid the roads from the south, the quilboar of the Razorfen grow bolder every season, and the Venture Company tears at the hills as though they owned them." } },
       choices = {
         { text = "Which of those is the worst threat?", next = "w2barrens2" },
-        { text = "That sounds like too many enemies for one plain.", next = "BACK", reply = "Then the Horde needs more warriors on it, and you look like one." },
+        { text = "That sounds like too many enemies for one plain.", next = "BACK", reply = "The Horde needs more warriors on it, and you look like one." },
         { text = "Let me take this another way, Warcaller.", next = "BACK" },
       },
     },
@@ -1020,7 +1020,7 @@ P:NPC {
       lines = { { id = "mj_default", text = "It is a tauren camp deep in the jungle of Feralas, far west of Thousand Needles, with ogres to the north and worse in the ruins beyond. The braves there are few and proud, and they will not ask for help, so I ask it for them." } },
       choices = {
         { text = "The tauren stood by us. I'll stand by them.", next = "BACK", reply = "Lok'tar! That is how the Horde speaks. Take the road through the Needles and look for the totems.", fx = { affinity = 1 } },
-        { text = "It's a long way to go for a favour. Something else.", next = "BACK", reply = "It is a long way, and they marched farther than that for us at Hyjal." },
+        { text = "It's a long way to go for a favour. Something else.", next = "BACK", reply = "A long way, yes, and they marched farther than that for us at Hyjal." },
       },
     },
     plague = {

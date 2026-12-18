@@ -237,7 +237,7 @@ P:Pool {
       },
       choices = {
         { text = "Paid pirates are still pirates. I'd not trust them.", next = "BACK", reply = "Trust's an expensive thing, friend, and nobody in this port's buying it. We don't trust 'em, we pay 'em, and that's a whole lot cheaper and a whole lot steadier.", fx = { align = { order = -1 } } },
-        { text = "Good. Even pirates need someone to answer to.", next = "BACK", reply = "That's the Baron's whole business model right there, chum. Everybody answers to somebody in Booty Bay, and the somebody at the top answers to the ledger.", fx = { align = { order = 1 } } },
+        { text = "Good. Even pirates need someone to answer to.", next = "BACK", reply = "You just described the Baron's whole business model, chum. Everybody answers to somebody in Booty Bay, and the somebody at the top answers to the ledger.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

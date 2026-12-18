@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "Mekkatorque did what he had to. Stand by him.", next = "BACK", reply = "Oh, I do stand by him, completely, at least ninety-four percent of the time, and the other six percent I keep to myself, which I think is very loyal.", fx = { align = { order = 1 } } },
-        { text = "Someone should answer for it, High Tinker or not.", next = "BACK", reply = "Maybe someone should, but I don't think it should be him alone, and if we started handing out blame for Gnomeregan, I'm not sure any of us would come out clean.", fx = { align = { order = -1 } } },
+        { text = "Someone should answer for it, High Tinker or not.", next = "BACK", reply = "Someone perhaps should, but I don't think it should be him alone, and if we started handing out blame for Gnomeregan, I'm not sure any of us would come out clean.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

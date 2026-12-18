@@ -55,7 +55,7 @@ P:NPC {
     dd_moonrage = {
       lines = { { id = "dd_moonrage_default", text = "Some of them were Pyrewood villagers, and some came from behind the Greymane Wall, and the curse took all of them the same. I was a person once too, and nobody spared me for it, so I've stopped asking what they were." } },
       choices = {
-        { text = "Then I'll keep killing them. Arugal's curse ends with them.", next = "BACK", reply = "That's the spirit, and the Sepulcher could use more of it. Mind their claws; the curse travels in the wounds.", fx = { align = { light = -1 } } },
+        { text = "Then I'll keep killing them. Arugal's curse ends with them.", next = "BACK", reply = "The Sepulcher could use more of your resolve. Mind their claws; the curse travels in the wounds.", fx = { align = { light = -1 } } },
         { text = "If there were a cure, I'd want to find it first.", next = "BACK", reply = "Then look for it in Shadowfang, among Arugal's books, because there's none out here. I'll not stop killing while you look.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else, Faerleia?", next = "BACK" },
       },

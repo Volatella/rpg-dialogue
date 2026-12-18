@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_hated", when = { reputation = { faction = "Timbermaw Hold", max = "unfriendly" } }, text = "You smell of Timbermaw blood, outsider. Gorn will speak, because the elders say even an enemy may be heard, but Gorn will not turn his back." },
     { id = "g_friend", when = { reputation = { faction = "Timbermaw Hold", min = "honored" } }, text = "The hold knows your name now, friend. Sit by Gorn's fire, if you have time for an old furbolg." },
     { id = "g_exalted", when = { reputation = { faction = "Timbermaw Hold", min = "exalted" } }, text = "Our shamans speak your name to the spirits, friend. Gorn did not think he would live to hear an outsider named that way." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back through the tunnels. Gorn is glad, because many who leave this hold do not come back at all." },
+    { id = "g_back", when = { metBefore = true }, text = "Gorn sees you came through the tunnels again. Gorn is glad, because many who leave this hold do not come back at all." },
   },
 
   notice = {
@@ -404,7 +404,7 @@ P:NPC {
         { id = "d_default", text = "Some of the elders say I'm sentimental, and they may be right. Each one was a furbolg's prayer before it was a demon's, and burning it feels like burning the last thing that furbolg made with a sane heart." },
       },
       choices = {
-        { text = "You're right to keep them. Their makers deserve that much.", next = "BACK", reply = "Thank you, and I'll keep that in mind when the elders shout. Someone's grandmother carved these with her own hands.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You're right to keep them. Their makers deserve that much.", next = "BACK", reply = "I'll keep that in mind when the elders shout. Someone's grandmother carved these with her own hands.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Sentiment is how sickness spreads. Destroy them all.", next = "BACK", reply = "You sound like the elders, and they're not wrong, which is the worst part. I'll destroy the worst of them, at least.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

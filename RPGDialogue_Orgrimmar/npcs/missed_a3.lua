@@ -42,7 +42,7 @@ P:NPC {
         { id = "x4_thief2_1", text = "I take back what is mine and I make them carry crates for an hour, which hurts their pride more than a beating. Some grunts say I am too soft, and that a thief who keeps his fingers will be back next week." },
       },
       choices = {
-        { text = "Feed a hungry thief, and he stops being one.", next = "BACK", reply = "That is what my mother said in the camps. Half of them come back to buy, which proves her right.", fx = { align = { light = 1 } } },
+        { text = "Feed a hungry thief, and he stops being one.", next = "BACK", reply = "My mother said the same in the camps. Half of them come back to buy, which proves her right.", fx = { align = { light = 1 } } },
         { text = "A broken finger teaches faster than a crate.", next = "BACK", reply = "Maybe it does, but then he cannot carry my crates, so where is the profit?", fx = { align = { light = -1 } } },
         { text = "Your stall, your rules.", next = "BACK" },
       },
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "Selling to both sides is only business.", next = "BACK", reply = "Then buy from them, {class}, and count your fingers after.", fx = { align = { honor = -1 } } },
-        { text = "A Horde merchant should feed only the Horde.", next = "BACK", reply = "That is what I say, and it costs me coin, and I do not regret it.", fx = { align = { honor = 1 } } },
+        { text = "A Horde merchant should feed only the Horde.", next = "BACK", reply = "I say the same, and it costs me coin, and I do not regret it.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -314,7 +314,7 @@ P:NPC {
       lines = { { id = "mo_default", text = "You have more courage than I had. I wanted the spirits, and when they would not answer I sold powders rather than reach for anything else, and you know what became of the orcs who did reach. An orc who takes up the arcane in daylight, with no bargain, is what we should have been the first time." } },
       choices = {
         { text = "Then I'll carry it in daylight, always.", next = "BACK", reply = "Then come and buy your runes where the elders can see you do it. It does them good.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is power. I don't care who it frightens.", next = "BACK", reply = "That is very nearly what my grandfather's warlock said. I hope you will forgive me for not liking it.", fx = { align = { light = -1 } } },
+        { text = "Power is power. I don't care who it frightens.", next = "BACK", reply = "My grandfather's warlock said very nearly that. I hope you will forgive me for not liking it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -636,7 +636,7 @@ P:NPC {
     kg_cust2 = {
       lines = { { id = "kg_cust2_l", text = "One told me he was making something to end the Scourge forever, and he said it the way an orc speaks of a good axe. I sold him his vials and washed my hands afterward, though I couldn't have told you why." } },
       choices = {
-        { text = "Anything that ends the Scourge is welcome.", next = "BACK", reply = "Maybe so, and I hope you're right. I've just never seen a weapon that only cut one way.", fx = { align = { light = -1 } } },
+        { text = "Anything that ends the Scourge is welcome.", next = "BACK", reply = "Let us hope you're right. I've just never seen a weapon that only cut one way.", fx = { align = { light = -1 } } },
         { text = "A poison like that should frighten us all.", next = "BACK", reply = "It frightens me, and I only sell the glass. Tell no one I said so, {class}.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "scourge" } } },
       },
@@ -762,7 +762,7 @@ P:NPC {
     jw_ro_stay = {
       lines = { { id = "jw_ro_stay_l", text = "That is exactly what Godan says, almost to the word. I suppose if two people tell me the same thing, I should listen to at least one of them. The road will still be there when my runes stop wobbling." } },
       choices = {
-        { text = "It will, Jhag.", next = "BACK", reply = "Then I will finish the hundred runes, and maybe a hundred more." },
+        { text = "It will, Jhag.", next = "BACK", reply = "A hundred runes, and maybe a hundred more, then. I will finish them." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

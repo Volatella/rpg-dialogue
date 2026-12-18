@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "g_boss", text = "You're here because the Warchief wants answers, and so do I, so talk plainly, the way an orc should." },
     { id = "g_back", when = { metBefore = true }, text = "Back, good. What did you find, and is there blood on it?" },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the marsh hasn't gotten any quieter while you were away. Tell me you found something worth the wait." },
+    { id = "g_away", when = { away = 14 }, text = "Took you {away} to come back, and the marsh hasn't gotten any quieter. Tell me you found something worth the wait." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You're stronger than when I first sent you out, and that's good, because what I need from you now is harder, and the Horde honors those who carry the hard things." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you scared someone in camp half to death, and I don't care unless it gets back to Theramore. Keep your fists for the people I point you at." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you talked circles around somebody in the camp and they believed every word, which is a useful skill, so long as you never try it on me." },
@@ -296,7 +296,7 @@ P:NPC {
         { id = "dd_spies_1", text = "Of course they were spying. Theramore watches us and we watch Theramore, and that's how two old enemies keep a peace without trusting each other. But dead spies make angry captains, and an angry captain in Theramore is one step from a war the Warchief doesn't want." },
       },
       choices = {
-        { text = "They watched us first. They got what they asked for.", next = "BACK", reply = "Maybe so, and Nazeer would say the same. Just don't brag about it in a Theramore tavern, or you'll be the spark I've spent all year putting out.", fx = { align = { order = -1 } } },
+        { text = "They watched us first. They got what they asked for.", next = "BACK", reply = "Could be, and Nazeer would say the same. Just don't brag about it in a Theramore tavern, or you'll be the spark I've spent all year putting out.", fx = { align = { order = -1 } } },
         { text = "You're right. Quiet keeps the peace. I'll say nothing.", next = "BACK", reply = "Good. Thrall's peace is held together by people who know when to keep their mouths shut, and you're one of them now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let's speak of something else, Krog.", next = "BACK" },
       },
@@ -565,7 +565,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've counted your smiles, and I've not yet counted the knife behind them, but I will." },
     { id = "o_orcs_redeem", when = { opinion = { orcs = "redeemable" } }, text = "Word from the island is that you speak up for the orcs to their Lady. Hmph. I'll believe the Alliance means it when their soldiers stop sharpening blades at Sentry Point." },
     { id = "g_watch", text = "The Alliance smiles from its island. I keep count of the smiles, and of the knives behind them, as any orc who remembers the internment camps should." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I counted the Alliance patrols while you were away, as I always do. There were more of them than before, which I'm sure is a coincidence." },
+    { id = "g_away", when = { away = 14 }, text = "You left {away} ago, and I've counted the Alliance patrols every day since, as I always do. There were more of them than before, which I'm sure is a coincidence." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told someone here caught you in a lie, and I keep count of liars just as I keep count of smiles. You're on my list now, so give me a reason to take you off it." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you talked someone in camp round to your view, and I'd like to know what you told them, because a tongue like that would be useful on the road to Theramore." },
   },
@@ -610,7 +610,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Lady Proudmoore has stood beside Thrall and knows what a shaman is, so she doesn't fear you, but her soldiers do. I'd keep it that way, because fear is cheaper than walls." } },
       choices = {
-        { text = "Fear breeds war. Better they learn what we really are.", next = "BACK", reply = "Maybe so, and maybe that's the shaman's way. But I'll not stop counting their soldiers while they learn.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fear breeds war. Better they learn what we really are.", next = "BACK", reply = "Could be the shaman's way. But I'll not stop counting their soldiers while they learn.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them fear us. It keeps the peace in our favor.", next = "BACK", reply = "For now, and I'll not complain. Fear is cheaper than walls, as I said, and cheaper than graves.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

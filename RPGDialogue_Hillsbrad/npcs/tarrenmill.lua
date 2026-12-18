@@ -44,7 +44,7 @@ P:NPC {
     dd_honor = {
       lines = { { id = "dd_honor_default", text = "Again and again, and they'll go on while Southshore stands, because they think this valley is still theirs. Each one you send back to their graveyard costs them more than it costs us, and that is how the Forsaken win wars." } },
       choices = {
-        { text = "Then I'll keep the road red until Southshore breaks.", next = "BACK", reply = "That is the Dark Lady's work, and you do it well. Mind their paladins; they come back up just as stubbornly as we do.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll keep the road red until Southshore breaks.", next = "BACK", reply = "The Dark Lady's work, and you do it well. Mind their paladins; they come back up just as stubbornly as we do.", fx = { align = { honor = -1 } } },
         { text = "I fight them fairly. I'll not ambush their wounded.", next = "BACK", reply = "Fair is a living word, {class}. Keep it if you like, but don't let it slow your blade when they come over that hill.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else, Executor.", next = "BACK" },
       },
@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "You tell me, druid, since you are the one who speaks with her. I only know that the soil of these hills took our bodies once and gave them back, and I owe it nothing either way." } },
       choices = {
         { text = "She turns away no one who seeks her.", next = "BACK", reply = "Then she has a stranger taste in company than I thought. I'll take your word on it, druid, though I doubt she'd take mine.", fx = { align = { light = 1 } } },
-        { text = "Undeath is against nature. She owes you nothing.", next = "BACK", reply = "Then we understand each other perfectly, and I owe her nothing in return. The hills can keep their opinions about what I am.", fx = { align = { light = -1 } } },
+        { text = "Undeath is against nature. She owes you nothing.", next = "BACK", reply = "We understand each other perfectly, and I owe her nothing in return. The hills can keep their opinions about what I am.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -755,8 +755,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Umpi is my frog, and she has gone very still under the table since your demon arrived, which is the most sense she has ever shown. Keep it away from my table and we'll both stay happy, or what passes for happy in Tarren Mill." },
       },
       choices = {
-        { text = "I'll keep my minion far from Umpi. For your sake.", next = "BACK", reply = "Thank you, truly. Umpi can't say it, but she'd thank you too, if frogs did that sort of thing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My demon goes where it pleases, Lydon. So does its hunger.", next = "BACK", reply = "Then it pleases to go elsewhere, or I'll test the black bottles on it. I'm very attached to that frog.", fx = { align = { order = -1 } } },
+        { text = "I'll keep my minion far from Umpi. For your sake.", next = "BACK", reply = "That's decent of you. Umpi can't say it, but she'd thank you too, if frogs did that sort of thing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My demon goes where it pleases, Lydon. So does its hunger.", next = "BACK", reply = "It pleases to go elsewhere, or I'll test the black bottles on it. I'm very attached to that frog.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -903,7 +903,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "Not all of it, warrior, but it'll thin the crowd you have to fight. Southshore won't know what's come until it's already in their wells, and then you'll find the work much easier." } },
       choices = {
         { text = "I'd rather beat Southshore with my own two hands.", next = "BACK", reply = "Do it with your hands, then, warrior, and I'll keep my bottles ready for whoever's left standing. There's room for both of us in this war.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then poison them, and I'll finish what's left.", next = "BACK", reply = "That's the spirit. I'll do the quiet part, and you can have all the shouting, which suits us both.", fx = { align = { light = -1 } } },
+        { text = "Then poison them, and I'll finish what's left.", next = "BACK", reply = "Excellent. I'll do the quiet part, and you can have all the shouting, which suits us both.", fx = { align = { light = -1 } } },
       },
     },
     xmage = {
@@ -953,7 +953,7 @@ P:NPC {
     { id = "g_inn", text = "Rest here, if you rest. Some of my guests don't need to, but they like the chairs." },
     { id = "g_xbrill", when = { origin = "forsaken_brill_farmer" }, text = "You look out at the fields the way a farmer does, Brill-born, I'd guess. The farms below the Mill grew much the same before the plague, and now the living fight us for every furrow." },
     { id = "g_home", when = { homeInn = { "Tarren Mill" } }, text = "Back at the Mill, then. Your bed's where you left it, and nobody's slept in it, since nobody here sleeps." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and your bed's not been touched, since nobody here sleeps. Do lie in it, if only so it remembers what it's for." },
+    { id = "g_away", when = { away = 14 }, text = "Your bed's not been touched in {away}, since nobody here sleeps. Do lie in it, if only so it remembers what it's for." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "One of the Deathguards came in nearly cheerful after a word with you, which I didn't think was possible any more. Whatever you said, do say it again." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone at the Mill's in a black mood over something you said. I'd sit near the door tonight, though the dead are patient, so it may keep." },
   },

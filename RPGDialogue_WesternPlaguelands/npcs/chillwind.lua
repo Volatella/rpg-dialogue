@@ -29,7 +29,7 @@ P:NPC {
     { id = "g_xhand", when = { origin = "dwarf_silver_hand" }, text = "A Silver Hand initiate out of Ironforge! Your Order held together under the mountain when ours came apart up here, soldier, and Chillwind is glad of anyone who kept the oath." },
     { id = "g_hero", when = { questDone = TODO_QUEST("Mission Accomplished!") }, text = "There's the hero of the cauldrons! Somebody find this soldier a stool, and don't let anyone tell you it isn't earned." },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "I counted you out of that gate {away} ago, and I'm glad to count you back in. Get some food, then report." },
-    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been gone {away} and come back a good deal tougher than you left. Chillwind can use every bit of that, soldier." },
+    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "After {away} out there, you've come back a good deal tougher than you left. Chillwind can use every bit of that, soldier." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come a long way since we last spoke, soldier, and it shows. I've harder work for you now, if you'll have it." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you put the fear into someone in camp. Save it for the Scourge, soldier, because everyone in Chillwind is on your side." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The whole camp's talking about what you did for us. That's the sort of talk I like to hear around my fires." },
@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Stormwind owes this fight. We finish what Lordaeron started.", next = "BACK",
-          reply = "That's the spirit of the Alliance, soldier, the one that won the Second War. Report to MacDonnell and she'll find you a cauldron.",
+          reply = "The Alliance spirit, soldier, the one that won the Second War. Report to MacDonnell and she'll find you a cauldron.",
           fx = { align = { honor = 1 }, opinion = { lordaeron = "debt" } } },
         { text = "Lordaeron's lost. Hold the south and let the north burn.", next = "BACK",
           reply = "I hear that from the High Command more than I'd like. Maybe it's sense, but I'll not be the one to tell those dead farmers they're on their own.",
@@ -349,7 +349,7 @@ P:NPC {
         { id = "pr_default", text = "Everywhere, and all at once, I'm afraid. MacDonnell could use another pair of hands that know the Light, and the wounded who come back from Andorhal need more than bandages and a kind word." },
       },
       choices = {
-        { text = "Then I'll stay a while and help.", next = "BACK", reply = "Thank you. MacDonnell will be glad of you, and so will the wounded.", fx = { affinity = 2, align = { light = 1 }, standing = { chillwind_camp = 1 } } },
+        { text = "Then I'll stay a while and help.", next = "BACK", reply = "MacDonnell will be glad of you, and so will the wounded.", fx = { affinity = 2, align = { light = 1 }, standing = { chillwind_camp = 1 } } },
         { text = "I'm more use out in the field.", next = "BACK", reply = "Then go, and fight hard, because every ghoul you put down out there is one less on a stretcher in here. MacDonnell will understand, even if she won't say so.", fx = { trait = { brave = 1 }, align = { light = -1 } } },
       },
     },
@@ -600,7 +600,7 @@ P:NPC {
       lines = { { id = "xpt_pala_default", text = "The Silver Hand was broken when Uther fell, and what's left of it is scattered among the Argent Dawn and the Crusade and a few stubborn souls who keep the old oaths alone. I pray every night that someone gathers them again before the Crusade finishes twisting what's left." } },
       choices = {
         { text = "The order should be raised again under one banner.", next = "BACK", reply = "I pray for that too, every night. Perhaps someday, if enough of us live to see it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The Light needs no order. Each paladin answers to conscience.", next = "BACK", reply = "That's how the old knights spoke, and I've never been able to argue with it. Answer well, then.", fx = { align = { order = -1 } } },
+        { text = "The Light needs no order. Each paladin answers to conscience.", next = "BACK", reply = "The old knights spoke that way, and I've never been able to argue with it. Answer well, then.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -689,7 +689,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light can heal even this, given time.", next = "BACK",
-          reply = "That's the faith I was taught in Lordaeron's chapels, and I'll hold to it, even if all I can do today is break a cauldron.",
+          reply = "The faith I was taught in Lordaeron's chapels, and I'll hold to it, even if all I can do today is break a cauldron.",
           fx = { align = { light = 1 }, opinion = { the_light = "faith" } } },
         { text = "Salt it and leave it. Nothing good will grow here again.", next = "BACK",
           reply = "You may be right, and some mornings I think it myself. But I'll not tell the dead that their fields were good for nothing but salt.",
@@ -783,7 +783,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Arbington won that argument, curse him, so we brew the counter agent first. But once the plague's dead in the pot, I want you to melt the thing to slag, and I'll stand there and pray over the puddle." } },
       choices = {
-        { text = "Do it properly. Counter agent first, then fire.", next = "BACK", reply = "That's the right order, and I'm glad you see it. Counter agent, then fire, then prayers.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Do it properly. Counter agent first, then fire.", next = "BACK", reply = "Right order, and I'm glad you see it. Counter agent, then fire, then prayers.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd burn it now and pray the wind is kind.", next = "BACK", reply = "The wind's never kind out here, and the Bulwark would breathe it by dawn. Wait for the agent.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -867,7 +867,7 @@ P:NPC {
       },
       choices = {
         { text = "The dead fall either way, Priestess. How hardly matters.", next = "BACK", reply = "I'll grant you that much. Just keep whatever you carry away from my cauldrons.", fx = { affinity = -1, align = { light = -1 } } },
-        { text = "Understood. What I carry stays well away from your jars.", next = "BACK", reply = "Thank you, and keep it there. I'll not have anything sniffing at the counter agent.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Understood. What I carry stays well away from your jars.", next = "BACK", reply = "Keep it there. I'll not have anything sniffing at the counter agent.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -961,7 +961,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "One of the commander's soldiers turned round to wave goodbye and swept a month's work off the bench with his pauldron. I don't blame him, not really, but I keep the delicate things on the top shelf now, and I flinch whenever anyone shrugs." } },
       choices = {
-        { text = "I'll mind my armour. Your work matters more than my swagger.", next = "BACK", reply = "Thank you! Elbows in, please, and we'll all get along.", fx = { align = { order = 1 } } },
+        { text = "I'll mind my armour. Your work matters more than my swagger.", next = "BACK", reply = "Oh, bless you! Elbows in, please, and we'll all get along.", fx = { align = { order = 1 } } },
         { text = "Glass breaks in a war camp. Keep it somewhere safer.", next = "BACK", reply = "Somewhere safer? This is the safest place in the Plaguelands. That's the trouble.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Arbington.", next = "BACK" },
       },
@@ -1042,7 +1042,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Need? Everything there is guarded by dead students and worse teachers, and anything worth having is locked. I'm building a key out of bones so we can walk in the front door, but if you'd rather go round the back, I won't stop you, and I won't watch either." } },
       choices = {
-        { text = "Your key is the right way. I'll wait for it.", next = "BACK", reply = "Thank you! It won't be long now, a few more bones and a lot of patience.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Your key is the right way. I'll wait for it.", next = "BACK", reply = "Oh, good! It won't be long now, a few more bones and a lot of patience.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The front door is too slow. I'll find another way.", next = "BACK", reply = "Then good luck, and don't touch anything in there that looks like it might be a key. Or anything at all.", fx = { align = { order = -1 } } },
         { text = "Let's talk of other things, alchemist.", next = "BACK" },
       },
@@ -1355,7 +1355,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's not nearly as reassuring as you think it is, and less so with your demon looking at me like that. Still, since it's standing about anyway, I'd not object to it standing guard outside my tent, for the Argent folk here don't take my fears at all seriously." },
       },
       choices = {
-        { text = "Your fear is sensible, Weldon. Keep the sword close.", next = "BACK", reply = "Thank you! At last, someone who takes me seriously. The sword stays exactly where it is.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your fear is sensible, Weldon. Keep the sword close.", next = "BACK", reply = "At last, someone who takes me seriously! The sword stays exactly where it is.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A coward's fears are no business of mine.", next = "BACK", reply = "Coward? I'm alive, which is more than the brave Barovs can say. Do mind the tent on your way out.", fx = { align = { light = -1 } } },
         { text = "Let's talk of other things.", next = "BACK" },
       },
@@ -1567,7 +1567,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "One quick hand on a hilt can undo a month of trust. An Alliance blade and a Horde blade look the same to me, but not to each other. At the door, steel is only steel. At the table, we're only people who fight the dead." } },
       choices = {
-        { text = "Then I'll leave it there gladly. Your table, your rules.", next = "BACK", reply = "Thank you. You'll find the company friendlier for it, and the stew no worse.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll leave it there gladly. Your table, your rules.", next = "BACK", reply = "You'll find the company friendlier for it, and the stew no worse.", fx = { align = { honor = 1 } } },
         { text = "A soldier who disarms in the Plaguelands is a fool, officer.", next = "BACK", reply = "A fool, perhaps, but a living one, and the table's had no blood on it yet. Leave the steel at the door.", fx = { align = { honor = -1 } } },
         { text = "Tell me something else.", next = "BACK" },
       },
@@ -1788,7 +1788,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Sit, friend, and tell me whatever you know of Northridge; I'd rather hear it from you than anyone." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If you've news of Northridge, tell it plainly; if not, I'd rather wonder alone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "If you've news of Northridge, tell it plainly; if not, I'd rather wonder alone." },
     { id = "g_mill", text = "Good afternoon, or whatever this is, since the sky never seems to decide up here." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Any word from Northridge? Bad news counts too, for I'd rather know than wonder." },
   },
@@ -1829,7 +1829,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Gone south with the rest of us, or gone under with the plague, and I never learned which. The woods are full of sick wolves now, so if you're out that way, it won't be deer you find. {pet} would have loved the mill yard when I was a boy, {class}, with sawdust to roll in and the dogs to chase." },
       },
       choices = {
-        { text = "The woods will come back, Nathaniel. I'll help clear the way.", next = "BACK", reply = "Thank you. I'd like to see deer in them again, before I'm old.", fx = { align = { light = 1 } } },
+        { text = "The woods will come back, Nathaniel. I'll help clear the way.", next = "BACK", reply = "I'd like to see deer in them again, before I'm old.", fx = { align = { light = 1 } } },
         { text = "Those woods are dead. Better to burn them and start over.", next = "BACK", reply = "Burn them? My father would come back to haunt you, and he'd do it thoroughly. Clear, don't burn.", fx = { align = { light = -1 } } },
         { text = "Let us talk of something else.", next = "BACK" },
       },
@@ -1859,7 +1859,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They'd burn anything they think the shadow's touched, and if they saw your demon they'd burn the mill and sing hymns over the ashes. My father built it with his own hands, so whatever you do there, keep that creature well away from the timber, because I'd sooner see it standing with Crusaders in it than ashes with none." },
       },
       choices = {
-        { text = "Your father's mill will stand. You have my word.", next = "BACK", reply = "Thank you. I'll hold you to it, and so will he.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your father's mill will stand. You have my word.", next = "BACK", reply = "I'll hold you to it, and so will he.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If burning it clears the Crusade out, so be it.", next = "BACK", reply = "It might, and I'd rather it didn't. Find another way, if you can.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Nathaniel.", next = "BACK" },
       },
@@ -1983,7 +1983,7 @@ P:NPC {
         { id = "xd_default", text = "Cruel? It was never their mill to take, and if the Crusade won't leave, the termites can show them the door one plank at a time. I'd rather it were my father's saw that did it, but he's in Stormwind and the termites are here." },
       },
       choices = {
-        { text = "Turning the wild on people sits ill with me.", next = "BACK", reply = "Fair enough, and I'll not ask you to do it. I'll find someone with a stronger stomach.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Turning the wild on people sits ill with me.", next = "BACK", reply = "I'll not ask you to do it, then. I'll find someone with a stronger stomach.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "The Crusade has earned every last termite.", next = "BACK", reply = "They have, and every one of them is a little gift from the forest. Thank you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2066,7 +2066,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Mostly, though they think every cat is a chick they've misplaced and every wolf is a rude neighbour. The plague air makes them cross, so I keep pets well away from the roost until the birds have had their breakfast. Oh, and that's {pet}!" },
       },
       choices = {
-        { text = "Rules first, then. I'll keep my beast on this side of the post.", next = "BACK", reply = "Thank you! The birds will be ever so grateful, and so will your beast.", fx = { align = { order = 1 } } },
+        { text = "Rules first, then. I'll keep my beast on this side of the post.", next = "BACK", reply = "Splendid! The birds will be ever so grateful, and so will your beast.", fx = { align = { order = 1 } } },
         { text = "My beast goes where I go, and the birds can lump it.", next = "BACK", reply = "A roost full of angry gryphons and very few feathers, that's what. Please, the post.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Bibilfaz.", next = "BACK" },
       },
@@ -2096,7 +2096,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Biscuits, mostly, and a bellows that blows the sulphur smell downwind, though with your demon standing right at the perch I'd need a bigger bellows and a great many more biscuits. Send it off before you mount, and you'll land in Aerie Peak at the speed you meant to." },
       },
       choices = {
-        { text = "Clever work, Bibilfaz. I'll be gentle with the birds.", next = "BACK", reply = "Thank you! The birds will be gentle with you in return, mostly.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Clever work, Bibilfaz. I'll be gentle with the birds.", next = "BACK", reply = "Oh, how kind! The birds will be gentle with you in return, mostly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Nine in ten? I'll take those odds. Strap me in.", next = "BACK", reply = "Splendid, an adventurous sort! Strap in tight and hold on to your hat.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Bibilfaz.", next = "BACK" },
       },
@@ -2160,7 +2160,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Absolutely not, the ledger's sacred, and so is the Ironforge pastry fund it helps pay for! Besides, a gryphon won't take off with a stranger who hasn't been introduced properly, so you'd only end up sitting on a very confused bird." } },
       choices = {
-        { text = "Rules are rules. I'll sign the ledger.", next = "BACK", reply = "Thank you! The pastry fund thanks you too.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Rules are rules. I'll sign the ledger.", next = "BACK", reply = "Splendid! The pastry fund thanks you too.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rules are made to be slipped, Bibilfaz.", next = "BACK", reply = "Not my rules, and not my gryphons. You'd be stuck on the ground with a very cross bird.", fx = { align = { order = -1 } } },
         { text = "That's fair. Let's turn to something else.", next = "BACK" },
       },

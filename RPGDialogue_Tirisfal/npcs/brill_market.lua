@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Browsing again? Do it quickly, buy what you need, and don't tell me your stitching's improved, because I've seen it." },
     { id = "g_default", text = "Buying or browsing? If it's browsing, browse quickly, because the light's going and I can't see the thread." },
     { id = "g_craft", when = { profession = { "Tailoring", "Leatherworking", "Blacksmithing" } }, text = "A crafter. Good, you'll know what things cost and you won't faint at my prices." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and prices went up in the meantime. Don't look at me like that, because I don't set the cart fares." },
+    { id = "g_away", when = { away = 14 }, text = "Prices went up while you were off for {away}. Don't look at me like that, because I don't set the cart fares." },
   },
   notice = {
     { id = "n_purse", cat = "purse", when = { money = { max = 200 } },

@@ -77,7 +77,7 @@ P:NPC {
       big = true,
       lines = { { id = "ps_default", text = "For as long as the Light lets me, and then I'll take her wherever we go next, by the hand, so she's not frightened. Do you think that's selfish, keeping her here a little longer when she ought to be at rest?" } },
       choices = {
-        { text = "Stay with her. She's waited long enough for her father.", next = "BACK", reply = "Thank you, friend. I'll hold her hand a little longer, and we'll go together when it's time.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Stay with her. She's waited long enough for her father.", next = "BACK", reply = "I will, friend. I'll hold her hand a little longer, and we'll go together when it's time.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Let her go on. Holding her here is for your sake, not hers.", next = "BACK", reply = "You may be right, and it's a hard thing to hear. Let me sit with it a while, while she sleeps.", fx = { align = { light = -1 } } },
         { text = "That's not for me to say, Joseph.", next = "BACK" },
       },

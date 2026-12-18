@@ -21,10 +21,10 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My bears are sick with something foul, and you walk in smelling of foulness. Stay back from the cages, because I'll not risk it." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've helped more than you've harmed around Auberdine, I'll give you that. I still keep you away from the cages." },
     { id = "g_bears", text = "Mind the cage, friend; it is empty now, but I hope it will not stay that way for long." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and with all your fingers. The bears have not had the better of you yet, I see." },
+    { id = "g_back", when = { metBefore = true }, text = "You return, and with all your fingers. The bears have not had the better of you yet, I see." },
     { id = "g_hope", when = { questDone = TODO_QUEST("Tharnariun's Hope") },
       text = "The cubs born this spring are calm, friend, every one I have seen. I owe that to you more than to any of my potions." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, friend, and still have all your fingers, I see. The bears have not had the better of you yet." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away}, friend, and you still have all your fingers, I see. The bears have not had the better of you yet." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much since you first helped me with the thistle bears. Strength and gentleness together are rare, so keep both." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear you've been helping folk in the village these past days. A healer's work, in its way, and I'm glad of it." },
   },
@@ -53,8 +53,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Some of them, I'm afraid, for the madness has gone too deep in the worst of them. But I need one alive for my cure, so when you meet them, strike to stop them rather than to finish them, if you can manage it." } },
       choices = {
-        { text = "I'll strike to stop them, not to kill.", next = "BACK", reply = "That is exactly what I hoped to hear from a warrior. Stopping is harder than killing, and kinder by far.", fx = { align = { honor = 1 } } },
-        { text = "A mad bear is a dead bear. I won't hold back.", next = "BACK", reply = "Then I cannot stop you, and I will not pretend the worst of them are saveable. Only bring me one alive before you are done.", fx = { align = { honor = -1 } } },
+        { text = "I'll strike to stop them, not to kill.", next = "BACK", reply = "Exactly what I hoped to hear from a warrior. Stopping is harder than killing, and kinder by far.", fx = { align = { honor = 1 } } },
+        { text = "A mad bear is a dead bear. I won't hold back.", next = "BACK", reply = "I cannot stop you, and I will not pretend the worst of them are saveable. Only bring me one alive before you are done.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -63,7 +63,7 @@ P:NPC {
         { id = "xro_default", text = "Put down? I want them cured, not killed, if there is any cure to be had. If you're as good with poisons as you say, tell me what makes a bear foam and turn on its own cubs, for that is what I'm chasing." },
       },
       choices = {
-        { text = "I'll help you find a cure.", next = "BACK", reply = "Thank you, rogue, and your knowledge of what goes into the blood may be the key. Tell me everything you know.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll help you find a cure.", next = "BACK", reply = "You are welcome here, rogue, and your knowledge of what goes into the blood may be the key. Tell me everything you know.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some can't be saved. A quick end is mercy.", next = "BACK", reply = "Some cannot, and I will grant you that much, for I have ended a few myself. But let us find out which ones first.", fx = { align = { light = -1 } } },
         { text = "What's causing the madness?", next = "cause" },
       },
@@ -394,7 +394,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll supply Auberdine before I sell anywhere else.", next = "BACK", reply = "Then Auberdine will be grateful, hunter, and so will the Sentinels in winter. Every hide counts.", fx = { align = { honor = 1 } } },
-        { text = "I sell to whoever pays the most.", next = "BACK", reply = "Then I hope Auberdine pays well enough, because we need you. I will not beg.", fx = { align = { honor = -1 } } },
+        { text = "I sell to whoever pays the most.", next = "BACK", reply = "I hope Auberdine pays well enough, then, because we need you. I will not beg.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
@@ -423,7 +423,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Always, for linen and salves go out with every patrol and come back stained or not at all. If you have the gift of healing, spend it here before you spend it in the woods, because the Sentinels are what holds this coast." } },
       choices = {
-        { text = "Then I'll tend the patrols before I go anywhere.", next = "BACK", reply = "Then I will tell the patrols you are coming, priest. Half of them have been binding their own wounds with sailcloth.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll tend the patrols before I go anywhere.", next = "BACK", reply = "Elune bless you; I will tell the patrols you are coming, priest. Half of them have been binding their own wounds with sailcloth.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I've my own road. The Sentinels manage without me.", next = "BACK", reply = "After a fashion, and they will go on managing. I only wish they did not have to.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -535,7 +535,7 @@ P:NPC {
       },
       choices = {
         { text = "Tear them down. History won't stop a warlock.", next = "BACK", reply = "Perhaps they should come down, and I have thought it myself. But the elders would never allow it.", fx = { align = { order = 1 }, learn = { "dark_strand" } } },
-        { text = "Keep them. Guard them better instead.", next = "BACK", reply = "That is what the elders say, and they may be right. But guarding them takes Sentinels we do not have.", fx = { align = { order = -1 }, learn = { "dark_strand" } } },
+        { text = "Keep them. Guard them better instead.", next = "BACK", reply = "The elders say as much, and they may be right. But guarding them takes Sentinels we do not have.", fx = { align = { order = -1 }, learn = { "dark_strand" } } },
       },
     },
     short = {
@@ -652,7 +652,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They are restless, yes, because something on this coast unsettles them. Perhaps your spirits could calm them." } },
       choices = {
-        { text = "Then I will help calm them, Caylais.", next = "BACK", reply = "Thank you, shaman. They have been restless for weeks, and two of them have stopped eating.", fx = { align = { order = 1 } } },
+        { text = "Then I will help calm them, Caylais.", next = "BACK", reply = "I would be glad of your help, shaman. They have been restless for weeks, and two of them have stopped eating.", fx = { align = { order = 1 } } },
         { text = "Restless birds fly faster.", next = "BACK", reply = "Faster, but they also throw riders, and I would rather they were calm. Help me, if you can.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -661,7 +661,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every day, and back again with fewer of them, because the Warsong have been cruel in Ashenvale this season. I give the warriors my calmest birds on the way south, because they'll need to be calm when they land." } },
       choices = {
-        { text = "Then send me south. Astranaar needs blades.", next = "BACK", reply = "Then I will send you south with the next flight. Astranaar loses Sentinels to the orcs every week.", fx = { align = { honor = 1 } } },
+        { text = "Then send me south. Astranaar needs blades.", next = "BACK", reply = "South it is, with the next flight. Astranaar loses Sentinels to the orcs every week.", fx = { align = { honor = 1 } } },
         { text = "I'll go south when the pay is worth it.", next = "BACK", reply = "You may wait a long time, warrior. Astranaar pays in gratitude, mostly.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -673,7 +673,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They fish, mostly, out over the water at dawn, and they'll take a crab off the beach if nobody stops them. Your {pet} should stay on the ground while my birds are landing. A hippogryph coming down hard doesn't look where it puts its talons." },
       },
       choices = {
-        { text = "I'll keep my companion clear of the roost.", next = "BACK", reply = "Thank you, hunter. The last wolf that wandered under the roost is still limping.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my companion clear of the roost.", next = "BACK", reply = "I appreciate that, hunter. The last wolf that wandered under the roost is still limping.", fx = { align = { order = 1 } } },
         { text = "My companion can look after itself near birds.", next = "BACK", reply = "It can, but the birds may not let it. Keep it close, please.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -693,7 +693,7 @@ P:NPC {
         { id = "xma_default", text = "Your spell takes you to the human cities and nowhere near the places that matter here, so I think you'll need my birds after all. They don't like the smell of magic much, so be gentle when you mount." },
       },
       choices = {
-        { text = "I'll be gentle with them.", next = "BACK", reply = "Thank you, mage. They remember a kind rider, and you'll find they fly smoother for it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll be gentle with them.", next = "BACK", reply = "They will remember that, mage. A kind rider is never forgotten, and you'll find they fly smoother for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They'll learn to like it.", next = "BACK", reply = "They will not, and neither will you. Be gentle, please.", fx = { align = { order = -1 } } },
         { text = "What are your birds like?", next = "birds" },
       },
@@ -702,8 +702,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Now and then, when one flies too low over the Blackwood or a storm catches it off the coast. I mend what I can, but I'd welcome a priest's hands on a wing that won't set right." } },
       choices = {
-        { text = "I'll look at any bird that needs it.", next = "BACK", reply = "Thank you, priest. The grey one has a wing that never set right, if you could look at it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I tend people, not hippogryphs.", next = "BACK", reply = "Then I will tend them myself, as I always have. They are not so different from people.", fx = { align = { light = -1 } } },
+        { text = "I'll look at any bird that needs it.", next = "BACK", reply = "Bless you, priest. The grey one has a wing that never set right, if you could look at it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I tend people, not hippogryphs.", next = "BACK", reply = "Very well, I will tend them myself, as I always have. They are not so different from people.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -711,8 +711,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Someone has to watch the roads below them, because a hippogryph can't land where the furbolgs are waiting. If you clear the ground, I'll keep the sky." } },
       choices = {
-        { text = "Then I'll keep the roads clear for your birds.", next = "BACK", reply = "Thank you, paladin. The furbolgs threw stones at a landing bird last week, and she nearly lost a rider.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The skies can guard themselves. I've other duties.", next = "BACK", reply = "Then the birds will manage, as they always have. But they would be grateful.", fx = { align = { order = -1 } } },
+        { text = "Then I'll keep the roads clear for your birds.", next = "BACK", reply = "The birds and I are grateful, paladin. The furbolgs threw stones at a landing bird last week, and she nearly lost a rider.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The skies can guard themselves. I've other duties.", next = "BACK", reply = "The birds will manage, as they always have. But they would be grateful.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -723,7 +723,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They'll carry you, but not your servant, and I can already hear them stamping in the roost with it standing here. Dismiss it now, please, because a hippogryph that panics over open water is worse than any storm, and I've the sea wind to worry about already." },
       },
       choices = {
-        { text = "I'll send it off. The birds come first.", next = "BACK", reply = "Thank you. I've seen a panicked hippogryph break a rider's arm in two places.", fx = { align = { honor = 1 } } },
+        { text = "I'll send it off. The birds come first.", next = "BACK", reply = "Wise of you. I've seen a panicked hippogryph break a rider's arm in two places.", fx = { align = { honor = 1 } } },
         { text = "They'll get used to it, or they'll learn.", next = "BACK", reply = "They will not, I am afraid, and you will be walking. Dismiss it, please.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -733,7 +733,7 @@ P:NPC {
         { id = "ddf_default", text = "Never with a rider who holds on, and I've flown the route to Rut'theran more times than I can count. Most falls happen on Darkshore's cliffs, from people who think they can climb down faster than they can walk around." },
       },
       choices = {
-        { text = "Flying keeps Darkshore connected to Darnassus.", next = "BACK", reply = "It does! Without the birds, we'd be very lonely on this coast.", fx = { align = { order = 1 } } },
+        { text = "Flying keeps Darkshore connected to Darnassus.", next = "BACK", reply = "Truly! Without the birds, we'd be very lonely on this coast.", fx = { align = { order = 1 } } },
         { text = "The hippogryphs should run wild, not carry riders.", next = "BACK", reply = "They would starve in a week if they ran wild here. Pay and fly.", fx = { align = { order = -1 } } },
         { text = "That sounds like something I'd do.", next = "BACK", reply = "Then take the long way round, and arrive alive. The cliffs will still be there tomorrow." },
         { text = "I have another question for you.", next = "BACK" },

@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, love! Come in out of the wind; your beasts always perk up when they hear your step." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wipe your boots and be quick about it. The animals don't care for you, and frankly, nor do I." },
     { id = "g_default", text = "Wipe your boots, love, the straw's fresh. What can I do for you?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Your beasts have been good as gold, mostly." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are! Your beasts have been good as gold, mostly." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Oh, and who's this? {pet}, is it? Aren't you a handsome one." },
   },
 
@@ -180,7 +180,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello, dear, it's good to see you! Did you come over the bridge? Was my husband keeping warm out there?" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Buy your thread, dear, and go; I've heard enough about you from the watch." },
     { id = "g_default", text = "Hello, dear! Thread, flint, a little something for the road? Have a look." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did you pass the bridge? Was my Ashlock still standing up straight?" },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, you're here! Did you pass the bridge? Was my Ashlock still standing up straight?" },
   },
 
   notice = {
@@ -291,7 +291,7 @@ P:NPC {
         { text = "Then charge more. You've earned it.", next = "BACK", fx = { align = { light = -1 } },
           reply = "And have my neighbours go without? No, dear, I'll make it up some other way." },
         { text = "Keep your prices fair. The town's suffering enough.", next = "BACK", fx = { align = { light = 1 } },
-          reply = "Thank you, dear. I remind myself of that every time I count the till." },
+          reply = "Kind of you, dear. I remind myself of that every time I count the till." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

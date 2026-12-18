@@ -81,7 +81,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The elders trust slowly and have reason to, but the humans of this city have treated me fairly, and I say so in my letters home. Whether Stormwind remembers us when the orcs push deeper into Ashenvale is another question, and I can't answer it from here." } },
       choices = {
         { text = "Stormwind will keep its word, Lilyssia. I believe that.", next = "BACK", reply = "I hope you are right. I will write that a druid of the Circle believes it, and my elders will take note.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "We shouldn't wait on human promises. We'll guard Ashenvale ourselves.", next = "BACK", reply = "That is what my sisters say, and perhaps they are right. Still, I would rather we stood together.", fx = { align = { honor = -1 } } },
+        { text = "We shouldn't wait on human promises. We'll guard Ashenvale ourselves.", next = "BACK", reply = "My sisters say so, and perhaps they are right. Still, I would rather we stood together.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -89,7 +89,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Ten thousand years is not long enough to forget a sundered world. The arcane nearly destroyed my people once, and the Sentinels have long memories. I don't share their fear entirely, but I understand it well enough." } },
       choices = {
-        { text = "Their caution is wise. Magic should never be trusted lightly.", next = "BACK", reply = "That is what my people believe, and I do not entirely disagree. Thank you for understanding.", fx = { align = { light = 1 } } },
+        { text = "Their caution is wise. Magic should never be trusted lightly.", next = "BACK", reply = "My people believe the same, and I do not entirely disagree. Thank you for understanding.", fx = { align = { light = 1 } } },
         { text = "Fear never built anything, Lilyssia. Mages build.", next = "BACK", reply = "Mages also built the Well's ruin, and we are still paying for it. Build carefully.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -131,7 +131,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Every day I stand at this bench, though I know my potions mend more of them than my glaive ever could. Duty is not always where we'd choose it to be, and I'm still learning to bear that." } },
       choices = {
-        { text = "Duty is duty, wherever it calls. You serve well here.", next = "BACK", reply = "Thank you. The Sentinels in Ashenvale write to me of battles, and some nights this bench feels very small.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Duty is duty, wherever it calls. You serve well here.", next = "BACK", reply = "Kind of you. The Sentinels in Ashenvale write to me of battles, and some nights this bench feels very small.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Follow your heart to the front, Lilyssia. The bench can wait.", next = "BACK", reply = "My heart would agree with you, but my oath would not. The bench stays, for now.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -196,7 +196,7 @@ P:NPC {
     fight2 = {
       lines = { { id = "f2_default", text = "So I tell myself each morning, and some mornings I even believe it. Tell me truthfully, would you stay, in my place?" } },
       choices = {
-        { text = "Yes. A post is a post, and someone must hold it.", next = "BACK", reply = "That is the answer I give myself each morning. It is good to hear it from someone else.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Yes. A post is a post, and someone must hold it.", next = "BACK", reply = "I give myself that answer each morning. It is good to hear it from someone else.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. I'd go where I was needed most.", next = "BACK", reply = "I would too, if I were you. But I am not, and so I stay.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -249,8 +249,8 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "A little of it, I believe. The earth remembers where it came from. Your spirits might feel it more than humans do." } },
       choices = {
         { text = "Herbs carried from Teldrassil should be sold at a fair price.", next = "BACK", reply = "As a sign of our alliance, yes, and I would not dishonour it with greed.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Charge the humans whatever they'll pay; they don't know better.", next = "BACK", reply = "Then I would dishonour the trust my people placed in this alliance, and I will not.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "The earth's memory is worth honouring. Thank you.", next = "BACK", reply = "Thank you. Most who buy these herbs in Stormwind only ask whether they will fetch a good price in Ironforge.", fx = { align = { light = 1 } } },
+        { text = "Charge the humans whatever they'll pay; they don't know better.", next = "BACK", reply = "That would dishonour the trust my people placed in this alliance, and I will not.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "The earth's memory is worth honouring. Thank you.", next = "BACK", reply = "You honour it too. Most who buy these herbs in Stormwind only ask whether they will fetch a good price in Ironforge.", fx = { align = { light = 1 } } },
         { text = "Herbs are herbs. Let's talk about price.", next = "BACK", reply = "Of course. The earth will forgive me for discussing coin, I hope.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -262,7 +262,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "My people remember the War of the Ancients, and one look at the thing you've brought into my shop makes that memory feel like yesterday. I carried these tools across the sea as a gift of friendship, and I'll sell to you in that same spirit, but please, send it away before it touches anything." },
       },
       choices = {
-        { text = "I won't make you regret it, Eldraeith.", next = "BACK", reply = "Thank you. I will hold you to that, gently.", fx = { align = { light = 1 } } },
+        { text = "I won't make you regret it, Eldraeith.", next = "BACK", reply = "I will hold you to that, gently.", fx = { align = { light = 1 } } },
         { text = "Old memories, Eldraeith. What I study is my own affair.", next = "BACK", reply = "Old, yes, but they are ours, and we cannot forget them. I hope your arts stay your own.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Eldraeith.", next = "BACK" },
       },
@@ -271,7 +271,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Some do, and they hold them as carefully as a priest holds a relic, while others only ask the price. I sell to both, because a gift between peoples must begin somewhere, even at a market stall." } },
       choices = {
-        { text = "Sell only to those who'll treat them with respect.", next = "BACK", reply = "That is my hope, though I cannot always tell who will. I try.", fx = { align = { order = 1 } } },
+        { text = "Sell only to those who'll treat them with respect.", next = "BACK", reply = "My hope, though I cannot always tell who will. I try.", fx = { align = { order = 1 } } },
         { text = "Sell to anyone. Respect can be learned afterwards.", next = "BACK", reply = "Perhaps, and I sell to both for that reason. A human who buys a moonstone today may ask me what it means tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -289,7 +289,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Perhaps, and the Sanctum's mages have offered, but a gift carried by hand means more than one sent through a door in the air. My people value the long road, because the journey is part of the gift." } },
       choices = {
-        { text = "The old way has meaning. Carry your gifts by hand.", next = "BACK", reply = "Thank you. Every gift I have given in this city came across the sea in my own hands, and I would not dream of sending one through a portal.", fx = { align = { order = 1 } } },
+        { text = "The old way has meaning. Carry your gifts by hand.", next = "BACK", reply = "Just so. Every gift I have given in this city came across the sea in my own hands, and I would not dream of sending one through a portal.", fx = { align = { order = 1 } } },
         { text = "A faster road helps more people. Take the portal.", next = "BACK", reply = "It would, and perhaps one day I will. For now, I carry them by hand.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -310,8 +310,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Skinning blades that never dull, and needles fine enough to stitch a hide without tearing it. Your {pet} has a fine coat, and I can see it is loved. My people would say the bond between you honours you both." },
       },
       choices = {
-        { text = "Waste nothing. That's the right way to hunt.", next = "BACK", reply = "That is the kaldorei way, and I am glad you share it.", fx = { align = { light = 1 } } },
-        { text = "I take what's useful and leave the rest.", next = "BACK", reply = "Then I hope the rest feeds something that needs it. Elune keep you.", fx = { align = { light = -1 } } },
+        { text = "Waste nothing. That's the right way to hunt.", next = "BACK", reply = "The kaldorei way, and I am glad you share it.", fx = { align = { light = 1 } } },
+        { text = "I take what's useful and leave the rest.", next = "BACK", reply = "May the rest feed something that needs it. Elune keep you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "They tend the sick and the dying, and they sing over the dead so their spirits find the way. I carried a little moonwell water across the sea with me, though I've had no cause to use it yet." } },
       choices = {
-        { text = "Every faith that tends the dying is a faith I honour.", next = "BACK", reply = "Thank you. The priestesses of Elune say the same of your Cathedral, though they say it more quietly.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every faith that tends the dying is a faith I honour.", next = "BACK", reply = "Graciously said. The priestesses of Elune say the same of your Cathedral, though they say it more quietly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Songs won't save the dying. Medicine might.", next = "BACK", reply = "Medicine, yes, and songs too, for those who cannot be saved. Both have their place.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -413,7 +413,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and your hem is perfect this time! Come in, let me see what else we can do." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you, and your hem's still a disgrace. Come in, if you must, and I'll try not to look." },
     { id = "g_default", text = "Come in, come in, and let me see that hem. Oh, dear, we have work to do." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! And have you been practising your stitches, or only wearing other people's?" },
+    { id = "g_back", when = { metBefore = true }, text = "Have you been practising your stitches, or only wearing other people's?" },
   },
   notice = {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" }, place = "before",
@@ -507,7 +507,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "It's the first thing people see, before your hammer or your face, and it tells them what you stand for. A ragged tabard says you've stopped caring, and nobody follows someone who's stopped caring." } },
       choices = {
-        { text = "Then I'll keep it clean. Others look to it.", next = "BACK", reply = "Thank you, darling. A clean tabard in the Cathedral Square does more for the faithful than half the sermons.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll keep it clean. Others look to it.", next = "BACK", reply = "Bless you, darling. A clean tabard in the Cathedral Square does more for the faithful than half the sermons.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "People should follow deeds, not tabards.", next = "BACK", reply = "Deeds, yes, but a tabard is how they know whose deeds they are. Keep it clean anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -560,7 +560,7 @@ P:NPC {
     new2 = {
       lines = { { id = "n2_default", text = "Somebody has to mend them, darling, and I charge a fair price for it. Would you rather they went out to fight the Defias in rags?" } },
       choices = {
-        { text = "No. A fair trade for honest work is fine.", next = "BACK", reply = "Thank you, darling. At last, someone in this city who doesn't haggle over every stitch.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "No. A fair trade for honest work is fine.", next = "BACK", reply = "Darling, at last, someone in this city who doesn't haggle over every stitch.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I'd rather you mended the refugees' clothes for free.", next = "BACK", reply = "For free? Darling, I'd starve, and then who'd mend anything? I do give a discount to the very sad ones.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -800,7 +800,7 @@ P:NPC {
       choices = {
         { text = "A tailor learns the craft one honest stitch at a time.", next = "BACK", reply = "Precisely, and each stitch is a thread in the great loom of the craft.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sew fast and sloppy; nobody looks inside a robe.", next = "BACK", reply = "I look inside every robe, my friend, and so does every master tailor in the city.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "True threads hold the world together. Well said, Lawrence.", next = "BACK", reply = "Thank you! I'll tell Master Bolero, though he'll only say I'm being sentimental again.", fx = { align = { order = 1 } } },
+        { text = "True threads hold the world together. Well said, Lawrence.", next = "BACK", reply = "You think so too? I'll tell Master Bolero, though he'll only say I'm being sentimental again.", fx = { align = { order = 1 } } },
         { text = "Threads break. Don't trust them so much.", next = "BACK", reply = "They do break, and that's why you double the stitch. Master Bolero taught me that.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -869,7 +869,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Without it the weft has nothing to cling to, and the cloth falls apart in your hands. Master Bolero says I'm too fond of my metaphors, but he's never actually disagreed with one." } },
       choices = {
-        { text = "Faith holds us together. You've put it well, Lawrence.", next = "BACK", reply = "Thank you. Master Bolero says I'm too fond of metaphors, but I think this one's true.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Faith holds us together. You've put it well, Lawrence.", next = "BACK", reply = "Master Bolero says I'm too fond of metaphors, but I think this one's true.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith is a loose thread, Lawrence. Pull it and see.", next = "BACK", reply = "I'd rather not, if you don't mind. The whole cloth might come apart.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -928,7 +928,7 @@ P:NPC {
     family2 = {
       lines = { { id = "f2_default", text = "I didn't leave it, exactly; I only wanted to learn it somewhere I wasn't someone's son or cousin. Was that wrong of me, do you think?" } },
       choices = {
-        { text = "No. A man should make his own way.", next = "BACK", reply = "Thank you. That's what I hoped someone would say.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "No. A man should make his own way.", next = "BACK", reply = "I hoped someone would say that.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Family comes first. You owed them your loyalty.", next = "BACK", reply = "Maybe I did. I'll write to them tonight, I think.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -958,10 +958,10 @@ P:NPC {
     third = "{name} met Ardwyn Cailen, who sells wands at Stormwind Staves in the Mage Quarter.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I've a new wand in, frost from tip to grip, and I thought of you straight away." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you! I've a new wand in, frost from tip to grip, and I thought of you straight away." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The wands are on the rack, so take your pick and don't wave them at me." },
     { id = "g_default", text = "Wands! Fire, frost and shadow, every one made here in Stormwind. Take a look." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Has your wand been behaving itself?" },
+    { id = "g_back", when = { metBefore = true }, text = "Has your wand been behaving itself?" },
   },
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" }, place = "before",
@@ -1002,7 +1002,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Terribly, for the workshops and the materials and the gossip, though not the politics. Your spirits must have politics too." } },
       choices = {
-        { text = "I'll honour what Dalaran made, Ardwyn. It deserves remembering.", next = "BACK", reply = "Thank you. I learned my trade from the wands those workshops made, and most of the hands that made them are gone now.", fx = { align = { honor = 1 } } },
+        { text = "I'll honour what Dalaran made, Ardwyn. It deserves remembering.", next = "BACK", reply = "It does. I learned my trade from the wands those workshops made, and most of the hands that made them are gone now.", fx = { align = { honor = 1 } } },
         { text = "Dalaran's gone. Look forward, not back.", next = "BACK", reply = "I try, but the wood keeps reminding me. I'll look forward when I can.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1011,7 +1011,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Most of it came from Dalaran's own orchards, which are gone now, and I've kept the last of it like an heirloom. The new wood from Elwynn is stubborn and hums wrong, and I wonder if your people would know why." } },
       choices = {
-        { text = "Ask the trees' pardon before you cut, and the wood will settle.", next = "BACK", reply = "That's a lovely thought, and I'll try it. The wood might listen.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Ask the trees' pardon before you cut, and the wood will settle.", next = "BACK", reply = "A lovely thought, and I'll try it. The wood might listen.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Wood is wood, Ardwyn. Better tools will fix the hum.", next = "BACK", reply = "Better tools might, but I've tried. Maybe I'll ask the trees.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1063,7 +1063,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Some do, though the craft is rare, and Dalaran's workshops did it best before they fell. I've a few that were blessed in the Cathedral, and they hum differently, softer, as if they're listening." } },
       choices = {
         { text = "Holy power deserves respect, Ardwyn. Handle them carefully.", next = "BACK", reply = "I handle them as gently as I can, believe me. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is power. A wand doesn't care who blessed it.", next = "BACK", reply = "It doesn't, maybe, but I'd still handle a blessed one with care.", fx = { align = { light = -1 } } },
+        { text = "Power is power. A wand doesn't care who blessed it.", next = "BACK", reply = "Perhaps it doesn't, but I'd still handle a blessed one with care.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1071,7 +1071,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every day, though I know that's selfish when so many died there. I mourn the people too, but it's the workshops I dream of, and I'm honest enough to admit it." } },
       choices = {
-        { text = "There's no shame in grieving what you loved, Ardwyn.", next = "BACK", reply = "Thank you. That's the kindest thing anyone's said to me about it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "There's no shame in grieving what you loved, Ardwyn.", next = "BACK", reply = "That's the kindest thing anyone's said to me about it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Dalaran's fall was the mages' own doing. Don't mourn it.", next = "BACK", reply = "Perhaps it was, but the workshops didn't do anything wrong. I'll mourn them anyway.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1427,7 +1427,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I sell to anyone with coin, and their coin spends the same as a bishop's. I'd ask you not to try anything on in the shop, though, and to keep your servant away from the fitting curtain, because my apprentice has gone quite white just from it standing there." },
       },
       choices = {
-        { text = "I'll keep my words to myself, Wynne. Your apprentice is safe.", next = "BACK", reply = "Thank you. Thurman's been very jumpy since the last one.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my words to myself, Wynne. Your apprentice is safe.", next = "BACK", reply = "Much obliged. Thurman's been very jumpy since the last one.", fx = { align = { light = 1 } } },
         { text = "Your apprentice needs a stronger stomach, frankly.", next = "BACK", reply = "He does, but he's young. Please don't test him.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1457,7 +1457,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Thurman's a good lad, but he's dropped three bolts of silk this week and sewed a sleeve to a hem. If patience is a virtue, I'm the most virtuous woman in the Mage Quarter." } },
       choices = {
-        { text = "Patience is holy work, Wynne. He's lucky to have you.", next = "BACK", reply = "Thank you. I'll remind myself of that when he drops the next bolt.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Patience is holy work, Wynne. He's lucky to have you.", next = "BACK", reply = "I'll remind myself of that when he drops the next bolt.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some apprentices can't be taught. Send him home.", next = "BACK", reply = "I've thought about it, but he has a good heart. I'll keep trying.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

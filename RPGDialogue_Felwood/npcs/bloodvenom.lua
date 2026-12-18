@@ -299,7 +299,7 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Thrall says we're free of the demon's blood now. Then why does it walk into my post with you?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done honest work for this post, and your pet's stayed quiet. I'm still watching you, but I'm watching the forest harder." },
     { id = "g_post", text = "Did Orgrimmar send you, or did you wander up here by mistake? Either way you're useful now, and the last useful one still owes me two silver and hasn't come back from Jaedenar." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and Felwood didn't stop rotting while you were away. Report what you saw, and leave nothing out." },
+    { id = "g_away", when = { away = 14 }, text = "You left for {away}, and Felwood didn't stop rotting for a single day of it. Report what you saw, and leave nothing out." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown stronger since I last sent you out, and I can use that, because the forest has only grown worse. Orgrimmar wants reports, and I want someone who can come back with them." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told someone at the post caught you in a lie, and I'll know if you skip a part of your report to me. I've read enough grunts swear they killed nine satyrs before breakfast." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word around the post is you've done right by Bloodvenom, and that's rare enough up here that I'll say so. Keep it up, and keep out of the river." },
@@ -356,7 +356,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "No, and it never will, because Orgrimmar sends scouts and wants reports while the forest sends satyrs and wants blood. I'd trade every report I've written for a dozen grunts with sense enough to keep out of the river." } },
       choices = {
-        { text = "Then I'll hold this post and follow your orders, Trull.", next = "BACK", reply = "Good, and I'll put you where you're needed, which is everywhere. Start with the south road; it's been quiet, and I don't like quiet.", fx = { align = { order = 1 } } },
+        { text = "Then I'll hold this post and follow your orders, Trull.", next = "BACK", reply = "Glad to have you, and I'll put you where you're needed, which is everywhere. Start with the south road; it's been quiet, and I don't like quiet.", fx = { align = { order = 1 } } },
         { text = "Forget the post. I'll take the fight to Jaedenar myself.", next = "BACK", reply = "Brave, and a fool, and I've buried a few like that. If you go, take a friend and bring back what you see.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Trull.", next = "BACK" },
       },
@@ -368,7 +368,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Wrong enough that the bears turn on their own cubs, and the owlbeasts at the Winterspring border attack anything that walks, as if somebody told them to guard something. And keep {pet} out of the river, if you value it. I watched a scout's wolf drink from it once, and he had to put it down himself the next morning." },
       },
       choices = {
-        { text = "Then I'll put the sick ones down quickly and spare them pain.", next = "BACK", reply = "Thank you, that's the decent thing. Mind the ones that look tired; they're the ones that bite.", fx = { align = { light = 1 } } },
+        { text = "Then I'll put the sick ones down quickly and spare them pain.", next = "BACK", reply = "That's the decent thing. Mind the ones that look tired; they're the ones that bite.", fx = { align = { light = 1 } } },
         { text = "Sick beasts make fierce ones. I'd tame one if I could.", next = "BACK", reply = "Brave, or mad, and I'm not sure which. If you manage it, keep it far from my supplies.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -380,7 +380,7 @@ P:NPC {
           text = "A Deathstalker, out of Undercity. Your Dark Lady trains her spies well, but this isn't Silverpine; the trees here watch you back." },
       },
       choices = {
-        { text = "I'll count them and come back.", next = "BACK", reply = "Good, and I'll have the parchment ready when you're back. Orgrimmar wants numbers, not stories.", fx = { align = { order = 1 }, standing = { bloodvenom_post = 1 } } },
+        { text = "I'll count them and come back.", next = "BACK", reply = "Go, then. I'll have the parchment ready when you're back. Orgrimmar wants numbers, not stories.", fx = { align = { order = 1 }, standing = { bloodvenom_post = 1 } } },
         { text = "If a chief's alone, I won't just count him.", next = "BACK", reply = "I'd not complain, but I'd want the count all the same. A dead chief and no numbers is half a report.", fx = { align = { order = -1 } } },
       },
     },
@@ -388,8 +388,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I'm no shaman, but I've watched the river run green and the earth crawl with things that used to be stone, and I write all of it down for Orgrimmar. Whatever the demons did here, the land remembers it, and the Horde must understand what that means before the Alliance does." } },
       choices = {
-        { text = "Then I'll report what I sense to Orgrimmar, properly.", next = "BACK", reply = "Good, and I'll make sure it gets to the right ears. My scouts can count satyrs, but they can't hear the earth.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some things the spirits show me aren't Orgrimmar's business.", next = "BACK", reply = "Fair enough, shaman, and I'll not pry. Just tell me if they show you something that'll get us killed.", fx = { align = { order = -1 } } },
+        { text = "Then I'll report what I sense to Orgrimmar, properly.", next = "BACK", reply = "Properly is how it should be, and I'll make sure it gets to the right ears. My scouts can count satyrs, but they can't hear the earth.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Some things the spirits show me aren't Orgrimmar's business.", next = "BACK", reply = "Keep them, shaman, and I'll not pry. Just tell me if they show you something that'll get us killed.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -398,7 +398,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Lights in the Jaedenar hollows that burn green without wood, and wards cut into the ground around the Shadow Council's camps. I write them down as best I can, but I'd sooner have someone who knows the arcane read my notes than some clerk in Orgrimmar." } },
       choices = {
         { text = "Burn the wards and ask questions later.", next = "BACK", reply = "Ha! That's a mage's answer, and some days I'd agree. But the questions keep us alive.", fx = { align = { order = -1 } } },
-        { text = "You're right to write it all down first.", next = "BACK", reply = "Thank you. Orgrimmar never thanks anyone in words, but the reports get read, and that's something.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right to write it all down first.", next = "BACK", reply = "Somebody has to. Orgrimmar never thanks anyone in words, but the reports get read, and that's something.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep an eye out for the green lights.", next = "BACK" },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Robed cultists of the Shadow Council, more of them every week, chanting over fires that burn green, and orcs among them who ought to have known better. Whatever they mean to call up, Orgrimmar wants it named before it walks out of those hills." } },
       choices = {
-        { text = "Then I'll help you name it, for the Horde's sake.", next = "BACK", reply = "Good, and I'll be glad of the help. Count the fires first; that tells you more than counting robes.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll help you name it, for the Horde's sake.", next = "BACK", reply = "I'll be glad of the help. Count the fires first; that tells you more than counting robes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Orgrimmar can send its own eyes. I go where I please.", next = "BACK", reply = "You go where you please, and I'll write down what you do. Orgrimmar reads everything, eventually.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

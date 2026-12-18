@@ -153,7 +153,7 @@ P:NPC {
           text = "You know it does, because it hurts you too. Aramis calls it a forge, and I've come to think of it more as a fever; it hurts because something in us is fighting to mend." },
       },
       choices = {
-        { text = "Then the pain is worth bearing. Hold to the Light.", next = "BACK", reply = "Thank you, truly, because I don't hear that often in Brill. The burn fades a little each time, or perhaps I'm only learning to carry it better.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the pain is worth bearing. Hold to the Light.", next = "BACK", reply = "I don't hear that often in Brill. The burn fades a little each time, or perhaps I'm only learning to carry it better.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Anything that burns you that badly isn't worth keeping.", next = "BACK", reply = "I've heard that from the apothecaries and from my own doubts on the bad nights. But the Light is the only thing that ever answered me after I died, and I'll not throw it away for a little pain.", fx = { align = { light = -1 } } },
         { text = "Do you ever doubt that it really answers you?", tag = "Persuade", next = "doubt",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "PALADIN" }, { questDone = TODO_QUEST("Seeking Refuge") } } } },
@@ -261,7 +261,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Pull up a stool by the fire, friend, because I've a new recipe and you're the only one who praises my stew." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Pull up a stool by the fire, friend, because I've a new recipe and you're the only one who praises my stew." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for another lesson? Take a stool and follow the recipe exactly, and please don't tell me again that it tastes of nothing." },
     { id = "g_default", text = "I can teach you how to cook! Pull up a stool." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "Cooking is a lifelong pursuit, and I see we share the same passion!" },
@@ -580,7 +580,7 @@ P:NPC {
         { id = "p_default", text = "Some of Brill thinks they're spies for the Light, and the rest thinks they're the best thing to happen to the town since the apothecaries stopped testing on the neighbours. I haven't decided yet, though I'll admit Shari is very hard to dislike." },
       },
       choices = {
-        { text = "They're Forsaken. They deserve the same trust as anyone.", next = "BACK", reply = "That's the fair answer, and I'd like to think Brill will come round to it eventually. Shari's certainly done more for this town than some of those who grumble about her.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "They're Forsaken. They deserve the same trust as anyone.", next = "BACK", reply = "The fair answer, and I'd like to think Brill will come round to it eventually. Shari's certainly done more for this town than some of those who grumble about her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Anyone who serves the Light bears watching.", next = "BACK", reply = "Oh, half the town would agree with you, and they say so loudly in the Gallows' End. I watch everyone, myself, so it's no special insult to the paladins.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

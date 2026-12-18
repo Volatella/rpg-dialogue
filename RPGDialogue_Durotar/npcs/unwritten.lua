@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Another face from the Valley, and a welcome one. Come, the wagons can wait." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Another face. Stay out of the wagons' way." },
     { id = "g_default", text = "Another face on the road from the Valley of Trials. Stay out of the way of the wagons and we will get along fine, {class}." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. Razor Hill has seen plenty who could not say the same." },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, I see. Razor Hill has seen plenty who could not say the same." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" }, text = "Darkspear, eh? Your people at Sen'jin trade us fish for iron, and it is the best bargain this town ever made." },
@@ -59,7 +59,7 @@ P:NPC {
         { id = "x4_tar2_1", text = "They made me tired, and I made myself useful afterwards. Some orcs say anything learned in the camps should be thrown away with the chains. What do you say?" },
       },
       choices = {
-        { text = "Keep what's useful. The chains are gone.", next = "BACK", reply = "That is my view. A tool doesn't remember who handed it to you.", fx = { align = { order = 1 } } },
+        { text = "Keep what's useful. The chains are gone.", next = "BACK", reply = "I agree. A tool doesn't remember who handed it to you.", fx = { align = { order = 1 } } },
         { text = "Throw it all away. Build something new.", next = "BACK", reply = "A lot of leaky roofs, that way, but I understand the feeling.", fx = { align = { order = -1 } } },
         { text = "I'd have to think on it.", next = "BACK" },
       },
@@ -671,7 +671,7 @@ P:NPC {
       lines = { { id = "er_elders_l", text = "Across all of Kalimdor and the eastern kingdoms too, in the great cities and the small villages alike. Those who honour every elder gather the coins of the ancestors and carry them to Moonglade, where the festival is greatest of all." } },
       choices = {
         { text = "What happens at Moonglade?", next = "er_elders2" },
-        { text = "That sounds like a long pilgrimage.", next = "BACK", reply = "It is, child, and the walking is half the honour." },
+        { text = "That sounds like a long pilgrimage.", next = "BACK", reply = "Long, child, and the walking is half the honour." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -810,7 +810,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still standing straight. Good, {class}, because I've told the new recruits about you, and I'd hate to be made a liar." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Stand straight, state your business and keep moving. I've recruits to watch and no time for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What now? Stand straight, state your business and keep moving. I've recruits to watch and no time for you." },
     { id = "g_default", text = "Halt and stand straight, {class}. Everyone who climbs to Orgrimmar passes me first, and I like to see their faces." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, back with all your limbs. That is more than I wagered." },
     { id = "g_ally", when = { faction = "Alliance" }, text = "You have strayed a very long way, human-friend. Turn around before the grunts on the wall see you." },
@@ -845,7 +845,7 @@ P:NPC {
       lines = { { id = "hs_trolls2_l", text = "I respect anyone who holds the line, and the Darkspear hold it. The Warchief owes their tribe a debt for the voyage to Kalimdor, and he pays it by treating them as kin, so I do the same and keep my old opinions to myself." } },
       choices = {
         { text = "A wise choice, Holgar.", next = "BACK" },
-        { text = "I'm a Darkspear myself, and we remember the debt too.", next = "BACK", when = { race = "Troll" }, reply = "Then we understand each other, troll. Hold the line, and I will never ask what you're laughing at.", fx = { affinity = 1 } },
+        { text = "I'm a Darkspear myself, and we remember the debt too.", next = "BACK", when = { race = "Troll" }, reply = "We understand each other, troll. Hold the line, and I will never ask what you're laughing at.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -944,7 +944,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ya come back, mon. Ya got a legend in ya, I see it now. Come." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ya think ya got a legend in ya? Let's see. Not likely." },
     { id = "g_default", text = "Ya come to de Hall of Legends, mon, so ya must think ya got a legend in you. Let's see if de battlefield agrees." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and wit' a few more scars, I see. Good, dat's how it be done." },
+    { id = "g_back", when = { metBefore = true }, text = "So you come wit' a few more scars, I see. Good, dat's how it be done." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" }, text = "A Darkspear walkin' tall in Orgrimmar. Vol'jin would like to see dat, cousin." },
@@ -1184,7 +1184,7 @@ P:NPC {
         { id = "x_xfind", text = "A cultist always slips, sooner or later, in how he speaks of the demons, or where he goes at night. Some officers want me to arrest anyone suspicious, and others want proof first." },
       },
       choices = {
-        { text = "Arrest them all. Better safe than burned.", next = "BACK", reply = "That is how I would do it, if they let me.", fx = { align = { order = 1 } } },
+        { text = "Arrest them all. Better safe than burned.", next = "BACK", reply = "I would do it the same way, if they let me.", fx = { align = { order = 1 } } },
         { text = "Proof first. Innocent orcs deserve better.", next = "BACK", reply = "So the Warchief says. I will find you your proof.", fx = { align = { order = -1 } } },
       },
     },

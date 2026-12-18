@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_default", text = "Ishnu-alah, and welcome to Starfall Village. Come in out of the wind, and tell me what brings you." },
     { id = "g_ivy", when = { questActive = TODO_QUEST("To Winterspring!") }, text = "A friend of Ivy Leafrunner's, all the way from Felwood? Then you're doubly welcome." },
     { id = "g_crystal", when = { questActive = TODO_QUEST("The Crystal of Zin-Malor") }, text = "Keep the crystal wrapped, and don't look into it too long. Darnassus is where it belongs." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the snow has covered your tracks twice over. Welcome back." },
+    { id = "g_away", when = { away = 14 }, text = "The snow has covered your tracks twice over in {away}. Welcome back." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown since you first came through the snow to us, and the ruins will notice it too." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Word reaches even Starfall, and it says good things of you. I'm glad to hear it." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone says you told them a tale that didn't hold up. Up here we rely on each other's word, so mind it." },
@@ -168,8 +168,8 @@ P:NPC {
         { id = "ct_default", text = "I trust the Arch Druid more than I trust anyone who'd be tempted to use it, and that includes me. You could have kept it, you know, and you didn't, and I shall remember that." },
       },
       choices = {
-        { text = "Power like that should be locked away.", next = "BACK", reply = "Then we agree, and Elune knows I sleep easier with it in Fandral's keeping. I would not want it within a day's ride of Everlook's auction house.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd have kept it, if I'd known what it was.", next = "BACK", reply = "Then I am glad you didn't know, and I think you'd be gladder still, given time. I have seen what the Highborne left of Eldarath, and they knew exactly what they held.", fx = { align = { order = -1 } } },
+        { text = "Power like that should be locked away.", next = "BACK", reply = "We agree, and Elune knows I sleep easier with it in Fandral's keeping. I would not want it within a day's ride of Everlook's auction house.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'd have kept it, if I'd known what it was.", next = "BACK", reply = "I am glad you didn't know, and I think you'd be gladder still, given time. I have seen what the Highborne left of Eldarath, and they knew exactly what they held.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -200,7 +200,7 @@ P:NPC {
       lines = { { id = "kfo_d", text = "That is a question I have asked myself every night since you brought the crystal back. They are sorry, I believe it, but sorrow did not raise the drowned shores of the old world, and our people paid for their hunger for ten thousand years." } },
       choices = {
         { text = "Regret is the beginning of mending. We should forgive.", next = "BACK", reply = "Kinder than I am, and perhaps wiser. I will try to keep your words in mind when I walk past the lake.", fx = { align = { light = 1 } } },
-        { text = "Some debts can't be forgiven, only remembered.", next = "BACK", reply = "That is the older view, and the Sentinels' view. I do not think it is wrong, only very heavy.", fx = { align = { light = -1 } } },
+        { text = "Some debts can't be forgiven, only remembered.", next = "BACK", reply = "The older view, and the Sentinels' view. I do not think it is wrong, only very heavy.", fx = { align = { light = -1 } } },
       },
     },
   },
@@ -420,7 +420,7 @@ P:NPC {
         { id = "ld_default", text = "Part of the job, {g:lad|lass}. Every ruin worth digging has something sitting on it, and if we waited for the north to be safe we'd never dig at all." },
       },
       choices = {
-        { text = "Knowledge is worth the risk. Keep digging.", next = "BACK", reply = "That's the League spirit, and I'd shake yer hand if mine weren't frozen to this trowel. The titans didnae leave all this lying about for nobody to read it.", fx = { align = { order = -1 } } },
+        { text = "Knowledge is worth the risk. Keep digging.", next = "BACK", reply = "There's the League spirit, and I'd shake yer hand if mine weren't frozen to this trowel. The titans didnae leave all this lying about for nobody to read it.", fx = { align = { order = -1 } } },
         { text = "Some ruins should be left in peace.", next = "BACK", reply = "Ach, ye sound like my old mother, rest her. Mebbe some ruins should sleep, but I've never met one that didnae have something worth learnin' in it.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

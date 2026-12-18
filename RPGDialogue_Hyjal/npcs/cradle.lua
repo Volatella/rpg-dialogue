@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "I went home. Someone had to carry the living.", next = "BACK", reply = "The harder thing, perhaps, and I will not mock you for it, though the Legion was very glad of every blade that went home.", fx = { affinity = -1, align = { honor = 1 }, trait = { kind = 1 } } },
-        { text = "I kept fighting. Grief could wait for the Legion to be gone.", next = "BACK", reply = "Then we are of a kind, you and I, and the Sentinels will thank neither of us for it, but the forest is cleaner for our stubbornness.", fx = { affinity = 2, align = { honor = -1 }, trait = { stern = 1 } } },
+        { text = "I kept fighting. Grief could wait for the Legion to be gone.", next = "BACK", reply = "We are of a kind, you and I, and the Sentinels will thank neither of us for it, but the forest is cleaner for our stubbornness.", fx = { affinity = 2, align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "The mountain must still remember that day.", next = "xsurvivor_mem" },
       },
     },
@@ -532,7 +532,7 @@ P:NPC {
       },
       choices = {
         { text = "That's not trust. That's a gamble.", next = "BACK", reply = "A gamble, yes, and the stakes are his soul and this forest, but I have played with worse odds and the mountain is still here.", fx = { align = { honor = 1 } } },
-        { text = "Use what serves, and watch it closely.", next = "BACK", reply = "That is how a raven watches everything, little one, and you have the makings of a good watcher if you can learn to be patient about it.", fx = { align = { honor = -1 } } },
+        { text = "Use what serves, and watch it closely.", next = "BACK", reply = "A raven watches everything just so, little one, and you have the makings of a good watcher if you can learn to be patient about it.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

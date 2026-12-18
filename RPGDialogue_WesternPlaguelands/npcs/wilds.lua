@@ -55,7 +55,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They come right up to the door in broad daylight and stare, and they don't run when John shouts, and their eyes have all gone cloudy. I'm sure it's only the cold, it's been terribly cold, but I do wish John would take his bow out and see them off. Your {pet} won't come any closer, will it?" },
       },
       choices = {
-        { text = "I'll see the foxes off for you, Janice. Rest easy.", next = "BACK", reply = "Thank you, and I'll tell John you did it, when he comes in. They give me such a turn, those eyes.", fx = { align = { light = 1 } } },
+        { text = "I'll see the foxes off for you, Janice. Rest easy.", next = "BACK", reply = "Oh, bless you, and I'll tell John you did it, when he comes in. They give me such a turn, those eyes.", fx = { align = { light = 1 } } },
         { text = "The foxes are plagued, Janice, like everything here. Like you.", next = "BACK", reply = "Like me? What a strange thing to say, {class}. I'm only cold, that's all, only very, very cold.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -112,7 +112,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I don't know, but they come up out of the wheat at dusk and walk the fences, and one of them wears John's coat. Please keep that thing by the door, because the way it watches the fields frightens me nearly as much as what's out in them, and I couldn't bear anything else coming into this house." },
       },
       choices = {
-        { text = "It stays close, Janice. Nothing will harm you here.", next = "BACK", reply = "Thank you, and do keep it away from the window. John's coat is out there, and I can't bear to look.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It stays close, Janice. Nothing will harm you here.", next = "BACK", reply = "Do keep it away from the window, though. John's coat is out there, and I can't bear to look.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My demon has seen far worse than your ghouls, Janice.", next = "BACK", reply = "I'm sure it has, and I'm sure you mean to comfort me, but please, keep it close all the same.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Janice.", next = "BACK" },
       },
@@ -292,7 +292,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} is healthy, and I thank Cenarius for every clean beast I still see. Keep it away from the Writhing Haunt, {class}, for the sick ones will call to it, and it may answer." },
       },
       choices = {
-        { text = "I'll give them a gentle end, as you'd wish.", next = "BACK", reply = "Then the Earth Mother will see it, and so will I. Go gently, young hunter.", fx = { align = { light = 1 } } },
+        { text = "I'll give them a gentle end, as you'd wish.", next = "BACK", reply = "The Earth Mother will see it, and so will I. Go gently, young hunter.", fx = { align = { light = 1 } } },
         { text = "Sick or not, they're prey now. I'll hunt them as I please.", next = "BACK", reply = "Prey you call them, and so they are now. I only ask that you are quick, as I would be.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -301,7 +301,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Mercy, if it is done quickly and without hatred, because they can't be healed and they suffer every hour they live. I've watched your kind fight the Scourge with joy in their faces, and I'd ask you to do this work with sorrow instead." } },
       choices = {
-        { text = "Sorrow, then. They deserve a gentle end.", next = "BACK", reply = "Thank you. Sorrow is a gentle thing to carry, and they will feel it, I think.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Sorrow, then. They deserve a gentle end.", next = "BACK", reply = "Sorrow is a gentle thing to carry, and they will feel it, I think.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A quick end is mercy enough, whatever I feel.", next = "BACK", reply = "It is enough, and I won't ask more of you. A quick end is a gift in these lands.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -337,7 +337,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Perhaps, if I'd asked one of your Kirin Tor before it took hold, but the Circle teaches us to heal with the land, not around it. I'm too proud and too old to regret that much, though I'll admit I wonder about it at night when the coughing keeps me awake." } },
       choices = {
-        { text = "The Circle's way is honest. I respect it.", next = "BACK", reply = "Thank you. Honest is all a druid can hope to be, and it is enough for me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Circle's way is honest. I respect it.", next = "BACK", reply = "Honest is all a druid can hope to be, and it is enough for me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Pride killed you, Mulgris, not the plague.", next = "BACK", reply = "Perhaps it did, and I have thought it myself on the long nights. I would not trade the Circle's way, even so.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Mulgris?", next = "BACK" },
       },
@@ -390,8 +390,8 @@ P:NPC {
         { text = "What do the spirits tell you here, Mulgris?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The arcane might have cured you, Mulgris.", next = "xmage", when = { class = "MAGE" } },
         { text = "Do the beasts really fear what walks with me, Mulgris?", next = "xlock", when = { class = "WARLOCK" } },
-        { text = "I'll ease their suffering.", next = "END", reply = "Thank you, little one, for they suffer and I can no longer go to them. Walk gently among them, and the Earth Mother will know your kindness even when they do not.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
-        { text = "Sick wolves are no concern of mine.", next = "END", reply = "Then go your way, and may the Earth Mother find you kinder hands than mine when your own time comes.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "I'll ease their suffering.", next = "END", reply = "The Earth Mother sees your kindness, little one, for they suffer and I can no longer go to them. Walk gently among them, and she will know it even when they do not.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
+        { text = "Sick wolves are no concern of mine.", next = "END", reply = "Go your way, and may the Earth Mother find you kinder hands than mine when your own time comes.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "There must be something that can be done for you.", next = "cure", when = { ["not"] = { questActive = TODO_QUEST("Glyphed Oaken Branch") } } },
         { text = "You're a long way from home.", next = "came", when = { ["not"] = { any = { { questActive = TODO_QUEST("Glyphed Oaken Branch") }, { questDone = TODO_QUEST("Glyphed Oaken Branch") } } } } },
         { text = "Tell me about the wolves.", next = "wolves", when = { ["not"] = { any = { { questActive = TODO_QUEST("Glyphed Oaken Branch") }, { questDone = TODO_QUEST("Glyphed Oaken Branch") } } } } },
@@ -445,8 +445,8 @@ P:NPC {
         { id = "wo_default", text = "They were proud hunters once, and now they wander between the farms, half-mad, with the plague eating them from inside. A clean death is the kindest thing anyone can give them, and I no longer have the strength to give it." },
       },
       choices = {
-        { text = "Then I'll give it for you.", next = "BACK", reply = "Thank you. The Earth Mother will walk with you, and so, a little, will I.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "They're dangerous, and that's reason enough to kill them.", next = "BACK", reply = "That is reason enough for some. I would ask you to think of mercy, but I will not stop you.", fx = { align = { light = -1 } } },
+        { text = "Then I'll give it for you.", next = "BACK", reply = "The Earth Mother will walk with you, and so, a little, will I.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "They're dangerous, and that's reason enough to kill them.", next = "BACK", reply = "Reason enough for some. I would ask you to think of mercy, but I will not stop you.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -557,7 +557,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "All I know is that the dead came down the road from Corin's Crossing, and Joseph took his soldiers to the square to hold them, and I took Pamela and hid her in the house. After that I ran, and I've been on this hill ever since, waiting for word." } },
       choices = {
-        { text = "Joseph held the square bravely. I'll find what remains.", next = "BACK", reply = "Thank you. He'd want it known that he held, and I'd want her found.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Joseph held the square bravely. I'll find what remains.", next = "BACK", reply = "He'd want it known that he held, and I'd want her found.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The truth would only hurt you, Marlene.", next = "BACK", reply = "It might, but I've been hurting for years without knowing. I'd rather hurt with the truth.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Marlene.", next = "BACK" },
       },
@@ -794,7 +794,7 @@ P:NPC {
       },
       choices = {
         { text = "The Crusade deserves no mercy. Use me, and what I bring.", next = "BACK", reply = "There's someone after my own heart. Make it loud, whatever it is.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "I'd rather not provoke the Crusade without need.", next = "BACK", reply = "Fair enough, and a good deal wiser than me. I'll find another way in.", fx = { align = { light = 1 } } },
+        { text = "I'd rather not provoke the Crusade without need.", next = "BACK", reply = "A good deal wiser than me, too. I'll find another way in.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else, scout.", next = "BACK" },
       },
     },
@@ -959,7 +959,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Those who stood their ground were killed, and those who killed them made use of them afterwards, which is the way of the Scholomance. If you go in, you'll meet faces I once served supper to, and I'd ask you to put them down quickly." } },
       choices = {
-        { text = "I'll give them a soldier's end, swift and clean.", next = "BACK", reply = "Thank you. They deserve that, whatever they became.", fx = { align = { light = 1 } } },
+        { text = "I'll give them a soldier's end, swift and clean.", next = "BACK", reply = "They deserve that, whatever they became.", fx = { align = { light = 1 } } },
         { text = "They served the Barovs by choice. They'll fall like the rest.", next = "BACK", reply = "Some of them did, and some of them only served supper. I'd ask you to remember the difference.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Mistress Sarkhoff.", next = "BACK" },
       },
@@ -1031,7 +1031,7 @@ P:NPC {
         { text = "What was Caer Darrow like before the Barovs fell, Eva?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Gandling is dead, Eva. The school has lost its master.", next = "xcl_scholo", when = { cleared = "Scholomance" } },
         { text = "I'll help you rest.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("Kirtonos the Herald") } }, reply = "Rest? How kind you are, and how strange to hear it from the living. Go gently through the house, then, and if you find the master's guests below, do not let them keep you.", fx = { affinity = 2, trait = { kind = 1 }, align = { light = 1 } } },
-        { text = "Rest well, Eva. You've both earned it.", next = "END", when = { questDone = TODO_QUEST("Kirtonos the Herald") }, reply = "Thank you. Lucien says the same, in his way, which is to say nothing and bow very low.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Rest well, Eva. You've both earned it.", next = "END", when = { questDone = TODO_QUEST("Kirtonos the Herald") }, reply = "Lucien says the same, in his way, which is to say nothing and bow very low.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Should Caer Darrow's gardens be burned clean or regrown?", next = "xdruid", when = { class = "DRUID" } },
         { text = "I'm here for the Scholomance, not for ghosts.", next = "END", reply = "Of course, {g:sir|madam}. Mind the stairs as you go, and mind what waits at the bottom of them.", fx = { affinity = -1, align = { light = -1 } } },
       },

@@ -888,7 +888,7 @@ P:NPC {
       lines = { { id = "d6_night_a", text = "Murlocs, poaching the fishermen's lines along the south shore, and you can hear them splashing if the wind drops. Further off, on the ridges, there are gnoll fires, and I count them every night the way some men count sheep." } },
       choices = {
         { text = "How many fires, lately?", next = "d6_night2" },
-        { text = "Counting gnoll fires can't help you sleep.", next = "BACK", reply = "It doesn't, but not knowing would keep me up longer. A man sleeps better knowing the count." },
+        { text = "Counting gnoll fires can't help you sleep.", next = "BACK", reply = "No, but not knowing would keep me up longer. A man sleeps better knowing the count." },
         { text = "Let's leave the night be.", next = "BACK" },
       },
     },
@@ -1029,7 +1029,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day, friend! I've been watching for the flux you like, and there's a fresh bundle under the salt." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Prices are on the slate, and they're not moving. Buy what you need, please." },
     { id = "g_default", text = "Good day! Thread, flux, dye, salt and spice, and if you can't see it, ask, because it's likely under something." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again? You've used up that last lot quickly. Good, that's how I like my customers." },
+    { id = "g_2", when = { metBefore = true }, text = "Need more already? You've used up that last lot quickly. Good, that's how I like my customers." },
     { id = "g_3", when = { questActive = TODO_QUEST("The Everstill Bridge") }, text = "If it's iron you're after, I've none, and neither has anyone else in town. Ask the gnolls, and ask them firmly." },
   },
   notice = {
@@ -1141,7 +1141,7 @@ P:NPC {
         { id = "prices_1", text = "I know how they look. But I pay the gryphon master and the wagoner before I see a copper, and I lose one load in three, and I've not raised a price this year that didn't go up on me first." },
       },
       choices = {
-        { text = "That's fair. You're keeping the trades alive here.", next = "BACK", reply = "Thank you. I'd rather be thought honest than cheap.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "That's fair. You're keeping the trades alive here.", next = "BACK", reply = "I'd rather be thought honest than cheap, and I'm glad you see it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Everyone has a reason. The poor still pay it.", next = "BACK", reply = "I know every one of them by name, and I've not found the answer.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1398,7 +1398,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and still too thin! Sit down; I've the good salt out for someone who'll actually use it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell you your spices, since it's my trade, but don't expect me to fuss over you." },
     { id = "g_default", text = "There you are, and thin as a rail! Gloria Femmel, cooking supplies. Sit down, and tell me what you've been eating on the road." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again, and no fatter. What did I tell you about salting your meat?" },
+    { id = "g_2", when = { metBefore = true }, text = "Still no fatter, I see. What did I tell you about salting your meat?" },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = "Cooking" },
@@ -1647,7 +1647,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes, I'm listening." },
       },
       choices = {
-        { text = "A hide should be sold as it was cured, flaws and all.", next = "BACK", reply = "That's how Wilma taught me, and she'd know if I didn't. She always knows.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A hide should be sold as it was cured, flaws and all.", next = "BACK", reply = "Wilma taught me so, and she'd know if I didn't. She always knows.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rub a bit of oil on a bad hide, and it sells fine.", next = "BACK", reply = "It sells once. The second time, folk come back with the hide and a question.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "Wilma Ranthal is your kin.", next = "wilma" },

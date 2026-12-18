@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "w8_drill_a", text = "There are no recruits, {g:son|lass}, only the men who walked out with us, and I drill them as if there were. Every morning, before the heat, shields up and spears level, because the day they stop drilling is the day Kurzen walks in." } },
       choices = {
         { text = "Don't they resent it?", next = "w8_drill2" },
-        { text = "Discipline keeps soldiers alive.", next = "BACK", reply = "It does, and it keeps them busy, which matters as much. A soldier hating his sergeant isn't lying awake over the friends he left in that compound." },
+        { text = "Discipline keeps soldiers alive.", next = "BACK", reply = "Alive and busy, which matters as much. A soldier hating his sergeant isn't lying awake over the friends he left in that compound." },
         { text = "I'm a warrior. Would you let me drill with them?", next = "w8_drill2_g", when = { class = "WARRIOR" } },
         { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },
@@ -150,8 +150,8 @@ P:NPC {
         { id = "th_default", text = "No, it isn't, and the drill masters in Stormwind would faint to hear me say it. But Stormwind's army has a few thousand soldiers and a king's treasury, and we have a camp in the jungle and whatever we can steal." },
       },
       choices = {
-        { text = "Fight dirty if it keeps you alive.", next = "BACK", reply = "That's the first lesson the jungle taught us, and it was taught the hard way. Glad to see someone else learned it without burying anyone.", fx = { align = { honor = -1 } } },
-        { text = "Win honorably, or the victory won't mean much.", next = "BACK", reply = "That's a fine sentiment for a parade ground in Stormwind, and I'd have said the same once. Out here I'll take a victory that means little over a grave that means less.", fx = { align = { honor = 1 } } },
+        { text = "Fight dirty if it keeps you alive.", next = "BACK", reply = "The jungle taught us that first, and it was taught the hard way. Glad to see someone else learned it without burying anyone.", fx = { align = { honor = -1 } } },
+        { text = "Win honorably, or the victory won't mean much.", next = "BACK", reply = "A fine sentiment for a parade ground in Stormwind, and I'd have said the same once. Out here I'll take a victory that means little over a grave that means less.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

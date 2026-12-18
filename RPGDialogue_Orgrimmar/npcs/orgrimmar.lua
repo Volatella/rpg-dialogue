@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_warchief", text = "Lok'tar. Speak freely, warrior. In this hall, every voice of the Horde is heard." },
     { id = "g_orc", when = { race = "Orc" }, text = "{g:Brother|Sister}, we were slaves once, and now we have a home. Never let anyone make us forget either." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned, and the Horde is stronger for every warrior who comes back. Sit with me a while." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the city kept turning without you, but I'm glad to see you walk back through the gate. Sit, and tell me what the world looks like beyond Durotar." },
+    { id = "g_away", when = { away = 14 }, text = "The city kept turning without you these {away}, but I'm glad to see you walk back through the gate. Sit, and tell me what the world looks like beyond Durotar." },
     { id = "g_away_long", when = { away = { min = 60, levels = 5 } }, text = "It has been {away} since you last stood in this hall, and you carry yourself like someone who has bled for the Horde since. The Horde grows stronger every time a warrior like you comes home." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "When we first spoke you were barely blooded, and now I can see the battles on you. You've grown into the kind of warrior I hoped this Horde would make." },
     { id = "g_word_helped", when = { word = "helped" }, text = "My people tell me you've been doing honest work for Orgrimmar, and word of it reaches this hall on every runner's tongue. A name like that will open more doors than any title I could give you." },
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "My companion is my equal, Warchief, not my servant.", next = "BACK", reply = "The Frostwolves taught me the same in Alterac. Snowsong never failed me, and I doubt yours will fail you.", fx = { align = { honor = 1 } } },
-        { text = "A beast is a tool. I feed it so that it fights.", next = "BACK", reply = "Then it will fight, but it will never love you, and that's a loss. I hope you learn otherwise.", fx = { align = { honor = -1 } } },
+        { text = "A beast is a tool. I feed it so that it fights.", next = "BACK", reply = "It will fight, but it will never love you, and that's a loss. I hope you learn otherwise.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Warchief.", next = "BACK" },
       },
     },
@@ -301,7 +301,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "A riddle I didn't expect to meet in my own hall. The Light has been a human weapon against my people for as long as I've lived, and if it burns you and you lift it anyway, I'd like to hear why." } },
       choices = {
         { text = "It hurts. I deserve to feel what I was.", next = "paladin_why" },
-        { text = "The Light belongs to whoever bears its pain, Warchief.", next = "BACK", reply = "That's a braver answer than I expected. I'll remember it the next time a chieftain asks why I let you into this hall.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "The Light belongs to whoever bears its pain, Warchief.", next = "BACK", reply = "A braver answer than I expected. I'll remember it the next time a chieftain asks why I let you into this hall.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "It's only a weapon. I use it on the living.", next = "BACK", reply = "A weapon, then, and I'd ask you to point it carefully. The Light has a long memory in my people.", fx = { align = { light = -1 } } },
       },
     },
@@ -1148,7 +1148,7 @@ P:NPC {
           text = "Gadrin tell me about you, the one with the voice. He scared, and Gadrin don't scare easy, so you be careful in my city." },
       },
       choices = {
-        { text = "I'll bring home power for the tribe, nothing more.", next = "BACK", reply = "Then the tribe will be glad to see you come home, mon. Just make sure nothin' follow you back.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "I'll bring home power for the tribe, nothing more.", next = "BACK", reply = "The tribe will be glad to see you come home, mon. Just make sure nothin' follow you back.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll keep what I call on a short leash, for the tribe.", next = "BACK", reply = "That be all I ask, mon. Keep them short, and the tribe will stop whispering.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "What should I bring, then?", next = "warlock_bring" },
       },
@@ -1931,8 +1931,8 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_gryshka_default", text = "Pick your companions the way you'd pick a wolf, for loyalty first and teeth second, because I've seen more war bands broken by quarrels over loot than by any Alliance blade. The ones who come back to my inn every season are the ones who share the coin evenly and the night watches fairly." } },
       choices = {
-        { text = "Every share equal. That's how a company holds together.", next = "BACK", reply = "That's the way. The bands that split it even are the ones I see back at my tables every season.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Whoever does the most work should take the most loot.", next = "BACK", reply = "That's how a band breaks up, arguing every night until somebody leaves. Equal shares, if you want to last.", fx = { align = { honor = -1 } } },
+        { text = "Every share equal. That's how a company holds together.", next = "BACK", reply = "Even shares, aye. The bands that split it even are the ones I see back at my tables every season.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Whoever does the most work should take the most loot.", next = "BACK", reply = "Bands break up that way, arguing every night until somebody leaves. Equal shares, if you want to last.", fx = { align = { honor = -1 } } },
         { text = "Thanks, Gryshka.", next = "BACK" },
       },
     },
@@ -1999,7 +1999,7 @@ P:NPC {
         { id = "xrogue_default", text = "And what's said in the Broken Tusk stays in the Broken Tusk, so don't go repeating it in the Drag. I've thrown bigger orcs than you out the door for listening at tables, and I'll do it again." },
       },
       choices = {
-        { text = "Understood. What's said here stays here.", next = "BACK", reply = "Good, and you're welcome at any table. You'd be surprised what grunts tell each other after the third ale.", fx = { align = { honor = 1 } } },
+        { text = "Understood. What's said here stays here.", next = "BACK", reply = "You're welcome at any table, then. You'd be surprised what grunts tell each other after the third ale.", fx = { align = { honor = 1 } } },
         { text = "A loose tongue is a gift. I'll take what I hear.", next = "BACK", reply = "Try it and you'll be out that door, and I'll be the one throwing you. I've thrown bigger.", fx = { align = { honor = -1 } } },
         { text = "What's the best thing you cook?", next = "best" },
       },
@@ -2023,7 +2023,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I mind, and so does every grunt in this room, and you can see them all watching it over their mugs. Take that horror back out the door you brought it through, and if it scorches one of my tables on the way, you'll be scrubbing it yourself." },
       },
       choices = {
-        { text = "Fair. It waits outside, out of respect.", next = "BACK", reply = "Thank you. The grunts won't say it, but they'll drink easier for it.", fx = { align = { light = 1 } } },
+        { text = "Fair. It waits outside, out of respect.", next = "BACK", reply = "The grunts won't say it, but they'll drink easier for it. So will I.", fx = { align = { light = 1 } } },
         { text = "It's harmless. Your grunts should grow thicker skin.", next = "BACK", reply = "Thicker skin? They've got scars from the demon blood. Leave it outside.", fx = { align = { light = -1 } } },
         { text = "What do you cook best, Gryshka?", next = "best" },
       },
@@ -2046,7 +2046,7 @@ P:NPC {
       },
       choices = {
         { text = "Curse him. A kind jailer is still a jailer.", next = "BACK", reply = "My mother said the same, and she never forgave a single one of them. Eat, then, and keep your anger warm for the ones who earned it.", fx = { align = { light = -1 }, opinion = { humans = "hate" } } },
-        { text = "Thank him. He didn't have to be kind.", next = "BACK", reply = "Maybe so, and maybe that's why I still put salt in everything. Don't tell Zargh I'm going soft, he'll never let it go.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
+        { text = "Thank him. He didn't have to be kind.", next = "BACK", reply = "I should, and maybe that's why I still put salt in everything. Don't tell Zargh I'm going soft, he'll never let it go.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2250,7 +2250,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Once, I think, back before the drinking, when I still rode against the centaur for Cairne. The wind told me to duck, and I did, and the spear went over my horns, and I've been trying to hear it again ever since, mostly at the bottom of a mug." } },
       choices = {
         { text = "The wind still speaks, Gamon. Put the mug down and listen.", next = "BACK", reply = "I used to hear it on the plains every morning. Not tonight, but I'll try tomorrow.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some warriors only have one good day in them.", next = "BACK", reply = "Then I had mine at Thunder Bluff, a long time ago. It was a very good day.", fx = { align = { light = -1 } } },
+        { text = "Some warriors only have one good day in them.", next = "BACK", reply = "I had mine at Thunder Bluff, a long time ago. It was a very good day.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

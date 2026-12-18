@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "From Ironforge, under the mountain.", next = "q7_speak2", when = { race = "Dwarf" }, reply = "Look, children, a real dwarf of Ironforge, and you may close your mouths now." },
-        { text = "From Gnomeregan, once, before it fell.", next = "q7_speak2", when = { race = "Gnome" }, reply = "Thank you, that is a sentence they will remember longer than anything I say today." },
+        { text = "From Gnomeregan, once, before it fell.", next = "q7_speak2", when = { race = "Gnome" }, reply = "There, children, that is a sentence you will remember longer than anything I say today." },
         { text = "From Teldrassil, far across the sea.", next = "q7_speak2", when = { race = "NightElf" }, reply = "Across the sea, children, from a tree taller than the Cathedral, and that is not a story." },
         { text = "From a farm in Elwynn, like many of you.", next = "q7_speak2", when = { race = "Human" }, reply = "Do you hear that? Heroes come from farms, and so may you." },
         { text = "I'd rather not speak to a crowd.", next = "q7_speak2", fx = { trait = { reserved = 1 } }, reply = "Then a wave will do, and I shall tell them you are modest, which is a lesson in itself." },
@@ -1380,7 +1380,7 @@ P:NPC {
       },
       choices = {
         { text = "A gun's too loud for honest hunting.", next = "q7_rifle2", reply = "Too loud fer the deer, maybe, but the orcs never complain." },
-        { text = "I'd try one, gladly.", next = "q7_rifle2", fx = { trait = { brave = 1 } }, reply = "That's the spirit, an' stand well clear o' the smoke when ye do." },
+        { text = "I'd try one, gladly.", next = "q7_rifle2", fx = { trait = { brave = 1 } }, reply = "Good on ye, an' stand well clear o' the smoke when ye do." },
         { text = "My bow has never once jammed.", next = "q7_rifle2", when = { class = "HUNTER" }, reply = "Nor has it ever knocked an ogre flat at a hundred paces, I'd wager." },
       },
     },

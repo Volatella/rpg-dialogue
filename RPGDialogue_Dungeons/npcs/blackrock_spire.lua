@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "n_default", text = "The son of Deathwing, master of the black flight, who wears a mortal face and calls himself Lord Victor Nefarius. His lair lies at the very top of the mountain, and his sister keeps a lair of her own in the marshes of Dustwallow." } },
       choices = {
         { text = "Then the whole flight must be destroyed.", next = "BACK", reply = "Destroyed, aye, though dragons are harder to end than orcs. Start with the general and climb.", fx = { align = { order = 1 }, learn = { "nefarian" } } },
-        { text = "I care about the gold, not the dragons.", next = "BACK", reply = "Then the gold will carry you up the stairs as well as any oath. The Spire is generous to those who survive it.", fx = { align = { order = -1 }, learn = { "nefarian" } } },
+        { text = "I care about the gold, not the dragons.", next = "BACK", reply = "Gold will carry you up the stairs as well as any oath. The Spire is generous to those who survive it.", fx = { align = { order = -1 }, learn = { "nefarian" } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "nefarian" } } },
       },
     },

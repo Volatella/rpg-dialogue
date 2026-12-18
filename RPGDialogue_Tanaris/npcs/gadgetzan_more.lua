@@ -1384,7 +1384,7 @@ P:NPC {
       },
       choices = {
         { text = "Turn him in. Feeding pirates feeds piracy.", next = "BACK", reply = "Yeah, yeah, I figured you'd say that. Maybe next time he rows up, the Chief just happens to be taking a walk.", fx = { align = { order = 1 } } },
-        { text = "A customer's a customer. Keep quiet and sell.", next = "BACK", reply = "That's the Steamwheedle spirit, pal. You'd do real well in this port.", fx = { align = { order = -1 } } },
+        { text = "A customer's a customer. Keep quiet and sell.", next = "BACK", reply = "Steamwheedle through and through, pal. You'd do real well in this port.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

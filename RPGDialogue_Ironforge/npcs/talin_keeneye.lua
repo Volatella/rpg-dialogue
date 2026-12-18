@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend! Fine day fer huntin', an' finer fer huntin' with you." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Hunt where ye like, but not near my traps." },
     { id = "g_lake", text = "Fine day fer huntin', wouldn't ye say? Mind where ye step; the boars are everywhere." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Have ye come tae shoot somethin', or just tae watch me miss?" },
+    { id = "g_back", when = { metBefore = true }, text = "Here again! Have ye come tae shoot somethin', or just tae watch me miss?" },
     { id = "g_hunt", when = { questActive = TODO_QUEST("The Boar Hunter") }, text = "How goes the hunt? I can still hear them grunting out there, so I'd guess there's a few left." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the boars have been breedin' the whole time ye were away, I'd wager. Welcome back tae the valley." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye were thinning boars fer me no' so long ago, an' now ye've the look o' somebody who hunts bigger game. Good on ye." },
@@ -51,7 +51,7 @@ P:NPC {
         { id = "q4_rifle2_hu", when = { class = "HUNTER" }, text = "Ye'll have met Thorgas Grimson already, then, in Anvilmar, an' he'll have told ye the same as me. A boar that's heard the shot is already down, an' the noise only scares the ones ye meant tae leave alone." },
       },
       choices = {
-        { text = "I'll stick with what I know.", next = "BACK", reply = "Fair enough. The boars don't care what killed them, only that somethin' did." },
+        { text = "I'll stick with what I know.", next = "BACK", reply = "Suits me. The boars don't care what killed them, only that somethin' did." },
         { text = "Maybe I'll visit Thorgas.", next = "BACK", reply = "Tell him Talin sent ye, an' he'll grumble, which means he's pleased." },
       },
     },

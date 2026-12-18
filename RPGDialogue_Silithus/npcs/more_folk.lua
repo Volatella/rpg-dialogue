@@ -135,7 +135,7 @@ P:NPC {
       big = true,
       lines = { { id = "si_default", text = "Ask the marshal, or better, ask someone clever, because I'm only a rifleman. All I know is the Horde wants it, and that's reason enough for Ironforge to want it more." } },
       choices = {
-        { text = "If the Horde wants it, we take it first. Simple as that.", next = "BACK", reply = "That's the spirit, and that's what the marshal will tell ye too, only louder.", fx = { align = { order = 1 } } },
+        { text = "If the Horde wants it, we take it first. Simple as that.", next = "BACK", reply = "Aye, take it first, an' the marshal will tell ye the same, only louder.", fx = { align = { order = 1 } } },
         { text = "Fighting over a thing nobody understands sounds daft.", next = "BACK", reply = "Daft it may be, but it's orders, and I'll leave the thinking to the generals. Ye might want to keep that opinion off Bluewall's ears.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -257,7 +257,7 @@ P:NPC {
     bw_keep = {
       lines = { { id = "bw_keep_d", text = "Some in the Legion say the same, and in a hard season I would not blame them. But a dead dwarf on the sand draws the bugs, and bugs that feed come back hungrier, so even a cold heart finds a reason to share a mouthful. Still, the Horde drinks first." } },
       choices = {
-        { text = "The Horde drinks first. Agreed.", next = "BACK", reply = "Then we understand each other." },
+        { text = "The Horde drinks first. Agreed.", next = "BACK", reply = "We understand each other." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -298,7 +298,7 @@ P:NPC {
     w9_dwarf2 = {
       lines = { { id = "w9_dwarf2_d", text = "If the truce broke, he would fight me, alike or not, and one of us would die in the shade we argue over every morning. I would rather the bugs kill us both on the same day, because then neither of us has to win." } },
       choices = {
-        { text = "That's a grim kind of friendship.", next = "BACK", reply = "It is the only kind this desert allows." },
+        { text = "That's a grim kind of friendship.", next = "BACK", reply = "The only kind this desert allows." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -363,7 +363,7 @@ P:NPC {
     kirika2 = {
       lines = { { id = "kr2_default", text = "They follow her, which is better. Love is for a chieftain in Orgrimmar who sends you gifts. In Silithus you want a general who will stand in the sand next to you, and Kirika stands there every day, in the worst of the heat." } },
       choices = {
-        { text = "I'm an orc. I'd follow a general like that.", next = "BACK", reply = "Then go to her camp and prove it. Lok'tar, warrior.", when = { race = "Orc" } },
+        { text = "I'm an orc. I'd follow a general like that.", next = "BACK", reply = "Go to her camp and prove it. Lok'tar, warrior.", when = { race = "Orc" } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
     },
@@ -789,7 +789,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the dwarf?", next = "w9_ally2" },
-        { text = "The grunts were right to grumble.", next = "BACK", reply = "Maybe so, but de spirits don't check banners, and neither do I." },
+        { text = "The grunts were right to grumble.", next = "BACK", reply = "Mebbe, but de spirits don't check banners, and neither do I." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -798,7 +798,7 @@ P:NPC {
       lines = { { id = "w9_ally2_d", text = "He lived, and he went back to his rifles, and now and den I see him on de far dune, and he lifts a hand like a man who owes somebody. Dat be worth more dan de grumblin', and de loa be laughin' about it still." } },
       choices = {
         { text = "Mercy is never wasted.", next = "BACK", fx = { align = { light = 1 } }, reply = "That be what de old priests said, mon, and the old priests weren't always fools." },
-        { text = "He'll still shoot at orcs tomorrow.", next = "BACK", fx = { align = { light = -1 } }, reply = "Maybe so, mon. But maybe a little slower, and slow can be enough." },
+        { text = "He'll still shoot at orcs tomorrow.", next = "BACK", fx = { align = { light = -1 } }, reply = "Mebbe so, mon. But maybe a little slower, and slow can be enough." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

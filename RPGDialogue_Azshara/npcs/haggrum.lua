@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "ss_default", text = "Some days it is pretending, and I pretend until it isn't. The grunts need one orc in this camp who believes we'll all go home, and it isn't going to be Ag'tor." } },
       choices = {
         { text = "Hope is a weapon too. Keep it sharp.", next = "BACK", reply = "Hah! That it is, and I keep it sharper than my axe. The grunts will go home, or I'll carry them myself.", fx = { align = { light = 1 } } },
-        { text = "False hope gets orcs killed, Haggrum.", next = "BACK", reply = "Maybe so, but no hope at all gets them killed faster. I'll keep smiling, and you keep your eyes open.", fx = { align = { light = -1 } } },
+        { text = "False hope gets orcs killed, Haggrum.", next = "BACK", reply = "Could be, but no hope at all gets them killed faster. I'll keep smiling, and you keep your eyes open.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

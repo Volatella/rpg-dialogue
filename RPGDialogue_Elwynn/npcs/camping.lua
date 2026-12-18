@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Once, by Stone Cairn Lake, and I woke with a wolf sniffing my boots, so I've kept a fire ever since. I expect your people never needed one, but a man needs his comforts, and the wolf did leave eventually, with one of my socks." } },
       choices = {
         { text = "A good camp has rules: a fire, a watch and a cleared ring.", next = "BACK", reply = "Proper camping rules, now there's somebody after my own heart! I've always cleared a ring, mind, ever since that wolf.", fx = { align = { order = 1 } } },
-        { text = "Rules are for towns. Out here I sleep wherever I stop.", next = "BACK", reply = "That's how I lost my sock, friend, so you'll forgive me if I don't follow your example. Mind your boots.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Rules are for towns. Out here I sleep wherever I stop.", next = "BACK", reply = "I lost a sock that way, friend, so you'll forgive me if I don't follow your example. Mind your boots.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -64,7 +64,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not a bit of it. They come up the road dented and bleeding and say they'll rest after the next wolf, and then there's always a next wolf. Sit by a fire properly once and you'll fight twice as well tomorrow." } },
       choices = {
-        { text = "You're right. I'll sit, and I'll fight better for it.", next = "BACK", reply = "That's the spirit, and you'll see I'm right by morning. Have some tea, it's still warm.", fx = { align = { order = 1 } } },
+        { text = "You're right. I'll sit, and I'll fight better for it.", next = "BACK", reply = "Good, and you'll see I'm right by morning. Have some tea, it's still warm.", fx = { align = { order = 1 } } },
         { text = "Rest is for when the work's done, and it never is.", next = "BACK", reply = "Then it's never time to rest, and you'll fall over on the road some day. I'll keep a spot by the fire for when you do.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -82,7 +82,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I'd better not, because a fire you've worked for is half the point of camping, though I won't deny I've wished for a spell when the wood's wet. Light it once with magic and I'd never learn to do it properly." } },
       choices = {
-        { text = "You're right. The proper way is worth learning first.", next = "BACK", reply = "That's how I feel about it too, and my fires have gotten better every year. One day I'll light one on the first try.", fx = { align = { order = 1 } } },
+        { text = "You're right. The proper way is worth learning first.", next = "BACK", reply = "I feel the same, and my fires have gotten better every year. One day I'll light one on the first try.", fx = { align = { order = 1 } } },
         { text = "Magic does it faster. Take the easy road, Sam.", next = "BACK", reply = "Easy road, says you, and then I'd never learn to strike a flint. I'll stick with my soggy matches, thanks.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_strider", when = { questActive = TODO_QUEST("Easy Strider Living") }, text = "The pot is empty and I'm hungry, {name}! Strider meat, five good cuts, if you please." },
     { id = "g_cure", when = { questActive = TODO_QUEST("Gathering the Cure") }, text = "Earthroot and lunar fungus, and mind the moonkin in those caves. They've been short-tempered lately." },
     { id = "g_deer", when = { questActive = TODO_QUEST("Curing the Sick") }, text = "Ten doses, ten deer. Every one you reach is one less I lie awake over." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the stew's been made and eaten three times since. Sit down; there's a fourth." },
+    { id = "g_away", when = { away = 14 }, text = "Off for {away}, were you? The stew's been made and eaten three times since. Sit down; there's a fourth." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Look at you, grown broad as a strider since you first fetched meat for my pot. I'd like to think my stew had something to do with it." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The fishermen on the dock say you've been helping out, and the rest of Auberdine will catch up soon enough. Come and eat; you've earned it." },
   },

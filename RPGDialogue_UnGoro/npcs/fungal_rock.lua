@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back! My memory had kept you in a safe place, and now you are here again. I am very happy." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend! My memory had kept you in a safe place, and now you are here again. I am very happy." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello. My memory says I should be careful with you. I am sorry, but that is what it says." },
     { id = "g_default", text = "Hello. I am A-Me 01, and I am a good companion. Are you a friend of Karna's?" },
     { id = "g_dead", when = { questActive = TODO_QUEST("Chasing A-Me 01") }, text = "Power is very low. I am sorry that I cannot stand up to greet you properly." },
@@ -93,7 +93,7 @@ P:NPC {
         { id = "fi_default", text = "Karna did not build me to fight. She built me to watch and to be a good companion, and a good companion does not hurt the family it is visiting, even when the family is rude." },
       },
       choices = {
-        { text = "That was kind of you, A-Me. It takes strength to be gentle.", next = "BACK", reply = "Thank you. Karna said gentleness takes more strength than a fist, and I think she was right, though my dents disagree.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That was kind of you, A-Me. It takes strength to be gentle.", next = "BACK", reply = "Karna said gentleness takes more strength than a fist, and I think she was right, though my dents disagree.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Next time, hit back. Kindness got you dented.", next = "BACK", reply = "Perhaps I should, but then I would not be the companion Karna built. I would rather be dented and kind.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -152,7 +152,7 @@ P:NPC {
       },
       choices = {
         { text = "If you miss her, you're more than a machine.", next = "BACK", reply = "More than a machine? That is a very large thought, and I will need to sit by the waterfall a long time with it. Thank you for giving it to me.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "You're a fine machine. Don't trouble yourself with more.", next = "BACK", reply = "Thank you, I will try not to trouble myself. But the question keeps coming back, like the young ape with the mushroom.", fx = { align = { light = -1 } } },
+        { text = "You're a fine machine. Don't trouble yourself with more.", next = "BACK", reply = "I will try not to trouble myself. But the question keeps coming back, like the young ape with the mushroom.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "We choose our own path, whoever made us.", next = "BACK", reply = "Then perhaps I can choose too. That is a frightening thought, but a good one, and I will tell Karna about it.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "We serve the ones who raised us. That's our purpose.", next = "BACK", reply = "Then I will serve Karna, as I always have. It is good to know that you understand, even if you are not sure you are happy.", fx = { align = { order = 1 } } },
+        { text = "We serve the ones who raised us. That's our purpose.", next = "BACK", reply = "I will serve Karna, as I always have. It is good to know that you understand, even if you are not sure you are happy.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

@@ -31,7 +31,7 @@ P:Pool {
     { text = "Talk to them. An ally out here is worth a hundred arrows.", next = "END", reply = "Maybe. Pentigast's tried before, and it didn't end well, but maybe.", fx = { align = { light = 1 } } },
     { text = "Never trust centaur. Keep them at arm's length.", next = "END", reply = "Aye, that's my view too. They've shot too many of us.", fx = { align = { light = -1 } } },
     { text = "How long have you served here?", next = "END", reply = "Three years. Long enough to forget the colour green, and to stop missing it, mostly." },
-    { text = "Letting the centaur kill each other is smart.", next = "END", reply = "That's the Captain's thinking, and it's kept this wall standing.", fx = { align = { honor = -1 } } },
+    { text = "Letting the centaur kill each other is smart.", next = "END", reply = "The Captain thinks the same, and it's kept this wall standing.", fx = { align = { honor = -1 } } },
     { text = "Playing them against each other is no honourable way to fight.", next = "END", reply = "Maybe not, but honour's thin out here, and we're thinner.", fx = { align = { honor = 1 } } },
     { text = "Hold fast.", next = "END", fx = { standing = { nijels_point = 1 } } } },
   topics = {

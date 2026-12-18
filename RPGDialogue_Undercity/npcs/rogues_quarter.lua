@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Out of the lantern light, there's a good student. You've the look of someone who's been practising, and I like it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're standing under the lantern again. I'd half hoped somebody would mistake you for a mark." },
     { id = "g_default", text = "Don't stand under the lantern. It makes you look like a mark, and you're not a mark, are you?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and you came in quieter this time. I noticed, even if nobody else did." },
+    { id = "g_back", when = { metBefore = true }, text = "You came in quieter this time. I noticed, even if nobody else did." },
   },
 
   notice = {
@@ -223,7 +223,7 @@ P:NPC {
         { id = "gcsc_default", text = "Blame them? No, I suppose not, any more than I blame the plague. But I lost a lord too, and a kingdom with him, and I did not take up a knife against the farmers of Hillsbrad because of it." },
       },
       choices = {
-        { text = "That's a fair point, Charles.", next = "BACK", reply = "It is not a point. It's a line, and I'd ask you to stay on my side of it." },
+        { text = "That's a fair point, Charles.", next = "BACK", reply = "Not a point. It's a line, and I'd ask you to stay on my side of it." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

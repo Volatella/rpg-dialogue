@@ -68,7 +68,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I'd train anyone who can stand up again after I knock them down, and rogues get knocked down a lot, by my reckoning. You'll never block like a warrior, but you'll learn when to run, and that's won more fights than any parry." } },
       choices = {
-        { text = "I'll stand and take your drills like anyone else.", next = "BACK", reply = "Good, and you'll take them better than most. I'll not go easy on you.", fx = { align = { honor = 1 } } },
+        { text = "I'll stand and take your drills like anyone else.", next = "BACK", reply = "You'll take them better than most. I'll not go easy on you.", fx = { align = { honor = 1 } } },
         { text = "I'll learn to run, Llane. Standing's for fools.", next = "BACK", reply = "Running's half the fight, aye, but the other half catches up eventually. Come back when it does.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -89,7 +89,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It's happened twice, and once the straw went up while the recruit beside it was still swinging. I'll ask you to keep that creature away from my dummies, because my recruits have stopped swinging altogether to watch it, and I'd sooner they learned to fight than to stare." },
       },
       choices = {
-        { text = "I'll keep what follows me leashed and away from your recruits.", next = "BACK", reply = "Good, and the straw will thank you. Find a dummy on the far end.", fx = { align = { light = 1 } } },
+        { text = "I'll keep what follows me leashed and away from your recruits.", next = "BACK", reply = "The straw will be grateful. Find a dummy on the far end.", fx = { align = { light = 1 } } },
         { text = "Your recruits could do with a real fight now and then.", next = "BACK", reply = "Real fights come soon enough, and I'd rather they lived to see them. Leave my recruits alone.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "fl_default", text = "I'm sorry, recruit, truly, and there are more of you in this yard than you'd think. Learn to hold the shield the way he did, and some of what he was comes home in you." } },
       choices = {
         { text = "I'll fight the way he would have.", next = "BACK", reply = "Then he'd be proud, and so will I. Go on.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I'll fight my own way, not his.", next = "BACK", reply = "Fair enough, and it's your right. Just keep the shield up, whatever way you fight.", fx = { align = { honor = -1 } } },
+        { text = "I'll fight my own way, not his.", next = "BACK", reply = "It's your right. Just keep the shield up, whatever way you fight.", fx = { align = { honor = -1 } } },
       },
     },
     advice = {

@@ -157,7 +157,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend! Picks, flux, coal, all saved for you. Step right in, and I'll get you warm." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Picks, flux, coal. Everything a miner forgets. Buy it, and don't forget to pay." },
     { id = "g_default", text = "Picks, flux, coal, all the things a miner forgets to pack! Step on in, sweetheart." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! The mountains eat picks, don't they, pal? Good for me, bad for you." },
+    { id = "g_back", when = { metBefore = true }, text = "Hiya! The mountains eat picks, don't they, pal? Good for me, bad for you." },
   },
 
   notice = {

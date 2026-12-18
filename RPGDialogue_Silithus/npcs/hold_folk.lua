@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we watch the beasts and prepare. Panic helps nobody.", next = "BACK", reply = "Prepare, then, and watch, but do not tell me panic helps nobody, because the beasts have already panicked, and they are wiser than us.", fx = { align = { order = 1 } } },
-        { text = "If the beasts flee, I'll go with them.", next = "BACK", reply = "Then go with them, and I will not blame you. The scorpids left the north dunes a week before the last swarm, and nobody listened to them either.", fx = { align = { order = -1 } } },
+        { text = "If the beasts flee, I'll go with them.", next = "BACK", reply = "Go with them, and I will not blame you. The scorpids left the north dunes a week before the last swarm, and nobody listened to them either.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -360,7 +360,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "It'll burn them if you swing hard enough. The swarm threatens all of Kalimdor, and I don't care whether the Horde's paladins are dead or alive, as long as they're at the front when the hives open." } },
       choices = {
-        { text = "Put me at the front. The Horde needs me there.", next = "BACK", reply = "That's the spirit I want. Go and swing hard, and come back with your axe dripping, so the Alliance sees what the Horde can do.", fx = { align = { order = 1 } } },
+        { text = "Put me at the front. The Horde needs me there.", next = "BACK", reply = "Good! Go and swing hard, and come back with your axe dripping, so the Alliance sees what the Horde can do.", fx = { align = { order = 1 } } },
         { text = "I'll fight the swarm, but on my own terms.", next = "BACK", reply = "Your own terms will get you killed in those hives, but I won't stop you, as long as you fight in the Horde's name.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -381,7 +381,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Scouts who can read the sand and come back alive with numbers. Keep {pet} close and quiet in the dunes, though, for a beast that bays at the swarm brings the swarm." },
       },
       choices = {
-        { text = "I'll scout and report as ordered. That's how wars are won.", next = "BACK", reply = "That's the kind of hunter I need, and I'll give you every scrap of credit when your numbers win us a fight.", fx = { align = { order = 1 } } },
+        { text = "I'll scout and report as ordered. That's how wars are won.", next = "BACK", reply = "The kind of hunter I need, and I'll give you every scrap of credit when your numbers win us a fight.", fx = { align = { order = 1 } } },
         { text = "I'll strike when I see the chance, orders or not.", next = "BACK", reply = "The last two fools I sent out talked like that, and came back with nothing but scars. I'll have one less scout to count on.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -508,7 +508,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Some of my warriors say we should never fight beside humans. I say the swarm doesn't care what side you're on." } },
-      choices = { { text = "Victory first, grudges later.", next = "BACK", reply = "That's how a warrior thinks, and the grudges will keep. No orc ever let a good grudge go to waste.", fx = { affinity = 1, align = { honor = 1 } } }, { text = "The Horde fights alone. Always.", next = "BACK", fx = { affinity = -1, align = { honor = -1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
+      choices = { { text = "Victory first, grudges later.", next = "BACK", reply = "A warrior's thinking, and the grudges will keep. No orc ever let a good grudge go to waste.", fx = { affinity = 1, align = { honor = 1 } } }, { text = "The Horde fights alone. Always.", next = "BACK", fx = { affinity = -1, align = { honor = -1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
   topics = {
@@ -565,7 +565,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Plenty, more than I'd like to admit, and more than Krug admits for his own side. The druids do what they can, but they're stretched thin coaxing grass out of poisoned sand, so a priest who'll sit up with the wounded is worth a dozen fresh swords to me." } },
       choices = {
-        { text = "I'll tend the wounded tonight, Horde and Alliance alike.", next = "BACK", reply = "That's the best thing anyone's said to me all week, and I'll see the sentries let you through to every cot.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll tend the wounded tonight, Horde and Alliance alike.", next = "BACK", reply = "Best thing anyone's said to me all week, and I'll see the sentries let you through to every cot.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll tend our own first. The Horde can see to theirs.", next = "BACK", reply = "Then I'll take what I can get, and thank you for it, though Krug's lads bled beside mine, and I won't forget it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -575,7 +575,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Someone to stand at the front when the bugs come, and to keep the men steady when the cult starts its chanting. The Horde has Krug, and he's no fool, but I'd like the Alliance to show that we can hold a line without needing to shout about it." } },
       choices = {
         { text = "I'll stand at the front, and set an example.", next = "BACK", reply = "Good, the men will follow someone who goes first, and the Horde will see that the Alliance doesn't hide behind its banners.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I didn't come to impress the Horde. I came to fight.", next = "BACK", reply = "Fair enough, soldier, and the fighting's plenty out there, so go and show them how the Alliance does it.", fx = { align = { order = -1 } } },
+        { text = "I didn't come to impress the Horde. I came to fight.", next = "BACK", reply = "Then there's plenty of fighting out there, soldier, so go and show them how the Alliance does it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -583,7 +583,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "There's a truce, and I keep it, because the silithid don't care whose banner they're tearing down. But every time Krug's warriors come back from the hives with more kills than mine, I hear about it, and I'd sooner my soldiers did the talking." } },
       choices = {
-        { text = "We fight the swarm side by side. Keep the truce.", next = "BACK", reply = "That's the right answer, and I'll keep it, even when Krug's grunts are crowing about their tallies at supper.", fx = { align = { honor = 1 } } },
+        { text = "We fight the swarm side by side. Keep the truce.", next = "BACK", reply = "Right answer, and I'll keep it, even when Krug's grunts are crowing about their tallies at supper.", fx = { align = { honor = 1 } } },
         { text = "Let our kills speak louder than theirs. Pride matters too.", next = "BACK", reply = "I'll grant you that, and if our kills outnumber theirs this week, I'll buy the drinks at the Oasis.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -613,8 +613,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Slowly, and bloodily, and the Horde's not helping as much as they claim. But we hold the line, and every mage who comes to Silithus is one more reason the bugs stay in their hives." } },
       choices = {
-        { text = "I'll fight at your side. The line will hold.", next = "BACK", reply = "Then the line will hold, and I'll put you on the left flank, where the bugs come thickest after dusk.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The Horde's doing more than you think.", next = "BACK", reply = "Maybe so, and I'll grant Krug's grunts fight hard, but I'd like to see them do it closer to our lines.", fx = { align = { order = -1 } } },
+        { text = "I'll fight at your side. The line will hold.", next = "BACK", reply = "The line will hold, and I'll put you on the left flank, where the bugs come thickest after dusk.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Horde's doing more than you think.", next = "BACK", reply = "I'll grant Krug's grunts fight hard, but I'd like to see them do it closer to our lines.", fx = { align = { order = -1 } } },
         { text = "I'll see where I'm needed.", next = "BACK" },
       },
     },

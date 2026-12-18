@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_gems", when = { questActive = TODO_QUEST("The Burning of Spirits") }, text = "Activate the gem only when they are close to death, or it will be useless. I made the magic simple; do not make it difficult." },
     { id = "g_corrupter", when = { questActive = TODO_QUEST("The Corrupter") }, text = "The demon who signed that contract, Lord Azrethoc, is still out there. Find him before the Blade binds another warlock to him." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Corrupter") }, text = "Azrethoc is gone, and the Blade has lost the hand that held its leash. They will not understand what they have lost, which is the pleasing part." },
-    { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, and though the dead do not notice time as you do, I noticed your absence, which should flatter you." },
+    { id = "g_away", when = { away = 14 }, text = "It has been {away}, and though the dead do not notice time as you do, I noticed your absence, which should flatter you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown more dangerous since we first spoke. Good; Desolace rewards nothing else." },
   },
 

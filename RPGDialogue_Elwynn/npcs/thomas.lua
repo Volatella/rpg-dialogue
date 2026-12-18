@@ -92,7 +92,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That {pet} has a nose for water, I'd guess. If it shies at the shore, believe it, and pull back." },
       },
       choices = {
-        { text = "I'll follow the tracks and find your men.", next = "BACK", reply = "Good, and you'll have better eyes for it than any guard I've got. Follow the prints to the water and see where they lead.", fx = { align = { honor = 1 } } },
+        { text = "I'll follow the tracks and find your men.", next = "BACK", reply = "You'll have better eyes for it than any guard I've got. Follow the prints to the water and see where they lead.", fx = { align = { honor = 1 } } },
         { text = "I'll follow them, but I'll not risk my beast.", next = "BACK", reply = "Your beast, your choice, and I'll not argue with it. Just look as far as you're willing, because every bit helps.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -154,7 +154,7 @@ P:NPC {
           reply = "I'll hold you to that, citizen. The murlocs at Stone Cairn Lake could use counting, and I could use the report.",
           fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "It isn't my weight, guard. I've my own to carry.", next = "BACK",
-          reply = "Fair enough, and I'll not ask it of you. Keep to the road, then, and if you see anything in the east, you tell me first.",
+          reply = "I understand, and I'll not ask it of you. Keep to the road, then, and if you see anything in the east, you tell me first.",
           fx = { align = { honor = -1 } } },
         { text = "Carry on, guard.", next = "END" },
       },

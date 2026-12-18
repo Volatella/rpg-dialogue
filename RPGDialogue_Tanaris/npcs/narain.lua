@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_default", text = "Narain Soothfancy, at your service! Retired engineer and master soothsayer! I can tell your future before it even happens!" },
     { id = "g_back", when = { metBefore = true }, text = "Don't tell me! You've come back! Ha, I knew it, I saw it in the tea leaves, or possibly the coffee." },
     { id = "g_envelope", text = "<Narain holds an unopened envelope to his forehead.> What is... mmmm... velvet! Am I right?" },
-    { id = "g_away", when = { away = 30 }, text = "You've been away {away}, which I predicted, more or less, give or take {away}." },
+    { id = "g_away", when = { away = 30 }, text = "Away {away}, which I predicted, more or less, give or take {away}." },
   },
 
   notice = {

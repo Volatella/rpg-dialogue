@@ -407,9 +407,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Doctor {name}, welcome back to Horde Trauma! Wash your hands and come in, for you're the one colleague I'm always glad to see." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Are you bleeding, or are you simply in the way? Either way, keep your hands off my instruments." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "My tent again. Are you bleeding, or are you simply in the way? Either way, keep your hands off my instruments." },
     { id = "g_default", text = "Greetings, {name}. I am Doctor Gregory Victor, head trauma surgeon of Horde Trauma. Are you bleeding, or are you here to learn?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and walking upright. Excellent, that's one fewer patient cluttering up my tent." },
+    { id = "g_back", when = { metBefore = true }, text = "Walking upright, I see. Excellent, that's one fewer patient cluttering up my tent." },
     { id = "g_doctor", when = { questDone = Q_TRIAGE }, text = "Doctor {name}, welcome back to Horde Trauma. Wash your hands before you touch anything." },
   },
 
@@ -458,7 +458,7 @@ P:NPC {
     dv_en_ours = {
       lines = { { id = "dv_en_ours_l", text = "Our own do come first, and if the tent is full, the footman waits outside with the crows. But an empty cot and a bleeding man is a sum even a grunt can do, and I am rather better at sums than most grunts." } },
       choices = {
-        { text = "Fair. First our own, then the rest.", next = "BACK", reply = "That is triage, and you have just passed the first lesson.", fx = { affinity = 1 } },
+        { text = "Fair. First our own, then the rest.", next = "BACK", reply = "Triage, exactly, and you have just passed the first lesson.", fx = { affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -609,7 +609,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' I kept the fattest sausages under the cloth for ye, for I knew ye'd come sniffin'." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my best customer, an' I kept the fattest sausages under the cloth for ye, for I knew ye'd come sniffin'." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy yer supper an' eat it somewhere I cannae see ye." },
     { id = "g_default", text = "Hungry? Course ye are, for everyone in this camp's hungry, so step up an' let's see what I've got left." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more! I knew ye would, my sausages have that effect." },
@@ -651,7 +651,7 @@ P:NPC {
     nj_cl_wall = {
       lines = { { id = "nj_cl_wall_l", text = "My mam said the same, an' she hung it over the hearth for three years after Grandda passed. Then the meat went bad for want o' a proper cut, an' she took it down herself. Still, I'll hang it up when I'm done, an' no' a day before." } },
       choices = {
-        { text = "That seems a fair bargain.", next = "BACK", reply = "Fair enough, an' the cleaver hasnae complained yet.", fx = { affinity = 1 } },
+        { text = "That seems a fair bargain.", next = "BACK", reply = "Aye, fair it is, an' the cleaver hasnae complained yet.", fx = { affinity = 1 } },
         { text = "Let's leave it there. Something else.", next = "BACK" },
       },
     },
@@ -1015,7 +1015,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My quickest customer, and I am glad of it, because you pay quickly and you do not waste my time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy what you need, and step aside for the next in line." },
     { id = "g_default", text = "Thread, dye, flux, salt. Buy something or step aside, because there's a line behind you." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. What did you run out of this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Empty pouches again? What did you run out of this time?" },
   },
 
   notice = {

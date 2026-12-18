@@ -107,7 +107,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Satyrs in the trees, cultists at Jaedenar, and things in the corrupted streams that were once fish. A druid learns to walk without being heard here, and I'd guess you learned that long ago, so you'll fare better than most of my students." } },
       choices = {
-        { text = "Then I'll watch your students' backs while I'm here.", next = "BACK", reply = "Thank you, and they'll be safer for it, though they'll never know you were there. I'll know, and that will do.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll watch your students' backs while I'm here.", next = "BACK", reply = "They'll be safer for it, though they'll never know you were there. I'll know, and that will do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll look after myself. Your students can manage.", next = "BACK", reply = "Perhaps they can, and perhaps not, but I'm glad you'll at least come home. Felwood takes the careless first.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -137,7 +137,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Sometimes, if the sickness hasn't gone deep, and I've seen a wolf from the south recover after a week of drinking here. Let {pet} drink first, before you, so it knows the taste of clean water. It may need to remember it out there." },
       },
       choices = {
-        { text = "Then I'll bring only the ones worth saving, and quietly.", next = "BACK", reply = "Thank you, and quietly is the right word. If the Sentinels see a line of hunters at the well, they'll close it.", fx = { align = { order = 1 } } },
+        { text = "Then I'll bring only the ones worth saving, and quietly.", next = "BACK", reply = "Quietly is the right word. If the Sentinels see a line of hunters at the well, they'll close it.", fx = { align = { order = 1 } } },
         { text = "If it heals beasts, it should be used, not hoarded.", next = "BACK", reply = "It is used, every day, by the forest that's left. If it runs dry, there'll be nothing to share at all.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -205,7 +205,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" },
           text = "You've reached the last clean moonwell, hunter. Let your beast drink, if it will." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I've watched Felwood rot from the fel your kind trades in. Say your piece quietly, and stay clear of the well." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back again, and the well still clean. Speak, then." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You return, and the well still clean. Speak, then." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "The last clean moonwell in Felwood rippled when you came near it. Keep your fire to yourself, please." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
@@ -269,7 +269,7 @@ P:NPC {
         { id = "wy_default", text = "They learn to hear the forest without weeping at it, which takes most of a year. I'm never sure whether I've taught them strength or only taught them to stop feeling." },
       },
       choices = {
-        { text = "A healer has to bear the pain. That is strength.", next = "BACK", reply = "Thank you, that's the answer I hope for on my better nights. I'll tell the young ones you said it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A healer has to bear the pain. That is strength.", next = "BACK", reply = "That's the answer I hope for on my better nights. I'll tell the young ones you said it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them weep. A druid who stops feeling is lost.", next = "BACK", reply = "That's my fear too, and I'll keep your words in mind. I'd rather have a student in tears than one who's stopped noticing.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

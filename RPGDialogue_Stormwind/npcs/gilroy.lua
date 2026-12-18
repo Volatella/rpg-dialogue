@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "Milton's right. Books belong on shelves.", next = "BACK", reply = "He'll be delighted to hear it, and insufferable at supper. Do me the kindness of not telling him which of us you sided with.", fx = { align = { order = 1 } } },
-        { text = "You're right. Learning is for living people.", next = "BACK", reply = "Thank you, and I'll quote you at Milton next week, though he'll only say the living ought to read more carefully before they cast.", fx = { align = { order = -1 } } },
+        { text = "You're right. Learning is for living people.", next = "BACK", reply = "Well put, and I'll quote you at Milton next week, though he'll only say the living ought to read more carefully before they cast.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

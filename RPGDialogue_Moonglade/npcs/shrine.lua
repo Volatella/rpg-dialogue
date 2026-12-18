@@ -98,7 +98,7 @@ P:NPC {
         { id = "pb_default", text = "Rarely, and never for long. I've seen an orc and a night elf glare at each other across this water for an hour and then walk away, and I respected them both more for the walking than I would have for the fight." },
       },
       choices = {
-        { text = "Neutral ground matters. Keep it sacred.", next = "BACK", reply = "It is sacred, and the Keeper would say so more gently than I do. Every quarrel left at that water's edge is one less grave in Ashenvale.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Neutral ground matters. Keep it sacred.", next = "BACK", reply = "Sacred it is, and the Keeper would say so more gently than I do. Every quarrel left at that water's edge is one less grave in Ashenvale.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Peace imposed by blades isn't really peace.", next = "BACK", reply = "Perhaps it isn't, but I've never had to draw my blade here, and that's the point of carrying it. A peace that holds is worth more than one that's pure.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

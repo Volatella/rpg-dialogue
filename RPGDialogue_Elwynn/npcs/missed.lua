@@ -1541,7 +1541,7 @@ P:NPC {
         { id = "q7_fear_l0", text = "Terribly, though I'd been a teacher and thought nothing could frighten me after a room of nine-year-olds. And you, when you came up this road, were you frightened?" },
       },
       choices = {
-        { text = "Yes. I still am, a little.", next = "q7_fear2", fx = { trait = { kind = 1 } }, reply = "Thank you for saying so. Most of them won't, and I can see it anyway." },
+        { text = "Yes. I still am, a little.", next = "q7_fear2", fx = { trait = { kind = 1 } }, reply = "Most of them won't say so, and I can see it anyway." },
         { text = "Not at all.", next = "q7_fear2", fx = { trait = { brave = 1 } }, reply = "Either very brave or very new, and I hope it's the first." },
         { text = "I was too tired to be frightened.", next = "q7_fear2", when = { race = { "Dwarf", "Gnome", "NightElf" } }, reply = "A long road behind you, then, and a strange one. You've done well to get here." },
       },

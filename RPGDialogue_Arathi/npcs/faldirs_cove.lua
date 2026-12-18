@@ -233,7 +233,7 @@ P:NPC {
         { id = "os_default", text = "Every copper, if the Professor's machine finds anything worth finding. I'll pay them out of my own two shares if I have to, though you'll not tell my crew I said that, or they'll want theirs doubled." },
       },
       choices = {
-        { text = "The code's the code. Pay them in full, Captain.", next = "BACK", reply = "That's the spirit! I'll count it out on the beach where the whole crew can watch, every copper of it.", fx = { align = { order = 1 } } },
+        { text = "The code's the code. Pay them in full, Captain.", next = "BACK", reply = "Aye, the code holds! I'll count it out on the beach where the whole crew can watch, every copper of it.", fx = { align = { order = 1 } } },
         { text = "Codes are for fair weather. Look after your own first.", next = "BACK", reply = "My own crew is the code, matey, and they'd know if I bent it. I'll pay, and grumble while I do.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -337,7 +337,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Sit by the fire, friend, for ye've done right by my boys, an' that's more than the sea ever did." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Argh, it's you. Sit if ye want, the fire's free, but dinnae ask me how I'm keepin', an' dinnae ask twice." },
     { id = "g_default", text = "Argh, sit if ye want, the fire's free. Just don't ask me how I'm keepin'." },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Drowned Sorrows") }, metBefore = true }, text = "Back again. The naga were singin' in the water last night, an' I didnae sleep." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Drowned Sorrows") }, metBefore = true }, text = "Och, it's you. The naga were singin' in the water last night, an' I didnae sleep." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' the sea's still out there laughin' at me. Sit down, then." },
     { id = "g_active", when = { questActive = TODO_QUEST("Drowned Sorrows") }, text = "The Daggerspine raiders an' sorceresses are out along the shore. Kill them for my boys." },
   },
@@ -488,7 +488,7 @@ P:NPC {
       },
       choices = {
         { text = "The code's what makes a fleet. You were right to follow it.", next = "BACK", reply = "Aye, it is, an' I'd follow it again, even wi' the sea comin' over the rail. That's what a captain does.", fx = { align = { order = 1 } } },
-        { text = "A code that drowns good sailors is a bad code.", next = "BACK", reply = "Maybe so, an' I've wondered it myself on the long nights. But I'll no' be the captain who broke it.", fx = { align = { order = -1 } } },
+        { text = "A code that drowns good sailors is a bad code.", next = "BACK", reply = "Mebbe, an' I've wondered it myself on the long nights. But I'll no' be the captain who broke it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

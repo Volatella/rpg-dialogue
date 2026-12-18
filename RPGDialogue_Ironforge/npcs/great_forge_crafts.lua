@@ -109,7 +109,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It's the oldest workin' fire in the world, an' I've never once called it alive. But I've worked it since I was a lad, an' there's days it draws hot an' eager an' days it sulks, an' I'll no' pretend that's only the bellows. If ye tell me there's somethin' in there listenin', I might just believe ye." } },
       choices = {
-        { text = "It's the Titans' gift. Tend it the way they meant.", next = "BACK", reply = "That's the way my old master put it, an' I've kept tae it, so I'll take that as a sign ye've more sense than most who stand at this anvil.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "It's the Titans' gift. Tend it the way they meant.", next = "BACK", reply = "My old master put it just so, an' I've kept tae it, so I'll take that as a sign ye've more sense than most who stand at this anvil.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It's alive, Bengus. Treat it as a partner, not a tool.", next = "BACK", reply = "Partner, is it? Well, I'll no' say it out loud in front o' the apprentices, but some mornin's I do bid it good day before I start.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The mountain's held this fire since before my grandfather's grandfather, an' it hasnae complained once. Stone an' flame are old friends, an' the forge is only the place where they meet." } },
       choices = {
-        { text = "Then the forge honors the mountain. I can respect that.", next = "BACK", reply = "It does! Most druids look at the Great Forge like it's a wound in the rock.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then the forge honors the mountain. I can respect that.", next = "BACK", reply = "It does, aye! Most druids look at the Great Forge like it's a wound in the rock.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Mountains don't complain. That doesn't mean they don't suffer.", next = "BACK", reply = "Maybe they don't, an' I'll think on it, but if the mountain's sufferin', it's been sufferin' quietly for a very long time.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every warrior should know enough tae mend a buckle an' straighten a notch, for the battlefield's a long way from the Great Forge. Ye'll no' be a smith in a week, but ye'll stop bringin' me shields wi' holes in them that a wee bit o' rivetin' would've saved." } },
       choices = {
         { text = "I'll learn to mend my own gear, then.", next = "BACK", reply = "Come back when ye've bent yer first buckle straight. I'll want tae see if ye did it right or just did it.", fx = { align = { order = 1 } } },
-        { text = "I'll fight, and leave the mending to smiths.", next = "BACK", reply = "Fair enough, but the smiths will be a long way off when yer strap breaks in the middle o' a fight, so think on it.", fx = { align = { order = -1 } } },
+        { text = "I'll fight, and leave the mending to smiths.", next = "BACK", reply = "Yer choice, but the smiths will be a long way off when yer strap breaks in the middle o' a fight, so think on it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -139,7 +139,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Now an' then, though the gunsmiths do the fine work; I make the steel an' they make it sing. An' a collar for yer {pet}, if ye'd like one, for a good collar's just a ring o' steel that's learned some manners." },
       },
       choices = {
-        { text = "I'll trust Great Forge steel over any other.", next = "BACK", reply = "That's the right answer, an' ye'll be hittin' horns at three hundred paces in no time, if yer eye's as good as yer sense.", fx = { align = { order = 1 } } },
+        { text = "I'll trust Great Forge steel over any other.", next = "BACK", reply = "Right answer! Ye'll be hittin' horns at three hundred paces in no time, if yer eye's as good as yer sense.", fx = { align = { order = 1 } } },
         { text = "Any barrel will do if the hand is steady.", next = "BACK", reply = "Steady hand, aye, that's half o' it, but a poor barrel will waste the other half, so dinnae skimp where it counts.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn patience at the forge.", next = "BACK", reply = "Patience at the forge is patience in a fight. Ye'll be a fine rogue for it, an' maybe even a fair smith.", fx = { align = { order = 1 } } },
-        { text = "I'll buy my blades, not make them.", next = "BACK", reply = "Fair enough, but ye'll be buyin' from me, so ye'll be buyin' patience anyway, only ye'll be payin' for it.", fx = { align = { order = -1 } } },
+        { text = "I'll buy my blades, not make them.", next = "BACK", reply = "Buy them, then, but ye'll be buyin' from me, so ye'll be buyin' patience anyway, only ye'll be payin' for it.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -246,7 +246,7 @@ P:NPC {
         { id = "fh_default", text = "I'm humble about the fire, {g:lad|lass}, no' about what I make wi' it. Any dwarf can stand beside the Great Forge, but it takes a smith tae turn its heat intae a blade that'll hold an edge in Blackrock." },
       },
       choices = {
-        { text = "Craft beats any gift of nature, given a hot forge.", next = "BACK", reply = "That's the way! I'll make a smith o' ye yet, if ye can stand the heat an' my temper both.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Craft beats any gift of nature, given a hot forge.", next = "BACK", reply = "Har, there's a smith's heart! I'll make a smith o' ye yet, if ye can stand the heat an' my temper both.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Without the fire, your craft is nothing.", next = "BACK", reply = "Without the fire, aye, but without the smith, the fire's just a very warm room, so we'll call it an honest partnership.", fx = { align = { order = -1 } } },
       },
     },
@@ -397,7 +397,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The old hands say so, an' the old hands are the ones still alive, so I listen. Deepmountain Minin' has taught for generations that a creakin' tunnel's only settlin', but I've lost good diggers who believed it. If the stone talks tae ye, I'd sooner ye taught my students tae hear it than I taught them tae ignore it." } },
       choices = {
-        { text = "A miner should never jump another's claim, however rich the vein.", next = "BACK", reply = "That's the first rule o' Deepmountain, an' the one I'd carve over the door if carvin' did any good.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A miner should never jump another's claim, however rich the vein.", next = "BACK", reply = "First rule o' Deepmountain, that, an' the one I'd carve over the door if carvin' did any good.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Whoever swings first owns the vein. That's how tunnels work.", next = "BACK", reply = "That's how tunnel fights start, an' I've buried dwarves over less.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Keep Deepmountain's methods, and add the listening on top.", next = "BACK", reply = "I'd do the same, an' it's what I've told the lads, for the old teachin' kept them alive an' the listenin' might keep them alive longer.", fx = { align = { order = 1 } } },
         { text = "Throw out the old teaching. Listen to the stone first.", next = "BACK", reply = "Bold, an' maybe right, but Deepmountain's way has kept generations o' miners alive, so I'll no' throw it out tomorrow.", fx = { align = { order = -1 } } },
@@ -408,7 +408,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Aye, when the rock tells me it'll come down on my head, which is the mountain's way o' sayin' no. The rest o' the time the ore's there tae be taken, an' I'll no' apologise for takin' it." } },
       choices = {
-        { text = "Take what you need, and listen when the rock speaks.", next = "BACK", reply = "That's the way o' it. I'll no' apologise for the takin', but I'm always listenin' for the rock's complaint.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Take what you need, and listen when the rock speaks.", next = "BACK", reply = "Aye, the rock does speak. I'll no' apologise for the takin', but I'm always listenin' for its complaint.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "The earth isn't yours to empty, however rich the seam.", next = "BACK", reply = "Maybe no', but Ironforge needs iron tae live, an' I'd rather take it carefully than let the troggs take it carelessly.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -603,7 +603,7 @@ P:NPC {
         { text = "A cook should never pass off spoiled meat, however good the sauce.", next = "BACK", reply = "Never, an' I'll swear it on my ladle, for a cook's word is what keeps the Kettle full.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Enough pepper hides anything. Nobody needs to know what's underneath.", next = "BACK", reply = "Out o' my kitchen wi' that talk, though I'll admit my brother's said the same after a pint.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Saying a word to the fire is only good manners.", next = "BACK", reply = "I thought so too, an' I've started doin' it myself, an' my bread's never burned since, though that might be the new oven.", fx = { align = { honor = 1 } } },
-        { text = "The fire doesn't care. Just don't burn the meat.", next = "BACK", reply = "Fair enough, an' I'll keep the meat safe, but I'll still mutter at the fire now an' then, just tae keep it in good humour.", fx = { align = { honor = -1 } } },
+        { text = "The fire doesn't care. Just don't burn the meat.", next = "BACK", reply = "I'll keep the meat safe, but I'll still mutter at the fire now an' then, just tae keep it in good humour.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -632,8 +632,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Boar from Dun Morogh, for it's lean an' sweet, an' bear when ye can get it, for it's rich enough tae feed a family. Yer {pet} would eat well too, if ye'd learn a bit o' cookin', for a beast likes a warm meal as much as any dwarf." },
       },
       choices = {
-        { text = "I'll take only what the pot needs.", next = "BACK", reply = "That's the way, an' ye'll be welcome at my kettle any day, for a hunter who respects the pot respects the cook.", fx = { align = { honor = 1 } } },
-        { text = "I'll take all I can, and sell what's left over.", next = "BACK", reply = "Fair enough, an' I'll buy what ye bring, but I'd hate tae see Dun Morogh run out o' boar before the next winter.", fx = { align = { honor = -1 } } },
+        { text = "I'll take only what the pot needs.", next = "BACK", reply = "Good. Ye'll be welcome at my kettle any day, for a hunter who respects the pot respects the cook.", fx = { align = { honor = 1 } } },
+        { text = "I'll take all I can, and sell what's left over.", next = "BACK", reply = "I'll buy what ye bring, but I'd hate tae see Dun Morogh run out o' boar before the next winter.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -660,7 +660,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every week, for Nissa Firestone, who teaches first aid, sends down orders for broth, an' I make it the way my mother did, wi' bones an' barley an' nothin' fancy. Nissa says it does as much as her bandages, but she'll never say it in front o' her students." } },
       choices = {
         { text = "Feeding the sick is holy work, Daryl. Keep doing it.", next = "BACK", reply = "I will. Nissa says it does as much good as her bandages, an' I never argue wi' Nissa about anythin'.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Broth is broth. Healing is the priests' work, not the cook's.", next = "BACK", reply = "Maybe so, but broth's the first healin' my mother ever gave me, an' I'll go on makin' it whether the priests approve or no'.", fx = { align = { light = -1 } } },
+        { text = "Broth is broth. Healing is the priests' work, not the cook's.", next = "BACK", reply = "Ye may say so, but broth's the first healin' my mother ever gave me, an' I'll go on makin' it whether the priests approve or no'.", fx = { align = { light = -1 } } },
         { text = "Teach me a recipe instead.", next = "BACK" },
       },
     },
@@ -668,8 +668,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Somethin' that sticks tae yer ribs, like boar an' barley stew, an' plenty o' it, for a paladin on an empty stomach is just a very heavy dwarf. I'll teach ye how tae make it, an' ye'll thank me in the Wetlands." } },
       choices = {
-        { text = "I'd share it with the soldiers marching beside me.", next = "BACK", reply = "That's the right answer, an' I'll teach ye tae make enough for the whole column, for a paladin who feeds their soldiers leads them well.", fx = { align = { honor = 1 } } },
-        { text = "A paladin's strength comes first. I'll eat my fill before sharing.", next = "BACK", reply = "Fair enough, for an empty paladin's no use tae anyone, but mind ye leave a bowl for the lads at the back.", fx = { align = { honor = -1 } } },
+        { text = "I'd share it with the soldiers marching beside me.", next = "BACK", reply = "Right answer, an' I'll teach ye tae make enough for the whole column, for a paladin who feeds their soldiers leads them well.", fx = { align = { honor = 1 } } },
+        { text = "A paladin's strength comes first. I'll eat my fill before sharing.", next = "BACK", reply = "Aye, eat up, for an empty paladin's no use tae anyone, but mind ye leave a bowl for the lads at the back.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Daryl?", next = "BACK" },
       },
     },
@@ -739,7 +739,7 @@ P:NPC {
       },
       choices = {
         { text = "A good meal is worth sharing with the whole company.", next = "BACK", reply = "Now ye're talkin' like a cook! A shared meal is a full company, an' a full company comes home more often than an empty one.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I'll keep the best food for myself.", next = "BACK", reply = "Fair enough, but ye'll find a company that eats together fights together, an' ye might want them on yer side someday.", fx = { align = { honor = -1 } } },
+        { text = "I'll keep the best food for myself.", next = "BACK", reply = "Keep it, then, but ye'll find a company that eats together fights together, an' ye might want them on yer side someday.", fx = { align = { honor = -1 } } },
       },
     },
 
@@ -808,7 +808,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I knew ye had the taste for it, an' I've been tellin' Daryl so all week." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Here's my taster! I knew ye had the taste for it, an' I've been tellin' Daryl so all week." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Spices are spices, an' I'll sell ye yer salt. But I'll weigh it in front o' ye, so neither of us has cause tae complain." },
     { id = "g_default", text = "Spices, salt an' recipes, all at honest prices, whatever my brother's told ye." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more spice? I knew ye'd get the taste for it." },
@@ -847,7 +847,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Daryl will tell ye otherwise, but Daryl puts nutmeg in everythin'. A warrior on the march eats the same boar every night, an' a pinch o' the right spice turns it from a chore intae a reason tae come home." } },
       choices = {
-        { text = "Salt's enough for me. I'll not waste coin on spice.", next = "BACK", reply = "Fair enough, an' salt's honest, but ye'll be eatin' the same boar every night, an' ye'll come back for a pinch o' somethin' eventually.", fx = { align = { order = 1 } } },
+        { text = "Salt's enough for me. I'll not waste coin on spice.", next = "BACK", reply = "Salt's honest, but ye'll be eatin' the same boar every night, an' ye'll come back for a pinch o' somethin' eventually.", fx = { align = { order = 1 } } },
         { text = "Give me the spice. A soldier deserves a little joy.", next = "BACK", reply = "Ha, that's the spirit, an' I'll find ye a wee pouch that'll make every supper on the march a celebration.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -859,7 +859,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Mild spices an' a pinch o' salt, an' no' a grain more, for boar's got its own flavour if ye let it. Yer {pet} would like a bit o' seasonin' too, I'd wager, though most beasts are happy wi' what ye kill raw." },
       },
       choices = {
-        { text = "Keep it simple. Let the meat speak for itself.", next = "BACK", reply = "That's the way. Ye'll taste the boar as it ought tae be, which is more than Daryl's students ever do.", fx = { align = { order = 1 } } },
+        { text = "Keep it simple. Let the meat speak for itself.", next = "BACK", reply = "Simple, aye. Ye'll taste the boar as it ought tae be, which is more than Daryl's students ever do.", fx = { align = { order = 1 } } },
         { text = "Drown it in spice. The more the better.", next = "BACK", reply = "Ha, ye'd get on wi' my brother, then, an' I'll sell ye the nutmeg, but I'll no' be eatin' at yer fire.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -881,7 +881,7 @@ P:NPC {
       },
       choices = {
         { text = "My coin's honestly earned, Emrul. You've nothing to fear.", next = "BACK", reply = "I'll take ye at yer word. I've no' the time tae ask where every copper's been anyway.", fx = { align = { light = 1 } } },
-        { text = "Where my gold came from is none of your business.", next = "BACK", reply = "Fair enough, an' I'll no' ask, but I'll count it twice before I take it, for coin from strange places sometimes comes back for itself.", fx = { align = { light = -1 } } },
+        { text = "Where my gold came from is none of your business.", next = "BACK", reply = "I'll no' ask, but I'll count it twice before I take it, for coin from strange places sometimes comes back for itself.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -958,7 +958,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair prices are a duty to your customers.", next = "BACK", reply = "They are. But fair includes the caravan's wages, an' caravans dinnae come cheap through the Wetlands.", fx = { align = { honor = 1 } } },
-        { text = "Charge what they'll pay. That's business.", next = "BACK", reply = "That's the trade, aye, an' I'll no' pretend otherwise, but dinnae tell Daryl ye agreed wi' me, or he'll stop speakin' tae ye.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Charge what they'll pay. That's business.", next = "BACK", reply = "Business is business, aye, an' I'll no' pretend otherwise, but dinnae tell Daryl ye agreed wi' me, or he'll stop speakin' tae ye.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
 
@@ -1012,7 +1012,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' wi' clean bandages this time, I'd wager. Sit down; it's always a pleasure teachin' ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll teach ye tae bind a wound, for I'd let nobody bleed for want o' learnin'. That's as far as my kindness goes today." },
     { id = "g_default", text = "Sit down if ye're bleedin', an' stand if ye're no'. Which is it?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' still in one piece, I see. Good, keep it that way." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. Good, keep it that way." },
   },
 
   notice = {
@@ -1028,10 +1028,10 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Aye, an' gladly, though I'm a physician first an' a believer second. A bandage I understand: clean it, bind it, keep it dry. What the priests do I've stopped askin' about, an' what ye do I havenae even begun tae ask, but a soldier doesnae care where the healin' comes from, so long as it comes." } },
       choices = {
-        { text = "A healer should treat friend and foe alike, without asking questions.", next = "BACK", reply = "That's the oath I took, an' I've stitched up dwarves I'd no' share a table wi'.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A healer should treat friend and foe alike, without asking questions.", next = "BACK", reply = "The very oath I took, an' I've stitched up dwarves I'd no' share a table wi'.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Bandages are dear. Save them for those who can repay you.", next = "BACK", reply = "Then ye'll never make a physician, for the ones who cannae pay bleed just the same.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Healing is healing. I'll stand beside your bandages gladly.", next = "BACK", reply = "I'll be glad o' ye. A shaman an' a roll o' linen together have saved more dwarves than either alone.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Bandages are for those without a better gift.", next = "BACK", reply = "Maybe so, but a gift runs out, an' linen doesnae, an' I've seen gifted healers bleed out for want o' a simple bandage.", fx = { align = { light = -1 } } },
+        { text = "Bandages are for those without a better gift.", next = "BACK", reply = "Happen so, but a gift runs out, an' linen doesnae, an' I've seen gifted healers bleed out for want o' a simple bandage.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1049,7 +1049,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every warrior should, for ye're the one standin' in front when the trogg's club comes down, an' the priest's usually standin' behind ye. A good bandage won't make ye whole, but it'll keep ye on yer feet long enough tae get somewhere that can." } },
       choices = {
         { text = "I'll learn it, and bandage others before myself.", next = "BACK", reply = "The ones ye bandage will watch yer back for the rest o' their lives. That's worth more than any medal.", fx = { align = { honor = 1 } } },
-        { text = "I'll learn it to keep myself standing first.", next = "BACK", reply = "Fair enough, for a warrior who falls is no use tae anyone, but dinnae forget the others once ye're standin'.", fx = { align = { honor = -1 } } },
+        { text = "I'll learn it to keep myself standing first.", next = "BACK", reply = "Sensible, for a warrior who falls is no use tae anyone, but dinnae forget the others once ye're standin'.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1272,7 +1272,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Oh yes, a good enchantment on your gloves or your bow will steady your aim better than a deep breath ever could. But your {pet} mustn't touch the enchanted rods, please, because the last beast that did glowed for a week." },
       },
       choices = {
-        { text = "I'll keep my eyes off your notes, Gimble.", next = "BACK", reply = "Thank you, that's very reassuring, and I'll stop hugging my notebook to my chest quite so tightly now.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep my eyes off your notes, Gimble.", next = "BACK", reply = "Oh, that's very reassuring, and I'll stop hugging my notebook to my chest quite so tightly now.", fx = { align = { honor = 1 } } },
         { text = "Too late. I've already memorised half of them.", next = "BACK", reply = "Oh no, you haven't, have you, because I'll have to rewrite the whole thing in cipher now, and the last cipher took a month.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1281,7 +1281,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "To steal the formulas, of course, and I keep them in a book with three locks, two of which are traps. I'll teach you fairly if you ask fairly, but I'd thank you to keep your hands out of my book." } },
       choices = {
-        { text = "I'll ask honestly, Gimble. Your formulas are safe from me.", next = "BACK", reply = "Thank you, that's very kind, and I'll teach you everything I can, so long as you never ask where the third lock is.", fx = { align = { honor = 1 } } },
+        { text = "I'll ask honestly, Gimble. Your formulas are safe from me.", next = "BACK", reply = "Splendid, then I'll teach you everything I can, so long as you never ask where the third lock is.", fx = { align = { honor = 1 } } },
         { text = "Three locks and two traps? That sounds like a challenge.", next = "BACK", reply = "Oh dear, please don't, because the traps were very expensive and I'd hate to find out they don't work on you.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1352,7 +1352,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge should be shared, not hidden.", next = "BACK", reply = "Shared? Oh dear, I shared them once, and they went missing, so I'm afraid I'll be keeping these ones very close indeed.", fx = { align = { order = -1 } } },
-        { text = "Guarding your work is only sensible.", next = "BACK", reply = "Thank you, at last someone understands, and I'll sleep much better knowing I'm not being paranoid, only sensible.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Guarding your work is only sensible.", next = "BACK", reply = "At last someone understands, and I'll sleep much better knowing I'm not being paranoid, only sensible.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
 

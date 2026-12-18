@@ -17,7 +17,7 @@ P:Pool { id = "pass_guard_stormwind", role = "guard", community = "stormwind",
     { id = "b_high", when = { minLevel = 55 }, text = "You've seen worse than Stormwind's streets, I'd wager; Light knows the Watch is glad of folk like you." },
     { id = "b_mount", when = { mounted = true }, text = "Ease that mount down through the gate, {g:sir|ma'am}; we've had three carts upended this week." },
     { id = "b_naked", when = { nearlyNaked = true }, text = "Light above, put some clothes on before the Cathedral sisters see you walking about like that." },
-    { id = "b_regular", when = { timesTalked = { min = 5 } }, text = "Back again, {name}? You're getting to be a regular sight on my rounds." },
+    { id = "b_regular", when = { timesTalked = { min = 5 } }, text = "Good to see you, {name}. You're getting to be a regular sight on my rounds." },
     { id = "b_helped", when = { word = "helped" }, text = "Word in the barracks is you've done the city some good, so walk tall, {class}." },
   } }
 
@@ -867,7 +867,7 @@ P:Pool { id = "pass_trainer_more", role = "trainer",
     { id = "b_m_patience", text = "Patience is the first lesson and the last, {class}. Everything else is in between." },
     { id = "b_m_low", when = { maxLevel = 10 }, text = "You're just starting out, I see. Everyone was green once, even me." },
     { id = "b_m_high", when = { minLevel = 55 }, text = "You've surpassed most of my students, {name}. I'm almost out of things to teach you." },
-    { id = "b_m_regular", when = { timesTalked = { min = 5 } }, text = "Back again, {name}? Your dedication is admirable, if a little exhausting." },
+    { id = "b_m_regular", when = { timesTalked = { min = 5 } }, text = "Another visit, {name}? Your dedication is admirable, if a little exhausting." },
   } }
 
 P:Pool { id = "pass_banker_more", role = "banker",

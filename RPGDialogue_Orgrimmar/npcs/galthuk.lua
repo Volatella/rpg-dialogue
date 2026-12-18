@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "Next time, I'll walk you down there myself.", next = "BACK", reply = "Would you? Then maybe I'll go, if you're there to keep my nerve up. Don't tell the other stallholders.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Keep your doubts. The loa don't need an orc's blessing.", next = "BACK", reply = "Fair enough, troll, and I'll keep them to myself. The loa have done well enough without me.", fx = { align = { light = -1 } } },
+        { text = "Keep your doubts. The loa don't need an orc's blessing.", next = "BACK", reply = "As you say, troll, and I'll keep them to myself. The loa have done well enough without me.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

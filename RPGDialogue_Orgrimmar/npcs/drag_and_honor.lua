@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "zz_isles_l", text = "I left before Zalazane took them, which I count as luck and not wisdom. My elders thought a troll who wanted to read was a troll who didn't want to hunt, and dey weren't entirely wrong." } },
       choices = {
         { text = "Do you regret it?", next = "zz_isles2" },
-        { text = "Reading has its own kind of hunting.", next = "BACK", reply = "It does, and the tracks I follow be on paper. They lead somewhere worse than any jungle." },
+        { text = "Reading has its own kind of hunting.", next = "BACK", reply = "Ya, mon, and the tracks I follow be on paper. They lead somewhere worse than any jungle." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Could someone carry it who is not Omosh?", next = "x4_name2" },
-        { text = "I'll remember the name, Orokk.", next = "BACK", reply = "Then the name lives a little longer, friend. Orokk thanks you for that." },
+        { text = "I'll remember the name, Orokk.", next = "BACK", reply = "The name lives a little longer, friend. Orokk thanks you for that." },
         { text = "That's a lonely thing. Something else.", next = "BACK" },
       },
     },
@@ -280,7 +280,7 @@ P:NPC {
       lines = { { id = "he_default", text = "There is no Omosh blood left but Orokk's, and Orokk is old. Some say a family secret should die with the family, but Orokk thinks a secret that dies is only a waste of good iron." } },
       choices = {
         { text = "Skill matters more than blood. Teach whoever is worthy.", next = "BACK", reply = "Orokk thinks the same, but Orokk's fathers would not. Perhaps you'll help Orokk find someone worthy.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "A family's secrets belong to the family.", next = "BACK", reply = "Then the secret dies with Orokk, and so do twenty generations of good iron. Orokk does not like that ending.", fx = { align = { order = 1 } } },
+        { text = "A family's secrets belong to the family.", next = "BACK", reply = "So the secret dies with Orokk, and so do twenty generations of good iron. Orokk does not like that ending.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
       },
       choices = {
         { text = "Grass? That's his name?", next = "x4_names2" },
-        { text = "Those are good tauren names.", next = "BACK", reply = "Thank you! I picked every one of them myself." },
+        { text = "Those are good tauren names.", next = "BACK", reply = "You are kind! I picked every one of them myself." },
         { text = "I can't keep track of them all. Something else.", next = "BACK" },
       },
     },

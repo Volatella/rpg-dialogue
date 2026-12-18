@@ -339,7 +339,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Zara's been watching the door all week, and I suspect she was waiting for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep off the fresh paving, say what you need, and then be on your way." },
     { id = "g_default", text = "Good day. Mind the fresh paving." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the street's had two new stretches of paving in that time. Mind them, please, for they're still fresh." },
+    { id = "g_away", when = { away = 14 }, text = "It's been {away} since you walked this way, and the street's had two new stretches of paving in that time. Mind them, please, for they're still fresh." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Word is you've been kind to someone in the city. These streets are coming back slowly, and a kind word helps them along." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the Path, are you? Mind the third stone past the lamp post, for it rocks, and I've reported it twice." },
   },

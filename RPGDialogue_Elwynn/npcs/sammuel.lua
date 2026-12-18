@@ -43,7 +43,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Something chose you, I think. The Light chooses some and others are chosen differently, and I pray for all of them." } },
       choices = {
-        { text = "A paladin's strength comes from his oath, faithfully kept.", next = "BACK", reply = "It does. Break the oath, and you'll find the Light grows quiet around you.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A paladin's strength comes from his oath, faithfully kept.", next = "BACK", reply = "Just so. Break the oath, and you'll find the Light grows quiet around you.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "An oath is only words; strength is what matters.", next = "BACK", reply = "Strength fails too, child. You've not yet stood in the Light when words were all you had.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then pray for me too, Brother. I'll gladly take it.", next = "BACK", reply = "Gladly, and every morning, by name. Whatever chose you, I hope it chose well.", fx = { align = { light = 1 } } },
         { text = "I chose myself, Brother. No one chose me.", next = "BACK", reply = "Perhaps you did, and that takes its own kind of courage. I'll pray for you all the same, if you'll allow it.", fx = { align = { light = -1 } } },

@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Oftener than I'd like and fewer than you'd think, but every one of them is a name in my book with no mark beside it. I read those names over at night, so I don't forget them." } },
       choices = {
         { text = "Their families deserve to know what happened.", next = "BACK", reply = "When I can tell them, I do. Most times I can't.", fx = { align = { light = 1 } } },
-        { text = "Some people simply aren't meant for the woods.", next = "BACK", reply = "Maybe so, but the woods don't care who's meant for them. Remember that.", fx = { align = { light = -1 } } },
+        { text = "Some people simply aren't meant for the woods.", next = "BACK", reply = "Meant or not, the woods don't care who's meant for them. Remember that.", fx = { align = { light = -1 } } },
       },
     },
     worst = {
@@ -163,7 +163,7 @@ P:NPC {
     third = "{name} met Watcher Hutchins of the Night Watch at the Duskwood crossroads.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! That's twice now you've chosen our cheerful little forest, {class}, and I'm starting to take it personally, in a good way." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Twice now you've chosen our cheerful little forest, {class}, and I'm starting to take it personally, in a good way." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I keep the spirits up around here, {class}, but even I've got my limits." },
     { id = "g_default", text = "Evening, {class}, though it's always evening in Duskwood, so that's an easy guess. What brings you to our cheerful little forest?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! You must like it here, which makes you either brave or a bit cracked." },
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "A watcher should treat strangers fairly, same as his own kin.", next = "BACK", reply = "My grandfather walked these streets saying the same thing. I do my best by it, though Darkshire folk always come first in my heart.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Look after your own; strangers can fend for themselves.", next = "BACK", reply = "That's the easy road, and I've been tempted by it. But strangers have bled for this town too, and they're owed the same.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Look after your own; strangers can fend for themselves.", next = "BACK", reply = "The easy road, and I've been tempted by it. But strangers have bled for this town too, and they're owed the same.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who's in charge here?", next = "ebonlocke" },
         { text = "What troubles the town most?", next = "trouble" },
         { text = "Tell me about your grandfather.", next = "xgrand" },
@@ -402,7 +402,7 @@ P:NPC {
       lines = { { id = "lo_default", text = "I'll not speak against him, he's done right by us in his way. But it's the commander who walks the roads at night and the commander who buries the Watch, and I know which Ebonlocke I'd follow into the woods." } },
       choices = {
         { text = "A leader belongs on the front line.", next = "BACK", reply = "Aye, and that's where she is. More's the pity for the lord.", fx = { align = { honor = 1 } } },
-        { text = "Lords must keep their distance to rule.", next = "BACK", reply = "Maybe so in Stormwind. Out here distance just looks like hiding.", fx = { align = { honor = -1 } } },
+        { text = "Lords must keep their distance to rule.", next = "BACK", reply = "In Stormwind, perhaps. Out here distance just looks like hiding.", fx = { align = { honor = -1 } } },
       },
     },
     trouble = {
@@ -555,7 +555,7 @@ P:NPC {
         { text = "Have you ever seen the dragons?", next = "xseen" },
         { text = "Do the night elves come here?", next = "xelves" },
         { text = "You always turn back before the grove.", next = "xturn" },
-        { text = "I'm a druid. The grove calls to me.", next = "BACK", when = { class = "DRUID" }, reply = "Then go with my blessing, but please, don't wake anything on my road. I've a long walk home." },
+        { text = "I'm a druid. The grove calls to me.", next = "BACK", when = { class = "DRUID" }, reply = "Go with my blessing, but please, don't wake anything on my road. I've a long walk home." },
         { text = "What happened when you walked into the grove?", next = "y_inside" },
         { text = "Do you have family in Darkshire?", next = "y_family" },
         { text = "You woke with leaves in your hair after the grove.", next = "e3_leaves" },
@@ -664,10 +664,10 @@ P:NPC {
     third = "{name} met Watcher Jordan of the Night Watch on the road south of Darkshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I put down another ghoul since you left, {class}, and I was hoping you'd come by so I could tell somebody." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I put down another ghoul since you left, {class}, and I was hoping you'd come by so I could tell somebody." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I don't need help with the south road, {class}, and I don't need yours especially." },
     { id = "g_default", text = "Well met, {class}! You look like you can handle yourself, and that's a rare sight on this road." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Seen anything worth fighting out there?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! Seen anything worth fighting out there?" },
   },
   start = "hello",
   nodes = {
@@ -722,7 +722,7 @@ P:NPC {
         { id = "h_again2", text = "Anything about the road, I can tell you." },
       },
       choices = {
-        { text = "Fight them head-on, and let them see you coming.", next = "BACK", reply = "That's how I do it! Three ghouls and a spider, and every one of them saw me coming and couldn't stop me.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Fight them head-on, and let them see you coming.", next = "BACK", reply = "My way exactly! Three ghouls and a spider, and every one of them saw me coming and couldn't stop me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Bait them into a pit; glory means nothing when you're dead.", next = "BACK", reply = "A pit? That's how the Defias fight, not the Watch. Still, I suppose a dead ghoul's a dead ghoul, however it gets that way.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Who got you into the Watch?", next = "join" },
         { text = "What's down the south road?", next = "south" },
@@ -740,7 +740,7 @@ P:NPC {
       lines = { { id = "j_default", text = "My older brother served before me, until the worgen took him near the Hushed Bank. I joined the week after we buried his boots, because that's all they found, and I mean to finish what he started." } },
       choices = {
         { text = "Vengeance won't bring him back.", next = "BACK", reply = "I know that. But it might stop them taking someone else's brother.", fx = { align = { light = 1 } } },
-        { text = "Make them pay for every drop.", next = "BACK", reply = "That's the plan, friend. Every last one of them.", fx = { align = { light = -1 } } },
+        { text = "Make them pay for every drop.", next = "BACK", reply = "Every drop, friend. Every last one of them.", fx = { align = { light = -1 } } },
       },
     },
     south = {
@@ -859,7 +859,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Watcher Gelwin. The commander posted a line of us along this road north of the Rotting Orchard, so if Stitches comes this way, it has to go through all of us first." } },
       again = { { id = "h_again", text = "Keep your voice down; sound carries." } },
       choices = {
-        { text = "If Stitches comes, stand your ground with the others on the line.", next = "BACK", reply = "That's the order, and I'll keep to it, though my knees won't. I'd not leave the others to face it alone.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "If Stitches comes, stand your ground with the others on the line.", next = "BACK", reply = "Those are the orders, and I'll keep to them, though my knees won't. I'd not leave the others to face it alone.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If the abomination comes, run; let someone braver hold the line.", next = "BACK", reply = "I've thought it every night, {class}, and I hate myself a little each time. I'm still here, though, so that has to count for something.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What is Stitches?", next = "stitches" },
         { text = "Can a handful of watchers stop it?", next = "stop" },
@@ -1156,7 +1156,7 @@ P:NPC {
       again = { { id = "h_again", text = "Quick, now; I'll not take my eyes off the orchard while you ask." } },
       choices = {
         { text = "Hold the road honestly, and never claim kills you didn't make.", next = "BACK", reply = "I never have, and I've the longest service on this line to show for it. A watcher who lies about kills gets careless about counting.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Claim every kill you can; the tally is what the Commander sees.", next = "BACK", reply = "Then the Commander plans by a lie and sends men into the orchard short-handed. No, I count what I kill and not a ghoul more.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Claim every kill you can; the tally is what the Commander sees.", next = "BACK", reply = "So the Commander plans by a lie and sends men into the orchard short-handed? No, I count what I kill and not a ghoul more.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What happened to the orchard?", next = "orchard" },
         { text = "How have you lasted so long here?", next = "lasted" },
         { text = "Tell me about your mother.", next = "xmother" },
@@ -1327,7 +1327,7 @@ P:NPC {
       again = { { id = "h_again", text = "Glad of the conversation, truly. What else?" } },
       choices = {
         { text = "Send the letters; your family deserves the truth.", next = "BACK", reply = "The truth would have them selling the farm and walking back to Elwynn, and maybe they should. I'll think on it, I promise.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Let them believe all is well; what they don't know won't hurt.", next = "BACK", reply = "Maybe so, but every letter I fold away feels like a lie. It hasn't made me feel any better yet.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Let them believe all is well; what they don't know won't hurt.", next = "BACK", reply = "I keep telling myself so, but every letter I fold away feels like a lie. It hasn't made me feel any better yet.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Do you regret coming here?", next = "regret" },
         { text = "What's on your mind?", next = "letters" },
         { text = "Tell me about your sister.", next = "xsister" },
@@ -1401,7 +1401,7 @@ P:NPC {
       lines = { { id = "y_truth_d", text = "If I fall here, she'll get the box, and she'll know I lied to her for a year. Is it kinder to lie, or to frighten her?" } },
       choices = {
         { text = "Tell her. She deserves to know.", next = "BACK", reply = "Aye. I'll send one true letter. Just one.", fx = { align = { light = 1 } } },
-        { text = "Keep lying. Spare her the fear.", next = "BACK", reply = "Then the box stays shut. Thank you.", fx = { align = { light = -1 } } },
+        { text = "Keep lying. Spare her the fear.", next = "BACK", reply = "The box stays shut, then. Thank you.", fx = { align = { light = -1 } } },
       },
     },
     y_worgen = {
@@ -1625,8 +1625,8 @@ P:NPC {
     third = "{name} met Apothecary Faustin of the Royal Apothecary Society at Beggar's Haunt.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and how delightful. Do come in, friend, for you are one of the few living faces our humble haunt is pleased to see." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. How tiresome. Do keep your voice down, and do keep your hands off the brew, for it is not for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Our favourite visitor, how delightful. Do come in, friend, for you are one of the few living faces our humble haunt is pleased to see." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. How tiresome. Do keep your voice down, and do keep your hands off the brew, for it is not for you." },
     { id = "g_default", text = "A visitor to our humble haunt, how delightful. Do keep your voice down, the Night Watch has such sensitive ears." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Oh, dear. A living Alliance face in our little corner of Duskwood. I do hope you're lost, because the alternative is so tiresome." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The brew is coming along nicely, thank you for asking." },
@@ -1836,7 +1836,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Quarrels are not yours to decline, living one. Still, if you say nothing in Darkshire of what you saw here, I will forget your face as quickly as I can." } },
       choices = {
         { text = "My word is good. I'll say nothing.", next = "BACK", reply = "Words are cheap among the living, but I'll take yours, for now.", fx = { align = { honor = 1 } } },
-        { text = "I'll tell the Night Watch whatever I please.", next = "BACK", reply = "Then I will remember your face after all, and so will Faustin.", fx = { align = { honor = -1 } } },
+        { text = "I'll tell the Night Watch whatever I please.", next = "BACK", reply = "In that case I will remember your face after all, and so will Faustin.", fx = { align = { honor = -1 } } },
       },
     },
     e3_watch = {

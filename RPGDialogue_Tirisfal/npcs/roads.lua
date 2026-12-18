@@ -52,7 +52,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It does, so bring me every hide you can, and keep {pet} off them once they're down. The Dark Lady's people need boots and bowstrings as much as blades, and I'm not sentimental about where they come from." },
       },
       choices = {
-        { text = "I'll bring back every hide. Deathknell comes first.", next = "BACK", reply = "That's the sort of recruit I like, and the cobbler in Brill will be glad of you too. Leave the hides by the crates.", fx = { align = { order = 1 } } },
+        { text = "I'll bring back every hide. Deathknell comes first.", next = "BACK", reply = "The sort of recruit I like, and the cobbler in Brill will be glad of you too. Leave the hides by the crates.", fx = { align = { order = 1 } } },
         { text = "I'll keep the best pelts, and you'll have the rest.", next = "BACK", reply = "Keep your best, then, and the Deathguard will make do with the worst, as usual. Don't come asking for new boots.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -64,7 +64,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "It can carry what you find in the ruins, and judging by how it's standing about, it's already less idle than my recruits. Load {pet} with every scrap from the houses of Deathknell, and keep it on a short leash, because I've lost enough supplies already." },
       },
       choices = {
-        { text = "I'll bring it all back, Saltain. Every scrap.", next = "BACK", reply = "Good, and mind the imp doesn't eat half of it on the way back. I count everything twice.", fx = { align = { order = 1 } } },
+        { text = "I'll bring it all back, Saltain. Every scrap.", next = "BACK", reply = "Every scrap, and mind the imp doesn't eat half of it on the way back. I count everything twice.", fx = { align = { order = 1 } } },
         { text = "I'll keep the best scraps for myself. Count all you like.", next = "BACK", reply = "Then I'll count the pile and know exactly how much you kept, corpse. The Deathguard aren't fools.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -113,7 +113,7 @@ P:NPC {
         { id = "wt_default", text = "It troubled me too, the first week. Then I needed a coat, and the coat didn't care whose it was, and neither does the cold." },
       },
       choices = {
-        { text = "The dead don't need coats. Take what serves us.", next = "BACK", reply = "That's how I see it, and the cold agrees with us both. Grab whatever's warm and get back on the road.", fx = { align = { light = -1 } } },
+        { text = "The dead don't need coats. Take what serves us.", next = "BACK", reply = "The cold agrees with us both. Grab whatever's warm and get back on the road.", fx = { align = { light = -1 } } },
         { text = "We should honor whose they were, at least.", next = "BACK", reply = "Honour them all you like, but do it wearing their coat. Grief won't stop a ghoul.", fx = { align = { light = 1 } } },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Would you, with {pet} to help? They wander without purpose, but they drift back toward the farmsteads, and a beast's nose will find them before your eyes do." },
       },
       choices = {
-        { text = "I'll find them, and you can grant them rest.", next = "BACK", reply = "Thank you, truly, and I'll be gentle with Samuel when you do. He was a farmer once.", fx = { align = { light = 1 } } },
+        { text = "I'll find them, and you can grant them rest.", next = "BACK", reply = "Would you? I'll be gentle with Samuel when you do. He was a farmer once.", fx = { align = { light = 1 } } },
         { text = "I'll find them, but I won't waste prayers on them.", next = "BACK", reply = "Then I'll say them myself, and you won't need to hear them. Thank you for finding them, at least.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -255,7 +255,7 @@ P:NPC {
         { id = "xrogue_default", text = "Sarvis tells me to put them down without feeling anything, but I can't. They were people once, like us, and the Scourge took everything they were and left the bodies walking, so when you cut one down, please do it quickly." },
       },
       choices = {
-        { text = "I'll do it quickly. They deserve that much.", next = "BACK", reply = "Thank you. Quick is the only mercy I can offer them now.", fx = { align = { light = 1 } } },
+        { text = "I'll do it quickly. They deserve that much.", next = "BACK", reply = "Quick is the only mercy I can offer them now.", fx = { align = { light = 1 } } },
         { text = "They're mindless. They don't feel a thing.", next = "BACK", reply = "Maybe they don't, but I do, and I'd rather they had a little dignity in the going. Humour me, please.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -327,7 +327,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Would you? I put them down as gently as I can and I say a word for each, but I never know whether anyone hears it. If the spirits told you the Damned were at peace afterwards, I think I could bear the work much better." } },
       choices = {
-        { text = "I'll ask, and tell you straight, whatever they say.", next = "BACK", reply = "Thank you. The truth, whatever it is, would be easier to carry than wondering.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll ask, and tell you straight, whatever they say.", next = "BACK", reply = "Please. The truth, whatever it is, would be easier to carry than wondering.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll tell you they rest. That's the kindness you need.", next = "BACK", reply = "That's a kind lie, and I think I'd know it for one. Tell me the truth, please, even if it hurts.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -348,7 +348,7 @@ P:NPC {
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "I knew a girl from Dalaran before the plague who could light candles just by looking at them, and she'd have hated what we've become. You've kept your magic and your wits, which is more than the poor Damned in the fields have done." },
       },
       choices = {
-        { text = "Pity for the Damned is a kindness worth keeping.", next = "BACK", reply = "Thank you, and I'll hold on to it a bit longer then. Sarvis can laugh as much as he likes.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Pity for the Damned is a kindness worth keeping.", next = "BACK", reply = "I'll hold on to it a bit longer then. Sarvis can laugh as much as he likes.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pity is wasted on the mindless, Elreth.", next = "BACK", reply = "Maybe it is, but it isn't wasted on me. It's the only part of me I'm sure is still mine.", fx = { align = { light = -1 } } },
         { text = "Who are the Damned, exactly?", next = "damned" },
       },
@@ -361,7 +361,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Sarvis says much the same, and I nod when he says it, but shadow at least comes from inside you, and your demon is watching me as you say it. I'd keep a close eye on anything that wants to be invited in, and that one looks as if it's only waiting for the invitation." },
       },
       choices = {
-        { text = "Say your quiet word, Elreth. It can't hurt me.", next = "BACK", reply = "Thank you, and I'll say it quietly. I hope it helps you, whether you want it to or not.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Say your quiet word, Elreth. It can't hurt me.", next = "BACK", reply = "I'll say it quietly. I hope it helps you, whether you want it to or not.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Save your prayers. I chose this with my eyes open.", next = "BACK", reply = "Then I'll keep my prayers for the Damned, and I'll hope you never need one.", fx = { align = { light = -1 } } },
         { text = "What does Sarvis teach about the Light?", next = "light" },
       },
@@ -507,7 +507,7 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Is that {pet}? It's a big one, and I'm brave, but I'm not about to pick a fight with it. If it's that cursed bat in the old farmhouse you're tracking, set your beast on it and be quick about it." },
       },
       choices = {
-        { text = "I'll take it down cleanly, I promise you.", next = "BACK", reply = "Good, and you'll have my thanks, and that's all you'll have, because I'm skint.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll take it down cleanly, I promise you.", next = "BACK", reply = "You'll have my thanks, and that's all you'll have, because I'm skint.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll take it however I can catch it.", next = "BACK", reply = "However you like, so long as it's dead before I go after it again. My pride can't take another round.", fx = { align = { honor = -1 } } },
       },
     },
@@ -616,7 +616,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Muscle? Well, yes, actually, because the Scourge wander through the fields and trample everything, and I can't gather and fight at the same time. Johaan says a proper apothecary shouldn't need guarding, but Johaan doesn't gather his own weed." } },
       choices = {
         { text = "I'll guard you while you gather. The work matters.", next = "BACK", reply = "Oh, thank you! I'll be quick, I promise, and I'll try not to wander off.", fx = { align = { order = 1 } } },
-        { text = "Gather your own weed, Holland. I've real fights waiting.", next = "BACK", reply = "Fair enough, though Johaan will say I told you so. I'll manage on my own, somehow.", fx = { align = { order = -1 } } },
+        { text = "Gather your own weed, Holland. I've real fights waiting.", next = "BACK", reply = "Suit yourself, though Johaan will say I told you so. I'll manage on my own, somehow.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -639,7 +639,7 @@ P:NPC {
       },
       choices = {
         { text = "The Dark Lady's work is worth the effort.", next = "BACK", reply = "I'm glad to hear someone say so who isn't wearing an apron. Steady flames, then.", fx = { align = { order = 1 } } },
-        { text = "I'll help, but the Society can't have my secrets.", next = "BACK", reply = "Fair enough, and between you and me, I'd keep a few secrets too. The Society has a long memory.", fx = { align = { order = -1 } } },
+        { text = "I'll help, but the Society can't have my secrets.", next = "BACK", reply = "Between you and me, I'd keep a few secrets too. The Society has a long memory.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -732,7 +732,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take it to Johaan. He's your superior.", next = "BACK", reply = "Proper of you, I suppose, and he'll be very pleased. I'll find another way to get ahead.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Your secret's safe with me, Holland.", next = "BACK", reply = "Thank you, and I'll not forget it when I'm wearing the senior robes. That's a promise.", fx = { align = { order = -1 } } },
+        { text = "Your secret's safe with me, Holland.", next = "BACK", reply = "I'll not forget it when I'm wearing the senior robes. That's a promise.", fx = { align = { order = -1 } } },
         { text = "What is doom weed for?", next = "weed" },
       },
     },

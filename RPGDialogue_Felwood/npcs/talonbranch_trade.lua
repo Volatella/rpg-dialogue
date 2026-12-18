@@ -113,7 +113,7 @@ P:NPC {
         { id = "gw_default", text = "Some in Darnassus say Felwood is lost and we should stop spending lives on it. I understand them. I don't agree. Leave, and the forest forgets it was ever ours, and so do we." },
       },
       choices = {
-        { text = "You're right to hold on. This land is worth it.", next = "BACK", reply = "Thank you, and I'll keep holding as long as there's breath in me. My grandmother sold honey in this glade when it was green.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You're right to hold on. This land is worth it.", next = "BACK", reply = "I'll keep holding as long as there's breath in me. My grandmother sold honey in this glade when it was green.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Darnassus has a point. Spend your lives where they count.", next = "BACK", reply = "I can't fault them, not really. But someone has to stay, or the forest will forget us entirely.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -179,7 +179,7 @@ P:NPC {
     bloodvenom2 = {
       lines = { { id = "bv2_default", text = "Perhaps. Felwood doesn't care who's hungry, friend, it starves everyone the same. I keep my shelves for my own people and I don't apologise for it, but I don't wish the forest on anyone either." } },
       choices = {
-        { text = "I'm Horde. Bloodvenom eats no better, believe me.", next = "BACK", when = { faction = "Horde" }, reply = "Then we share at least one misery. Buy what you need and go carefully past the Sentinels.", when = { faction = "Horde" } },
+        { text = "I'm Horde. Bloodvenom eats no better, believe me.", next = "BACK", when = { faction = "Horde" }, reply = "We share at least one misery, then. Buy what you need and go carefully past the Sentinels.", when = { faction = "Horde" } },
         { text = "I have another question for you, Malygen.", next = "BACK" },
       },
     },
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "And the beeswax holds?", next = "w_clean2" },
-        { text = "Three times a day is a lot of work.", next = "BACK", reply = "It is, but a blade I sell in Felwood has to outlast the forest, and the forest never rests." },
+        { text = "Three times a day is a lot of work.", next = "BACK", reply = "A great deal, but a blade I sell in Felwood has to outlast the forest, and the forest never rests." },
       },
     },
     w_clean2 = {

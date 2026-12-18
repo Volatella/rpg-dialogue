@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trade with them?", next = "x8_timber2" },
-        { text = "Polite furbolgs counting coins. Everlook has it all.", next = "BACK", reply = "It does, hon, and the furbolgs are the best-mannered of the lot." },
+        { text = "Polite furbolgs counting coins. Everlook has it all.", next = "BACK", reply = "Everything, hon, and the furbolgs are the best-mannered of the lot." },
         { text = "I'll see them myself. Something else, Jack.", next = "BACK" },
       },
     },
@@ -420,7 +420,7 @@ P:NPC {
     w9_tell2 = {
       lines = { { id = "w9_tell2_d", text = "Rivern names the ones raised at the Rock, and I keep a different list, of the wild ones, written in my own hand. They do not need names, but I do, for it is easier to grieve a cat when you know what to call her." } },
       choices = {
-        { text = "That's a gentle way to keep watch.", next = "BACK", reply = "It is the only way I know. Elune made them; I only count them." },
+        { text = "That's a gentle way to keep watch.", next = "BACK", reply = "The only way I know. Elune made them; I only count them." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -795,7 +795,7 @@ P:NPC {
       },
       choices = {
         { text = "Friendship is worth keeping, even dead.", next = "BACK", reply = "Yes, I suspect so, though I'd never say it in the Undercity.", fx = { align = { light = 1 } } },
-        { text = "The Forsaken stand alone. Trust nobody.", next = "BACK", reply = "That is the Dark Lady's teaching. It is also very cold advice.", fx = { align = { light = -1 } } },
+        { text = "The Forsaken stand alone. Trust nobody.", next = "BACK", reply = "The Dark Lady teaches as much. It is also very cold advice.", fx = { align = { light = -1 } } },
       },
     },
     ybear = {

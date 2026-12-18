@@ -171,7 +171,7 @@ P:NPC {
         { id = "bo_default", text = "Every year, whether quieting him is mercy or cruelty, and every year I tell him the same thing: Elune blessed Omen, and Elune doesn't make mistakes. I think Omen's spirit gets a little lighter each time we send him back down, though I've never said so to his face." },
       },
       choices = {
-        { text = "Trust Elune's blessing. It's mercy, as you say.", next = "BACK", reply = "Thank you, and I'll tell Valadar you agreed with me, which will annoy him nicely. Elune knows what she's doing, even when we don't.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Trust Elune's blessing. It's mercy, as you say.", next = "BACK", reply = "I'll tell Valadar you agreed with me, which will annoy him nicely. Elune knows what she's doing, even when we don't.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A blessing that won't let him die sounds like a curse.", next = "BACK", reply = "Oh, don't say that, or you'll start Valadar off again, and he frets enough already. I have to believe it's a kindness.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -213,7 +213,7 @@ P:NPC {
         { id = "xfr_default", text = "Then light a rocket for them anyway, and let it be hard. Valadar says grief is only love with nowhere to go, and I've always thought a rocket gives it somewhere to go, even if it's only up." },
       },
       choices = {
-        { text = "I'll light one for them, then.", next = "BACK", reply = "Thank you, and I'll light one beside you, if you'll let me. Grief should never go up alone.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll light one for them, then.", next = "BACK", reply = "I'll light one beside you, if you'll let me. Grief should never go up alone.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "The dead are gone. Rockets won't change that.", next = "BACK", reply = "Maybe not, but I watched a widow laugh last year when a green one went up crooked, and she hadn't laughed since the autumn. That's something.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

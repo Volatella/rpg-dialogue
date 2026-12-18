@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "My old masters in Ironforge would say the stone and the fire are titan-made and need no spirits. But I've known shamans who could make a forge sing." } },
       choices = {
         { text = "A smith's honest work and a shaman's listening go well together.", next = "BACK", reply = "Aye, an' I'll admit it aloud, though my old masters would choke on their beards tae hear it.", fx = { align = { honor = 1 } } },
-        { text = "Titan-made or not, I'll work my own way.", next = "BACK", reply = "That's the dwarf in ye talkin', an' I'll no' argue. Just mind the fire doesnae mind ye.", fx = { align = { honor = -1 } } },
+        { text = "Titan-made or not, I'll work my own way.", next = "BACK", reply = "Ha, the dwarf in ye talkin', an' I'll no' argue. Just mind the fire doesnae mind ye.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Trouble me? Iron's what the mountain gave us, an' we give it back as shields that keep folk alive. Mind, my old masters in Ironforge always said ye thank the stone before ye strike it, an' I've never stopped." } },
       choices = {
         { text = "Thanking the stone is right. Every craft owes the land something.", next = "BACK", reply = "Aye, it does, an' I'm glad tae hear it from someone who isnae a dwarf. Thank the stone, an' it'll keep givin'.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The stone doesn't care, Therum. Dig what you need.", next = "BACK", reply = "Then the stone'll stop givin', an' ye'll be diggin' rubble. The old masters knew better.", fx = { align = { honor = -1 } } },
+        { text = "The stone doesn't care, Therum. Dig what you need.", next = "BACK", reply = "Do that, an' the stone'll stop givin', an' ye'll be diggin' rubble. The old masters knew better.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "No' once in thirty years, because a smith who asks has tae carry the answer around wi' him. I make honest steel, an' what ye do wi' it is between you an' whatever ye pray tae." } },
       choices = {
-        { text = "A smith should know whose hand holds his steel.", next = "BACK", reply = "Maybe so, but I've slept sound for thirty years by no' knowin'. I'll leave the askin' tae you.", fx = { align = { honor = 1 } } },
+        { text = "A smith should know whose hand holds his steel.", next = "BACK", reply = "Mebbe so, but I've slept sound for thirty years by no' knowin'. I'll leave the askin' tae you.", fx = { align = { honor = 1 } } },
         { text = "Steel's steel, and the smith's work ends at the quench.", next = "BACK", reply = "Aye, that's my creed, an' it's kept my hands clean. What ye do after is between you an' the Light.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "A fair few, an' some o' them I fitted twice, once goin' north an' once again when they came back thinner. Plate's no' just steel, {g:lad|lass}, it's a promise that someone'll walk home in it." } },
       choices = {
         { text = "Then I'll honour your work by coming home in it.", next = "BACK", reply = "Aye, that's all I ask, an' more than most manage. Bring it back wi' ye.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Plate's only steel, Therum. Promises are the wearer's business.", next = "BACK", reply = "Then the promise is yers tae keep, an' I'll pray ye keep it. The plate'll do its part.", fx = { align = { honor = -1 } } },
+        { text = "Plate's only steel, Therum. Promises are the wearer's business.", next = "BACK", reply = "Aye, the promise is yers tae keep, an' I'll pray ye keep it. The plate'll do its part.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
       choices = {
         { text = "A fair price is what keeps a smith's customers coming back.", next = "BACK", reply = "Aye, an' that's why I'm cheaper than the Bazaar, an' prouder of it besides.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell cheap coal as good coal; most smiths can't tell.", next = "BACK", reply = "Every smith can tell, the moment it fails tae take the heat, an' they'll come lookin' for ye.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'll always buy honest dwarven goods, Kaita.", next = "BACK", reply = "That's the spirit! Ye'll find nae better goods west o' Dun Morogh.", fx = { align = { honor = 1 } } },
+        { text = "I'll always buy honest dwarven goods, Kaita.", next = "BACK", reply = "Good on ye! Ye'll find nae better goods west o' Dun Morogh.", fx = { align = { honor = 1 } } },
         { text = "The Trade District has bargains too. You're too proud.", next = "BACK", reply = "Bargains, aye, an' half o' them break in a month. Proud I am, an' rightly so.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -304,7 +304,7 @@ P:NPC {
       },
       choices = {
         { text = "I make my own arrows. You learn more that way.", next = "BACK", reply = "Aye, an' ye'll shoot straighter for it. I'll sell ye the blanks.", fx = { align = { order = 1 } } },
-        { text = "Ready-made is faster. I've better things to do.", next = "BACK", reply = "Fair enough, it's quicker, but ye'll never know why one flew crooked. Suit yerself.", fx = { align = { order = -1 } } },
+        { text = "Ready-made is faster. I've better things to do.", next = "BACK", reply = "Quicker, aye, but ye'll never know why one flew crooked. Suit yerself.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -487,7 +487,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Absolutely, and in at least six ways, four of which are legal in Stormwind! A good target dummy draws fire, a net-o-matic holds an enemy still, and a well-placed explosive solves almost any argument." } },
       choices = {
-        { text = "I'd use a gadget if it kept my friends alive.", next = "BACK", reply = "That's the spirit! Come back and I'll show you the target dummy. It's quite charming.", fx = { align = { order = 1 } } },
+        { text = "I'd use a gadget if it kept my friends alive.", next = "BACK", reply = "Exactly! Come back and I'll show you the target dummy. It's quite charming.", fx = { align = { order = 1 } } },
         { text = "I'll trust my sword over gnomish gadgets, thank you.", next = "BACK", reply = "Your sword's a fine instrument, but it can't trap someone in a net from forty yards. Think it over.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -72,7 +72,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Guarding the crew while they work, because every time I turn my back the gnolls make off with another load of tools. I'd finish this bridge before the rains if I had one good fighter at the far end." } },
       choices = {
-        { text = "I'll guard your crew. The bridge needs finishing.", next = "BACK", reply = "Good, and my lads will work twice as fast knowing someone's watching their backs. Stand the far end and shout if anything with fur comes near.", fx = { align = { order = 1 } } },
+        { text = "I'll guard your crew. The bridge needs finishing.", next = "BACK", reply = "My lads will work twice as fast knowing someone's watching their backs. Stand the far end and shout if anything with fur comes near.", fx = { align = { order = 1 } } },
         { text = "I'll go after the gnolls, not stand around watching masons.", next = "BACK", reply = "Masons, is it? These masons are holding Lakeshire together with their bare hands. Go on, then, and bring my tools back while you're at it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Foreman.", next = "BACK" },
       },
@@ -117,7 +117,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "They ask for their wages, on time, and they get them, and that's the only blessing I can promise. But we cut the names of the lost into the first pier, and if you'd say something over that stone, I'd not stop you." } },
       choices = {
-        { text = "I'll say the words over that stone, Foreman.", next = "BACK", reply = "Thank you, truly, and I'll bring the crew to hear it. They'll pretend not to care and then stand very still.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll say the words over that stone, Foreman.", next = "BACK", reply = "Bless you for it, and I'll bring the crew to hear it. They'll pretend not to care and then stand very still.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pay them and work them, Oslow. Prayer won't raise stone.", next = "BACK", reply = "Wages and work, aye, that's my creed too. Still, the lads remember who said a word for the dead and who didn't.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Foreman?", next = "BACK" },
       },

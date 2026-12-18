@@ -14,7 +14,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back so soon, dearie? Come in, come in, and mind the bones. I've a little something brewing that I think you'll like." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, dearie. Come in if you must, but mind the bones, because there's always room for more of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come in if you must, dearie, but mind the bones, because there's always room for more of them." },
     { id = "g_hut", text = "Come in, come in, and mind the bones by the door; they're nobody you'd know." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon, dearie? Either my work pleased you or it frightened you, and I'm not sure which I'd prefer." },
   },
@@ -318,7 +318,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Oh, I'm always a moment ahead of where people expect, which is a habit and not a trick, I promise. Besides, the dead in Andorhal walk loudly, so anyone quiet stands out like a lantern." } },
       choices = {
-        { text = "That's honest enough. I'll take your word.", next = "BACK", reply = "Thank you. It's a very ordinary habit, I promise, and only a little peculiar.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's honest enough. I'll take your word.", next = "BACK", reply = "It's a very ordinary habit, I promise, and only a little peculiar.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A habit, is it? You're hiding something.", next = "BACK", reply = "Everyone's hiding something, and mine is mostly a fondness for footnotes. Shall we talk about Darrowshire instead?", fx = { align = { honor = -1 } } },
         { text = "Let's talk about Darrowshire.", next = "BACK" },
       },
@@ -327,7 +327,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Do I? How very odd of me, for I'm only a gnome with an interest in history, and history is just time that has stopped wriggling. Darrowshire is the history I care about today, so ask me about that, and I'll pretend you didn't notice anything." } },
       choices = {
-        { text = "Some secrets are worth keeping. I'll leave yours.", next = "BACK", reply = "Thank you, that's very kind. They'll come out in their own time, as all things do.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Some secrets are worth keeping. I'll leave yours.", next = "BACK", reply = "That's very kind. They'll come out in their own time, as all things do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Secrets like that have a way of coming out.", next = "BACK", reply = "Eventually, and usually at the most interesting moment. Darrowshire first, though, please.", fx = { align = { honor = -1 } } },
         { text = "Very well. Something else, then.", next = "BACK" },
       },

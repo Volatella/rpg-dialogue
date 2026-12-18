@@ -66,7 +66,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Less to thieves than to the dust, and the dust doesn't even have the decency to run off with it. The Captain's men keep a close eye on the store, so most of the light fingers here belong to the centaurs, and they prefer whole wagons." } },
       choices = {
-        { text = "I'd never steal from the last green spot in Desolace.", next = "BACK", reply = "Thank you, that's a nice thing to say, though I'm not sure anything in Desolace counts as green.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'd never steal from the last green spot in Desolace.", next = "BACK", reply = "That's a nice thing to say, though I'm not sure anything in Desolace counts as green.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A good thief would have taken it before you noticed.", next = "BACK", reply = "Maybe so, but the centaur already have, and they've left me with nothing worth taking twice.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Candles, flour, string and a box of chalk I bought from a dwarven salvager who swore it came from a Dalaran estate. It's probably just chalk, but it's very good chalk, and it's the closest thing to an arcane supply you'll find for a hundred miles." } },
       choices = {
-        { text = "I'll take the chalk and believe the story. It's half the value.", next = "BACK", reply = "That's the spirit, and I'll tell you the whole story while I wrap it, because it's half the price.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "I'll take the chalk and believe the story. It's half the value.", next = "BACK", reply = "Now you understand chalk! I'll tell you the whole story while I wrap it, because it's half the price.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Sell it as chalk, and you'll have nothing to answer for.", next = "BACK", reply = "That's the sensible way, and I'll probably do it, though the story does help it sell.", fx = { align = { order = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -112,7 +112,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The Circle does, out near their camp, and Keeper Marandis buys my seeds a dozen packets at a time. He says the trouble is in the earth itself, deep down, so I suppose he's planting more out of hope than sense." } },
       choices = {
         { text = "Hope is how every forest started. Keep selling him seeds.", next = "BACK", reply = "I will, and I'll throw in a packet for free now and then, because somebody ought to believe in him.", fx = { align = { light = 1 } } },
-        { text = "It's a waste of good seed. Desolace is finished.", next = "BACK", reply = "Maybe so, but the Keeper doesn't think so, and I'd rather sell seeds to a hopeful man than nothing to nobody.", fx = { align = { light = -1 } } },
+        { text = "It's a waste of good seed. Desolace is finished.", next = "BACK", reply = "Could be, but the Keeper doesn't think so, and I'd rather sell seeds to a hopeful man than nothing to nobody.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "As well as I can manage on what the caravans bring up the road, which some weeks is very little. The soldiers on the ridge get the first helpings, because Captain Pentigast says a hungry sentry is a sleepy one, and I'm not about to argue with him." } },
       choices = {
         { text = "Sentries first. The captain's right about that.", next = "BACK", reply = "He is, dear, and the sentries know it, so they always leave a little extra for the cook.", fx = { align = { order = 1 } } },
-        { text = "Everyone should eat alike. Rank shouldn't fill a plate.", next = "BACK", reply = "That's a lovely thought, dear, and I'd do it if there were enough to go round, but there rarely is.", fx = { align = { order = -1 } } },
+        { text = "Everyone should eat alike. Rank shouldn't fill a plate.", next = "BACK", reply = "What a lovely thought, dear, and I'd do it if there were enough to go round, but there rarely is.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -272,7 +272,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Thistles and bones, mostly, and a few hardy roots the kodos dig up. I tried planting herbs against the outpost wall once, and the wind had taken the lot by morning." } },
       choices = {
         { text = "Plant again. Stubbornness is how forests start.", next = "BACK", reply = "You're right, dear, and I'll try again in the spring, with a better wall and fewer hopes.", fx = { align = { light = 1 } } },
-        { text = "Don't waste good seed on dead ground.", next = "BACK", reply = "Maybe so, dear, but planting something gives me hope, and hope's worth a packet of seed.", fx = { align = { light = -1 } } },
+        { text = "Don't waste good seed on dead ground.", next = "BACK", reply = "Perhaps, dear, but planting something gives me hope, and hope's worth a packet of seed.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -280,7 +280,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "It fills you, I'll grant, but it doesn't taste of anything, and you can't share it with a stranger at the fire the way you can share a good loaf. A body walking down into Desolace needs real food, and a soul needs company, so I make both as best I can." } },
       choices = {
-        { text = "Real bread, then. You're right about the company.", next = "BACK", reply = "Thank you, dear, and I'll save you a slice of the good loaf, the one with the crust.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Real bread, then. You're right about the company.", next = "BACK", reply = "Bless you, dear. I'll save you a slice of the good loaf, the one with the crust.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Conjured food keeps me alive and costs nothing. I'll stick to it.", next = "BACK", reply = "Suit yourself, dear, but you'll miss out on the stories that come with the bread.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Janet?", next = "BACK" },
       },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "xlock_default", text = "A few, and they're the quietest customers I have, which I suppose makes sense if your companions are always listening. One of them told me the little red ones eat anything, so I've started locking the bread away at night, just in case." },
       },
       choices = {
-        { text = "I'll keep my little friend in hand. Your bread is safe.", next = "BACK", reply = "Thank you, dear, and I'll unlock the bread for you, though I'll keep one eye on the little fellow.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my little friend in hand. Your bread is safe.", next = "BACK", reply = "Good of you, dear. I'll unlock the bread for you, though I'll keep one eye on the little fellow.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It goes where it pleases. Lock the bread away.", next = "BACK", reply = "Then I'll lock it away twice, dear, and you can have yours with a side of my suspicion.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },

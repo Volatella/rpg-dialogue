@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. Come and watch the boats with me a while. You always notice the ones I miss." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. I am watching the boats. Please, let me watch them in peace." },
     { id = "g_default", text = "Ishnu-alah, traveller. You have the look of someone just off a boat, or about to board one." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to Auberdine. Most pass through only once, so I am glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Auberdine sees you again, then. Most pass through only once, so I am glad of it." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A fair night to you. The mist has lifted enough to show the moon, which does not happen often here." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome, on our dock! Please do not take anything apart. The last of your kind dismantled our bell, and we still have not put it back together." },
   },
@@ -260,7 +260,7 @@ P:NPC {
         { id = "y_y_stance", text = "Some say the grove should be warded and closed, so the cultists cannot reach Onu. Others say Onu must be open to all who need him. Which is right?" },
       },
       choices = {
-        { text = "Keep the grove open. Onu is for everyone.", next = "BACK", reply = "That is what Onu himself says. I am glad you agree.", fx = { align = { order = 1 } } },
+        { text = "Keep the grove open. Onu is for everyone.", next = "BACK", reply = "Onu himself says the same. I am glad you agree.", fx = { align = { order = 1 } } },
         { text = "Close it. Protect Onu at all costs.", next = "BACK", reply = "Perhaps. I worry, too. But I do not think Onu would allow it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

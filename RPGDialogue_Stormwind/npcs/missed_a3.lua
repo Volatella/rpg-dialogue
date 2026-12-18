@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell them the truth, win or lose. They've earned it.", next = "BACK", fx = { align = { honor = 1 } }, reply = "The truth's a hard sell at closing time, but I'll try it on a quiet night." },
-        { text = "Give each table what it wants. It's a tavern, not a court.", next = "BACK", fx = { align = { honor = -1 } }, reply = "That's the Langston way, and the tips agree with you." },
+        { text = "Give each table what it wants. It's a tavern, not a court.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Ha, a true Langston answer, and the tips agree with you." },
       },
     },
   },
@@ -450,7 +450,7 @@ P:NPC {
       },
       choices = {
         { text = "The nobles are starving the army. Someone must say it.", next = "BACK", reply = "Someone may. Not an officer in uniform, at a city gate.", fx = { align = { order = -1 } } },
-        { text = "The council governs. A soldier makes do with what she's given.", next = "BACK", reply = "That is the oath I swore, and I keep it, even when it costs us.", fx = { align = { order = 1 } } },
+        { text = "The council governs. A soldier makes do with what she's given.", next = "BACK", reply = "I swore that oath, and I keep it, even when it costs us.", fx = { align = { order = 1 } } },
       },
     },
     x_pal = {
@@ -753,7 +753,7 @@ P:NPC {
     jn_ho_duty = {
       lines = { { id = "jnhd_default", text = "Father says that, almost word for word, and I do listen to him, truly. I send home a little of my stipend every month and I still help with the Winter Veil candles, and I hope that counts for something." } },
       choices = {
-        { text = "It counts for a great deal.", next = "BACK", reply = "Thank you. I'll tell him a stranger said so, and he'll pretend not to be pleased." },
+        { text = "It counts for a great deal.", next = "BACK", reply = "I'll tell him a stranger said so, and he'll pretend not to be pleased." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -510,7 +510,7 @@ P:NPC {
     w5_where2 = {
       lines = { { id = "w5_where2_l", text = "Near the smoke? Papa's fire? Bees don't like smoke? Why didn't anybody tell me that! I've been running since breakfast! Okla, why didn't you tell me bees don't like smoke?" } },
       choices = {
-        { text = "I just did. Go stand by the fire.", next = "BACK", reply = "Thank you, thank you! If Papa shouts, I'm telling him it was your idea!" },
+        { text = "I just did. Go stand by the fire.", next = "BACK", reply = "You're the best! If Papa shouts, I'm telling him it was your idea!" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -560,7 +560,7 @@ P:NPC {
         { id = "yyhelp_d", text = "You'll help? Really? If you stand still and wave your arms, they might chase you instead of me, and then I can eat lunch. That's a good plan, isn't it?" },
       },
       choices = {
-        { text = "I'll try it, Trok.", next = "BACK", reply = "Thank you! I'll save you some plainstrider. Maybe.", fx = { affinity = 1 } },
+        { text = "I'll try it, Trok.", next = "BACK", reply = "Really? I'll save you some plainstrider. Maybe.", fx = { affinity = 1 } },
       },
     },
     okla = {
@@ -615,7 +615,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hold there. My lads have their eyes on ye." },
     { id = "g_default", text = "Hold there, {class}. Ye came through my gate without an arrow in ye, so my lads have already judged ye a friend, and I'll take their word for it." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A face from home, by the forge! Tell me there's still snow on Dun Morogh, {g:lad|lass}, for I've nearly forgotten what cold feels like." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. The road from Theramore's no kinder than it was, I'd wager." },
+    { id = "g_back", when = { metBefore = true }, text = "Still breathin', I see, and in one piece. The road from Theramore's no kinder than it was, I'd wager." },
   },
   notice = {
     { id = "n_soldier", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },
@@ -893,7 +893,7 @@ P:NPC {
         { id = "yyask_d", text = "Between you an' me? The League answers to Ironforge, an' Ironforge answers to the past, nae to the folk standin' on top of it. That's my own grumble, mind. The General would call it treason over supper." },
       },
       choices = {
-        { text = "Knowledge matters. Dig, and share what you find.", next = "BACK", reply = "That's the League's creed, and I'll drink to it. Gladly.", fx = { align = { order = 1 } } },
+        { text = "Knowledge matters. Dig, and share what you find.", next = "BACK", reply = "Ye sound like the League's own creed, and I'll drink to it. Gladly.", fx = { align = { order = 1 } } },
         { text = "The tauren's land is theirs. You should leave.", next = "BACK", reply = "Ye may be right, and that's the bit that keeps me awake.", fx = { align = { order = -1 } } },
       },
     },

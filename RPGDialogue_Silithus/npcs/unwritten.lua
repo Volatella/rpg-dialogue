@@ -61,7 +61,7 @@ P:NPC {
         { id = "enfs_default", text = "Last week. Form 12-B noted that the water barrels were running low a full day before anyone noticed. One more day in this sun without water, and we'd have lost half the camp. Nobody thanked Form 12-B. I thanked it personally." },
       },
       choices = {
-        { text = "Form 12-B is a hero.", next = "BACK", reply = "Thank you! I'll note your gratitude on Form 12-B-2.", fx = { affinity = 1 } },
+        { text = "Form 12-B is a hero.", next = "BACK", reply = "Oh, splendid! I'll note your gratitude on Form 12-B-2.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -405,14 +405,14 @@ P:NPC {
     w9_rec2 = {
       lines = { { id = "w9_rec2_d", text = "I shout, mostly, and I count their water skins every morning like they were iron bars in a ledger. The ones who hate me live, and the ones who think I'm a kind old man end up on my list, so I'd rather be hated." } },
       choices = {
-        { text = "Better hated than burying them.", next = "BACK", reply = "That's the job, soldier. Nobody thanks you for it, and that's fine." },
+        { text = "Better hated than burying them.", next = "BACK", reply = "The job, soldier. Nobody thanks you for it, and that's fine." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     zora = {
       lines = { { id = "z_default", text = "Bad, but steady. The silithid come out of the ground like water from a cracked pipe, and we plug the holes as fast as we can." } },
       choices = {
-        { text = "We'll push them back.", next = "BACK", reply = "That's the spirit, soldier.", fx = { align = { order = 1 } } },
+        { text = "We'll push them back.", next = "BACK", reply = "Good. See that we do, soldier.", fx = { align = { order = 1 } } },
         { text = "This war can't be won by holding.", next = "BACK", reply = "Maybe not, but it can be lost by not holding.", fx = { align = { order = -1 } } },
       },
     },
@@ -444,7 +444,7 @@ P:NPC {
       lines = { { id = "xxledger_d", text = "Aye, a bit, if I'm honest. Ledgers never bit anyone. But someone had to lead these lads, and some say a quartermaster's got no business with a sword." } },
       choices = {
         { text = "You earned it. Anyone who serves can lead.", next = "BACK", reply = "Kind of you. I'll tell that to the next lieutenant who sneers at my handwriting.", fx = { align = { order = -1 } } },
-        { text = "Leave command to trained officers. Every man has his place.", next = "BACK", reply = "Fair enough, and the generals would agree with you. I'll take my orders and keep my head down.", fx = { align = { order = 1 } } },
+        { text = "Leave command to trained officers. Every man has his place.", next = "BACK", reply = "The generals would agree with you. I'll take my orders and keep my head down.", fx = { align = { order = 1 } } },
       },
     },
     xdwarf = {
@@ -838,7 +838,7 @@ P:NPC {
       lines = { { id = "di_default", text = "I didn't fancy kneeling to a fire lord, so I walked away from the Mountain while I still had a beard to walk with. The colossi don't care who my grandfather was, and I like that about them." } },
       choices = {
         { text = "Then you chose well.", next = "BACK", reply = "Aye, I think so, most days.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Your clan should answer for its crimes.", next = "BACK", reply = "Maybe so, but not through me.", fx = { align = { order = 1 } } },
+        { text = "Your clan should answer for its crimes.", next = "BACK", reply = "Perhaps, but not through me.", fx = { align = { order = 1 } } },
       },
     },
     found = {
@@ -990,7 +990,7 @@ P:NPC {
     xweigh = {
       lines = { { id = "xxweigh_d", text = "It does. Some say a smith should not care who carries his work, and some say every blade carries a piece of its maker." } },
       choices = {
-        { text = "Every blade carries its maker's spirit. Care for them.", next = "BACK", reply = "That is the old way, and I am glad to hear it from you.", fx = { align = { light = 1 } } },
+        { text = "Every blade carries its maker's spirit. Care for them.", next = "BACK", reply = "The old way, and I am glad to hear it from you.", fx = { align = { light = 1 } } },
         { text = "Make the blade and let it go. That's the craft.", next = "BACK", reply = "Perhaps. It would be easier on the heart, at least.", fx = { align = { light = -1 } } },
       },
     },
@@ -1018,7 +1018,7 @@ P:NPC {
       lines = { { id = "y_resist_d", text = "One idol would not take the blessing. Each time I struck it, I heard whispers in the forge. The druids told me to bury it in the sand. I kept it instead, wrapped in hide, to study." } },
       choices = {
         { text = "Bury it, as the druids said.", next = "BACK", reply = "You are right. I will take it out tonight.", fx = { align = { order = 1 } } },
-        { text = "Study it. Know the enemy.", next = "BACK", reply = "That is my thinking too, though it frightens me.", fx = { align = { order = -1 } } },
+        { text = "Study it. Know the enemy.", next = "BACK", reply = "I think so too, though it frightens me.", fx = { align = { order = -1 } } },
       },
     },
     y_keyl = {
@@ -1967,7 +1967,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry. Did you know him?", next = "x8_lost2" },
-        { text = "A father watching his son die. That's a terrible wound.", next = "BACK", reply = "It is, and I think it never closed. Some wounds outlive the war that made them." },
+        { text = "A father watching his son die. That's a terrible wound.", next = "BACK", reply = "Terrible, and I think it never closed. Some wounds outlive the war that made them." },
       },
     },
     x8_lost2 = {
@@ -2001,7 +2001,7 @@ P:NPC {
       lines = { { id = "w9_young_d", text = "Young, and very earnest, and quicker to argue than we were, which may be no bad thing. When I stood here, the druids were Cenarius's own students, and they did not ask the soldiers' leave for anything." } },
       choices = {
         { text = "Were they better, in your day?", next = "w9_young2" },
-        { text = "Earnest is good, surely.", next = "BACK", reply = "It is, more often than the old ones like to admit." },
+        { text = "Earnest is good, surely.", next = "BACK", reply = "More often than the old ones like to admit." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2086,7 +2086,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, you come back, mon! De Horde needs strong hands like yours, and I be glad to see dem." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, mon? I be busy with de war effort, so you make it quick or you go find somebody else." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You here again, mon? I be busy with de war effort, so you make it quick or you go find somebody else." },
     { id = "g_default", text = "Ya come to help the Horde, mon? Good. There be plenty of work." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. Go find your own sergeant; dis one be busy." },
   },
@@ -2342,7 +2342,7 @@ P:NPC {
     war = {
       lines = { { id = "w_default", text = "The Horde has gathered more than anyone thought we could. Everyone gave something, and now we are ready to give blood too." } },
       choices = {
-        { text = "The Horde will be first through the gates.", next = "BACK", reply = "That is what I want to hear.", fx = { align = { honor = -1 } } },
+        { text = "The Horde will be first through the gates.", next = "BACK", reply = "Good. I want to hear that.", fx = { align = { honor = -1 } } },
         { text = "I'd fight alongside the Alliance if needed.", next = "BACK", reply = "Hmph. Perhaps it will come to that.", fx = { align = { honor = 1 } } },
       },
     },
@@ -2453,7 +2453,7 @@ P:NPC {
       lines = { { id = "s_default", text = "More of them than ever, and bigger. They're breeding, and something deeper in the hive is driving them." } },
       choices = {
         { text = "Then we should burn the hive.", next = "BACK", reply = "If only we could. The Circle wants it watched first.", fx = { align = { light = -1 } } },
-        { text = "Patience. Learn first, strike later.", next = "BACK", reply = "That's the Circle's wisdom, and mine too.", fx = { align = { light = 1 } } },
+        { text = "Patience. Learn first, strike later.", next = "BACK", reply = "The Circle's wisdom, and mine too.", fx = { align = { light = 1 } } },
       },
     },
     report = {
@@ -2710,7 +2710,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, there's a face I'm glad tae see! Stand up straight, {class}, an' let the duke shake yer hand, for ye've earned it twice over." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are ye? Stand up straight, for ye're in the presence o' a duke, an' dinnae expect me tae be glad o' it twice." },
     { id = "g_default", text = "Ho there, {class}! Stand up straight; ye're in the presence o' the Alliance's finest, an' I mean meself." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I like a face that doesnae run from a duke." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, ye're here! I like a face that doesnae run from a duke." },
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A fellow {g:son|daughter} o' Khaz Modan! Tell me ye've brought a decent ale, because the humans' stuff is watered swill." },
@@ -2777,7 +2777,7 @@ P:NPC {
     poor = {
       lines = { { id = "p_default", text = "Aye, an' it sticks in me craw. But the Qiraji'll eat orc an' dwarf alike, so for now we stand shoulder to shoulder an' settle our quarrels after." } },
       choices = {
-        { text = "Orders are orders. We fight where we're sent.", next = "BACK", reply = "That's a soldier's answer, an' a good one. Ye'll do fine out here.", fx = { align = { order = 1 } } },
+        { text = "Orders are orders. We fight where we're sent.", next = "BACK", reply = "A soldier's answer, an' a good one. Ye'll do fine out here.", fx = { align = { order = 1 } } },
         { text = "I'll not fight beside orcs, whatever the generals say.", next = "BACK", reply = "Then stay clear o' Silithus, {g:lad|lass}, because the bugs won't wait on yer feelings.", fx = { align = { order = -1 } } },
       },
     },

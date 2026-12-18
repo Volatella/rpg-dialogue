@@ -26,8 +26,8 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have kept your hands off his things and your creatures out of this shop, every time. I don't like you, but I begin to think he'd have given you a hearing." },
     { id = "g_default", text = "Welcome to Antonidas' Antiquities. Kindly keep your hands off the cases." },
     { id = "g_mage", when = { class = "MAGE" }, text = "A magus. Hands behind your back, if you please; the glass remembers fingers." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good. His things ought to be looked at, and too few people come." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and in that time I've named three more pieces from the rubble. Come and see, but mind the glass." },
+    { id = "g_back", when = { metBefore = true }, text = "Another visit? Good. His things ought to be looked at, and too few people come." },
+    { id = "g_away", when = { away = 14 }, text = "Not a sign of you for {away}, and in that time I've named three more pieces from the rubble. Come and see, but mind the glass." },
   },
 
   notice = {
@@ -42,7 +42,7 @@ P:NPC {
     dd_gilded = {
       lines = { { id = "dd_gilded_default", text = "A history book, nothing more, and look what they've made of it. It tells how the magi of Strom came here and built a city so they could study in peace, and there are perhaps a dozen copies left that the Scourge didn't burn. Now one of them is a gaudy trinket on a goblin's shelf, sold to some fool as an archmage's own." } },
       choices = {
-        { text = "You're right. I'll be more careful with Dalaran's past.", next = "BACK", reply = "Thank you. That's all an archivist can ask, and more than most people give.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "You're right. I'll be more careful with Dalaran's past.", next = "BACK", reply = "That's all an archivist can ask, and more than most people give. I'm grateful.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Someone's reading it now who never would have. That's not nothing.", next = "BACK", reply = "Hm. I hadn't considered that, and I don't much like that you've made me. Perhaps the paint will flake.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Archivist.", next = "BACK" },
       },
@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things belong to the city. Keep them here.", next = "BACK", reply = "Precisely so, and I've told the council as much, though they seem to think a candlestick is only a candlestick until it's gone for good.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Old things are meant to be used, not kept under glass.", next = "BACK", reply = "That is exactly the argument Deepmine makes, almost word for word, and I find it no more persuasive coming from you, though rather more politely put.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Old things are meant to be used, not kept under glass.", next = "BACK", reply = "Exactly the argument Deepmine makes, almost word for word, and I find it no more persuasive coming from you, though rather more politely put.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -211,7 +211,7 @@ P:NPC {
         { id = "xf_default", text = "No, I don't, and I'd be a poor keeper if I did. You may be no friend of the Scourge now, but the Scourge is what came through those gates, and it wore faces very like yours." },
       },
       choices = {
-        { text = "I'm not what killed him. Judge me by what I do.", next = "BACK", reply = "That is a fair request, and I'll try to honour it. Forgive me if I keep an eye on you near the staff cases all the same.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'm not what killed him. Judge me by what I do.", next = "BACK", reply = "A fair request, and I'll try to honour it. Forgive me if I keep an eye on you near the staff cases all the same.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Distrust me all you like. It changes nothing.", next = "BACK", reply = "It changes how carefully I dust while you're in the room, which is not nothing, and I'd thank you to keep your hands well away from the glass.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -238,7 +238,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' welcome, friend! Come an' pick somethin' up, for ye've the steadiest hands o' any visitor I've ever had." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come in, come in, an' welcome, friend! Come an' pick somethin' up, for ye've the steadiest hands o' any visitor I've ever had." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Ye can look, but I'd rather ye didnae pick anythin' up this time, after what happened tae the last one." },
     { id = "g_default", text = "Come in, come in! Pick somethin' up, it's allowed in here." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well met, cousin! A dwarven face in the Exhibit always cheers me." },
@@ -634,7 +634,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another fitting, is it? I'll alter your look, since it's my trade, but I would sooner dress a scarecrow." },
     { id = "g_default", text = "Ah, a customer. Those boots and that coat have never been introduced, have they?" },
     { id = "g_nightelf", when = { race = "NightElf" }, text = "Ishnu-alah. Yes, a kaldorei spellweaver; you may close your mouth now." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and I see you've kept the look. Good taste is catching." },
+    { id = "g_back", when = { metBefore = true }, text = "Here once more, and I see you've kept the look. Good taste is catching." },
   },
 
   notice = {
@@ -818,7 +818,7 @@ P:NPC {
       lines = { { id = "dd_deaths_default", text = "The dying doesn't, but the walk back does, once you stop counting. What gets harder is watching the young ones die on their first trip down and never quite come back the same, so I sit here and try to talk them out of the worst of it." } },
       choices = {
         { text = "Every death taught me something. I'd not trade them back.", next = "BACK", reply = "Mad, a little, but that's the only kind of veteran that lasts, mind.", fx = { align = { order = -1 } } },
-        { text = "I'll plan better. Dying is a mistake I mean to stop making.", next = "BACK", reply = "Good, and I wish you luck with it, because I've been saying the same thing for ten years. Buy a better map, at least.", fx = { align = { order = 1 } } },
+        { text = "I'll plan better. Dying is a mistake I mean to stop making.", next = "BACK", reply = "Luck with that, friend, because I've been saying the same thing for ten years. Buy a better map, at least.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -882,7 +882,7 @@ P:NPC {
         { id = "wy_default", text = "Gold, at first, and then habit, and now I'm too old to learn a trade that doesn't involve stabbing things. Why do you do it, then?" },
       },
       choices = {
-        { text = "For the people who can't fight for themselves.", next = "BACK", reply = "That's a good answer, and I had one like it once, so hold on to it tight, because the holes get deeper and it gets harder to remember why you went down.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "For the people who can't fight for themselves.", next = "BACK", reply = "Good answer. I had one like it once, so hold on to it tight, because the holes get deeper and it gets harder to remember why you went down.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "For the gold, plainly. Same as you.", next = "BACK", reply = "At least you're honest, which puts you ahead of most I've drunk with, and gold has the virtue of being easy to count when everything else isn't.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

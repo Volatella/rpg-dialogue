@@ -19,10 +19,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {g:lad|lass}, an' welcome! The Guard's always glad o' ye, an' I'm gladder than most." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hail, {g:lad|lass}, an' welcome! The Guard's always glad o' ye, an' I'm gladder than most." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The valley's still cold an' the Guard's still busy, so what is it ye want?" },
     { id = "g_default", text = "Well met! If ye've a strong arm and a warm cloak, the Stormpike Guard has work for ye in the mountains." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, {g:lad|lass}? Good, because the valley hasn't gotten any warmer while ye were away." },
+    { id = "g_back", when = { metBefore = true }, text = "Still with us, {g:lad|lass}? Good, because the valley hasn't gotten any warmer while ye were away." },
     { id = "g_marks", when = { carrying = { 20560, min = 3 } }, text = "I can hear those marks clinking from here! Ye've been earning yer keep up at Dun Baldar, and the Guard won't forget it." },
     { id = "g_mark_one", when = { carrying = 20560 }, text = "That's an Alterac mark in yer pack, or I'm a gnome. Ye've stood in the snow with us, then, and that counts for plenty wi' me." },
     { id = "g_honored", when = { reputation = { faction = "Stormpike Guard", min = "honored" } }, text = "There's a face Vanndar's people know well! Come and stand by the fire a while, friend of the Guard." },
@@ -152,7 +152,7 @@ P:NPC {
         { id = "fc_dwarf", when = { race = "Dwarf" }, text = "They'll tell ye they were exiled there and made it home, and that's true enough. But ye know as well as I do, {g:lad|lass}, that a dwarf doesn't give back a mine he's bled for, and the Guard won't be driven off land we've worked with our own hands." },
       },
       choices = {
-        { text = "Then the Guard holds what it's built. Dun Baldar stands.", next = "BACK", reply = "That's a soldier's answer, an' the right one, so I'll raise a mug tae ye at the next muster. Dun Baldar was raised by dwarven hands, an' dwarven hands will hold it against the whole Frostwolf clan.", fx = { opinion = { alterac_valley = "stormpike" }, align = { honor = 1 }, affinity = 1 } },
+        { text = "Then the Guard holds what it's built. Dun Baldar stands.", next = "BACK", reply = "Aye, Dun Baldar stands, an' that's the right answer, so I'll raise a mug tae ye at the next muster. Dun Baldar was raised by dwarven hands, an' dwarven hands will hold it against the whole Frostwolf clan.", fx = { opinion = { alterac_valley = "stormpike" }, align = { honor = 1 }, affinity = 1 } },
         { text = "They were there first. Some ground isn't ours to take.", next = "BACK", reply = "Ye'll find a few in Dun Baldar who'd thump ye for sayin' it, an' I'll no' be one of them. But first or no', we've dug our roots deep in that rock now, an' roots dinnae pull up easy.", fx = { opinion = { alterac_valley = "frostwolf" }, align = { honor = -1 } } },
         { text = "I'll judge that for myself once I've seen it.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
@@ -276,7 +276,7 @@ P:NPC {
       lines = { { id = "ke_default", text = "Ye'll not be the first Sentinel to tell me that, and it's true that dwarves don't always know when to stop digging. But the Frostwolves have no love for any of the Alliance, and if the valley falls to them, ye'll be fighting them a good deal closer to Ashenvale." } },
       choices = {
         { text = "The Alliance stands together, even in the snow.", next = "BACK", reply = "Now that's an Alliance heart, an' I'll no' forget it. Come tae Dun Baldar an' ye'll find dwarves who'll stand by Ashenvale in turn, when the time comes.", fx = { opinion = { alliance = "united" }, align = { order = 1 }, affinity = 1 } },
-        { text = "I'll fight the orcs. Your digging stays your own affair.", next = "BACK", reply = "Fair enough, an' I'll take a Sentinel's bow on any terms ye like. Just keep the orcs off my miners, an' I'll keep my miners out o' your forest.", fx = { opinion = { dwarves = "wary" }, align = { order = -1 } } },
+        { text = "I'll fight the orcs. Your digging stays your own affair.", next = "BACK", reply = "Suits me, an' I'll take a Sentinel's bow on any terms ye like. Just keep the orcs off my miners, an' I'll keep my miners out o' your forest.", fx = { opinion = { dwarves = "wary" }, align = { order = -1 } } },
         { text = "Ashenvale has orcs enough already.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
@@ -301,7 +301,7 @@ P:NPC {
       lines = { { id = "xp_default", text = "I'd like to think so, for the Light's a dwarf's friend as much as anyone's, and our priests bless the walls of Dun Baldar every morning. Still, I've seen orc shamans heal their wounded with the same care, and that sits strangely with me on cold nights." } },
       choices = {
         { text = "The Light is with the Alliance. Doubt helps nobody.", next = "BACK", reply = "Ye've a point, and doubt never held a wall against the Frostwolves, so I'll keep my cold-night thoughts to myself and leave the praying to the priests.", fx = { align = { light = 1 } } },
-        { text = "The Light chooses no sides in a quarrel over ore.", next = "BACK", reply = "That's a hard thing to hear from one of the faithful, but perhaps ye're right, and maybe that's why the Light keeps its own counsel while dwarves and orcs bleed over the ore.", fx = { align = { light = -1 } } },
+        { text = "The Light chooses no sides in a quarrel over ore.", next = "BACK", reply = "Hard words from one o' the faithful, but perhaps ye're right, and maybe that's why the Light keeps its own counsel while dwarves and orcs bleed over the ore.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -567,7 +567,7 @@ P:NPC {
       lines = { { id = "kta_default", text = "No, and neither do the spirits of Alterac, but they did not ask the dwarves to come either. Your people fought the centaur for the land your ancestors walked, so tell me, would you let strangers dig there without raising a spear?" } },
       choices = {
         { text = "No. Land worth living on is worth defending.", next = "BACK", reply = "You speak as a child of the plains should, and the Frostwolves will be glad of your spear when the Stormpike come digging into our mountain again.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "I'd seek peace first, and fight only when it failed.", next = "BACK", reply = "That is the tauren way, and Thrall would honor you for it, but the dwarves did not come to Alterac to talk, and peace needs two who want it.", fx = { align = { light = 1 } } },
+        { text = "I'd seek peace first, and fight only when it failed.", next = "BACK", reply = "Peace first is the tauren way, and Thrall would honor you for it, but the dwarves did not come to Alterac to talk, and peace needs two who want it.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

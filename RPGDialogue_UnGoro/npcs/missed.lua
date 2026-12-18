@@ -78,7 +78,7 @@ P:NPC {
       choices = {
         { text = "Have you ever climbed the fire mountain in the crater's middle?", next = "mfp_ridge" },
         { text = "Befriending a beast is kinder than taming it with whips.", next = "BACK", reply = "Ya understand, mon. Patience and kindness, that be the way.", fx = { align = { light = 1 } } },
-        { text = "A ravasaur only respects the whip.", next = "BACK", reply = "Maybe so, mon. But I be tryin' the other way first.", fx = { align = { light = -1 } } },
+        { text = "A ravasaur only respects the whip.", next = "BACK", reply = "Mebbe, mon. But I be tryin' the other way first.", fx = { align = { light = -1 } } },
         { text = "What makes the ravasaurs different?", next = "different" },
         { text = "Have you made friends with one yet?", next = "friends" },
         { text = "Those are bite scars on your arms.", next = "scars" },
@@ -233,7 +233,7 @@ P:NPC {
     w9_hunt2 = {
       lines = { { id = "w9_hunt2_d", text = "The young always want the largest kill, as I did, before my grandfather took my spear and made me watch a herd for a whole summer. Hunt the raptors if you must, for they are many, but leave the old ones be, and the crater will remember you kindly." } },
       choices = {
-        { text = "I'll honour the old ones.", next = "BACK", reply = "Then the Earth Mother walks beside you here, even in this heat." },
+        { text = "I'll honour the old ones.", next = "BACK", reply = "The Earth Mother walks beside you here, even in this heat." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "How did you come to live out here alone?", next = "alone" },
         { text = "Did you have friends, before all this?", next = "bethor" },
-        { text = "You have the look of a scholar.", next = "dalaran" },
+        { text = "You look like a scholar.", next = "dalaran" },
         { text = "Who was Lillith Nefara?", next = "lillith", when = { questDone = TODO_QUEST("Proving Allegiance") } },
         { text = "I was Kirin Tor too, before I died.", next = "kirin", when = { class = "MAGE", race = "Scourge" } },
         { text = "Is it necromancy you study out here, Gunther?", next = "necro", when = { class = { "WARLOCK", "PRIEST" } } },
@@ -115,7 +115,7 @@ P:NPC {
     m_living = {
       lines = { { id = "ml_default", text = "You're the first breathing mage to set foot on this beach without a torch in years, and the Horde's alliance with the dead is still very new news to me. Tell me, does the Horde truly let the dead sit at its councils?" } },
       choices = {
-        { text = "It does, though not everyone likes it.", next = "BACK", reply = "Then the world's grown stranger and kinder while I sulked on an island. I'd not have guessed either.", fx = { affinity = 1 } },
+        { text = "It does, though not everyone likes it.", next = "BACK", reply = "So the world's grown stranger and kinder while I sulked on an island. I'd not have guessed either.", fx = { affinity = 1 } },
         { text = "It needs your mages. Liking doesn't enter into it.", next = "BACK", reply = "Need is honest, at least. Dalaran never needed anyone, and look where that got them." },
       },
     },

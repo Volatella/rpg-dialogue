@@ -277,7 +277,7 @@ P:NPC {
     grow_wind = {
       lines = { { id = "grow_wind_d", text = "Hard, but fair. It tells you plainly what can survive and what can't, and the things that survive up here are stronger than anything that grows in the sheltered valleys below." } },
       choices = {
-        { text = "Strength through hardship.", next = "BACK", reply = "That's the Earth Mother's way. She's never been gentle, only fair." },
+        { text = "Strength through hardship.", next = "BACK", reply = "So it is with the Earth Mother. She's never been gentle, only fair." },
         { text = "Let me ask you another question.", next = "BACK" },
       },
     },
@@ -315,7 +315,7 @@ P:NPC {
       lines = { { id = "mw_default", text = "My father says patience, and he's older than I am by a long way. I say a sick forest doesn't care how patient we are, and sometimes you have to dig." } },
       choices = {
         { text = "Your father's right. Land heals at its own pace.", next = "BACK", reply = "You and my father would get along, which doesn't surprise me at all. Patience is easy, though, when it isn't your forest that's dying.", fx = { align = { order = 1 } } },
-        { text = "You're right. Dig, and dig now.", next = "BACK", reply = "Thank you, I needed someone to say it besides me. My father will sigh, and I'll go and dig anyway, and the forest will be the better for it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "You're right. Dig, and dig now.", next = "BACK", reply = "At last, someone besides me says it. My father will sigh, and I'll go and dig anyway, and the forest will be the better for it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -467,7 +467,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll use it sparingly, and only for those who'd want it.", next = "BACK",
-          reply = "That's the answer I wait for, and it's rarer than you'd think. Some young druids hear 'once in a long while' and start counting how soon that is.",
+          reply = "I wait for that answer, and it's rarer than you'd think. Some young druids hear 'once in a long while' and start counting how soon that is.",
           fx = { affinity = 1, align = { light = 1 } } },
         { text = "If I can bring a friend back, I always will.", next = "BACK",
           reply = "A kind heart says that, and I'll not fault it, but the land doesn't keep a ledger of friends. Mind that you don't start thinking the cycle bends for you.",
@@ -639,7 +639,7 @@ P:NPC {
       },
       choices = {
         { text = "Quick and clean. The prey shouldn't suffer.", next = "BACK",
-          reply = "That's how the lions do it, and that's how I teach it. A clean hunt honors the beast, and it's less work for you besides.",
+          reply = "The lions do it so, and so I teach it. A clean hunt honors the beast, and it's less work for you besides.",
           fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll play with it a little. The cat does.", next = "BACK",
           reply = "A housecat does, maybe, in some human's barn. A plains lion doesn't waste the breath, and neither should you.",

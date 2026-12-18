@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "Warn Cairne. The Horde must know.", next = "BACK", reply = "Then perhaps I will send word myself, quietly.", fx = { align = { order = 1 } } },
-        { text = "Moktar leads. Respect his choice.", next = "BACK", reply = "That is the soldier's answer. I have given it often.", fx = { align = { order = -1 } } },
+        { text = "Moktar leads. Respect his choice.", next = "BACK", reply = "Moktar would agree. I have given it often.", fx = { align = { order = -1 } } },
       },
     },
     xrogue = {
@@ -649,7 +649,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The wind sang your name before you reached the top, and I am glad it did. Sit, friend, and rest." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You climb to the high place again. The wind brought you here, but it did not tell me why, so speak." },
     { id = "g_default", text = "The wind told me someone was climbing. It did not tell me who. Sit, and let me look at you." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the high place. The wind is pleased, I think." },
+    { id = "g_back", when = { metBefore = true }, text = "Again you climb to the high place. The wind is pleased, I think." },
   },
   start = "hello",
   nodes = {
@@ -786,7 +786,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, hello, friend! You can borrow the wrench, I trust you! Mind the oil, though." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. Hello. Mind the oil, and the wrench is mine. Don't touch it." },
     { id = "g_default", text = "Oh! Hello! Mind the oil, it's slippery, and the wrench, it's mine." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did you come to see the car? Everyone comes to see the car." },
+    { id = "g_back", when = { metBefore = true }, text = "Hiya! Did you come to see the car? Everyone comes to see the car." },
   },
   start = "hello",
   nodes = {
@@ -1035,7 +1035,7 @@ P:NPC {
         { id = "w7_fast2_l2", when = { race = "Gnome" }, text = "A sundial, my friend, and you'll appreciate the horror. A sundial has an error margin of minutes, and they claimed a result to a tenth of a second. I filed an objection in triplicate and copied it to Tinker Town for posterity." },
       },
       choices = {
-        { text = "I'd file it too.", next = "BACK", reply = "Thank you! At last, someone with standards." },
+        { text = "I'd file it too.", next = "BACK", reply = "Ha! At last, someone with standards." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1223,7 +1223,7 @@ P:NPC {
         { id = "x_xfault", text = "I ruled it a draw, and both sides called me a cheat, which is how I know I ruled it fairly. A referee everyone hates equally is doing his job." },
       },
       choices = {
-        { text = "Fair rulings matter, even when nobody thanks you.", next = "BACK", reply = "Thank you, though I notice you're not on either crew.", fx = { align = { order = 1 } } },
+        { text = "Fair rulings matter, even when nobody thanks you.", next = "BACK", reply = "Kind of you, though I notice you're not on either crew.", fx = { align = { order = 1 } } },
         { text = "A draw is cowardice. Pick a winner.", next = "BACK", reply = "Says the person who doesn't have to eat lunch with both crews.", fx = { align = { order = -1 } } },
       },
     },
@@ -1883,7 +1883,7 @@ P:NPC {
       },
       choices = {
         { text = "How much did they offer?", next = "x8_sell2" },
-        { text = "A seed in a case is just a curiosity.", next = "BACK", reply = "That is what I told the goblin, and he heard only that I wanted a bigger price." },
+        { text = "A seed in a case is just a curiosity.", next = "BACK", reply = "I told the goblin so, and he heard only that I wanted a bigger price." },
         { text = "Keep it safe, Quentin. Something else.", next = "BACK" },
       },
     },
@@ -2352,7 +2352,7 @@ P:NPC {
       },
       choices = {
         { text = "Drive them out. The Needles belong to the tauren.", next = "BACK", reply = "Many braves would cheer you for that. I am not sure I would.", fx = { align = { light = -1 } } },
-        { text = "Hold the mesas. Endless war helps no one.", next = "BACK", reply = "That is the elders' patience speaking. Perhaps it is mine too.", fx = { align = { light = 1 } } },
+        { text = "Hold the mesas. Endless war helps no one.", next = "BACK", reply = "You speak with the elders' patience. Perhaps it is mine too.", fx = { align = { light = 1 } } },
       },
     },
     xrace = {

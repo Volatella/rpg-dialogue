@@ -14,10 +14,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' in one piece, which is worth a toast! Sit down, friend, for ye're the best news this road has had all week." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who's come, an' in one piece, which is worth a toast! Sit down, friend, for ye're the best news this road has had all week." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep yer head down. The Dark Irons have archers on the walls, an' I'll no' be pullin' ye out o' trouble again." },
     { id = "g_default", text = "Keep yer head down, friend, for the Dark Irons have archers on the walls. What brings ye tae Dun Modr, besides bad luck an' a bad map?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' in one piece, which on this road is a feat worth a toast." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, eh, which on this road is a feat worth a toast." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' Dun Modr's still standin', just about. Any word o' reinforcements on yer travels?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown fierce since we last spoke. Longbraid could use a hundred like ye." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Menethil's talkin' about ye, an' even out here we hear it. Good deeds travel faster than reinforcements, it seems." },
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "A soldier's body matters less than the bridge.", next = "BACK", reply = "Ye're right, an' that's the worst o' it. Rustlocke would've said the same, the stubborn fool, an' it doesnae make it any easier tae hear.", fx = { align = { light = -1 } } },
-        { text = "When the bridge is safe, bring him home.", next = "BACK", reply = "That's a promise I made him over his own cairn o' stones, an' I'll keep it. Thank ye for sayin' it, for there's few here who'll speak his name.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "When the bridge is safe, bring him home.", next = "BACK", reply = "I made him that promise over his own cairn o' stones, an' I'll keep it. Thank ye for sayin' it, for there's few here who'll speak his name.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I had something else on my mind, Rhag.", next = "BACK" },
       },
     },

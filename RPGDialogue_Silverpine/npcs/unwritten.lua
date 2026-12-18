@@ -45,7 +45,7 @@ P:NPC {
       },
       choices = {
         { text = "Something sick. I'd rather heal it than destroy it.", next = "BACK", reply = "You listen as the shaman listen, whether or not you carry their totems. The water will remember that of you.", fx = { align = { light = 1 } } },
-        { text = "An enemy. It strikes at me, so I strike back.", next = "BACK", reply = "That is honest, and the stone and the fire would agree with you. Water forgives more slowly, but it does forgive.", fx = { align = { light = -1 } } },
+        { text = "An enemy. It strikes at me, so I strike back.", next = "BACK", reply = "Honest, and the stone and the fire would agree with you. Water forgives more slowly, but it does forgive.", fx = { align = { light = -1 } } },
         { text = "What does it matter, if it's trying to kill me?", next = "x3_you2" },
       },
     },
@@ -110,7 +110,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help cleanse it.", next = "BACK", reply = "The tide thanks you, mortal. Remember this promise.", fx = { align = { light = 1 } } },
-        { text = "Mortals must live. Some poison is the price.", next = "BACK", reply = "Then the water will remember that too, and it will not forget.", fx = { align = { light = -1 } } },
+        { text = "Mortals must live. Some poison is the price.", next = "BACK", reply = "The water will remember that too, and it will not forget.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

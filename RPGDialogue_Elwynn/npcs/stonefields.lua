@@ -48,8 +48,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not a bit, for a hungry stomach's a hungry stomach, whatever's following it about. But your friend's already got one foot through my kitchen door and its eye on the cooling pies, so out it goes, because the last thing that came in uninvited was Billy Maclure." },
       },
       choices = {
-        { text = "Of course, Auntie. I'll leave it outside.", next = "BACK", reply = "Thank you, dear, and mind it doesn't eat the chickens. Sit down and I'll cut you a slice.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "It goes where I go, Auntie. It always will.", next = "BACK", reply = "Then it can sit by the door and behave itself, and you'll get no pie for it. Rules are rules.", fx = { align = { order = -1 } } },
+        { text = "Of course, Auntie. I'll leave it outside.", next = "BACK", reply = "There's a dear, and mind it doesn't eat the chickens. Sit down and I'll cut you a slice.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "It goes where I go, Auntie. It always will.", next = "BACK", reply = "It can sit by the door and behave itself, then, and you'll get no pie for it. Rules are rules.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Auntie.", next = "BACK" },
       },
     },
@@ -66,7 +66,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Need, no, but I'd not say no to someone strong enough to make that Maclure boy think twice about my fence. And the kobolds that took my necklace could do with a lesson too, if you're passing." } },
       choices = {
-        { text = "I'll teach the kobolds a lesson, Auntie.", next = "BACK", reply = "Good, and you'll have a slice of pie for it. Goldtooth, the kobolds call him, and he's got my necklace.", fx = { align = { honor = 1 } } },
+        { text = "I'll teach the kobolds a lesson, Auntie.", next = "BACK", reply = "That's the spirit, and you'll have a slice of pie for it. Goldtooth, the kobolds call him, and he's got my necklace.", fx = { align = { honor = 1 } } },
         { text = "I'll put a scare into that Maclure boy.", next = "BACK", reply = "Now you're talking sense, though I'd not have you hurt him, mind. Just a fright, so he keeps off my fence.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -362,7 +362,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Dangerous to my carrots, at least, and her hogs will take a shin off anyone who gets too close. She's the size of a cart, and she's had the run of my field all season, so I'd say she's due." } },
       choices = {
-        { text = "I'll put her down and save your field.", next = "BACK", reply = "Good, and my carrots will thank you for it. Mind her hogs.", fx = { align = { honor = 1 } } },
+        { text = "I'll put her down and save your field.", next = "BACK", reply = "My carrots will be grateful. Mind her hogs.", fx = { align = { honor = 1 } } },
         { text = "I'll put her down and take her for the inn.", next = "BACK", reply = "Tomas at the inn would be glad of her, and so would I. Just don't tell the Brackwells where she went.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -372,7 +372,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I'd want it killed any way at all, because that sow's eaten more of my cabbages than my family has, but I'd rather it was done quietly so the neighbours don't talk. Whatever Brackwells are left can think she wandered off." } },
       choices = {
         { text = "I'll kill her openly, Ma. No need for sneaking.", next = "BACK", reply = "Openly, then, and I'll not complain about the talk. Just get it done.", fx = { align = { honor = 1 } } },
-        { text = "Quiet's best. Nobody needs to know who did it.", next = "BACK", reply = "That's how I'd want it, and I'll keep my mouth shut. Whoever's left over there can wonder.", fx = { align = { honor = -1 } } },
+        { text = "Quiet's best. Nobody needs to know who did it.", next = "BACK", reply = "I'd want it that way too, and I'll keep my mouth shut. Whoever's left over there can wonder.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

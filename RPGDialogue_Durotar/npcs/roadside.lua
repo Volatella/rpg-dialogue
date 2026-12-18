@@ -24,7 +24,7 @@ P:NPC {
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
-      text = "You have the look of the camps about you, young one, the way my Kron did before he grew into his shoulders." },
+      text = "The camps are still on you, young one, the way they were on my Kron before he grew into his shoulders." },
     { id = "n_lock_soulstone", cat = "lock_soulstone", when = { aura = { 20707, 20762, 20763, 20764, 20765 } },
       text = "Someone has bound your soul in a stone, so you'll come back if you fall out there. My Kron had no stone and no warlock to make him one, and he never came home." },
   },
@@ -34,7 +34,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The humans' priests prayed over my people in the camps, and nothing came of it but more chains. My son is gone, and no Light will bring him back. If you want to help, bring me his amulet, and keep your prayers for someone who wants them." } },
       choices = {
-        { text = "Then I'll bring the amulet and keep my prayers.", next = "BACK", reply = "Thank you, and forgive an old woman her bitterness. Bring it home, and that will be prayer enough for me.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll bring the amulet and keep my prayers.", next = "BACK", reply = "Forgive an old woman her bitterness. Bring it home, and that will be prayer enough for me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayer would comfort you, Misha, if you let it.", next = "BACK", reply = "Maybe it would, but I've no room left in me for it. Keep it for someone whose hands aren't so tired, priest.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -43,7 +43,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "I'd like his amulet back more than any prayer, but I'll not turn one away. Pray that he went quickly, and that he wasn't afraid, because those are the things I think about when the hut is quiet." } },
       choices = {
-        { text = "I'll pray for him, and bring his amulet home.", next = "BACK", reply = "Thank you, priest, from the bottom of what's left of my heart. Pray that he wasn't afraid, and I'll try to believe it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll pray for him, and bring his amulet home.", next = "BACK", reply = "From the bottom of what's left of my heart, priest, I'm grateful. Pray that he wasn't afraid, and I'll try to believe it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't help him. Vengeance on the beasts will.", next = "BACK", reply = "Vengeance, then, if you must, but bring me his amulet first. The beasts don't know what they took.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -52,7 +52,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Guard it from what? The beasts already took the only thing I had worth losing. But if you go out among them, go carefully, because a strong arm didn't save my son, and I'd not have another mother waiting by her door for nothing." } },
       choices = {
-        { text = "I'll find his amulet, and I'll go carefully.", next = "BACK", reply = "Thank you, and walk softly on that hill. I'll leave a light by the door until you're back.", fx = { align = { honor = 1 } } },
+        { text = "I'll find his amulet, and I'll go carefully.", next = "BACK", reply = "Walk softly on that hill, then. I'll leave a light by the door until you're back.", fx = { align = { honor = 1 } } },
         { text = "Kron should have been stronger. These hills don't forgive weakness.", next = "BACK", reply = "Don't you dare speak of my son like that in front of me. He was stronger than you'll ever know, and the hills took him anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
         { id = "xrogue_default", text = "No one took him, only the beasts of this hill, and I've made my peace with that, or most of it. If you find his amulet, bring it home to me, and walk softly for him while you look." },
       },
       choices = {
-        { text = "I'll find it, and bring it straight to you.", next = "BACK", reply = "Thank you, and may the ancestors guide your feet. I'll be waiting.", fx = { align = { light = 1 } } },
+        { text = "I'll find it, and bring it straight to you.", next = "BACK", reply = "May the ancestors guide your feet. I'll be waiting.", fx = { align = { light = 1 } } },
         { text = "If I find it, we'll talk about what it's worth.", next = "BACK", reply = "Worth? It's worth my son's name to the spirits, and that's all you'll get from me. Bring it, or don't.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -87,7 +87,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That they promised us strength and gave us the blood curse, and it took Thrall and Hellscream to free us from it. And now one of them stands on my doorstep, staring into my hut, so please, call it away, because my clan is gone and I can't bear to look at it." },
       },
       choices = {
-        { text = "Of course. I won't bring it near your home.", next = "BACK", reply = "Thank you, and that's more courtesy than I expected. Leave it at the edge of the hill, and you're welcome inside.", fx = { align = { order = 1 } } },
+        { text = "Of course. I won't bring it near your home.", next = "BACK", reply = "That's more courtesy than I expected. Leave it at the edge of the hill, and you're welcome inside.", fx = { align = { order = 1 } } },
         { text = "The old ones were weak. I'm nothing like them.", next = "BACK", reply = "Every one of them said that, and every one of them was wrong. Prove it by keeping that thing away from my door.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -115,8 +115,8 @@ P:NPC {
         { id = "xmage_default", text = "Spells won't bring my Kron back, so don't offer, because I've heard every kind word there is and none of them dug a grave. If you want to help, go and take his amulet back from the beasts on the hill, and use whatever fire you like while you do it." },
       },
       choices = {
-        { text = "I'll bring his amulet home, Misha, whatever it takes.", next = "BACK", reply = "Thank you, and forgive me for being sharp with you. Bring it home, and use your fire as you like.", fx = { align = { light = 1 } } },
-        { text = "I'm sorry for your loss, but I have my own road.", next = "BACK", reply = "Then go your road, and may it be kinder to you than mine was to my son. I'll find another to help.", fx = { align = { light = -1 } } },
+        { text = "I'll bring his amulet home, Misha, whatever it takes.", next = "BACK", reply = "Forgive me for being sharp with you. Bring it home, and use your fire as you like.", fx = { align = { light = 1 } } },
+        { text = "I'm sorry for your loss, but I have my own road.", next = "BACK", reply = "Go your road, and may it be kinder to you than mine was to my son. I'll find another to help.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -175,7 +175,7 @@ P:NPC {
     kron_amulet = {
       lines = { { id = "ka_default", text = "A plain thing of bone and cord that I made him when he was small, so that the spirits would know him. Without it, I fear they wander looking for a name they cannot find." } },
       choices = {
-        { text = "I'll bring it back to you, mother.", next = "BACK", reply = "Thank you, child, more than I can say. Bring it home, so he can find his way.", fx = { affinity = 3, align = { light = 1 } } },
+        { text = "I'll bring it back to you, mother.", next = "BACK", reply = "Child, I've no words for what that means. Bring it home, so he can find his way.", fx = { affinity = 3, align = { light = 1 } } },
         { text = "The dead don't need trinkets. You should let him go.", next = "BACK", reply = "Let him go? I'll let him go when the spirits know his name. Until then, I keep looking.", fx = { affinity = -2, align = { light = -1 } } },
         { text = "Can we turn to something else, if you'll allow it?", next = "BACK" },
       },
@@ -213,7 +213,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Razor Hill is full of young warriors shouting about glory, and I have heard enough of that for one life. Out here the hills are quiet, and quiet is what a grieving woman wants." } },
       choices = {
         { text = "The Horde should care for its widows better.", next = "BACK", reply = "It should, and maybe one day it will. Until then, I have my hill and my quiet.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Quiet is your right. Nobody should drag you back.", next = "BACK", reply = "Thank you for that. Most only want to drag me back to Razor Hill's shouting.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Quiet is your right. Nobody should drag you back.", next = "BACK", reply = "Most only want to drag me back to Razor Hill's shouting. You're kinder than that.", fx = { affinity = 1, align = { order = -1 } } },
       },
     },
     neighbours = {
@@ -247,7 +247,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at last, and I'm glad of it. Lean in, keep your voice down, and tell me how many cultists you've sent to their ancestors." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down, and say what you want, because I've nothing to spare you today." },
     { id = "g_watch", text = "Keep your voice down, because the rock has ears. What do you want?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? The cultists haven't gone anywhere, if that's what you're wondering." },
+    { id = "g_back", when = { metBefore = true }, text = "Here for news? The cultists haven't gone anywhere, if that's what you're wondering." },
   },
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
@@ -259,7 +259,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I don't know, and I'd like to. The Silver Hand burned my people with it when we were already beaten, which tells me it burns whoever it's pointed at. Point it at Skull Rock, and I'll count the cultists who come out." } },
       choices = {
-        { text = "I'll burn the cultists, and gladly, for the Horde.", next = "BACK", reply = "Good, and I'll count every one that falls. Go for the Horde, and come back for your coin.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll burn the cultists, and gladly, for the Horde.", next = "BACK", reply = "I'll count every one that falls. Go for the Horde, and come back for your coin.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll burn whoever pays best, Margoz.", next = "BACK", reply = "Orgnil pays fair, and I'll count your cultists either way. Just burn them well.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -277,7 +277,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "More every week, and I stopped counting at forty, because counting doesn't kill them. They've got apprentices and fanatics and the imps they call up between them, so go in with your shield first and your axe second, and back out the way you came if they swarm." } },
       choices = {
-        { text = "I'll hold the cave mouth while the others get clear.", next = "BACK", reply = "That's the grunt I'd want beside me, and the one I'd follow out. Hold it well.", fx = { align = { honor = 1 } } },
+        { text = "I'll hold the cave mouth while the others get clear.", next = "BACK", reply = "You're the grunt I'd want beside me, and the one I'd follow out. Hold it well.", fx = { align = { honor = 1 } } },
         { text = "I'll go in alone and take all the glory.", next = "BACK", reply = "Alone? You'll be the forty-first I count, and the first I bury. Go with someone, or don't go.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -289,7 +289,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Imps, mostly, running errands for the cultists at night, and they burn the scrub wherever they stop to squabble. Your {pet} doesn't like the smell up here either, does it? Good beast; it knows trouble when it smells it." },
       },
       choices = {
-        { text = "I'll map every way in and let Orgnil plan.", next = "BACK", reply = "That's the right way. Orgnil plans better with a map in his hand than a rumour in his ear.", fx = { align = { order = 1 } } },
+        { text = "I'll map every way in and let Orgnil plan.", next = "BACK", reply = "Smart. Orgnil plans better with a map in his hand than a rumour in his ear.", fx = { align = { order = 1 } } },
         { text = "Why wait for Orgnil? I'll hunt the imps myself.", next = "BACK", reply = "One hunter is one hunter, and the Blade has forty. Map it first, and let Orgnil send an army.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -300,7 +300,7 @@ P:NPC {
         { id = "xrogue_default", text = "I'd be grateful, and so would Orgnil, though he'll want to know where you learned to move like that. Count heads, mark the imps and get out, and don't go making a name for yourself in there." },
       },
       choices = {
-        { text = "Count heads and get out. I'll do it right.", next = "BACK", reply = "That's the way, and you'll make Orgnil proud. Get out clean, and I'll buy you an ale.", fx = { align = { order = 1 } } },
+        { text = "Count heads and get out. I'll do it right.", next = "BACK", reply = "Do it like that and you'll make Orgnil proud. Get out clean, and I'll buy you an ale.", fx = { align = { order = 1 } } },
         { text = "If I see a chance to strike, I'll take it.", next = "BACK", reply = "Then make it count, and make sure you get out after. I can't count a rogue who never comes back to report.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -312,7 +312,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stand watch with you, then. Gladly.", next = "BACK", reply = "Gladly, and I'll be glad of the company. Stand where I can see you, and keep your fire ready.", fx = { align = { honor = 1 } } },
-        { text = "I'll burn the imps, then leave you to your watching.", next = "BACK", reply = "Fair enough, and I'll thank you for the imps. The watching's my job anyway.", fx = { align = { honor = -1 } } },
+        { text = "I'll burn the imps, then leave you to your watching.", next = "BACK", reply = "I'll take the imps and thank you for them. The watching's my job anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -321,7 +321,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Nothing grows by that cave mouth, not even the thorns, and the stones at the entrance are warm at midnight. I'm no shaman, but I know a wound when I see one, and Skull Rock is bleeding something that isn't blood." } },
       choices = {
         { text = "Then I'll go in and close that wound myself.", next = "BACK", reply = "Braver than me, and maybe wiser. The earth will thank you, if you live through it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let them fester, and pick them off as they come out.", next = "BACK", reply = "That's how I've been doing it, and it's slow work. Maybe you'll have better luck.", fx = { align = { honor = -1 } } },
+        { text = "Let them fester, and pick them off as they come out.", next = "BACK", reply = "I've been doing just that, and it's slow work. Maybe you'll have better luck.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -329,7 +329,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Nothing grows within a stone's throw of the cave mouth now, and even the scorpids out there have turned mean and strange. I count cultists because that's my job, but I'd count it a kindness if someone mended the ground once they're gone." } },
       choices = {
-        { text = "The cultists come first. The land can wait until they're dead.", next = "BACK", reply = "That's how Orgnil sees it, and he's usually right. Kill them first, and we'll see what's left.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The cultists come first. The land can wait until they're dead.", next = "BACK", reply = "Orgnil sees it the same way, and he's usually right. Kill them first, and we'll see what's left.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The land comes first. Let the grunts worry about the cultists.", next = "BACK", reply = "You sound like a tauren, but maybe you're right. The grunts can worry about the cultists, and you can worry about the ground.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -492,7 +492,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Not resent, no, mon, though they keep their distance from it the way water keeps its distance from fire. A priest who uses the shadow to heal is welcome among us, but one who uses it to hurt will find the earth less friendly under his feet." } },
       choices = {
         { text = "Then I'll heal with it, and the earth may judge me.", next = "BACK", reply = "Good, mon, and the earth will be kinder for it. Heal with the shadow if you must, and let the spirits see whose wounds you close.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The shadow is mine. The earth can keep its distance.", next = "BACK", reply = "Then the earth will keep its distance, mon, and you'll feel it under your feet. Careful how you walk.", fx = { align = { light = -1 } } },
+        { text = "The shadow is mine. The earth can keep its distance.", next = "BACK", reply = "The earth will keep its distance, mon, and you'll feel it under your feet. Careful how you walk.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They say the land be tired of blood, and the Kul Tirans at Tiragarde Keep spill more of it every season. But the earth also say it gave itself to the Horde when Thrall asked, so a warrior who defends this land does the spirits' work, if he fights only as long as he must." } },
       choices = {
         { text = "I'll fight only as long as I must.", next = "BACK", reply = "That be the wisdom of the spirits, mon. Fight when you must, and rest when you can.", fx = { align = { light = 1 } } },
-        { text = "I'll fight until every enemy is dead.", next = "BACK", reply = "Then the earth will grow tired of you too, mon. Fight for the land, not just for the killing.", fx = { align = { light = -1 } } },
+        { text = "I'll fight until every enemy is dead.", next = "BACK", reply = "The earth will grow tired of you too, mon. Fight for the land, not just for the killing.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -555,7 +555,7 @@ P:NPC {
       },
       choices = {
         { text = "My blade strikes only when it must.", next = "BACK", reply = "Good, mon, and the elements will leave you be. Swart can't say the same for the grunts who go swingin' at every shadow.", fx = { align = { honor = 1 } } },
-        { text = "A blade strikes where it's paid to strike.", next = "BACK", reply = "Then the elements will watch you, mon, and they won't be pleased. Be careful who pays you.", fx = { align = { honor = -1 } } },
+        { text = "A blade strikes where it's paid to strike.", next = "BACK", reply = "The elements will watch you, mon, and they won't be pleased. Be careful who pays you.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -635,7 +635,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I'll teach anyone to stay alive, and you've had more practice dying than most. The marks on my hide came from human knights with hammers like yours, so if you want my respect, earn it out there, not in here." } },
       choices = {
-        { text = "Then I'll earn it on the field, not with words.", next = "BACK", reply = "That's the only way I'll give it. Show me on the field, and we'll talk.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll earn it on the field, not with words.", next = "BACK", reply = "Good, the field is the only place I'll give it. Show me on the field, and we'll talk.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'm dead already. Respect is a luxury.", next = "BACK", reply = "Luxury or not, it's what keeps you in the line. Earn it, dead man, or get out of my yard.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -732,7 +732,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid in my yard. I've seen your kind turn into a bear in the middle of a fight, and the quilboar on the other end never saw it coming." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue in my training yard, standing where the shadow's longest. You'll find no tricks to learn here, only scars." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "Mages always stand behind my warriors and act surprised when the quilboar get round them. Will you be any different?" },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Back again? Good. Show me where you got hit since I last saw you, because every bruise is a lesson you paid for." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Recruit! Good. Show me where you got hit since I last saw you, because every bruise is a lesson you paid for." },
         { id = "h_orcwar", when = { race = "Orc", class = "WARRIOR" }, text = "An orc warrior in Razor Hill, where Orgrim Doomhammer's name still means something. Stand like he'd want you to, and I'll teach you the rest." },
         { id = "h_trollwar", when = { race = "Troll", class = "WARRIOR" }, text = "A Darkspear with an axe. Your people held the Echo Isles against worse than quilboar, so I'll not go easy on you because you laugh while you fight." },
         { id = "h_taurwar", when = { race = "Tauren", class = "WARRIOR" }, text = "A tauren this far east, and a warrior too. You came a long way from Mulgore for my lessons, so I'll make sure they hurt enough to be worth the walk." },
@@ -771,7 +771,7 @@ P:NPC {
         { id = "wt_nodef", when = { questBefore = TODO_QUEST("Path of Defense") }, text = "With a taunt, and you'll get that once Uzzek's taught you the defensive stance, so go see him in the Barrens first. Until then, hit the beast harder than the shaman does, and pray he doesn't heal you too loudly." },
       },
       choices = {
-        { text = "A warrior should take the blows meant for others.", next = "BACK", reply = "That's the whole job, and most of my recruits learn it too late. You've learned it early.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A warrior should take the blows meant for others.", next = "BACK", reply = "You've just described the whole job, and most of my recruits learn it too late. You've learned it early.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The shaman can look after himself.", next = "BACK", reply = "He can't, not with a boar on him, and when he falls you'll be looking after yourself without anyone to heal you.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

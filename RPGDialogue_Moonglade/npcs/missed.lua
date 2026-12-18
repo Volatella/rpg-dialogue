@@ -96,7 +96,7 @@ P:NPC {
       lines = { { id = "rm_default", text = "He is the son of Cenarius, {class}, and the guardian of this glade, and he has been both for longer than most of the Circle can remember. He seldom raises his voice. When he does, the whole glade goes still, and I have heard it only twice." } },
       choices = {
         { text = "What made him raise it?", next = "remulos2" },
-        { text = "A son of Cenarius. That's no small thing to stand beside.", next = "BACK", reply = "It is not, and he bears it lightly most days. Some days I see the weight of it." },
+        { text = "A son of Cenarius. That's no small thing to stand beside.", next = "BACK", reply = "No small thing, and he bears it lightly most days. Some days I see the weight of it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -266,7 +266,7 @@ P:NPC {
       lines = { { id = "kl_default", text = "With courtesy, which is not the same as warmth, though in some it has become warmth with time. The elders of the Circle remember when no tauren had walked this glade at all, and they watch my hooves on their moss very carefully." } },
       choices = {
         { text = "Does that trouble you?", next = "kaldorei2" },
-        { text = "Courtesy is a beginning.", next = "BACK", reply = "It is, and it grew into friendship. Celes came to our fire one evening with moonbloom seeds." },
+        { text = "Courtesy is a beginning.", next = "BACK", reply = "A beginning, and it grew into friendship. Celes came to our fire one evening with moonbloom seeds." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

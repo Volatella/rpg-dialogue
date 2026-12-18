@@ -162,7 +162,7 @@ P:NPC {
         { id = "coin_default", text = "Coin is a strange thing for orcs to have. We'd no coin on Draenor that I remember, only what a clan held together, and in the camps we had nothing. Now a peon can save a silver and call it his own. I can't decide if that makes us freer or only more alone." },
       },
       choices = {
-        { text = "Freer. What's yours can't be taken by a chief's whim.", next = "BACK", reply = "That's the best of it, I agree. I only notice that nobody shares a vault.", fx = { align = { order = -1 } } },
+        { text = "Freer. What's yours can't be taken by a chief's whim.", next = "BACK", reply = "Freer, yes, I agree. I only notice that nobody shares a vault.", fx = { align = { order = -1 } } },
         { text = "More alone. A clan's wealth belonged to the clan.", next = "BACK", reply = "So I sometimes think. But I've seen what a chief can do with a clan's wealth, too, so I keep the ledgers.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -194,7 +194,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Step up, friend! For you, the best bids before anyone else! Something to sell?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Step up. Buying or selling? Quickly, please, there's a line." },
     { id = "g_default", text = "Step up, step up! Something to sell, or something you can't live without?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! You didn't win it, by your face. Then bid higher this time, that's my counsel, and I'm never wrong." },
+    { id = "g_back", when = { metBefore = true }, text = "Ho there! You didn't win it, by your face. Then bid higher this time, that's my counsel, and I'm never wrong." },
     { id = "g_rich", when = { money = { min = 1000000 } }, text = "Now there's the walk of someone with gold to spend. Come closer, friend, and let me tell you what came in this morning." },
   },
   notice = {
@@ -303,7 +303,7 @@ P:NPC {
         { id = "war3_default", text = "I told him no. A bid's a bid, and if I let one go, the house means nothing. But I'll tell you something. That evening the other warrior came by and bought the axe off him for half, so they'd each lost the same. I never worked out whether that was kindness or the end of the fight." },
       },
       choices = {
-        { text = "You were right. A bid given is a word given.", next = "BACK", reply = "That's the rule, and I'd call it the same way again. I felt it, mind, because I'm not Thathung.", fx = { align = { honor = 1 } } },
+        { text = "You were right. A bid given is a word given.", next = "BACK", reply = "A word given, yes, and I'd call it the same way again. I felt it, mind, because I'm not Thathung.", fx = { align = { honor = 1 } } },
         { text = "You could have let it go. It was only pride talking.", next = "BACK", reply = "Maybe, friend. But the next one would've asked, and the next. I'd sooner one orc learned it dear than have the whole floor learn it cheap.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -800,7 +800,7 @@ P:NPC {
         { id = "daughter3_default", text = "He said, \"Hm.\" From Saru Steelfury that's a speech. He's never again asked me when I'll take up the hammer. Tumi says I should have made him say it properly, out loud, that I was right to go my own way." },
       },
       choices = {
-        { text = "\"Hm\" was enough. You'd proved it by the doing.", next = "BACK", reply = "That's how I feel. I'd rather have the full coal shed than the apology.", fx = { align = { honor = 1 } } },
+        { text = "\"Hm\" was enough. You'd proved it by the doing.", next = "BACK", reply = "Exactly. I'd rather have the full coal shed than the apology.", fx = { align = { honor = 1 } } },
         { text = "Tumi's right. He owed you the words.", next = "BACK", reply = "Maybe he did. But I know that orc. If I'd made him say it, he'd have resented the coal.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -900,7 +900,7 @@ P:NPC {
       lines = { { id = "sv_box_l", text = "Five locks, pal, and one of 'em's a decoy that squirts dye on ya. Every goblin in Orgrimmar knows I keep the shop's coin in there, so I figure the dye's an investment in identifyin' my competitors." } },
       choices = {
         { text = "Has anyone ever been dyed?", next = "sv_box2" },
-        { text = "That's very goblin of you.", next = "BACK", reply = "Thank you, pal. I'll take that as the compliment it is." },
+        { text = "That's very goblin of you.", next = "BACK", reply = "Appreciate it, pal. I'll take that as the compliment it is." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1689,7 +1689,7 @@ P:NPC {
       },
       choices = {
         { text = "You should have refused him. You knew what he meant.", next = "BACK", reply = "I knew, and I've told myself since that he'd have found another seller. It's true, and it's never once been a comfort to me.", fx = { align = { light = 1 } } },
-        { text = "A merchant sells. What buyers do is theirs to answer for.", next = "BACK", reply = "That's the rule, and I made it. I notice it sits easier in the saying than it does at night.", fx = { align = { light = -1 } } },
+        { text = "A merchant sells. What buyers do is theirs to answer for.", next = "BACK", reply = "I made that rule myself. I notice it sits easier in the saying than it does at night.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2021,7 +2021,7 @@ P:NPC {
         { id = "clean3_default", text = "The crews wanted him thrown off the canyon wall. The Warchief had him put to digging latrines for a year, and then let him go. He sells salt fish in Ratchet now, I've heard, and sells it clean. I was a peon on those crews, and I've never been sure the Warchief was right." },
       },
       choices = {
-        { text = "Thrall was right. The butcher learned, and nobody else died.", next = "BACK", reply = "That's the sense of it, and I can see it. It was harder to see when I was the one carrying out the dead.", fx = { align = { light = 1 } } },
+        { text = "Thrall was right. The butcher learned, and nobody else died.", next = "BACK", reply = "I can see the sense of it. It was harder to see when I was the one carrying out the dead.", fx = { align = { light = 1 } } },
         { text = "Eleven dead deserved more than a year of digging.", next = "BACK", reply = "So I felt then, and some days I still do. But I took up the knife myself afterward, so maybe that was my answer.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2538,7 +2538,7 @@ P:NPC {
       },
       choices = {
         { text = "Trak'gen was right. Trust repaid is worth the risk.", next = "BACK", reply = "So he tells me, every time I wear the shirt. I'll grant it turned out well. I'd still not make a habit of it.", fx = { align = { light = 1 } } },
-        { text = "You're right. One honest debtor doesn't make credit wise.", next = "BACK", reply = "Thank you! I've waited six years for somebody to say so in front of him. He'll only smile, mind, because he always does.", fx = { align = { light = -1 } } },
+        { text = "You're right. One honest debtor doesn't make credit wise.", next = "BACK", reply = "At last! I've waited six years for somebody to say so in front of him. He'll only smile, mind, because he always does.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2563,7 +2563,7 @@ P:NPC {
         { id = "crafter_default", text = "Let me see them, then, and turn them over for me. Yes, I thought as much. You're short of whatever you use most, since that's what everyone forgets to count. Buy a full stack of it today and put half away where you'll not find it until you're desperate." },
       },
       choices = {
-        { text = "A full stack, and hide half from myself.", next = "BACK", reply = "That's the secret of every crafter who ever finished an order on time. You'll thank me in a month.", fx = { affinity = 1 } },
+        { text = "A full stack, and hide half from myself.", next = "BACK", reply = "Every crafter who ever finished an order on time knows that secret. You'll thank me in a month.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2699,7 +2699,7 @@ P:NPC {
       },
       choices = {
         { text = "Go on repaying him. That's a debt worth carrying.", next = "BACK", reply = "I mean to, for as long as the door stays open. I think he'd have liked the shop. He'd have liked the bread in it, at the least.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Shimra's right. Kindness that sinks the shop helps nobody.", next = "BACK", reply = "That's the hard sense of it, friend, and I hear it from her most mornings. I try to give from my own half. It's not always enough.", fx = { align = { light = -1 } } },
+        { text = "Shimra's right. Kindness that sinks the shop helps nobody.", next = "BACK", reply = "Hard sense, friend, and I hear it from her most mornings. I try to give from my own half. It's not always enough.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

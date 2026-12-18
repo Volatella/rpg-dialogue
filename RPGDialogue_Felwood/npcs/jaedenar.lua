@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "na2_default", text = "Strings is such a crude word, though I'll allow it. Your little craft turns our soldiers against us, and the masters find that amusing for now, so let me make you an offer: serve them knowingly, and they'll give you more than any trainer in your cellar ever could." } },
       choices = {
         { text = "I bind demons. I don't serve them.", next = "BACK", reply = "Until the evening you do, warlock. I'll keep the offer warm for you, because I always do.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "Power is power. I'll hear what they offer.", next = "BACK", reply = "Then we understand each other, and that is a dangerous thing for you and a delightful one for me. Come back when you've decided what you'll trade.", fx = { affinity = 1, align = { light = -1 }, taint = 2 } },
+        { text = "Power is power. I'll hear what they offer.", next = "BACK", reply = "Ah, a practical mind. We understand each other, and that is a dangerous thing for you and a delightful one for me. Come back when you've decided what you'll trade.", fx = { affinity = 1, align = { light = -1 }, taint = 2 } },
         { text = "I'll take my leave of this conversation.", next = "BACK" },
       },
     },

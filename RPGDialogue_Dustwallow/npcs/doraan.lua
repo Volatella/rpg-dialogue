@@ -154,7 +154,7 @@ P:NPC {
         { id = "ft_default", text = "Trust me as far as you can throw me, which is a dragon's old joke and still a good one. I have harmed nobody here, and you may judge me by that, or not at all." },
       },
       choices = {
-        { text = "Then I'll judge you by your deeds.", next = "BACK", reply = "That is all I ask, and more than most of your kind offer. Watch me as long as you like, and you will see nothing worth the trouble.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then I'll judge you by your deeds.", next = "BACK", reply = "All I ask, and more than most of your kind offer. Watch me as long as you like, and you will see nothing worth the trouble.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Dragons should answer to someone. I'll keep watch.", next = "BACK", reply = "Keep it, then, and keep it well, since I have nothing to hide from you. Mortals watching dragons is an old and honest custom.", fx = { align = { order = 1 } } },
       },
     },

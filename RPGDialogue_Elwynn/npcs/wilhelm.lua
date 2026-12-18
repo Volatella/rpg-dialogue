@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I fought in the Second War, and I saw what Gul'dan's warlocks made of good men. Stay beyond my fence, and keep that creature further still." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "You've no place at a paladin's door, and you know it. Say your piece from where you stand." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've kept to the fence every time I asked, and you've done good work in Goldshire. I'll speak with you, though I'll not forget what you carry." },
-    { id = "g_op_forsaken_hate", when = { opinion = { topic = "forsaken", stance = "hate" } }, text = "Back again? Good. I've been thinking about what you said of the Forsaken, and I'd like you to stay for evening prayers before you go north." },
+    { id = "g_op_forsaken_hate", when = { opinion = { topic = "forsaken", stance = "hate" } }, text = "Good, you've come. I've been thinking about what you said of the Forsaken, and I'd like you to stay for evening prayers before you go north." },
     { id = "g_default", text = "Brother Wilhelm. Mind the forge smoke, it gets everywhere." },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "Here to train? Good, sit down, if you can find a dry spot." },
     { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "Lost? The smith's round the front. I only mend souls, and slowly." },
@@ -94,7 +94,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The Light favours those who protect, and a hunter who keeps the wolves off a farmer's flock is doing just that. Your {pet} is a fine creature, so treat it as a comrade, and the Light will see your heart in it." },
       },
       choices = {
-        { text = "I hunt to protect, not to kill.", next = "BACK", reply = "That's a fine thing to say, and I believe you. Keep the farmers' flocks whole and you'll do more good than half my students.", fx = { align = { light = 1 } } },
+        { text = "I hunt to protect, not to kill.", next = "BACK", reply = "A fine thing to say, and I believe you. Keep the farmers' flocks whole and you'll do more good than half my students.", fx = { align = { light = 1 } } },
         { text = "I hunt for the meat and the coin, Brother.", next = "BACK", reply = "Honest, at least, and there's no shame in feeding yourself. The farmers still benefit.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -112,7 +112,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Patience under pressure, and how to keep your head when a gnoll's swinging at it, which is more than your books will teach you. The Light and the arcane aren't so different, because both ask you to hold steady when everything around you is breaking." } },
       choices = {
-        { text = "Steadiness is worth learning. I'll heed your lesson, Brother.", next = "BACK", reply = "Good, and you'll find it serves you in the tower as well as the field. Come and train with us.", fx = { align = { order = 1 } } },
+        { text = "Steadiness is worth learning. I'll heed your lesson, Brother.", next = "BACK", reply = "You'll find it serves you in the tower as well as the field. Come and train with us.", fx = { align = { order = 1 } } },
         { text = "Books teach me well enough. I need no sermons.", next = "BACK", reply = "Then I'll not preach at you, friend. But a gnoll doesn't care how many books you've read.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -312,7 +312,7 @@ P:NPC {
     warrior = {
       lines = { { id = "warrior_l", text = "Lyria Du Lac would say that, and she'd mean it kindly, more or less. A paladin is a warrior who's promised the Light he'll stop when it tells him to, and that promise is the whole difference." } },
       choices = {
-        { text = "I'd rather decide for myself when to stop.", next = "BACK", reply = "That's the warrior's way, and I'll not fault Lyria for it. But I'd rather have the promise.", fx = { align = { light = -1 } } },
+        { text = "I'd rather decide for myself when to stop.", next = "BACK", reply = "A warrior's answer, and I'll not fault Lyria for it. But I'd rather have the promise.", fx = { align = { light = -1 } } },
         { text = "That's a promise worth making.", next = "BACK", reply = "I hope you'll make it. It's the hardest and best thing I ever did.", fx = { affinity = 1, align = { light = 1 } } },
       },
     },

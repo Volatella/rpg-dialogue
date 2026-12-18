@@ -113,7 +113,7 @@ P:NPC {
         { text = "Your courier rides to Tarren Mill.", next = "courier" },
         { text = "What were you, before the plague?", next = "ybefore" },
         { text = "Do you trust the humans at Refuge Pointe to stay away?", next = "yrefuge" },
-        { text = "Will the plague truly spare us?", next = "BACK", when = { race = "Scourge" }, reply = "That is the intent, and the Dark Lady's command. Intent and outcome are not always on speaking terms, so I test, and test again." },
+        { text = "Will the plague truly spare us?", next = "BACK", when = { race = "Scourge" }, reply = "Such is the intent, and the Dark Lady's command. Intent and outcome are not always on speaking terms, so I test, and test again." },
         { text = "What do you make of the livestock here?", next = "w2_stock" },
         { text = "Does the Society send you help?", next = "w2_help" },
         { text = "I'll leave you to it.", next = "END" },
@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Nevlin is right. It's not your place to lecture.", next = "BACK", reply = "Aye. I will keep my silence, and keep the candles lit for him.", fx = { align = { order = 1 } } },
-        { text = "Write to him. The king deserves his son.", next = "BACK", reply = "Then I will. If he is angry, I will bear it.", fx = { align = { order = -1 } } },
+        { text = "Write to him. The king deserves his son.", next = "BACK", reply = "I will. If he is angry, I will bear it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -562,7 +562,7 @@ P:NPC {
         { text = "Nevlin seems a hard man to work beside.", next = "nevlin" },
         { text = "Do you ever want to leave the crypt?", next = "yleave" },
         { text = "What do you know of Trol'kalar?", next = "ysword" },
-        { text = "I'll say a word over him.", next = "BACK", when = { class = "PRIEST" }, reply = "Thank you. Thank you. I'll light the big candle, the one we save for feast days. He deserves it." },
+        { text = "I'll say a word over him.", next = "BACK", when = { class = "PRIEST" }, reply = "Bless you, bless you. I'll light the big candle, the one we save for feast days. He deserves it." },
         { text = "Is the crypt haunted?", next = "yghosts" },
         { text = "What's your favourite part of the job?", next = "yfav" },
         { text = "What are the carvings on the tomb?", next = "w2_carve" },
@@ -947,7 +947,7 @@ P:NPC {
       },
       choices = {
         { text = "The cavalry should ride openly, so the Syndicate sees our banner.", next = "BACK", reply = "Exactly. The Syndicate skulk in the hills, but we ride in the light, as Stromgarde always has.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Ambush the Syndicate in the dark, as they do to us.", next = "BACK", reply = "That is how the Syndicate fight, and I'll not have Stromgarde's lances stoop so low.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Ambush the Syndicate in the dark, as they do to us.", next = "BACK", reply = "Skulking in the dark is how the Syndicate fight, and I'll not have Stromgarde's lances stoop so low.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Is the Order still alive?", next = "yorder" },
         { text = "I have another question for you.", next = "BACK" },
       },

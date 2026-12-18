@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "Imps, here?", next = "x4_hold2" },
-        { text = "Small posts survive by being overlooked.", next = "BACK", reply = "That's the hope, but something keeps looking at us anyway. We find burnt grass where the imps land." },
+        { text = "Small posts survive by being overlooked.", next = "BACK", reply = "We hope so, but something keeps looking at us anyway. We find burnt grass where the imps land." },
         { text = "I'll keep my eyes open. Something else.", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
       },
       choices = {
         { text = "Not yet, but I'd like to learn.", next = "BACK", reply = "Then strike two blades together some quiet evening and listen. The good one sings.", fx = { trait = { curious = 1 } } },
-        { text = "I trust my eyes.", next = "BACK", reply = "Then I hope they are better than mine were.", fx = { trait = { stern = 1 } } },
+        { text = "I trust my eyes.", next = "BACK", reply = "Better eyes than mine were, I hope.", fx = { trait = { stern = 1 } } },
         { text = "I'm a blacksmith. I hear it every time.", when = { profession = "Blacksmithing" }, next = "BACK", reply = "Then bring me your work, and we will listen to it together.", fx = { affinity = 1 } },
       },
     },

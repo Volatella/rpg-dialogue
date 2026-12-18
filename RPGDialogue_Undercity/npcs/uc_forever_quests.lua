@@ -26,7 +26,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back before the Light, are you? It forgives a great deal, I've found, but I'm only its servant and I'm slower about it." },
     { id = "g_default", text = "Do you require training in the ways of the Light? It still answers here, whatever the Scarlets in their Monastery say." },
     { id = "g_notpal", when = { ["not"] = { class = "PALADIN" } }, text = "You may not be a paladin, but you may yet find solace in the Light, should you ever go looking for it." },
-    { id = "g_back", when = { metBefore = true, class = "PALADIN" }, text = "Back again. Show me your stance, and then tell me what the Light has cost you since we last spoke." },
+    { id = "g_back", when = { metBefore = true, class = "PALADIN" }, text = "Stand before me, {class}. Show me your stance, and then tell me what the Light has cost you since we last spoke." },
   },
 
   notice = {

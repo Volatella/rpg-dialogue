@@ -98,8 +98,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Your {pet} is standing right beside the new casks, for one thing. A barrel of our best red went sour the very night one of Drusilla La Salle's students wandered down here, so I'd ask you to take it upstairs before I have to explain another one." },
       },
       choices = {
-        { text = "I'll respect the brothers' wishes and keep to the surface.", next = "BACK", reply = "Thank you, and the brothers will thank you too, though they'll not say it. The upstairs wine's quite good.", fx = { align = { light = 1 } } },
-        { text = "Coincidence or not, your wine was never mine to guard.", next = "BACK", reply = "Fair enough, friend, and I'll not hold you to it. But I'd still rather you drank upstairs.", fx = { align = { light = -1 } } },
+        { text = "I'll respect the brothers' wishes and keep to the surface.", next = "BACK", reply = "The brothers will be grateful, though they'll not say it. The upstairs wine's quite good.", fx = { align = { light = 1 } } },
+        { text = "Coincidence or not, your wine was never mine to guard.", next = "BACK", reply = "As you say, friend, and I'll not hold you to it. But I'd still rather you drank upstairs.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -243,7 +243,7 @@ P:NPC {
         { id = "fn_default", text = "You're the one who walks in, for somebody else. The clerics did the same in the First War, unarmed, and they never once hung back." },
       },
       choices = {
-        { text = "Then I'll be the one who walks in.", next = "BACK", reply = "Then the Light will be glad of you, and so will I. Walk in carefully, all the same.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
+        { text = "Then I'll be the one who walks in.", next = "BACK", reply = "The Light will be glad of you, and so will I. Walk in carefully, all the same.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
         { text = "Walking unarmed into a war sounds like foolishness to me.", next = "BACK", reply = "Foolish, I suppose, and they did it anyway. That's why we remember them.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

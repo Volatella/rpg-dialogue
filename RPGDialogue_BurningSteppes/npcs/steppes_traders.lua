@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "Learn from your enemies. Pride won't win this war.", next = "BACK", reply = "You're likely right, and that's what galls me most about it. Bring me a Dark Iron blade off one of those brutes and I'll study it, though I'll curse the whole time.", fx = { align = { honor = -1 } } },
-        { text = "Some things you don't learn from the Dark Irons.", next = "BACK", reply = "That's how I see it, too, and you can tell my pride I said so. Whatever they put in that steel, I'd wager it isn't only coal and sweat.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Some things you don't learn from the Dark Irons.", next = "BACK", reply = "No, you don't, and you can tell my pride I said so. Whatever they put in that steel, I'd wager it isn't only coal and sweat.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -340,7 +340,7 @@ P:NPC {
       },
       choices = {
         { text = "The scouts watch the Spire?", next = "gu_spire" },
-        { text = "I'm an orc. Your bread tastes like home.", next = "BACK", reply = "Then it is doing its work, brother. Bread is the one thing the Blackrock cannot spoil.", when = { race = "Orc" } },
+        { text = "I'm an orc. Your bread tastes like home.", next = "BACK", reply = "That means it is doing its work, brother. Bread is the one thing the Blackrock cannot spoil.", when = { race = "Orc" } },
       },
     },
     gu_spire = {

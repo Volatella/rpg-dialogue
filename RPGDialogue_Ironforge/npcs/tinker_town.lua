@@ -63,7 +63,7 @@ P:NPC {
       },
       choices = {
         { text = "That's shameful. They owed you more than letters.", next = "BACK",
-          reply = "Thank you, and do say it louder in Stormwind, because I've stopped expecting anyone else to.",
+          reply = "Do say it louder in Stormwind, because I've stopped expecting anyone else to.",
           fx = { align = { honor = 1 }, opinion = { humans = "distrust" } } },
         { text = "Gnomeregan was your folly. Stormwind had its own wars.", next = "BACK",
           reply = "Oh, it was a folly, I'll write that on any wall you like. But allies who only turn up for the inventions aren't allies, they're customers.",
@@ -181,7 +181,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It chased a trogg back into Gnomeregan and never came out, which I choose to believe was great heroism. Your {pet} would put my poor hound to shame, I'm sure, but please don't tell it I said so." },
       },
       choices = {
-        { text = "Then your hound died a hero. I'll believe that too.", next = "BACK", reply = "Thank you, truly, and I'll engrave it on his charging plate, if I ever find it, which is a very small probability but not zero.", fx = { align = { honor = 1 } } },
+        { text = "Then your hound died a hero. I'll believe that too.", next = "BACK", reply = "Oh, I'd like that. I'll engrave it on his charging plate, if I ever find it, which is a very small probability but not zero.", fx = { align = { honor = 1 } } },
         { text = "It was a broken machine, Tinkmaster. Build a better one.", next = "BACK", reply = "A better one, yes, I'm working on it, but you can't simply replace a hound who fetched your slippers for six years, even a clockwork one.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -190,7 +190,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Some live in Tinker Town, some went to Stormwind, and some never came out of the radiation at all. The ones left are building again, which is the gnomish way, though their gadgets are rather more cautious now." } },
       choices = {
-        { text = "Caution is wise after a disaster like Gnomeregan.", next = "BACK", reply = "Thank you! The younger gnomes keep calling me a coward for checking every rivet three times, and I keep telling them that's exactly how many rivets Gnomeregan didn't check.", fx = { align = { order = 1 } } },
+        { text = "Caution is wise after a disaster like Gnomeregan.", next = "BACK", reply = "Exactly! The younger gnomes keep calling me a coward for checking every rivet three times, and I keep telling them that's exactly how many rivets Gnomeregan didn't check.", fx = { align = { order = 1 } } },
         { text = "Caution builds nothing. Gnomeregan fell because it hesitated.", next = "BACK", reply = "Oh, that's a terrible thing to say, and possibly true, which makes it worse, so I'll be thinking about that all evening, thank you very much.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -201,7 +201,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The dwarves of Ironforge already think we brought our troubles on ourselves, and a gnome warlock walking a demon through Tinker Town at noon doesn't help. Keep your head down and your {pet} behind you, and do good work, and the whispers will fade in time." },
       },
       choices = {
-        { text = "I'll do good work and let the whispers fade.", next = "BACK", reply = "That's the spirit, and the whispers will fade, they always do, though it helps enormously if nothing catches fire in the meantime.", fx = { align = { light = 1 } } },
+        { text = "I'll do good work and let the whispers fade.", next = "BACK", reply = "Good work, yes, and the whispers will fade, they always do, though it helps enormously if nothing catches fire in the meantime.", fx = { align = { light = 1 } } },
         { text = "Let the dwarves whisper. Their opinion changes nothing.", next = "BACK", reply = "It changes the rent, and the rent changes everything, so please be a little more careful for the sake of the rest of us in Tinker Town.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "xrogue_default", text = "Anyone would, for gnomish secrets are the finest in the world, and since Gnomeregan fell they're nearly all we have left! Forgive me, I'm being dramatic again, but some of those plans are the only copies, and I'd sooner lose my beard." },
       },
       choices = {
-        { text = "Your secrets are safe with me, Tinkmaster.", next = "BACK", reply = "Thank you, I knew I could trust you, and I'll sleep much better tonight, unless I start worrying about something else, which I will.", fx = { align = { honor = 1 } } },
+        { text = "Your secrets are safe with me, Tinkmaster.", next = "BACK", reply = "I knew I could trust you, and I'll sleep much better tonight, unless I start worrying about something else, which I will.", fx = { align = { honor = 1 } } },
         { text = "Then lock them up better, Tinkmaster.", next = "BACK", reply = "Better? I've already got four locks, two traps and a very suspicious mechanical parrot, but I'll consider a fifth lock on your advice.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -247,7 +247,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_gnome_default", text = "You walked past everything we built and left behind, then, the drill rigs, the clean rooms and the great machines in the engineering halls. Thermaplugg turned all of it against us, which is the cruellest thing you can do to an engineer, because a machine only ever does what it's told." } },
       choices = {
-        { text = "Then the machines can be forgiven, and the gnomes who built them too.", next = "BACK", reply = "That's a very generous thought, and I hope the High Tinker hears it, because some of the engineers who built those machines can barely look at them now.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the machines can be forgiven, and the gnomes who built them too.", next = "BACK", reply = "A very generous thought, and I hope the High Tinker hears it, for some of the engineers who built those machines can barely look at them now.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then scrap them, Tinkmaster, every last one of them.", next = "BACK", reply = "Every one? Oh, I don't think I could, because some of those machines were the finest work of my career, but I'll confess I've thought it.", fx = { align = { light = -1 } } },
         { text = "What do you think happened to Techbot?", next = "xcl_gnome2" },
       },
@@ -350,7 +350,7 @@ P:NPC {
         { id = "tw_default", text = "The radiation, I suspect, or the troggs, or being alone too long in a dead city. Machines aren't supposed to mind being alone, but I built him to like people, and perhaps that was the flaw." },
       },
       choices = {
-        { text = "Building him to care was no flaw.", next = "techbot_save", reply = "Thank you. I've told myself that a hundred times, and it sounds better when someone else says it.", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
+        { text = "Building him to care was no flaw.", next = "techbot_save", reply = "I've told myself that a hundred times, and it sounds better when someone else says it.", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
         { text = "Then the next one shouldn't feel anything.", next = "techbot_save", reply = "A machine that feels nothing is only a clock with ideas, and I've plenty of those already.", fx = { align = { light = -1 }, trait = { practical = 1 } } },
       },
     },
@@ -568,7 +568,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Leper gnomes, sadly, who were our neighbours once and don't know us now, and some very unhappy machines. Nothing green grows down there anymore, and I doubt it will for a long time." } },
       choices = {
-        { text = "Recover your data, then help the lepers too.", next = "BACK", reply = "That's a kind thought, and Ozzie would be grateful, though I'm afraid the lepers rarely let you get near enough to help.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Recover your data, then help the lepers too.", next = "BACK", reply = "A kind thought, and Ozzie would be grateful, though I'm afraid the lepers rarely let you get near enough to help.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Take the data and seal the place. Some losses can't be mended.", next = "BACK", reply = "Sensible, yes, but sealing it means admitting we'll never go home, and I'm not quite ready to sign that form.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -577,7 +577,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Have you ever tried to read a punch card while running? A warrior at the front of a team means the engineers needn't. Gnomeregan is full of troggs, leper gnomes and malfunctioning machines, and all three object to us taking our data back." } },
       choices = {
-        { text = "I'll lead the way and keep your engineers safe.", next = "BACK", reply = "Thank you, oh, thank you, and my engineers will thank you too, assuming they survive long enough to fill out the gratitude form.", fx = { align = { honor = 1 } } },
+        { text = "I'll lead the way and keep your engineers safe.", next = "BACK", reply = "Splendid, and my engineers will be grateful too, assuming they survive long enough to fill out the gratitude form.", fx = { align = { honor = 1 } } },
         { text = "I'll lead, if I get first pick of the salvage.", next = "BACK", reply = "First pick? Well, I suppose there's a form for that, somewhere, and I'll find it, provided the punch cards come to me first.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -610,7 +610,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Nobody knows, and I'd prefer the experiment stayed untested, so I'll ask your demon to stop leaning over the punch cards, because it's making the clerks nervous. Leave it at the entrance if you can, and I'll gladly have you on the team, because the troggs down there are bigger than they used to be." },
       },
       choices = {
-        { text = "I'll leave it outside and follow your procedure.", next = "BACK", reply = "Thank you, that's very thoughtful, and the troggs down there will be quite enough excitement for everyone without adding an irradiated horror.", fx = { align = { light = 1 } } },
+        { text = "I'll leave it outside and follow your procedure.", next = "BACK", reply = "Very thoughtful; the troggs down there will be quite enough excitement for everyone without adding an irradiated horror.", fx = { align = { light = 1 } } },
         { text = "Something irradiated and hungry sounds useful, Castpipe. I'll find out.", next = "BACK", reply = "Useful? Oh, I'd really rather you didn't, because I'd have to write the incident report, and I don't even know what heading it would go under.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -619,7 +619,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Most of them, and some don't come back at all, which I write in the ledger beside the data they were sent to fetch. I know it's grim to keep the two together, but I think it's honest, and I'd like the Assembly to read it that way." } },
       choices = {
-        { text = "No data is worth a life. I'll heal whoever comes back.", next = "BACK", reply = "Thank you, and I'll write that in the ledger too, beside the names, because it's the kindest thing anyone's said about them in weeks.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "No data is worth a life. I'll heal whoever comes back.", next = "BACK", reply = "I'll write that in the ledger too, beside the names, because it's the kindest thing anyone's said about them in weeks.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The data matters. Gnomeregan's future depends on it.", next = "BACK", reply = "I tell myself that every day, but I still keep the names beside the data, so I never forget what it cost us.", fx = { align = { light = -1 } } },
         { text = "Explain the punch cards instead.", next = "BACK" },
       },
@@ -715,7 +715,7 @@ P:NPC {
         { id = "dw_default", text = "If we go home one day, I'd like us to go home knowing how the doors work. A people is what it knows, and we've lost so much of ourselves already." },
       },
       choices = {
-        { text = "Then it's worth the risk.", next = "BACK", reply = "Thank you, I knew you'd understand, and I'll put your name on the next team list, right at the top, in the best handwriting I have.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then it's worth the risk.", next = "BACK", reply = "I knew you'd understand, and I'll put your name on the next team list, right at the top, in the best handwriting I have.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Knowledge can be rebuilt; people can't.", next = "BACK", reply = "That's true, and it's the part I lose sleep over, so I'll make sure every team comes back before the data does, if I can manage it.", fx = { align = { order = -1 } } },
       },
     },
@@ -745,7 +745,7 @@ P:NPC {
       },
       choices = {
         { text = "They're not our neighbors any more.", next = "BACK", reply = "Not now, perhaps, but they were, and I'd rather someone remembered that while they're down there, even if it's only me.", fx = { align = { light = -1 }, learn = { "gnomeregan", "troggs" } } },
-        { text = "I'll show them mercy where I can.", next = "BACK", reply = "Thank you, that means a great deal, and if any of them seem to know you, please write down which ones, because I'd like to tell their families.", fx = { align = { light = 1 }, trait = { kind = 1 }, learn = { "gnomeregan", "troggs" } } },
+        { text = "I'll show them mercy where I can.", next = "BACK", reply = "That means a great deal, and if any of them seem to know you, please write down which ones, because I'd like to tell their families.", fx = { align = { light = 1 }, trait = { kind = 1 }, learn = { "gnomeregan", "troggs" } } },
       },
     },
 
@@ -901,7 +901,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The greatest invention of all, though I haven't quite worked out what that is yet. I'd make it light enough to carry and strong enough to outlast me, and if it could grow back when broken, like your trees, so much the better." } },
       choices = {
-        { text = "Build it to last. That's a worthy dream.", next = "BACK", reply = "Thank you, and I'll make it last, I promise, as soon as I've worked out what it is, which should only take another decade or two.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Build it to last. That's a worthy dream.", next = "BACK", reply = "Oh, I'll make it last, I promise, as soon as I've worked out what it is, which should only take another decade or two.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Things that last forever crowd out whatever comes after.", next = "BACK", reply = "Oh, that's a terribly deep thought, and I'll have to think about it, though I suspect the answer is to make it last only a very long time.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -910,7 +910,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Bring me the pieces after you've fought the troggs! A broken blade tells you exactly where the metal was weakest, and that tells me what not to put in my next alloy, so I'll make you something that won't break where the last one did." } },
       choices = {
-        { text = "I'll bring you every piece. Your work is worth it.", next = "BACK", reply = "Thank you, oh, thank you, and every piece will go on the wall with a little label, so I can see exactly where the troggs won.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring you every piece. Your work is worth it.", next = "BACK", reply = "Wonderful, and every piece will go on the wall with a little label, so I can see exactly where the troggs won.", fx = { align = { honor = 1 } } },
         { text = "I'll sell my scrap to whoever pays best.", next = "BACK", reply = "Well, I suppose that's fair, though I'll pay you in data and gratitude, which is rather less than the goblins offer.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -931,7 +931,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They're the closest thing I have to the formula for the alloy I'm chasing, and they're somewhere in the old workshops. If a quiet sort could fetch them, I'd be very grateful, and I'd ask no questions about the route." } },
       choices = {
-        { text = "I'll fetch the notes and bring them straight back.", next = "BACK", reply = "Thank you, that would be wonderful, and I'll put the kettle on for when you're back, because it's a very long walk to the old workshops.", fx = { align = { honor = 1 } } },
+        { text = "I'll fetch the notes and bring them straight back.", next = "BACK", reply = "That would be wonderful! I'll put the kettle on for when you're back, because it's a very long walk to the old workshops.", fx = { align = { honor = 1 } } },
         { text = "I'll fetch them, but I'll read them first, Klockmort.", next = "BACK", reply = "Oh, well, I suppose I'd do the same, but please don't spill anything on them, because they're the only copy and the ink runs.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -949,7 +949,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Oh, I think so, though I'll admit I don't know quite what it is yet, which makes the searching very exciting. Some of the gnomes say I'm chasing a dream, and I tell them dreams are the only things worth chasing." } },
       choices = {
-        { text = "Dreams are worth chasing, Klockmort. I'll pray you find yours.", next = "BACK", reply = "Thank you, that's very kind, and I'll take all the prayers I can get, because the dream has been very slippery so far.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Dreams are worth chasing, Klockmort. I'll pray you find yours.", next = "BACK", reply = "I'll take all the prayers I can get, because the dream has been very slippery so far.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Find out what it is first. Then chase it.", next = "BACK", reply = "Oh, I'll find out, I'm sure of it, though I've a feeling it'll find me first, which is how all my best ideas have arrived.", fx = { align = { light = -1 } } },
         { text = "Tell me about Furen Longbeard instead.", next = "BACK" },
       },
@@ -995,7 +995,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "klockmort_human_soft" } },
           text = "Klockmort Spannerspan, smith, and before you ask, yes, a gnome can lift a hammer, and no, the apparatus is not a toy. Your people always ask both, usually in that order." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "klockmort_human_soft" },
-          text = "Back again! I've told everyone in Tinker Town about the human who asked for my quench ratios and then actually wrote them down correctly." },
+          text = "My best pupil! I've told everyone in Tinker Town about the human who asked for my quench ratios and then actually wrote them down correctly." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Goodness, a priest! Oh my, you'll forgive the mess, I'm sure, because priests forgive everything, or so I've heard, and my workshop needs all the forgiving it can get." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "My, what shiny plate! Your plate's lovely, but I'll wager I could make it lighter and stronger, if you've a few months and don't mind being a test subject." },
         { id = "h_cl_gnome", tags = { "news" }, when = { cleared = "Gnomeregan", faction = "Alliance" },
@@ -1233,7 +1233,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Scouting, mostly, for we need to know where Thermaplugg's troops are before we can take the city back. I'd send a gnome, but most of us are too clumsy for sneaking, and the troggs hear our boots." } },
       choices = {
-        { text = "I'll scout for Gnomeregan. Your people deserve their home back.", next = "BACK", reply = "Thank you, oh, thank you, and every gnome in Tinker Town will hear about it when we march home through those gates.", fx = { align = { honor = 1 } } },
+        { text = "I'll scout for Gnomeregan. Your people deserve their home back.", next = "BACK", reply = "Oh, splendid, and every gnome in Tinker Town will hear about it when we march home through those gates.", fx = { align = { honor = 1 } } },
         { text = "I'll scout it, but the information will cost you, Gnoarn.", next = "BACK", reply = "Cost me? Well, I suppose that's fair, but the movement's very short of coin, so I'll pay you in gratitude and very large paper.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1242,7 +1242,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Ozzie and Razzle are working on a cure in Kharanos, and I believe in them, though I'll admit some days are harder than others. A priest who'd sit with the sick ones would do more good than any plan of mine, and I don't say that lightly." } },
       choices = {
-        { text = "Then I'll go to Kharanos and sit with them. They won't be alone.", next = "BACK", reply = "Thank you, really, and they'll be so glad of the company, because the sick ones are frightened and nobody likes to sit with them for long.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll go to Kharanos and sit with them. They won't be alone.", next = "BACK", reply = "They'll be so glad of the company, because the sick ones are frightened and nobody likes to sit with them for long.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers can't fix radiation. Help Ozzie find the cure instead.", next = "BACK", reply = "Help Ozzie, yes, I'll tell him you said so, and he'll take all the help he can get, especially if it doesn't explode.", fx = { align = { light = -1 } } },
         { text = "For Gnomeregan, then.", next = "BACK" },
       },
@@ -1251,7 +1251,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Discipline, courage, and someone at the front who won't run when the troggs come screaming out of the tunnels. I keep the plans, but plans don't swing hammers, and I'd sleep better if I knew you'd be there." } },
       choices = {
-        { text = "I'll be there, at the front, when the march begins.", next = "BACK", reply = "That's the spirit, and I'll have your name read out at the gate when we march, right after mine, which will be very loud.", fx = { align = { honor = 1 } } },
+        { text = "I'll be there, at the front, when the march begins.", next = "BACK", reply = "Splendid! I'll have your name read out at the gate when we march, right after mine, which will be very loud.", fx = { align = { honor = 1 } } },
         { text = "I'll fight for gnomes, but I won't die for a lost city.", next = "BACK", reply = "That's fair, I suppose, and I won't hold it against you, though the city isn't lost, it's only misplaced, and I mean to find it again.", fx = { align = { honor = -1 } } },
         { text = "For Gnomeregan!", next = "BACK" },
       },
@@ -1380,7 +1380,7 @@ P:NPC {
       },
       choices = {
         { text = "We'll need every power we have to take it back.", next = "BACK", reply = "We will, and I'll say so at the next meeting, though I'll ask you very politely not to demonstrate during it.", fx = { align = { light = -1 } } },
-        { text = "I'll keep what I command out of the meetings.", next = "BACK", reply = "Thank you, that's very thoughtful, and the meetings will be much calmer for it, which isn't saying much, because they're very loud.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "I'll keep what I command out of the meetings.", next = "BACK", reply = "Much appreciated; the meetings will be much calmer for it, which isn't saying much, because they're very loud.", fx = { align = { light = 1 }, affinity = 2 } },
       },
     },
     k_mage = {

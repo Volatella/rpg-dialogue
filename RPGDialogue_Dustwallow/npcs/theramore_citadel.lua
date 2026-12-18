@@ -401,7 +401,7 @@ P:NPC {
       again = { { id = "h_again", text = "Out wi' it, then; I've a barrel half-bored an' it'll warp if I let it cool too long." } },
       choices = {
         { text = "A gun takes skill to master.", next = "BACK", reply = "Aye, it does! Ye know your craft.", fx = { align = { honor = 1 } } },
-        { text = "A gun's just a loud stick.", next = "BACK", reply = "Then go buy a stick.", fx = { align = { honor = -1 } } },
+        { text = "A gun's just a loud stick.", next = "BACK", reply = "Buy a stick, then.", fx = { align = { honor = -1 } } },
         { text = "Show me your guns.", next = "BUSINESS" },
         { text = "You fought in the Third War?", next = "war" },
         { text = "Any advice for the marsh?", next = "marsh" },

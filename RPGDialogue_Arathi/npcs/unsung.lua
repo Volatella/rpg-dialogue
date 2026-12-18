@@ -84,7 +84,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "It is in my experience, because a blade asks ye tae cut, but a mace only asks ye tae stop somethin' that's comin' at ye, which suits the gentler sort. I've made maces for chaplains longer than ye've been alive, an' not one o' them ever complained o' the balance." } },
       choices = {
-        { text = "A mace defends. I'll use it only when I must.", next = "BACK", reply = "That's the right way of it. I've seen what a mace does when it's used for anythin' else, an' I'd rather ye never did.", fx = { align = { light = 1 } } },
+        { text = "A mace defends. I'll use it only when I must.", next = "BACK", reply = "Aye, ye've the right of it. I've seen what a mace does when it's used for anythin' else, an' I'd rather ye never did.", fx = { align = { light = 1 } } },
         { text = "A weapon's a weapon. Hit hard and pray later.", next = "BACK", reply = "Aye, I've known a few priests who think that way. They're the ones still alive.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Maces from my forge, for the most part, because the ogres' hides turn a poor blade an' the trolls' bones don't. Stromgarde's men fight for land their grandfathers held, an' I'd like them tae have the best steel I can give them when they go." } },
       choices = {
         { text = "Fighting for one's home is the most honourable cause there is.", next = "BACK", reply = "I'll forge for it till me arms give out. Stromgarde's men have earned it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Honor is a word kings use to send men off to die.", next = "BACK", reply = "Maybe so, but these men chose tae stand. I'll forge them the best I can.", fx = { align = { honor = -1 } } },
+        { text = "Honor is a word kings use to send men off to die.", next = "BACK", reply = "Aye, mebbe they do, but these men chose tae stand. I'll forge them the best I can.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

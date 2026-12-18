@@ -168,7 +168,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my dearie! Come see, the peacebloom's put out two new leaves since you last visited." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind you don't stand over my pot, dearie; it wilts when certain folk lean near it." },
     { id = "g_default", text = "Oh, mind the pot, dearie. That's my peacebloom, and it's the only one in the city." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did you bring me anything green? No? Well, never mind; nothing grows down here but mould and grudges." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, dearie! Did you bring me anything green? No? Well, never mind; nothing grows down here but mould and grudges." },
   },
 
   notice = {

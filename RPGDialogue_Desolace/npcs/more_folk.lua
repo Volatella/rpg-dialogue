@@ -245,7 +245,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "Ominous? It's history, darling, and history is only ominous to those who don't understand it. Will you fetch them for me, or must I find someone with fewer scruples?" } },
       choices = {
         { text = "I'll fetch them, and I'll keep an eye on you.", next = "BACK", reply = "Keep both eyes on me if you like. I'll be right here, studying.", fx = { align = { light = 1 } } },
-        { text = "I'll fetch them. Your business is your own.", next = "BACK", reply = "That's the spirit. The best helpers never ask.", fx = { align = { light = -1 } } },
+        { text = "I'll fetch them. Your business is your own.", next = "BACK", reply = "Perfect. The best helpers never ask.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -517,7 +517,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, mon! You come back! Sit, cast a line, and tell me what you been catchin'. De sea missed you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want to learn fishin'? Fine, mon. But I don't got patience for you today, so listen quick." },
     { id = "g_hi", text = "Hey, mon, you come to fish? The sea be generous here, if you be patient." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Catch anything, mon, or did de sea laugh at you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, fisher! Catch anything, mon, or did de sea laugh at you?" },
     { id = "g_back2", when = { metBefore = true }, text = "Back again, mon! The fish missed you, or maybe dey didn't, hard to tell with fish." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone! I caught three big ones while you were away, mon, and you got to take my word for it." },
   },
@@ -697,7 +697,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hah, back for more, mon. Good. You got de steady hand. Sit, and I show you de cut I teach nobody else." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You want to learn skinnin'? Pay de coin and watch de knife. Don't talk." },
     { id = "g_hi", text = "You want to learn skinnin', mon, or you just lookin' at my knife? Most people only look." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, mon. Show me your hides, and I tell you what you did wrong." },
+    { id = "g_back", when = { metBefore = true }, text = "Show me your hides, mon, and I tell you what you did wrong." },
     { id = "g_back2", when = { metBefore = true }, text = "Back wit' bloody hands? Show me what you skinned, mon, an' I tell you what you did wrong." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone. I hope you kept your knife sharper dan your manners." },
   },
@@ -873,7 +873,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Maces. Buy one or don't. I don't waste my best on those who don't deserve them." },
     { id = "g_hi", text = "Maces, friend, the finest in Desolace. Take one in your hand and feel what a weapon is meant to be." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Is the mace I sold you still in one piece? It should be." },
-    { id = "g_back2", when = { metBefore = true }, text = "You have come back. Either you broke something, or you have the sense to want a second one." },
+    { id = "g_back2", when = { metBefore = true }, text = "Another visit. Either you broke something, or you have the sense to want a second one." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you stood here. I have made eleven maces in that time, and each was better than the last." },
   },
   notice = {
@@ -898,7 +898,7 @@ P:NPC {
       },
       choices = {
         { text = "A well-made mace honors the one who made it.", next = "BACK", reply = "Yes! You understand craft. Few do.", fx = { align = { honor = 1 } } },
-        { text = "A mace is a club with ideas. Any rock will do.", next = "BACK", reply = "Then go and buy a rock. My maces are for warriors.", fx = { align = { honor = -1 } } },
+        { text = "A mace is a club with ideas. Any rock will do.", next = "BACK", reply = "Buy a rock, then. My maces are for warriors.", fx = { align = { honor = -1 } } },
         { text = "Show me your maces.", next = "BUSINESS" },
         { text = "You sell maces and not blades?", next = "why" },
         { text = "What makes a superior mace?", next = "superior" },
@@ -1048,10 +1048,10 @@ P:NPC {
     third = "{name} met Maxton Strang, the Stormwind mail armour merchant at Nijel's Point.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Back again! I oiled a hauberk for you yesterday, figured you'd be by. Want a look?" },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Figured you'd be by! I oiled a hauberk for you yesterday. Want a look?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mail armour, Stormwind links, price on the tag. That's all." },
     { id = "g_hi", text = "Mail armour, friend, good Stormwind links. Sand gets in everything out here, so I oil it twice a day." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Rings holding up? If they're squeaking, it's the sand." },
+    { id = "g_back", when = { metBefore = true }, text = "Rings holding up? If they're squeaking, it's the sand." },
     { id = "g_back2", when = { metBefore = true }, text = "Back in one piece. Then whatever you're wearing is doing its job." },
     { id = "g_away", when = { away = 14 }, text = "{away} out in that waste. I'd half written you off, and I'm glad to be wrong." },
   },
@@ -1108,7 +1108,7 @@ P:NPC {
         { id = "w7_mail2_l2", when = { race = "Human" }, text = "Every winter I mean to. You'll know how it is, I expect: you leave Stormwind for a season's coin, and the season turns into years, and then Stormwind's moved on without you and nobody saved your stool at the Pig and Whistle." },
       },
       choices = {
-        { text = "Stormwind will still be there.", next = "BACK", reply = "That's the worry, friend. It'll be there, and I won't." },
+        { text = "Stormwind will still be there.", next = "BACK", reply = "There's the worry, friend. It'll be there, and I won't." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1263,7 +1263,7 @@ P:NPC {
         { id = "h_again2", text = "There is time, if you wish to talk." },
       },
       choices = {
-        { text = "A companion's comfort should come first.", next = "BACK", reply = "That is the rule I keep. Few travelers think of it.", fx = { align = { light = 1 } } },
+        { text = "A companion's comfort should come first.", next = "BACK", reply = "I keep that rule myself. Few travelers think of it.", fx = { align = { light = 1 } } },
         { text = "Beasts endure. That's what they're for.", next = "BACK", reply = "Beasts endure what they must. They should not have to endure careless masters.", fx = { align = { light = -1 } } },
         { text = "I'd like to stable a beast.", next = "BUSINESS" },
         { text = "A night elf at a human outpost? How did that happen?", next = "why" },
@@ -1309,7 +1309,7 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "The Alliance asked for help holding this place against the demons and the centaur, and Talendria and I answered. Some of my people think we should keep to our forests; I think the Legion does not stop at the edge of Ashenvale." } },
       choices = {
-        { text = "The Alliance must stand together. You're right.", next = "BACK", reply = "Thank you. It is good to hear it said aloud.", fx = { align = { order = 1 } } },
+        { text = "The Alliance must stand together. You're right.", next = "BACK", reply = "Well said. It is good to hear it said aloud.", fx = { align = { order = 1 } } },
         { text = "Your people should guard their own lands first.", next = "BACK", reply = "Perhaps. But if Desolace falls, our forests are next.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1939,7 +1939,7 @@ P:NPC {
       },
       choices = {
         { text = "Perhaps you should wonder. Leave the bones be.", next = "BACK", reply = "Yeah, yeah. Ya sound like the one in my head. Him I can drown out with a jig, you I gotta listen to.", fx = { align = { light = 1 } } },
-        { text = "Ghosts can't spend coin. Take what's lying there.", next = "BACK", reply = "That's the spirit, so to speak! See, this is why I like you, pal, you got a head for business.", fx = { align = { light = -1 } } },
+        { text = "Ghosts can't spend coin. Take what's lying there.", next = "BACK", reply = "Ha, now you're thinkin', so to speak! See, this is why I like you, pal, you got a head for business.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2190,7 +2190,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you come back! Come in, dry off, and tell me what you be makin'. I give you de good thread today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You drippin' on my floor again, mon. Buy what you need and get out." },
     { id = "g_hi", text = "Come in, come in, don't stand dere drippin' on my thread. What you be makin', and what you be missin'?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, mon! You used it all up already, or you just like my company?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, mon! You used it all up already, or you just like my company?" },
     { id = "g_away", when = { away = 14 }, text = "{away} gone, and my shelves been full de whole time. I nearly forgot how to count your coin." },
   },
   notice = {

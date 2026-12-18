@@ -73,15 +73,15 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "By following my maps and striking where they're heading, not where they were. They pull back toward Moonbrook each time, and a warrior who chases them blindly ends up in a ditch with an arrow in him." } },
       choices = {
-        { text = "I'll follow your maps and strike where you say.", next = "BACK", reply = "Good, and you may yet stay out of a ditch. Strike at the river crossings near Moonbrook, and strike fast.", fx = { align = { order = 1 } } },
-        { text = "I'll go straight at them and break the line.", next = "BACK", reply = "Then I will mark the place you fall, warrior, with a small pin and a large sigh. I hope you prove my map wrong.", fx = { align = { order = -1 } } },
+        { text = "I'll follow your maps and strike where you say.", next = "BACK", reply = "Follow them close and you may yet stay out of a ditch. Strike at the river crossings near Moonbrook, and strike fast.", fx = { align = { order = 1 } } },
+        { text = "I'll go straight at them and break the line.", next = "BACK", reply = "The place you fall gets a small pin on my map, warrior, and a large sigh. I hope you prove my map wrong.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Galiaan.", next = "BACK" },
       },
     },
     xmage = {
       lines = { { id = "xma_default", text = "Farmers remember what the Dalaran sort did when they came through in the war, so yes, I watch your hands when you cast. But I've seen a human mage pin a Defias runner to the coast road with frost, and that was precise work, which I respect." } },
       choices = {
-        { text = "Magic is a tool, scout, and tools need rules.", next = "BACK", reply = "That is wiser than most mages manage, and I shall watch your hands a little less closely for it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Magic is a tool, scout, and tools need rules.", next = "BACK", reply = "Wiser words than most mages manage, and I shall watch your hands a little less closely for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Magic should be free, whatever farmers fear.", next = "BACK", reply = "Free magic is how Lordaeron got the plague, from what I hear, so forgive me if I side with the farmers. Cast precisely, and we will not need to argue.", fx = { align = { order = -1 } } },
         { text = "How did you come to scouting?", next = "scouting_learn" },
       },
@@ -106,7 +106,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Whoever is nearest, which is usually me, and I am a far better scout than a healer. The Light knows the hill could use a priest, and I would mark your name on my map gladly." } },
       choices = {
-        { text = "Then I'll tend them. Every wounded farmer deserves the care.", next = "BACK", reply = "Then the Light guide your hands, and I will mark your name on the map gladly. The farmers will remember you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll tend them. Every wounded farmer deserves the care.", next = "BACK", reply = "The Light guide your hands, and I will mark your name on the map gladly. The farmers will remember you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Healing farmers is wasted effort. Train real soldiers instead.", next = "BACK", reply = "Real soldiers come from those farmers, priest, or they come from nowhere. You do not know this hill as well as you think.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, scout.", next = "BACK" },
       },
@@ -241,7 +241,7 @@ P:NPC {
       big = true,
       lines = { { id = "rs_default", text = "On your side today, yes. Plenty of these thieves were Stormwind men once, and some laid its stones, I hear, so sides do change." } },
       choices = {
-        { text = "Mine won't.", next = "BACK", reply = "Then I will mark you as fixed, which is rare on this front. Do not make me move the pin.", fx = { affinity = 1, align = { honor = 1 }, learn = { "defias" } } },
+        { text = "Mine won't.", next = "BACK", reply = "I will mark you as fixed, which is rare on this front. Do not make me move the pin.", fx = { affinity = 1, align = { honor = 1 }, learn = { "defias" } } },
         { text = "Fair. Watch me, then.", next = "BACK", reply = "Watch I shall, carefully, as I watch every pin on this map. You will find I seldom miss a thing.", fx = { align = { honor = -1 }, affinity = 2, trait = { witty = 1 }, learn = { "defias" } } },
       },
     },

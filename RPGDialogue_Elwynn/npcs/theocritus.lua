@@ -50,7 +50,7 @@ P:NPC {
       big = true,
       lines = { { id = "tht_default", text = "Curiosity with nothing to stop it, which is the disease of our whole profession, and impatience, which is the symptom. He wanted Ur's knowledge faster than the Sanctum would give it to him, and a mage who can't wait for a book will eventually steal one." } },
       choices = {
-        { text = "Then patience is the cure, and I'll learn it.", next = "BACK", reply = "It is the only cure I know of, and it tastes dreadful, so take it daily.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then patience is the cure, and I'll learn it.", next = "BACK", reply = "The only cure I know of, and it tastes dreadful, so take it daily.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Sanctum drove him to it by holding back.", next = "BACK", reply = "So he said, I'm sure, and so would you, if you went the same way. Don't.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Theocritus.", next = "BACK" },
       },
@@ -344,7 +344,7 @@ P:NPC {
         { id = "ma_default", text = "I'm not a trainer, but here is one thing for free: Ur's work is sealed for a reason, so if anyone offers you a look inside, refuse, loudly." },
       },
       choices = {
-        { text = "I'll refuse.", next = "BACK", reply = "Good, and loudly, as I said. You may thank me later.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "I'll refuse.", next = "BACK", reply = "Loudly, as I said. You may thank me later.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I'll decide for myself what I read.", next = "BACK", reply = "Then decide carefully, because some pages read you back. I'll not warn you twice.", fx = { align = { order = -1 } } },
         { text = "Knowledge shouldn't be locked away.", next = "mage_knowledge", fx = { trait = { curious = 1 } } },
       },
@@ -369,7 +369,7 @@ P:NPC {
         { id = "pr_default", text = "A priest who knows shadow? Then you know it's a road that narrows the further you walk it. Morganth walked it to the end, so don't." },
       },
       choices = {
-        { text = "I walk it carefully.", next = "BACK", reply = "Good, and keep it that way. The road is very easy to follow too far.", fx = { align = { light = -1 }, affinity = 1, trait = { cautious = 1 } } },
+        { text = "I walk it carefully.", next = "BACK", reply = "Keep it that way. The road is very easy to follow too far.", fx = { align = { light = -1 }, affinity = 1, trait = { cautious = 1 } } },
         { text = "The Light walks with me.", next = "BACK", reply = "Morganth was quite certain of his company too, once. Do mind your step.", fx = { affinity = 1, align = { light = 2 } } },
       },
     },

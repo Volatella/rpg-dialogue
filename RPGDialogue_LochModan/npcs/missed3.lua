@@ -504,7 +504,7 @@ P:NPC {
       },
       choices = {
         { text = "You should have stopped her. She was a child.", next = "BACK", reply = "Aye. Next time I'll turn the bairns back, an' let them curse me.", fx = { align = { order = 1 } } },
-        { text = "It was her choice to make. Not yours.", next = "BACK", reply = "Maybe so. It doesnae make the second book any lighter.", fx = { align = { order = -1 } } },
+        { text = "It was her choice to make. Not yours.", next = "BACK", reply = "Aye, mebbe. It doesnae make the second book any lighter.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1022,7 +1022,7 @@ P:NPC {
         { id = "yygan_spend_d", text = "That's the argument at the outpost every night. Hammerfoot wants a search party, the sergeant wants the men on the wall, an' I carry each o' them the other's words twice a day an' try no' tae take sides, which I'm bad at." },
       },
       choices = {
-        { text = "The wall comes first. Men matter more than machines.", next = "BACK", reply = "That's the sergeant's view, an' I'll tell him a stranger agreed. He'll like that.", fx = { align = { order = 1 } } },
+        { text = "The wall comes first. Men matter more than machines.", next = "BACK", reply = "The sergeant says the same, an' I'll tell him a stranger agreed. He'll like that.", fx = { align = { order = 1 } } },
         { text = "Find the machine. Gnomeregan's secrets can't be lost.", next = "BACK", reply = "Hammerfoot'll kiss ye for that, if he can reach. I'll pass it on.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1199,7 +1199,7 @@ P:NPC {
       },
       choices = {
         { text = "Showing your face is the bravest thing on this road.", next = "BACK", reply = "Ha! Ye'd make a Mountaineer, {class}. Come stand wi' me some mornin'.", fx = { align = { honor = 1 } } },
-        { text = "That's pride, not duty. Rockgar is right.", next = "BACK", reply = "Maybe so, an' maybe pride's all that's kept those orcs in their holes. I'll think on it.", fx = { align = { honor = -1 } } },
+        { text = "That's pride, not duty. Rockgar is right.", next = "BACK", reply = "Mebbe, an' maybe pride's all that's kept those orcs in their holes. I'll think on it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1316,7 +1316,7 @@ P:NPC {
       },
       choices = {
         { text = "In the dark, everyone should follow the one who knows the way.", next = "BACK", reply = "Aye, softly an' in order, an' that's how folk come out the other end.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "I'd rather trust my own feet than any guide's lantern.", next = "BACK", reply = "Then I hope yer feet can hear, for the tunnel doesnae warn ye twice.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "I'd rather trust my own feet than any guide's lantern.", next = "BACK", reply = "I hope yer feet can hear, for the tunnel doesnae warn ye twice.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "How did you come to the tunnel patrol?", next = "ydok_how" },
         { text = "Do the orcs ever hear you first?", next = "ydok_orc", when = { race = "Orc" } },
         { text = "Tell me about your lantern.", next = "ydok_lantern" },

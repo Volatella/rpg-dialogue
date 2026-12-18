@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Ashenvale should be defended with honour, face to face.", next = "BACK", reply = "As the Sentinels have always fought, and as Elune would have us fight.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Poison the Warsong's water and spare yourself the fight.", next = "BACK", reply = "That is the orcs' way, not ours, and it would poison our own forest besides.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Poison the Warsong's water and spare yourself the fight.", next = "BACK", reply = "The orcs' way, not ours, and it would poison our own forest besides.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What is the fight in Warsong Gulch?", next = "gulch" },
         { text = "Isn't Stormwind a long way from Ashenvale to recruit?", next = "far" },
         { text = "I wish to join the battle.", next = "BUSINESS" },
@@ -321,7 +321,7 @@ P:NPC {
         { id = "q7_syn_l0", text = "Now and then a Syndicate cutthroat comes to our camp swearing he was an honest Alterac farmer pressed into service. Some of them are telling the truth, I think, and I have no way of knowing which." },
       },
       choices = {
-        { text = "Take them in. A man can turn from a bad road.", next = "BACK", fx = { align = { light = 1 } }, reply = "That is my own hope, though it has cost me a purse or two before now." },
+        { text = "Take them in. A man can turn from a bad road.", next = "BACK", fx = { align = { light = 1 } }, reply = "My own hope, though it has cost me a purse or two before now." },
         { text = "Turn them away. Alterac's traitors earned their exile.", next = "BACK", fx = { align = { light = -1 } }, reply = "Many in the League would agree, and I do not call them wrong." },
         { text = "How would you even test them?", next = "q7_syn2" },
       },
@@ -354,10 +354,10 @@ P:NPC {
     third = "{name} met Thelman Slatefist of the Stormpike Guard, who sends fighters to Alterac Valley.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye've fought well in the snow, I hear! The Stormpike Guard's glad o' ye, an' so am I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've fought well in the snow, I hear! The Stormpike Guard's glad o' ye, an' so am I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hah, back for more? The valley needs fighters, but I'd sooner it were someone else." },
     { id = "g_default", text = "Well met, {g:lad|lass}! Ye've the look o' someone who'd like a proper fight in proper snow." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, eh? The valley's still there, and so are the Frostwolves, more's the pity." },
+    { id = "g_back", when = { metBefore = true }, text = "The valley's still there, and so are the Frostwolves, more's the pity." },
   },
   notice = {
     { id = "n_dwarf", cat = "watch", when = { race = "Dwarf" },
@@ -396,7 +396,7 @@ P:NPC {
     treasure = {
       lines = { { id = "t_default", text = "Treasure, aye, an' pride, an' the right tae dig where yer fathers dug. Call it greed if ye like, but there's dwarves dead in that snow, an' I'll not have them dead for nothin'." } },
       choices = {
-        { text = "A clan has the right to dig its own hills.", next = "BACK", reply = "That's the spirit! Ye'd make a fine Stormpike, so ye would.", fx = { align = { order = 1 } } },
+        { text = "A clan has the right to dig its own hills.", next = "BACK", reply = "Aye, so it has! Ye'd make a fine Stormpike, so ye would.", fx = { align = { order = 1 } } },
         { text = "The orcs were there first. You're the invaders.", next = "BACK", reply = "Hmph. Say that in the valley an' see which side catches ye first.", fx = { align = { order = -1 } } },
       },
     },
@@ -1265,7 +1265,7 @@ P:NPC {
       },
       choices = {
         { text = "Let him try again. Courage heals more than salves.", next = "BACK", reply = "Maybe you're right. I'll stand three paces back, mind.", fx = { align = { light = 1 } } },
-        { text = "Keep him safe. Some risks aren't worth taking.", next = "BACK", reply = "Thank you. I'll tell him a stranger agreed with me, which he'll hate.", fx = { align = { light = -1 } } },
+        { text = "Keep him safe. Some risks aren't worth taking.", next = "BACK", reply = "I'll tell him a stranger agreed with me, which he'll hate.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1297,7 +1297,7 @@ P:NPC {
       lines = { { id = "d_default", text = "Only if you're foolish, and I've met a lot of foolish customers. Light the fuse, step back three paces and don't look into the tube, and you'll keep your face the way it is." } },
       choices = {
         { text = "The guards should ban them in the city.", next = "BACK", reply = "Bite your tongue! They tried, once, and the festival was so dull the council changed its mind by the next summer.", fx = { align = { order = 1 } } },
-        { text = "A little danger keeps a festival lively.", next = "BACK", reply = "That's the spirit, though say it quieter near the guards.", fx = { align = { order = -1 } } },
+        { text = "A little danger keeps a festival lively.", next = "BACK", reply = "Agreed, though say it quieter near the guards.", fx = { align = { order = -1 } } },
       },
     },
     x_best = {
@@ -1384,7 +1384,7 @@ P:NPC {
       },
       choices = {
         { text = "Gold, like the banners of Stormwind.", next = "q7_col2", reply = "Gold! The guards would like that, and so would the Keep." },
-        { text = "Silver-blue, like Elune's moonlight.", next = "q7_col2", when = { race = "NightElf" }, reply = "That's the hardest colour in the trade, and the loveliest when it works." },
+        { text = "Silver-blue, like Elune's moonlight.", next = "q7_col2", when = { race = "NightElf" }, reply = "The hardest colour in the trade, and the loveliest when it works." },
         { text = "Green, and as bright as it'll go.", next = "q7_col2", when = { race = "Gnome" }, reply = "You sound exactly like our powder-maker, and I'll tell him he has an ally." },
         { text = "Plain white, like a clear star.", next = "q7_col2", fx = { trait = { reserved = 1 } }, reply = "White's an old-fashioned choice, and Darian always says the old ones are best." },
       },
@@ -1559,7 +1559,7 @@ P:NPC {
         { text = "Honey cakes from the village fair.", next = "q7_fav2", reply = "Honey cakes! A classic, with a very forgiving recipe, and I approve." },
         { text = "Whatever I could steal off the stalls.", next = "q7_fav2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "Oh dear, oh dear, I'll put that down as a sampling error and say no more." },
         { text = "Toffee from the Sugar Works itself.", next = "q7_fav2", when = { race = "Gnome" }, reply = "You remember the Works! Then you'll know why I sieve the sugar three times." },
-        { text = "I don't remember, honestly.", next = "q7_fav2", reply = "That's the saddest data I've had all week." },
+        { text = "I don't remember, honestly.", next = "q7_fav2", reply = "Saddest data I've had all week." },
       },
     },
     q7_fav2 = {
@@ -1899,10 +1899,10 @@ P:NPC {
     third = "{name} met Acolyte Porena among the warlocks beneath the Slaughtered Lamb.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and the shadows still like you, it seems. Come and sit by the circles, if you like." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The shadows still like you, it seems. Come and sit by the circles, if you like." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. Mind the circles, keep to the wall, and don't disturb our studies." },
     { id = "g_default", text = "You've found the cellar, then. Mind the circles on the floor; they're older than you think." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. The shadows must like you." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece. The shadows must like you." },
   },
   notice = {
     { id = "n_lock", cat = "wonder", when = { class = "WARLOCK" },
@@ -2273,7 +2273,7 @@ P:NPC {
         { id = "yswpriestesstyriona3", text = "Letters with no seals, and men with grey cloaks coming at night. If I go to the guard, they might not believe me, and Lord Lescovar would know who told. Tyrion says we should catch him in the act first." },
       },
       choices = {
-        { text = "Go to the guard. Let the law handle it.", next = "BACK", reply = "That's the right thing, I know. But the guard laughs at maids.", fx = { align = { order = 1 } } },
+        { text = "Go to the guard. Let the law handle it.", next = "BACK", reply = "The right thing, I know. But the guard laughs at maids.", fx = { align = { order = 1 } } },
         { text = "Catch him yourselves. The law won't help you.", next = "BACK", reply = "That's Tyrion's plan. I just hope it works.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2300,7 +2300,7 @@ P:NPC {
     message = {
       lines = { { id = "m_default", text = "That Marzon the Silent Blade wishes to meet Lord Lescovar in the garden tonight. Tyrion wants to see who arrives, and so do the people he works for, I'm sure." } },
       choices = {
-        { text = "Treachery should be exposed, however it's done.", next = "BACK", reply = "That is what Tyrion says, and I am inclined to agree with him, being built by him.", fx = { align = { order = 1 } } },
+        { text = "Treachery should be exposed, however it's done.", next = "BACK", reply = "Tyrion says the same, and I am inclined to agree with him, being built by him.", fx = { align = { order = 1 } } },
         { text = "Spying on a noble seems risky business.", next = "BACK", reply = "Risky enough that Tyrion sent me instead of going himself.", fx = { align = { order = -1 } } },
       },
     },
@@ -2397,7 +2397,7 @@ P:NPC {
     ymiss = {
       lines = {
         { id = "ybswgrandadmiraljestereth1", text = "Every hour I spend in this keep. The smell of tar, the noise of gulls, the feel of a deck in a storm. Here I have paper and nobles, and neither of them can be trimmed to the wind." },
-        { id = "ybswgrandadmiraljestereth2", when = { class = { "WARRIOR", "HUNTER" } }, text = "You have the look of someone who would rather be out there too. Do not let them chain you to a desk." },
+        { id = "ybswgrandadmiraljestereth2", when = { class = { "WARRIOR", "HUNTER" } }, text = "I see someone who would rather be out there too. Do not let them chain you to a desk." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2551,7 +2551,7 @@ P:NPC {
     third = "{name} spoke with Captain Dirgehammer in Stormwind's Champions' Hall.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye've earned a few more ranks, I see! Come in; I've a fine set o' plate that suits ye." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've earned a few more ranks, I see! Come in; I've a fine set o' plate that suits ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Rank's rank, an' I'll outfit ye, but I'll nae be pleased about it." },
     { id = "g_default", text = "Welcome to the Champions' Hall, {class}. Only those who've earned rank against the Horde trade with me." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Earned a few more ranks, have ye?" },

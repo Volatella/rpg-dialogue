@@ -16,10 +16,10 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Welcome to Bandarion Keep. Mind the stairs on your way up; we haven't mended half of them yet." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good. Sit, if you've a moment, and tell me what the glades are saying about us." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, you've come. Sit, if you've a moment, and tell me what the glades are saying about us." },
     { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "Welcome, {g:brother|sister}. Come up and sit with me; the Light is easier to bear in company." },
     { id = "g_tarnished", when = { questActive = TODO_QUEST("The Tarnished") }, text = "Shadowvale is southwest, past the lake. Come back with the head of Gelhardt, who leads the Tarnished, or not at all." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and I'd begun to worry. We're few enough that I notice when one of us goes quiet." },
+    { id = "g_away", when = { away = 14 }, text = "Not a word from you in {away}, and I'd begun to worry. We're few enough that I notice when one of us goes quiet." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8, class = "PALADIN" }, text = "You carry the Light more easily than when you first came up the hill, though I doubt it burns any less." },
   },
 
@@ -112,7 +112,7 @@ P:NPC {
         { id = "co_default", text = "Cormack, Gavinrad the Dire's son, taught the old ways of the Silver Hand by his father before he ever wore the red. The Light burns him now, as it burns us all, but it still answers him, and I helped him see that it respects his faith even if it no longer spares his flesh." },
       },
       choices = {
-        { text = "What he does now is all that matters.", next = "BACK", reply = "That's how I see it, and it's how I'd want to be judged myself. Cormack has given this order more than most, and the red is long gone from his shoulders.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "What he does now is all that matters.", next = "BACK", reply = "I'd want to be judged the same way myself. Cormack has given this order more than most, and the red is long gone from his shoulders.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A man who wore the red should be watched, Danitha.", next = "BACK", reply = "Watched, yes, and he'd say so himself, which is why I trust him. We all wore colours once that we'd rather forget, {class}.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -135,7 +135,7 @@ P:NPC {
           text = "You heard her yourself, so you know she only tolerates us. Still, she didn't send Gelhardt's head back, and from the Dark Lady that's very nearly a compliment." },
       },
       choices = {
-        { text = "Then serve her loyally until she sees otherwise.", next = "BACK", reply = "That is what I intend, and what every knight in this keep has sworn. Loyalty given patiently is the only kind she'll ever believe.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then serve her loyally until she sees otherwise.", next = "BACK", reply = "I intend exactly that, and every knight in this keep has sworn it. Loyalty given patiently is the only kind she'll ever believe.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "She hasn't earned your loyalty, Danitha.", next = "BACK", reply = "Perhaps not yet, but she freed us, and that's a debt I'll not pretend away. I'll serve her, and let her judge us by what we do.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Do you fear she'll turn on you?", tag = "Persuade", next = "syl_truth",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "PALADIN", race = "Scourge" }, { questDone = TODO_QUEST("A Token of Good Faith") } } } },
@@ -261,7 +261,7 @@ P:NPC {
         { id = "le_default", text = "Leonid is an old friend, and he means well, but among the Argent Dawn we'd be weapons against the Scourge and patients waiting for a cure. Our fledgling order has to find itself among our own kind, and that is why it matters so much that we stay." },
       },
       choices = {
-        { text = "You were right to refuse him. Our place is here.", next = "BACK", reply = "Then we stand together on it, and I'll tell Leonid so when he writes again. He'll sigh, but he'll understand.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You were right to refuse him. Our place is here.", next = "BACK", reply = "We stand together on it, and I'll tell Leonid so when he writes again. He'll sigh, but he'll understand.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Dawn would have kept you safe. You should have gone.", next = "BACK", reply = "Safe, yes, and smaller, and waiting for a cure that might never come. I'd rather be a knight here than a patient there.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -407,7 +407,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome home, friend, and welcome back! The gate still sticks, but the murlocs have learned to fear your name." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At the gate again? Watch it, because it sticks, and watch the murlocs, because I won't be watching them for you." },
     { id = "g_default", text = "Welcome home, friend. Watch the gate; it sticks." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and in one piece. That's more than the murlocs can say." },
+    { id = "g_back", when = { metBefore = true }, text = "In one piece, I see. That's more than the murlocs can say." },
     { id = "g_murloc", when = { questActive = TODO_QUEST("Murlocs at the Gates") }, text = "These murlocs just don't quit, do they? Keep at it." },
     { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "Good to see you, {g:brother|sister}. The Light keep you, even when it stings." },
   },
@@ -784,7 +784,7 @@ P:NPC {
         { id = "uc_default", text = "Not a nail. Some in the Undercity would be glad to see this place fall down around us, and the rest have the Scourge and the Crusade to worry about before they think of a few paladins on a hill." },
       },
       choices = {
-        { text = "We should earn our keep before asking for anything.", next = "BACK", reply = "That's the right way to look at it, and it's how Danitha sees it too. We'll build the walls ourselves and let the Undercity notice later.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "We should earn our keep before asking for anything.", next = "BACK", reply = "Right way to look at it, and it's how Danitha sees it too. We'll build the walls ourselves and let the Undercity notice later.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Dark Lady owes you more than this.", next = "BACK", reply = "She owes us nothing she hasn't already given, which was our freedom. The rest we'll earn with a hammer, one stone at a time.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -888,7 +888,7 @@ P:NPC {
         { id = "x3_mount_1", text = "Dearer than you can pay, because these are the keep's horses and they carry the keep's knights, not every traveller who wanders up the hill. Tell me, though, do you ride at all, or do you walk everywhere like a gnoll?" },
       },
       choices = {
-        { text = "I ride when I can afford to.", next = "BACK", reply = "Then you know what a horse costs in oats. A dead horse costs nothing in oats and everything in temper." },
+        { text = "I ride when I can afford to.", next = "BACK", reply = "So you know what a horse costs in oats. A dead horse costs nothing in oats and everything in temper." },
         { text = "Tauren don't ride horses, Ephram. We'd flatten them.", next = "BACK", when = { race = "Tauren" }, reply = "Ha! You would, and I'd charge you for the horse. Kodo, isn't it, with your lot? I'd like to shoe one of those before I fall apart." },
         { text = "I walk. What's wrong with walking?", next = "x3_mount2" },
       },
@@ -1255,7 +1255,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, recruit, and standing straighter than last time. Good. Maybe I'll tell you how I got my name someday." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Standing straighter than last time, recruit. Good. Maybe I'll tell you how I got my name someday." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Fall in, recruit, and stand straight, and don't ask me any questions, because I'm in no mood to answer them." },
     { id = "g_default", text = "Why do they call me the Breaker? Trust me, you don't want to know." },
     { id = "g_back", when = { metBefore = true }, text = "Still standing, recruit? Good. Stand straighter." },
@@ -1410,7 +1410,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde are our allies. We'll earn our place among them.", next = "BACK", reply = "Earn it, yes, and earn it with blood and sweat like the orcs do. They respect strength, and I mean to give them plenty of it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "We should rely on ourselves and nobody else.", next = "BACK", reply = "That's how I'd have started, but nobody holds a wall alone, not even the dead. Rely on yourself first and your allies second.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "We should rely on ourselves and nobody else.", next = "BACK", reply = "I'd have started there too, but nobody holds a wall alone, not even the dead. Rely on yourself first and your allies second.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1491,7 +1491,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and only a little broken this time. Bring it over, and I'll find a decent bit of salvage to mend it with." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Only a little broken this time, I see. Bring it over, and I'll find a decent bit of salvage to mend it with." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Put it on the anvil and stand back, because I've no stories for you today, nor jokes either." },
     { id = "g_default", text = "Need something mended, or something new? It's all salvage either way." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Let's see what you've broken this time." },
@@ -1561,7 +1561,7 @@ P:NPC {
       },
       choices = {
         { text = "It's faith, Angus, and it deserves your hammer.", next = "BACK", reply = "That's about what Aramis says, though he takes longer over it. They'll have my hammer as long as there's an arm to swing it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "It's stubbornness. The Light has no use for the dead.", next = "BACK", reply = "Maybe so. But I've seen it answer them, burning or not, and a thing that answers isn't finished with you.", fx = { align = { light = -1 } } },
+        { text = "It's stubbornness. The Light has no use for the dead.", next = "BACK", reply = "Mebbe. But I've seen it answer them, burning or not, and a thing that answers isn't finished with you.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1659,7 +1659,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Walk with me to the tower, if you like; it's a long way, and better shared with a friend." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, friend. Walk with me to the tower, if you like; it's a long way, and better shared." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "On my road again? It's quiet, and I'd prefer it stayed that way, so say what you need and let me be." },
     { id = "g_default", text = "The road's quiet for now, though it rarely stays that way." },
     { id = "g_back", when = { metBefore = true }, text = "Good to see you again. Walk with me a bit, if you like; I've a long way to the tower." },
@@ -1727,7 +1727,7 @@ P:NPC {
         { id = "mu2_default", text = "One or two I'll fight, and gladly. Six I'll outrun, because a lookout who dies on the road has warned nobody, and Breton would sooner have me breathless at the gate than brave in a ditch." },
       },
       choices = {
-        { text = "That's a lookout's duty, and you do it right.", next = "BACK", reply = "Thank you. It doesn't feel like much when I'm running, but the gate's never been taken by surprise on my watch.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "That's a lookout's duty, and you do it right.", next = "BACK", reply = "It doesn't feel like much when I'm running, but the gate's never been taken by surprise on my watch.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd have stood and fought them all.", next = "BACK", reply = "A fine story and a poor lookout, that would make. I'll keep to running, and leave the stories to the knights.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2122,7 +2122,7 @@ P:NPC {
       },
       choices = {
         { text = "The chapel first. It's what the keep is for.", next = "BACK", reply = "Danitha said so too, in nearly those words. Very well, I'll find the slates somewhere, and the barracks can drip a while longer.", fx = { align = { light = 1 } } },
-        { text = "Walls and roofs first. Prayer keeps no rain off.", next = "BACK", reply = "Thank you! A practical voice at last. I'll tell her a visitor agreed with me, though I shan't say which one.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Walls and roofs first. Prayer keeps no rain off.", next = "BACK", reply = "A practical voice at last! I'll tell her a visitor agreed with me, though I shan't say which one.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

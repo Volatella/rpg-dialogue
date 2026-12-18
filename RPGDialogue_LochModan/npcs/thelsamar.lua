@@ -218,7 +218,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Aye, since the troggs came boilin' out o' the ground at Uldaman way. The beasts are pushed out o' their dens an' half o' them take it out on my patrols." } },
       choices = {
-        { text = "Then drive the troggs back and the beasts will settle.", next = "BACK", reply = "That's the way o' it, an' the patrols will thank ye. Drive them back far enough, an' the bears might stop bitin' my lads.", fx = { align = { honor = 1 } } },
+        { text = "Then drive the troggs back and the beasts will settle.", next = "BACK", reply = "Aye, an' the patrols will thank ye. Drive them back far enough, an' the bears might stop bitin' my lads.", fx = { align = { honor = 1 } } },
         { text = "Maybe the beasts are right to defend their land.", next = "BACK", reply = "Defend it from my patrols? They're welcome tae try, but we're no' the ones diggin' up the valley.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -261,7 +261,7 @@ P:NPC {
         { id = "dd_kd_rug1", text = "Aye, by runner, an' the runner was out o' breath. He wrote that the troggs are fewer an' that ye fight like a Mountaineer, which from Rugelfuss is near enough a medal, though he'll also say they'll be back by spring, for he always does." },
       },
       choices = {
-        { text = "Then I'll come back in spring and kill them again.", next = "BACK", reply = "That's the spirit, an' I'll put ye on the board in chalk so it's easy tae change the date.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then I'll come back in spring and kill them again.", next = "BACK", reply = "Good on ye, an' I'll put ye on the board in chalk so it's easy tae change the date.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "They're vermin, but I take no joy in the killing.", next = "BACK", reply = "No, nor do I, though I'd never say it in front o' the captain. It's work that wants doin', that's all.", fx = { align = { light = 1 } } },
         { text = "I have another question for you, Kadrell.", next = "BACK" },
       },
@@ -958,7 +958,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Where else would they bring it? They sing about the dam an' the troggs an' the old days, an' when one o' their own doesnae come back, they sing his name an' I pour one for the empty stool." } },
       choices = {
         { text = "That's an honest kind of grieving. I'll sing with them.", next = "BACK", reply = "Ye'd sing wi' them? Then ye're welcome at my bar any night, an' I'll pull up a stool for ye by the hearth.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Ale doesn't heal grief, Hearthstove. It only hides it.", next = "BACK", reply = "It doesnae, aye, but it gets them through the night. I'll let the morning take care o' the rest.", fx = { align = { light = -1 } } },
+        { text = "Ale doesn't heal grief, Hearthstove. It only hides it.", next = "BACK", reply = "Nae, it doesnae, but it gets them through the night. I'll let the morning take care o' the rest.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Hearthstove.", next = "BACK" },
       },
     },
@@ -1368,7 +1368,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At ease, I suppose. State your business briefly, for I've troggs to watch and I'll not be distracted by you." },
     { id = "g_ease", text = "At ease, {g:lad|lass}. Ceremony can wait until the troggs do, and they never do." },
     { id = "g_away", when = { away = 14 }, text = "At ease, and welcome back after {away} away. The troggs kept the same hours while ye were gone, so nothing's changed on this hill but the depth of my trenches." },
-    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "You've been away {away}, and you've come back with the bearing of a seasoned fighter. I'll forgo the ceremony, but consider yourself saluted." },
+    { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "Off for {away}, and you've come back with the bearing of a seasoned fighter. I'll forgo the ceremony, but consider yourself saluted." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "A report reached me that someone in Thelsamar caught you in a falsehood. I run this post on honest reports, so see that yours stay that way." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I'm told you've been of service to the town these past days. Well done, and I mean that formally." },
   },
@@ -1489,7 +1489,7 @@ P:NPC {
         { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "Demons, in the Valley o' Kings, under the faces o' the old kings themselves, an' here's one standin' in front o' me as bold as ye like. I'll take every blade I can get, but if that thing goes near those statues, I'll put an axe in it before I ask whose it is." },
       },
       choices = {
-        { text = "Understood. I'll keep it leashed and away from the kings.", next = "BACK", reply = "Thank you, that's all I ask. The kings deserve better than some creature picking at their beards.", fx = { align = { light = 1 } } },
+        { text = "Understood. I'll keep it leashed and away from the kings.", next = "BACK", reply = "That's all I ask. The kings deserve better than some creature picking at their beards.", fx = { align = { light = 1 } } },
         { text = "Your statues will keep. The troggs won't.", next = "BACK", reply = "They'll keep, will they? Those statues have stood for longer than you've lived, and I'll see they stand longer still.", fx = { align = { light = -1 } } },
         { text = "Who leads the troggs?", next = "leader" },
       },
@@ -1498,7 +1498,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Tell 'em tae stay off the roads an' out o' the farmer's fields. If they'll do that, my mountaineers will gladly leave 'em be." } },
       choices = {
         { text = "That's fair. I'll keep the peace between you.", next = "BACK", reply = "That's fair, aye, an' I'd be glad o' it. If the beasts keep tae the hills, my lads will keep tae the roads.", fx = { align = { order = 1 } } },
-        { text = "The beasts were here first, Captain.", next = "BACK", reply = "Maybe so, but my farmers are here now, an' they need feedin'. I'll leave the beasts be if they leave us be.", fx = { align = { order = -1 } } },
+        { text = "The beasts were here first, Captain.", next = "BACK", reply = "Aye, mebbe, but my farmers are here now, an' they need feedin'. I'll leave the beasts be if they leave us be.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1831,7 +1831,7 @@ P:NPC {
         { id = "xro_default", text = "That is precisely what keeps me awake at night, and I thank you for saying it aloud! If you can slip past my guards, so can a Dark Iron with a keg of blasting powder, so tell me where you'd go in and I'll put a dwarf there." },
       },
       choices = {
-        { text = "I'll show you every gap and tell no one else.", next = "BACK", reply = "Thank you, and keep it that way. I'll have every gap filled by next week.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll show you every gap and tell no one else.", next = "BACK", reply = "Keep it that way. I'll have every gap filled by next week.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll show you, but knowledge like that isn't free.", next = "BACK", reply = "Not free? Of course not, nothing's free in Khaz Modan. I'll pay what I can, and gladly.", fx = { align = { honor = -1 } } },
         { text = "Your guards seem to have gone missing.", next = "guards" },
       },
@@ -1859,7 +1859,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The loch would empty through the pass in an hour, down into the Wetlands, and every farm below the dam would go with it. I dream of it most nights, so if you've a prayer for sleep, I'll take that too." } },
       choices = {
-        { text = "Then I'll pray for the dam, and for your sleep.", next = "BACK", reply = "Thank you, that's kind of you. My sleep could use it more than the dam does.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll pray for the dam, and for your sleep.", next = "BACK", reply = "That's a kindness. My sleep could use it more than the dam does.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't hold water. Check your sluice gates.", next = "BACK", reply = "I check them every morning, and every night, and twice on a bad day. Pray for them anyway, if you've a prayer spare.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Chief Engineer?", next = "BACK" },
       },
@@ -1888,7 +1888,7 @@ P:NPC {
         { id = "h_hu_prej", when = { race = "Human", ["not"] = { npcFlagBefore = "hinderweir_human_soft" } },
           text = "Chief Engineer Hinderweir, seventh o' my name, an' if Stormwind's sent ye tae ask for more men, ye can tell them the dam's held together wi' worry an' I've none tae spare." },
         { id = "h_hu_soft", when = { race = "Human", npcFlagBefore = "hinderweir_human_soft" },
-          text = "Back again, an' just in time! The ramp's holdin', the Dark Irons have been quiet, an' I've told the lads there's at least one human who cares whether it does." },
+          text = "Ye've come just in time! The ramp's holdin', the Dark Irons have been quiet, an' I've told the lads there's at least one human who cares whether it does." },
         { id = "h_default", key = true,
           text = "I'm Hinderweir the Seventh, Chief Engineer of the Stonewrought Dam. I'm seventh o' the name, an' I'll not be the one remembered for the day she fell, not while there's a beard on my chin." },
         { id = "h_threat", tags = { "news" }, when = { questActive = TODO_QUEST("A Dark Threat Looms") },
@@ -2035,7 +2035,7 @@ P:NPC {
           reply = "I know she didnae, an' that's the worst of it! An insult I could answer; kindness from somebody who'll outlive yer whole family tree just sits there in yer chest.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
         { text = "That's elven arrogance. Your dam's a marvel.", next = "BACK",
-          reply = "It is a marvel, an' thank ye for sayin' so! Seven Hinderweirs an' no' a drop leaked, an' I'd like tae see a tree do that.",
+          reply = "A marvel, aye, an' thank ye for sayin' so! Seven Hinderweirs an' no' a drop leaked, an' I'd like tae see a tree do that.",
           fx = { align = { light = -1 }, opinion = { night_elves = "arrogant" } } },
         { text = "Let me take this another way, Chief Engineer.", next = "BACK" },
       },

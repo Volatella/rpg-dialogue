@@ -290,7 +290,7 @@ P:NPC {
         { id = "xp_jehn", when = { all = { { questDone = TODO_QUEST("Khan Jehn") }, { questDone = TODO_QUEST("Return to Orgrul") } } }, text = "Does it? Then your Light must be very disappointed in you, because your own hands held the staff that raised our khan. I do not think less of you for it, servant of the Light, but I wonder whether you think less of yourself." },
       },
       choices = {
-        { text = "The dead deserve rest. I won't help you disturb it.", next = "BACK", reply = "Then go back to your Light and your lands, outsider, and leave the bones of Shen'dralas to those who know what they are worth.", fx = { affinity = -1, align = { light = 2 } } },
+        { text = "The dead deserve rest. I won't help you disturb it.", next = "BACK", reply = "Return to your Light and your lands, outsider, and leave the bones of Shen'dralas to those who know what they are worth.", fx = { affinity = -1, align = { light = 2 } } },
         { text = "If the dead can save the living, so be it.", next = "BACK", reply = "So, even a priest can learn sense in this valley, and I will remember that the Light bends when it is hungry enough.", fx = { affinity = 1, align = { light = -2 } } },
         { text = "I've seen Crusaders in red down here.", next = "crusade" },
       },
@@ -537,7 +537,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Ready for more pig-work? Good; the pigs have not stopped, so I have not stopped needing hands." },
     { id = "g_hated", when = { reputation = { faction = "Magram Clan Centaur", max = "hostile" } }, text = "Half my warriors want your hide for a saddle blanket, outsider. The quilboar want it more, so for now you are useful to me." },
     { id = "g_bristle", when = { killed = { name = "Bristleback", min = 25 } }, text = "You smell of quilboar, outsider, which means you have been busy. Good." },
-    { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, outsider, and the pigs did not stop while you were away, so make yourself useful again." },
+    { id = "g_away", when = { away = 14 }, text = "Outsider was gone {away}, and the pigs did not stop working in all that time, so make yourself useful again." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have more strength than you did when you last came to the front, outsider, which means the pigs will learn your name the hard way." },
     { id = "g_word_threat", when = { word = "intimidated" }, text = "I hear you made someone in the valley back down, outsider, and that is the only kind of talk I respect, so do the same to the quilboar." },
   },
@@ -629,7 +629,7 @@ P:NPC {
       },
       choices = {
         { text = "Peace would feed your warriors faster than war.", next = "BACK", reply = "Faster, maybe, but my warriors would rather go hungry than share a trough with pigs, and so would I, so do not speak of it again.", fx = { align = { light = 1 } } },
-        { text = "Then break them, and take what they hold.", next = "BACK", reply = "That is the Magram way, and the only one my warriors understand, so go and break them, and bring back whatever they were hoarding.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then break them, and take what they hold.", next = "BACK", reply = "Good! The Magram way, and the only one my warriors understand, so go and break them, and bring back whatever they were hoarding.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -698,7 +698,7 @@ P:NPC {
       },
       choices = {
         { text = "A wound doesn't care about pride. I'll heal them.", next = "BACK", reply = "Then heal them, and let them curse you while you do it, because a warrior who lives to curse you can still fight for me tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Those who refuse my help made their choice.", next = "BACK", reply = "That is a hard answer, and a Magram one, and I will not argue with it. Just do not expect the ones you did heal to thank you for it either.", fx = { align = { order = 1 } } },
+        { text = "Those who refuse my help made their choice.", next = "BACK", reply = "A hard answer, and a Magram one, and I will not argue with it. Just do not expect the ones you did heal to thank you for it either.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

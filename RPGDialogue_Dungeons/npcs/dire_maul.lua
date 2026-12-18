@@ -65,7 +65,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Lydros, lorekeeper of Eldre'Thalas. When the Highborne were cast out, we carried our learning here, and I have kept it ever since, though my body gave out long before my duty did." },
-        { id = "h_mage", when = { class = "MAGE" }, text = "You have the look of someone who has read too late into the night. Welcome, then. Lydros keeps this library, and he forgives most sins except carelessness." },
+        { id = "h_mage", when = { class = "MAGE" }, text = "Those eyes have read too late into the night, I think. Welcome, then. Lydros keeps this library, and he forgives most sins except carelessness." },
       },
       again = {
         { id = "h_again", text = "Another question? Ask it precisely." },
@@ -158,7 +158,7 @@ P:NPC {
       lines = { { id = "st_default", text = "Have you ever seen a library with no keeper? It becomes a ruin with paper in it. Someone must remember where each book belongs, and why it was written, and who was foolish enough to ignore it." } },
       choices = {
         { text = "Then I'll help free the city from Immol'thar.", next = "BACK", reply = "Freeing it would end the prince's hold, and perhaps my watch with it. Do it anyway. I have kept these shelves long enough to want rest.", fx = { align = { light = 1 } } },
-        { text = "The prince's power could serve better hands.", next = "BACK", reply = "That is exactly what the prince said before he bound the demon. I would think carefully about whose hands you mean.", fx = { align = { light = -1 } } },
+        { text = "The prince's power could serve better hands.", next = "BACK", reply = "The prince said exactly that before he bound the demon. I would think carefully about whose hands you mean.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
     heal = {
       lines = { { id = "he_default", text = "Not the old ones. Their heartwood is black. Cut them down, and perhaps their acorns will grow clean, in a century or two." } },
       choices = {
-        { text = "Then I'll put them to rest.", next = "BACK", reply = "Thank you. Strike true, and do not hate them. They did not choose what they became.", fx = { align = { order = 1 } } },
+        { text = "Then I'll put them to rest.", next = "BACK", reply = "Strike true, and do not hate them. They did not choose what they became.", fx = { align = { order = 1 } } },
         { text = "Let the wild magic run its course.", next = "BACK", reply = "Hmm. That is what the satyrs said. The wild has a course, small one, but this is not it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -422,7 +422,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there anything left of them?", next = "x6_immol2" },
-        { text = "That's a cruel way to keep a city alive.", next = "BACK", reply = "It is, and the prince calls it necessity. When the demon dies, I hope what is left of them will be free to leave." },
+        { text = "That's a cruel way to keep a city alive.", next = "BACK", reply = "Cruel indeed, and the prince calls it necessity. When the demon dies, I hope what is left of them will be free to leave." },
       },
     },
     x6_immol2 = {
@@ -595,7 +595,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything more? I have shelving to do." },
-        { id = "xh_again2", text = "Back again? Then I trust you have something to show me, or something worth asking." },
+        { id = "xh_again2", text = "Returned? Then I trust you have something to show me, or something worth asking." },
       },
       choices = {
         { text = "What books are you looking for?", next = "books" },
@@ -1257,7 +1257,7 @@ P:NPC {
       lines = { { id = "xgr_default", text = "Helping, and looting, and staring at our prince as if he were a beast in a cage. Gratitude is not a guard's duty, outsider, watchfulness is." } },
       choices = {
         { text = "Watchfulness is wise. Trust has to be earned.", next = "BACK", reply = "At last, an outsider who speaks sense. Do not make me regret hearing it.", fx = { align = { order = 1 } } },
-        { text = "Without outsiders, your house dies alone.", next = "BACK", reply = "Then it dies on its own terms, and not on yours.", fx = { align = { order = -1 } } },
+        { text = "Without outsiders, your house dies alone.", next = "BACK", reply = "Let it die on its own terms, and not on yours.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1505,7 +1505,7 @@ P:NPC {
       lines = { { id = "w8_mist_a", text = "The shapes of the Highborne walking their old avenues, child, which only the dead can see, and they walk without knowing they are gone. They do not see me either, and I think that is a mercy for both of us." } },
       choices = {
         { text = "Can they be laid to rest?", next = "w8_mist2" },
-        { text = "That sounds like a haunting.", next = "BACK", reply = "It is a haunting, and a sad one. Until the demon in the pylons is gone, I honour them as ancestors, foolish ones." },
+        { text = "That sounds like a haunting.", next = "BACK", reply = "A haunting, and a sad one. Until the demon in the pylons is gone, I honour them as ancestors, foolish ones." },
         { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },

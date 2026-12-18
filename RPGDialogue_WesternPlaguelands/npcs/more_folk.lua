@@ -379,7 +379,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the tidy one, back again! You never leave a mess for me, friend, and in this house that's a kindness." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wipe your feet! Last time you tracked muck all over my clean floor, and I've not forgotten it, so mind the bins." },
     { id = "g_default", text = "Busy day, busy day. Mind the bins, friend." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? The Barov house never stops, so neither do I." },
+    { id = "g_back", when = { metBefore = true }, text = "The Barov house never stops, so neither do I." },
     { id = "g_eng", when = { profession = "Engineering" }, text = "Now there's somebody who appreciates a well-built handcart, I can see it. Have a look at those axles, friend, greased this morning." },
   },
 
@@ -549,7 +549,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer, back again! I saved you the roll from the middle of the tray, the warmest one." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll sell you bread, since I sell to everyone, but the warm rolls are already promised." },
     { id = "g_default", text = "Fresh from the oven! Well, fresh enough, it's been a busy morning." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! You must like my rolls." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, hello! You must like my rolls." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "Another hand for the ovens? No, I can see you're only passing, dear, but you've a cook's eye for the crust, haven't you?" },
   },
 
@@ -917,7 +917,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'll sell ye plans, since a smith must eat, but I'll nae be pourin' ye an ale while I do it." },
     { id = "g_default", text = "Aye, come in out of the wind. I've plans and recipes, good ones, and not a customer since I can't say when." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "By my beard, a dwarf! Sit ye down, {g:lad|lass}. I've not heard a proper voice on this rock in an age." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? Good. You're the only trade I've had all week, and I've stopped counting the weeks." },
+    { id = "g_back", when = { metBefore = true }, text = "Here again, are ye? Good. You're the only trade I've had all week, and I've stopped counting the weeks." },
   },
 
   notice = {
@@ -1154,7 +1154,7 @@ P:NPC {
       lines = { { id = "w9_prize_d", text = "Sammy's ribbon! The blue one his mother tied in his hair for the harvest, and he says it's not a hair ribbon, it's a soldier's sash, but it's a ribbon. I've won it three times and he keeps winning it back while I'm not looking." } },
       choices = {
         { text = "How does he win it back?", next = "w9_prize2" },
-        { text = "That's a fine prize.", next = "BACK", reply = "It is, the finest! He always wins it back, though, and I don't mind, because then we have something left to race for." },
+        { text = "That's a fine prize.", next = "BACK", reply = "The finest! He always wins it back, though, and I don't mind, because then we have something left to race for." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

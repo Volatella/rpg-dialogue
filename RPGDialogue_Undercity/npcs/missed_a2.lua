@@ -396,7 +396,7 @@ P:NPC {
       lines = { { id = "ymalach_x", text = "He did offer, once, against a single Scarlet captive with a broken arm. I said no. I told myself it was because the fight was beneath me, but my hands were shaking and I think he saw it." } },
       choices = {
         { text = "Good. A crippled prisoner is no fair fight.", next = "BACK", reply = "I'd only ever said it to myself. Thank you for saying it aloud.", fx = { align = { honor = 1 } } },
-        { text = "A Scarlet is a Scarlet. You should've taken it.", next = "BACK", reply = "Maybe so. Angela would say the same, and I'd hate that you agreed with her.", fx = { align = { honor = -1 } } },
+        { text = "A Scarlet is a Scarlet. You should've taken it.", next = "BACK", reply = "Perhaps I should have. Angela would say the same, and I'd hate that you agreed with her.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

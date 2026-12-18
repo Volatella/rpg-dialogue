@@ -16,10 +16,10 @@ P:NPC {
     third = "{name} met Adlin Pridedrift, who sells general supplies in Anvilmar.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {class}! I've been tellin' Nori ye're the best-stocked traveller ever tae walk out o' Anvilmar." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite {class}! I've been tellin' Nori ye're the best-stocked traveller ever tae walk out o' Anvilmar." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye what ye need for the valley, {class}, for I'd no' see anyone freeze. But I'll no' pretend I'm glad tae see ye." },
     { id = "g_default", text = "Welcome tae Anvilmar, {class}! If ye're headed out intae the valley, ye'll want more than ye're carryin', an' I happen tae sell it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' still in one piece, I see. The valley's been kind tae ye, or ye've been quick." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. The valley's been kind tae ye, or ye've been quick." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Come in out o' the dark, {g:lad|lass}. The wolves sing loudest at this hour, an' I'd no' be out in it wi'out a torch." },
   },
   notice = {
@@ -123,7 +123,7 @@ P:NPC {
     },
     ammo = {
       lines = { { id = "xammo_default", text = "A few quivers an' a crate o' shot fer the recruits who brought a bow or a gun, aye. Fer anythin' finer ye'll want the gunsmiths in Ironforge, an' tell them Adlin sent ye, fer all the good it'll do." } },
-      choices = { { text = "I'll manage with what you have.", next = "BACK", reply = "That's the hunter's way. Make every shot count, fer the next crate's a week off." } },
+      choices = { { text = "I'll manage with what you have.", next = "BACK", reply = "Hunter's way, aye. Make every shot count, fer the next crate's a week off." } },
     },
   },
   topics = {
@@ -214,7 +214,7 @@ P:NPC {
       big = true,
       lines = { { id = "n_default", text = "It counts for one adventurer, which is a measurable improvement on none. So let me ask you plainly: if nothing else would take Gnomeregan back, would you take it back with demons?" } },
       choices = {
-        { text = "Whatever it takes. The city comes first.", next = "BACK", reply = "Then we understand each other, and you should never repeat that sentence in front of a paladin.", fx = { align = { light = -1 } } },
+        { text = "Whatever it takes. The city comes first.", next = "BACK", reply = "We understand each other, and you should never repeat that sentence in front of a paladin.", fx = { align = { light = -1 } } },
         { text = "No. We'd lose more than a city that way.", next = "BACK", reply = "Hm. Wren says the same thing, and she's usually right, which I find very tiresome.", fx = { align = { light = 1 } } },
         { text = "I'll go and look at the gates first.", next = "BACK", reply = "Do. Look at the lepers who used to be my neighbours, and then come and tell me how much one adventurer counts." },
       },
@@ -1230,7 +1230,7 @@ P:NPC {
         { id = "h_again_x0", when = { class = "HUNTER" }, text = "Back again, shooter? Mind yer breath while ye talk, it's good practice." },
       },
       choices = {
-        { text = "A shooting contest should be won with a steady hand, nothing else.", next = "BACK", reply = "That's the only way I've ever won one, an' it's why Wheeler cannae stand losin' tae me.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A shooting contest should be won with a steady hand, nothing else.", next = "BACK", reply = "Only way I've ever won one, an' it's why Wheeler cannae stand losin' tae me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Jostle the other shooter's elbow. A win is a win.", next = "BACK", reply = "That's how Wheeler wins, an' it's why I keep a guard on my elbow durin' the shoot.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's this contest with Wheeler?", next = "contest" },
         { text = "What makes a good shot?", next = "shot" },
@@ -1446,7 +1446,7 @@ P:NPC {
     },
     challenge = {
       lines = { { id = "xchallenge_default", text = "Ha! Ye're on, {class}, if only the captain allowed wagers on the range, which he doesnae, since the last time. Tell ye what, ye go an' shoot somethin' grand an' come back an' tell me, an' I'll tell ye I've done better." } },
-      choices = { { text = "Deal.", next = "BACK", reply = "That's the spirit! I'll keep a tale ready fer ye.", fx = { affinity = 1 } } },
+      choices = { { text = "Deal.", next = "BACK", reply = "Ha! Deal it is. I'll keep a tale ready fer ye.", fx = { affinity = 1 } } },
     },
   },
   topics = {

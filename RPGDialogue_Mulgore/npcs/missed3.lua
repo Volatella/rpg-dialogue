@@ -79,7 +79,7 @@ P:NPC {
       lines = { { id = "warn_d", text = "If you know how to listen. Storms gather over the Venture Company mine to the east, where the goblins have torn the ground open, and the birds will not fly over the Windfury cliffs at all." } },
       choices = {
         { text = "Storms over the mine?", next = "warn_mine" },
-        { text = "Birds avoiding the harpies seems simple enough.", next = "BACK", reply = "It is simple, and that is why I trust it. The sky speaks plainly to those who listen plainly." },
+        { text = "Birds avoiding the harpies seems simple enough.", next = "BACK", reply = "Simple, and that is why I trust it. The sky speaks plainly to those who listen plainly." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -118,7 +118,7 @@ P:NPC {
     sky_ahead = {
       lines = { { id = "sa_default", text = "It says that Mulgore will need its young to be strong sooner than the elders hoped. I do not read doom in that, only work, and I have never yet known the tauren to be afraid of work." } },
       choices = {
-        { text = "The wind tells me the same.", next = "BACK", when = { class = { "SHAMAN", "DRUID" } }, reply = "Then I am glad to have it confirmed by one who hears what I can only see.", fx = { affinity = 1 } },
+        { text = "The wind tells me the same.", next = "BACK", when = { class = { "SHAMAN", "DRUID" } }, reply = "I am glad to have it confirmed by one who hears what I can only see.", fx = { affinity = 1 } },
         { text = "Then I'll get to work. Something else.", next = "BACK", fx = { affinity = 1 } },
       },
     },

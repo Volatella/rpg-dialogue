@@ -191,9 +191,9 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Good to see you; I've some new stitching that I think you'll want to see before anyone else does." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for leather? It's for sale like always, so look it over and pay, and keep your opinions on my stitching to yourself." },
     { id = "g_default", text = "Welcome, friend. Leather for the road, or are you just admiring the stitching?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, good, business is lively and I like a familiar face in it." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, good, a familiar face! Business is lively and I like a friend in it." },
     { id = "g_hides", when = { questActive = TODO_QUEST("A Bundle of Hides") }, text = "The hides go to Tak first, our wind rider master, and then up to Ahanu in Thunder Bluff. Don't let them get wet." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}. I've sold a hundred pairs of boots since, and none of them to you." },
+    { id = "g_away", when = { away = 14 }, text = "I've sold a hundred pairs of boots in {away}, and none of them to you." },
   },
 
   notice = {
@@ -286,7 +286,7 @@ P:NPC {
       lines = { { id = "ahw_default", text = "I am a fair stitcher and a good seller, and Ahanu is the reverse. Some say a tauren should make everything with his own hands. I say the hide deserves to become the best thing it can, whoever's hands that takes." } },
       choices = {
         { text = "Every tauren should work with their own hands.", next = "BACK", reply = "There is truth in that, and Ahanu would agree with you. Still, the hides are honoured either way, and I'd rather they were honoured well.", fx = { align = { order = 1 } } },
-        { text = "Do what you're good at. Let others do the rest.", next = "BACK", reply = "That's how I see it, and so does Ahanu, most days. He stitches the best seams in Mulgore, and I sell them, and nobody goes hungry.", fx = { align = { order = -1 } } },
+        { text = "Do what you're good at. Let others do the rest.", next = "BACK", reply = "So says Ahanu too, most days. He stitches the best seams in Mulgore, and I sell them, and nobody goes hungry.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -761,7 +761,7 @@ P:NPC {
         { id = "w7_kept2_l2", when = { class = "HUNTER" }, text = "Some quickly, some slowly. You know how loyal a companion is. If anything should ever happen to you, I would keep yours safe and find it a good home, and tell them your name. I promise you that." },
       },
       choices = {
-        { text = "That's kind of you.", next = "BACK", reply = "It is only what they deserve, the dear things." },
+        { text = "That's kind of you.", next = "BACK", reply = "Kind? It is only what they deserve, the dear things." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

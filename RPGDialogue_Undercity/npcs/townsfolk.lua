@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Considerably, since nobody has yet robbed the vaults of the Undercity, and a great many people have robbed dead warriors. Leave what you don't need with me, and you'll have it again when you come back, if you come back." } },
       choices = {
         { text = "I'll leave it with you. Order keeps things safe.", next = "BACK", reply = "Very sensible, and your belongings will be here, dusted and labelled, when you return.", fx = { align = { order = 1 } } },
-        { text = "I keep what's mine on my back, Mister Montague.", next = "BACK", reply = "Then I hope it's a strong back, because the Plaguelands are full of people who'd like what's on it.", fx = { align = { order = -1 } } },
+        { text = "I keep what's mine on my back, Mister Montague.", next = "BACK", reply = "Strong back, I hope, because the Plaguelands are full of people who'd like what's on it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -68,7 +68,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Pelts, mostly, and the odd fang, and I see {pet} eyeing my ledgers as if they were its next meal. I keep it all neatly, though I do wish hunters would clean their goods before handing them over." },
       },
       choices = {
-        { text = "I'll bring them clean, then. It's a fair request.", next = "BACK", reply = "Thank you. A clean pelt makes for a clean ledger, and a clean ledger makes for a happy banker.", fx = { align = { order = 1 } } },
+        { text = "I'll bring them clean, then. It's a fair request.", next = "BACK", reply = "Much obliged. A clean pelt makes for a clean ledger, and a clean ledger makes for a happy banker.", fx = { align = { order = 1 } } },
         { text = "A bit of blood never hurt a ledger, Mister Montague.", next = "BACK", reply = "Frequently, and I have the stains to prove it. Clean them, please.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -161,7 +161,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "Records, chiefly, and the deeds to houses nobody will live in again. Half my vaults are full of Lordaeron's paper, and I keep it in order because somebody ought to remember who owned what, even if every owner is dead or in this city." } },
       choices = {
-        { text = "Keep the records. Someone ought to remember.", next = "BACK", reply = "Thank you. Somebody ought to, and it may as well be someone who can read the handwriting.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep the records. Someone ought to remember.", next = "BACK", reply = "Somebody ought to, and it may as well be someone who can read the handwriting.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burn the old deeds. The Forsaken own what they hold.", next = "BACK", reply = "They own it, yes, but I'd still like to know whose it was. Burning paper is a habit for the Crusade, not for us.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -232,7 +232,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Not fear, exactly. They look at you the way they look at the daylight through the grate, as though it's something good they've learned not to stare at, and I think they're wiser about it than most of the Forsaken." } },
       choices = {
-        { text = "Then let them learn it's gentle, as I'm learning.", next = "BACK", reply = "That's a kind way to see it, and I think they'd come round to you in time. The old hound took a month with me, and now he won't leave my side.", fx = { align = { light = 1 } } },
+        { text = "Then let them learn it's gentle, as I'm learning.", next = "BACK", reply = "A kind way to see it, and I think they'd come round to you in time. The old hound took a month with me, and now he won't leave my side.", fx = { align = { light = 1 } } },
         { text = "They're right to keep their distance. The Light isn't gentle with us.", next = "BACK", reply = "It isn't, I know, and they're wiser than us about it. Keep your distance too, then, and they'll trust you sooner.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -250,7 +250,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Some would, the hounds especially, because they like someone who stands still and doesn't flinch. You'll never be a hunter, {class}, but if you've a kind hand and a little patience, there are one or two in here who'd let you scratch their ears." } },
       choices = {
-        { text = "I'd like that, Anya. A kind hand costs nothing.", next = "BACK", reply = "It doesn't, and it buys a great deal. Come and meet the old hound in the corner; he's a soft one.", fx = { align = { light = 1 } } },
+        { text = "I'd like that, Anya. A kind hand costs nothing.", next = "BACK", reply = "Nothing at all, and it buys a great deal. Come and meet the old hound in the corner; he's a soft one.", fx = { align = { light = 1 } } },
         { text = "Beasts are for hunters, Anya. I'll keep to steel.", next = "BACK", reply = "As you like, {class}, though I think you'd be surprised. Steel can't sit with you when it's quiet.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -261,7 +261,7 @@ P:NPC {
         { id = "xmage_default", text = "They fear anything that doesn't smell alive, and you smell of frost and old books, which isn't much better. Sit quietly by the cages for a while and they'll learn you, because they're braver than people give them credit for." },
       },
       choices = {
-        { text = "I'll sit quietly and let them learn me.", next = "BACK", reply = "Good, and bring your patience. They'll come to you sooner than you think.", fx = { align = { light = 1 } } },
+        { text = "I'll sit quietly and let them learn me.", next = "BACK", reply = "Bring your patience. They'll come to you sooner than you think.", fx = { align = { light = 1 } } },
         { text = "They're beasts. They'll do as they're told.", next = "BACK", reply = "They're beasts, aye, and they'll do as they're asked, kindly. Telling them gets you bitten.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -313,7 +313,7 @@ P:NPC {
       big = true,
       lines = { { id = "w_default", text = "Horses, near Brill, before I died. Caring for something warm is the one part of being alive I could still do, and some of the others think that's sentimental of me." } },
       choices = {
-        { text = "It isn't sentimental. It's what keeps you yourself.", next = "BACK", reply = "Thank you. That's what I've always thought, though I'd never managed to say it so plainly.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "It isn't sentimental. It's what keeps you yourself.", next = "BACK", reply = "That's what I've always thought, though I'd never managed to say it so plainly.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "The others are right. Sentiment is a weakness.", next = "BACK", reply = "Weakness, perhaps, but it keeps the cages full of trusting things. I'll keep it.", fx = { align = { light = -1 } } },
       },
     },
@@ -342,7 +342,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "They hear you well enough, but a Forsaken who moves quietly smells like nothing at all to them, and that unsettles them more than noise would. Practise your creeping somewhere else, please, for their sake." },
       },
       choices = {
-        { text = "I'll leave your beasts in peace, Anya.", next = "BACK", reply = "Thank you. The bats are nervous enough as it is.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll leave your beasts in peace, Anya.", next = "BACK", reply = "Much obliged. The bats are nervous enough as it is.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Creeping's my trade. Your bats will cope.", next = "BACK", reply = "They will, but they'll keep me up for a week. Practise elsewhere, please.", fx = { align = { order = -1 } } },
         { text = "I'd guess the animals fear you.", next = "fear" },
       },
@@ -355,8 +355,8 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Not for a moment, and you can hear them now, every one of them kicking at its stall since your demon came down the stair. Take it back to the top and wait there, and I'll not have to calm every animal in the stable afterward." },
       },
       choices = {
-        { text = "I'll leave it at the stair. I'd not have your beasts panic.", next = "BACK", reply = "Thank you. The beasts will settle quicker for it, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My demon goes where I go. Your beasts can learn fear.", next = "BACK", reply = "Then it can wait at the top of the stair with you, warlock. My beasts come first here.", fx = { align = { order = -1 } } },
+        { text = "I'll leave it at the stair. I'd not have your beasts panic.", next = "BACK", reply = "The beasts will settle quicker for it, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My demon goes where I go. Your beasts can learn fear.", next = "BACK", reply = "It can wait at the top of the stair with you, warlock. My beasts come first here.", fx = { align = { order = -1 } } },
         { text = "How do the beasts fare underground?", next = "under" },
       },
     },
@@ -417,7 +417,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Every one of you, if you ask me, because the Scourge doesn't wait for you to finish your prayer. A staff or a mace, properly held, and you'll live long enough to say amen, or whatever the Forsaken say now." } },
       choices = {
         { text = "Then teach me, Archibald. I'll not rely on prayer alone.", next = "BACK", reply = "Good. Prayer and a mace, and you'll see the end of the fight.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My prayers will serve me better than your racks.", next = "BACK", reply = "Then I hope the Scourge waits for you to finish. It never waited for me.", fx = { align = { order = -1 } } },
+        { text = "My prayers will serve me better than your racks.", next = "BACK", reply = "I hope the Scourge waits for you to finish. It never waited for me.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -594,7 +594,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I'd forge it for anyone who pays and wears it properly. But you'll want it heavy, I think, because I've heard the Light burns your kind from the inside, and good iron is the one thing that won't burn along with you." } },
       choices = {
         { text = "Armour should be forged true, whoever ends up wearing it.", next = "BACK", reply = "Aye. Bad steel fails the man inside it, and that man might be beside you.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Forge it cheap for strangers and save the good iron for friends.", next = "BACK", reply = "Then the strangers will die, and that's on the smith. I'll not do it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Forge it cheap for strangers and save the good iron for friends.", next = "BACK", reply = "The strangers will die, and that's on the smith. I'll not do it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Make it heavy. I mean to stand in front of others.", next = "BACK", reply = "Heavy it is, and you'll stand in front of a great many things wearing it. Good iron for a good purpose.", fx = { align = { honor = 1 } } },
         { text = "Make it light. I'd rather be quick than noble.", next = "BACK", reply = "Light it is, then, though you'll feel every blow. Quick is a fine thing until it isn't.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -605,7 +605,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "If someone asked me to, I suppose I would, though I don't know what I'd fill it with now. The work was the same as any other, and that's the part I miss, not the prayers, though I'll admit the smell of the incense still comes back to me at the forge some nights." } },
       choices = {
         { text = "Forge one, Van Brunt. Someone will be glad of it.", next = "BACK", reply = "I might, at that, and fill it with something useful. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Leave the Church's trinkets in the past.", next = "BACK", reply = "Fair enough, and I'll not miss the work much. Only the incense.", fx = { align = { light = -1 } } },
+        { text = "Leave the Church's trinkets in the past.", next = "BACK", reply = "Past is past. I'll not miss the work much. Only the incense.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -731,7 +731,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They ask me to work fel-touched ore, and I tell them no, and I'll tell your demon the same if it keeps nosing about my anvil. Metal that whispers isn't metal I'll put my name to, so bring me honest iron and I'll make you honest work." },
       },
       choices = {
-        { text = "Honest iron, then. I'll keep the whispers from your forge.", next = "BACK", reply = "Thank you. Honest iron makes honest work, and that's my name on it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Honest iron, then. I'll keep the whispers from your forge.", next = "BACK", reply = "Agreed. Honest iron makes honest work, and that's my name on it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Whispering or not, metal holds an edge, Van Brunt.", next = "BACK", reply = "Not that metal, it doesn't, and I'll not argue the point twice. Find another smith.", fx = { align = { order = -1 } } },
         { text = "Is smithing different when you're dead?", next = "dead" },
       },
@@ -798,7 +798,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Plenty, because the ore you dig is the armour you wear, and a warrior who mines never pays a smith for the iron. Besides, swinging a pick all day does wonders for the arm, dead or alive." } },
       choices = {
-        { text = "I'll leave digging to miners and pay the smith fairly.", next = "BACK", reply = "Fair enough, and the smiths will thank you. I'll keep the ore coming.", fx = { align = { order = 1 } } },
+        { text = "I'll leave digging to miners and pay the smith fairly.", next = "BACK", reply = "Sensible, and the smiths will thank you. I'll keep the ore coming.", fx = { align = { order = 1 } } },
         { text = "I'll dig my own iron. Nobody else to rely on.", next = "BACK", reply = "Good, then the pick's by the door, and there's copper in the hills north of Brill.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -822,7 +822,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I asked a warlock that once and he looked at me as if I'd buried him a second time, though yours is looking down the shaft as if it might actually consider it. A pity it's not the demon who decides, because there's a world of ore under the old city, and nobody's dug it since King Terenas was alive." },
       },
       choices = {
-        { text = "I'll dig with my own hands, Killian.", next = "BACK", reply = "Good, and the ore will be all the better for it. Pick's by the door.", fx = { align = { order = 1 } } },
+        { text = "I'll dig with my own hands, Killian.", next = "BACK", reply = "The ore will be all the better for it. Pick's by the door.", fx = { align = { order = 1 } } },
         { text = "If my demon digs, the ore is mine, Killian.", next = "BACK", reply = "Then I'd like to see it dig first. I'll believe it when I see it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -946,7 +946,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Come in and sit by the dust; I've a reagent I've been saving to show steady hands." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among my enchantments? Hands to yourself, please. I've seen what they do to one." },
     { id = "g_hi", text = "Don't touch the rods; they're charged, and I've no wish to explain your death to anyone." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Show me what you've been enchanting, and don't be shy." },
+    { id = "g_back", when = { metBefore = true }, text = "Come closer. Show me what you've been enchanting, and don't be shy." },
   },
 
   notice = {
@@ -984,8 +984,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It could, if you bring me the dust and the essences and have the patience to let it be done properly. A good enchantment on a blade is worth three on a robe, though you'd never hear my mages admit it." } },
       choices = {
-        { text = "Then I'll gather the dust and wait for proper work.", next = "BACK", reply = "Good, and I'll make yours sing when the time comes. Rushed enchantments fizzle, and I don't sell fizzles.", fx = { align = { order = 1 } } },
-        { text = "I'd rather a sharper edge than a glowing one.", next = "BACK", reply = "Then go to Van Brunt and his whetstone, and leave the glowing to those of us who appreciate it.", fx = { align = { order = -1 } } },
+        { text = "Then I'll gather the dust and wait for proper work.", next = "BACK", reply = "I'll make yours sing when the time comes. Rushed enchantments fizzle, and I don't sell fizzles.", fx = { align = { order = 1 } } },
+        { text = "I'd rather a sharper edge than a glowing one.", next = "BACK", reply = "Go to Van Brunt and his whetstone, and leave the glowing to those of us who appreciate it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -996,7 +996,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Agility on your gloves and boots, mostly, so you can keep up with {pet} when it bolts. Leave your bow to the engineers and their scopes, because I don't work on anything that smells of gunpowder." },
       },
       choices = {
-        { text = "Proper work takes time. I'll leave it to you.", next = "BACK", reply = "Thank you. Proper work deserves proper patience, and I'll make your gloves worth the wait.", fx = { align = { order = 1 } } },
+        { text = "Proper work takes time. I'll leave it to you.", next = "BACK", reply = "Proper work deserves proper patience, and I'll make your gloves worth the wait.", fx = { align = { order = 1 } } },
         { text = "I'd rather a sharp eye than a glowing glove.", next = "BACK", reply = "Then keep your sharp eye, hunter, and I'll keep my enchantments for someone who appreciates them.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1084,7 +1084,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "It binds power into objects, and a demon is not an object, though yours is standing so still I could almost be fooled. Keep the two crafts apart, because I've seen a warlock's enchanted ring go very wrong, and I'd rather {pet} didn't take an interest in my rods." },
       },
       choices = {
-        { text = "I'll keep my demons well away from your enchanting, Lavinia.", next = "BACK", reply = "Good, and you'll keep your fingers too. I once saw an enchanted ring take three of its owner's.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my demons well away from your enchanting, Lavinia.", next = "BACK", reply = "Wise, and you'll keep your fingers too. I once saw an enchanted ring take three of its owner's.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every craft bends if you're willing to break it.", next = "BACK", reply = "Every craft bends, and some of them snap. I've seen the snapping, and I'd not recommend it.", fx = { align = { order = -1 } } },
         { text = "How does enchanting work?", next = "how" },
       },
@@ -1166,7 +1166,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Now and then, when the work calls for a distraction that can survive being noticed. You walk in the front and make all the noise you like, and my people walk out the back with whatever the Dark Lady wanted." } },
       choices = {
-        { text = "I'd rather face my enemy than be bait for thieves.", next = "BACK", reply = "Fair enough, warrior. Some people are built for the front door, and I'll not argue with them.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather face my enemy than be bait for thieves.", next = "BACK", reply = "As you wish, warrior. Some people are built for the front door, and I'll not argue with them.", fx = { align = { honor = 1 } } },
         { text = "I'll make the noise, Carolyn. Whatever works.", next = "BACK", reply = "Good. Make it loud enough, and my people will be in and out before you've finished shouting.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1238,7 +1238,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Now and then, in Hillsbrad, when a fight we started gets bigger than we meant it to. A shaman who can drop lightning on the Southshore militia while my people slip away is worth having, so long as you understand that the slipping away is the point." } },
       choices = {
         { text = "I'll cover your retreat and ask no questions.", next = "BACK", reply = "Good. A shaman who doesn't ask questions is a rare and useful thing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I fight my own battles, not your rogues' retreats.", next = "BACK", reply = "Fair enough, but the battles will come to you either way. I'll find another storm.", fx = { align = { order = -1 } } },
+        { text = "I fight my own battles, not your rogues' retreats.", next = "BACK", reply = "Your choice, but the battles will come to you either way. I'll find another storm.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1302,7 +1302,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite customer! I've a new venom in, nastier than the last, and I thought of you at once." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll sell to you, but I'd keep my drink covered while you're browsing." },
     { id = "g_hi", text = "Welcome, welcome! Everything here is deadly, so please do look but don't lick." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did the last batch do its job? It always does, but I like to hear about it." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, friend! Did the last batch do its job? It always does, but I like to hear about it." },
   },
 
   notice = {
@@ -1476,7 +1476,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Sit, and roll up your sleeve; I'll have a look at that shoulder whether you like it or not." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Bandages are on the shelf, and you can wrap your own today." },
     { id = "g_hi", text = "Let me look at you. No, don't argue; let me look." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, or near enough. Let me see that arm before something falls off it." },
+    { id = "g_back", when = { metBefore = true }, text = "In one piece, or near enough, I see. Let me see that arm before something falls off it." },
   },
 
   notice = {
@@ -1495,7 +1495,7 @@ P:NPC {
         { text = "A healer should bind the stranger's wound as gladly as a friend's.", next = "BACK", reply = "Quite right. A wound is a wound, and the green doesn't care whose it is.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Bandage your friends first. Strangers can find their own help.", next = "BACK", reply = "Then find your own help, next time you need it. Off with you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Others come first. I'll bear the burn for them.", next = "BACK", reply = "Bless you, {class}, but come and see me after. I'll stitch whatever the burn leaves behind.", fx = { align = { honor = 1 } } },
-        { text = "I'll mend myself first. A fallen healer helps nobody.", next = "BACK", reply = "Good, and it's the first sensible thing a paladin's said in my presence. Sit down.", fx = { align = { honor = -1 } } },
+        { text = "I'll mend myself first. A fallen healer helps nobody.", next = "BACK", reply = "That's the first sensible thing a paladin's said in my presence. Sit down.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1503,7 +1503,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Hardly ever, because they think dying once makes them clever about it. A priest's word carries further than a bandage, so if you tell them to come see me, I'd be grateful, and I'll do the stitching." } },
       choices = {
-        { text = "I'll send them to you, Mary. We'll mend them together.", next = "BACK", reply = "Thank you, love. Between your word and my needle, we'll keep them walking.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll send them to you, Mary. We'll mend them together.", next = "BACK", reply = "Bless you, love. Between your word and my needle, we'll keep them walking.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If they won't heed a wound, let them bleed until they do.", next = "BACK", reply = "Then they'll bleed, and I'll be stitching them later. I'd rather they came early.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1721,7 +1721,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Anyone can, if they've the patience, and the dead have plenty of that. But fish can tell when a demon's standing on the bank, and they've all gone to the bottom since yours arrived, so send it away and practise somewhere cleaner than these canals." },
       },
       choices = {
-        { text = "I'll send it away and sit patiently.", next = "BACK", reply = "Thank you. The fish are nervous enough with the green.", fx = { align = { light = 1 } } },
+        { text = "I'll send it away and sit patiently.", next = "BACK", reply = "The fish are nervous enough with the green.", fx = { align = { light = 1 } } },
         { text = "My demon stays. Let the fish learn fear.", next = "BACK", reply = "Nothing will bite, friend, and the demon will eat my bait. Send it away.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1778,7 +1778,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I'd rather you didn't, now that I think on it, because then I'd have to know the answer. The apothecaries say it's only runoff from their work, and I've decided to believe them, because it's easier to fish when you're not worried about what's biting." } },
       choices = {
-        { text = "Some answers are better left alone. I'll leave it.", next = "BACK", reply = "Thank you. Easier is all I've got left.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Some answers are better left alone. I'll leave it.", next = "BACK", reply = "Easier is all I've got left.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll ask anyway. Someone should know what's in there.", next = "BACK", reply = "Ask, then, and don't tell me. I'll keep fishing in peace.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1799,7 +1799,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "They would, and I've a feeling you knew the old city's ditches well enough in life to judge. I've pulled up enough boots from that green water to know someone's tried it already, so please don't add to the collection." },
       },
       choices = {
-        { text = "I'll keep my business out of your canals.", next = "BACK", reply = "Thank you. There are enough boots in there already.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my business out of your canals.", next = "BACK", reply = "Do. There are enough boots in there already.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The canals keep secrets. That's their use.", next = "BACK", reply = "I'd rather not know them. Fish around them, if you please.", fx = { align = { order = -1 } } },
         { text = "It's odd to see the dead fishing when they don't eat.", next = "why" },
       },

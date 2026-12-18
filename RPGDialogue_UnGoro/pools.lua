@@ -26,7 +26,7 @@ P:Pool {
     { id = "yl_druid", when = { class = "DRUID" }, text = "Druids keep asking us to spare the raptors. The raptors don't return the favour." },
   },
   choices = {
-    { text = "Neutral ground is the only sensible kind.", next = "END", reply = "That's the Cartel's rule, and I like being paid, so I like the rule.", fx = { align = { order = 1 } } },
+    { text = "Neutral ground is the only sensible kind.", next = "END", reply = "The Cartel says so, and I like being paid, so I like the rule.", fx = { align = { order = 1 } } },
     { text = "Rules mean little this far from anywhere.", next = "END", reply = "Say that to Williden, and see how fast you're sleeping outside the fence.", fx = { align = { order = -1 } } },
     { text = "The crater is too dangerous. You should leave.", next = "END", reply = "Leave? Then who keeps the scholars alive?" },
     { text = "Stay sharp.", next = "END", fx = { standing = { marshals_refuge = 1 } } } },

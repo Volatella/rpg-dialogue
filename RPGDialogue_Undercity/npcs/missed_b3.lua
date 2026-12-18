@@ -94,7 +94,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listening, {class}, and I'm counting the watch while I do." },
       },
       choices = {
-        { text = "Every name on the casualty roll deserves to be recorded properly.", next = "BACK", reply = "It does. I write them carefully, every one. It's all I can do for them.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every name on the casualty roll deserves to be recorded properly.", next = "BACK", reply = "They do. I write them carefully, every one. It's all I can do for them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pad the rolls a little. Nobody checks the dead.", next = "BACK", reply = "I check them. That's the whole of my job, and I'll thank you not to mock it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Where do you send them?", next = "posts" },
         { text = "How many come back?", next = "back" },
@@ -150,7 +150,7 @@ P:NPC {
     sr_stance = {
       lines = { { id = "sr_s_default", text = "Andorhal is a city of rot, and every soldier I send toward it is one fewer on the wall at the Bulwark. The High Executor wants it back, and the Dark Lady wants vengeance. I want my roll to stop shrinking, which counts for nothing." } },
       choices = {
-        { text = "Orders are orders. If the Dark Lady wants Andorhal, take it.", next = "BACK", reply = "That's the soldier's answer, and I've given it myself, many times.", fx = { align = { order = 1 } } },
+        { text = "Orders are orders. If the Dark Lady wants Andorhal, take it.", next = "BACK", reply = "Orders are orders, aye, and I've given that answer myself, many times.", fx = { align = { order = 1 } } },
         { text = "Hold the wall and stop throwing lives at ruins.", next = "BACK", reply = "Say that to Houser and he'll have you scrubbing armour for a month. I'll not argue with you, though.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -310,7 +310,7 @@ P:NPC {
     sz_stance = {
       lines = { { id = "sz_s_default", text = "The Light burns us now, and the priests of my old parish would have burned me faster. Yet I carry their saints in my pocket. I don't pretend that makes sense. I only know I can't put them down." } },
       choices = {
-        { text = "The Light abandoned you. You owe it nothing.", next = "BACK", reply = "That's the warlocks' sermon, and they preach it well. I still keep the locket.", fx = { align = { light = -1 } } },
+        { text = "The Light abandoned you. You owe it nothing.", next = "BACK", reply = "The warlocks preach that sermon, and preach it well. I still keep the locket.", fx = { align = { light = -1 } } },
         { text = "Keep faith. The Light may yet remember you.", next = "BACK", reply = "Kind of you to say. I'll not tell Hannah you said it.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -878,7 +878,7 @@ P:NPC {
       lines = { { id = "ydesert_x", text = "Did he now? He's right. I ran from the Andorhal garrison to warn my mum about the grain. I got there three days too late. Edward covered for me, and I owe him every fight I'll ever win." } },
       choices = {
         { text = "You owe Edward the truth, and the captains deserved it too.", next = "BACK", reply = "Maybe. The captains are all dead, though, and Edward still gets it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Running home was right. Your mother mattered more than any garrison.", next = "BACK", reply = "Thank you. I nearly believe it, most nights.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Running home was right. Your mother mattered more than any garrison.", next = "BACK", reply = "I nearly believe it, most nights.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Did you find your mother?", next = "ymum" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

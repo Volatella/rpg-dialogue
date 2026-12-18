@@ -411,8 +411,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, soldier, and welcome! Your name's filled more columns on my manifest than anyone's, and the larder's the better for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. If you've brought something from the Basin, I'll write it down, and if not, there's no column for idling." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Soldier, welcome! Your name's filled more columns on my manifest than anyone's, and the larder's the better for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Report, then. If you've brought something from the Basin, I'll write it down, and if not, there's no column for idling." },
     { id = "g_default", text = "If you've come from the Basin, I'll want to know what you brought back." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, soldier? Good. I've a column on this manifest with nothing in it yet, and I'd like it filled." },
     { id = "g_crate", when = { questActive = TODO_QUEST("Arathi Basin Resources!") }, text = "Do you have the resource crate? The League can't fight a decent battle without it." },
@@ -528,7 +528,7 @@ P:NPC {
       },
       choices = {
         { text = "Then feed the refugees first. Soldiers can wait.", next = "BACK", reply = "Soldiers can't wait long, but you're not wrong, and the Field Marshal would agree with you. Hungry folk don't hold a wall.", fx = { align = { light = 1 } } },
-        { text = "Arm the soldiers first. Win, then feed people.", next = "BACK", reply = "That's the sort of sum the officers make, and they're usually right. I just hope the refugees can wait that long.", fx = { align = { light = -1 } } },
+        { text = "Arm the soldiers first. Win, then feed people.", next = "BACK", reply = "An officer's sum, that, and they're usually right. I just hope the refugees can wait that long.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -614,7 +614,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The Defilers speak well of you, and so do I, which is rarer still. Come, friend, the crate is always welcome in your hands." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I'll take the crate if you've one, and nothing else, for I find your company less useful than your hauling." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hauling again, I hope. I'll take the crate if you've one, and nothing else, for I find your company less useful than your hauling." },
     { id = "g_default", text = "You've the look of someone who could carry a crate. That will do." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the Basin, or merely passing through? I prefer the first." },
     { id = "g_crate", when = { questActive = TODO_QUEST("Cut Arathor Supply Lines") }, text = "The crate, if you please. Every one I hold is one the League does not." },
@@ -775,7 +775,7 @@ P:NPC {
         { id = "ho_default", text = "Honour is a word the living use when they are winning. I was killed by men who sang about honour, and I promise you the song did nothing for me." },
       },
       choices = {
-        { text = "Honour still matters, even to the dead.", next = "BACK", reply = "Then go and be honourable in the Basin, and bring me a crate while you're at it. I'll take your honour and your supplies both.", fx = { align = { honor = 1 } } },
+        { text = "Honour still matters, even to the dead.", next = "BACK", reply = "Go and be honourable in the Basin, and bring me a crate while you're at it. I'll take your honour and your supplies both.", fx = { align = { honor = 1 } } },
         { text = "You're right. Victory is what's remembered.", next = "BACK", reply = "Now you're thinking like one of the dead. It's a much simpler way to live.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -802,7 +802,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the League's heard of what you did in the Basin. I've kept the good kit back for you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Show your marks and take your kit, and spare me the stories." },
     { id = "g_default", text = "League kit for League soldiers. Show me your marks and we'll talk." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? The Basin's been busy, by the look of you." },
+    { id = "g_back", when = { metBefore = true }, text = "Look at the dust on you. The Basin's been busy, by the look of you." },
     { id = "g_rep", when = { reputation = { faction = "League of Arathor", min = "revered" } }, text = "I keep the best of it back for soldiers like you, and you've earned every piece." },
   },
 
@@ -1239,10 +1239,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and I can smell that you've been cooking. Good, come and show me what you've learned." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I can smell that you've been cooking. Good, come and show me what you've learned." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll teach you, since it's my trade, but you'll not get any of my secrets." },
     { id = "g_default", text = "You want to learn to cook, or you want to stand there smelling my fire?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Good. The fire is hot and the buzzards are plucked." },
+    { id = "g_back", when = { metBefore = true }, text = "Good timing. The fire is hot and the buzzards are plucked." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "A cook! Come, I will show you what a buzzard is good for." },
     { id = "g_troll", when = { race = "Troll" }, text = "A troll! Your people know spice, at least, so sit and tell me if my sauce has enough of it." },
   },
@@ -1695,7 +1695,7 @@ P:NPC {
         { id = "cl_default", text = "The logs say who was paid what, and for which cargo, and where it was sold after. That's a lot of names that would rather stay in a book at the bottom of a drawer than float up on a beach, if you follow me." },
       },
       choices = {
-        { text = "Secrets should stay bought. I'll fetch them back.", next = "BACK", reply = "That's the spirit, pal! Discretion is a service, and I pay for services.", fx = { align = { order = 1 } } },
+        { text = "Secrets should stay bought. I'll fetch them back.", next = "BACK", reply = "Now you're talkin', pal! Discretion is a service, and I pay for services.", fx = { align = { order = 1 } } },
         { text = "A book like that is worth more than your fee.", next = "BACK", reply = "Whoa, whoa. It's worth a knife in the back to anyone who tries to sell it, friend, so let's stay friends.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1979,7 +1979,7 @@ P:NPC {
         { id = "rr_default", text = "Twice. The first time they took the mule's whole load, and the second time I paid them a little to leave the rest. I'm not proud of it, but the camp had its flux that week, and it wouldn't have otherwise." },
       },
       choices = {
-        { text = "You fed the camp. I'd have paid them too.", next = "BACK", reply = "That's how I reckon it. A tradesman's first duty is to arrive.", fx = { align = { honor = -1 } } },
+        { text = "You fed the camp. I'd have paid them too.", next = "BACK", reply = "I reckon it the same way. A tradesman's first duty is to arrive.", fx = { align = { honor = -1 } } },
         { text = "Paying bandits only buys more bandits.", next = "BACK", reply = "So Captain Nials told me, and at some length. She's right, and I'd still do it again with an empty forge waiting.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2265,7 +2265,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' welcome! I've a crate o' vials in that's clean as a priest's conscience an' twice as clear." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome, welcome! I've a crate o' vials in that's clean as a priest's conscience an' twice as clear." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy yer vials an' dinnae drop any on the way out, for I'll no' replace them." },
     { id = "g_default", text = "Vials, flasks an' all an alchemist needs, {g:lad|lass}! Step up, they'll no' bite." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? Good, I've fresh vials in, an' not a crack in the crate." },
@@ -2514,7 +2514,7 @@ P:NPC {
     ga_de_buy = {
       lines = { { id = "ga_de_buy_l", text = "Empty sacks, which I sell them by the dozen, and Keena sells them salt by the barrel. One of Twing's clerks told me the sacks are for the Basin, for carrying off the League's grain, and I chose to believe him." } },
       choices = {
-        { text = "A wise choice, in this fort.", next = "BACK", reply = "It is the choice that lets me sleep, warrior.", fx = { affinity = 1 } },
+        { text = "A wise choice, in this fort.", next = "BACK", reply = "The only one, warrior. It is the choice that lets me sleep.", fx = { affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -2787,7 +2787,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do you get feathers for your arrows?", next = "muf_feathers" },
-        { text = "A bow should be sold only when its maker trusts it.", next = "BACK", reply = "That is so. I shoot every bow I sell, for my name goes with it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A bow should be sold only when its maker trusts it.", next = "BACK", reply = "So it should be. I shoot every bow I sell, for my name goes with it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the warped bows. Hunters can fix them themselves.", next = "BACK", reply = "Then they are not my bows, and you are not a hunter I would sell to.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your bows.", next = "BUSINESS" },
         { text = "What makes a good bow in the Highlands?", next = "make" },
@@ -3011,7 +3011,7 @@ P:NPC {
     jn_ma_orcs = {
       lines = { { id = "jn_ma_orcs_l1", text = "Drum Fel asked me once, and I told him it was a charm against moths. He nodded very wisely and never asked again, because an orc will not argue with a troll about charms." } },
       choices = {
-        { text = "And is it a charm against moths?", next = "BACK", reply = "It is now, since I said so.", fx = { affinity = 1 } },
+        { text = "And is it a charm against moths?", next = "BACK", reply = "Oh, it is now, since I said so.", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
       },
     },

@@ -61,7 +61,7 @@ P:NPC {
     sh_hand2 = {
       lines = { { id = "sh_hand2_l", text = "I teach the part nobody likes, which is deciding who the knife is for. The Shattered Hand is a clan again, of a sort, and a clan that kills without reason stops being useful to the Warchief very quickly." } },
       choices = {
-        { text = "A blade should only fall where the Horde needs it.", next = "BACK", reply = "That's the lesson, and few learn it in under a year. Stay on that road and you'll go far in the Hand.", fx = { align = { order = 1 } } },
+        { text = "A blade should only fall where the Horde needs it.", next = "BACK", reply = "You've learned the lesson, and few learn it in under a year. Stay on that road and you'll go far in the Hand.", fx = { align = { order = 1 } } },
         { text = "A good rogue chooses their own marks.", next = "BACK", reply = "A good rogue does, and a dead rogue did the same. Choose your own marks somewhere far from my hall, friend.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -138,7 +138,7 @@ P:NPC {
       lines = { { id = "rh_default", text = "The same way anything gets anywhere, by walking through the gate and smiling at the guards. Some of them were grunts in good standing last season, so now I watch the faces in the Drag a little more closely than I used to." } },
       choices = {
         { text = "Then root them out. Every last one.", next = "BACK", reply = "Every one, aye, but quietly, so they don't know we're watching. Patience catches more rats than shouting.", fx = { align = { order = 1 } } },
-        { text = "Watch, but don't make the city afraid of itself.", next = "BACK", reply = "That's the wiser course, and the harder one. Watch, then, and don't let the city see you watching.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Watch, but don't make the city afraid of itself.", next = "BACK", reply = "Wiser, and harder. Watch, then, and don't let the city see you watching.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
@@ -150,8 +150,8 @@ P:NPC {
       big = true,
       lines = { { id = "fo_default", text = "You walk without breathing and nobody hears your heartbeat, because you haven't got one. I'd have you in Lordaeron, listening to the humans who still think they can take it back, and you'd hear more than any of my orcs ever could." } },
       choices = {
-        { text = "I'll go wherever I'm most useful to the Horde.", next = "BACK", reply = "Then go north. Lordaeron's full of secrets, and the Undercity has more ears than it has walls.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I serve the Dark Lady first, and you second.", next = "BACK", reply = "Fair enough, and I'll take second. The Dark Lady and I want the same humans dead anyway.", fx = { align = { honor = -1 } } },
+        { text = "I'll go wherever I'm most useful to the Horde.", next = "BACK", reply = "Go north. Lordaeron's full of secrets, and the Undercity has more ears than it has walls.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I serve the Dark Lady first, and you second.", next = "BACK", reply = "Second will do. The Dark Lady and I want the same humans dead anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -289,7 +289,7 @@ P:NPC {
       big = true,
       lines = { { id = "zm_default", text = "I'm arithmetic, {class}. I know what a demon wants, what it can take from me and how long my will holds, and I've never needed a cloak to explain any of it." } },
       choices = {
-        { text = "Cold discipline beats mystery. You're right.", next = "BACK", reply = "It does. Zevrost's robes and whispers are for warlocks who can't do the sums.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Cold discipline beats mystery. You're right.", next = "BACK", reply = "Precisely. Zevrost's robes and whispers are for warlocks who can't do the sums.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fear is a weapon too. Zevrost knows it.", next = "BACK", reply = "Fear is a weapon, I'll grant, and he wields it well, but arithmetic never fails you when a demon tests you.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
@@ -406,7 +406,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bring me your demon. Let's see if it's learned more manners than its master." },
     { id = "g_hi", text = "Bring me your demon, and let's see what we can teach it this time." },
     { id = "g_imp", when = { pet = { family = "Imp" } }, text = "Oh, you've brought an imp, and it's pulling faces at me already. Hello, little one, and do stop that." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Good, because I keep a list of demons who owe me an apology, and yours is near the top." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, you. Good, because I keep a list of demons who owe me an apology, and yours is near the top." },
     { id = "g_succ", when = { pet = { family = "Succubus" } }, text = "Put the whip away, my dear. I've heard every one of your compliments before and believed none of them." },
     { id = "g_fh", when = { pet = { family = "Felhunter" } }, text = "Sit, and stop nosing at my grimoires. Your felhunter has better manners than most, {name}, but it's still hungry for every spell in this room." },
   },
@@ -466,7 +466,7 @@ P:NPC {
       lines = { { id = "pi_default", text = "Pity a demon? They'd burn this city to the ground and laugh about it, so pity comes hard to me. But I don't torment them more than I need to, because a tormented demon is a dangerous one." } },
       choices = {
         { text = "They're tools. Use them however works.", next = "BACK", reply = "Mirket would kiss you for that. Use them, then, but don't come to me when they bite.", fx = { align = { light = -1 } } },
-        { text = "Even a demon shouldn't be tormented for sport.", next = "BACK", reply = "Then we agree, which is rarer down here than you'd think. A tormented imp spends the rest of its binding plotting your death.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Even a demon shouldn't be tormented for sport.", next = "BACK", reply = "We agree, which is rarer down here than you'd think. A tormented imp spends the rest of its binding plotting your death.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -730,7 +730,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Reagents, friend, and I'll find you the fresh ones. You've earned better than the dregs." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Reagents. No, I've nothing stronger for you, and I wouldn't sell it to you if I had." },
     { id = "g_hi", text = "Reagents, yes, and no, I don't have anything stronger, so don't ask." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. You burn through powders faster than a mage in a bad temper." },
+    { id = "g_back", when = { metBefore = true }, text = "Out of powders already? You burn through powders faster than a mage in a bad temper." },
     { id = "g_count", text = "Hold on, I'm counting, forty-one, forty-two, and now I've lost it, so you'd better be buying something." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "A rogue at my counter, so keep your hands on top where I can see them. Don't take it personally, because I say it to all of you." },
   },

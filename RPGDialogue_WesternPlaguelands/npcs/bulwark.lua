@@ -63,7 +63,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_forsaken_default", text = "We fight it without any hope of going home, which makes us patient, and we know its tricks because we were its tricks. Your Forsaken friend will tell you that every ghoul at these gates was somebody's neighbour once, and that is why we never miss." } },
       choices = {
-        { text = "Burn them all, whoever they used to be.", next = "BACK", reply = "That's the Bulwark's view, and it keeps the gates standing. Your friend may not like it, but your friend isn't on the wall at midnight.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Burn them all, whoever they used to be.", next = "BACK", reply = "The Bulwark's view, and it keeps the gates standing. Your friend may not like it, but your friend isn't on the wall at midnight.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "They were people once. They deserve a mercy before the blade.", next = "BACK", reply = "A mercy, then, and a quick one, because they're past wanting anything else. Just don't let it slow your arm.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "I could, and I'll point it at Andorhal eventually, but not yet. I've watched too many brave living soldiers march down that road and come back to the Bulwark as Scourge, so I'd sooner you learned the ground first and fought second." } },
       choices = {
-        { text = "Then I'll learn the ground and take the city properly.", next = "BACK", reply = "That's the answer I wanted. Andorhal will still be there when you know it properly.", fx = { align = { order = 1 } } },
+        { text = "Then I'll learn the ground and take the city properly.", next = "BACK", reply = "Exactly the answer I wanted. Andorhal will still be there when you know it properly.", fx = { align = { order = 1 } } },
         { text = "Waiting breeds rot. I'll go now and cut my own road.", next = "BACK", reply = "I've buried a great many who said that, {class}. I'll keep a place on the wall for you when you come back.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Executor.", next = "BACK" },
       },
@@ -467,7 +467,7 @@ P:NPC {
     { id = "g_dry", text = "Speak, I'm listening, though I'm also counting your fingers, out of habit." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the farms, are you? I hope you've brought me something foul." },
     { id = "g_xchapel", when = { origin = "forsaken_chapel_priest" }, text = "You preached the Light in some chapel out here once, didn't you? The farms past this wall heard sermons like yours every Sunday before they turned, and I'd find that funny if I still found anything funny." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away} and still came back with all your fingers, which I've counted. Speak." },
+    { id = "g_away", when = { away = 14 }, text = "Off for {away}, and still you came back with all your fingers, which I've counted. Speak." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you frightened someone at the Bulwark. How refreshing, since most of us here are long past being frightened by anything." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone here was taken in by your tongue, I'm told. I'd admire it more if I weren't listening so carefully now." },
   },
@@ -804,7 +804,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It recovered, mostly, and it now forecasts rain better than my knee does. The beasts of the Plaguelands are a marvellous record of what the plague does, so if you shoot anything odd, I'll happily take it off your hands. Might I take the tiniest sample from {pet}, {class}?" },
       },
       choices = {
-        { text = "Nothing I shoot goes in your jars. The beasts deserve better.", next = "BACK", reply = "Fair enough, fair enough, the beasts have suffered enough. I'll find my specimens elsewhere.", fx = { align = { light = 1 } } },
+        { text = "Nothing I shoot goes in your jars. The beasts deserve better.", next = "BACK", reply = "Quite right, quite right, the beasts have suffered enough. I'll find my specimens elsewhere.", fx = { align = { light = 1 } } },
         { text = "Science needs specimens, and I've arrows to spare. I'll bring some.", next = "BACK", reply = "Splendid! Odd ones only, mind, the stranger the better.", fx = { align = { light = -1 } } },
         { text = "Let us talk of something else.", next = "BACK" },
       },
@@ -1150,7 +1150,7 @@ P:NPC {
         { text = "I've been inside Caer Darrow, Alexi. Gandling is dead.", next = "xcl_scholo", when = { cleared = "Scholomance", faction = "Horde" } },
         { text = "I'll look for the deeds.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Splendid. Find them, and the house of Barov will remember you, which is more than it remembers most.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Should the Barov lands be returned to the land itself?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
-        { text = "I won't do a Barov's dirty work, living or dead.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Then go and find dirtier work elsewhere. There's plenty of it in the Plaguelands.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "I won't do a Barov's dirty work, living or dead.", next = "END", when = { ["not"] = { questDone = TODO_QUEST("The Last Barov") } }, reply = "Find dirtier work elsewhere, then. There's plenty of it in the Plaguelands.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Enjoy the deeds, Alexi. They're yours now.", next = "END", when = { questDone = TODO_QUEST("The Last Barov") }, reply = "I shall, though I can't feel the paper any more, which takes some of the pleasure out of it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "You had your own brother killed, Alexi. I won't forget it.", next = "END", when = { questDone = TODO_QUEST("The Last Barov") }, reply = "Nor will I, and I find I sleep perfectly well, chiefly because I don't sleep at all.", fx = { affinity = -1, align = { honor = 1 } } },
       },
@@ -1290,7 +1290,7 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "The Dawn tells me to stand beside anyone who fights the dead. It does not tell me to like it, warlock." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have fought the dead beside us often enough that the officers stopped asking about you. I have not stopped watching, but I will say it: you fight well." },
     { id = "g_dawn", text = "For the Dawn, friend! Say it with me, and say it like a war cry, because out here it is one." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and you've brought me stones or a story. I'll gladly take either one." },
+    { id = "g_back", when = { metBefore = true }, text = "You've brought me stones or a story, I'd wager. I'll gladly take either one." },
     { id = "g_xknight", when = { origin = "forsaken_risen_knight" }, text = "A knight of the old Silver Hand, risen, and the Light still comes when you call it? The Dawn has room for you, friend, and nobody under this banner will tell you otherwise." },
   },
 

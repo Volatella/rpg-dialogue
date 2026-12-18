@@ -165,7 +165,7 @@ P:NPC {
     third = "{name} met Olthran Craghelm, who sells plate armor at Craghelm's Plate and Chain in Ironforge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! I can see my plate's been stoppin' axes on ye, an' there's no better advertisement for Craghelm's." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! I can see my plate's been stoppin' axes on ye, an' there's no better advertisement for Craghelm's." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye plate, for an orc's axe doesnae care whose chest it hits. I care a wee bit less than usual, mind." },
     { id = "g_default", text = "Welcome tae Craghelm's! If ye want somethin' between yerself an' an orc's axe, ye've come tae the right counter." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Show me the dents, then, for I like tae see what my plate's been stoppin'." },
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "And which was mine?", next = "q4_step2" },
-        { text = "That's a useful habit.", next = "BACK", reply = "It is, and yours was careful, but you still put your heel down first. Step on the right side of the stair, toe first, and only I will hear you." },
+        { text = "That's a useful habit.", next = "BACK", reply = "Useful indeed, and yours was careful, but you still put your heel down first. Step on the right side of the stair, toe first, and only I will hear you." },
       },
     },
     q4_step2 = {
@@ -533,7 +533,7 @@ P:NPC {
       },
       choices = {
         { text = "And the second trick?", next = "q4_tricks2" },
-        { text = "That's not a trick, Ransin.", next = "BACK", reply = "It is if ye count it wi' joy, an' I do. His other one's better, mind: he knows when Gremlock's comin' down the stair wi' sausages a full minute early." },
+        { text = "That's not a trick, Ransin.", next = "BACK", reply = "A trick it is if ye count it wi' joy, an' I do. His other one's better, mind: he knows when Gremlock's comin' down the stair wi' sausages a full minute early." },
       },
     },
     q4_tricks2 = {
@@ -570,7 +570,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Murky's listenin' too, mind, an' he gurgles at the questions he likes." },
         { id = "h_again2", text = "We've all day, him an' me." },
-        { id = "h_again_x0", when = { class = "HUNTER" }, text = "Back again, {class}? Has yer beast asked after Murky?" },
+        { id = "h_again_x0", when = { class = "HUNTER" }, text = "Hullo, {class}! Has yer beast asked after Murky?" },
       },
       choices = {
         { text = "How does a dwarf come by a murloc?", next = "murky" },

@@ -29,7 +29,7 @@ P:NPC {
       },
       choices = {
         { text = "Growing herbs in pots is clever work.", next = "BACK", reply = "It is! The damp won't stop me.", fx = { align = { order = 1 } } },
-        { text = "Herbs should be gathered wild.", next = "BACK", reply = "Then go and gather them wild.", fx = { align = { order = -1 } } },
+        { text = "Herbs should be gathered wild.", next = "BACK", reply = "Gather them wild, then.", fx = { align = { order = -1 } } },
         { text = "Do you ever go into the marsh yourself?", next = "ymarsh2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "xxgive_d", text = "There's a soldier in the barracks with a wound that won't close, and a goldthorn draught might help him. But it might also help ten others, if I sell it to the alchemist instead." } },
       choices = {
         { text = "Give it to the soldier. One life you can save matters.", next = "BACK", reply = "Yes. I'll take it to the infirmary tomorrow, first thing.", fx = { align = { light = 1 } } },
-        { text = "Sell it. Ten draughts serve the garrison better.", next = "BACK", reply = "That's the sensible answer, and I hate that it is.", fx = { align = { light = -1 } } },
+        { text = "Sell it. Ten draughts serve the garrison better.", next = "BACK", reply = "Sensible, and I hate that it is.", fx = { align = { light = -1 } } },
       },
     },
     xsmell = {
@@ -292,7 +292,7 @@ P:NPC {
     xadmiral = {
       lines = { { id = "xxadmiral_d", text = "That's a question that splits this town down the middle, and I've heard both halves in my own shop. He was a great man, and he came here to fight a war the Lady had already ended." } },
       choices = {
-        { text = "The Admiral was wrong. Jaina chose peace, and she was right.", next = "BACK", reply = "That's how I see it too, though I'll not say it loud near the old sailors.", fx = { align = { order = -1 } } },
+        { text = "The Admiral was wrong. Jaina chose peace, and she was right.", next = "BACK", reply = "I think so too, though I'll not say it loud near the old sailors.", fx = { align = { order = -1 } } },
         { text = "He was her father and her admiral. She owed him obedience.", next = "BACK", reply = "Plenty here would shake your hand for that. I'll just say it cost her more than any of us.", fx = { align = { order = 1 } } },
       },
     },
@@ -680,7 +680,7 @@ P:NPC {
     clean = {
       lines = { { id = "c_default", text = "It is hopeless, which is exactly why it matters. If the officers look like soldiers, the soldiers remember they are, and Lady Proudmoore notices these things." } },
       choices = {
-        { text = "Appearances keep discipline. You're right.", next = "BACK", reply = "Thank you. Someone finally understands.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Appearances keep discipline. You're right.", next = "BACK", reply = "Someone finally understands.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A soldier fights just as well muddy.", next = "BACK", reply = "Perhaps, but he salutes worse.", fx = { align = { order = -1 } } },
       },
     },
@@ -708,7 +708,7 @@ P:NPC {
     xsmart = {
       lines = { { id = "xxsmart_d", text = "I've heard both sides argued at my bench, mostly by soldiers who want to get out of polishing." } },
       choices = {
-        { text = "Yes. A tidy garrison is a disciplined one.", next = "BACK", reply = "Thank you. At last someone sensible has walked through my door.", fx = { align = { order = 1 } } },
+        { text = "Yes. A tidy garrison is a disciplined one.", next = "BACK", reply = "At last someone sensible has walked through my door.", fx = { align = { order = 1 } } },
         { text = "No. Mud is honest. Polish is for parades.", next = "BACK", reply = "Hmph. Then I suppose you'll be wanting to mend your own coat.", fx = { align = { order = -1 } } },
       },
     },
@@ -1024,8 +1024,8 @@ P:NPC {
     xdo = {
       lines = { { id = "xxdo_d", text = "I'd rather hear what you'd do, honestly, since I've argued it with myself all week." } },
       choices = {
-        { text = "Desertion is betrayal. They should hang.", next = "BACK", reply = "That's the law, and Captain Vimes would agree with you. I'll put it in the report.", fx = { align = { order = 1 } } },
-        { text = "Offer them a way home. Theramore needs every sword.", next = "BACK", reply = "That's the soft answer, and I half believe it. The Lady might too.", fx = { align = { order = -1 } } },
+        { text = "Desertion is betrayal. They should hang.", next = "BACK", reply = "The law says so, and Captain Vimes would agree with you. I'll put it in the report.", fx = { align = { order = 1 } } },
+        { text = "Offer them a way home. Theramore needs every sword.", next = "BACK", reply = "A soft answer, and I half believe it. The Lady might too.", fx = { align = { order = -1 } } },
       },
     },
     xfield = {
@@ -1504,7 +1504,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Falgran Hastil. Ah, you. Glad of your help, friend." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Falgran Hastil. If it's the hoofprints, ask quickly." },
     { id = "g_default", text = "Falgran Hastil, Theramore Guard. If you've come about the hoofprints, I'm the one they're sending after them." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? I've not found where those tracks end yet, but I will." },
+    { id = "g_back", when = { metBefore = true }, text = "You've come by again? I've not found where those tracks end yet, but I will." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "A hunter, good. You'll know a fresh print from an old one, which is more than half the Guard can say." },
@@ -1745,7 +1745,7 @@ P:NPC {
     horde = {
       lines = { { id = "ho_default", text = "Lady Jaina wants peace with Thrall's people, and I think a medic ought to treat whoever's in front of her. Some of the soldiers say I'm soft for thinking it, but blood looks the same on everyone." } },
       choices = {
-        { text = "A wound is a wound. You're right.", next = "BACK", reply = "Thank you! I'll tell the sergeant someone agreed with me, though he won't care.", fx = { align = { light = 1 } } },
+        { text = "A wound is a wound. You're right.", next = "BACK", reply = "Finally! I'll tell the sergeant someone agreed with me, though he won't care.", fx = { align = { light = 1 } } },
         { text = "Our own soldiers come first, always.", next = "BACK", reply = "Well, yes, of course they would, if it came to choosing. I just hope it never does.", fx = { align = { light = -1 } } },
       },
     },

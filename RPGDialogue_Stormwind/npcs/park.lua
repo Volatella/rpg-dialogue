@@ -86,7 +86,7 @@ P:NPC {
         { id = "xrogue_default", text = "There is balance in everything, though some things find it more easily than others, and yours is the hard road. A hunter in the forest takes only what it must, and when it takes more, the forest notices; the city notices too, though it is slower to answer." },
       },
       choices = {
-        { text = "Then I'll take only what I must, Sheldras.", next = "BACK", reply = "Then the forest will keep a place for you, even in this city of stone. Walk lightly.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll take only what I must, Sheldras.", next = "BACK", reply = "The forest will keep a place for you, even in this city of stone. Walk lightly.", fx = { align = { honor = 1 } } },
         { text = "The city's slow, Sheldras. I'll take what I like.", next = "BACK", reply = "The city is slow, but it is not deaf, and neither is the forest. Remember that when you are taken in turn.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Sheldras.", next = "BACK" },
       },
@@ -321,7 +321,7 @@ P:NPC {
       big = true,
       lines = { { id = "war_l", text = "The Circle says we serve the balance, not a banner, and there are tauren in it as well as kaldorei. Yet Ashenvale burns where the orcs cut, so every druid in the Alliance answers that question alone." } },
       choices = {
-        { text = "The balance comes before any banner.", next = "BACK", reply = "That is the Circle's teaching, and you speak it well. Ashenvale will need such druids before long.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The balance comes before any banner.", next = "BACK", reply = "The Circle teaches the same, and you speak it well. Ashenvale will need such druids before long.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll stand with the Alliance, Circle or not.", next = "BACK", reply = "Then stand there, and stand well. The Circle would ask only that you remember the forest is not a banner.", fx = { align = { order = 1 } } },
         { text = "Tauren in the Circle?", next = "war_tauren" },
       },
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell you what I know, and leave the moss alone.", next = "BACK", reply = "More sensible than I feared. Leave the moss to me, and I will let you know what feeds it.", fx = { align = { light = 1 } } },
-        { text = "Whatever feeds it is my business, Shylamiir.", next = "BACK", reply = "Then I will find out on my own, as I always do, and I will not thank you for the trouble.", fx = { align = { light = -1 } } },
+        { text = "Whatever feeds it is my business, Shylamiir.", next = "BACK", reply = "I will find out on my own, as I always do, and I will not thank you for the trouble.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Shylamiir.", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Very much, which is exactly why I want Dalaran's garden, because mana seeps into the soil and the roots drink it like rain. The Mage Quarter's own window boxes grow stranger every year, and nobody there has noticed but me." } },
       choices = {
         { text = "Magic shouldn't seep into living things. It's unnatural.", next = "BACK", reply = "You sound like a Sentinel, and they are not wrong. But the roots do not ask permission, and nor will I.", fx = { align = { light = 1 } } },
-        { text = "Stranger is often stronger, Shylamiir. Let it grow.", next = "BACK", reply = "That is exactly what I think, and it is why the Circle frowns at me. Thank you for being on my side.", fx = { align = { light = -1 } } },
+        { text = "Stranger is often stronger, Shylamiir. Let it grow.", next = "BACK", reply = "Exactly what I think, and it is why the Circle frowns at me. Thank you for being on my side.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -446,7 +446,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Cuttings from gardens whose owners won't share, mostly, and the nobles of this city keep some very jealous gardens. I've never stolen a leaf in my life, and I'm beginning to think that's been a mistake." } },
       choices = {
-        { text = "A garden's owner deserves to be asked first.", next = "BACK", reply = "That is how my people were raised, and how I still try to live. The humans do not always return the courtesy.", fx = { align = { honor = 1 } } },
+        { text = "A garden's owner deserves to be asked first.", next = "BACK", reply = "My people were raised so, and I still try to live that way. The humans do not always return the courtesy.", fx = { align = { honor = 1 } } },
         { text = "A cutting isn't really theft. The plant won't mind.", next = "BACK", reply = "The plant may not, but its owner will, and some of them keep dogs. I prefer asking, and waiting, and asking again.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -468,7 +468,7 @@ P:NPC {
       },
       choices = {
         { text = "We should take from the land only what we need.", next = "BACK", reply = "That is the kaldorei way, and the only way a forest lives long. I am glad to hear it said aloud in this city.", fx = { align = { light = 1 } } },
-        { text = "The land is there to be used. Take what you can.", next = "BACK", reply = "Then the land will remember you as the orcs' axes are remembered in Ashenvale. Take care what you leave behind.", fx = { align = { light = -1 } } },
+        { text = "The land is there to be used. Take what you can.", next = "BACK", reply = "The land will remember you as the orcs' axes are remembered in Ashenvale. Take care what you leave behind.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -68,7 +68,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "And {pet} will want the fish, I suppose, which is fair, since your beast is the only one in Southshore who'll eat Donald's catch without complaining about the bones." },
       },
       choices = {
-        { text = "I share what I catch. That's how a town survives.", next = "BACK", reply = "That's the way of it, and it's why Southshore's still standing. Bring the extra to the inn, and Neema will see it gets to someone hungry.", fx = { align = { honor = 1 } } },
+        { text = "I share what I catch. That's how a town survives.", next = "BACK", reply = "It's how Southshore's still standing. Bring the extra to the inn, and Neema will see it gets to someone hungry.", fx = { align = { honor = 1 } } },
         { text = "I keep what I catch. Others can find their own.", next = "BACK", reply = "Suit yourself, love, but this is a small town, and folk remember who shared and who didn't when the winter comes.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -95,7 +95,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A steady trade, and none of them have ever fished in their lives. Donald says I should ask what it's for, but I find it's better business not to know, and the bay doesn't mind either way." } },
       choices = {
-        { text = "Smart of you not to ask. Keep it that way.", next = "BACK", reply = "That's the plan, and it's served me well for twenty years. A shopkeeper who asks too many questions soon has no customers.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Smart of you not to ask. Keep it that way.", next = "BACK", reply = "Oh, I intend to, and it's served me well for twenty years. A shopkeeper who asks too many questions soon has no customers.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "You should ask. Line can strangle as well as fish.", next = "BACK", reply = "You sound like Donald, and he's usually right about such things. I'll ask the next one, then, and see what they say.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind, Lindea.", next = "BACK" },
       },
@@ -273,8 +273,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Freely? Never, for the hills are full of ogres and Syndicate. If you mean whether we should pick everything we find, I've seen fields of briarthorn stripped bare in a season, and they never came back." } },
       choices = {
-        { text = "Leave the roots and take only some. That's the way.", next = "BACK", reply = "That's the only way I know to keep the briarthorn coming back. I'll pay a little more for herbs picked that way, and gladly.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Whoever picks first earns it. That's how trade works.", next = "BACK", reply = "Then the hills will be bare in five years, and we'll all be trading in empty sacks. I hope you'll pick carefully, at least.", fx = { align = { order = -1 } } },
+        { text = "Leave the roots and take only some. That's the way.", next = "BACK", reply = "It's the only way I know to keep the briarthorn coming back. I'll pay a little more for herbs picked that way, and gladly.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Whoever picks first earns it. That's how trade works.", next = "BACK", reply = "The hills will be bare in five years, and we'll all be trading in empty sacks. I hope you'll pick carefully, at least.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -294,7 +294,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The ones running down from Tarren Mill, and don't let {pet} drink from them, please, because a beast can't read a warning, and I'd hate to dig a grave that size." },
       },
       choices = {
-        { text = "Better burned than risked. You were right to be careful.", next = "BACK", reply = "Thank you; it was a hard thing to do, with herbs as dear as they are. I'd still rather lose the bundle than a customer.", fx = { align = { order = 1 } } },
+        { text = "Better burned than risked. You were right to be careful.", next = "BACK", reply = "It was a hard thing to do, with herbs as dear as they are. I'd still rather lose the bundle than a customer.", fx = { align = { order = 1 } } },
         { text = "You burned good herbs on a guess. That's waste.", next = "BACK", reply = "Perhaps it was waste, but I'll take a wasted bundle over a poisoned soldier. You'd do the same if you'd seen what I've seen.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -528,7 +528,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Enough that I keep a shelf of purple dye just for the ones who came down from Dalaran. They're particular about the shade, and I've learned to stock three kinds of violet, which is more than any town this size should need." } },
       choices = {
-        { text = "The violet matters. It's a sign of who we are.", next = "BACK", reply = "It does to them, I'll grant you, and they'd walk out the door if I sold them the wrong shade. I'll keep all three in stock.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The violet matters. It's a sign of who we are.", next = "BACK", reply = "It matters to them, I'll grant you, and they'd walk out the door if I sold them the wrong shade. I'll keep all three in stock.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Dalaran's colors are a vanity. Any cloth will do.", next = "BACK", reply = "Don't tell them that, or they'll take their business to Menethil. I make more from that shelf than from anything else.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -671,7 +671,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Southshore buys my lamp oil, Tarren Mill buys my rope, and Dun Garok buys whatever's shiny, so yes, customer, and gladly, 'cause a war with two sides is twice the market. I don't see why a dwarf who talks to the wind should mind, either, since the wind blows on both towns the same." } },
       choices = {
-        { text = "Selling to both sides is fine, but cheat neither.", next = "BACK", reply = "That's the Cartel way, pal! Neutral and fair, mostly, 'cause a cheated customer's a lost customer.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Selling to both sides is fine, but cheat neither.", next = "BACK", reply = "Cartel way, pal, exactly! Neutral and fair, mostly, 'cause a cheated customer's a lost customer.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell weapons to both sides and let them kill each other off.", next = "BACK", reply = "Whoa, I'm a businessman, not a monster! Well, a little of both, but the margins are better than you'd think.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The Alliance should hold these hills, and you should pick a side.", next = "BACK", reply = "Pick a side? Sweetheart, picking sides is how you end up with half the customers and twice the overhead. I'll stay neutral and solvent.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sides are for people who can't count coin.", next = "BACK", reply = "Now there's a customer after my own heart! You ever want a job keepin' my books, you come see Zixil.", fx = { align = { order = -1 } } },
@@ -748,7 +748,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Of course, pal, 'cause gold don't care which side of the war it's on, and neither do I. The Overwatch units keep the road safe enough, and both towns pay me to keep their secrets, which is the best kind of business there is, since you get paid twice for doin' nothin'." } },
       choices = {
-        { text = "Selling to both sides is smart. Gold is gold.", next = "BACK", reply = "That's the spirit! Both towns pay, I take my cut, and everybody's happy, more or less.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Selling to both sides is smart. Gold is gold.", next = "BACK", reply = "Gold is gold, pal! Both towns pay, I take my cut, and everybody's happy, more or less.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Playing both sides will catch up with you someday.", next = "BACK", reply = "Maybe it will, kid, and when it does I'll have a fast wagon and a full purse. That's what the profits are for.", fx = { align = { honor = 1 } } },
         { text = "Let me take this another way, Zixil.", next = "BACK" },
       },
@@ -825,7 +825,7 @@ P:NPC {
       },
       choices = {
         { text = "Neutral's neutral. Your coin spends like anyone's.", next = "BACK", reply = "There you go, a customer who gets it! Neutral coin spends the same as Alliance coin, and it don't get anybody killed.", fx = { align = { honor = -1 } } },
-        { text = "Sooner or later, everyone picks a side.", next = "BACK", reply = "Maybe so, pal, and when that day comes I'll be on whichever side has the best wagon outta here. Until then, the ledger's my king.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "Sooner or later, everyone picks a side.", next = "BACK", reply = "Could be, pal, and when that day comes I'll be on whichever side has the best wagon outta here. Until then, the ledger's my king.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

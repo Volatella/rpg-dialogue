@@ -14,8 +14,8 @@ P:NPC {
     third = "{name} met Makaba Flathoof, a tauren whose village at Camp Aparaje was burned by the Grimtotem.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back, friend, and my heart is lighter for it. Whatever you ask of me, you ask it of a grateful tauren." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have come back to the ashes. Say what you need, and then let me grieve in peace for what the Grimtotem took." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My heart is lighter to see you return, friend. Whatever you ask of me, you ask it of a grateful tauren." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still you come to the ashes. Say what you need, and then let me grieve in peace for what the Grimtotem took." },
     { id = "g_default", text = "Tread softly here, {class}. You are walking through what was my village until the Grimtotem came down the road." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Kaya's Alive") }, metBefore = true }, text = "You have come back to the ashes. Tell me that you bring word from the east, for I have had none." },
     { id = "g_kaya", when = { questDone = TODO_QUEST("Kaya's Alive") }, text = "Earth Mother keep you, friend. My daughter breathes because of you, and there is no fire I own that you may not sit beside." },
@@ -61,7 +61,7 @@ P:NPC {
     w5_rebuild2 = {
       lines = { { id = "w5_rebuild2_l", text = "Then they will find me by the racks, and I will not run this time. I ran the first night, to look for her, and when I came back the camp was ash. A tauren who has nothing left to lose is a difficult thing to burn twice." } },
       choices = {
-        { text = "Rebuild. The land is yours, and they won't take it again.", next = "BACK", reply = "Thank you. It helps to hear someone say it as if it were simple.", fx = { align = { honor = 1 } } },
+        { text = "Rebuild. The land is yours, and they won't take it again.", next = "BACK", reply = "It helps to hear someone say it as if it were simple.", fx = { align = { honor = 1 } } },
         { text = "Leave this place. Your life matters more than racks.", next = "BACK", reply = "Perhaps it does. But the racks are where Kaya will look for me first.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

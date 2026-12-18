@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's come down from the hills, my friend; ye've a seat by the still and a cask without end!" },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye a drink, for that's how I'm paid, but I'll not pour a smile with the lager I've made." },
     { id = "g_default", text = "Come in from the dust and sit by the still, and buy what ye like, for there's lager to spill!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are ye, my thirsty friend? I've barrels enough that will never quite end." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned for more, my thirsty friend? I've barrels enough that will never quite end." },
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -165,7 +165,7 @@ P:NPC {
       lines = { { id = "wb_default", text = "The farmers are gone, and the fields would run wild, or the gnolls would have trampled the sheaves where they're piled. I pay what I can to the ones still about, and Saldean's had barrels, I'll tell ye, no doubt." } },
       choices = {
         { text = "Then pay them more. It's their land.", next = "BACK", reply = "More, ye say, and more I'd pay if the gnolls didn't take every copper away, but I'll find what I can for the farmers who stay!", fx = { align = { honor = 1 } } },
-        { text = "Abandoned fields belong to whoever works them.", next = "BACK", reply = "Then the barley is mine, for I've worked it, it's true, though I'll still send a barrel to Saldean too!", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Abandoned fields belong to whoever works them.", next = "BACK", reply = "Ha! The barley is mine, then, for I've worked it, it's true, though I'll still send a barrel to Saldean too!", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
         { id = "xmage_more1", text = "The lighthouse keepers used to say the same about the tide, back when there were keepers, and they knew it better than me." },
       },
       choices = {
-        { text = "Then I'll leave the sea to its own pace.", next = "BACK", reply = "That's a fisherman's answer, and a rare one from your sort. The tide will thank you, slow as it is.", fx = { align = { order = 1 } } },
+        { text = "Then I'll leave the sea to its own pace.", next = "BACK", reply = "A fisherman's answer, and a rare one from your sort. The tide will thank you, slow as it is.", fx = { align = { order = 1 } } },
         { text = "Waiting is for people without spells.", next = "BACK", reply = "Maybe so, but the fish don't care much for spells. They come when they come.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Kriggon.", next = "BACK" },
       },
@@ -274,7 +274,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll clear the shore so you can fish in peace.", next = "BACK", reply = "That's kind, and I'll take it, though they'll be back by spring. They always are.", fx = { align = { honor = 1 } } },
-        { text = "I'll hunt them, but your nets are your own concern.", next = "BACK", reply = "Fair enough, my nets are mine to mend. Thin them out, and I'll see to the rest.", fx = { align = { honor = -1 } } },
+        { text = "I'll hunt them, but your nets are your own concern.", next = "BACK", reply = "My nets are mine to mend, right enough. Thin them out, and I'll see to the rest.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

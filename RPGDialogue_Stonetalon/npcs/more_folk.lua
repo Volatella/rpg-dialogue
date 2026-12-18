@@ -632,7 +632,7 @@ P:NPC {
     nzc_boss = {
       lines = { { id = "nzc_boss_l", text = "The foreman comes round every tenday with a ledger and a couple of big fellas who don't talk much. He counts the stock, he counts the coin, and he counts me, in case I've slipped off. I always make sure I'm standin' right here when he comes, believe me." } },
       choices = {
-        { text = "Sounds like you'll be here a while.", next = "BACK", reply = "That's the plan, pal. Standin' right here, smilin' and sellin' armour.", fx = { affinity = 1 } },
+        { text = "Sounds like you'll be here a while.", next = "BACK", reply = "You got it, pal. Standin' right here, smilin' and sellin' armour.", fx = { affinity = 1 } },
         { text = "Let me ask you something else.", next = "BACK" },
       },
     },

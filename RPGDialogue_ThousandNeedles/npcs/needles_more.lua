@@ -265,7 +265,7 @@ P:NPC {
       lines = { { id = "ts_default", text = "Cliffwatcher Longhorn wants patrols, and the braves want to burn the nests. I want my crates back and a quiet night, and I'm not particular about how." } },
       choices = {
         { text = "Burn the nests. Drive them off for good.", next = "BACK", reply = "Burn them, and the smoke will reach the Pinnacle by morning, but I'll admit I wouldn't weep for a single nest.", fx = { align = { light = -1 } } },
-        { text = "Patrol and guard. There's no need to burn anything.", next = "BACK", reply = "That's the sensible way, and I'll tell Longhorn you said so, though the braves won't thank you for it.", fx = { align = { light = 1 } } },
+        { text = "Patrol and guard. There's no need to burn anything.", next = "BACK", reply = "Sensible, and I'll tell Longhorn you said so, though the braves won't thank you for it.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

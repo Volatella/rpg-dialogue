@@ -313,7 +313,7 @@ P:NPC {
       },
       choices = {
         { text = "A quiet life is still a good life.", next = "BACK", reply = "I know, I know, and I'm starting to believe it.", fx = { align = { order = 1 } } },
-        { text = "You were right to leave. Life is for living.", next = "BACK", reply = "That's how I feel! Don't tell Paige, though, she'll say I'm being stubborn.", fx = { align = { order = -1 } } },
+        { text = "You were right to leave. Life is for living.", next = "BACK", reply = "You get it! Don't tell Paige, though, she'll say I'm being stubborn.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -421,7 +421,7 @@ P:NPC {
       lines = { { id = "xxtrust_d", text = "Some days, and some days I'd rather trust a goblin's map. Should a wife follow her husband, or the other way round?" } },
       choices = {
         { text = "Go where Erik goes. That's marriage.", next = "BACK", reply = "My mother would say that. I'm not sure I agree.", fx = { align = { order = 1 } } },
-        { text = "He should follow you. You're the one with sense.", next = "BACK", reply = "Thank you! I'll tell him you said so.", fx = { align = { order = -1 } } },
+        { text = "He should follow you. You're the one with sense.", next = "BACK", reply = "Ha! I'll tell him you said so.", fx = { align = { order = -1 } } },
       },
     },
     xsense = {
@@ -995,7 +995,7 @@ P:NPC {
         { id = "w7_piece2_l2", when = { class = "DRUID" }, text = "She wears it, and the Gordunni will not approach her. You know the Dream better than I; perhaps it is only a cloak, and perhaps the stag's spirit has chosen to walk with her a while longer." },
       },
       choices = {
-        { text = "A fitting end.", next = "BACK", reply = "It is the only kind of ending a crafter can hope for." },
+        { text = "A fitting end.", next = "BACK", reply = "The only kind of ending a crafter can hope for." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1039,7 +1039,7 @@ P:NPC {
       lines = { { id = "xxhunt_d", text = "Rarely, now. I let the hunters bring them to me, and I make sure the beast is honoured. Some say that is enough, and some say the crafter should take the life herself." } },
       choices = {
         { text = "A crafter should take the life herself. It honours the beast.", next = "BACK", reply = "The old way. Few still follow it, but I respect it.", fx = { align = { honor = 1 } } },
-        { text = "It's enough to honour what others bring.", next = "BACK", reply = "That is how I live now. Perhaps it is enough.", fx = { align = { honor = -1 } } },
+        { text = "It's enough to honour what others bring.", next = "BACK", reply = "I live so now. Perhaps it is enough.", fx = { align = { honor = -1 } } },
       },
     },
     xrespect = {
@@ -1156,7 +1156,7 @@ P:NPC {
     short = {
       lines = { { id = "s_default", text = "Too much land and too few of us. The Grimtotem prowl the Needles to the east, and the Woodpaw gnolls in the forest, and every patrol we send comes back smaller." } },
       choices = {
-        { text = "Then hold the line. It matters.", next = "BACK", reply = "It does. Thank you for seeing it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then hold the line. It matters.", next = "BACK", reply = "I mean to. It is good that someone sees it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Strike them first, before they come.", next = "BACK", reply = "That is not our way, but I have thought it.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1290,7 +1290,7 @@ P:NPC {
         { id = "w7_song2_l2", when = { race = "NightElf" }, text = "Quietly, then. 'Silver in the needle, silver in the sky.' You know the old tune, I think; it is the cradle hymn from Ashenvale, only with my words. Hum it with me, if you remember it." },
       },
       choices = {
-        { text = "It's lovely.", next = "BACK", reply = "Thank you. Elune is kind to bad poets, I think." },
+        { text = "It's lovely.", next = "BACK", reply = "Elune is kind to bad poets, I think, and so are you." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -107,7 +107,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "One book said the orcs listened to the land before they listened to demons. I liked that part, but my tutor said I should not repeat it at court." } },
       choices = {
-        { text = "Repeat it, Your Majesty. Listening is never a thing to be ashamed of.", next = "BACK", reply = "Thank you! I'll still say it quietly, though, because my tutor gets a sort of pained face and I don't like making people unhappy.", fx = { align = { light = 1 } } },
+        { text = "Repeat it, Your Majesty. Listening is never a thing to be ashamed of.", next = "BACK", reply = "Do you think so? I'll still say it quietly, though, because my tutor gets a sort of pained face and I don't like making people unhappy.", fx = { align = { light = 1 } } },
         { text = "Your tutor is right. Some things are better kept quiet at court.", next = "BACK", reply = "I suppose so. I'll keep it in my own head, then, where nobody can tell me off for it, and think about it when it's raining.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -137,7 +137,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Archbishop says warlocks call on demons like the ones the orcs used in the war, and I never thought I'd see one standing in my father's hall. You don't look like a bad person, though, so I suppose it depends on why you do it, but I do wish it would stop looking at me like that." },
       },
       choices = {
-        { text = "It does. What I hold, I hold so it harms no one else.", next = "BACK", reply = "That's a relief, honestly. I'll tell the Archbishop you said so, though I don't think he'll believe me, because he never does when it's about the Lamb.", fx = { align = { light = 1 } } },
+        { text = "It does. What I hold, I hold so it harms no one else.", next = "BACK", reply = "Oh, good, what a relief, honestly. I'll tell the Archbishop you said so, though I don't think he'll believe me, because he never does when it's about the Lamb.", fx = { align = { light = 1 } } },
         { text = "It's power, Your Majesty. The timid fear it, and the clever take it.", next = "BACK", reply = "Oh. That sounds like something the Archbishop would warn me about, so I think I'll stand a little closer to the guards now, if that's all right.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -364,7 +364,7 @@ P:NPC {
     bless = {
       lines = { { id = "bl_default", text = "Really? Here, in the throne room? Bolvar does it before council sometimes, so go on, and I'll stand very still. Kings are good at standing still." } },
       choices = {
-        { text = "Light keep you, Your Majesty.", next = "BACK", reply = "Thank you! I didn't even wobble. I'll remember it tonight, when the Keep's quiet and I'm meant to be asleep.", fx = { affinity = 3, align = { light = 1 } } },
+        { text = "Light keep you, Your Majesty.", next = "BACK", reply = "And you! I didn't even wobble. I'll remember it tonight, when the Keep's quiet and I'm meant to be asleep.", fx = { affinity = 3, align = { light = 1 } } },
         { text = "Kings make their own luck, Your Majesty. You don't need my blessing.", next = "BACK", reply = "Oh, all right, I suppose that makes sense. Bolvar says the Light helps those who help themselves, so I'll try to make some luck tomorrow.", fx = { align = { light = -1 } } },
       },
     },

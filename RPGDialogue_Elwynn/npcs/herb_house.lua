@@ -74,7 +74,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "See the dent in that copper lid? Every mage who's tried to hurry a potion with a fireball has blown the top off my best still. A potion's a patient thing, and Pomeroy still finds bits of copper in the herb beds from the last one." } },
       choices = {
-        { text = "Patience in the craft. I'll leave my spells out of it.", next = "BACK", reply = "Thank you, truly, because the still is only just repaired. A potion rewards patience the way a fireball never will.", fx = { align = { order = 1 } } },
+        { text = "Patience in the craft. I'll leave my spells out of it.", next = "BACK", reply = "I'm grateful, truly, because the still is only just repaired. A potion rewards patience the way a fireball never will.", fx = { align = { order = 1 } } },
         { text = "If a spell does it faster, the risk is worth it.", next = "BACK", reply = "Then do it at your own bench, a long way from mine. I've only just got the soot off the ceiling.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -104,7 +104,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Quietly, they do, because the Light doesn't always answer when you're tired and bleeding. I once sold a paladin a dozen healing potions and asked if he was going to war, and he said no, he was going to Westfall, which I suppose is much the same these days." } },
       choices = {
-        { text = "Then I'll carry extra, for those who can't afford them.", next = "BACK", reply = "That's a kinder sort of paladin than most I've sold to. The farmers in Westfall could use every one of them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll carry extra, for those who can't afford them.", next = "BACK", reply = "A kinder sort of paladin than most I've sold to. The farmers in Westfall could use every one of them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Potions are for me. Others can buy their own.", next = "BACK", reply = "They can, if they've the silver, and most of them haven't. Still, it's your coin, so I'll sell them to you and keep my opinions to myself.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -216,7 +216,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, dear! Come and smell the mint; it's sulking less now that you're here." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wipe your boots, dear, and be brief. I've herbs to tend, and less patience for you." },
     { id = "g_default", text = "Wipe your boots, dear, or don't; the herbs won't mind the mud." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Have you brought me any earthroot, or only questions?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, hello! Have you brought me any earthroot, or only questions?" },
   },
   notice = {
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
@@ -235,7 +235,7 @@ P:NPC {
         { text = "Take only what the plant can spare, and it'll grow back.", next = "BACK", reply = "That's it exactly, dear. The earthroot will thank you next spring.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pull up the whole earthroot; there's always more in the next field.", next = "BACK", reply = "There isn't, dear, not once every picker reasons that way. Leave a little in the ground.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The hills deserve gentle hands, Pomeroy. You have them.", next = "BACK", reply = "That's sweet of you to say, and the mint will be pleased to hear it too. Come by in spring and I'll show you the beds.", fx = { align = { light = 1 } } },
-        { text = "Herbs are herbs. Gather them and move on.", next = "BACK", reply = "That's the way of it for most folk, and why the hills keep getting barer. I'll keep humming, and you keep moving.", fx = { align = { light = -1 } } },
+        { text = "Herbs are herbs. Gather them and move on.", next = "BACK", reply = "For most folk, aye, and it's why the hills keep getting barer. I'll keep humming, and you keep moving.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -276,7 +276,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Peacebloom and silverleaf and earthroot, which mend more than they harm, and that's all I'll put in the ground. The Defias pay well for nastier things, I'm told, but they'll have to dig them up somewhere else." } },
       choices = {
-        { text = "Better you brew for mending than for poison. I respect that.", next = "BACK", reply = "Thank you, it's good to hear that from someone in your line. I'd sooner keep my conscience than fill my purse.", fx = { align = { light = 1 } } },
+        { text = "Better you brew for mending than for poison. I respect that.", next = "BACK", reply = "It's good to hear that from someone in your line. I'd sooner keep my conscience than fill my purse.", fx = { align = { light = 1 } } },
         { text = "Poison pays better, Pomeroy. You're leaving coin in the ground.", next = "BACK", reply = "It might, but I'd have to sleep next to it, and I sleep badly enough as it is. Let the Defias pay someone else.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -285,8 +285,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "A guard on his feet does more good than a spell on a page, so the best ones go to Mallory for the gate guards' draughts. You can have the second best, and they'll still write better than anything you'd buy in Stormwind." } },
       choices = {
-        { text = "The guards come first. The second best will do me fine.", next = "BACK", reply = "That's a generous view from a mage, and I'll pick you the best of the second best. The guards will be grateful, even if they never know it.", fx = { align = { order = 1 } } },
-        { text = "My research matters more than a guard's sore feet.", next = "BACK", reply = "Then I hope your research keeps the gate shut when the wolves come. Second best is still what you're getting, friend.", fx = { align = { order = -1 } } },
+        { text = "The guards come first. The second best will do me fine.", next = "BACK", reply = "Generous of a mage, and I'll pick you the best of the second best. The guards will be grateful, even if they never know it.", fx = { align = { order = 1 } } },
+        { text = "My research matters more than a guard's sore feet.", next = "BACK", reply = "Pray your research keeps the gate shut when the wolves come. Second best is still what you're getting, friend.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -294,7 +294,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not the same way, but they go in the same direction, and I've never seen them quarrel. Whether you pray to the Light or the moon, a bit of peacebloom on a wound won't argue with you about it." } },
       choices = {
-        { text = "All healing serves the same good. Both are gifts.", next = "BACK", reply = "That's how I've always seen it, though the Brothers don't always agree. Bless you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "All healing serves the same good. Both are gifts.", next = "BACK", reply = "I've always seen it so, though the Brothers don't always agree. Bless you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Herbs are for those without true faith, Pomeroy.", next = "BACK", reply = "There's many a faithful man been glad of a poultice, I can tell you. I'll not argue with your faith, but I'll keep picking.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Pomeroy.", next = "BACK" },
       },

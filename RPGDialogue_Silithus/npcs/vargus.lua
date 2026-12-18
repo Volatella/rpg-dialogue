@@ -68,7 +68,7 @@ P:NPC {
     w9_brig2 = {
       lines = { { id = "w9_brig2_d", text = "I did, and I did it the Ironforge way, with the rivets where their smiths put them, though I think my way is better. He looked at the seam a long while, said it would do, and came back the next week with his friend's helm, which from a dwarf is the warmest praise there is." } },
       choices = {
-        { text = "A craftsman's respect crosses any line.", next = "BACK", reply = "It does. The anvil has no banner, friend, only the work." },
+        { text = "A craftsman's respect crosses any line.", next = "BACK", reply = "The anvil has no banner, friend, only the work." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

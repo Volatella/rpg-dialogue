@@ -94,7 +94,7 @@ P:NPC {
         { id = "y_y_stance", text = "The young ones of Dolanaar want to go fight the Horde in Ashenvale. Their elders say they should stay and tend the tree. What would you tell them?" },
       },
       choices = {
-        { text = "Stay and tend their home. That is enough.", next = "BACK", reply = "That is what I would say, too. I am glad to hear it from another.", fx = { align = { honor = 1 } } },
+        { text = "Stay and tend their home. That is enough.", next = "BACK", reply = "I would say the same. I am glad to hear it from another.", fx = { align = { honor = 1 } } },
         { text = "Let them fight. The forests need defenders.", next = "BACK", reply = "Perhaps. I fought once, and I came home with nothing. But it was my choice.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you tell, then?", next = "w_day2" },
-        { text = "Counting is a kind of keeping.", next = "BACK", reply = "It is the only kind I have left to give. I count them so that somebody does." },
+        { text = "Counting is a kind of keeping.", next = "BACK", reply = "The only kind I have left to give. I count them so that somebody does." },
       },
     },
     w_day2 = {
@@ -260,7 +260,7 @@ P:NPC {
         { id = "y_y_stance", text = "Some Sentinels say the Gnarlpine should be driven from Teldrassil entirely. Amara says they can be healed. Which do you believe?" },
       },
       choices = {
-        { text = "They can be healed. Keep faith with Amara.", next = "BACK", reply = "Then I will keep faith too, as best I can.", fx = { align = { light = 1 } } },
+        { text = "They can be healed. Keep faith with Amara.", next = "BACK", reply = "I will keep faith too, as best I can.", fx = { align = { light = 1 } } },
         { text = "Drive them out. The road must be safe.", next = "BACK", reply = "Perhaps. I fear you may be right, though Amara would not thank you for it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -773,7 +773,7 @@ P:NPC {
       lines = { { id = "m2_default", text = "It is not written down; it was given to me to remember, and the harpies have shaken it half out of my head. Tell the Council a runner fell, and that the road to the Oracle Glade is not safe, and that is the part that matters most now." } },
       choices = {
         { text = "I'll tell them. The Council must know at once.", next = "BACK", reply = "Thank you. Then I have not failed entirely, and the next runner will go armed.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Forget the Council. You matter more right now.", next = "BACK", reply = "That is kind, and very foolish, and I will remember it as long as I have.", fx = { affinity = 2, align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "Forget the Council. You matter more right now.", next = "BACK", reply = "Kind, and very foolish, and I will remember it as long as I have.", fx = { affinity = 2, align = { order = -1 }, trait = { kind = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -806,7 +806,7 @@ P:NPC {
       big = true,
       lines = { { id = "as_default", text = "You speak as though the choice were mine. Tell me honestly, do you think a Sentinel should fight to the last breath, or make her peace with Elune while she still can?" } },
       choices = {
-        { text = "Fight. Every breath you take is a victory.", next = "BACK", reply = "Then I will fight, for your sake if not for mine. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Fight. Every breath you take is a victory.", next = "BACK", reply = "I will fight, then, for your sake if not for mine. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Make your peace. There's no shame in it.", next = "BACK", reply = "No, perhaps there isn't. It is a strange comfort, to be told I may rest.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

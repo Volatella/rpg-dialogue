@@ -54,7 +54,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Barley soup, mushroom pie and a pumpkin mash from the Brackwells' field that the regulars pretend not to like. Toddrick the butcher calls it rabbit food, but the bowls come back empty, so I don't listen to Toddrick." } },
       choices = {
         { text = "The land gives plenty without killing. Your mash proves it.", next = "BACK", reply = "I'll tell Toddrick a druid said so. He'll grumble into his cleaver.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Hunting is part of the wild too. I'll take the stew.", next = "BACK", reply = "Then the boar stew's your bowl, and it's a good one tonight. Toddrick will be pleased.", fx = { align = { honor = -1 } } },
+        { text = "Hunting is part of the wild too. I'll take the stew.", next = "BACK", reply = "The boar stew's your bowl, and it's a good one tonight. Toddrick will be pleased.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -74,8 +74,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Boar ribs, roasted slow, or a bear steak if you can get one fat enough. Your {pet} will want the scraps, I suppose, so bring it by the kitchen door, not through the common room." },
       },
       choices = {
-        { text = "I'll bring you what I hunt and waste none.", next = "BACK", reply = "That's how it should be, and I'll pay you fair for every rib. Ma Stonefield will be glad too.", fx = { align = { honor = 1 } } },
-        { text = "I'll keep the best for myself and sell you the rest.", next = "BACK", reply = "Fair enough, but keep a rib for me, and I'll make it worth your while. The regulars will thank you.", fx = { align = { honor = -1 } } },
+        { text = "I'll bring you what I hunt and waste none.", next = "BACK", reply = "As it should be, and I'll pay you fair for every rib. Ma Stonefield will be glad too.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep the best for myself and sell you the rest.", next = "BACK", reply = "Suits me, but keep a rib for me, and I'll make it worth your while. The regulars will thank you.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -83,7 +83,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Quiet feet, that's what I noticed. The loud ones knock over pots, while the quiet ones at least taste the stew before they steal it. Truth be told, I'd rather feed you than lose a ladle, so sit and I'll fill a bowl." } },
       choices = {
-        { text = "I'll pay for the stew, Tomas, and leave your ladles be.", next = "BACK", reply = "Thank you, and the ladles thank you too. There's an extra dumpling in it for you.", fx = { align = { honor = 1 } } },
+        { text = "I'll pay for the stew, Tomas, and leave your ladles be.", next = "BACK", reply = "The ladles are grateful. There's an extra dumpling in it for you.", fx = { align = { honor = 1 } } },
         { text = "Free stew's the best kind. I'll take the bowl and go.", next = "BACK", reply = "Take it, and leave the bowl on the step when you're done. I'll count it a fair trade.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -131,7 +131,7 @@ P:NPC {
           text = "Toddrick told you Farley does the cooking? Farley stirs a pot once a year and talks about it all winter. I let him have it." },
         { id = "h_dwarf", when = { race = "Dwarf" },
           text = "A dwarf in my kitchen, and you'll be judging the ale before the food, I expect. Dobbins handles the ale; I'll stand by the stew." },
-        { id = "h_back", when = { metBefore = true }, text = "Back again? Taste this and tell me it wants more salt. Everyone says that, and they're always right." },
+        { id = "h_back", when = { metBefore = true }, text = "Just in time. Taste this and tell me it wants more salt. Everyone says that, and they're always right." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You came into my kitchen without a sound, and that's the only way I'd ever let a rogue in here, so mind the knives on the board, because they're counted." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
@@ -274,7 +274,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "From the farms along the Goldshire road, and I buy it off the farmers' carts myself whenever I can. It costs a copper more that way, but it's my neighbours I'm paying, and they remember it." } },
       choices = {
-        { text = "Paying your neighbours fairly is worth the extra copper.", next = "BACK", reply = "That's how I see it, and it's nice to hear it from someone who knows the land. They'll remember you too.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Paying your neighbours fairly is worth the extra copper.", next = "BACK", reply = "It's nice to hear it from someone who knows the land. They'll remember you too.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A copper saved is a copper. Buy wherever it's cheapest.", next = "BACK", reply = "Cheapest isn't always best, friend, and my neighbours eat because of that copper. I'll keep paying.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -283,7 +283,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Oh, more than anyone, and they never think to bring any with them. I've passed warriors in the Fargodeep fields sitting on a dead kobold with nothing to eat, so I sell them two loaves and walk on." } },
       choices = {
-        { text = "I'll carry bread with me from now on.", next = "BACK", reply = "That's the wisest thing a warrior's said to me all week. Two loaves, then?", fx = { align = { order = 1 } } },
+        { text = "I'll carry bread with me from now on.", next = "BACK", reply = "Wisest thing a warrior's said to me all week! Two loaves, then?", fx = { align = { order = 1 } } },
         { text = "I'll find something on the road.", next = "BACK", reply = "Out there you'd find a dead kobold and nothing else, I'm afraid. Take a loaf, at least.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

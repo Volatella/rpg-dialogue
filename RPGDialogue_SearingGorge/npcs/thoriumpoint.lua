@@ -14,10 +14,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye're one o' the useful ones, as I'd hoped. Welcome tae the Point, friend, an' this time I mean it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Everythin' that happens here is my responsibility, an' that includes keepin' a close eye on you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "One o' the useful ones, as I'd hoped. Welcome tae the Point, friend, an' this time I mean it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Everythin' that happens here is my responsibility, an' that includes keepin' a close eye on you." },
     { id = "g_point", text = "Welcome tae Thorium Point, where everything that happens is my responsibility, an' that includes you, now." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, good. Ye're either useful or lost, an' I'm hopin' useful." },
+    { id = "g_back", when = { metBefore = true }, text = "Good, ye're here. Ye're either useful or lost, an' I'm hopin' useful." },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Ye've been gone {away}, an' everythin' that went wrong at the Point in that time was my responsibility too. Glad tae have ye back, then." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd marked ye down as lost tae the Dark Irons after {away} away. Strike that from the ledger, then, an' get back tae work." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've grown a fair bit since we last spoke, an' the Brotherhood notices that sort o' thing. There's harder work for ye now." },
@@ -140,7 +140,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Long ago, maybe, when we were one people wi' yer kin in Ironforge. Down in the depths we knelt tae fire because fire could kill us, an' some o' the lads here are still learnin' that a dwarf can kneel tae somethin' that doesnae burn." } },
       choices = {
         { text = "Then teach them the Light. A people needs something to kneel to.", next = "BACK", reply = "Maybe, an' some o' them are listenin'. But we'll no' be told what tae kneel tae ever again.", fx = { align = { order = 1 } } },
-        { text = "Let them kneel to nothing. That's what freedom means.", next = "BACK", reply = "That's the Brotherhood's creed, near enough, an' I'll drink tae it. Ye've a good head on ye.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let them kneel to nothing. That's what freedom means.", next = "BACK", reply = "Near enough the Brotherhood's creed, an' I'll drink tae it. Ye've a good head on ye.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -157,7 +157,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Slaves, for one, workin' the mines o' the Gorge till they drop, an' the plans for the war golems their smiths build, for another. I'll no' ask ye tae steal for the Brotherhood, but if somethin' finds its way out o' a Dark Iron camp an' intae my hands, I'll no' ask where it came from either." } },
       choices = {
-        { text = "I'll free the slaves first, Overseer, then the plans.", next = "BACK", reply = "That's the right order, an' I'll see ye well paid for both. Bless ye.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll free the slaves first, Overseer, then the plans.", next = "BACK", reply = "Right order, an' I'll see ye well paid for both. Bless ye.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll take whatever pays best, Overseer.", next = "BACK", reply = "Then ye'll get paid, an' I'll no' ask. Just don't sell tae the Cauldron.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Overseer.", next = "BACK" },
       },
@@ -404,7 +404,7 @@ P:NPC {
         { id = "dw_moira_dwarf", when = { race = "Dwarf" }, text = "Moira? No' wi' my own eyes, kin, an' I know what yer King says, that she was stolen. In the mountain they said she walked in on her own feet an' married Thaurissan proper, an' I've never known which lie tae believe." },
       },
       choices = {
-        { text = "She was taken against her will. No dwarf would choose that.", next = "BACK", reply = "Maybe so, an' maybe Thaurissan's sorcerers did somethin' tae her mind. I'd no' put it past them; they did plenty tae mine.", fx = { align = { light = 1 } } },
+        { text = "She was taken against her will. No dwarf would choose that.", next = "BACK", reply = "Aye, mebbe, an' mebbe Thaurissan's sorcerers did somethin' tae her mind. I'd no' put it past them; they did plenty tae mine.", fx = { align = { light = 1 } } },
         { text = "Maybe she chose it. Princesses have their own minds.", next = "BACK", reply = "Careful sayin' that this side o' the Gorge. Ironforge would string ye up for it, an' half the Brotherhood would buy ye a drink.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Hansel.", next = "BACK" },
       },
@@ -473,7 +473,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "The Dark Irons, mostly, diggin' an' smeltin' day an' night in the Cauldron, an' the fire under Blackrock does the rest. Lolo says he can smell the earth gettin' angry, but Lolo says he can smell a lot o' things, an' I just want it quiet enough tae shut my eyes." } },
       choices = {
         { text = "Stay awake, Hansel. Rumbling ground means trouble.", next = "BACK", reply = "Aye, I'll stay awake, though my eyes won't thank ye. Lolo's always right about the smells, worse luck.", fx = { align = { order = 1 } } },
-        { text = "Let the earth grumble. Get your nap, Hansel.", next = "BACK", reply = "That's the best advice I've heard all week. Wake me if the earth explodes.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let the earth grumble. Get your nap, Hansel.", next = "BACK", reply = "Best advice I've heard all week. Wake me if the earth explodes.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -670,7 +670,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_hunter_default", text = "Dark Iron patrols out of the Cauldron, mostly, and the odd fire elemental that wanders off from wherever they boil up. A good hunter sees the dust before the army, and that's all a lookout really is, a hunter who never gets to shoot." } },
       choices = {
-        { text = "Better to watch and warn than charge in blind.", next = "BACK", reply = "That's the job, an' ye've the eyes for it, which is more than I can say. Stay an' watch wi' me a while, an' tell me what the dust is doin'.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Better to watch and warn than charge in blind.", next = "BACK", reply = "The job, aye, an' ye've the eyes for it, which is more than I can say. Stay an' watch wi' me a while, an' tell me what the dust is doin'.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better to hunt them down before they reach the ridge.", next = "BACK", reply = "Ye've never had tae watch an army come up the road, then. Hold the ridge first, an' hunt after.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -866,7 +866,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll deal with the next one too.", next = "BACK", reply = "Aye, an' I'll be listenin' for the whips when ye do. Bless ye.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "I was paid for a head. The rest isn't my concern.", next = "BACK", reply = "Fair enough, an' ye were paid well, I hope. The whips still went quiet.", fx = { align = { light = -1 } } },
+        { text = "I was paid for a head. The rest isn't my concern.", next = "BACK", reply = "Paid's paid, an' ye were paid well, I hope. The whips still went quiet.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

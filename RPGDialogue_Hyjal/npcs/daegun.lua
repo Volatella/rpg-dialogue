@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "You came back. The mountain has not finished testing you, then." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Lok'tar. It is good to see the Horde's colours this far from home." },
     { id = "g_after", when = { questDone = TODO_QUEST("Yashiro's Windwalk") }, text = "Blade-friend. Sit by my fire whenever you pass; you have earned the warmth." },
-    { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, and the wind still knows you, so sit by the fire a moment before you speak." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away}, and still the wind knows you. Sit by the fire a moment before you speak." },
     { id = "g_away_long", when = { away = 60 }, text = "You have been gone {away}, and the demons in Dae'gun did not wait for you, but I am glad you came back, for I have buried enough who did not." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown stronger since we last stood together, and I can hear it in how you move, so perhaps now you are ready to hunt beside me in Dae'gun." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The mountain speaks of what you have done for it, and I have heard it even at my fires in Dae'gun. That is a good name to carry." },
@@ -283,7 +283,7 @@ P:NPC {
         { id = "xl_default", text = "I do not hate you, warlock, though I watch you. My people learned what demons give and what they take in return, and I hope you are wiser than we were, because we were not wise at all." },
       },
       choices = {
-        { text = "I command them. If one forgets that, I remind it slowly.", next = "BACK", reply = "That is what Gul'dan's warlocks told us, too, every one of them, and I watched what they became, so forgive me if I keep my hand near my blade.", fx = { align = { light = -1 } } },
+        { text = "I command them. If one forgets that, I remind it slowly.", next = "BACK", reply = "Gul'dan's warlocks told us the same, every one of them, and I watched what they became, so forgive me if I keep my hand near my blade.", fx = { align = { light = -1 } } },
         { text = "I know the price. I'll pay it carefully.", next = "BACK", reply = "Wiser than my people were, and I will trust you a little, though the demons on this mountain will test that promise.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

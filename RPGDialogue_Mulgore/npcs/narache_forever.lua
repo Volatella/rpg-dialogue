@@ -66,7 +66,7 @@ P:NPC {
         { id = "w7_own2_l2", when = { race = "Tauren" }, text = "No. Our grandmothers said a tauren lives three lives: the calf who learns, the hunter who does, and the elder who points the way. I am in my third life now, and it is not the least of them." },
       },
       choices = {
-        { text = "That's a fine way to see it.", next = "BACK", reply = "It is the only way that lets an old bull sleep at night." },
+        { text = "That's a fine way to see it.", next = "BACK", reply = "The only way that lets an old bull sleep at night." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -111,7 +111,7 @@ P:NPC {
     druid_trade = {
       lines = { { id = "druid_trade_d", text = "A druid more than anyone, for who better knows the herbs that grow and the hides the beasts give? The old druids say that a healer who cannot gather her own leaves has only learned half her path." } },
       choices = {
-        { text = "Then I'll learn both halves.", next = "BACK", reply = "That is the spirit of the Earth Mother speaking, little one. Go well." },
+        { text = "Then I'll learn both halves.", next = "BACK", reply = "Both halves. The Earth Mother speaks in you, little one. Go well." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -129,7 +129,7 @@ P:NPC {
         { id = "c_default", text = "Choose what gives you peace in the doing, because you will do it a great many times. Some are happiest out on the plains, and others at the fire with their hands busy, and only you know which you are." },
       },
       choices = {
-        { text = "Choose whatever the tribe needs. What I want matters less.", next = "BACK", reply = "That is an old answer, and a good one, though a tired heart serves the tribe poorly. Find the work the tribe needs that you can also love, and you will do it well for many years.", fx = { align = { order = 1 } } },
+        { text = "Choose whatever the tribe needs. What I want matters less.", next = "BACK", reply = "An old answer, and a good one, though a tired heart serves the tribe poorly. Find the work the tribe needs that you can also love, and you will do it well for many years.", fx = { align = { order = 1 } } },
         { text = "Choose what calls to you. The tribe will benefit anyway.", next = "BACK", reply = "Wisely said, young one. A tauren who loves her work does it with care, and care is what the tribe needs most.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -297,7 +297,7 @@ P:NPC {
       },
       choices = {
         { text = "Take only what you need, and the land provides.", next = "BACK", reply = "My grandmother would have liked you. Leave the rest to seed, and you will be gathering here when you are as old as she was.", fx = { align = { order = 1 } } },
-        { text = "The land is wide. Take what you can carry.", next = "BACK", reply = "It is wide, and still it has edges, as my grandmother learned when the near hills went bare. Carry what you need, and let the land keep the rest.", fx = { align = { order = -1 } } },
+        { text = "The land is wide. Take what you can carry.", next = "BACK", reply = "Wide, yes, and still it has edges, as my grandmother learned when the near hills went bare. Carry what you need, and let the land keep the rest.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -333,7 +333,7 @@ P:NPC {
         { id = "bristle_thorn_d", text = "They can be cut, but they come back, and I do not like to hate a plant for growing where it was sown. The thorns did not choose the quilboar any more than the peacebloom chose me." },
       },
       choices = {
-        { text = "Even a thorn is the Earth Mother's.", next = "BACK", reply = "That is what I tell myself when I am picking them out of my hands. Thank you for saying it aloud.", fx = { align = { light = 1 } } },
+        { text = "Even a thorn is the Earth Mother's.", next = "BACK", reply = "I tell myself so when I am picking them out of my hands. Thank you for saying it aloud.", fx = { align = { light = 1 } } },
         { text = "Burn them out. Your herbs matter more than their weeds.", next = "BACK", reply = "Fire on the mesa would take more than the brambles, friend. I will keep my knife and my patience.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -379,7 +379,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Care to learn properly this time? Or have you come to waste another hide?" },
     { id = "g_default", text = "Care to learn how to take a hide from a beast properly? Or have you come for tools?" },
     { id = "g_skin", when = { profession = "Skinning" }, text = "You've been working. Did you thank them before you cut, as I taught you?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Show me your knife before you show me anything else." },
+    { id = "g_back", when = { metBefore = true }, text = "Show me your knife before you show me anything else." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
@@ -677,8 +677,8 @@ P:NPC {
         { id = "m_default", text = "I ask her leave before I swing, and I take only what I need. I think she does not mind a careful hand, though I have never heard her say so. What do you think?" },
       },
       choices = {
-        { text = "Asking is right. Respect the earth and it provides.", next = "BACK", reply = "It is good to hear that from someone so young. The old miners on the bluffs ask before every strike, and their veins have never run dry.", fx = { align = { light = 1 } } },
-        { text = "The earth is stone. Strike it and take what's there.", next = "BACK", reply = "It is stone, and stone is her bones, young one. Strike if you must, but you may find the veins run thinner for a careless miner.", fx = { align = { light = -1 } } },
+        { text = "Asking is right. Respect the earth and it provides.", next = "BACK", reply = "Good to hear that from someone so young. The old miners on the bluffs ask before every strike, and their veins have never run dry.", fx = { align = { light = 1 } } },
+        { text = "The earth is stone. Strike it and take what's there.", next = "BACK", reply = "Stone, yes, and stone is her bones, young one. Strike if you must, but you may find the veins run thinner for a careless miner.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -724,7 +724,7 @@ P:NPC {
         { id = "veins_d", text = "You have seen more stone than I have. Tell me, is it true that there are veins of silver and gold in the Barrens that simply lie in the open?" },
       },
       choices = {
-        { text = "It's true, though the quilboar guard some.", next = "BACK", reply = "Then I will stay on my mesa with my copper. It is quieter.", fx = { affinity = 1 } },
+        { text = "It's true, though the quilboar guard some.", next = "BACK", reply = "My copper and my mesa, then. I will stay with them. It is quieter.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

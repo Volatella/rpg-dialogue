@@ -47,7 +47,7 @@ P:NPC {
         { id = "q4_shadra2_l", text = "Poison for their arrows and quiet for their hunts, and lately something more, because priests from Zul'Gurub whisper that Shadra should bow to the Soulflayer. I tell the witch doctors that a loa who bows to Hakkar is eaten by him, and they do not thank me for it." },
       },
       choices = {
-        { text = "Keep warning them. Even the Witherbark deserve the truth.", next = "BACK", reply = "Then I will keep warning them, and they will keep scowling, and one day perhaps one of them will listen before the blood priests come.", fx = { align = { light = 1 } } },
+        { text = "Keep warning them. Even the Witherbark deserve the truth.", next = "BACK", reply = "Warn them I will, and they will keep scowling, and one day perhaps one of them will listen before the blood priests come.", fx = { align = { light = 1 } } },
         { text = "Let them be eaten, then. They chose their god.", next = "BACK", reply = "You speak as Jammal'an did of those who doubted him. I hope you never learn how quickly a choice like that comes back for you.", fx = { align = { light = -1 } } },
         { text = "Hakkar again. I've heard enough of him for now.", next = "BACK" },
       },

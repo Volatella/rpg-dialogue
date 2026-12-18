@@ -858,7 +858,7 @@ P:NPC {
     yleave = {
       lines = { { id = "ylv_default", text = "A steady wage and silence, which the city offered neither of. Some of my old guild think it a waste, a master clothier hemming robes in the woods. I think honest quiet work beats flattering lords. What say you?" } },
       choices = {
-        { text = "Quiet honest work. You chose well.", next = "BACK", reply = "Thank you. I'll tell my guild a stranger approves.", fx = { align = { honor = 1 } } },
+        { text = "Quiet honest work. You chose well.", next = "BACK", reply = "I'll tell my guild a stranger approves.", fx = { align = { honor = 1 } } },
         { text = "A master should go where the money is.", next = "BACK", reply = "My old master said that, and he died rich and miserable.", fx = { align = { honor = -1 } } },
       },
     },

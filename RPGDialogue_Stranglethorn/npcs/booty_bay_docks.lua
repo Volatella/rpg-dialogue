@@ -14,10 +14,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, youngster! Pull up a crate, then; the snappers are biting, and I've been saving the good spot for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey there, youngster! Pull up a crate, then; the snappers are biting, and I've been saving the good spot for you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on my pier, are you? Keep your shadow off the water and your voice down, youngster, because the fish don't like you either." },
     { id = "g_default", text = "Mind the line, youngster, and keep your shadow off the water; you'll scare the snappers." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Pull up a crate, then, and hush while I've got a nibble." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello there. Pull up a crate, then, and hush while I've got a nibble." },
   },
 
   notice = {
@@ -115,7 +115,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "That it's too old and too smelly, same as me, and still better than whatever the youngsters are throwing. I've fished this bay since before the goblins came, friend, and the fish have changed a sight less than the town has." } },
       choices = {
-        { text = "Then you've fished it gently. Keep taking only what you need.", next = "BACK", reply = "That's the old way, and it's kept me and the bay fed for sixty years. Glad to hear somebody else remembers it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then you've fished it gently. Keep taking only what you need.", next = "BACK", reply = "The old way, that, and it's kept me and the bay fed for sixty years. Glad to hear somebody else remembers it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A good fisherman takes what bites. The sea's big enough.", next = "BACK", reply = "Big enough, aye, till the day it isn't. Take what bites, kid, but keep an eye on how many bite tomorrow.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll crowd the best spot before anyone else gets there.", next = "BACK", reply = "Winning's nice, kid, but I've seen a hundred winners and remembered maybe three. Fish well, and the winning takes care of itself.", fx = { align = { honor = -1 } } },
-        { text = "I'll find my own spot and leave the others theirs.", next = "BACK", reply = "That's the spirit I like on my dock. Fair fishing's the only kind that's worth the bragging afterward.", fx = { align = { honor = 1 } } },
+        { text = "I'll find my own spot and leave the others theirs.", next = "BACK", reply = "I like that kind of thinking on my dock. Fair fishing's the only kind that's worth the bragging afterward.", fx = { align = { honor = 1 } } },
         { text = "I'll remember that, thanks.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
         { id = "ba_default", text = "Anybody the Baron lets through the gate, and the Baron lets in anybody with coin. Booty Bay doesn't care if your money's Horde or Alliance, buddy, so long as it's gold, and neither do I." },
       },
       choices = {
-        { text = "Fair trade is fair trade.", next = "BACK", reply = "That's the Booty Bay creed right there, pal. Coin's coin, and the Baron's gate makes everybody a customer.", fx = { align = { order = -1 } } },
+        { text = "Fair trade is fair trade.", next = "BACK", reply = "Booty Bay creed, pal, right there. Coin's coin, and the Baron's gate makes everybody a customer.", fx = { align = { order = -1 } } },
         { text = "Some folk shouldn't be armed.", next = "BACK", reply = "Shouldn't, maybe, but the Baron decides who comes in, and I just sell to whoever walks past. You want to stop them, talk to him.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -465,7 +465,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. You're one of the few in this town who knows a bow's worth more than all that noise on the docks." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. The bows are on the rack, friend, and you can choose one without my help." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome. The bows are on the rack, friend, and you can choose one without my help." },
     { id = "g_default", text = "Bows, crossbows and arrows, friend. Quiet weapons, for a loud town." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Still shooting straight, I hope?" },
   },
@@ -548,7 +548,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Honest work in a dishonest town, that's why. The hunters who come through here need bows that won't fail them, and better they buy one from me than from some goblin who glues the joints. Most days, I find that worth the damp." } },
       choices = {
-        { text = "Honest work in a crooked place matters. Keep at it.", next = "BACK", reply = "Thank you, I needed to hear that today. Some weeks the goblins make me wonder why I bother.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Honest work in a crooked place matters. Keep at it.", next = "BACK", reply = "I needed to hear that today. Some weeks the goblins make me wonder why I bother.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Glue's cheaper. You'd earn more cutting corners like the rest.", next = "BACK", reply = "I would, and then the hunters would die in the jungle, and I'd sleep badly. Let the others cut corners, I'll keep mine square.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -558,7 +558,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Faith in the Light, no, but faith in people, yes, very hard some days, because I've watched good sailors sell their friends for the price of a drink. Still, every so often a hunter comes back to thank me for a bow that saved his life, and that does me for another month." } },
       choices = {
         { text = "People surprise you. Keep a little faith in them.", next = "BACK", reply = "I try, and some days they reward it, which is more than I'd say for the Bloodsail. Thank you for the reminder, friend.", fx = { align = { light = 1 } } },
-        { text = "Trust the bow, not the buyer. That's wisdom here.", next = "BACK", reply = "That's the safe way here, and maybe the wise one. Still, I'd like to think a good bow makes a better man of whoever buys it.", fx = { align = { light = -1 } } },
+        { text = "Trust the bow, not the buyer. That's wisdom here.", next = "BACK", reply = "Safe enough here, and maybe the wise one. Still, I'd like to think a good bow makes a better man of whoever buys it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

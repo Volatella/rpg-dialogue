@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend! Come, come, and mind the wires; I've a new machine I'm burstin' tae show ye." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Don't touch anythin', and that includes me." },
     { id = "g_tinker", text = "Mind the wires, {g:lad|lass}, and don't touch anything that's humming, especially if it's humming at ye." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I've made adjustments since ye were last here, and only one of them caught fire, which is better odds than most Ironforge workshops." },
+    { id = "g_back", when = { metBefore = true }, text = "There ye are! Good, I've made adjustments since ye were last here, and only one of them caught fire, which is better odds than most Ironforge workshops." },
     { id = "g_blaster", when = { questActive = TODO_QUEST("The Restless Souls") }, text = "Use the blaster on the ghosts in the streets, and then again on what comes out of them. Compassion, mind, not target practice." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}? I hadn't noticed, I've been elbow-deep in a coil, but by my beard I'm glad to see ye all the same." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened up since I first handed you that blaster. Don't harden all the way through, though; that's how you end up like the Crusade." },

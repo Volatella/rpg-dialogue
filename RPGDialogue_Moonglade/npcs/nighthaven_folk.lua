@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_shelves", text = "So many bookshelves, and so little time. Can I help you, or can you help me?" },
     { id = "g_chitin", when = { questActive = TODO_QUEST("Uncovering Past Secrets") }, text = "The chitin's coming along, slowly. Go and see Rabine, and come back to me later." },
     { id = "g_book", when = { questDone = TODO_QUEST("Under the Chitin Was...") }, text = "Still reading it! Still reading it, and it's still marvelous." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, have you? I hadn't noticed, but then I hadn't noticed I'd lost my quill either." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away}, have you? I hadn't noticed, but then I hadn't noticed I'd lost my quill either." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You look much more formidable than you did. Has someone been writing you a better chapter?" },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The druids have been saying nice things about you, which is rare; they mostly say nice things about trees." },
   },
@@ -294,7 +294,7 @@ P:NPC {
       },
       choices = {
         { text = "It's mercy. Every year, a little more peace.", next = "BACK", reply = "I hope you're right, and it's a comfort to hear it from someone who isn't my sister. Each year I'll try to think of it that way.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "It's cruelty. He should be allowed to die.", next = "BACK", reply = "That is what keeps me awake, friend, and I won't pretend you're wrong. But it isn't ours to decide, I think, only to carry gently.", fx = { align = { light = -1 } } },
+        { text = "It's cruelty. He should be allowed to die.", next = "BACK", reply = "It keeps me awake too, friend, and I won't pretend you're wrong. But it isn't ours to decide, I think, only to carry gently.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -768,7 +768,7 @@ P:NPC {
         { id = "th_default", text = "Some days it is. Then I remember the mountain, where orc and elf fought the Legion side by side, and I think that if we could do it then, I can do it here." },
       },
       choices = {
-        { text = "That peace is worth keeping, Faustron.", next = "BACK", reply = "Good, and I'll keep it, as long as the elves keep theirs. Hyjal taught us both what the Legion does to a divided world.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That peace is worth keeping, Faustron.", next = "BACK", reply = "I'll keep it, as long as the elves keep theirs. Hyjal taught us both what the Legion does to a divided world.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The night elves would break it if they dared.", next = "BACK", reply = "They might, and so might some of ours, but not today and not here. I'll keep my word until someone else breaks theirs.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

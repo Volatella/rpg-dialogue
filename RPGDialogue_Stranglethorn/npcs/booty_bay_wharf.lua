@@ -238,7 +238,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Chum! There you are, and welcome! I saved you the freshest catch of the day, and I only argued with it a little bit." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my stall, chum. The fish are fresh, the prices ain't friendly, and neither am I today, so buy or shove off." },
     { id = "g_default", text = "Fish, chum, fresh this morning, and if it ain't fresh it's cured, and if it ain't cured it's bait. What'll it be?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, chum? You buyin' this time, or just standin' in my smell for free?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, chum. You buyin' this time, or just standin' in my smell for free?" },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, chum, and the catch has gone up two coppers a pound while you were out. Don't look at me, look at the sharks." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? Fish don't care what flag you fly, chum, and neither do I, so long as your coin don't smell worse than my stock." },
   },
@@ -417,7 +417,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, sweetheart! Come on down, mind the board, and tell me you've kept your line wet like I taught ya." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hiya, sweetheart! Come on down, mind the board, and tell me you've kept your line wet like I taught ya." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on my dock? Don't whistle on my dock, and don't waste my time, sweetheart, because patience costs extra today." },
     { id = "g_default", text = "Come on down, sweetheart, mind the loose board, and don't whistle on my dock, because whistling scares off the luck." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, sweetheart! Did you keep your line wet and your thumbs crossed, like I told ya?" },
@@ -484,7 +484,7 @@ P:NPC {
       big = true,
       lines = { { id = "lt_default", text = "All right, since you asked so nicely: keep the first fish you catch in a day and throw back the second, every time. Heming throws back the first one, and we've argued about it for fifteen years, sweetheart, and neither of us has ever gone hungry." } },
       choices = {
-        { text = "Old customs keep the sea honest. Keep yours.", next = "BACK", reply = "That's the spirit, sweetheart, and the sea'll thank you for it. Heming laughs at me, but my nets have never once come up empty.", fx = { align = { order = 1 } } },
+        { text = "Old customs keep the sea honest. Keep yours.", next = "BACK", reply = "Good on ya, sweetheart, and the sea'll thank you for it. Heming laughs at me, but my nets have never once come up empty.", fx = { align = { order = 1 } } },
         { text = "I'll keep every fish that bites, thanks.", next = "BACK", reply = "Suit yourself, sweetheart, but don't come cryin' to me when the sea decides you've had your share. She keeps her own ledger, and she always collects.", fx = { align = { order = -1 } } },
         { text = "I suspect you're both right.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
@@ -515,7 +515,7 @@ P:NPC {
       lines = { { id = "ld_default", text = "Sure it is, sweetheart, and I've caught more fish than anybody on this dock but Heming, so you tell me which part of it isn't working. The way I see it, you can trust a habit that's fed ya for years, or you can trust somebody who just walked up and called it silly." } },
       choices = {
         { text = "A good habit is worth trusting, whatever the reason.", next = "BACK", reply = "Now you're fishin' like a pro, sweetheart. Doesn't matter if it's luck or sense, so long as it puts dinner on the line.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "I'll trust skill, not charms. Luck is for gamblers.", next = "BACK", reply = "Fair enough for a gambler's town, sweetheart, but even the gamblers in this port carry a lucky coin. Skill catches fish, and luck decides which ones.", fx = { align = { order = -1 } } },
+        { text = "I'll trust skill, not charms. Luck is for gamblers.", next = "BACK", reply = "Suit yourself, sweetheart, but even the gamblers in this port carry a lucky coin. Skill catches fish, and luck decides which ones.", fx = { align = { order = -1 } } },
         { text = "I'll keep an open mind about the whistling.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -738,7 +738,7 @@ P:NPC {
       big = true,
       lines = { { id = "ph_default", text = "You could, boss, and the Baron'd thank ya, but I'd rather she was caught and carried back up the jungle than skinned on the dock. She's just a cat doin' what cats do, and it ain't her fault we hung the snacks out on balconies." } },
       choices = {
-        { text = "Then I'd carry her back alive. She's done no real harm.", next = "BACK", reply = "That's a good heart, boss, and the Baron'll grumble but he'll pay. Carry her gentle, she bites when she's scared and she's always scared.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Then I'd carry her back alive. She's done no real harm.", next = "BACK", reply = "Good heart, boss, and the Baron'll grumble but he'll pay. Carry her gentle, she bites when she's scared and she's always scared.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A beast that hunts in town has to die.", next = "BACK", reply = "Ain't her fault the town's built on her huntin' ground, boss. You do what you gotta, but don't expect me to come watch.", fx = { align = { light = -1 } } },
         { text = "I'll leave that to the Baron.", next = "BACK" },
       },
@@ -911,7 +911,7 @@ P:NPC {
       big = true,
       lines = { { id = "rf_default", text = "Unfair? Pal, it's the nicest thing we do for ya. The day the Cartel opens it up to everybody, I'll have half of Stormwind on my pad and a queue of chickens all the way to Gadgetzan." } },
       choices = {
-        { text = "Rules keep people safe. Keep it closed.", next = "BACK", reply = "Thank you, pal, that's the voice of reason right there. Nobody wants to share a pad with a queue of chickens, trust me.", fx = { align = { order = 1 } } },
+        { text = "Rules keep people safe. Keep it closed.", next = "BACK", reply = "Now that's the voice of reason, pal. Nobody wants to share a pad with a queue of chickens, trust me.", fx = { align = { order = 1 } } },
         { text = "Let anyone use it who's willing to sign.", next = "BACK", reply = "Sure, and then you can clean up after the chickens, pal. I like the idea, I just don't like the mess, and the Cartel likes the mess even less.", fx = { align = { order = -1 } } },
         { text = "A queue of chickens. I'd pay to see that.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
       },
@@ -943,7 +943,7 @@ P:NPC {
       lines = { { id = "os_default", text = "Stealin', borrowing, it's all the same in engineering, pal, everybody builds on everybody. I took his idea for the cooling fins, he took my idea for the waiver, and if either of us ever builds somethin' that works perfect, the other one's gonna be furious." } },
       choices = {
         { text = "Stealing ideas is still stealing. Credit him.", next = "BACK", reply = "Credit him? Pal, then I'd have to credit his teacher and his teacher's teacher, and the whole transporter'd be covered in gnome names. I'll buy him a drink, though.", fx = { align = { honor = 1 } } },
-        { text = "Ideas are free, so take whatever works.", next = "BACK", reply = "That's the spirit, pal, that's engineering! You take the fins, you take the waiver, and the only thing you don't take is the blame.", fx = { align = { honor = -1 } } },
+        { text = "Ideas are free, so take whatever works.", next = "BACK", reply = "Now you're thinkin' like an engineer, pal! You take the fins, you take the waiver, and the only thing you don't take is the blame.", fx = { align = { honor = -1 } } },
         { text = "So you two are friends, really.", next = "BACK", fx = { affinity = 1 } },
       },
     },

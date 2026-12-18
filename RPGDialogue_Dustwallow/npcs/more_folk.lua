@@ -125,7 +125,7 @@ P:NPC {
     name = {
       lines = { { id = "na_default", text = "Ha! You're quicker than the soldiers at North Point, and they named me. It's the bog, mostly, and the leaves, which smell worse than they taste, and maybe a little bit me, if I'm honest." } },
       choices = {
-        { text = "Well, I've smelled worse.", next = "BACK", reply = "That's the kindest thing anyone's said to me all month. I'll tell Morgan you said so.", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Well, I've smelled worse.", next = "BACK", reply = "Kindest thing anyone's said to me all month! I'll tell Morgan you said so.", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Stand downwind, then.", next = "BACK", reply = "I've been standing downwind of everyone for a year. The raptors still find me, so I don't think it's working.", fx = { trait = { witty = 1 } } },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the marsh, and I'm not even sorry to see you. Don't tell Vimes, mind; he'll think I've gone soft." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've cooperated, haven't I? So whatever Vimes wants now, he can come and ask me himself." },
     { id = "g_default", text = "Put that away, will you? I said we'd cooperate, and I meant it, more or less." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Vimes must have run out of errands for the rest of his lackeys." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Vimes must have run out of errands for the rest of his lackeys." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Deserters") }, text = "Did Vimes send you? Couldn't do his dirty work himself, could he?" },
   },
   notice = {
@@ -516,7 +516,7 @@ P:NPC {
     sea2 = {
       lines = { { id = "se2_default", text = "Twice it tried to drown me, and it never once paid on time. On dry land, the worst a man can do is cheat me, and I can see that coming. Mostly." } },
       choices = {
-        { text = "I'm a rogue. I can see it coming too.", next = "BACK", reply = "Then we understand each other, and I'll be counting my fingers after we shake.", when = { class = "ROGUE" } },
+        { text = "I'm a rogue. I can see it coming too.", next = "BACK", reply = "We understand each other, and I'll be counting my fingers after we shake.", when = { class = "ROGUE" } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
@@ -569,8 +569,8 @@ P:NPC {
         { id = "h_again2", text = "The grey's listening too." },
       },
       choices = {
-        { text = "Careful breeding makes the finest horses.", next = "BACK", reply = "It does! Years of work, and worth every one.", fx = { align = { order = 1 } } },
-        { text = "A horse is a horse. Just pick one.", next = "BACK", reply = "Then go and pick one elsewhere.", fx = { align = { order = -1 } } },
+        { text = "Careful breeding makes the finest horses.", next = "BACK", reply = "Years of work, and worth every one!", fx = { align = { order = 1 } } },
+        { text = "A horse is a horse. Just pick one.", next = "BACK", reply = "Pick one elsewhere, then.", fx = { align = { order = -1 } } },
         { text = "Show me the horses.", next = "BUSINESS" },
         { text = "How do you keep horses healthy in a swamp?", next = "swamp" },
         { text = "You only sell to Stormwind's friends?", next = "rule" },
@@ -655,7 +655,7 @@ P:NPC {
       lines = { { id = "fv_default", text = "The grey gelding at the end, there, with the white sock. He's not the fastest and he's not the prettiest, but he's never once thrown a rider, and he'll stand still in a thunderstorm while the others are trying to climb the fence." } },
       choices = {
         { text = "Why isn't he for sale?", next = "favourite2" },
-        { text = "Calm matters more than speed, sometimes.", next = "BACK", reply = "It does, which is why I've priced him so high that nobody's bought him. The stable lads say it's because I'm a soft old fool, and they may be right." },
+        { text = "Calm matters more than speed, sometimes.", next = "BACK", reply = "Aye, which is why I've priced him so high that nobody's bought him. The stable lads say it's because I'm a soft old fool, and they may be right." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -801,7 +801,7 @@ P:NPC {
       big = true,
       lines = { { id = "fo_default", text = "A beast never lies about how it feels, and it doesn't leave without paying. Some owners treat their companions like baggage, though, and those I could do without." } },
       choices = {
-        { text = "A companion deserves the same care as a friend.", next = "BACK", reply = "That's how I see it. You'd be welcome at my stables any day.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "A companion deserves the same care as a friend.", next = "BACK", reply = "You'd be welcome at my stables any day, with a heart like that.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A beast is a tool. Feed it and use it.", next = "BACK", reply = "Then I'll feed it for you, and use a bit more care than you would. That's my job, I suppose.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1285,7 +1285,7 @@ P:NPC {
     ev_lordaeron = {
       lines = { { id = "evl_default", text = "Ah, you'll know why I drill them till their arms shake, because you saw what happened to the ones who weren't ready when the plague came. Which garrison were you, or would you rather not say?" } },
       choices = {
-        { text = "I'd rather not say, Captain.", next = "BACK", reply = "Fair enough. Most of us would rather not. Welcome to Theramore, soldier.", fx = { affinity = 1, trait = { cautious = 1 } } },
+        { text = "I'd rather not say, Captain.", next = "BACK", reply = "Most of us would rather not. Welcome to Theramore, soldier.", fx = { affinity = 1, trait = { cautious = 1 } } },
         { text = "Andorhal, before it fell.", next = "BACK", reply = "Light keep you. I'll not ask more than that, and I'll not forget it.", fx = { affinity = 2 } },
       },
     },
@@ -1339,8 +1339,8 @@ P:NPC {
         { id = "drill_default", text = "I've heard that from every brawler who ever picked up a sword. Chaos is exactly when a man does what his body has done a thousand times before, and so I decide beforehand what that will be." },
       },
       choices = {
-        { text = "You're right. Discipline holds when courage runs out.", next = "BACK", reply = "It does. I've watched it hold, with nothing else left standing.", fx = { align = { order = 1 } } },
-        { text = "Instinct wins fights. Drill only makes men predictable.", next = "BACK", reply = "Then I hope your instincts are very good. I've buried a great many who trusted theirs.", fx = { align = { order = -1 } } },
+        { text = "You're right. Discipline holds when courage runs out.", next = "BACK", reply = "I've watched it hold, with nothing else left standing.", fx = { align = { order = 1 } } },
+        { text = "Instinct wins fights. Drill only makes men predictable.", next = "BACK", reply = "Your instincts had better be very good. I've buried a great many who trusted theirs.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1601,7 +1601,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes, yes, what is it? Speak while I watch this colour; if it turns blue, we both step back." },
       },
       choices = {
-        { text = "Careful work makes good potions.", next = "BACK", reply = "It does! You'd make a fine alchemist.", fx = { align = { order = 1 } } },
+        { text = "Careful work makes good potions.", next = "BACK", reply = "Oh, you'd make a fine alchemist!", fx = { align = { order = 1 } } },
         { text = "Alchemy is mostly guesswork.", next = "BACK", reply = "Then guess somewhere else, please.", fx = { align = { order = -1 } } },
         { text = "Teach me alchemy.", next = "BUSINESS", when = { faction = "Alliance" } },
         { text = "What does the marsh give an alchemist?", next = "marsh" },
@@ -1630,7 +1630,7 @@ P:NPC {
         { id = "w7_now2_l2", when = { profession = "Alchemy" }, text = "Mint and honey, which held, and a red wine, which did not. You'll know the trouble: anything sweet fights the liferoot. I'm trying a cold infusion next, if you care to compare notes." },
       },
       choices = {
-        { text = "Mint and honey sounds promising.", next = "BACK", reply = "It does! I'll give the next batch to Doctor VanHowzen, out of spite." },
+        { text = "Mint and honey sounds promising.", next = "BACK", reply = "Doesn't it? I'll give the next batch to Doctor VanHowzen, out of spite." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1758,7 +1758,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. The seedlings are cheerful today. Perhaps they like you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the pots. They're sulking, and so am I." },
     { id = "g_default", text = "Good day to you. Mind the pots by the door, for they're seedlings, and they're sulking about the salt air." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again, and with mud to the knee. You've been out picking, haven't you?" },
+    { id = "g_2", when = { metBefore = true }, text = "Mud to the knee, I see. You've been out picking, haven't you?" },
   },
   notice = {
     { id = "n_1", cat = "craft", when = { profession = "Herbalism" },
@@ -1782,7 +1782,7 @@ P:NPC {
       },
       choices = {
         { text = "Gathering without harming the plant is the true art.", next = "BACK", reply = "You'd be surprised how few people see it. Take a leaf, leave the root, and the marsh will give again next season.", fx = { align = { light = 1 } } },
-        { text = "Pull the whole plant. It's quicker.", next = "BACK", reply = "Then it won't grow back. Mind the pots.", fx = { align = { light = -1 } } },
+        { text = "Pull the whole plant. It's quicker.", next = "BACK", reply = "It won't grow back, you know. Mind the pots.", fx = { align = { light = -1 } } },
         { text = "Teach me herbalism.", next = "BUSINESS", when = { faction = "Alliance" } },
         { text = "What's worth picking in the marsh?", next = "picking" },
         { text = "The guards say you go out alone.", next = "alone" },
@@ -1928,7 +1928,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "What'll it be, friend? First one's on me today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "What'll it be? Wipe your boots." },
     { id = "g_default", text = "What'll it be? And wipe your boots, please, because I've only just swept the marsh out." },
-    { id = "g_2", when = { metBefore = true }, text = "Back again. The usual, or have you got brave since last time?" },
+    { id = "g_2", when = { metBefore = true }, text = "Evening, love. The usual, or have you got brave since last time?" },
   },
   notice = {
     { id = "n_1", cat = "drink", when = { race = "Dwarf" },
@@ -1951,7 +1951,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes? Ask before the watch changes and the rush comes in." },
       },
       choices = {
-        { text = "A good bar keeps the soldiers happy.", next = "BACK", reply = "It does. Janene doesn't think so, but she's wrong.", fx = { align = { light = 1 } } },
+        { text = "A good bar keeps the soldiers happy.", next = "BACK", reply = "Janene doesn't think so, but she's wrong.", fx = { align = { light = 1 } } },
         { text = "Drinking makes soldiers lazy.", next = "BACK", reply = "Then don't drink. Wipe your boots.", fx = { align = { light = -1 } } },
         { text = "Pour me something.", next = "BUSINESS" },
         { text = "What do the soldiers talk about in here?", next = "talk" },
@@ -2221,7 +2221,7 @@ P:NPC {
       },
       choices = {
         { text = "Respect the spirits. They were here before us.", next = "BACK", reply = "That's right, mon. You be a guest in dis swamp, same as Balai.", fx = { align = { light = 1 } } },
-        { text = "Words are wind. The potion cured them.", next = "BACK", reply = "Maybe so. Ya be welcome to try de marsh widout de words, and tell me how it goes.", fx = { align = { light = -1 } } },
+        { text = "Words are wind. The potion cured them.", next = "BACK", reply = "Wind, eh? Ya be welcome to try de marsh widout de words, and tell me how it goes.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2802,7 +2802,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite repeat customer, back again! Pal, the outpost's practically a city with you on the books." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the stakes and don't step on the future waterworks, pal, because I'm in no mood today." },
     { id = "g_default", text = "A customer, out here! Come in, pal, come in, and mind the stake with the red rag, because that's the future warehouse." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, friend? Good, good, repeat business is the backbone of any outpost, even one that's mostly tents." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, friend, hey! Good, good, repeat business is the backbone of any outpost, even one that's mostly tents." },
     { id = "g_goreclaw", when = { questActive = TODO_QUEST("WANTED: Goreclaw the Ravenous") }, text = "Is that raptor dead yet? No? Then go and make it dead, pal, because every day it lives costs me another engineer's worth of worry." },
     { id = "g_goreclaw_done", when = { questDone = TODO_QUEST("WANTED: Goreclaw the Ravenous") }, text = "The raptor-slayer returns! The crew still talk about you, buddy, and they talk about you a lot more fondly than they talk about me." },
   },

@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your feet are where I told you to put them. Good; come to the bar, and let's see if your shield arm has caught up." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your feet are where I told you to put them. Good; come to the bar, and let's see if your shield arm has caught up." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for another beating? Feet apart, shield up, and no back talk, because I've less patience for you than I have for a lazy stance." },
     { id = "g_drill", text = "Feet apart, shield up, and stop leaning on the bar; dead knees don't lock the way living ones did. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Good. The ones who stop coming back are usually the ones who stopped getting up." },
@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "A fair trade. Let me ask you something else, drillmaster.", next = "BACK" },
-        { text = "Better windows than heads.", next = "BACK", reply = "That's the first sensible thing anyone's said in my yard today, and I'm stealing it for the recruits." },
+        { text = "Better windows than heads.", next = "BACK", reply = "First sensible thing anyone's said in my yard today, and I'm stealing it for the recruits." },
       },
     },
     x3_weapon = {
@@ -137,7 +137,7 @@ P:NPC {
       big = true,
       lines = { { id = "gl_default", text = "You make a new one with whoever's left. Lordaeron's lines all broke, and here we are anyway, still arguing over who holds the left flank." } },
       choices = {
-        { text = "Then I'll hold the line, whatever's left of it.", next = "BACK", reply = "That's the right answer, and I've heard it from fewer recruits than you'd hope. Hold it until there's nobody left to hold it with, and then hold it a little longer.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll hold the line, whatever's left of it.", next = "BACK", reply = "Right answer, and I've heard it from fewer recruits than you'd hope. Hold it until there's nobody left to hold it with, and then hold it a little longer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Or you survive by running first. That works too.", next = "BACK", reply = "It works until the day there's nowhere left to run, and in Lordaeron that day came quicker than anyone expected. I'd rather you learned that here than in the Plaguelands.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

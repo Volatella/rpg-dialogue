@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face worth downin' tools for! Come and see the new wall, {g:lad|lass}; ye're one of the few who'll appreciate it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye've come back, have ye? Stand clear of my mortar, then, and keep yer opinions to yerself." },
     { id = "g_wall", text = "Don't lean on that, {g:lad|lass}, it's still setting. Lean on the old bit; it's held through worse than you." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Grab a trowel if ye're staying, I've no use for spectators." },
+    { id = "g_back", when = { metBefore = true }, text = "Visitin' again? Grab a trowel if ye're staying, I've no use for spectators." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, and I've repointed the whole north face in that time. Go and look; I'll wait." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye've filled out since I first saw ye wandering round my scaffolds. Built solid now, like a good wall." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk round the keep say ye've been pulling your weight. That's the only praise a mason gives, so take it." },

@@ -17,8 +17,8 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. At your service, and gladly; I'll even lean on the railing for you." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "At your service, I suppose, though I'd rather not be." },
     { id = "g_landing", text = "Markel Smythe, at your service, so long as your service doesn't involve me going over this railing. What can I do for you?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and with all your limbs! I was half expecting to witness your will the next time we met." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the jungle road eats people for less. I'm glad to see you up these stairs again, friend." },
+    { id = "g_back", when = { metBefore = true }, text = "All your limbs still attached! I was half expecting to witness your will the next time we met." },
+    { id = "g_away", when = { away = 14 }, text = "The jungle road eats people for less than {away} out of sight. I'm glad to see you up these stairs again, friend." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde colors on the upper landing, and nobody's drawn steel yet. That's Booty Bay for you, and it's why I stay." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Someone down on the docks says you sold them a story that didn't hold water. I'd have liked to be there, because I enjoy a good lie the way other men enjoy a good fire." },
     { id = "g_word_helped", when = { word = "helped" }, text = "Word on the landing is that you did someone in the Bay a good turn. I'll note it down, because good turns are rarer in this port than gold teeth." },
@@ -68,7 +68,7 @@ P:NPC {
         { id = "h_again3", text = "Nobody will need a witness until the evening ships come in, so I'm yours till then." },
       },
       choices = {
-        { text = "A witness should tell what he saw, even when the Baron frowns.", next = "BACK", reply = "That's the whole of my trade, friend, an honest pair of eyes. The day I lie for the Baron is the day nobody needs me.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A witness should tell what he saw, even when the Baron frowns.", next = "BACK", reply = "The whole of my trade, friend, an honest pair of eyes. The day I lie for the Baron is the day nobody needs me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Every witness has a price; name yours and grow rich.", next = "BACK", reply = "Oh, they've tried, believe me, with gold and with knives. A bought witness is only worth one wager, and I'd like to last longer.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's a human doing in a goblin port?", next = "salvage" },
         { text = "A sworn witness? What does that mean here?", next = "work" },
@@ -355,7 +355,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpr_default", text = "Often enough, because people forget a witness is a man and not a piece of furniture. I carry a fair few secrets that ought to have gone to a priest, and some nights they sit heavier than the book under my bed." } },
       choices = {
-        { text = "Then let the Light carry them with you.", next = "BACK", reply = "That's a comfort I haven't had in a long while, and I'll take it gladly. Heavy things are lighter when someone else believes they can be carried.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then let the Light carry them with you.", next = "BACK", reply = "A comfort I haven't had in a long while, and I'll take it gladly. Heavy things are lighter when someone else believes they can be carried.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Secrets are coin here. Keep them close and spend wisely.", next = "BACK", reply = "You talk like a goblin, which in this town is a compliment. I'll not spend them, though, because a witness who trades secrets doesn't stay a witness long.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -365,7 +365,7 @@ P:NPC {
       lines = { { id = "xm_default", text = "Once, at a wager over a cargo count, a mage made forty crates look like sixty. He'd done fine work on the crates, but he forgot about their reflections in the water, and I counted those instead." } },
       choices = {
         { text = "Magic should never be used to cheat an honest bargain.", next = "BACK", reply = "I said much the same to the man he'd fooled, who agreed rather more loudly. A bargain's the one thing in this town everybody has to be able to trust.", fx = { align = { honor = 1 } } },
-        { text = "If he'd been better at it, he'd have earned it.", next = "BACK", reply = "That's the Booty Bay answer, and half the dock would cheer you for it. Still, I'm paid to catch cheats, so I'm glad he wasn't better.", fx = { align = { honor = -1 } } },
+        { text = "If he'd been better at it, he'd have earned it.", next = "BACK", reply = "Booty Bay's answer, and half the dock would cheer you for it. Still, I'm paid to catch cheats, so I'm glad he wasn't better.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -391,7 +391,7 @@ P:NPC {
       big = true,
       lines = { { id = "xd_default", text = "I haven't been past the tunnel gate in years, but I hear it every night, the howling and the screaming of birds I can't name. The goblins say the jungle's just a warehouse with teeth, and some nights I think it's the jungle that's doing the counting." } },
       choices = {
-        { text = "A town needs its walls. Keep the jungle on its side.", next = "BACK", reply = "That's the goblin view, and I've no quarrel with it when the howling starts. Walls are the reason I'm still alive to complain about the noise.", fx = { align = { order = 1 } } },
+        { text = "A town needs its walls. Keep the jungle on its side.", next = "BACK", reply = "The goblins would agree, and I've no quarrel with it when the howling starts. Walls are the reason I'm still alive to complain about the noise.", fx = { align = { order = 1 } } },
         { text = "The jungle's law is older than the Cartel's.", next = "BACK", reply = "Older, maybe, and louder by a long way. I'll take the Cartel's law over a tiger's, though, since the Cartel at least lets you appeal.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

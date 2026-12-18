@@ -131,7 +131,7 @@ P:Pool {
       },
       choices = {
         { text = "Smart. Neutral ground makes the best profit.", next = "BACK", reply = "Now you're talkin' my language, pal, because a neutral town is a town where nobody burns the ledger. Spread the word, and spread it to both sides.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "Sooner or later, everyone has to choose a side.", next = "BACK", reply = "Maybe so, but the day Gadgetzan picks one is the day the other side stops buying, and I don't plan on bein' here for that invoice.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "Sooner or later, everyone has to choose a side.", next = "BACK", reply = "Sure, sure, but the day Gadgetzan picks one is the day the other side stops buying, and I don't plan on bein' here for that invoice.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "Has anyone ever tested that?", next = "neutral_test" },
       },
     },

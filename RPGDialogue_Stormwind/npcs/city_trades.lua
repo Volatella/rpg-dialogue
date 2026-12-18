@@ -24,7 +24,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Faintly, if at all. The earth here is fenced and trimmed, and I suspect your spirits would find it as quiet as I do." } },
       choices = {
         { text = "The knowledge of herbs should be learned slowly, season by season.", next = "BACK", reply = "Yes, as the druids learned it, one turning of the moon at a time.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Strip the field bare; there's always more growing somewhere.", next = "BACK", reply = "That is the thinking of the loggers in Ashenvale, and the forest weeps for it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Strip the field bare; there's always more growing somewhere.", next = "BACK", reply = "The loggers in Ashenvale think so, and the forest weeps for it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Even trimmed earth deserves care and respect, Tannysa.", next = "BACK", reply = "You are kind to say so. I tend these beds as gently as I would a grove, and some mornings they almost answer.", fx = { align = { order = 1 } } },
         { text = "Tidy gardens are dead gardens. Let them grow wild.", next = "BACK", reply = "They would, and the gardeners would weep, and the nobles would summon the guard. I let them grow a little wild where nobody looks.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -37,7 +37,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Some do, the gentler ones, and the peacebloom in my basket has closed every petal since your servant came near it. My people learned long ago what the Legion's touch does to growing things, and I will teach you herbs, but I'll ask you to send that thing well beyond the path first." },
       },
       choices = {
-        { text = "Then I'll keep to the path, Tannysa, and your plants be.", next = "BACK", reply = "Thank you. They will open again once you have passed, and I will not have to coax them.", fx = { align = { light = 1 } } },
+        { text = "Then I'll keep to the path, Tannysa, and your plants be.", next = "BACK", reply = "That is kind. They will open again once you have passed, and I will not have to coax them.", fx = { align = { light = 1 } } },
         { text = "Your plants will have to grow used to me.", next = "BACK", reply = "Perhaps they will, in a hundred years or so. I would rather not ask them to.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Tannysa.", next = "BACK" },
       },
@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Several, and you know it already, I think, because your kind always asks that before anything else. I teach which leaves kill so that people know what to avoid, and what they do with that knowledge rests on their own hearts." } },
       choices = {
         { text = "Then I'll use what I learn to heal, not to harm.", next = "BACK", reply = "You are welcome in my garden, and I will teach you gladly. Few who ask about poisons say that.", fx = { align = { light = 1 } } },
-        { text = "Knowledge of poison is a weapon like any other.", next = "BACK", reply = "That is why I teach it carefully. A weapon in a careless hand is how forests burn.", fx = { align = { light = -1 } } },
+        { text = "Knowledge of poison is a weapon like any other.", next = "BACK", reply = "And so I teach it carefully. A weapon in a careless hand is how forests burn.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -64,7 +64,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "We learned that it hungers, and that those who feed it are one day fed upon, and so the kaldorei turned from it after the Sundering. I do not ask you to give it up, but I ask you to remember the price." } },
       choices = {
-        { text = "I'll remember the price, Tannysa, and wield it carefully.", next = "BACK", reply = "That is all I ask. Remember it when the hunger comes, because it will.", fx = { align = { light = 1 } } },
+        { text = "I'll remember the price, Tannysa, and wield it carefully.", next = "BACK", reply = "It is all I ask. Remember it when the hunger comes, because it will.", fx = { align = { light = 1 } } },
         { text = "The price was your people's, Tannysa. I'll take my chances.", next = "BACK", reply = "The Highborne took that chance, and then there was no Well and no Highborne. I hope your chances are better.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Always, for faith mends the spirit, but the body is still flesh and needs the earth's help. Your human healers lean on prayer alone, I think, and they tire faster for it." } },
       choices = {
-        { text = "The earth's gifts are holy too. I'll learn to use them.", next = "BACK", reply = "That is a wise answer, and a rare one among your priests. The earth will reward your care.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The earth's gifts are holy too. I'll learn to use them.", next = "BACK", reply = "A wise answer, and a rare one among your priests. The earth will reward your care.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Herbs are only tools, Tannysa. There's nothing holy in a root.", next = "BACK", reply = "Perhaps not to you, but the root disagrees, and so do I. Holy or not, it heals.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -103,7 +103,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The Sentinels fight under Elune's eye and the Priestesses of the Moon lead them, so yes, in our way. But our sisters guard a forest, and you guard people, and I have always thought yours the harder charge." } },
       choices = {
-        { text = "Guarding people is the highest duty I can imagine.", next = "BACK", reply = "It is a high duty, and a heavy one. Elune would honour it, I think.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Guarding people is the highest duty I can imagine.", next = "BACK", reply = "A high duty, and a heavy one. Elune would honour it, I think.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A forest asks less of you. Perhaps your sisters chose wisely.", next = "BACK", reply = "A forest asks a great deal, more than you know, but perhaps less than people do. I will tell my sisters you said so.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -155,7 +155,7 @@ P:NPC {
       lines = { { id = "a2_default", text = "Some do. Others pull every flower by the root and wonder why none grow there next spring, and those I send back to their books." } },
       choices = {
         { text = "Then teach them patiently. They'll learn in time.", next = "BACK", reply = "I try, though it is slow work. Seeds take patience, and so do students.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "If they won't learn, let them go without.", next = "BACK", reply = "That is harsh, but the ground does it anyway. The empty patch teaches better than I can.", fx = { align = { light = -1 } } },
+        { text = "If they won't learn, let them go without.", next = "BACK", reply = "Harsh, but the ground does it anyway. The empty patch teaches better than I can.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -195,7 +195,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "More refugees than soldiers these days, from Westfall and Redridge both. Whatever heals them, I'll welcome it, spirits included." } },
       choices = {
-        { text = "A healer should learn every knot properly, however long it takes.", next = "BACK", reply = "That's the spirit, because a sloppy knot comes loose just when someone's life depends on it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A healer should learn every knot properly, however long it takes.", next = "BACK", reply = "Good, because a sloppy knot comes loose just when someone's life depends on it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Any rag that stops the bleeding will do in a pinch.", next = "BACK", reply = "It will, until it festers, and then you'll be back here asking me why.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll lend my healing wherever it's needed, Shaina.", next = "BACK", reply = "Good. I'll put you on the list for the refugee tents, and we'll see how you hold up.", fx = { align = { light = 1 } } },
         { text = "Refugees should go home. The city can't carry them.", next = "BACK", reply = "Home to what, the Defias and the burning fields? I'd send them if there were anything left.", fx = { align = { light = -1 } } },
@@ -217,8 +217,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It matters, because your words run out in a long fight and linen doesn't. I've wrapped refugees who waited days for a healer, and a clean bandage kept them alive until one came." } },
       choices = {
-        { text = "Teach me, then. Every healer should know the plain way too.", next = "BACK", reply = "That's the spirit. Some of the best druids I've met can tie a bandage blindfolded.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My gift is enough. I'll leave the linen to others.", next = "BACK", reply = "Then I hope it never fails you, though gifts have a way of failing when you most need them.", fx = { align = { honor = -1 } } },
+        { text = "Teach me, then. Every healer should know the plain way too.", next = "BACK", reply = "Gladly. Some of the best druids I've met can tie a bandage blindfolded.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "My gift is enough. I'll leave the linen to others.", next = "BACK", reply = "May it never fail you, though gifts have a way of failing when you most need them.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -358,10 +358,10 @@ P:NPC {
     third = "{name} met Frederick Stover, a cheerful bowyer of the Trade District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! I've a stave of Elwynn yew drying in the back with your name all but carved on it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend, come in! I've a stave of Elwynn yew drying in the back with your name all but carved on it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The bows are on the rack, and I'll thank you not to bend them for fun." },
     { id = "g_default", text = "Bows and arrows, friend, the finest yew this side of the Greymane Wall!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! Did that bow serve you well? Of course it did." },
+    { id = "g_back", when = { metBefore = true }, text = "Did that bow serve you well? Of course it did." },
   },
   notice = {
     { id = "n_lock_spellstone", cat = "lock_stones", when = { class = "WARLOCK", carrying = { 5522, 13602, 13603, 1254, 13699, 13700, 13701 } },
@@ -445,7 +445,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Plenty, because they learn quickly that a hymn won't stop a wolf on the road to Northshire. I tell them to aim low and pray high, and so far nobody's come back to complain." } },
       choices = {
         { text = "A pilgrim should trust faith more than a bow.", next = "BACK", reply = "Faith's a fine shield, friend, but the wolves don't seem to know it. Still, I respect the sentiment.", fx = { align = { light = 1 } } },
-        { text = "Aim low and pray high. That's wise advice, Frederick.", next = "BACK", reply = "Thank you, friend! It's served many a pilgrim well, and none have sent me a complaint yet.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Aim low and pray high. That's wise advice, Frederick.", next = "BACK", reply = "Glad you like it, friend! It's served many a pilgrim well, and none have sent me a complaint yet.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -572,7 +572,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It's how I put food on the table, dear, and the brides want roses in winter whether the roses agree or not. I don't think it's cruel, but I wouldn't want a druid telling me otherwise in front of the whole Trade District." } },
       choices = {
         { text = "Tell your customers the truth, Felicia. The roses are forced.", next = "BACK", reply = "Honest? To a bride in winter? Oh, dear, I'd lose half my custom by spring.", fx = { align = { honor = 1 } } },
-        { text = "Your secret's safe. A little lie keeps everyone happy.", next = "BACK", reply = "Thank you, dear. The brides are happy, and the roses forgive me eventually.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Your secret's safe. A little lie keeps everyone happy.", next = "BACK", reply = "You're a dear. The brides are happy, and the roses forgive me eventually.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -581,7 +581,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "My roses go to sweethearts nobody's supposed to know about, and to the wives who've just found out. I sell to both, dear, and I never mix up the orders." } },
       choices = {
         { text = "Secrets like that always come out, so it's better to be honest.", next = "BACK", reply = "Oh, they always do come out, dear, but by then I've sold them both a nice bouquet.", fx = { align = { honor = 1 } } },
-        { text = "What the wives don't know can't hurt them.", next = "BACK", reply = "That's a terrible thing to say, dear, and I'll admit I've said it myself. Don't tell anyone.", fx = { align = { honor = -1 } } },
+        { text = "What the wives don't know can't hurt them.", next = "BACK", reply = "Oh, what a terrible thing to say, dear, and I'll admit I've said it myself. Don't tell anyone.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -592,7 +592,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Only near a few, dear, and I'm sure it's coincidence, though my lilies have been drooping since your {pet} stopped beside them. I keep a pot of marigolds by the door for your sort, because marigolds are tougher than lilies, so perhaps it could wait over there with them." },
       },
       choices = {
-        { text = "I'm sorry for your lilies, so I'll keep my distance.", next = "BACK", reply = "Thank you, dear, that's very considerate. The lilies thank you too.", fx = { align = { light = 1 } } },
+        { text = "I'm sorry for your lilies, so I'll keep my distance.", next = "BACK", reply = "Oh, that's very considerate, dear. The lilies thank you too.", fx = { align = { light = 1 } } },
         { text = "Flowers die anyway, Felicia, and I only hurry them along.", next = "BACK", reply = "Oh, how unkind, dear, and in front of my marigolds! Mind you don't walk too close to the roses.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -622,7 +622,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Westfall, Redridge, Duskwood, take your pick, because every road out of the city sends someone home in a box. I sell lilies to widows who can't afford them, and I've stopped asking what happened." } },
       choices = {
-        { text = "Every one of them deserves a proper farewell. Your flowers help.", next = "BACK", reply = "Thank you, dear. I like to think so, on the bad days.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every one of them deserves a proper farewell. Your flowers help.", next = "BACK", reply = "I like to think so, dear, on the bad days.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Flowers cost too much for grieving families. The dead won't mind.", next = "BACK", reply = "The dead won't mind, dear, but the living will, and that's who the flowers are for.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

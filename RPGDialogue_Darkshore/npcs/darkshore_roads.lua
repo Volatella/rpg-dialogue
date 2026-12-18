@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "ck_default", text = "So it seems, and that's what frightens me most. We swore off that magic ten thousand years ago because of what it did to us, and one of our own has gathered strangers a day from Auberdine to light the old fires again." } },
       choices = {
         { text = "Then they must be stopped, whatever it costs.", next = "BACK", reply = "It may cost a great deal, {class}, and I would rather it cost them than us. Still, I hope it does not come to blades.", fx = { align = { order = 1 }, learn = { "dark_strand" } } },
-        { text = "They chose their path. Watch them, but don't start a war.", next = "BACK", reply = "That is wise, and probably what Delgren would say too. I will keep watching, and you keep listening.", fx = { align = { order = -1 }, learn = { "dark_strand" } } },
+        { text = "They chose their path. Watch them, but don't start a war.", next = "BACK", reply = "Wise, and probably what Delgren would say too. I will keep watching, and you keep listening.", fx = { align = { order = -1 }, learn = { "dark_strand" } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -147,7 +147,7 @@ P:NPC {
       lines = { { id = "st_default", text = "Elissa will be cross, I know, and she'll be right to be. But the day I leave will be the day they do something worth seeing, and I'll have missed it." } },
       choices = {
         { text = "Duty first. A report late is a report wasted.", next = "BACK", reply = "You are probably right, and Elissa would agree with you. I will send the report, and stay a little longer anyway.", fx = { align = { order = 1 } } },
-        { text = "You're right to stay. Trust your instincts.", next = "BACK", reply = "Thank you, though Elissa will be cross with both of us. I want to see what they do when they think no one is watching.", fx = { align = { order = -1 } } },
+        { text = "You're right to stay. Trust your instincts.", next = "BACK", reply = "I hoped you would say so, though Elissa will be cross with both of us. I want to see what they do when they think no one is watching.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -197,7 +197,7 @@ P:NPC {
     light_elune = {
       lines = { { id = "le_default", text = "No, and I won't. Elune watched over me long before Delgren came, and I still say her prayers when the moon rises. But I've started saying his when it sets, and some nights I can't tell where one prayer ends and the other begins. If that makes me half a convert, I'm not ashamed of it." } },
       choices = {
-        { text = "Two lights are better than one in the dark.", next = "BACK", reply = "That's how it feels, most nights. When the tower's fires burn, I'll take every light I can find.", fx = { align = { light = 1 } } },
+        { text = "Two lights are better than one in the dark.", next = "BACK", reply = "Most nights it feels exactly so. When the tower's fires burn, I'll take every light I can find.", fx = { align = { light = 1 } } },
         { text = "A divided heart serves neither well.", next = "BACK", reply = "My elders say exactly that, and perhaps they're right. But my heart was never so whole that the Light had to break it open.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

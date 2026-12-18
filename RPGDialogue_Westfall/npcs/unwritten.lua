@@ -33,7 +33,7 @@ P:NPC {
         { id = "h_again2", text = "I'm listening, but I'm not stopping." },
       },
       choices = {
-        { text = "A patrol should keep to its route, even when it's dull.", next = "BACK", reply = "That's how the Saldeans sleep at night. I keep my route, every hour of it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A patrol should keep to its route, even when it's dull.", next = "BACK", reply = "The Saldeans sleep at night because of it. I keep my route, every hour of it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Cut the route short; nobody checks the far fields.", next = "BACK", reply = "The Defias do, friend. They check every field I skip.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's the danger on this road?", next = "danger" },
         { text = "How are the Saldeans holding up?", next = "saldeans" },
@@ -485,10 +485,10 @@ P:NPC {
     third = "{name} met Protector Leick of the People's Militia, who guards the lumber at the foot of Sentinel Hill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! The woodpile's still here, I'm proud to say, and so are you, which is better." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hullo, friend! The woodpile's still here, I'm proud to say, and so are you, which is better." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep away from my woodpile, and keep out of the way of the real soldiers." },
     { id = "g_default", text = "Afternoon, {class}. Welcome to the most important woodpile in all of Westfall, or so they tell me." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? The wood's still here, I'm proud to report." },
+    { id = "g_back", when = { metBefore = true }, text = "Checking on the wood? The wood's still here, I'm proud to report." },
   },
   start = "hello",
   nodes = {
@@ -533,7 +533,7 @@ P:NPC {
         { id = "h_again2", text = "Wood doesn't talk back much, so I'll take what I can get." },
       },
       choices = {
-        { text = "Guarding wood is still a duty, and it deserves doing right.", next = "BACK", reply = "Thank you! Somebody finally said it. Without this wood, there's no palisade.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Guarding wood is still a duty, and it deserves doing right.", next = "BACK", reply = "Somebody finally said it! Without this wood, there's no palisade.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "I'd help myself to a few planks; nobody would notice.", next = "BACK", reply = "Gryan would, friend. He counts them, and I swear he counts them twice.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Lumber seems a strange thing to stand guard over.", next = "lumber" },
         { text = "Where does the wood come from?", next = "source" },

@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Most can't, and that's why the Earth Mother blesses them. A beast that kills more than it eats, and leaves the bodies to rot, has stepped outside that blessing, and it's for hunters to return it to the earth." } },
       choices = {
         { text = "Then the hunt is a mercy.", next = "BACK", reply = "A mercy to the land, and maybe to the beast as well, if it suffers what it has become. Go gently in your heart, even if your arrows must not.", fx = { align = { light = 1 } } },
-        { text = "Then the hunt is a punishment.", next = "BACK", reply = "That is how the young see it, and I saw it so once. But we are not judges of beasts, only hands that give back to the Earth Mother what has gone astray.", fx = { align = { light = -1 } } },
+        { text = "Then the hunt is a punishment.", next = "BACK", reply = "The young see it so, and I saw it so once. But we are not judges of beasts, only hands that give back to the Earth Mother what has gone astray.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -149,8 +149,8 @@ P:NPC {
       big = true,
       lines = { { id = "mfa_default", text = "The Earth Mother's plains run beneath every land, young one, even under the snow and the human kingdoms. The Grimtotem say the tauren should stay in Mulgore and let the world rot, and Cairne says we are part of the world, and I send my hunters where Cairne would." } },
       choices = {
-        { text = "Cairne is right. Every land is hers.", next = "m_hunts", reply = "Then go into the snow with an easy heart, and come home with stories.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Our own land needs us more than distant ones.", next = "m_hunts", reply = "That is fairly said, and there are elders who agree. But a beast gone wrong is a wound anywhere, and wounds spread.", fx = { align = { order = -1 } } },
+        { text = "Cairne is right. Every land is hers.", next = "m_hunts", reply = "Go into the snow with an easy heart, and come home with stories.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Our own land needs us more than distant ones.", next = "m_hunts", reply = "Fairly said, and there are elders who agree. But a beast gone wrong is a wound anywhere, and wounds spread.", fx = { align = { order = -1 } } },
         { text = "Back to the hunts.", next = "m_hunts" },
       },
     },
@@ -165,7 +165,7 @@ P:NPC {
       lines = { { id = "mt_default", text = "Your people already know that some beasts must be hunted for the good of the rest. They hunted the Echo Isles with care, I am told, for an island hunted bare does not grow back. Tell me, do the Darkspear thank the beast, as we do?" } },
       choices = {
         { text = "We thank the loa who sent it.", next = "m_hunts", reply = "Then the thanks goes where it is due, I think. The Earth Mother and the loa must know each other well by now.", fx = { affinity = 1 } },
-        { text = "We thank it by wasting nothing.", next = "m_hunts", reply = "That is the best thanks of all, and the one most hunters forget. Hunt well, friend.", fx = { trait = { practical = 1 } } },
+        { text = "We thank it by wasting nothing.", next = "m_hunts", reply = "The best thanks of all, and the one most hunters forget. Hunt well, friend.", fx = { trait = { practical = 1 } } },
       },
     },
     pet = {

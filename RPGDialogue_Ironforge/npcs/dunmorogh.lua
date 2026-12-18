@@ -35,7 +35,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Cold ones, mostly, but not always the same cold. Some nights the snow sits quiet, and some nights it pushes, like it wants you off the slope. I always took that for a hunter's instinct, but you'd call it something else, wouldn't you?" } },
       choices = {
-        { text = "The land deserves respect. I ask its leave before I camp.", next = "BACK", reply = "That's a fine habit, and maybe that's why the snow sits so quiet around you, so ask for both of us tonight while I see to the fire.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The land deserves respect. I ask its leave before I camp.", next = "BACK", reply = "A fine habit, and maybe it's why the snow sits so quiet around you, so ask for both of us tonight while I see to the fire.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The mountain can push. I take the ground I need.", next = "BACK", reply = "Take it quick and hold it tight, then, because I've felt that push at my back, and the mountain doesn't tire before you do.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -53,7 +53,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Once or twice, when they came down from the hills looking for an easy camp, and I learned they'd sooner strike from the trees than meet you in the open. Keep your back to the fire and your face to the dark, and you'll see them before they see you." } },
       choices = {
-        { text = "I'll keep the watch tonight. You've earned your sleep.", next = "BACK", reply = "That's a kindness I'll not refuse, friend, and I'll wake you at the turn of the night with a hot cup and the warmest spot by the fire.", fx = { align = { order = 1 } } },
+        { text = "I'll keep the watch tonight. You've earned your sleep.", next = "BACK", reply = "A kindness I'll not refuse, friend, and I'll wake you at the turn of the night with a hot cup and the warmest spot by the fire.", fx = { align = { order = 1 } } },
         { text = "I'd rather find their camp than wait for them here.", next = "BACK", reply = "Bold, and I'd not stop you, but leave me the direction you went, so I know where to send the search party if you're not back by dawn.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Nothing fancy, just a word for the folk who walked through the snow and didn't make it to a fire, because there are more of them than Kharanos likes to say. I'm not a praying man myself, but I'll sit quiet while you do it, and I'll mean it." } },
       choices = {
-        { text = "Then I'll say them here, for every traveller this snow took.", next = "BACK", reply = "Thank you, friend, and I'll bow my head with you, because the snow's taken more good folk than anyone writes down, and they deserve the words.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll say them here, for every traveller this snow took.", next = "BACK", reply = "Then I'll bow my head with you, because the snow's taken more good folk than anyone writes down, and they deserve the words.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The cold isn't evil. Better to teach people how to survive it.", next = "BACK", reply = "You're right, and I teach whoever will listen, but there's room for both, and the ones who didn't learn in time still deserve a word.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something warmer.", next = "BACK" },
       },
@@ -239,10 +239,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' this time I'm glad of it, for ye're the one recruit I've never had tae send home green." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Here ye are, an' this time I'm glad of it, for ye're the one recruit I've never had tae send home green." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ye're still green round the edges, if ye ask me, but I'll take what help I'm given, I suppose." },
     { id = "g_post", text = "Ye look sturdy enough, which is good, for I need sturdy, an' all I ever get is green." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, an' I don't suppose ye've any mail fer me? No? Then I've some fer ye." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye've no mail fer me, I don't suppose? No? Then I've some fer ye." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I've had naught but green recruits through here the whole time. Good tae see a face that's been about a bit." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Ye were green as the rest when ye first came tae my post, an' look at ye now. I'll stop complainin' about recruits fer a day, on yer account." },
     { id = "g_word_helped", when = { word = "helped" }, text = "I hear ye've been helpin' folk about the valley. That's the kind o' sturdy I've been askin' fer all along." },
@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll earn their trust slowly. That's only fair.", next = "BACK", reply = "That's fair, an' it'll work, for the folk in Coldridge are slow tae warm but they never forget a kindness, nor a slight.", fx = { align = { light = 1 } } },
-        { text = "Let them keep their tales. I've work to do.", next = "BACK", reply = "Fair enough, but tales have a way o' growin' if they're no' answered, so mind ye dinnae give them anythin' new tae tell.", fx = { align = { light = -1 } } },
+        { text = "Let them keep their tales. I've work to do.", next = "BACK", reply = "Work away, but tales have a way o' growin' if they're no' answered, so mind ye dinnae give them anythin' new tae tell.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -326,7 +326,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll scout them for you, Sten.", next = "BACK", reply = "Come back wi' the count an' all yer fingers. I need tae know where they're comin' from more than I need heroes.", fx = { align = { order = 1 } } },
-        { text = "I'll find them my own way, in my own time.", next = "BACK", reply = "Fair enough, but the troggs dinnae keep yer time, so dinnae take too long, or there'll be fewer recruits tae report back tae.", fx = { align = { order = -1 } } },
+        { text = "I'll find them my own way, in my own time.", next = "BACK", reply = "Yer own time, aye, but the troggs dinnae keep yer time, so dinnae take too long, or there'll be fewer recruits tae report back tae.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
@@ -456,7 +456,7 @@ P:NPC {
         { id = "dwf_default", text = "For most of us, it's the first day of everything. Every dwarf o' fightin' age in Khaz Modan comes through this valley sooner or later, freezin' an' green, an' goes out the other side wi' a scar or two an' a story about a trogg. Ye'll have yers by the end o' the week, I'd wager." },
       },
       choices = {
-        { text = "I'll come back with a better story than most.", next = "BACK", reply = "That's the spirit, an' I'll hold ye tae it, for I've heard every trogg story there is an' I'd like a new one.", fx = { trait = { brave = 1 } } },
+        { text = "I'll come back with a better story than most.", next = "BACK", reply = "A better story, eh? I'll hold ye tae it, for I've heard every trogg story there is an' I'd like a new one.", fx = { trait = { brave = 1 } } },
         { text = "I'd rather come back with all my fingers.", next = "BACK", reply = "Now that's the wisest thing a recruit's said tae me this month. Keep yer fingers an' yer head, an' the story will take care o' itself.", fx = { trait = { cautious = 1 } } },
         { text = "I had something else on my mind, Sten.", next = "BACK" },
       },
@@ -505,7 +505,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It's that which worries the Senate. If the trolls' spirits are real an' ours are too, then the hills have more voices in them than anyone in Ironforge wants tae count. I've written it in my report as plainly as I can, an' I expect three senators will read it an' all o' them will ignore it." } },
       choices = {
-        { text = "Report it plainly. The Senate deserves the truth, Envoy.", next = "BACK", reply = "That's the plan, an' I'll write it plain, though my apprentice keeps addin' flourishes that make the Senate yawn before the second page.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Report it plainly. The Senate deserves the truth, Envoy.", next = "BACK", reply = "Plain it'll be, an' I'll write it so, though my apprentice keeps addin' flourishes that make the Senate yawn before the second page.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget the Senate. I'll deal with the Frostmane spirits myself.", next = "BACK", reply = "Och, dinnae tempt me, for the Senate would have my beard, but I'll no' stop ye, so long as ye tell me everythin' ye see up there.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -786,8 +786,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It's a natural cave, cut by ice long before trolls or dwarves came near it, an' the Frostmane only widened it. I'll grant ye the place was bonny once, but they've filled it wi' bones." } },
       choices = {
-        { text = "Then it should be taken back and cleansed.", next = "BACK", reply = "That's the hope, an' I'll put it in the report, though the Senate will want tae know who's goin' tae do the cleansin' first.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Leave them their hold, and keep your watch from a distance.", next = "BACK", reply = "That's the safer course. I've watched from the ridge long enough tae know what a troll hold can do tae a careless dwarf.", fx = { align = { order = -1 } } },
+        { text = "Then it should be taken back and cleansed.", next = "BACK", reply = "Cleansed, aye, I'll put it in the report, though the Senate will want tae know who's goin' tae do the cleansin' first.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Leave them their hold, and keep your watch from a distance.", next = "BACK", reply = "The safer course. I've watched from the ridge long enough tae know what a troll hold can do tae a careless dwarf.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -807,8 +807,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Aye, the wolves an' the boars an' the bears, an' they leave the bones in heaps outside Frostmane Hold. Keep yer {pet} close, for the trolls would eat it too, an' they'd no' be fussy about the recipe." },
       },
       choices = {
-        { text = "I'll count their bones and report every one.", next = "BACK", reply = "That's the kind o' report the Senate can use. I'll tell my brother, who's never once counted a bone honestly.", fx = { align = { honor = 1 } } },
-        { text = "I'll poach their prey and starve them out.", next = "BACK", reply = "That's a clever plan, an' a cruel one, an' I'll no' say I like it, but I'll write it down an' let the Senate decide.", fx = { align = { honor = -1 } } },
+        { text = "I'll count their bones and report every one.", next = "BACK", reply = "Now there's a report the Senate can use. I'll tell my brother, who's never once counted a bone honestly.", fx = { align = { honor = 1 } } },
+        { text = "I'll poach their prey and starve them out.", next = "BACK", reply = "Clever, an' cruel, an' I'll no' say I like it, but I'll write it down an' let the Senate decide.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -845,7 +845,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Watch it, for now, for the Senate wants reports an' not a war in the snow. But if the Frostmane come down off the ridge again, I'll not wait for a vote, an' I'd like ye at my side when I don't." } },
       choices = {
-        { text = "We watch until they strike. The Senate's word stands until then.", next = "BACK", reply = "Then we understand each other. I'll call for ye if they come down, for I'd rather have a paladin than a vote.", fx = { align = { order = 1 } } },
+        { text = "We watch until they strike. The Senate's word stands until then.", next = "BACK", reply = "Aye, that's fair. I'll call for ye if they come down, for I'd rather have a paladin than a vote.", fx = { align = { order = 1 } } },
         { text = "Waiting for them to strike first is how villages burn.", next = "BACK", reply = "Aye, I know it, an' I've lost sleep over it, but I'll no' start a war on a feelin', so I'll be watchin' twice as hard.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Senir.", next = "BACK" },
       },
@@ -937,7 +937,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Thank ye kindly, an' if ye ever need a word put in for ye wi' the Senate, I'll put in a good one, which is all I can promise.", fx = { affinity = 2, align = { honor = -1 } } },
-        { text = "I won't lie for you.", next = "BACK", reply = "Fair enough. But if Barin asks, try tae make it sound like I worked very hard indeed.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "I won't lie for you.", next = "BACK", reply = "I'd no' ask ye tae. But if Barin asks, try tae make it sound like I worked very hard indeed.", fx = { affinity = -1, align = { honor = 1 } } },
       },
     },
     cold = {
@@ -1035,7 +1035,7 @@ P:NPC {
       },
       choices = {
         { text = "A brewer's name deserves respect. They should have asked.", next = "BACK",
-          reply = "That's the spirit! Ye'd make a fine Thunderbrew, if ye had the beard for it.",
+          reply = "Har! Ye'd make a fine Thunderbrew, if ye had the beard for it.",
           fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
         { text = "Humans can drink their ale however they please.", next = "BACK",
           reply = "They can, aye, but no' wi' my name on the barrel. Call it Goldshire Puddle an' I'll say nothin'.",
@@ -1146,7 +1146,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Help? Brewin's already half fire an' half water, an' the rest is patience. If ye could ask the fire tae keep an even temper, I'd stop losin' a batch a month tae a sulkin' flame. My cousins say it's no' proper, mixin' spirits wi' spirits, but they're no' the ones scrapin' out the still." } },
       choices = {
-        { text = "The elements aren't for brewing tricks, Ragnar.", next = "BACK", reply = "Fair enough; ye know the elements better than I do. If the fire ever sulks again, though, I'll be sendin' for ye anyway.", fx = { align = { honor = 1 } } },
+        { text = "The elements aren't for brewing tricks, Ragnar.", next = "BACK", reply = "Ye know the elements better than I do. If the fire ever sulks again, though, I'll be sendin' for ye anyway.", fx = { align = { honor = 1 } } },
         { text = "Pour me that cask and I'll have a word with your stills.", next = "BACK", reply = "Ha, now that's a deal I'll take, an' I'll pour ye the best cask in the house, for a still that keeps its temper is worth a fortune.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1197,7 +1197,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "My grandda thought so, an' he swore the year he skipped it the whole batch went sour, though between ye an' me, he'd left the lid off. I'll no' turn down a blessin', mind, for the patrons like the story, an' so do I." } },
       choices = {
         { text = "Then I'll say the words. Every honest craft deserves a blessing.", next = "BACK", reply = "Thank ye kindly, an' I'll tell my grandda's ghost ye said so, though I'll still keep the lid on the barrels, just in case.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Holy words for ale? Save them for the sick, Ragnar.", next = "BACK", reply = "Fair enough, an' they need it more, I suppose, but a blessed batch has never once gone sour on me, so I'll keep askin'.", fx = { align = { light = -1 } } },
+        { text = "Holy words for ale? Save them for the sick, Ragnar.", next = "BACK", reply = "Ach, they need it more, I suppose, but a blessed batch has never once gone sour on me, so I'll keep askin'.", fx = { align = { light = -1 } } },
         { text = "Back to the ale, then.", next = "BACK" },
       },
     },
@@ -1381,7 +1381,7 @@ P:NPC {
           text = "Military Ward, are ye? Then ye might know my lad; went up the mountain wi' a spear an' a grin an' left me his snares. Tell him the ribs are suffering, if ye see him." },
       },
       choices = {
-        { text = "The King's call comes before ribs, Ragnar.", next = "BACK", reply = "It does. But the King doesnae have tae listen tae my patrons complainin' about the lack o' ribs.", fx = { align = { order = 1 } } },
+        { text = "The King's call comes before ribs, Ragnar.", next = "BACK", reply = "Aye, it does. But the King doesnae have tae listen tae my patrons complainin' about the lack o' ribs.", fx = { align = { order = 1 } } },
         { text = "He should've stayed and kept the town fed.", next = "BACK", reply = "Aye, maybe, but somebody has tae fight the King's wars, an' I'd rather it was a boar hunter than a brewer, if I'm honest.", fx = { align = { order = -1 } } },
       },
     },
@@ -1480,7 +1480,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "A few o' the old miners grumble intae their ale, an' one asked if ye'd be callin' up orc spirits in my upstairs. I told him the only spirits upstairs are the ones in the bottles he didnae pay for. Most folk are only curious, an' curious dwarves buy more ale, so ye're welcome." } },
       choices = {
         { text = "I'll answer the miners' questions truthfully, if they ask.", next = "BACK", reply = "They'll ask, an' they'll ask loud. An honest answer will quiet them better than any mug I can pour.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let them grumble. I'll not explain myself to drunks.", next = "BACK", reply = "Fair enough, but drunks talk louder than anybody, so mind ye dinnae give them anythin' tae shout about at closin' time.", fx = { align = { honor = -1 } } },
+        { text = "Let them grumble. I'll not explain myself to drunks.", next = "BACK", reply = "Yer choice, but drunks talk louder than anybody, so mind ye dinnae give them anythin' tae shout about at closin' time.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1510,7 +1510,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll wipe my boots and keep the beast quiet.", next = "BACK", reply = "Thank ye kindly, for a quiet beast an' clean boots are the two things an innkeeper prizes most in a hunter.", fx = { align = { order = 1 } } },
-        { text = "Snow comes in with hunters. That's the trade.", next = "BACK", reply = "It does. I'll still point ye tae the bucket, mind, for my floor's been mopped once today already.", fx = { align = { order = -1 } } },
+        { text = "Snow comes in with hunters. That's the trade.", next = "BACK", reply = "Aye, that's the trade. I'll still point ye tae the bucket, mind, for my floor's been mopped once today already.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1694,7 +1694,7 @@ P:NPC {
       },
       choices = {
         { text = "That was a kindness. They won't have forgotten it.", next = "BACK", reply = "It wasnae kindness, it was just what ye do, but I'll take the thanks on their behalf. A few o' them still send a letter at Winter Veil, an' I keep every one.", fx = { align = { light = 1 } } },
-        { text = "Their own engineers poisoned that city. Dwarves paid the price.", next = "BACK", reply = "Maybe so, an' I've heard that said at this bar by louder dwarves than you, but ye didnae see their faces. When a body's cold, ye give them a bed first an' argue about blame after.", fx = { align = { light = -1 } } },
+        { text = "Their own engineers poisoned that city. Dwarves paid the price.", next = "BACK", reply = "Happen so, an' I've heard that said at this bar by louder dwarves than you, but ye didnae see their faces. When a body's cold, ye give them a bed first an' argue about blame after.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Belm.", next = "BACK" },
       },
     },

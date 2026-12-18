@@ -144,7 +144,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "Let me guess that Dalaran wants a book back, and the Kirin Tor are too grand to ask in person." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Do try not to trample the hedges; the House of Nobles takes its gardens more seriously than its soldiers." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You have the look of the countryside about you. I suppose you see a good deal more of the kingdom than the House does." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You carry the countryside about you. I suppose you see a good deal more of the kingdom than the House does." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "The kaldorei have been very gracious to the crown, and I've always wondered what a people so old expect in return." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Someone from beneath the Lamb, in the Royal Library? How unexpected, and how very interesting, since your sort rarely come up from the Mage Quarter in daylight." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. How novel. Ironforge sends us all sorts these days, and I suppose some of them must be useful." },
@@ -360,7 +360,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Only when I'm losin', an' I don't lose much. Me old mam used tae say a prayer for every brawl I came home from, an' I reckon she wore out three hymnals before I was grown." } },
       choices = {
         { text = "Then I'll say one for you tonight, whether you win or lose.", next = "BACK", reply = "Ye'd do that? Me old mam would've liked ye. I'll try an' win, so it's no' a wasted prayer.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A brawler earns his bruises. He doesn't need prayers for them.", next = "BACK", reply = "That's the truth, an' I've earned more than most. Still, I'll take a prayer if it's free.", fx = { align = { light = -1 } } },
+        { text = "A brawler earns his bruises. He doesn't need prayers for them.", next = "BACK", reply = "Aye, true, an' I've earned more than most. Still, I'll take a prayer if it's free.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -579,7 +579,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Ye could, but it'd fight wi' every spell ye cast, or so the Quarter's lot tell me, an' I've no' the learnin' tae argue. I've often thought there's a fortune in it for whoever solves that, though." } },
       choices = {
         { text = "Some limits are there for good reason, Furen.", next = "BACK", reply = "Maybe there are, an' maybe they're for my own good. Still, a smith can dream at the anvil.", fx = { align = { order = 1 } } },
-        { text = "Every limit's only waiting for someone to break it, Furen.", next = "BACK", reply = "That's the kind o' talk that gets an apprentice sacked, an' I love it. I'll think on it.", fx = { align = { order = -1 } } },
+        { text = "Every limit's only waiting for someone to break it, Furen.", next = "BACK", reply = "Ha! Talk like that gets an apprentice sacked, an' I love it. I'll think on it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -590,7 +590,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Aye, if ye stitch the rings tae padded leather an' oil 'em well, which Master Elmore says is more tailorin' than smithin'. That {pet} o' yours has got its own armour, more or less, an' better fitted than any I could make. Keep it fed an' it'll keep ye alive." },
       },
       choices = {
-        { text = "Quiet armour and a steady aim. That's the way.", next = "BACK", reply = "That's the way o' the mountain hunters back home. I'll stitch ye some fine quiet rings.", fx = { align = { order = 1 } } },
+        { text = "Quiet armour and a steady aim. That's the way.", next = "BACK", reply = "The mountain hunters back home said the same. I'll stitch ye some fine quiet rings.", fx = { align = { order = 1 } } },
         { text = "Who cares about rattling? I'll shoot them before they hear.", next = "BACK", reply = "Then ye'll be shootin' a boar that's already chargin', an' ye'll wish ye'd listened. Still, I'll make it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -826,7 +826,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Once or twice, through the canals, and every time we've had to send hunters into the sewers to bring them back. That {pet} of yours could find a man in the sewers faster than my guards, I'd bet. Keep it in mind; I may come asking." },
       },
       choices = {
-        { text = "I'd track an escaped prisoner for the city.", next = "BACK", reply = "Thank you. You'd find them faster than my men would, I've no doubt.", fx = { align = { order = 1 } } },
+        { text = "I'd track an escaped prisoner for the city.", next = "BACK", reply = "Would you? You'd find them faster than my men would, I've no doubt.", fx = { align = { order = 1 } } },
         { text = "Escaped prisoners aren't my concern. Let your guards earn their pay.", next = "BACK", reply = "My guards earn their pay by not deserting, mostly. I'd have hoped for more from you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -916,7 +916,7 @@ P:NPC {
     },
     tell_captain = {
       lines = { { id = "tc_default", text = "The Captain hears the Stockade lost its own prisoners, and I'm guarding a fishmonger's cart by the end of the week, if I'm lucky. So he'll hear it's handled." } },
-      choices = { { text = "Your secret's safe.", next = "BACK", reply = "Thank you. Truly, you've no idea what that means to a man with a fishmonger's future.", fx = { affinity = 1, align = { order = -1 } } }, { text = "He deserves the truth.", next = "BACK", fx = { align = { honor = 1 }, affinity = -1 } } },
+      choices = { { text = "Your secret's safe.", next = "BACK", reply = "Truly, you've no idea what that means to a man with a fishmonger's future.", fx = { affinity = 1, align = { order = -1 } } }, { text = "He deserves the truth.", next = "BACK", fx = { align = { honor = 1 }, affinity = -1 } } },
     },
     cells = {
       lines = { { id = "ce_default", text = "Thieves, murderers, insurgents, and a few the House of Nobles would rather keep breathing. Targorr the Dread, for one, a Blackrock executioner sentenced and still waiting.",
@@ -952,7 +952,7 @@ P:NPC {
       big = true,
       lines = { { id = "pm_default", text = "One. Mac, a guard of fourteen, stopped them tearing blankets into red scarves, and one of them stabbed him for it. Say one for him, if you're saying them." } },
       choices = {
-        { text = "I will.", next = "BACK", reply = "Thank you. I'll tell his grandmother, if she'll speak to me, which she won't.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 } } },
+        { text = "I will.", next = "BACK", reply = "I'll tell his grandmother, if she'll speak to me, which she won't.", fx = { affinity = 3, align = { light = 2 }, trait = { pious = 1 } } },
         { text = "Prayers won't help Mac now, but justice for his killer might.", next = "BACK", reply = "It might, if the magistrate ever finds the rope. Until then, he's in a cell, and Mac's in the ground.", fx = { align = { light = -1 } } },
       },
     },

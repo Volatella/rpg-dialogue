@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_queen", text = "Before you stands the Dark Lady. Kneel if you like; I won't insist, not today." },
     { id = "g_forsaken", when = { race = "Scourge" }, text = "One of my own. You were taken, and you took yourself back; never forget that, because I don't." },
     { id = "g_back", when = { metBefore = true }, text = "Once more you come to me. Speak, then; I have little patience, but I have a great deal of time." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Undercity endured without you, as it endures everything. Speak, then, and tell me what you saw above." },
+    { id = "g_away", when = { away = 14 }, text = "The Undercity endured {away} without you, as it endures everything. Speak, then, and tell me what you saw above." },
     { id = "g_away_long", when = { away = { min = 60, levels = 5 } }, text = "It has been {away} since you last came before me, and you return far more dangerous than you left. That pleases me, because the Forsaken have need of dangerous servants." },
     { id = "g_word_helped", when = { word = "helped" }, text = "My people tell me you have served the Undercity well. I remember those who serve me, and I remember those who don't." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told one of your lies was seen through in my city. Lie to my subjects if you must, but never think to lie to me." },
@@ -380,7 +380,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I was a spirit myself for a time, bound and wailing at Arthas's heel, and nothing about that time was balanced. Turn your elements on the Scourge and I will call you an ally, but do not speak to me of harmony with the dead, because the dead in this city have had their fill of other people's harmony." } },
       choices = {
         { text = "The Scourge, then. My elements will answer for your people.", next = "BACK", reply = "Good. That is all the harmony I ask of anyone.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Balance is the Horde's way, my lady, whether it suits you.", next = "BACK", reply = "Then the Horde may keep its balance, and I will keep my vengeance. We need not share either.", fx = { align = { order = -1 } } },
+        { text = "Balance is the Horde's way, my lady, whether it suits you.", next = "BACK", reply = "The Horde may keep its balance, and I will keep my vengeance. We need not share either.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1770,7 +1770,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A good deal, though few mages would admit it, because a lich spends its time guarding against spells and forgets that steel still cuts. Thule always did underestimate anyone who couldn't quote the Kirin Tor's charter, and I'd like to think that will be his undoing." } },
       choices = {
         { text = "Then point me at Thule, and I'll remind him.", next = "BACK", reply = "Do, and remind him of me while you're at it. I'd like him to know who sent you.", fx = { align = { honor = 1 } } },
-        { text = "Your old friend is your business, Bethor. I fight for pay.", next = "BACK", reply = "Fair enough, and I'll pay you fairly. Thule's sins are mine to carry.", fx = { align = { honor = -1 } } },
+        { text = "Your old friend is your business, Bethor. I fight for pay.", next = "BACK", reply = "Pay it is, then, and I'll pay you fairly. Thule's sins are mine to carry.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1865,7 +1865,7 @@ P:NPC {
       big = true,
       lines = { { id = "wl_default", text = "As Thule did? He sold himself whole, and you rent pieces of yourself by the hour, but the ledger is kept by the same people. I don't judge you for it, but I'll be watching what you trade, because I didn't watch him, and I should have." } },
       choices = {
-        { text = "Watch, then. I know exactly where my line is drawn.", next = "BACK", reply = "Good, and keep it there, warlock. Thule thought he knew his too.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Watch, then. I know exactly where my line is drawn.", next = "BACK", reply = "Keep it there, warlock. Thule thought he knew his too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Thule was weak. He sold himself far too cheaply.", next = "BACK", reply = "Weak, perhaps, but he believed he was getting a fair price. That's the trap, warlock, not the price.", fx = { affinity = -2, align = { light = -1 } } },
       },
     },
@@ -1915,7 +1915,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "Dalaran had its thieves like any city, though the Kirin Tor liked to pretend otherwise, and some of them were cleverer than the apprentices. If you were one of them, you'll know how to get past a ward that thinks itself clever." },
       },
       choices = {
-        { text = "I'll fetch what you need and nothing more.", next = "BACK", reply = "Good, and if you find anything else, leave it buried. Thule's secrets are poison.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll fetch what you need and nothing more.", next = "BACK", reply = "If you find anything else, leave it buried. Thule's secrets are poison.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Whatever else I find there, I keep.", next = "BACK", reply = "Then keep it, and may it never keep you. Thule's things have a way of doing that.", fx = { align = { order = -1 } } },
         { text = "What do you think of Thule Ravenclaw now, Bethor?", next = "thule" },
       },
@@ -2076,7 +2076,7 @@ P:NPC {
           reply = "No, I don't suppose they would, and I'd not share my chair either, now I think of it. Pull it up, then, and we'll both sit in it out of spite.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { humans = "rivals" } } },
         { text = "Some of them grieve the dead too, Norman. Their dead are you.", next = "BACK",
-          reply = "That's a strange kind of comfort, and I'll take it, because it's the only kind on the menu. Somewhere up north, perhaps, somebody's still setting out bread for me.",
+          reply = "A strange kind of comfort, and I'll take it, because it's the only kind on the menu. Somewhere up north, perhaps, somebody's still setting out bread for me.",
           fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "Let me ask you about something else, Norman.", next = "BACK" },
       },
@@ -2141,7 +2141,7 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "So that's {pet}. It can have the floor by my feet, but not a chair, because nobody takes anyone's chair down here, not even a beast with manners like that." },
       },
       choices = {
-        { text = "It'll stay on the floor, where it belongs.", next = "BACK", reply = "Thank you, friend, and the chairs thank you too. I'll find it a scrap.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "It'll stay on the floor, where it belongs.", next = "BACK", reply = "The chairs are grateful, friend. I'll find it a scrap.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "It'll sit where it likes. It's earned that much.", next = "BACK", reply = "I don't doubt it, but so has everyone else down here. Floor or nothing, friend.", fx = { align = { order = -1 } } },
       },
     },
@@ -2170,7 +2170,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "Everyone gets a chair, and the old cutpurses always want the one nearest the door, which I keep for them. The only rule is that nobody takes anyone else's, and I trust you'll mind it." },
       },
       choices = {
-        { text = "I'll keep to my own chair, Norman.", next = "BACK", reply = "Good, and it'll be the one with its back to the wall, I expect. Welcome.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep to my own chair, Norman.", next = "BACK", reply = "It'll be the one with its back to the wall, I expect. Welcome.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A chair's only mine while I'm sitting in it.", next = "BACK", reply = "That's how it starts, and then somebody gets very upset. Mind my rule, friend.", fx = { align = { order = -1 } } },
         { text = "Can I ask you something else, Norman?", next = "BACK" },
       },
@@ -2182,7 +2182,7 @@ P:NPC {
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "You'd have sat by a proper hearth in Dalaran, I expect, and I'm sorry I can't give you one. I keep the lamps low on purpose, because most of my guests have had enough brightness for one lifetime." },
       },
       choices = {
-        { text = "Low lamps it is. Your house, your rules.", next = "BACK", reply = "Thank you, friend. My guests will be grateful, even if they never say so.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Low lamps it is. Your house, your rules.", next = "BACK", reply = "Much obliged, friend. My guests will be grateful, even if they never say so.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little light would do them good, Norman.", next = "BACK", reply = "It might, but it might also remind them of the pyres. Low lamps, friend, for their sake.", fx = { align = { order = -1 } } },
         { text = "Can I ask you something else, Norman?", next = "BACK" },
       },
@@ -2195,8 +2195,8 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "There's a place for it on the floor beside your chair, though I see it's already decided it would prefer the chair. I've nothing against demons in principle, only against what they do to good leather, so if {pet} marks the upholstery we'll be having words." },
       },
       choices = {
-        { text = "It'll crouch on the floor, as you say.", next = "BACK", reply = "Thank you, and my upholstery thanks you too. I'll find it a cushion, of sorts.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My demon sits where I allow it, Norman. Not where you do.", next = "BACK", reply = "Then it can please itself on the floor, friend, or outside. Good leather's hard to come by.", fx = { align = { order = -1 } } },
+        { text = "It'll crouch on the floor, as you say.", next = "BACK", reply = "My upholstery is grateful. I'll find it a cushion, of sorts.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My demon sits where I allow it, Norman. Not where you do.", next = "BACK", reply = "It can please itself on the floor, friend, or outside. Good leather's hard to come by.", fx = { align = { order = -1 } } },
         { text = "Can I ask you something else, Norman?", next = "BACK" },
       },
     },

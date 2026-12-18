@@ -12,7 +12,7 @@ P:NPC {
     third = "{name} met Felicia Maline, Darkshire's gryphon master.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and the birds know your step by now. They settle when you're near, which is more than they do for most." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The birds know your step by now. They settle when you're near, which is more than they do for most." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The gryphons don't like you, and I've learned to trust their judgement. Pay your fare and climb on." },
     { id = "g_default", text = "Flying out? I don't blame you. The birds are always glad to leave, too." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Duskwood? You're braver than most, or you've a short memory." },
@@ -35,7 +35,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Look at them. They're halfway to throwing it over Stranglethorn now, and you with it, just from seeing it on the roost steps. They smell things the rest of us can't. Take your demon down the hill before they start screaming, or nobody in Darkshire sleeps tonight." },
       },
       choices = {
-        { text = "Then it walks. Your birds know best.", next = "BACK", reply = "Thank you, truly, and the birds will thank you by not screaming. There's a decent road east, if you keep to it.", fx = { align = { order = 1 } } },
+        { text = "Then it walks. Your birds know best.", next = "BACK", reply = "Bless you for that, and the birds will show it by not screaming. There's a decent road east, if you keep to it.", fx = { align = { order = 1 } } },
         { text = "Your birds will learn to carry what I tell them.", next = "BACK", reply = "They'll learn to drop you over Stranglethorn, more like. You're welcome to try, but I won't be cleaning up afterward.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Felicia.", next = "BACK" },
       },
@@ -46,7 +46,7 @@ P:NPC {
         { id = "xmage_default", text = "They mind the cold that comes off some of you, and they mind it when a rider starts casting halfway to Lakeshire, which one of your lot did last year. Sit still, keep your hands in your lap, and they'll carry you anywhere the Alliance has a roost." },
       },
       choices = {
-        { text = "I'll sit still and keep my hands in my lap.", next = "BACK", reply = "Good, and they'll carry you smooth as a summer breeze. I wish more of your lot listened.", fx = { align = { order = 1 } } },
+        { text = "I'll sit still and keep my hands in my lap.", next = "BACK", reply = "Then they'll carry you smooth as a summer breeze. I wish more of your lot listened.", fx = { align = { order = 1 } } },
         { text = "If the bird balks, I'll make my own way.", next = "BACK", reply = "Suit yourself, though the road through Duskwood is longer and darker than the sky. The roost will be here if you change your mind.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Felicia.", next = "BACK" },
       },
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "They're hill birds, bred under open sky, and this forest keeps the sun out from dawn to dusk, so they never properly wake up. They sleep badly too, because the wolves howl right under the roost." } },
       choices = {
         { text = "Keep them on their schedule. They'll adjust in time.", next = "BACK", reply = "Maybe, but they've had three years and they're still sleepy. Patience has its limits, even for a gryphon.", fx = { align = { order = 1 } } },
-        { text = "Fly them out to the open hills each week for the sun.", next = "BACK", reply = "That's a lovely thought, and I'd do it if I had the hours. Maybe in the spring, when the roads are quieter.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Fly them out to the open hills each week for the sun.", next = "BACK", reply = "Oh, a lovely thought, and I'd do it if I had the hours. Maybe in the spring, when the roads are quieter.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "An axe, every time, because a ghoul doesn't stop for a cut but it stops for a missing limb. Swords are prettier, and most of the Watch carry them, but I'd rather be ugly and alive." } },
       choices = {
-        { text = "An axe, then. Practical over pretty, every time.", next = "BACK", reply = "That's the spirit, and the axe will thank you. Ugly and alive, that's Duskwood's creed.", fx = { align = { order = 1 } } },
+        { text = "An axe, then. Practical over pretty, every time.", next = "BACK", reply = "Good choice, and the axe will thank you. Ugly and alive, that's Duskwood's creed.", fx = { align = { order = 1 } } },
         { text = "I'll keep my sword. Skill wins more than weight.", next = "BACK", reply = "Skill wins, sometimes, until the ghoul keeps coming. Keep it sharp, at least.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Gavin?", next = "BACK" },
       },
@@ -259,7 +259,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That {pet} is a good blade in its own right, {class}, and better than half of what I've got in stock." },
       },
       choices = {
-        { text = "One good knife, well kept. That's all a hunter needs.", next = "BACK", reply = "That's a hunter talking, and one who's been at arm's length before. I'll pick you a good one.", fx = { align = { order = 1 } } },
+        { text = "One good knife, well kept. That's all a hunter needs.", next = "BACK", reply = "A real hunter talking, and one who's been at arm's length before. I'll pick you a good one.", fx = { align = { order = 1 } } },
         { text = "I'll take three. You never know which one you'll lose.", next = "BACK", reply = "Three, and you'll still lose one, I'd wager. Wise choice, all the same.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Gavin.", next = "BACK" },
       },

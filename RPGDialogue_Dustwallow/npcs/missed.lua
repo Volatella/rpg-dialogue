@@ -111,7 +111,7 @@ P:NPC {
         { id = "w7_build2_l2", when = { profession = "Blacksmithing" }, text = "You make things, so you'll understand: some work you do for coin, and some you do because it has to be right. This cradle's the second kind. I've rebuilt the rockers three times." },
       },
       choices = {
-        { text = "It'll be beautiful.", next = "BACK", reply = "Thank you. I hope so, Light willing." },
+        { text = "It'll be beautiful.", next = "BACK", reply = "Light willing, it will." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -165,7 +165,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hello, friend! Don't worry about the boots; you're always welcome here." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Wipe your boots. And please don't stay long." },
     { id = "g_default", text = "Hello, {class}. Wipe the marsh off your boots, if you'd be so kind, for I've only just swept." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Sara's been telling everyone she knows a real adventurer, so you've a reputation to keep up." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who's come round! Sara's been telling everyone she knows a real adventurer, so you've a reputation to keep up." },
   },
   notice = {
     { id = "n_muddy", cat = "kit", when = { durability = { max = 0.3 } },
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "Let her choose. A child should follow her own heart.", next = "BACK", reply = "You sound like Mikal. Perhaps you're both right, and I'm only frightened.", fx = { align = { order = 1 } } },
-        { text = "Guide her firmly. A mother knows best.", next = "BACK", reply = "That's how I was raised, and I turned out well enough. I'll think on it, though Sara won't thank either of us.", fx = { align = { order = -1 } } },
+        { text = "Guide her firmly. A mother knows best.", next = "BACK", reply = "I was raised that way, and I turned out well enough. I'll think on it, though Sara won't thank either of us.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -289,7 +289,7 @@ P:NPC {
     uneasy = {
       lines = { { id = "u_default", text = "It has been since the inn burned on the north road. The Hyals had a little boy not much older than my Dahne, and there isn't a mother in Theramore who hasn't thought of that at night." } },
       choices = {
-        { text = "I'm sorry. It weighs on everyone.", next = "BACK", reply = "It does. Thank you for saying so, and for not telling me who to blame.", fx = { affinity = 1 } },
+        { text = "I'm sorry. It weighs on everyone.", next = "BACK", reply = "Thank you for saying so, and for not telling me who to blame.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -840,7 +840,7 @@ P:NPC {
       },
       choices = {
         { text = "Old maps teach us what the land has forgotten.", next = "BACK", reply = "Aye, they do! Ye understand.", fx = { align = { order = 1 } } },
-        { text = "Maps are just paper. The land tells the truth.", next = "BACK", reply = "Then go an' walk it. Leave my maps alone.", fx = { align = { order = -1 } } },
+        { text = "Maps are just paper. The land tells the truth.", next = "BACK", reply = "Go an' walk it, then. Leave my maps alone.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -984,7 +984,7 @@ P:NPC {
     x7_feather2 = {
       lines = { { id = "x7_feather2_l", text = "There's a woman who keeps geese behind the barracks, and she sells me the moulted ones in spring. Lasiter's arrows all get goose, and the recruits get gull, and they'll be happier about it once they can hit the straw." } },
       choices = {
-        { text = "Good feathers for good archers. That's fair.", next = "BACK", reply = "That's how my father ran it, and his father before." },
+        { text = "Good feathers for good archers. That's fair.", next = "BACK", reply = "My father ran it that way, and his father before." },
         { text = "I'd like to talk about something else, Jensen.", next = "BACK" },
       },
     },

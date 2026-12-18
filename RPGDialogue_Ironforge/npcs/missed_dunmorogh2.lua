@@ -501,7 +501,7 @@ P:NPC {
       },
       choices = {
         { text = "Wouldn't iron barrels last longer?", next = "q4_cask2" },
-        { text = "Twenty years with one cask is loyalty.", next = "BACK", reply = "It is, an' she's earned it. Every cask gives a bit o' itself tae what's inside, so an old cask makes better ale, the way an old friend makes a better evenin'." },
+        { text = "Twenty years with one cask is loyalty.", next = "BACK", reply = "Loyalty it is, an' she's earned it. Every cask gives a bit o' itself tae what's inside, so an old cask makes better ale, the way an old friend makes a better evenin'." },
         { text = "I'll let you two be. Something else, Keeg.", next = "BACK" },
       },
     },
@@ -680,7 +680,7 @@ P:NPC {
       },
       choices = {
         { text = "Am I in the book?", next = "q4_tally2" },
-        { text = "That's a lot of counting for one village.", next = "BACK", reply = "It is, an' ye're in it, {class}, as a stranger from the Kharanos road who stopped tae talk, which is more than most do." },
+        { text = "That's a lot of counting for one village.", next = "BACK", reply = "Aye, a lot, an' ye're in it, {class}, as a stranger from the Kharanos road who stopped tae talk, which is more than most do." },
       },
     },
     q4_tally2 = {
@@ -689,7 +689,7 @@ P:NPC {
       },
       choices = {
         { text = "Write me down as a friend.", next = "BACK", reply = "Done, then, an' in ink. Friends get counted twice when they come back.", fx = { affinity = 2 } },
-        { text = "A stranger suits me fine.", next = "BACK", reply = "Fair enough. Strangers are easier tae count anyway." },
+        { text = "A stranger suits me fine.", next = "BACK", reply = "Stranger it is, then. Strangers are easier tae count anyway." },
       },
     },
     w2_trouble = {

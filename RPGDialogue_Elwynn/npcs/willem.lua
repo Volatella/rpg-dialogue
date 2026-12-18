@@ -63,7 +63,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "There are kobolds in the mine, wolves in the woods, and Defias in the vineyard. Your spirits might help, if you're willing." } },
       choices = {
-        { text = "I'll help keep the valley safe, Willem. Count on it.", next = "BACK", reply = "Good, and I'll put your name at the top of the bounty board. Start with the kobolds, they're closest.", fx = { align = { order = 1 } } },
+        { text = "I'll help keep the valley safe, Willem. Count on it.", next = "BACK", reply = "I'll put your name at the top of the bounty board. Start with the kobolds, they're closest.", fx = { align = { order = 1 } } },
         { text = "The valley can handle itself. I've places to be.", next = "BACK", reply = "It can't, friend, or I'd not be asking. Go on, then, and mind the wolves on your way out.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -72,7 +72,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Candles, as far as I can tell, because they shout 'You no take candle!' at anyone who comes near, so I reckon they're afraid of the dark in those tunnels. I'd almost feel sorry for them, if they weren't digging up the vineyard." } },
       choices = {
-        { text = "Drive them back into the mine. The vineyard comes first.", next = "BACK", reply = "That's the job, and I'll chalk it on the stable door. Milly loses a row of vines every week they keep digging.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Drive them back into the mine. The vineyard comes first.", next = "BACK", reply = "Agreed, and I'll chalk it on the stable door. Milly loses a row of vines every week they keep digging.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Leave them their candles and they'll stop digging. Fear makes them bold.", next = "BACK", reply = "Maybe they would, but they've had the Abbey's candles already. I'd rather they stopped digging under the vines.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "g_camp", text = "Welcome to the Hawkwind's fire. Sit if you're tired, or stand if you're ready to work." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned to the fire, and the tribe notices, as the herd notices one of its own coming home." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away from the fire {away}, and the young ones asked whether you'd return. I told them you would, and here you stand." },
+    { id = "g_away", when = { away = 14 }, text = "The young ones asked whether you'd return, all the {away} you were away from the fire. I told them you would, and here you stand." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You came to my fire young and untried, and now you stand straighter than many of my own hunters. The Greatmother would have been glad to see it." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The camp tells me of the work you've done for us. You honour the Hawkwind's fire, and we will remember it." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "I'm told one of your words in this camp was found false. The young learn from what they see, so I'd ask you to show them better." },
@@ -98,7 +98,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "My people have sung her to the Earth Mother already, but a prayer from a stranger would honour her too, because she always said the Horde would teach us new ways of honouring the dead. Say it standing straight, and she will hear it." } },
       choices = {
-        { text = "I'll say it gladly, Chief, standing straight.", next = "BACK", reply = "Thank you, stranger, and she thanks you too, I think. The Horde has already taught us one new way, and it sounds like yours.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll say it gladly, Chief, standing straight.", next = "BACK", reply = "Stand straight, then, stranger, and she hears you too, I think. The Horde has already taught us one new way, and it sounds like yours.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your rites are enough. She has no need of mine.", next = "BACK", reply = "Then I'll not press you, and she'll not miss it. Our songs carried her well enough, though I would have welcomed yours.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Chief?", next = "BACK" },
       },
@@ -120,7 +120,7 @@ P:NPC {
         { id = "xmage_default", text = "Nothing would have saved her that night but more spears and better luck. The arcane is a strange power to my people, and I'll not curse it, but I'll not wish it here either, because Narache is a place for the young to learn the old ways first." },
       },
       choices = {
-        { text = "The old ways first. I understand, Chief.", next = "BACK", reply = "Thank you, for that is all I ask. When they're grown, they may learn whatever they like, but they start with the earth beneath them.", fx = { align = { order = 1 } } },
+        { text = "The old ways first. I understand, Chief.", next = "BACK", reply = "That is all I ask. When they're grown, they may learn whatever they like, but they start with the earth beneath them.", fx = { align = { order = 1 } } },
         { text = "Your young would be safer if they learned new ways.", next = "BACK", reply = "Maybe they would, and maybe they'll learn them in time. But Narache is where they find their feet, and I want their feet to know the grass before anything else.", fx = { align = { order = -1 } } },
         { text = "Will you tell me about the Greatmother?", next = "greatmother" },
       },
@@ -133,7 +133,7 @@ P:NPC {
       },
       choices = {
         { text = "I serve the Horde, Chief, and I'll show it.", next = "BACK", reply = "Then show it, and I'll be the first to say so at the fire. The Bristleback camps to the south are a fair place to begin.", fx = { align = { order = 1 } } },
-        { text = "I serve my own path. Judge me by my deeds.", next = "BACK", reply = "Then that is how I will judge you, and the camp will too. Walk carefully, though, because a path of your own is a lonely one out here.", fx = { align = { order = -1 } } },
+        { text = "I serve my own path. Judge me by my deeds.", next = "BACK", reply = "That is how I will judge you, and the camp will too. Walk carefully, though, because a path of your own is a lonely one out here.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -426,7 +426,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on the hunting grounds? If you've come to hunt, hunt, and if you've come to talk, I've little enough time for it today." },
     { id = "g_hunt", text = "You've come to hunt? Good, because Mulgore is full of things that need hunting, and the Earth Mother feeds those who work for it." },
     { id = "g_back", when = { metBefore = true }, text = "Ready for more? The hunt doesn't rest, and neither should we." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the hunt carried on without you, so you've a lot of catching up to do. Are you ready?" },
+    { id = "g_away", when = { away = 14 }, text = "The hunt carried on without you these {away}, so you've a lot of catching up to do. Are you ready?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown strong since our first hunt together, and I can see it in how you hold yourself. Soon you'll be the one setting the pace." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "I hear you made someone in camp back down with nothing but a look. That's a hunter's stare, and I'd like to learn it." },
   },
@@ -476,7 +476,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll scout, and let your hunters take the kill fairly.", next = "BACK", reply = "Then my hunters will thank you, and so will I. Bring me their numbers and I'll bring the spears.", fx = { align = { honor = 1 } } },
-        { text = "Scouting's a waste. I'd rather cut them down asleep.", next = "BACK", reply = "That's a quilboar's trick, and I'll not have it in my camp. We fight them in the open, so they know who killed them.", fx = { align = { honor = -1 } } },
+        { text = "Scouting's a waste. I'd rather cut them down asleep.", next = "BACK", reply = "A quilboar's trick, and I'll not have it in my camp. We fight them in the open, so they know who killed them.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -486,7 +486,7 @@ P:NPC {
         { id = "xmage_default", text = "Welcome, but not with fire, because the grass of Red Cloud Mesa burns and so would all of us. Bring your frost and slow the plainstriders for my braves, and you'll eat first at the feast." },
       },
       choices = {
-        { text = "I'll follow your lead on the hunt, Grull.", next = "BACK", reply = "Good, and I'll lead it straight at the plainstriders. Slow them for me, and you'll eat first, I promise.", fx = { align = { order = 1 } } },
+        { text = "I'll follow your lead on the hunt, Grull.", next = "BACK", reply = "Then stay close, and I'll lead it straight at the plainstriders. Slow them for me, and you'll eat first, I promise.", fx = { align = { order = 1 } } },
         { text = "I'll hunt my own way, frost or fire.", next = "BACK", reply = "Then keep your fire off the mesa, or my father will have both our heads. Frost, please, I'm begging you.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -578,7 +578,7 @@ P:NPC {
     lead = {
       lines = { { id = "l_default", text = "I'll lead the way my grandmother did, from the front. If that's wrong, the tribe can tell me so." } },
       choices = {
-        { text = "I believe you.", next = "BACK", reply = "Thank you, I'll try to deserve it. My grandmother would have liked to hear it too.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I believe you.", next = "BACK", reply = "I'll try to deserve it. My grandmother would have liked to hear it too.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "A wise chief leads from where the spears can't reach.", next = "BACK", reply = "Then he's no chief of mine, and no Hawkwind either. I'll lead from the front, and if I fall, the next will lead from the front too.", fx = { align = { honor = -1 } } },
       },
     },
@@ -624,7 +624,7 @@ P:NPC {
         { id = "hunts_feast_d", text = "We thank the beast, and then nothing is wasted. Nawka Wildsong takes the hides, Moodan Sungrain takes the fat for his ovens, and the whole camp eats together, with the one who made the kill eating last." },
       },
       choices = {
-        { text = "Last? The hunter earned the first cut.", next = "BACK", reply = "That is what I said when I was a calf, and my grandmother cuffed my ear for it. The hunter eats last so that he remembers who he hunts for.", fx = { align = { honor = -1 } } },
+        { text = "Last? The hunter earned the first cut.", next = "BACK", reply = "I said so myself when I was a calf, and my grandmother cuffed my ear for it. The hunter eats last so that he remembers who he hunts for.", fx = { align = { honor = -1 } } },
         { text = "That's right. The hunt is for the camp.", next = "BACK", reply = "You understand it better than I did at your age. You will hunt with us whenever you like.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

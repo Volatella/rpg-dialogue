@@ -295,7 +295,7 @@ P:NPC {
     shelf2 = {
       lines = { { id = "sh2_default", text = "Every one in the kingdom, drawn by a tax assessor who plainly enjoyed his rounds. The Gallows' End in Brill is in it, and when I showed the page to Innkeeper Renee up there, she stood and looked at it for a good long while." } },
       choices = {
-        { text = "That's worth more than a map.", next = "BACK", reply = "It is the only true map I own. It shows where people were glad to stop.", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "That's worth more than a map.", next = "BACK", reply = "The only true map I own. It shows where people were glad to stop.", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -112,7 +112,7 @@ P:NPC {
         { id = "xwc_default", text = "Cultists sometimes, Horde raiders after the woodpiles, and whatever eats the deer, which I've never seen and don't want to. Curly says he could take any of them, and that's exactly what worries me." },
       },
       choices = {
-        { text = "I'll stand with Curly. Nothing gets past me.", next = "BACK", reply = "Thank you. Curly's brave, but he'd stand there and let a raider take the axe out of his hands.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll stand with Curly. Nothing gets past me.", next = "BACK", reply = "Oh, good. Curly's brave, but he'd stand there and let a raider take the axe out of his hands.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let Curly get bitten, then. He'll learn.", next = "BACK", reply = "Bitten, he'd only laugh it off and go back to felling. He never learns, that's the trouble.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -210,7 +210,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll admit it's good to see you. Pick up a saw if you like; I'll even pay you for it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the mill? I've timber stacked to the eaves and no time for idle hands, so either work or move along." },
     { id = "g_default", text = "If you're buying timber, talk. If you're just standing around, there's an axe over there." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Pick up a saw or pick a direction." },
+    { id = "g_back", when = { metBefore = true }, text = "Standing about again, eh? Pick up a saw or pick a direction." },
   },
 
   notice = {
@@ -367,7 +367,7 @@ P:NPC {
         { id = "xmg_default", text = "Dry timber and sawdust, the whole camp, and one careless spark puts me out of business by suppertime. The cultists tried it once, and the lads put it out with their lunch." },
       },
       choices = {
-        { text = "Fair. I'll keep my spells cold here.", next = "BACK", reply = "Thank you. Cold spells I can live with, and so can the sawdust.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Fair. I'll keep my spells cold here.", next = "BACK", reply = "Cold spells I can live with, and so can the sawdust.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A careful mage doesn't start fires by accident.", next = "BACK", reply = "Careful, yes, and the last careful mage burnt my tent. Keep it cold, please.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -390,7 +390,7 @@ P:NPC {
       },
       choices = {
         { text = "Plant now. The glades won't wait for peace.", next = "BACK", reply = "You're right, and I know it. I'll plant a few saplings this spring, whatever the keep says.", fx = { align = { light = 1 } } },
-        { text = "Walls first. Saplings can wait.", next = "BACK", reply = "That's how I see it, and Farholde agrees. The glades can wait a season.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Walls first. Saplings can wait.", next = "BACK", reply = "Right, and Farholde agrees. The glades can wait a season.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -508,7 +508,7 @@ P:NPC {
         { id = "xwc_default", text = "Too many to count from the porch, and I've tried. Every one you break, another seems to turn up the next week, though I couldn't tell you from where." },
       },
       choices = {
-        { text = "I'll clear the near rows first, one at a time.", next = "BACK", reply = "Thank you. One row at a time is more than I've managed in months.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll clear the near rows first, one at a time.", next = "BACK", reply = "One row at a time is more than I've managed in months. Bless you for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll wade in and smash every one I see.", next = "BACK", reply = "Then I'll watch from the porch and cheer you on. Mind the blades; they don't stop.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -624,7 +624,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite pair of hands, back on my bit of beach! Come, friend, I've a job that needs a clean worker." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahoy again, friend. Don't stand about on the sand where folk can see you, and tell me what you want." },
     { id = "g_default", text = "Well now, a visitor on my bit of beach, and one who didn't come by boat. Speak up, friend, and tell me what you're buying." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Either you liked the company or you've found something worth selling, and I'm hoping it's the second." },
+    { id = "g_back", when = { metBefore = true }, text = "Returned to port, have you? Either you liked the company or you've found something worth selling, and I'm hoping it's the second." },
     { id = "g_active", when = { questActive = TODO_QUEST("Smuggler's Special") }, text = "You've not finished my little errand yet, so don't stand about on the sand where folk can see you. Off you go, and quietly." },
     { id = "g_done", when = { questDone = TODO_QUEST("Smuggler's Special") }, text = "There's my favourite pair of hands! You did that job clean, friend, and clean is a rare thing on this coast." },
   },

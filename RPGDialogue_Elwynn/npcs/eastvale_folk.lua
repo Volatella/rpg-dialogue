@@ -54,7 +54,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not once, no. They took the cloth from honest folk first, and I'm only putting it back to use. Your spirits might call that balance." } },
       choices = {
-        { text = "Putting stolen cloth back to use is honest work.", next = "BACK", reply = "That's how I see it, and I'm glad someone agrees. A bandana makes a lovely handkerchief once it's been washed.", fx = { align = { honor = 1 } } },
+        { text = "Putting stolen cloth back to use is honest work.", next = "BACK", reply = "I'm glad someone agrees. A bandana makes a lovely handkerchief once it's been washed.", fx = { align = { honor = 1 } } },
         { text = "Better to burn it. Don't touch what bandits wore.", next = "BACK", reply = "Burn good linen? You'd have the Abbey after me for waste. I scrub it twice and nobody's the wiser.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "All the time, because every apprentice from the tower comes down the road with a scorch mark somewhere they'd rather not explain. I mend it and don't ask, and the not asking is what they're really paying for." } },
       choices = {
-        { text = "Your discretion's worth paying for, Sara. I'll pay fairly.", next = "BACK", reply = "Thank you, friend, and your scorch marks will stay between us. That's what you're paying for.", fx = { align = { honor = 1 } } },
+        { text = "Your discretion's worth paying for, Sara. I'll pay fairly.", next = "BACK", reply = "Your scorch marks will stay between us, friend. That's what you're paying for.", fx = { align = { honor = 1 } } },
         { text = "Discretion's cheap. I'll mend my own robes and keep my coin.", next = "BACK", reply = "Suit yourself, but I'd like to see you mend a burnt hem with a spell. It'll look worse than the scorch.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -232,7 +232,7 @@ P:NPC {
         { id = "p_default", text = "Why not? The cloth didn't choose who wore it. Bless it if it bothers you, and it'll still be good linen afterwards." },
       },
       choices = {
-        { text = "Fair. Cloth can be redeemed.", next = "BACK", reply = "That's how I see it, and it's good to hear it from someone in robes. Bless it if you like, it can't hurt.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fair. Cloth can be redeemed.", next = "BACK", reply = "Just so, and it's good to hear it from someone in robes. Bless it if you like, it can't hurt.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's only linen, and blessing it won't change a thing.", next = "BACK", reply = "Then we're agreed on that, at least. It's good linen, blessed or not.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

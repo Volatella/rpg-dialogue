@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. It's you. Well, I'm very low on supplies, so whatever you want, I probably haven't got much of it." },
     { id = "g_default", text = "Oh dear, I'm running dangerously low on supplies! By Elune, what is taking that blasted goblin so long?" },
     { id = "g_back", when = { metBefore = true }, text = "Oh! You haven't passed a goblin with a cart on the road, by any chance? No, of course not." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the goblin still hasn't come. I've started counting the thread twice a day." },
+    { id = "g_away", when = { away = 14 }, text = "It's been {away}, and the goblin still hasn't come. I've started counting the thread twice a day." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "People here like you, which is a relief, because I've no patience left for difficult customers this week." },
   },
 
@@ -67,7 +67,7 @@ P:NPC {
     w9_home2 = {
       lines = { { id = "w9_home2_d", text = "Ask Vargus about the week I left. The Hold ran out of flux and he was so cross that the anvil cracked. I'm not saying it was my fault, but I'm not saying it wasn't, either. Also, nobody else applied." } },
       choices = {
-        { text = "The Hold needs you.", next = "BACK", reply = "Then the Hold can bring me salt." },
+        { text = "The Hold needs you.", next = "BACK", reply = "The Hold can bring me salt." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "lv_default", text = "Hot, and sandy, and terribly quiet at night except for the hum from the hives, which you stop hearing after a month and start hearing again whenever you can't sleep. Calandrath keeps the inn, and her tea is the only thing that's ever made it bearable." } },
       choices = {
         { text = "The hum from the hives?", next = "living2" },
-        { text = "A good inn makes any place bearable.", next = "BACK", reply = "It does, and Calandrath's tea makes even the hum bearable, most nights." },
+        { text = "A good inn makes any place bearable.", next = "BACK", reply = "Calandrath's tea makes even the hum bearable, most nights." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

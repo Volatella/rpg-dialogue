@@ -40,7 +40,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If they would, I'd have asked them on my knees by now. The Gorge is all Dark Iron fire an' slag, an' I'd wager the earth here has had its fill o' dwarves, so tread kindly." } },
       choices = {
-        { text = "Then I'll ask the earth's pardon for what the Dark Irons did.", next = "BACK", reply = "That's a kindly thought, an' maybe the earth will hear it. Tread gently, an' come back tae me wi' news.", fx = { align = { light = 1 } } },
+        { text = "Then I'll ask the earth's pardon for what the Dark Irons did.", next = "BACK", reply = "A kindly thought, an' maybe the earth will hear it. Tread gently, an' come back tae me wi' news.", fx = { align = { light = 1 } } },
         { text = "The earth here answers strength. I'll make it tell me.", next = "BACK", reply = "Then ye'll find it fights back, like everythin' else in this Gorge. Go carefully.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -78,7 +78,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Aye, if ye keep low an' stay tae the ridgeline above the Slag Pit. My team went ahead wi' plenty o' noise an' no' much sense, an' I'd sooner lose none o' the folk I've got left." } },
       choices = {
-        { text = "Anything of your team's I find comes back to you.", next = "BACK", reply = "That's a fair-minded thing tae promise. Mind the ridgeline, an' the Slag Pit below it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Anything of your team's I find comes back to you.", next = "BACK", reply = "Fair-minded of ye tae promise. Mind the ridgeline, an' the Slag Pit below it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever I find down there, Dorius, I keep.", next = "BACK", reply = "Then ye'll answer tae the League for it, friend, an' tae me. Bring back what's mine.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Behind them, under them an' all through them, by the League's reckonin'. Thaurissan called Ragnaros up out o' the deep two hundred years gone, an' the Dark Irons have served him in Blackrock ever since, so every slaver in this Gorge answers tae fire sooner or later." } },
       choices = {
         { text = "Some can still be saved. Thorium Point proves it.", next = "BACK", reply = "Aye, maybe, an' the Brotherhood's done more than I'd have believed. I'll keep my eyes open.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then they're lost. Strike them down wherever they stand.", next = "BACK", reply = "That's how most o' Ironforge sees it, an' after what they did tae my lads, I'll no' argue. Mind yerself on the ridges.", fx = { align = { light = -1 } } },
+        { text = "Then they're lost. Strike them down wherever they stand.", next = "BACK", reply = "Most o' Ironforge sees it that way, an' after what they did tae my lads, I'll no' argue. Mind yerself on the ridges.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

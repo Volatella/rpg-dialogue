@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "A library should keep everything, however dangerous.", next = "BACK", reply = "Master Mazen would agree with you, though he'd still lock the shelf.", fx = { align = { order = -1 } } },
-        { text = "Dangerous books belong under lock and the Church's eye.", next = "BACK", reply = "That's the rule we keep, and I think it's a fair one.", fx = { align = { order = 1 } } },
+        { text = "Dangerous books belong under lock and the Church's eye.", next = "BACK", reply = "We keep that very rule, and I think it's a fair one.", fx = { align = { order = 1 } } },
       },
     },
     x_priest = {

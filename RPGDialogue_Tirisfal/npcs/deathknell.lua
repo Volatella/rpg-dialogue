@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_grave", text = "Ah, you're up. Sit a moment if you need to; the first few minutes are the strangest." },
     { id = "g_back", when = { metBefore = true }, text = "On your own two feet again, and still yourself. That's a fine sign; not everyone I dig up stays that way." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember it, don't you, the time under the Lich King's hand? I can see it in how you look at your own fingers. Sit with it as long as you need, because the graves here don't hurry anyone." },
-    { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and still yourself, by the look of you. That's a fine sign, and the graves are none the worse for missing you." },
+    { id = "g_away", when = { away = 14 }, text = "Away {away} and still yourself, by the look of you. That's a fine sign, and the graves are none the worse for missing you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8, race = "Scourge" }, text = "I remember you sitting on the edge of your own grave, wondering what had happened, and now look at you. You've grown into this second life better than most." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The others tell me you've been helping around Deathknell. I only bury things, but I know good work when I see it." },
   },
@@ -107,8 +107,8 @@ P:NPC {
         { id = "xbd_default", text = "You asked how to hurt him back. Not where you were, or who you'd been, only that, and I've buried enough of the fresh ones to know it's rare. Has the asking done you any good since?" },
       },
       choices = {
-        { text = "Every demon I bind is a debt the Lich King will pay.", next = "BACK", reply = "Then I hope he pays it in full and pays it slowly. Mind the bill doesn't come back to you first, though; demons keep poor accounts.", fx = { align = { light = -1 } } },
-        { text = "I've started to wonder if there's more than revenge.", next = "BACK", reply = "That's the best thing I've heard from a fresh one in a long while. Revenge is a fine shovel, but you can't dig forever.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Every demon I bind is a debt the Lich King will pay.", next = "BACK", reply = "May he pay it in full and pay it slowly. Mind the bill doesn't come back to you first, though; demons keep poor accounts.", fx = { align = { light = -1 } } },
+        { text = "I've started to wonder if there's more than revenge.", next = "BACK", reply = "Best thing I've heard from a fresh one in a long while. Revenge is a fine shovel, but you can't dig forever.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Less than I hoped, Mordo.", next = "BACK" },
       },
     },
@@ -155,7 +155,7 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "The body keeps its habits even after the heart stops keeping time, and I buried a good many cutpurses in this yard before the plague. Perhaps you were one of them, but the Dark Lady doesn't ask, and neither do I." },
       },
       choices = {
-        { text = "I'll keep my habits for the Dark Lady's enemies.", next = "BACK", reply = "That's the answer Trias likes, and it'll keep you out of my graves a while longer. Off you go, then, and mind your fingers.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep my habits for the Dark Lady's enemies.", next = "BACK", reply = "Trias likes that answer, and it'll keep you out of my graves a while longer. Off you go, then, and mind your fingers.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My habits are my own business, Mordo.", next = "BACK", reply = "So they are, until they land you in front of a Deathguard's crossbow. Then they become my business, shovel and all.", fx = { align = { order = -1 } } },
         { text = "What happened to all of us, Mordo?", next = "what" },
       },
@@ -623,7 +623,7 @@ P:NPC {
     { id = "g_post", text = "You there, can you hold a weapon? Then Deathknell needs every pair of hands that still works." },
     { id = "g_back", when = { metBefore = true }, text = "Report." },
     { id = "g_xremember", when = { origin = "forsaken_scourge_remembered" }, text = "You remember what the Scourge made you do; most of the fresh ones do, for a while. Put it to use against the Scarlets, because they certainly remember you." },
-    { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Scarlets have been busy while you were. Report, and then get back to work." },
+    { id = "g_away", when = { away = 14 }, text = "You left {away} ago, and the Scarlets have been busy ever since. Report, and then get back to work." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You came to me barely able to hold a weapon, and now you look like you've used one often. Good, because the Crusade hasn't gone anywhere." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word is you made someone back down without a fight. That will serve you well against the Scarlets, who are cowards under all that red." },
   },
@@ -668,7 +668,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I want them dead, but I'll take shamed first if it unsettles their ranks. Report what they do when they see you, because a Crusade that doubts itself is easier to break." } },
       choices = {
-        { text = "I'll report it all, Executor, as ordered.", next = "BACK", reply = "Good, and leave nothing out, because their faces will tell me more than their prayers ever would.", fx = { align = { order = 1 } } },
+        { text = "I'll report it all, Executor, as ordered.", next = "BACK", reply = "Leave nothing out, because their faces will tell me more than their prayers ever would.", fx = { align = { order = 1 } } },
         { text = "I'll fight them my way. The Light isn't a trick.", next = "BACK", reply = "The Light is a weapon here, paladin, and every weapon is a trick to the man it kills. Fight how you like, but bring me results.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -752,7 +752,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "On the camp to the southeast, on their tents and their wagons. Their runners carry orders between the camps and I want those orders whole, so keep your fire off the runners." } },
       choices = {
-        { text = "Off the runners, then. Your orders, Executor.", next = "BACK", reply = "Good, and make sure the tents burn bright enough for the next camp to see. I want the next camp watching the sky all night.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Off the runners, then. Your orders, Executor.", next = "BACK", reply = "See that the tents burn bright enough for the next camp to see. I want the next camp watching the sky all night.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fire spreads where it likes. I won't promise anything.", next = "BACK", reply = "Then learn to control it, or keep it away from my orders. I'll not lose a dispatch to a careless spark.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -799,7 +799,7 @@ P:NPC {
       },
       choices = {
         { text = "If it turns, I'll unmake it myself.", next = "BACK", reply = "See that you do, warlock, because my sentries won't be so polite about it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My demon answers to me, Executor. Not to the Deathguard.", next = "BACK", reply = "Then it had better behave around the Deathguard, or it'll answer to my blade before it answers to you.", fx = { align = { order = -1 } } },
+        { text = "My demon answers to me, Executor. Not to the Deathguard.", next = "BACK", reply = "It had better behave around the Deathguard, or it'll answer to my blade before it answers to you.", fx = { align = { order = -1 } } },
         { text = "Why do the Crusaders hate us so?", next = "hate" },
       },
     },
@@ -913,7 +913,7 @@ P:NPC {
         { text = "The Light may have no room for a plain soldier, Aramis.", next = "xwarcl", when = { class = "WARRIOR", faction = "Horde" } },
         { text = "Do the Light and the hunt have anything in common, Aramis?", next = "xhuntcl", when = { class = "HUNTER", faction = "Horde" } },
         { text = "I'd guess the Light condemns rogues, Aramis.", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
-        { text = "The Light left me when I died, and I'm done with it.", next = "END", reply = "Then go your way, and I'll not hold it against you. I only hope you find something else that answers as faithfully.", fx = { align = { light = -1 } } },
+        { text = "The Light left me when I died, and I'm done with it.", next = "END", reply = "Go your way, and I'll not hold it against you. I only hope you find something else that answers as faithfully.", fx = { align = { light = -1 } } },
       },
       again = {
         { id = "h_again", text = "The church is quiet, and I've learned to like quiet." },
@@ -964,14 +964,14 @@ P:NPC {
       },
       choices = {
         { text = "It's enough for me too.", next = "BACK", reply = "Then we'll be content together, and keep each other company in the burning.", fx = { affinity = 2, align = { light = 2 } } },
-        { text = "It isn't enough for me, and I need more than pain.", next = "BACK", reply = "Then I hope you find it, though I doubt the Light will hand it over easily. Ask carefully, and expect only the burning in reply.", fx = { align = { light = -2 } } },
+        { text = "It isn't enough for me, and I need more than pain.", next = "BACK", reply = "I hope you find it, though I doubt the Light will hand it over easily. Ask carefully, and expect only the burning in reply.", fx = { align = { light = -2 } } },
       },
     },
     xhsham = {
       big = true,
       lines = { { id = "xhsham_default", text = "Speak? No, it never speaks; it burns, and then it answers, and I take the answer as I find it. I envy you a little, shaman, because your spirits tell you what they want, and the Light has never once told me why it stayed." } },
       choices = {
-        { text = "Faith without answers is still faith, Aramis. Keep it.", next = "BACK", reply = "Thank you, shaman, and coming from someone who hears answers, that means more than you'd know.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Faith without answers is still faith, Aramis. Keep it.", next = "BACK", reply = "Coming from someone who hears answers, shaman, that means more than you'd know.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If it won't explain itself, I see no reason to serve it.", next = "BACK", reply = "That's an honest answer, and I've thought it myself on the long nights. I keep serving anyway, and I couldn't tell you why.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

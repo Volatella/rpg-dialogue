@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, a valued customer. The shade's free, the vault's open, and for you, I'll even smile." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Deposit or withdrawal? Pick one, and quickly. The shade costs extra today, for you." },
     { id = "g_default", text = "Deposit, withdrawal, or are you just here for the shade? The shade's free, the vault isn't." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and your box is right where you left it, which in this town counts as a minor miracle, and miracles are not included in the standard fee." },
+    { id = "g_back", when = { metBefore = true }, text = "Your box is right where you left it, which in this town counts as a minor miracle, and miracles are not included in the standard fee." },
   },
 
   notice = {
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Give it back? Every copper in this vault came up out of somebody's mine, and every last copper is staying right here, where the earth can't reach it and the interest can. The Cartel has never lost a coin to a landslide, and I'd like to keep it that way." } },
       choices = {
         { text = "Walls and Bruisers. That's how you keep what's yours.", next = "BACK", reply = "Exactly so, friend, and I'd add a good ledger to that list, since walls fall down but debts never do.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The desert eats every vault eventually, banker.", next = "BACK", reply = "Maybe so, friend, but it'll have to chew through three feet of stone and a very angry accounting department first.", fx = { align = { order = -1 } } },
+        { text = "The desert eats every vault eventually, banker.", next = "BACK", reply = "Eventually, friend, but it'll have to chew through three feet of stone and a very angry accounting department first.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -341,7 +341,7 @@ P:NPC {
       lines = { { id = "xpt_bera_default", text = "Every day, and twice when the sandstorms come, because there's no wind under the mountain and no sand in your ale. But the gryphons need someone who knows them, and a dwarf goes where the work is and complains about it later." } },
       choices = {
         { text = "Duty first. Home will still be there when the work's done.", next = "BACK", reply = "Aye, that's how I see it too, and the mountain's been there a long while, so it can wait a few more seasons for me.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Life's too short, Bera. Go home and let someone else do it.", next = "BACK", reply = "Maybe so, but then who'd comb the sand out of their feathers, and who'd listen to them grumble about it all night?", fx = { align = { order = -1 } } },
+        { text = "Life's too short, Bera. Go home and let someone else do it.", next = "BACK", reply = "Aye, mebbe, but then who'd comb the sand out of their feathers, and who'd listen to them grumble about it all night?", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -388,7 +388,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "She keeps Theramore standing with the Horde on its doorstep, and that takes nerve as well as magic. I fly her people in and out of Dustwallow often enough, and I've never yet seen one of them complain about the heat, which I count to her credit." } },
       choices = {
         { text = "Theramore's peace with the Horde is wise.", next = "BACK", reply = "Wise, and it takes a braver sort to make peace than to make war, which is why I like the lady.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Making peace with the Horde is a mistake.", next = "BACK", reply = "Maybe so, but it's working, and I'll not argue with a peace that lets my birds land in Dustwallow without an arrow in them.", fx = { align = { order = -1 } } },
+        { text = "Making peace with the Horde is a mistake.", next = "BACK", reply = "I've heard that said, but it's working, and I'll not argue with a peace that lets my birds land in Dustwallow without an arrow in them.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -615,7 +615,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Most of them, and some I strap to the saddle because they cannot sit up. A troll priest once flew with them and kept them breathing all the way to the Crossroads, and I have not forgotten it." } },
       choices = {
-        { text = "Then I'll fly with them when I can. That's my duty.", next = "BACK", reply = "Then I am glad you are here, priest, because I am tired of strapping the dead to my saddle beside the living.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll fly with them when I can. That's my duty.", next = "BACK", reply = "Good, a priest. I am tired of strapping the dead to my saddle beside the living.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The weak should have stayed home. I won't nurse them.", next = "BACK", reply = "They did not stay home, and they bled for the Horde in Zul'Farrak, so I will carry them whether you nurse them or not.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -633,7 +633,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Badly, at first. The hot air rises off the dunes and throws them about, and the young ones fight it, so I teach them to ride it instead, the way an old shaman once taught me to ride my temper." } },
       choices = {
         { text = "The wind needs a firm hand, like any beast.", next = "BACK", reply = "I was a young rider once too, until the wind threw me on my back three times in one day and taught me better.", fx = { align = { order = 1 } } },
-        { text = "Ride it, never rein it. The wind won't be owned.", next = "BACK", reply = "That is what the old shaman told me, word for word, and it took me ten years to understand it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Ride it, never rein it. The wind won't be owned.", next = "BACK", reply = "The old shaman told me those words exactly, and it took me ten years to understand them.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -840,7 +840,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "The hungry who can't pay usually end up as somebody else's problem, friend, but now and again I leave a pot by the back door and pretend I forgot it there. Don't tell anybody, because the greatest living chef in Azeroth has a ruthless reputation to protect." } },
       choices = {
         { text = "That pot does more good than all your fancy dishes.", next = "BACK", reply = "Don't you tell anybody, friend, because my reputation's built on those fancy dishes, and the pot is our little secret.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Charity just teaches beggars where your door is, Dirge.", next = "BACK", reply = "Maybe so, pal, but they're hungry either way, and I'd rather they knock on my back door than on my window.", fx = { align = { light = -1 } } },
+        { text = "Charity just teaches beggars where your door is, Dirge.", next = "BACK", reply = "Sure, pal, but they're hungry either way, and I'd rather they knock on my back door than on my window.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -848,7 +848,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Not a scrap, because nothing comes cheap in this desert, pal! The hide goes to the leatherworkers at a profit, the bones go in the stock, and the bits nobody wants go to the vultures, and they're my best critics." } },
       choices = {
-        { text = "Using everything honors the beast. Well done.", next = "BACK", reply = "Thank you, friend, and I'd add that it honours my margins too, which in a drought is very nearly holy.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Using everything honors the beast. Well done.", next = "BACK", reply = "Appreciate it, friend, and I'd add that it honours my margins too, which in a drought is very nearly holy.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A beast is meat. It doesn't need honoring.", next = "BACK", reply = "Maybe not, pal, but the meat tastes better when you do, and I've the menu to prove it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1209,8 +1209,8 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_zf_default", text = "It helps the road, and the caravans will thank you before I do. But a city like that keeps its craft in a handful of old hands, and when the walls break those hands either flee or die, so the very thing I came here to learn might be gone for good." } },
       choices = {
-        { text = "Find their surviving smiths and offer them a fair trade.", next = "BACK", reply = "That is the wiser way, and if their smiths will trade, I would give a great deal to stand at a Sandfury forge for a single day.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Take what's left in the ruins before the goblins do.", next = "BACK", reply = "Then the craft dies with the city, and I will have lost what I came here to learn, so I ask you to think on it before you loot.", fx = { align = { honor = -1 } } },
+        { text = "Find their surviving smiths and offer them a fair trade.", next = "BACK", reply = "The wiser way, and if their smiths will trade, I would give a great deal to stand at a Sandfury forge for a single day.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Take what's left in the ruins before the goblins do.", next = "BACK", reply = "The craft dies with the city if you do, and I will have lost what I came here to learn, so I ask you to think on it before you loot.", fx = { align = { honor = -1 } } },
         { text = "Would a Sandfury smith ever teach an outsider?", next = "xcl_zf2" },
       },
     },
@@ -1255,7 +1255,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "One who mends more than they break, I suppose, and who does not ask the dead of Zul'Farrak for favors. My craft is a patient one, and I have learned to judge a forge by its fire and a priest by the hands they lay on others." } },
       choices = {
         { text = "I mend, Trenton. Watch my hands and judge me by them.", next = "BACK", reply = "I will watch them, and I suspect they are honest hands, though I have been wrong before about priests and about steel.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I take what power the dead offer. Judge me as you like.", next = "BACK", reply = "Then I will judge you, and I will not be gentle, because those dead are not friends to anyone who calls on them.", fx = { align = { light = -1 } } },
+        { text = "I take what power the dead offer. Judge me as you like.", next = "BACK", reply = "I will judge you, then, and I will not be gentle, because those dead are not friends to anyone who calls on them.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1302,7 +1302,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Stoppered flasks, that's where the Sandfury keep it: a way of tempering steel no smith in Ironforge or Gadgetzan can match. I've spent years trying to work out what's in it, and the only way to learn is to get it in my hands." } },
       choices = {
-        { text = "I'll take it fairly, and only from those who attack us.", next = "BACK", reply = "That is how I would have asked it, and I am glad I did not need to, because a temper taken badly would sour my forge.", fx = { align = { order = 1 } } },
+        { text = "I'll take it fairly, and only from those who attack us.", next = "BACK", reply = "I would have asked it so, and I am glad I did not need to, because a temper taken badly would sour my forge.", fx = { align = { order = 1 } } },
         { text = "I'll take it from whoever has it. Trolls won't miss it.", next = "BACK", reply = "They will miss it, and they will come looking, so take care of yourself and keep my name out of it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1311,7 +1311,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "That it was forged well and swung often, and that someone's been patching it in the field with the wrong metal. If you bring me a little troll temper from Zul'Farrak, I'll show you what a properly tempered head can take." } },
       choices = {
-        { text = "I'll keep using it until it breaks. That's its purpose.", next = "BACK", reply = "That is a warrior's answer, and I respect it, but a blade that breaks in the wrong moment takes its owner with it.", fx = { align = { order = -1 } } },
+        { text = "I'll keep using it until it breaks. That's its purpose.", next = "BACK", reply = "A warrior's answer, and I respect it, but a blade that breaks in the wrong moment takes its owner with it.", fx = { align = { order = -1 } } },
         { text = "I'll take better care of it from now on.", next = "BACK", reply = "Good, then come back when it needs mending, and I will do it properly this time, with the right metal.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1391,7 +1391,7 @@ P:NPC {
         { id = "tb_troll", when = { race = "Troll" }, text = "You'd know better than I would, perhaps. The Darkspear and the Sandfury aren't kin in any way that matters now, I'm told, but some old knowledge runs through every tribe, and this is some of it." },
       },
       choices = {
-        { text = "Wisdom is wisdom, whoever holds it.", next = "BACK", reply = "That is what Elune taught us long ago, and the lesson has served me better than most I learned from my teachers.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Wisdom is wisdom, whoever holds it.", next = "BACK", reply = "Elune taught us so long ago, and the lesson has served me better than most I learned from my teachers.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Take it from them. They'd take it from you.", next = "BACK", reply = "They would, and they have, but I would rather learn from them than become them, and there is a difference.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1474,7 +1474,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_st_default", text = "Then the Atal'ai have fewer voices to sing with, and a god with no singers is a god who sleeps. But listen to Yeh'kinya, mon, because the Gurubashi built more than one altar to the Soulflayer, and the ones in Stranglethorn are older and bigger than that drowned temple." } },
       choices = {
-        { text = "Then we finish it. Every altar to Hakkar should fall.", next = "BACK", reply = "That's the spirit, mon, and Yeh'kinya will tell you where de altars be, if you promise to break them well.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then we finish it. Every altar to Hakkar should fall.", next = "BACK", reply = "Ya, mon, now you be talkin'! Yeh'kinya will tell you where de altars be, if you promise to break them well.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power like that shouldn't be wasted. Someone should study it first.", next = "BACK", reply = "Study it, mon? De Atal'ai studied it, and look where dey ended up, so Yeh'kinya will study it from very far away.", fx = { align = { light = -1 } } },
         { text = "Green dragons guard that temple? Whatever for?", next = "xcl_st2" },
       },
@@ -1558,7 +1558,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Ya can't fight a danger ya don't understand, mon. The Atal'ai still worship the Soulflayer down in the Sunken Temple, and somebody has to know his ways, even if knowin' them keeps that somebody up at night." } },
       choices = {
         { text = "Know your enemy. Your work is worth the risk.", next = "BACK", reply = "You understand it, mon, and dat's more than most of de young ones who come through dis town.", fx = { align = { light = 1 } } },
-        { text = "Some knowledge corrupts. Leave Hakkar alone.", next = "BACK", reply = "Maybe so, mon, but somebody's got to keep an eye on him, and better Yeh'kinya than a fool with a dagger.", fx = { align = { light = -1 } } },
+        { text = "Some knowledge corrupts. Leave Hakkar alone.", next = "BACK", reply = "Dat may be, mon, but somebody's got to keep an eye on him, and better Yeh'kinya than a fool with a dagger.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

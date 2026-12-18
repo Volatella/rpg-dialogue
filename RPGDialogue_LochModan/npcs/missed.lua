@@ -16,7 +16,7 @@ P:NPC {
     third = "{name} met Vyrin Swiftwind, the high elf innkeeper of the Farstrider Lodge.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to us, friend, and I am glad. There is a seat by the fire, and I kept it warm for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend, and I am glad of it. There is a seat by the fire, and I kept it warm for you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have found your way back. There is a bed if you need one, and I will thank you to leave Daryl's stories to Daryl." },
     { id = "g_default", text = "Be welcome at the Farstrider Lodge, {class}. There is a bed if you need one, and a seat by the fire if you only need to stop walking for a while." },
     { id = "g_back", when = { metBefore = true }, text = "You have found your way back to us. The loch has a way of drawing hunters twice, I have noticed." },
@@ -165,7 +165,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friend o' the beasts! Come in, for the kettle's on, an' there's a warm spot by the stove for yer companion too." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll train yer beast, for it's no' the beast's fault who holds its lead." },
     { id = "g_default", text = "Mind where ye step, for there's usually somethin' asleep under the bench. What can I do for ye?" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? I remember the face, though I'd have remembered a beast's sooner." },
+    { id = "g_back", when = { metBefore = true }, text = "I remember the face, though I'd have remembered a beast's sooner." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "Now there's a fine animal. Let {pet} come an' have a sniff o' me, an' we'll talk after." },
   },
   notice = {
@@ -221,7 +221,7 @@ P:NPC {
       choices = {
         { text = "Will you keep her?", next = "w2_bench_keep" },
         { text = "A hunter shouldn't abandon an injured beast.", next = "BACK", reply = "Aye, an' if that one comes back for her, she'll hear it from me first.", fx = { align = { honor = 1 } } },
-        { text = "A lame beast is no use to a hunter.", next = "BACK", reply = "Then that hunter's nae use tae a beast, an' I'll thank ye no' tae say it again near the kit.", fx = { align = { honor = -1 } } },
+        { text = "A lame beast is no use to a hunter.", next = "BACK", reply = "That hunter's nae use tae a beast, then, an' I'll thank ye no' tae say it again near the kit.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -439,7 +439,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let it go. Some things should stay wild.", next = "BACK", reply = "You've said what I keep telling myself on the quiet evenings. Thank you for that.", fx = { align = { order = -1 } } },
-        { text = "Take it. The lodge wall is where a hunt ends.", next = "BACK", reply = "That's the Farstrider way, and Marek would cheer you for it. I'm still not sure it's mine.", fx = { align = { order = 1 } } },
+        { text = "Take it. The lodge wall is where a hunt ends.", next = "BACK", reply = "The Farstrider way, and Marek would cheer you for it. I'm still not sure it's mine.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

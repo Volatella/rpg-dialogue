@@ -129,8 +129,8 @@ P:NPC {
         { id = "th_default", text = "Not yet, though there's a blood elf among them who hates the druids, and the Sentinels say she's sent killers to the Talon Den. Some of us want the Sentinels to go down and burn Sun Rock first, and I'm not one of them, though I understand why they ask." },
       },
       choices = {
-        { text = "Strike Sun Rock before they strike the Peak.", next = "BACK", reply = "That is what the angry ones say, and I understand their fear. But striking first is how the forest burns, and I want no part of it.", fx = { align = { light = -1 } } },
-        { text = "Guard the Den, and leave Sun Rock alone.", next = "BACK", reply = "That is what I would choose too. Sun Rock has never once climbed this high, and I'd rather not give them a reason.", fx = { align = { light = 1 } } },
+        { text = "Strike Sun Rock before they strike the Peak.", next = "BACK", reply = "The angry ones say that too, and I understand their fear. But striking first is how the forest burns, and I want no part of it.", fx = { align = { light = -1 } } },
+        { text = "Guard the Den, and leave Sun Rock alone.", next = "BACK", reply = "I would choose the same. Sun Rock has never once climbed this high, and I'd rather not give them a reason.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -464,7 +464,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's see him lose more than his job.", next = "BACK", reply = "Now you're speakin' my language, pal, though I'll leave the details to you. I'll bring the popcorn.", fx = { align = { light = -1 } } },
-        { text = "Losing his job is enough. Nobody needs to die.", next = "BACK", reply = "Fair enough, pal, a public firing is plenty. Watching his face will be worth every copper I didn't earn.", fx = { align = { light = 1 } } },
+        { text = "Losing his job is enough. Nobody needs to die.", next = "BACK", reply = "Sure, pal, a public firing is plenty. Watching his face will be worth every copper I didn't earn.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -652,7 +652,7 @@ P:NPC {
       lines = { { id = "w5_worry_l", text = "The mountain silversage, growing in the clefts above the Talon Den. It used to cover the whole of the northern face. Now I count the plants each spring, and every spring there are fewer. Something in the air from the logging camps is reaching even this high." } },
       choices = {
         { text = "Can anything be done to save it?", next = "w5_worry2" },
-        { text = "I gather herbs. I'll leave the silversage where it grows.", next = "BACK", when = { profession = "Herbalism" }, reply = "Thank you. Take only what you need, and from the lower slopes if you can. The peak cannot spare it." },
+        { text = "I gather herbs. I'll leave the silversage where it grows.", next = "BACK", when = { profession = "Herbalism" }, reply = "The forest thanks you. Take only what you need, and from the lower slopes if you can. The peak cannot spare it." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -779,7 +779,7 @@ P:NPC {
     w5_back2 = {
       lines = { { id = "w5_back2_l", text = "It does. I heal them so they can live, and then they live here, crowded on the peak, because their homes are stumps. Each one I mend is one more mouth up here. The Keeper says that is still a life saved. I believe him, most days." } },
       choices = {
-        { text = "A life saved is always worth it, crowded or not.", next = "BACK", reply = "Thank you. I needed someone to say it aloud today.", fx = { align = { light = 1 } } },
+        { text = "A life saved is always worth it, crowded or not.", next = "BACK", reply = "I needed someone to say it aloud today.", fx = { align = { light = 1 } } },
         { text = "Some should be let go. The peak can't feed them all.", next = "BACK", reply = "You may be right. But I cannot be the one who lets them go.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -176,7 +176,7 @@ P:NPC {
         { id = "w_list2_default", text = "One furbolg's, a Gnarlpine elder named in my list only as the Grey-muzzle, who sang to the saplings with us when Teldrassil was a seedling. He went mad with the rest of them, and I have left his line empty because I cannot think what he could do to mend it." },
       },
       choices = {
-        { text = "Then leave it empty and hope.", next = "BACK", fx = { align = { order = -1 } }, reply = "That is what I have done for three years. Hope is a poor Sentinel, but I keep her." },
+        { text = "Then leave it empty and hope.", next = "BACK", fx = { align = { order = -1 } }, reply = "I have done exactly that for three years. Hope is a poor Sentinel, but I keep her." },
         { text = "The law must judge him like the others.", next = "BACK", fx = { align = { order = 1 } }, reply = "It will, if he comes to it. I only ask that it not be my arrow." },
         { text = "I'd like to talk about something else, Sentinel.", next = "BACK" },
       },
@@ -236,7 +236,7 @@ P:NPC {
       lines = { { id = "fk2_default", text = "Tenaron, though he hides it best. He has had water drawn from the moonwell and sent up to Darnassus more than once this year, and a druid does not send vials to the Arch Druid's own people because he is content. I do not ask, and I do notice." } },
       choices = {
         { text = "The young should be told if the tree is ailing.", next = "BACK", reply = "Perhaps so. I think they will be, when Tenaron knows what to tell them, and no sooner.", fx = { align = { order = -1 } } },
-        { text = "Let the elders be sure before they speak.", next = "BACK", reply = "That is my own feeling, young one. A half-known fear does more harm than a whole one.", fx = { align = { order = 1 } } },
+        { text = "Let the elders be sure before they speak.", next = "BACK", reply = "I feel the same, young one. A half-known fear does more harm than a whole one.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "teldrassil" } } },
       },
     },
@@ -248,7 +248,7 @@ P:NPC {
       lines = { { id = "xb_default", text = "So he told me, and I wrote your tally in my record beside his. It is a hard first lesson, to be asked to kill in order to keep a place whole, and I thought no less of the young ones who came back quiet from it." } },
       choices = {
         { text = "It was needed. I'd do it again.", next = "BACK", reply = "That is the Conservator's own view, and he has kept this glade a long while. Good.", fx = { align = { order = 1 } } },
-        { text = "It sat badly with me, needed or not.", next = "BACK", reply = "Then it sat as it should. I would worry for a druid's glade if it sat easily with everyone.", fx = { align = { order = -1 } } },
+        { text = "It sat badly with me, needed or not.", next = "BACK", reply = "It sat as it should. I would worry for a druid's glade if it sat easily with everyone.", fx = { align = { order = -1 } } },
       },
     },
     xdruid = {
@@ -462,7 +462,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_gnarl", text = "They were, and they guarded these woods beside us until something in the young tree's roots sickened them. Some in Dolanaar say we must put them down like rabid wolves and some say we must heal them, and the druids are as divided on it as everyone else." } },
       choices = {
-        { text = "Heal them, if it can be done.", next = "BACK", reply = "That is the side I take on most days. It may not be possible, but someone should try.", fx = { align = { light = 1 } } },
+        { text = "Heal them, if it can be done.", next = "BACK", reply = "I take that side on most days. It may not be possible, but someone should try.", fx = { align = { light = 1 } } },
         { text = "Put them down before they kill more.", next = "BACK", reply = "The Sentinels would agree, and they bury the dead, so I don't argue with them lightly.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Kal.", next = "BACK" },
       },
@@ -509,7 +509,7 @@ P:NPC {
         { id = "nod_default", text = "If you have the patience, and the old orders take you, and you are willing to sleep in the barrow dens when the forest does not need you. The Claw takes those who hold their ground and the Talon takes those who watch the sky, so ask yourself which you are before you ask them." },
       },
       choices = {
-        { text = "I hold my ground.", next = "BACK", reply = "Then the bear is waiting for you, and so is Mathrengyl in the Enclave.", fx = { trait = { brave = 1 } } },
+        { text = "I hold my ground.", next = "BACK", reply = "The bear is waiting for you, and so is Mathrengyl in the Enclave.", fx = { trait = { brave = 1 } } },
         { text = "I watch the sky.", next = "BACK", reply = "Then learn patience from the owls of this island, for the Talon has little use for haste.", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -560,7 +560,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hello. Let's see your companion, and let's see how you've been treating it." },
     { id = "g_hello", text = "Hello, and hello to whoever's with you, if anyone is." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "And who is this? Hello, {pet}. Your hunter can wait a moment." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see how your companion's coming along." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, hunter. Let me see how your companion's coming along." },
   },
 
   notice = {
@@ -894,7 +894,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Blades and staves, friend. Take all the time you need. I'll find you the best." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Blades and staves. Choose, and pay." },
     { id = "g_hello", text = "Blades and staves. Take your time choosing." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Did the last blade serve you well?" },
+    { id = "g_back", when = { metBefore = true }, text = "Well met, traveller. Did the last blade serve you well?" },
   },
 
   notice = {
@@ -922,7 +922,7 @@ P:NPC {
         { id = "x5_ask2_default", text = "Either is fitting. I have a rack of blades brought back, and each one I have mended and sold again, so that something of the old owner goes out into the world with the new." },
       },
       choices = {
-        { text = "That's a good way to honour a blade.", next = "BACK", reply = "It is the only way I know." },
+        { text = "That's a good way to honour a blade.", next = "BACK", reply = "The only way I know." },
         { text = "Can we turn to something else, Shalomon?", next = "BACK" },
       },
     },
@@ -1250,7 +1250,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back, young one, and the glade sighs gladly at your step. Sit with me, and let the forest hear your voice again." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The glade sighs gladly at your step, young one. Sit with me, and let the forest hear your voice again." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. The glade is listening, young one, and it does not care for what it hears in your walk today." },
     { id = "g_hello", text = "Softly, young one. The glade is listening, and I should like to know what it hears when you walk in it." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to me. The forest remembers your step, and so do I." },
@@ -1274,7 +1274,7 @@ P:NPC {
         { id = "x5_ask_default", text = "Your eyes, and your patience, and a little of your courage, young one. The grells are only the first sign, and I need someone to walk to the furbolg barrow at Ban'ethil and tell me whether the moss is there too." },
       },
       choices = {
-        { text = "I'll go. The forest needs a protector.", next = "BACK", reply = "Thank you, little one. Go softly, and come back to tell me what you see." },
+        { text = "I'll go. The forest needs a protector.", next = "BACK", reply = "Go softly, little one, and come back to tell me what you see." },
         { text = "Couldn't you go yourself?", next = "x5_ask2" },
       },
     },
@@ -1283,7 +1283,7 @@ P:NPC {
         { id = "x5_ask2_default", text = "In their madness, they would see a daughter of Cenarius and lose what little reason they have left, for the furbolgs know me. You they do not know, and you may walk closer than I can." },
       },
       choices = {
-        { text = "Then I'll go in your place.", next = "BACK", reply = "Then go gently, and the wood will thank you." },
+        { text = "Then I'll go in your place.", next = "BACK", reply = "Go gently, and the wood will thank you." },
         { text = "Let me ask something else first.", next = "BACK" },
       },
     },
@@ -1343,7 +1343,7 @@ P:NPC {
       },
       choices = {
         { text = "The druids should have looked closer.", next = "BACK", reply = "Perhaps. But they are few, and the tree is vast, and they asked for help when it was offered.", fx = { align = { order = -1 } } },
-        { text = "They did their duty. You saw what they couldn't.", next = "BACK", reply = "That is kindly put, and true. We each see a different part of the wood.", fx = { align = { order = 1 } } },
+        { text = "They did their duty. You saw what they couldn't.", next = "BACK", reply = "Kindly put, and true. We each see a different part of the wood.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1501,7 +1501,7 @@ P:NPC {
         { id = "tame2_default", text = "You were not ready, or it was not, and you let it go and try another day. I have had students who took a season to tame a single owl. They are among my best now, because they learned what the quick ones never had to." },
       },
       choices = {
-        { text = "Patience is the hunter's first weapon.", next = "BACK", reply = "It is the only one I teach first. The bow comes after.", fx = { align = { order = 1 } } },
+        { text = "Patience is the hunter's first weapon.", next = "BACK", reply = "The only one I teach first. The bow comes after.", fx = { align = { order = 1 } } },
         { text = "A season for one owl? I'd find a faster way.", next = "BACK", reply = "There are faster ways. The beasts they make do not stay when the leash breaks.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1563,7 +1563,7 @@ P:NPC {
         { id = "hro_pet", when = { pet = { type = "Beast" } }, text = "Look at {pet} and tell me, not with words. Food it likes, given before it asks, and your attention every day; its loyalty grows over months and can fall in one hungry week, so feed it before you feed yourself." },
       },
       choices = {
-        { text = "It eats before I do. Always.", next = "BACK", reply = "Then it will follow you into places you would not go alone. That is the whole of the bargain.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "It eats before I do. Always.", next = "BACK", reply = "It will follow you into places you would not go alone, then. That is the whole of the bargain.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "It's a beast. It'll eat when the hunt's done.", next = "BACK", reply = "Then one morning you will wake alone, and you will have earned it. Mind me.", fx = { align = { honor = -1 } } },
         { text = "What happens if it does leave?", next = "hr_owe2" },
       },
@@ -1910,7 +1910,7 @@ P:NPC {
         { id = "young2_default", text = "Most do, taller in the way they stand, and they bring me their first torn robe as if it were a trophy. I keep one from each year, on the shelf behind me. Melithar says I am sentimental. I say he keeps a whole tree." },
       },
       choices = {
-        { text = "Keep them. A place should remember its children.", next = "BACK", reply = "That is just what I think. Thank you, dear; I shall tell Melithar I have an ally.", fx = { align = { order = 1 } } },
+        { text = "Keep them. A place should remember its children.", next = "BACK", reply = "Oh, I agree entirely. Thank you, dear; I shall tell Melithar I have an ally.", fx = { align = { order = 1 } } },
         { text = "Let them go. The young shouldn't be clung to.", next = "BACK", reply = "I do let them go, every one. I only keep the sleeve. Allow an old seamstress that.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2014,7 +2014,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day, friend. Your feet are sound today. I'm glad to see it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. You're favouring your left foot. Perhaps you kicked something you shouldn't have." },
     { id = "g_hello", text = "Good day. You are favouring your left foot, did you know? Sit down and tell me what you need." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. Let me see how that last wound closed before we talk of anything else." },
+    { id = "g_back", when = { metBefore = true }, text = "Come, sit. Let me see how that last wound closed before we talk of anything else." },
     { id = "g_aid", when = { profession = "First Aid" }, text = "Someone has taught you to tie a proper knot. Good. Shall we go on from there?" },
     { id = "g_camp", when = { questActive = TODO_QUEST("Camping 101: First Aid") }, text = "Lyreena sent you to me about her camps, did she? Good, because a fire with no bandages beside it is only a warm place to bleed." },
   },
@@ -2303,7 +2303,7 @@ P:NPC {
         { id = "forget2_default", text = "Never enough of it. Twenty paces, I tell them, and they buy ten, and then they come back from the Oracle Glade asking for twenty. I have stopped arguing. I simply keep the second ten ready behind the counter." },
       },
       choices = {
-        { text = "Prepare properly, or don't go.", next = "BACK", reply = "That is my view exactly. It would spare me a great many sheepish faces.", fx = { align = { order = 1 } } },
+        { text = "Prepare properly, or don't go.", next = "BACK", reply = "Exactly so. It would spare me a great many sheepish faces.", fx = { align = { order = 1 } } },
         { text = "Travel light. You can't plan for everything.", next = "BACK", reply = "True, and half of them say so. The other half are the ones buying torches at dusk.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2754,7 +2754,7 @@ P:NPC {
       },
       choices = {
         { text = "Only once a year?", next = "w_old2" },
-        { text = "It sounds terrible.", next = "BACK", reply = "It is terrible, and that is the whole point of it." },
+        { text = "It sounds terrible.", next = "BACK", reply = "Terrible, yes, and that is the whole point of it." },
       },
     },
     w_old2 = {
@@ -2886,7 +2886,7 @@ P:NPC {
       },
       choices = {
         { text = "A smith should judge who he arms.", next = "BACK", reply = "So my mother taught. It has cost me coin and never sleep.", fx = { align = { honor = 1 } } },
-        { text = "A smith sells steel. Judging isn't his place.", next = "BACK", reply = "Then I am a poor smith by your measure, and content to be.", fx = { align = { honor = -1 } } },
+        { text = "A smith sells steel. Judging isn't his place.", next = "BACK", reply = "I am a poor smith by your measure, and content to be.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -3182,7 +3182,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, friend. Come, listen to this ring with me. It sings for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hm? Oh. Forgive me. I was listening to a ring, and I'd rather go on listening." },
     { id = "g_hello", text = "Hm? Oh, forgive me. I was listening to a ring. You are welcome here; do sit, and mind the dust on that stone." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to the Glade. Good. I think I have remembered what I meant to tell you last time." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, in the Glade again. Good. I think I have remembered what I meant to tell you last time." },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "You carry a rod, and it has been used. Then we may skip the part where I explain what dust is." },
     { id = "g_camp", when = { questActive = TODO_QUEST("Camping 101: Enchanting") }, text = "Lyreena's lessons have reached even the Oracle Glade, I see. Sit, and I will show you what an enchanter can add to a camp, which is less than you hope and more than nothing." },
   },
@@ -3286,7 +3286,7 @@ P:NPC {
         { id = "how2_default", text = "I find it honest. Nothing is conjured from nothing; I cannot pretend to more than I was given. The Highborne forgot that. They thought power was a well with no bottom, and you know what came of it." },
       },
       choices = {
-        { text = "Magic with a cost is magic kept in check.", next = "BACK", reply = "That is the whole of what I teach, under the formulas. I am glad it shows.", fx = { align = { order = 1 } } },
+        { text = "Magic with a cost is magic kept in check.", next = "BACK", reply = "You have found the whole of what I teach, under the formulas. I am glad it shows.", fx = { align = { order = 1 } } },
         { text = "Limits are for the timid. Power should be sought.", next = "BACK", reply = "So said Queen Azshara's court, very beautifully. I shall keep to my dust.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "highborne" } } },
       },
@@ -3502,8 +3502,8 @@ P:NPC {
         { id = "sized2_default", text = "Then let me ask you something in return. When it wears through, will you mend what you have, or will you buy new?" },
       },
       choices = {
-        { text = "I mend. A thing I've repaired is a thing I trust.", next = "BACK", reply = "That is how I was taught, and it is how I would teach you, if you ever had a season to spare.", fx = { trait = { patient = 1 }, affinity = 1 } },
-        { text = "I buy new. The road doesn't wait on stitching.", next = "BACK", reply = "That is honest, and it keeps me in trade. Buy well, then, so that you buy seldom." },
+        { text = "I mend. A thing I've repaired is a thing I trust.", next = "BACK", reply = "I was taught the same way, and it is how I would teach you, if you ever had a season to spare.", fx = { trait = { patient = 1 }, affinity = 1 } },
+        { text = "I buy new. The road doesn't wait on stitching.", next = "BACK", reply = "Honest, and it keeps me in trade. Buy well, then, so that you buy seldom." },
       },
     },
     xdruid = {
@@ -3655,7 +3655,7 @@ P:NPC {
         { id = "hear2_default", text = "Very little, and that is why they keep telling me. If a child is truly in danger, I mention to Sentinel Kyra Starsong that a certain path might want watching, and I name no names. What would you do with such knowledge, I wonder?" },
       },
       choices = {
-        { text = "Keep it. A confidence is a debt.", next = "BACK", reply = "Then you are a friend of this shop. You may be measured here whenever you like.", fx = { align = { honor = 1 } } },
+        { text = "Keep it. A confidence is a debt.", next = "BACK", reply = "You are a friend of this shop, then. You may be measured here whenever you like.", fx = { align = { honor = 1 } } },
         { text = "Use it. Secrets are worth more than cloth.", next = "BACK", reply = "Perhaps they are, in other shops. In mine they are only kept.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -3697,7 +3697,7 @@ P:NPC {
       },
       choices = {
         { text = "Has Laurna ever refused one?", next = "w_hard2" },
-        { text = "That's a delicate balance.", next = "BACK", reply = "It is, and I miss it as often as I strike it. Laurna sees every miss." },
+        { text = "That's a delicate balance.", next = "BACK", reply = "Delicate indeed, and I miss it as often as I strike it. Laurna sees every miss." },
       },
     },
     w_hard2 = {
@@ -3740,7 +3740,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Well met, friend. Mail, leather, shields, all sized for you, and a fair price." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. Mail, leather and shields. Sized for most. Not discounted for you." },
     { id = "g_hello", text = "Well met. Mail, leather and shields, all sized for those who are only beginning. Hold out your arm and let me see the length of it." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back whole, and so the armor did its work. Let me look at the dents and learn what hit you." },
+    { id = "g_back", when = { metBefore = true }, text = "Whole and walking, so the armor did its work. Let me look at the dents and learn what hit you." },
     { id = "g_war", when = { class = "WARRIOR" }, text = "Alyissia has sent you, warrior, and she will have told you a shield is half of fighting. She is right." },
   },
 
@@ -3825,7 +3825,7 @@ P:NPC {
         { id = "breaks2_default", text = "Their confidence, the first time a webwood spider comes over the shield's rim instead of politely striking the front of it. I cannot rivet that back on. I can only tell them that Gilshalan Windwalker still looks over his shoulder in the cave, and he has hunted those spiders for longer than they have been alive." },
       },
       choices = {
-        { text = "Fear that keeps you careful is worth keeping.", next = "BACK", reply = "That is what I tell them, in more words and with less grace.", fx = { align = { order = 1 } } },
+        { text = "Fear that keeps you careful is worth keeping.", next = "BACK", reply = "I tell them the same, in more words and with less grace.", fx = { align = { order = 1 } } },
         { text = "Better they learn to laugh at the spiders.", next = "BACK", reply = "The ones who laugh come back with the worst bites. But they do come back.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -4076,7 +4076,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she right?", next = "w_shoot2" },
-        { text = "That's a strange insult.", next = "BACK", reply = "It is a bowyer's insult, which means it is half a compliment. I have chosen to hear the second half." },
+        { text = "That's a strange insult.", next = "BACK", reply = "A bowyer's insult, which means it is half a compliment. I have chosen to hear the second half." },
       },
     },
     w_shoot2 = {
@@ -4204,7 +4204,7 @@ P:NPC {
       },
       choices = {
         { text = "He's right to be strict. Fire forgives nothing.", next = "BACK", reply = "So he says, and I let him inspect. It costs me an hour and buys a year of peace.", fx = { align = { order = 1 } } },
-        { text = "A cold child is worse than a singed branch.", next = "BACK", reply = "That is what I told him, a little more politely, and it is why they are allowed any fire at all.", fx = { align = { order = -1 } } },
+        { text = "A cold child is worse than a singed branch.", next = "BACK", reply = "I told him the same, a little more politely, and it is why they are allowed any fire at all.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -4508,7 +4508,7 @@ P:NPC {
     { id = "n_outl", cat = "race", when = { race = { "Human", "Dwarf", "Gnome" } },
       text = "A guest from the eastern kingdoms, here in our nursery glen. You are the reason I began this work, for I thought it shameful that the Alliance should arrive and find nobody at the door." },
     { id = "n_young", cat = "level", when = { maxLevel = 8 },
-      text = "You have the look of someone who woke only this morning with the whole world still ahead. I envy you a little, and I shall try not to lecture." },
+      text = "You look like someone who woke only this morning with the whole world still ahead. I envy you a little, and I shall try not to lecture." },
   },
 
   start = "hello",
@@ -4548,7 +4548,7 @@ P:NPC {
         { id = "name2_default", text = "It opens a few, and then it closes them again when people learn I am only myself. I decided long ago to be neither proud of it nor sorry for it. What do you think a name is worth?" },
       },
       choices = {
-        { text = "Nothing. Deeds are the only name worth having.", next = "BACK", reply = "That is very nearly what I concluded, though it took me some centuries longer.", fx = { align = { honor = 1 } } },
+        { text = "Nothing. Deeds are the only name worth having.", next = "BACK", reply = "I concluded very nearly the same, though it took me some centuries longer.", fx = { align = { honor = 1 } } },
         { text = "A great deal, if you use it well.", next = "BACK", reply = "You are more practical than I am. I never had the nerve to try.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -4698,7 +4698,7 @@ P:NPC {
         { id = "y_y_stance", text = "Some of the wisps want to show themselves to the walking ones, to warn them of what stirs in the roots. Others say we should stay hidden and tend the forest quietly. Which is right?" },
       },
       choices = {
-        { text = "Show yourselves. Warn them.", next = "BACK", reply = "Then we will try. The walking ones may not listen, but we will try.", fx = { align = { order = 1 } } },
+        { text = "Show yourselves. Warn them.", next = "BACK", reply = "We will try. The walking ones may not listen, but we will try.", fx = { align = { order = 1 } } },
         { text = "Stay hidden. Tend the forest quietly.", next = "BACK", reply = "Yes. That is the old way. It has kept us safe.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

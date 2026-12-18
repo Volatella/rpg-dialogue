@@ -95,7 +95,7 @@ P:NPC {
     lockpick = {
       lines = { { id = "lockpick_d", text = "Sure you could, and the moment that door squeaks, every hoofed moron in this camp comes runnin'. No, no, we do it the honest way, out the front with you swingin' at anything that moves, because I want 'em to see who they're losin' a ransom to." } },
       choices = {
-        { text = "Your way, then, but I'll keep the picks handy.", next = "BACK", reply = "That's a professional. I like you more every minute." },
+        { text = "Your way, then, but I'll keep the picks handy.", next = "BACK", reply = "Now there's a professional. I like you more every minute." },
         { text = "Fine. Something else.", next = "BACK" },
       },
     },
@@ -154,7 +154,7 @@ P:NPC {
     third = "{name} met Selendra, a dryad of the Cenarion Circle on Sar'theris Strand.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to the strand, and my sisters are singing of it! Come, sit among the reeds with me." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the strand, and my sisters are singing of it! Come, sit among the reeds with me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the strand. I do not forget unkindness easily, traveller, so speak your business and go gently." },
     { id = "g_default", text = "Oh! A traveller, and one with kind eyes, I hope. Come closer, for I will not harm you, and I have need of someone brave." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back to the strand! My sisters said you would, and I am glad they were right." },
@@ -186,7 +186,7 @@ P:NPC {
         { id = "x8_cele2_1", text = "I believe so, if someone reaches him and helps him remember what his father was. The Circle would call it redemption, and I would call it bringing a lost child home, and I think they are the same thing said in two ways." },
       },
       choices = {
-        { text = "Then I'll look for him in the caverns.", next = "BACK", reply = "Thank you. Speak kindly to him, if you can, because I think nobody has in a very long time.", fx = { affinity = 1 } },
+        { text = "Then I'll look for him in the caverns.", next = "BACK", reply = "Speak kindly to him, if you can, because I think nobody has in a very long time.", fx = { affinity = 1 } },
         { text = "Redemption sounds like more than I can promise.", next = "BACK" },
       },
     },
@@ -309,7 +309,7 @@ P:NPC {
     dead = {
       lines = { { id = "d_default", text = "Then it is over, and he is free, and I do not know whether to laugh or to weep. Tell me, did his spirit speak before the end, or was there only the dark and the stone?" } },
       choices = {
-        { text = "He is at peace now. That much I saw.", next = "BACK", reply = "Then that is enough, and more than I dared to hope for. We will take him home to Stonetalon, where the trees still know his name.", fx = { affinity = 2 } },
+        { text = "He is at peace now. That much I saw.", next = "BACK", reply = "That is enough, and more than I dared to hope for. We will take him home to Stonetalon, where the trees still know his name.", fx = { affinity = 2 } },
         { text = "There was only the fighting.", next = "BACK", reply = "Of course there was, and it was foolish of me to ask. You went into that place for us, and I will not ask you for comfort as well." },
       },
     },

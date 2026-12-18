@@ -59,7 +59,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Old magic, Ogtinc thinks, the Highborne's magic that went wrong and never went quiet. The ghosts walk the same paths they walked before the sea took their city, and Ogtinc does not know whether they suffer, but he hopes your Light might grant them rest, if anything can." } },
       choices = {
-        { text = "I'll grant them rest. They've suffered long enough.", next = "BACK", reply = "Thank you, and Ogtinc will say their names to the wind with yours. They have suffered a very long time.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll grant them rest. They've suffered long enough.", next = "BACK", reply = "Then Ogtinc will say their names to the wind beside yours. They have suffered a very long time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are the Circle's business, not mine.", next = "BACK", reply = "The Circle cannot reach them all, and Ogtinc had hoped you might. But Ogtinc understands.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -68,7 +68,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The lingering Highborne, who are dead already and only too stubborn to know it, and the naga, who would drown this whole coast if they could. The coursers and the wavethrashers are only what the land made them, and Ogtinc asks you to take from them only what the Circle needs." } },
       choices = {
-        { text = "Then I'll strike only what must be struck.", next = "BACK", reply = "That is the wise way, and the coursers will thank you for it. Not everything here is an enemy.", fx = { align = { light = 1 } } },
+        { text = "Then I'll strike only what must be struck.", next = "BACK", reply = "Wisely chosen, and the coursers will thank you for it. Not everything here is an enemy.", fx = { align = { light = 1 } } },
         { text = "In a fight, I won't stop to ask which ones deserve it.", next = "BACK", reply = "Ogtinc understands, but Ogtinc hopes you will look before you swing. Some of them were beautiful once.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Ogtinc.", next = "BACK" },
       },
@@ -501,7 +501,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I keep a list of customers who went looking for dragonscale and didn't come back, and it's longer than I'd like. The blue dragons over the ruins don't care what your spirits say about it. Ask your elements for luck before you ask them for anything else." } },
       choices = {
-        { text = "The spirits will guide me. I'll be careful with the dragons.", next = "BACK", reply = "Good, and I hope they guide you well, because the dragons won't. I'll keep your name off the list if I can.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The spirits will guide me. I'll be careful with the dragons.", next = "BACK", reply = "I hope they guide you well, because the dragons won't. I'll keep your name off the list if I can.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take what scales I need and come back for more.", next = "BACK", reply = "More? You'll be lucky to get the first lot. I'll have the ink ready.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -558,7 +558,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Honourable's a big word for a man who cuts up hides for a living, but I don't teach anyone to hunt the young or the sleeping, and I won't work scale from those who do. A dragon can fight back, and that's as close to fair as my trade gets." } },
       choices = {
-        { text = "A fair fight is all honour asks. Your rule is sound.", next = "BACK", reply = "Thank you, and it's held for me this long. A fair fight makes for honest leather.", fx = { align = { honor = 1 } } },
+        { text = "A fair fight is all honour asks. Your rule is sound.", next = "BACK", reply = "It's held for me this long, and I'm glad you see it. A fair fight makes for honest leather.", fx = { align = { honor = 1 } } },
         { text = "A sleeping dragon is a safe one. Fairness gets people killed.", next = "BACK", reply = "Maybe it is, but not for my shop. I'll not work scale taken from a sleeping thing.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -567,7 +567,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Only for the names on my list, and the list grows every season. I'm a Stormwind man and I was raised to the Light, but if your loa, or whatever the Forsaken pray to, will take a few of those names off my hands, I won't argue." } },
       choices = {
-        { text = "Give me the names, and I'll say the words.", next = "BACK", reply = "Thank you, friend, truly. I'll write them out for you, and you can say them however your people say them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Give me the names, and I'll say the words.", next = "BACK", reply = "You don't know what that means to me, friend. I'll write them out for you, and you can say them however your people say them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fools who hunt dragons dig their own graves.", next = "BACK", reply = "I tell them so before they go. But someone should say their names, all the same.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -577,7 +577,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Not a bit, because the dragons I work were trying to eat somebody when they died. Your Circle might say every creature has its place, and I'll grant that the blue ones up the coast are clever enough to talk, but scale's scale once it's off the beast, and it'll turn a blade like nothing else in Azeroth." } },
       choices = {
         { text = "Dead is dead. A hide is a hide once the beast is gone.", next = "BACK", reply = "That's how I see it, and I'm glad a druid agrees. A hide doesn't remember what it was.", fx = { align = { light = -1 } } },
-        { text = "Some of those dragons think and speak. Work their scales with care.", next = "BACK", reply = "Fair enough, and I'll mind it. The blue ones up north I'd never touch, I promise you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Some of those dragons think and speak. Work their scales with care.", next = "BACK", reply = "Noted, and I'll mind it. The blue ones up north I'd never touch, I promise you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Never mind the scales.", next = "BACK" },
       },
     },
@@ -902,7 +902,7 @@ P:NPC {
     leave = {
       lines = { { id = "l_default", text = "And go back to Booty Bay with nothing but a story about elves? The Baron would laugh me off the pier. No, I leave Azshara richer than I came, or I don't leave at all." } },
       choices = {
-        { text = "That's the spirit.", next = "BACK", reply = "That's the spirit, partner! Kim'jael is a goblin of his word, mostly, and his word is profit.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "That's the spirit.", next = "BACK", reply = "Now you're talkin', partner! Kim'jael is a goblin of his word, mostly, and his word is profit.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "That's how goblins end up dead.", next = "BACK", reply = "Dead goblins don't pay debts, partner, but they don't owe any either. I'll take my chances.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
       },
     },
@@ -964,7 +964,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They watched the Horizon Scout go down with half our crew aboard, and they still hear the naga singing at night. Every man on this beach has gone quiet since your demon walked up. I'd ask you to send it away before they reach for their swords." },
       },
       choices = {
-        { text = "I'll keep what follows me away from your crew, Captain.", next = "BACK", reply = "Thank you, and they'll thank you too, though they won't say it. They've had enough of monsters.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep what follows me away from your crew, Captain.", next = "BACK", reply = "The crew will be grateful, though they won't say it. They've had enough of monsters.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your crew should get used to it. The naga are worse.", next = "BACK", reply = "They're getting used to the naga, which is plenty. Keep it close, please.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -976,7 +976,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Better than my crew, I'd wager, because you'd see the naga coming through the surf before my lookouts did. And bring {pet} up to the barricade with you. My sailors have been jumpy since the wreck, and a beast with sharp ears is worth two lookouts." },
       },
       choices = {
-        { text = "I'll stand at the barricade with your crew until the naga break.", next = "BACK", reply = "Then the Light bless you, and we'll stand together. My crew could use a steady arm at the barricade.", fx = { align = { honor = 1 } } },
+        { text = "I'll stand at the barricade with your crew until the naga break.", next = "BACK", reply = "The Light bless you, and we'll stand together. My crew could use a steady arm at the barricade.", fx = { align = { honor = 1 } } },
         { text = "I'll pick them off from the cliffs. Your crew can hold the line.", next = "BACK", reply = "That'll do nicely, and my lookouts will be glad of it. Every naga down before the surf is one less at the barricade.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Captain?", next = "BACK" },
       },
@@ -986,7 +986,7 @@ P:NPC {
         { id = "wbl_default", text = "Gladly, and I'll put my bosun beside you, because he's the only one of my crew who can still swing an axe straight. The naga come up out of the surf at night, so stand with your back to the fire and your eyes on the waves." },
       },
       choices = {
-        { text = "I'll hold until your crew is safe.", next = "BACK", reply = "Then you have my thanks, and my bosun's. We'll hold together until dawn.", fx = { align = { honor = 1 }, affinity = 2 } },
+        { text = "I'll hold until your crew is safe.", next = "BACK", reply = "You have my thanks, and my bosun's. We'll hold together until dawn.", fx = { align = { honor = 1 }, affinity = 2 } },
         { text = "Better to strike their camp before they come.", next = "BACK", reply = "Bold, and maybe right, but I can't spare the crew for it. If you go, go with my blessing.", fx = { align = { honor = -1 } } },
       },
     },
@@ -994,7 +994,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Food and water would be a blessing, and a fireball for the next naga raid would be better still. My sailors are tough, but they're tired, and every hand that helps us is one less lamp I have to light." } },
       choices = {
-        { text = "I'll help your crew however I can.", next = "BACK", reply = "Thank you, and the crew will remember it. Every hand helps us get home.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll help your crew however I can.", next = "BACK", reply = "Glad to hear it, and the crew will remember it. Every hand helps us get home.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your crew is your responsibility, Captain.", next = "BACK", reply = "I carry them every hour. But I'd hoped for a little help, all the same.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll see what I can do.", next = "BACK" },
       },
@@ -1003,7 +1003,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Passengers' goods, mostly, and some crates I'm not at liberty to discuss. The naga don't know what they've got, and I'd like it back before they figure it out, so a quiet hand would serve better than a loud one." } },
       choices = {
-        { text = "I'll get it back quietly.", next = "BACK", reply = "Thank you, and quietly is best. The passengers will be grateful, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll get it back quietly.", next = "BACK", reply = "Quietly is best. The passengers will be grateful, and so will I.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "What's in those crates you won't discuss?", next = "BACK" },
         { text = "Tell your passengers they owe me.", next = "BACK", reply = "I'll tell them so, though I can't promise they'll pay. Most of them lost everything.", fx = { align = { order = -1 } } },
       },
@@ -1012,7 +1012,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Every hour, because I chose the course that brought us past the naga, and I light a lamp for every sailor who didn't make it ashore. A priest of any faith could tell me it wasn't my fault, and I still wouldn't believe it." } },
       choices = {
-        { text = "Grief is a burden we can share. Let me help.", next = "BACK", reply = "Thank you, and I'll take that kindness gladly. I haven't said their names aloud since the wreck.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Grief is a burden we can share. Let me help.", next = "BACK", reply = "I'll take that kindness gladly. I haven't said their names aloud since the wreck.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then carry it. Guilt keeps a captain sharp.", next = "BACK", reply = "I'll carry it. But it's a heavy thing, and some nights I'd like to set it down.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1158,7 +1158,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "The League knows about everythin' an' agrees on nothin'. Some o' them say the stone remembers the Titans, an' the rest say spirits are orc business. I just fly the rubbings." } },
       choices = {
         { text = "The stone remembers. I've heard it myself.", next = "BACK", reply = "Do ye now? Then ye're a better listener than me, an' I'm glad of it. Tell the League, they'll want tae know.", fx = { align = { order = -1 } } },
-        { text = "I keep Ironforge's ways. The spirits only lend a hand.", next = "BACK", reply = "That's the way, an' Ironforge will be proud o' ye. The spirits can help, but the stone's the stone.", fx = { align = { order = 1 } } },
+        { text = "I keep Ironforge's ways. The spirits only lend a hand.", next = "BACK", reply = "Aye, keep tae that, an' Ironforge will be proud o' ye. The spirits can help, but the stone's the stone.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1178,7 +1178,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Naga, mostly, an' the ghosts o' the Highborne, who don't take kindly tae folk rubbin' their walls wi' charcoal. A warrior's handy, because when they come at ye there's no time for spells, only for standin' yer ground." } },
       choices = {
-        { text = "I'll guard whoever takes the rubbings and keep to the job.", next = "BACK", reply = "That's a proper job well done, an' Tymor will be glad o' it. Keep the scholar breathin' an' I'll fly ye both home.", fx = { align = { order = 1 } } },
+        { text = "I'll guard whoever takes the rubbings and keep to the job.", next = "BACK", reply = "Now there's a proper job, an' Tymor will be glad o' it. Keep the scholar breathin' an' I'll fly ye both home.", fx = { align = { order = 1 } } },
         { text = "I'll go in swinging and take the rubbings myself after.", next = "BACK", reply = "Ha! That's the dwarven way, an' I'll not argue. Just don't smudge the charcoal, ye great lump.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Xiggs.", next = "BACK" },
       },
@@ -1217,7 +1217,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The naga and the ghosts don't like visitors, and a dwarf on a helipad can only watch from the sky. A rogue could slip in, take the rubbings, and slip out again, and I'd fly ye home a hero." } },
       choices = {
-        { text = "I'll slip in quietly and get them.", next = "BACK", reply = "That's the spirit, an' I'll keep the engine runnin'. In an' out, quiet as a mouse.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll slip in quietly and get them.", next = "BACK", reply = "Off ye go, then, an' I'll keep the engine runnin'. In an' out, quiet as a mouse.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll fight my way in if I have to.", next = "BACK", reply = "Ha! A rogue wi' a dwarf's heart, I like it. Just bring the rubbings back in one piece.", fx = { align = { honor = 1 } } },
         { text = "I'll think about it.", next = "BACK" },
       },
@@ -1236,7 +1236,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Tymor reckons the old elves wrote down things nobody else remembers, an' these ruins are covered in it, so every rubbing I fly home is a page the world forgot. Some say it's history best left forgotten, mind, given what the Highborne got up tae." } },
       choices = {
         { text = "What the Highborne knew should stay buried with them.", next = "BACK", reply = "Mebbe so, an' some in the League would agree wi' ye. But Tymor's paid for the rubbings, so I'll fly 'em.", fx = { align = { order = 1 } } },
-        { text = "History belongs to everyone. Bring every rubbing home.", next = "BACK", reply = "That's the Explorers' League motto near enough, an' I'll drink tae it. Every rubbing, every page.", fx = { align = { order = -1 } } },
+        { text = "History belongs to everyone. Bring every rubbing home.", next = "BACK", reply = "Near enough the Explorers' League motto, that, an' I'll drink tae it. Every rubbing, every page.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1245,7 +1245,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Knowledge, {g:lad|lass}, and maybe a few relics for the Hall o' Explorers. Tymor reckons the Highborne wrote down what they did before yer people's world broke, and if the rubbings tell us how they did it, maybe we'll know better than to try it again, which yer Circle would like, I'd think." } },
       choices = {
         { text = "Leave the Highborne stones alone. Some knowledge deserves burying.", next = "BACK", reply = "Mebbe they do, but buried things have a way o' gettin' dug up by the wrong folk. Better us than the naga.", fx = { align = { order = 1 } } },
-        { text = "Better to learn from their mistakes than repeat them. Keep digging.", next = "BACK", reply = "That's the spirit, an' Tymor would shake yer hand for it. He's got crates o' rubbings already, an' he still wants more.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Better to learn from their mistakes than repeat them. Keep digging.", next = "BACK", reply = "Ha! Tymor would shake yer hand for sayin' it. He's got crates o' rubbings already, an' he still wants more.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Never mind the rubbings.", next = "BACK" },
       },
     },

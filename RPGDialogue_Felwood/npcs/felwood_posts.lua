@@ -46,7 +46,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Every magic they've met in Felwood has been the fel kind, and they can't tell one from another. They've watched the Jadefire satyrs burn the trees and the cultists of Jaedenar call down green fire. To them a mage is one more bright danger, until you've flown with them a while." } },
       choices = {
-        { text = "I'll be patient. They've seen enough of this forest's horrors.", next = "BACK", reply = "Thank you. Talk to them low as you mount, and keep your hands where they can see them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll be patient. They've seen enough of this forest's horrors.", next = "BACK", reply = "You are kind to them. Talk to them low as you mount, and keep your hands where they can see them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My magic is nothing like the fel. They'll learn the difference.", next = "BACK", reply = "They may, in time, but not tonight, and not over this forest. Please, keep your hands still in the saddle.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -67,7 +67,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It has made them hungry in ways a beast should never be hungry, so that the bears and the wolves eat things that only make them sicker. Let {pet} drink from the moonwell before you go, please. It's the only clean water for miles, and I'd hate for it to drink anything else." },
       },
       choices = {
-        { text = "I'll keep my beast clean of this forest, whatever it costs.", next = "BACK", reply = "That's the right choice. Keep it off the green water, and don't let it eat anything it kills here.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my beast clean of this forest, whatever it costs.", next = "BACK", reply = "Good choice. Keep it off the green water, and don't let it eat anything it kills here.", fx = { align = { light = 1 } } },
         { text = "If the forest makes beasts stronger, maybe it isn't all bad.", next = "BACK", reply = "Stronger, perhaps, and sicker with every bite. I'd not trade one for the other.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "When the Sentinels ask it, yes, though I keep the birds high and the passengers quiet. Satyr archers in Jadefire Glen have tried for my hippogryphs before, so I would rather carry one silent scout than a whole noisy patrol." } },
       choices = {
         { text = "Scouting from the air is safer for everyone.", next = "BACK", reply = "Safer, and the birds can see a satyr camp from higher than any arrow can reach.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd sooner go in on foot and do it properly.", next = "BACK", reply = "Then go carefully, and let the Sentinels know where you've gone. The satyrs don't miss twice.", fx = { align = { order = -1 } } },
+        { text = "I'd sooner go in on foot and do it properly.", next = "BACK", reply = "Go carefully, and let the Sentinels know where you've gone. The satyrs don't miss twice.", fx = { align = { order = -1 } } },
         { text = "I'll remember to keep quiet up there.", next = "BACK" },
       },
     },
@@ -88,7 +88,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They will, because I ask it of them, but I will have to ask very firmly, because they have gone stiff as stone since your demon came onto the landing. I will check their feathers twice tonight, and I hope you understand that it is the fire I mistrust and not, perhaps, you." },
       },
       choices = {
-        { text = "I understand. That fire ruined this land, and I won't excuse it.", next = "BACK", reply = "Thank you for saying it so plainly. The birds will still shy from you, but I'll talk them round.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I understand. That fire ruined this land, and I won't excuse it.", next = "BACK", reply = "You say it plainly, and I am grateful. The birds will still shy from you, but I'll talk them round.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fire is fire. It burns whoever doesn't master it.", next = "BACK", reply = "It burns everyone, eventually, and the Legion proved that. I'll check their feathers all the same.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll keep my distance from the birds.", next = "BACK" },
       },
@@ -106,7 +106,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The Sentinels would say a sword, and Golhine, the druid by our moonwell, would say neither, only patience. I think the forest needs both, and someone who knows which to reach for when the Deadwood come down the road at night." } },
       choices = {
-        { text = "Then I'll hold the road and let the druids do the healing.", next = "BACK", reply = "That's the balance, and I think Golhine would approve. The druids can't heal what they can't reach.", fx = { align = { order = 1 } } },
+        { text = "Then I'll hold the road and let the druids do the healing.", next = "BACK", reply = "A fair balance, and I think Golhine would approve. The druids can't heal what they can't reach.", fx = { align = { order = 1 } } },
         { text = "The druids are too slow. Burn the corruption out and be done.", next = "BACK", reply = "The druids are slow because the forest is slow, and fire makes things fast in the wrong way. I'd ask you to wait.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Once, south of Jaedenar, when a bolt of fel came up out of the trees and singed a wing. The rider walked back to the post with three cultists on her heels, and the beast limped home on its own, and I've hated that place ever since." } },
       choices = {
         { text = "Then I'll walk into Jaedenar and face them openly.", next = "BACK", reply = "Braver than the rider was, and I hope luckier. Lok'tar, and watch the trees.", fx = { align = { honor = 1 } } },
-        { text = "Then I'll find their camp and burn it while they sleep.", next = "BACK", reply = "That's how the Horde used to fight, and some days I miss it. Just come back with your wings whole.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll find their camp and burn it while they sleep.", next = "BACK", reply = "The old way. Some days I miss it. Just come back with your wings whole.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Brakkar.", next = "BACK" },
       },
     },
@@ -271,7 +271,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "The wind over this forest is foul, shaman; it carries the stink of the river and something worse besides, and the beasts fight their harness in it. I fly them high and fast and never let them drink below. If the air spirits are sick here, I'd thank you to say a word to them on my riders' behalf." } },
       choices = {
         { text = "I'll ask the wind's leave properly, by the old rites.", next = "BACK", reply = "Good, shaman. Do it before you mount, and maybe my beasts will climb easier out of this stink.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I don't bother with rites. I tell the wind what I need.", next = "BACK", reply = "Then the wind might tell you something back, and you won't like it. Mind how you speak to it.", fx = { align = { order = -1 } } },
+        { text = "I don't bother with rites. I tell the wind what I need.", next = "BACK", reply = "The wind might tell you something back, and you won't like it. Mind how you speak to it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -430,7 +430,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I worry that someone will need them more than they can pay, and steal them out of thirst. That I could forgive, though I'd rather they asked, but a rogue who sold my water on to the Alliance for a profit, that I would not forgive, and the Earth Mother would not either." } },
       choices = {
-        { text = "I'd never steal water from the thirsty. You have my word.", next = "BACK", reply = "Thank you, friend, and I believe you. Others have not been so honest with my barrels.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd never steal water from the thirsty. You have my word.", next = "BACK", reply = "I believe you, friend. Others have not been so honest with my barrels.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Water's worth what someone will pay. That's just trade.", next = "BACK", reply = "Perhaps in the cities, but not here, friend, not water. The Earth Mother would weep to hear it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -439,7 +439,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every stream in Felwood carries the corruption down from the hills, and a warrior who drinks from one fights the satyrs half-sick the next day. I sell water carried in from outside, and it is dear, but it is cheaper than a grave." } },
       choices = {
-        { text = "Then I'll carry my own water and keep myself clean, Bale.", next = "BACK", reply = "Good, and you'll fight the better for it, friend. I've seen grunts go green around the mouth from one careless drink.", fx = { align = { light = 1 } } },
+        { text = "Then I'll carry my own water and keep myself clean, Bale.", next = "BACK", reply = "Wise, and you'll fight the better for it, friend. I've seen grunts go green around the mouth from one careless drink.", fx = { align = { light = 1 } } },
         { text = "Warriors drink what they find. A little sickness won't stop me.", next = "BACK", reply = "It will, friend, slowly, and you'll not know it until it's too late. Please, take a skin from my barrels.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Bale.", next = "BACK" },
       },
@@ -451,7 +451,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Nothing I would eat, nor feed to anyone I cared for. Your {pet} must eat too, I know. Feed it from clean stores, not from the forest, and it will thank you by living." },
       },
       choices = {
-        { text = "I'll hunt here only to end their suffering, never for meat.", next = "BACK", reply = "Then the Earth Mother will see it, friend. Say a word over them when you do; they've suffered enough.", fx = { align = { light = 1 } } },
+        { text = "I'll hunt here only to end their suffering, never for meat.", next = "BACK", reply = "The Earth Mother will see it, friend. Say a word over them when you do; they've suffered enough.", fx = { align = { light = 1 } } },
         { text = "Meat is meat. I'll eat what I kill and take my chances.", next = "BACK", reply = "I will not stop you, friend, but I will not cook it for you either. Take care of your belly.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -460,7 +460,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I don't know, shaman, and I ask myself that every morning. In Mulgore the soil was black and sweet, but here it's grey and it stings the hand, and even my water is carried in from outside. The Emerald Circle says it can be mended, and I'd like to believe them, though I've seen what runs in that river." } },
       choices = {
-        { text = "We owe the Earth Mother our help. I'll do my part.", next = "BACK", reply = "Then go to the druids at the Sanctuary, friend, and tell them Bale sent you. They will put you to work.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "We owe the Earth Mother our help. I'll do my part.", next = "BACK", reply = "Go to the druids at the Sanctuary, friend, and tell them Bale sent you. They will put you to work.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some land is lost. Our strength is better spent elsewhere.", next = "BACK", reply = "Perhaps, but I am not ready to say so, not while the druids are still trying. The Earth Mother does not give up on her children.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -472,7 +472,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I sell bread and water to anyone of the Horde who is hungry, though I cannot sell to the creature at your side, because I do not know what it eats and would rather not. And I cannot tell you the earth here forgives, because it does not, and I would not want you to find out by drinking from it." },
       },
       choices = {
-        { text = "I'll respect this land. It has suffered enough.", next = "BACK", reply = "Thank you, friend. The land cannot say so, but I can, and I am grateful.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll respect this land. It has suffered enough.", next = "BACK", reply = "The land cannot say so, friend, but I can, and I am grateful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The earth doesn't get a say in what I do.", next = "BACK", reply = "No, it does not, but it remembers, and so do I. Walk carefully on it all the same.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll take the bread, then.", next = "BACK" },
       },

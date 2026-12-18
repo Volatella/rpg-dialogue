@@ -356,7 +356,7 @@ P:NPC {
         { id = "dg_default", text = "Good! Watch the furbolgs, though, because they're not themselves. Donova will tell you they can be helped, and maybe she's right, but they'll still bite while she's working it out." },
       },
       choices = {
-        { text = "If they can be saved, I'll try to save them.", next = "BACK", reply = "That's the spirit, and Donova will be glad of you, because she says each one saved is a cub that grows up remembering. Just keep your hands where their teeth can't reach.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "If they can be saved, I'll try to save them.", next = "BACK", reply = "Donova will be glad of you, because she says each one saved is a cub that grows up remembering. Just keep your hands where their teeth can't reach.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If they bite, they'll be put down.", next = "BACK", reply = "Hmph, well, you're not wrong that they bite, and I've got the scar to prove it. Only be sure it's really needed before you do it, because Donova will ask.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

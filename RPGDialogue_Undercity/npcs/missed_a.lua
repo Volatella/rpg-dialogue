@@ -92,7 +92,7 @@ P:NPC {
     ychurch = {
       lines = { { id = "ychurch_x", text = "The priests wrote that a demon could only be cast out, never commanded. Mistress Pruitt commands three before breakfast. Either the Light lied to us, or it never knew, and I'm not sure which I'd rather believe." } },
       choices = {
-        { text = "The Light abandoned you. Take what power you can.", next = "BACK", reply = "That's the lesson the whole Quarter teaches, and I find it easier to learn every day.", fx = { align = { light = -1 } } },
+        { text = "The Light abandoned you. Take what power you can.", next = "BACK", reply = "The whole Quarter teaches that lesson, and I find it easier to learn every day.", fx = { align = { light = -1 } } },
         { text = "The priests were right to fear them. Be careful.", next = "BACK", reply = "Careful is all I am, these days. Still, I'd sooner understand a thing than fear it blindly.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -767,7 +767,7 @@ P:NPC {
     as_stance = {
       lines = { { id = "as_s_default", text = "The house takes its cut from every sale, whether it's bandages for the Bulwark or poison for the Scarlets. I've been told I ought to feel something about that. I feel the cut, and that's my job." } },
       choices = {
-        { text = "Trade is trade. Someone must keep the market running.", next = "BACK", reply = "Thank you. You'd be astonished how few people say so.", fx = { align = { honor = -1 } } },
+        { text = "Trade is trade. Someone must keep the market running.", next = "BACK", reply = "You'd be astonished how few people say so.", fx = { align = { honor = -1 } } },
         { text = "Profiting from the dying is low, even for the dead.", next = "BACK", reply = "Low and steady. I've seen worse business, believe me.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Stonard must be growing on you, and I'll admit you're growing on me, which is more than the swamp ever did." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Stonard must be growing on you, and I'll admit you're growing on me, which is more than the swamp ever did." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. Stonard's no comfort, and neither am I, so say what you want and let me get back to work." },
     { id = "g_default", text = "Another one through the swamp in one piece. That takes some nerve, and an orc respects nerve, so I'll say well done." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Stonard again? Then it must be growing on you, which is more than it's done for me." },
@@ -59,7 +59,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Swamp jaguars, if you're quick, and the big crocolisks along the shore if you're brave. None of it tastes good, but Karakul will cook anything you bring him and never asks what it was. Your {pet} looks like it would enjoy chasing a jaguar through the reeds, so let it, and bring back whatever's left." },
       },
       choices = {
-        { text = "I hunt only what the town needs, no more.", next = "BACK", reply = "Good, and Karakul will thank you for it. Bring him jaguar if you can; the grunts are sick of crocolisk.", fx = { align = { light = 1 } } },
+        { text = "I hunt only what the town needs, no more.", next = "BACK", reply = "Karakul will be grateful. Bring him jaguar if you can; the grunts are sick of crocolisk.", fx = { align = { light = 1 } } },
         { text = "I hunt for the sport of it. The swamp has plenty.", next = "BACK", reply = "Plenty, aye, until it isn't. The jaguars are thinning already, so mind what you take.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -86,7 +86,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Well, Tok'Kar's got a cookpot on the beach that half the soldiers would fight for, and he sleeps with one eye open because of it. Leave it be, though, because he'd blame me, and he insults me enough already." } },
       choices = {
-        { text = "I'll leave Tok'Kar's pot alone, for your sake.", next = "BACK", reply = "Thank you, for my sake and the soldiers' both. A fight over Tok'Kar's pot is the last thing I need.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll leave Tok'Kar's pot alone, for your sake.", next = "BACK", reply = "For my sake and the soldiers' both, I'm obliged. A fight over Tok'Kar's pot is the last thing I need.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A good cookpot is worth a few insults.", next = "BACK", reply = "A few insults and a black eye, more like. Tok'Kar sleeps lighter than you'd think.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Dar?", next = "BACK" },
       },
@@ -259,7 +259,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! The riders lifted their heads when they smelled you, so stand still and let them say hello." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The riders lifted their heads when they smelled you, so stand still and let them say hello." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Say where you're flying and keep clear of the riders, because they don't care for you either." },
     { id = "g_default", text = "If you're flying, the riders are dry, or as dry as they get. Where to?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The riders know you now, so stand still and let them sniff." },
@@ -544,7 +544,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Some of them, and the ones that don't will whisper your name to me when they leave the shop. A thief with a stolen grimoire is just a thief with a very bad night ahead of him." } },
       choices = {
-        { text = "I'll keep my hands to myself, Greshka.", next = "BACK", reply = "Good, and the books will thank you. They bite, but they remember kindness.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep my hands to myself, Greshka.", next = "BACK", reply = "The books will be grateful. They bite, but they remember kindness.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Everything can be stolen. Even a biting book.", next = "BACK", reply = "Even a biting book, aye, if you don't mind losing fingers. Try it, and I'll watch.", fx = { align = { honor = -1 } } },
         { text = "Never mind that for now.", next = "BACK" },
       },
@@ -700,7 +700,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "They trust anyone who keeps the ogres off them, and they curse anyone whose fireball lands too close. Stand where they can see you, don't let your spells go wide, and you'll get on fine." } },
       choices = {
-        { text = "I'll stand where they can see me, and take my share.", next = "BACK", reply = "Good, and they'll trust you for it. Take your share, and they'll share theirs.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stand where they can see me, and take my share.", next = "BACK", reply = "They'll trust you for it. Take your share, and they'll share theirs.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll stay hidden and let them draw the ogres.", next = "BACK", reply = "Hidden, eh? Then they'll curse your name, and I'll not blame them.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

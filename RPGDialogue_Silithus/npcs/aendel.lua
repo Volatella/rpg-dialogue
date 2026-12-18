@@ -67,7 +67,7 @@ P:NPC {
     w9_beetle2 = {
       lines = { { id = "w9_beetle2_d", text = "Only the scraps, never the patterns, and I think they know the difference, which is more than some of my old apprentices did. The druids have offered, but I told them the dead should not be choosy about their neighbours, and the beetles at least never ask why I came back." } },
       choices = {
-        { text = "Then I'll mind where I step.", next = "BACK", reply = "Thank you. The small brown ones are the oldest, and the least nimble." },
+        { text = "Then I'll mind where I step.", next = "BACK", reply = "The small brown ones are the oldest, and the least nimble, so they will be grateful." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

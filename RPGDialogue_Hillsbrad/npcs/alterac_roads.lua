@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_rep_rh_f", when = { rep = { faction = "Ravenholdt", min = "Friendly" } }, text = "The Guild has taken note of you, and favourably. You may walk my halls a little more freely now." },
     { id = "dp_rep_rh_r", when = { rep = { faction = "Ravenholdt", min = "Revered" } }, text = "Few earn the Guild's regard as you have. I'd have you at my table, and I don't say that often." },
     { id = "g_manor", text = "You found the manor, which means either someone sent you or you are better at walking quietly than you look." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. The servants noticed you at the gate before you noticed them, I hope you realize." },
+    { id = "g_back", when = { metBefore = true }, text = "The servants noticed you at the gate before you noticed them, I hope you realize." },
   },
 
   notice = {
@@ -426,7 +426,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Some were, and some were never found under the rubble, which troubles me more than I tell my apprentices. Others rose in the Scourge's ranks after Arthas laid siege to the city, and we had to put down our own colleagues with spells meant for lecture halls." } },
       choices = {
-        { text = "The fallen deserve the Light's peace, whatever school they followed.", next = "BACK", reply = "Thank you for saying so. A good many of my colleagues would argue it, but I find I agree with you more each year.", fx = { align = { light = 1 } } },
+        { text = "The fallen deserve the Light's peace, whatever school they followed.", next = "BACK", reply = "Kindly said. A good many of my colleagues would argue it, but I find I agree with you more each year.", fx = { align = { light = 1 } } },
         { text = "Spells first, prayers after. The dead must be stopped.", next = "BACK", reply = "You've stood on a wall with the dead coming up it, I think. You're right, of course, though I still say the prayers afterward.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -534,7 +534,7 @@ P:NPC {
       choices = {
         { text = "Should Dalaran be rebuilt at all?", next = "opn_kirintor" },
         { text = "Sealing yourselves away while the world burns seems wrong.", next = "BACK", reply = "Wrong, perhaps, but the alternative was a second sack of the city. I don't ask you to like it, only to understand why we chose it.", fx = { align = { order = -1 } } },
-        { text = "Rebuilding first is wise. The world can wait a little.", next = "BACK", reply = "Thank you; it's rare to hear that from anyone outside these walls. The world will not wait long, I fear, but a little may be enough.", fx = { align = { order = 1 } } },
+        { text = "Rebuilding first is wise. The world can wait a little.", next = "BACK", reply = "It's rare to hear that from anyone outside these walls. The world will not wait long, I fear, but a little may be enough.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
@@ -591,7 +591,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "If it does, it does not listen very closely, because they pray for luck at dice and then beat me when they lose. You fight for the Horde with it, I am told, so perhaps the Light is wiser than its servants." } },
       choices = {
         { text = "The Light is wiser, and it will see you free.", next = "BACK", reply = "You are kind, for a holy one. I will believe it when the chains are on the ground and the Light is standing over them.", fx = { align = { light = 1 } } },
-        { text = "The Light hears everyone. That's why I don't trust it.", next = "BACK", reply = "Then we agree on something. I trust my axe, which never prayed for anything and never lost at dice.", fx = { align = { light = -1 } } },
+        { text = "The Light hears everyone. That's why I don't trust it.", next = "BACK", reply = "We agree on something, at last. I trust my axe, which never prayed for anything and never lost at dice.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -788,7 +788,7 @@ P:NPC {
       choices = {
         { text = "An alchemist should label every flask truthfully, even the deadly ones.", next = "BACK", reply = "Especially the deadly ones, which is the whole point of a label. Mine are honest, mostly, and I'm working on the rest.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Let the Southshore folk buy a mislabelled tonic. Serves them right.", next = "BACK", reply = "A tidy thought, but a poison that kills the wrong man is merely a mistake. I don't make mistakes on purpose.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Keep your poison. The Light is all the edge I need.", next = "BACK", reply = "Then go with your Light, and may it hold back Southshore's pikes for you. I'll keep a vial on the shelf, in case it doesn't.", fx = { align = { honor = 1 } } },
+        { text = "Keep your poison. The Light is all the edge I need.", next = "BACK", reply = "Go with your Light, and may it hold back Southshore's pikes for you. I'll keep a vial on the shelf, in case it doesn't.", fx = { align = { honor = 1 } } },
         { text = "Whatever holds Tarren Mill. I'll take the poison.", next = "BACK", reply = "Practical, and I like that in a customer. The Light can keep its opinions; I'll keep the stoppers tight.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -806,7 +806,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Something to close a wound and something to dull the pain, and for the Deathguards, something to stop the rot spreading faster than the wound. A warrior who carries three of my vials into Hillsbrad Fields comes back, and one who carries none comes back on a cart." } },
       choices = {
-        { text = "Mend the wounded first. A victory means nothing if no one lives.", next = "BACK", reply = "That's the idea, and the dead are much easier to mend when they come back with all their parts. Take three and come home.", fx = { align = { light = 1 } } },
+        { text = "Mend the wounded first. A victory means nothing if no one lives.", next = "BACK", reply = "Exactly the idea, and the dead are much easier to mend when they come back with all their parts. Take three and come home.", fx = { align = { light = 1 } } },
         { text = "Save the draughts and brew more poison for the humans instead.", next = "BACK", reply = "Lydon has poison enough for the whole of Hillsbrad, I promise you. Someone has to keep our own soldiers standing.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Hinott.", next = "BACK" },
       },

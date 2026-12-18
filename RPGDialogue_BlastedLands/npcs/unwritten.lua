@@ -207,7 +207,7 @@ P:NPC {
         { id = "x8_size_1", text = "Habit. Every stranger who comes through that gate is either a help or a problem, and I like to know which before they reach the barracks. So tell me plainly, {class}, what brings you to the edge of the world?" },
       },
       choices = {
-        { text = "I'm here to fight whatever comes out of that Portal.", next = "BACK", reply = "That's the kind I want on my walls, and I'll make sure the sergeants know your face.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "I'm here to fight whatever comes out of that Portal.", next = "BACK", reply = "Good, that's the kind I want on my walls, and I'll make sure the sergeants know your face.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Profit, mostly. There's coin in these wastes for the bold.", next = "BACK", reply = "Honest, at least. Spend it in the Keep and keep your blade out of my soldiers' backs, and we'll get along.", fx = { align = { honor = -1 } } },
         { text = "Why do you need to know?", next = "x8_size2" },
       },
@@ -388,7 +388,7 @@ P:NPC {
     nc_sleep2 = {
       lines = { { id = "ncs2_1", text = "The soldiers themselves, mostly, who hold each other down while I set the bones, and write letters home for the ones who can't. A boy from Lakeshire writes the best of them, and I've begun to think he missed his calling." } },
       choices = {
-        { text = "I'll say a prayer for your patients.", next = "BACK", reply = "Thank you, child. The Light hears every voice, but it does seem to hear more when there are more of them." },
+        { text = "I'll say a prayer for your patients.", next = "BACK", reply = "Bless you, child. The Light hears every voice, but it does seem to hear more when there are more of them." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -458,7 +458,7 @@ P:NPC {
         { id = "xxsense_0", text = "Sometimes, on the wind from the south, a voice that might be a prayer or might be the dust. Some here say I should ask the mages to banish whatever lingers. Others say leave the dead in peace. What would you do?" },
       },
       choices = {
-        { text = "Leave them be. Pray for them, nothing more.", next = "BACK", reply = "That is my heart's answer too. Thank you.", fx = { align = { light = 1 } } },
+        { text = "Leave them be. Pray for them, nothing more.", next = "BACK", reply = "My heart answers the same. Thank you.", fx = { align = { light = 1 } } },
         { text = "Let the mages clear it. Safety first.", next = "BACK", reply = "Practical. The Kirin Tor would agree, I think.", fx = { align = { light = -1 } } },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the one who actually swung a pick! You're welcome on my tally any day, friend, and I'll tell the lads so." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back underfoot, are you? Stay clear of the carts, and stop distracting my miners from their quotas." },
     { id = "g_default", text = "If you're here to work, grab a pick, and if you're not, get out of the way of the carts." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and still not holding a pick, I see. What is it this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Still not holding a pick, I see. What is it this time?" },
   },
   notice = {
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
@@ -853,7 +853,7 @@ P:NPC {
         { id = "yblanethergardeengineer3", text = "When the King calls, aye. Mekkatorque says we'll retake the city. Some say we should rebuild elsewhere and leave Gnomeregan to the troggs. I'd rather go home, radiation and all." },
       },
       choices = {
-        { text = "Follow the King. Gnomeregan will be retaken.", next = "BACK", reply = "That's the spirit! I'll bring my best wrench.", fx = { align = { order = 1 } } },
+        { text = "Follow the King. Gnomeregan will be retaken.", next = "BACK", reply = "Yes, yes, absolutely! I'll bring my best wrench.", fx = { align = { order = 1 } } },
         { text = "Build anew. The past is poisoned.", next = "BACK", reply = "Hmph. Perhaps. But I'd miss the old pipes.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -924,7 +924,7 @@ P:NPC {
       },
       choices = {
         { text = "Slow it down. Lives come before quotas.", next = "BACK", reply = "Hmph, very well. I'll try a gentler setting, for the foreman's sake.", fx = { align = { honor = 1 } } },
-        { text = "Keep it fast. The Keep needs iron.", next = "BACK", reply = "Thank you! Speed is safety, in its own way.", fx = { align = { honor = -1 } } },
+        { text = "Keep it fast. The Keep needs iron.", next = "BACK", reply = "Fast it is! Speed is safety, in its own way.", fx = { align = { honor = -1 } } },
       },
     },
     xsoldiers = {

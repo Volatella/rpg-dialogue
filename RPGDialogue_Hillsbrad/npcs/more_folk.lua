@@ -198,7 +198,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and your seams are holding nicely, I see. Do come in; I've a new dye I think you'll appreciate." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my careless customer. Take your thread and your needles, and try not to bleed on them, as I've asked before." },
     { id = "g_default", text = "Thread, needles, dye. Do try not to bleed on any of it." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. I'd hoped someone in this town would learn to sew." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. I'd hoped someone in this town would learn to sew." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor! Finally, someone who will appreciate the good thread." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "One of ours. Hold still a moment and let me look at that seam along your jaw; I'd not have let it leave my table." },
   },
@@ -274,7 +274,7 @@ P:NPC {
         { id = "sg_default", text = "Grim, and honest, and I take a certain pride in it. Apothecary Lydon calls it vanity, but a man who falls apart on duty serves the Dark Lady poorly." },
       },
       choices = {
-        { text = "There's dignity in it. Keep them whole.", next = "BACK", reply = "Thank you. Not many say so, living or otherwise.", fx = { align = { light = 1 } } },
+        { text = "There's dignity in it. Keep them whole.", next = "BACK", reply = "Kindly said. Not many say so, living or otherwise.", fx = { align = { light = 1 } } },
         { text = "Lydon's right. A soldier's a soldier, sewn or not.", next = "BACK", reply = "Then Lydon can stitch them himself, and we'll see how proud he is of the result.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -375,7 +375,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the hungry one. I grew a fresh batch in the cellar for you, and no, I'll still not tell you where the cellar is." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hungry again, are you? The mushrooms are fresh enough, and you can take them or leave them, as you please." },
     { id = "g_default", text = "Mushrooms, fresh from the dark. Well, fresh enough." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Folk always come back to my baskets, living or otherwise." },
+    { id = "g_back", when = { metBefore = true }, text = "Can't stay away? Folk always come back to my baskets, living or otherwise." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "A tauren! You lot like your greens, so you'll love my greys." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "One of the family! You'll not need feeding, then, but stop and talk, because the orcs only ever grunt at me." },
   },
@@ -658,7 +658,7 @@ P:NPC {
       lines = { { id = "f2_default", text = "Steel has the glory of it, certainly. But I've seen what the Southshore militia wear, and it's good wool, well kept. Somebody down there thinks as I do, and I'd like to meet them, in another sort of world." } },
       choices = {
         { text = "An enemy is an enemy, well dressed or not.", next = "BACK", reply = "So the High Executor would say, and she'd be right to. I only notice the wool.", fx = { align = { honor = -1 } } },
-        { text = "Craft deserves respect, whoever's it is.", next = "BACK", reply = "It does. I keep that to myself in this town, as a rule, so I thank you for saying it first.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Craft deserves respect, whoever's it is.", next = "BACK", reply = "I agree, though I keep that to myself in this town, as a rule, so I thank you for saying it first.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -861,7 +861,7 @@ P:NPC {
       lines = { { id = "h2_default", text = "Would you? Nobody does. The orcs say it's bad because it's not theirs, and my own folk say it's good because they can't tell. Have a spoonful, and say what's true. I'll not sulk." } },
       choices = {
         { text = "It's good. Heavy on the salt, but good.", next = "BACK", reply = "Good. Hm. Well. That's Krusk's salt, not mine, but I'll take the rest. Have the bowl.", fx = { affinity = 1, trait = { honest = 1 } } },
-        { text = "It's the best stew north of Stranglethorn.", next = "BACK", reply = "That's a lie, and a clumsy one. I asked for what's true. Eat your stew." },
+        { text = "It's the best stew north of Stranglethorn.", next = "BACK", reply = "A lie, and a clumsy one. I asked for what's true. Eat your stew." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1061,7 +1061,7 @@ P:NPC {
     { id = "g_default", text = "You were heard on the path, seen at the gate and counted on the stair. Now that we've established what you are not, what do you want?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Softer than most, on the stair. Not soft enough, but I've trained worse into something useful." },
     { id = "g_boxes", when = { questActive = TODO_QUEST("Junkboxes Needed") }, text = "Junkboxes? Set them down. I'll know by the weight whether you've been greedy with them." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again. You took the left path this time, which is better. The right one has a tripwire." },
+    { id = "g_back", when = { metBefore = true }, text = "You made it. You took the left path this time, which is better. The right one has a tripwire." },
   },
 
   notice = {
@@ -1116,7 +1116,7 @@ P:NPC {
         { id = "d2_light_1", text = "It troubles nobody here, since the house has taken coin from priests before, and from their enemies in the same week. Your Light may watch everything, but in this manor it is not the only thing watching." },
       },
       choices = {
-        { text = "The Light sees more than you think.", next = "BACK", reply = "Then it will have seen that I am very good at my work. Good day to it." },
+        { text = "The Light sees more than you think.", next = "BACK", reply = "It will have seen that I am very good at my work. Good day to it." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1226,7 +1226,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for beef, are you? The cuts are on the block and the prices are on the slate, and I'll leave you to it." },
     { id = "g_default", text = "Good day to you! Fresh cuts on the block, and none of it's been further than the Fields." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Now there's a customer who knows a proper joint. Come and see the haunch I've been saving." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! I told the wife you'd be back. Nobody buys from Bront just the once." },
+    { id = "g_back", when = { metBefore = true }, text = "Ha! I told the wife you'd be back. Nobody buys from Bront just the once." },
   },
 
   notice = {
@@ -1500,7 +1500,7 @@ P:NPC {
       lines = { { id = "r2_default", text = "Crossbow bolts, from the Tarren Mill deathguards. They don't stand and fight, they shoot a patrol as it turns for home. I've started putting a second layer between the shoulders, and I don't charge the militia for it. Should I be telling the Marshal what I see?" } },
       choices = {
         { text = "Yes. He needs to know how his men die.", next = "BACK", reply = "Aye. I'll go up tonight. It's not a smith's place, but it's nobody else's either.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "No. Fix the armor and let soldiers soldier.", next = "BACK", reply = "Maybe so. I'll keep adding the plate, then, and keep my counsel.", fx = { align = { order = -1 } } },
+        { text = "No. Fix the armor and let soldiers soldier.", next = "BACK", reply = "Perhaps. I'll keep adding the plate, then, and keep my counsel.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1626,7 +1626,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think will happen?", next = "d2_breath2" },
-        { text = "Waiting's harder than fighting.", next = "BACK", reply = "It is, love, and nobody gives you a medal for it either." },
+        { text = "Waiting's harder than fighting.", next = "BACK", reply = "Harder by a mile, love, and nobody gives you a medal for it either." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1792,7 +1792,7 @@ P:NPC {
         { id = "d2_back2_1", text = "Where to, the hill? I'd be up there with the gnolls, or worse, halfway to the Mill and selling to the other side by accident. No, the Magistrate gets a closed door and my word that nothing's burning, and so far nothing has." },
       },
       choices = {
-        { text = "So far.", next = "BACK", reply = "That's the only promise anyone in my trade ever makes, friend." },
+        { text = "So far.", next = "BACK", reply = "So far is the only promise anyone in my trade ever makes, friend." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2044,8 +2044,8 @@ P:NPC {
       big = true,
       lines = { { id = "syndicate_1", text = "They want it gone. We've refused them, and they can't abide a house of thieves that won't join their pack of them. They send a man every month or so. I'm told I ought to pity them, lordlings of a dead kingdom with nothing left but spite. Do you?" } },
       choices = {
-        { text = "No. They chose banditry. Let them pay for it.", next = "BACK", reply = "Then we see it alike, and the second bend will go on doing its work.", fx = { align = { light = -1 } } },
-        { text = "A little. They lost a homeland too.", next = "BACK", reply = "Maybe so. I lost a brother to them, and it's used up what pity I had.", fx = { align = { light = 1 } } },
+        { text = "No. They chose banditry. Let them pay for it.", next = "BACK", reply = "We see it alike, and the second bend will go on doing its work.", fx = { align = { light = -1 } } },
+        { text = "A little. They lost a homeland too.", next = "BACK", reply = "Perhaps they did. I lost a brother to them, and it's used up what pity I had.", fx = { align = { light = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -2143,7 +2143,7 @@ P:NPC {
       },
       choices = {
         { text = "And those he pleases?", next = "w3_pleases" },
-        { text = "That sounds like a frightening master.", next = "BACK", reply = "It is a restful one, for those of us who prefer to know exactly where we stand." },
+        { text = "That sounds like a frightening master.", next = "BACK", reply = "Frightening? No, a restful one, for those of us who prefer to know exactly where we stand." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2266,7 +2266,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's ye. Touch nothin', mind, nae the green jars an' nae the blue, an' tell me quick what ye're after." },
     { id = "g_1", text = "Come down, come down, and mind ye don't touch the green jars, nor the blue, nor that wee brown one in particular." },
     { id = "g_2", when = { class = "ROGUE" }, text = "Ah, a customer who kens what a vial's for! Sit ye down, {g:lad|lass}, and tell me what's been givin' ye trouble, and how large it is." },
-    { id = "g_3", when = { metBefore = true }, text = "Back again! And still breathin', so ye read the label. I do like a customer who reads the label." },
+    { id = "g_3", when = { metBefore = true }, text = "Still breathin', I see, so ye read the label! I do like a customer who reads the label." },
   },
 
   notice = {
@@ -2447,7 +2447,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of the rats?", next = "d2_strange2" },
-        { text = "A purring crate. That's a little sad.", next = "BACK", reply = "It is a little sad, isn't it? I visit it sometimes, which is sadder." },
+        { text = "A purring crate. That's a little sad.", next = "BACK", reply = "A little sad, isn't it? I visit it sometimes, which is sadder." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2553,7 +2553,7 @@ P:NPC {
     gnome2 = {
       lines = { { id = "gnome2_1", text = "I miss the lifts. And the noise, a whole city humming at once. I was already here when it fell. I heard about the gas a month late, from a pedlar, and I built nothing for a week. Then I built a ventilator, a very good one, far too late for anybody." } },
       choices = {
-        { text = "I'm sorry, Zan.", next = "BACK", reply = "Thank you. It's on the top shelf. I oil it. I don't know why." },
+        { text = "I'm sorry, Zan.", next = "BACK", reply = "It's on the top shelf. I oil it. I don't know why." },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
@@ -2668,7 +2668,7 @@ P:NPC {
         { id = "hello_a3", text = "A question is a door, my friend. Which one will you open next?" },
       },
       choices = {
-        { text = "Discipline means fighting fair, even when no one is watching.", next = "BACK", reply = "It does. A blade without honour is only a knife in the dark, and these hills have enough of those.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Discipline means fighting fair, even when no one is watching.", next = "BACK", reply = "Rightly said. A blade without honour is only a knife in the dark, and these hills have enough of those.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Discipline is for winning. Honour is a luxury.", next = "BACK", reply = "You speak like a human mercenary. I learned better in the camps, and I would have you learn it more cheaply.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What do you teach them first?", next = "teach" },
         { text = "How did an orc come to serve this house?", next = "orc" },
@@ -3076,7 +3076,7 @@ P:NPC {
     roots = {
       lines = { { id = "roots_1", text = "Thorn is willing. It is in its nature to guard. But I asked an old oak to lean across the east path and close it, and oaks do not care to be told where to stand. We spoke for a season. It leans now, though it took its own time, and I honour it with the first water each spring." } },
       choices = {
-        { text = "You asked, and did not command. That matters.", next = "BACK", reply = "It is all the difference. A commanded tree is only timber that has not fallen yet." },
+        { text = "You asked, and did not command. That matters.", next = "BACK", reply = "That is all the difference. A commanded tree is only timber that has not fallen yet." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -3459,7 +3459,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my field. Mind the furrow, and keep your boots off my rows, because they're hard enough to keep straight." },
     { id = "g_1", text = "Mind the furrow, if you would, since I've only just turned it and it's the straightest thing I've managed this year." },
     { id = "g_2", when = { profession = "Herbalism" }, text = "You know plants. Come and look at this, then, and tell me if you've ever seen a turnip go that colour." },
-    { id = "g_3", when = { metBefore = true }, text = "Back again. Nothing's come up since you were here, in case you were hoping." },
+    { id = "g_3", when = { metBefore = true }, text = "Nothing's come up since you were here, in case you were hoping." },
   },
 
   notice = {
@@ -3500,7 +3500,7 @@ P:NPC {
     x7_grow2 = {
       lines = { { id = "x7_grow2_l", text = "Well, then you know a field takes years to trust you. This one's had the plague in it, and a dead man's hands on it, so I reckon it's got longer to go than most, but the black barley comes up a little greener every spring." } },
       choices = {
-        { text = "Then keep at it. It's coming back.", next = "BACK", reply = "That's the plan. I've nothing but time, and the field knows it.", fx = { affinity = 1 } },
+        { text = "Then keep at it. It's coming back.", next = "BACK", reply = "Oh, I'll keep at it. I've nothing but time, and the field knows it.", fx = { affinity = 1 } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -3741,7 +3741,7 @@ P:NPC {
       big = true,
       lines = { { id = "strahn3_1", text = "Nobody else here is looking up. Darthalia watches Southshore and Lydon watches his vats. I watch the hills, and I've been told it's none of our concern what bandits do in a ruin. A thing dug up in secret is everyone's concern, I'd say. Wouldn't you?" } },
       choices = {
-        { text = "I do. Secrets in the ground rarely stay harmless.", next = "BACK", reply = "Thank you. I'm less alone in this loft.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "I do. Secrets in the ground rarely stay harmless.", next = "BACK", reply = "Good. I'm less alone in this loft.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. Let bandits waste their sweat.", next = "BACK", reply = "So Darthalia says. I hope you're both right. I don't believe you are.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },

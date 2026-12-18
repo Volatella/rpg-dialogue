@@ -145,7 +145,7 @@ P:NPC {
       big = true,
       lines = { { id = "fk_default", text = "Then tell me, since you know it better than I ever will: does the diplomat's gift look to you like the Plague that made your people? I would trust your eyes in this more than my own." } },
       choices = {
-        { text = "It's the same chill. You're right to fear it.", next = "BACK", reply = "Then I was not imagining it. Thank you; that helps more than you know.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "It's the same chill. You're right to fear it.", next = "BACK", reply = "So I was not imagining it. Thank you; that helps more than you know.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Undeath is no gift, but you overrate it.", next = "BACK", reply = "Perhaps, but I would rather fear it too much than too little. I will keep watching.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "Find another fool. I'm no test animal.", next = "BACK", reply = "Hey, no pressure, friend! I'll put ya down as a maybe, at a slightly lower rate.", fx = { trait = { cautious = 1 } } },
-        { text = "If it's safe for a scorpid, I'll risk it.", next = "BACK", reply = "That's the spirit! Sign nothin', admit nothin', and we'll get along great.", fx = { trait = { brave = 1 }, affinity = 1 } },
+        { text = "If it's safe for a scorpid, I'll risk it.", next = "BACK", reply = "Love it! Sign nothin', admit nothin', and we'll get along great.", fx = { trait = { brave = 1 }, affinity = 1 } },
       },
     },
     camp = {
@@ -1139,7 +1139,7 @@ P:NPC {
       },
       choices = {
         { text = "Safe up here while others fight below.", next = "BACK", reply = "That stings a little, friend, and I will not say it is unfair. I sell the rope they go down on, if that counts for anything.", fx = { align = { honor = -1 } } },
-        { text = "Someone must keep the post supplied. That's worth doing.", next = "BACK", reply = "That is how I see it, and I am glad you do. A brave cannot fight on an empty pack.", fx = { align = { honor = 1 } } },
+        { text = "Someone must keep the post supplied. That's worth doing.", next = "BACK", reply = "I see it the same way, and I am glad you do. A brave cannot fight on an empty pack.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1230,7 +1230,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome to Whitereach, friend. Come, sit, and tell me what you've seen in the canyon." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Whitereach. You've canyon dust to your knees. Do mind where you shake it." },
     { id = "g_hi", text = "Welcome to Whitereach, traveller. You have canyon dust to your knees, so sit, and I will bring you water before you say another word." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back down the canyon! Sit where you sat before, for I have kept the bread warm on the chance of it." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, safe down the canyon! Sit where you sat before, for I have kept the bread warm on the chance of it." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you ate at my fire. Tell me where you have been, and whether the bread there was any good." },
   },
   notice = {
@@ -1282,7 +1282,7 @@ P:NPC {
         { id = "w7_guests2_l2", when = { race = "Dwarf" }, text = "One of your people, from the raceway, I think. He paid in a little brass gear and never said his name; if you meet a dwarf in the Flats who eats like a starving kodo, tell him Laer still has it." },
       },
       choices = {
-        { text = "I'll look out for him.", next = "BACK", reply = "Thank you. Tell him the bread is still warm." },
+        { text = "I'll look out for him.", next = "BACK", reply = "Tell him the bread is still warm. He will know what it means." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1309,7 +1309,7 @@ P:NPC {
         { id = "post_grim_d", text = "They pass on the road and do not look at us, which troubles me more than a harsh word would. They are tauren as I am, and I have set out bread for them more than once, and it is always there in the morning." },
       },
       choices = {
-        { text = "Keep setting it out. One of them may take it.", next = "BACK", reply = "That is my hope, and Motega calls it foolish. I notice he has never told me to stop.", fx = { align = { light = 1 } } },
+        { text = "Keep setting it out. One of them may take it.", next = "BACK", reply = "So I hope, and Motega calls it foolish. I notice he has never told me to stop.", fx = { align = { light = 1 } } },
         { text = "They have chosen their path. Save your bread.", next = "BACK", reply = "You may be right, and Motega would say so. It is only bread, though, and I have plenty.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2027,7 +2027,7 @@ P:NPC {
       },
       choices = {
         { text = "A scholar's work should never be staked on a race.", next = "BACK", reply = "No, it should not. You are quite right, and I have told myself so every morning since.", fx = { align = { honor = 1 } } },
-        { text = "A book is only paper. The debt was real.", next = "BACK", reply = "That is what I said to myself as I handed it over. It has sounded thinner each day.", fx = { align = { honor = -1 } } },
+        { text = "A book is only paper. The debt was real.", next = "BACK", reply = "I said as much to myself as I handed it over. It has sounded thinner each day.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -209,7 +209,7 @@ P:NPC {
       choices = {
         { text = "Yes. I know that feeling, and I hate it.", next = "BACK", when = { race = "Scourge" }, reply = "You know why I watch Theresa, then. We're the ones who remember what the back of the mind feels like." },
         { text = "Never. I can't imagine it.", next = "BACK", reply = "Good. I hope you never have to, and I hope you remember it happens to people who never imagined it either.", fx = { trait = { honest = 1 } } },
-        { text = "Once, in a way, under orders I hated.", next = "BACK", reply = "That's a smaller thing, but it's the same shape. You'll know the small part at the back, then, that keeps watching.", fx = { trait = { reserved = 1 } } },
+        { text = "Once, in a way, under orders I hated.", next = "BACK", reply = "Smaller, but the same shape. You'll know the small part at the back, then, that keeps watching.", fx = { trait = { reserved = 1 } } },
         { text = "Does it matter how I answer?", next = "x3_ask2" },
       },
     },
@@ -615,7 +615,7 @@ P:NPC {
       lines = { { id = "mf_s_default", text = "Malach says the humans in the pit were Scarlets who'd have burned us on sight, and I've no cause to doubt him. Still, one of them called for his mother last week, and the crowd went quiet for a moment." } },
       choices = {
         { text = "They're our enemies. The pit is fair enough.", next = "BACK", reply = "It was easy to believe, at first, and I went on cheering after a while.", fx = { align = { light = -1 } } },
-        { text = "Killing prisoners for sport isn't fighting. It's cruelty.", next = "BACK", reply = "Maybe so. Don't say it too loud near Malach, mind.", fx = { align = { light = 1 } } },
+        { text = "Killing prisoners for sport isn't fighting. It's cruelty.", next = "BACK", reply = "Could be. Don't say it too loud near Malach, mind.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

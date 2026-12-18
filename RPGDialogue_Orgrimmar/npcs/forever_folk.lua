@@ -192,7 +192,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well, look who come into the Hall. Mind yourself, because the brave here have long memories." },
     { id = "g_default", text = "Well, well, look who come into the Hall of the Brave. You ready to fight for the Horde on the old islands, mon?" },
     { id = "g_low", when = { maxLevel = 29 }, text = "Not yet, little {class}. The islands eat the young ones, so come back to Gruga when you got more fights behind you." },
-    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "Back again, and still standing! De islands didn't get you yet, mon, so let's go give dem another try." },
+    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "Ey, still standin'! De islands didn't get you yet, mon, so let's go give dem another try." },
   },
 
   notice = {
@@ -401,7 +401,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Greetings, friend. Come into the shade, and Mon'ye will show you the best she has." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Greetings, {class}. Mon'ye will show you her wares, and Mon'ye will count them after you leave." },
     { id = "g_default", text = "Greetings, {class}. Come into the shade and let Mon'ye see what you be wearing, and what you could be wearing instead." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Either you liked the last look, or you've grown tired of it, and both be good for business." },
+    { id = "g_back", when = { metBefore = true }, text = "Look who come back to Mon'ye. Either you liked the last look, or you've grown tired of it, and both be good for business." },
     { id = "g_naked", when = { nearlyNaked = true }, text = "Mon'ye can change how your armor looks, {class}, but first you got to be wearing some." },
   },
 

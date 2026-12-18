@@ -14,10 +14,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, pal, my most loyal flyer! You've ridden this tower so often I oughta name a ballast bag after ya." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey hey, my most loyal flyer! You've ridden this tower so often I oughta name a ballast bag after ya." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Ticket, tower, zeppelin, pal, in that order, and no chit-chat on the way up." },
     { id = "g_default", text = "The zeppelin to Orgrimmar leaves soon, or late, or soon-ish anyway, pal, so stay near the tower and keep your ticket where you can find it!" },
-    { id = "g_back", when = { metBefore = true }, text = "Back again! You're a regular, pal, and regulars get my best smile, which is free." },
+    { id = "g_back", when = { metBefore = true }, text = "Hiya, pal! You're a regular now, and regulars get my best smile, which is free." },
   },
 
   notice = {
@@ -64,7 +64,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Better have a spell that floats, pal, because the jungle down there is all teeth. We had one come down hard over the coast once, nothing exploded, much, and the crew who walked out of the trees didn't want to talk about the walk." } },
       choices = {
         { text = "Then let's make sure it doesn't. Check those engines.", next = "BACK", reply = "Pal, I check those engines every day, twice, with a very large wrench. Go on, you're welcome to watch, but don't touch the red lever.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If it goes down, I'm jumping first and asking later.", next = "BACK", reply = "That's the spirit, pal, though you'll be jumpin' into the jungle, which is worse. Let's just say I appreciate a passenger with a plan.", fx = { align = { order = -1 } } },
+        { text = "If it goes down, I'm jumping first and asking later.", next = "BACK", reply = "Smart, pal, though you'll be jumpin' into the jungle, which is worse. Let's just say I appreciate a passenger with a plan.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -240,7 +240,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "It doesn't worry me, but it interests the trolls on the ridges, and that worries me. Out here anything bright draws eyes, and the Bloodscalp have no love for the Light or the dead, so they'll have twice the reason to come for you." } },
       choices = {
         { text = "Let them come. I won't hide what I am.", next = "BACK", reply = "Strong words, and honorable ones, and I would expect nothing less from you. But the trolls do not care for honor, so shine if you must and keep your back to a wall.", fx = { align = { honor = 1 } } },
-        { text = "I'll keep it dim and strike before they see me.", next = "BACK", reply = "That is a soldier's thinking, and it will keep you breathing. A shield that does not shine is a shield that lives to fight another day.", fx = { align = { honor = -1 } } },
+        { text = "I'll keep it dim and strike before they see me.", next = "BACK", reply = "A soldier's thinking, and it will keep you breathing. A shield that does not shine is a shield that lives to fight another day.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -248,7 +248,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They threaten everyone on the road, but they test warriors first, to see whether you'll chase them up into the ridges. Don't, because that's exactly where they want you, with spears above you and nothing behind you." } },
       choices = {
-        { text = "I'll hold the road and let them come down to me.", next = "BACK", reply = "That is the warrior's way, and the right one here. Let them come down to the road and learn what the Horde is made of.", fx = { align = { order = 1 } } },
+        { text = "I'll hold the road and let them come down to me.", next = "BACK", reply = "The warrior's way, and the right one here. Let them come down to the road and learn what the Horde is made of.", fx = { align = { order = 1 } } },
         { text = "If they test me, I'll go up and teach them a lesson.", next = "BACK", reply = "Then they will teach you instead, as they taught the last three who tried it. Stay on the road, warrior, and make them fight on your ground.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -370,7 +370,7 @@ P:NPC {
         { id = "tr_default", text = "Bloodscalp, mostly, sometimes Skullsplitter. They watch us and we watch them, and so far nobody's been fool enough to start anything at this end of the camp." },
       },
       choices = {
-        { text = "They should be driven off.", next = "BACK", reply = "Maybe so. But they have watched this coast longer than any orc has lived, and they will not leave quietly.", fx = { align = { light = -1 } } },
+        { text = "They should be driven off.", next = "BACK", reply = "Driven off? They have watched this coast longer than any orc has lived, and they will not leave quietly.", fx = { align = { light = -1 } } },
         { text = "Let them watch. It's their jungle, after all.", next = "BACK", reply = "A guest's way of thinking, and maybe that is the wiser way to live here. But they watch with spears in their hands, so I keep watching back.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "yenniku" } } },
       },
@@ -436,8 +436,8 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Less than anyone else, which is a pity for me. The jungle rots everything I sell, and you're the only customer who doesn't rot any faster than you already have, so take what you need and leave the rest for the living." } },
       choices = {
         { text = "Supplies should go where they're needed, not to the loudest grunt.", next = "BACK", reply = "Good. The loud ones always want first pick, and the quiet ones are the ones still alive at the end of the season.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell to whoever pays most; the rest can wait for the next zeppelin.", next = "BACK", reply = "That is goblin talk, and you are in an orc camp. Here, a warrior with no arrows is the whole camp's problem.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'll take only what I need. Leave the rest for the living.", next = "BACK", reply = "That is more care than most of the living show my shelves. Take what you need, and leave the rest to rot with the others.", fx = { align = { honor = 1 } } },
+        { text = "Sell to whoever pays most; the rest can wait for the next zeppelin.", next = "BACK", reply = "Goblin talk, and you are in an orc camp. Here, a warrior with no arrows is the whole camp's problem.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "I'll take only what I need. Leave the rest for the living.", next = "BACK", reply = "More care than most of the living show my shelves. Take what you need, and leave the rest to rot with the others.", fx = { align = { honor = 1 } } },
         { text = "My coin's as good as theirs. I'll take what I please.", next = "BACK", reply = "Your coin spends the same as theirs, I won't deny it. I only wonder what a dead traveller does with all my bandages.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -446,7 +446,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "More bandages than you think, because the trolls coat their spears with something nasty, and a cut left open turns green by morning. Whetstones too, since the damp blunts an edge in a day, and nobody believes me until they're facing a raptor." } },
       choices = {
-        { text = "Good. A warrior who prepares properly lives longer.", next = "BACK", reply = "That is the warrior who comes back through the gate, and I have watched plenty who didn't. The trolls test the unprepared first.", fx = { align = { order = 1 } } },
+        { text = "Good. A warrior who prepares properly lives longer.", next = "BACK", reply = "Such a warrior comes back through the gate, and I have watched plenty who didn't. The trolls test the unprepared first.", fx = { align = { order = 1 } } },
         { text = "I travel light. Speed matters more than supplies.", next = "BACK", reply = "Speed is good until a troll spear finds your leg in the dark. Then you will wish you had packed more bandages, and I will still be here to sell them.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -459,7 +459,7 @@ P:NPC {
       },
       choices = {
         { text = "Every arrow should count. I don't waste shots.", next = "BACK", reply = "A rare hunter in this camp, and the goblins will hate you for it. Every wasted shot is coin straight into their pockets.", fx = { align = { order = 1 } } },
-        { text = "I'll shoot as much as I need. The jungle's full of targets.", next = "BACK", reply = "Then I will sell you more arrows, and the goblins will laugh all the way to Booty Bay. Shoot well, at least, so the grunts eat.", fx = { align = { order = -1 } } },
+        { text = "I'll shoot as much as I need. The jungle's full of targets.", next = "BACK", reply = "More arrows for you, then, and the goblins will laugh all the way to Booty Bay. Shoot well, at least, so the grunts eat.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -495,7 +495,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "A little, but not as much as you'd think, since conjured food doesn't keep and most folk still want something real at the end of the day. The zeppelin brings in fresh supplies every week, and they always sell out." } },
       choices = {
         { text = "Real food is worth paying for. I'll buy some.", next = "BACK", reply = "You will taste the difference, I promise you that. Real food sits in the belly, and conjured bread is a memory by morning.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Conjured food is free. Your trade will suffer.", next = "BACK", reply = "It does suffer, a little, but nobody wants conjured bread every night of the year. They come back to me when they want something real.", fx = { align = { order = -1 } } },
+        { text = "Conjured food is free. Your trade will suffer.", next = "BACK", reply = "Suffers a little, aye, but nobody wants conjured bread every night of the year. They come back to me when they want something real.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },

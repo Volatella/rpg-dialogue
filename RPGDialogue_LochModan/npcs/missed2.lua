@@ -744,8 +744,8 @@ P:NPC {
         { id = "h_again2", text = "I'm listenin'. Ye'll find I hear more than most folk, an' say less." },
       },
       choices = {
-        { text = "A town stays safe when everyone keeps to the watch rota.", next = "BACK", reply = "It does. A quiet town is a well-ordered one, an' I've a great fondness for quiet.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Rotas are for clerks. A good guard goes where he's needed.", next = "BACK", reply = "Maybe so, but when every guard goes where he's needed, there's naebody left where he was put.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "A town stays safe when everyone keeps to the watch rota.", next = "BACK", reply = "That it does. A quiet town is a well-ordered one, an' I've a great fondness for quiet.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Rotas are for clerks. A good guard goes where he's needed.", next = "BACK", reply = "Aye, mebbe, but when every guard goes where he's needed, there's naebody left where he was put.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You prefer the night, then?", next = "yhar_why" },
         { text = "A rogue could learn a lot from you.", next = "yhar_rogue", when = { class = "ROGUE" } },
         { text = "What about Honni and her ovens?", next = "yhar_honni" },
@@ -1762,7 +1762,7 @@ P:NPC {
       },
       choices = {
         { text = "Strangers should state their business before entering a town.", next = "BACK", reply = "Aye, they should, an' it's a rare thing tae hear one o' them say so.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "A free traveller owes no guard an explanation.", next = "BACK", reply = "Then the free traveller can find another town tae sleep in.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "A free traveller owes no guard an explanation.", next = "BACK", reply = "The free traveller can find another town tae sleep in, then.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You seem to trust powder more than people.", next = "yswa_trust" },
         { text = "I'm a dwarf. Do I pass your inspection?", next = "yswa_dwarf", when = { race = "Dwarf" } },
         { text = "Where is the powder store?", next = "yswa_powder" },
@@ -2575,7 +2575,7 @@ P:NPC {
       choices = {
         { text = "Clever of you.", next = "w2_worst_why" },
         { text = "He had a right to go if he wished.", next = "BACK", reply = "He did, an' he had a right tae know what he'd find, which was a grave. I gave him the second right first.", fx = { align = { order = -1 } } },
-        { text = "Sending fools from danger is part of a guard's duty.", next = "BACK", reply = "That's how I see it, an' I'll keep seein' it so.", fx = { align = { order = 1 } } },
+        { text = "Sending fools from danger is part of a guard's duty.", next = "BACK", reply = "Right enough, an' I'll keep seein' it so.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

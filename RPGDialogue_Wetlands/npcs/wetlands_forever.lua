@@ -19,10 +19,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' yer stool's right where ye left it. I'll admit I'm glad o' the company." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome in, an' yer stool's right where ye left it. I'll admit I'm glad o' the company." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Sit if ye must, but keep out o' the way o' the staff." },
     { id = "g_default", text = "Welcome. Sit anywhere ye like, but don't be blockin' our way." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again? Yer stool's where ye left it, more or less." },
+    { id = "g_back", when = { metBefore = true }, text = "Ho there. Yer stool's where ye left it, more or less." },
     { id = "g_drunk", when = { drunk = true }, text = "Ye've had plenty already, by the walk on ye. Sit down before ye fall down, an' I'll bring water." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Late for the road, this. Come in out o' the damp an' mind the step." },
   },

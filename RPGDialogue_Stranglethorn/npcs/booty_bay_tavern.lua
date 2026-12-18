@@ -24,7 +24,7 @@ P:NPC {
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Good evening to you. It's business only at this table now, as you asked, and I'm a man who keeps to terms." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Sit with your back to the wall and order something, so you look like you belong here. Then we can talk." },
     { id = "g_other", when = { ["not"] = { class = "ROGUE" } }, text = "If you're looking for the bar, it's behind you, and if you're looking for me, I'd wonder why." },
-    { id = "g_back", when = { metBefore = true }, text = "Back again, and you came in by the side stair this time. Somebody's been paying attention." },
+    { id = "g_back", when = { metBefore = true }, text = "Evening, and you came in by the side stair this time. Somebody's been paying attention." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde or Alliance makes no difference at my table, since a purse cuts the same either way." },
     { id = "g_eye_resolved", when = { thread = { id = "bloodsail_eye", state = "resolved" } }, text = "The Bloodsail's man is gone, and the new lad drying cups behind the bar can't read a word, I checked. I find I've nobody to nod to in the evenings now, and I miss it more than I expected." },
   },
@@ -53,7 +53,7 @@ P:NPC {
         { text = "One rogue to another, I'd sooner rob you than court you.", next = "flirt_rogue", when = { class = "ROGUE" },
           fx = { affinity = 1, trait = { witty = 1 }, npcFlag = { set = { "flirt_warm" } } } },
         { text = "You're charming, but I'm only here for the rum.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "flirt_declined" } } },
-          reply = "Fair enough, and the rum's the more honest of the two of us anyway. I'll not raise it again." },
+          reply = "The rum's the more honest of the two of us anyway. I'll not raise it again." },
         { text = "I don't drink with men who study my pockets.", next = "BACK", fx = { affinity = -1, trait = { stern = 1 }, npcFlag = { set = { "flirt_declined" } } },
           reply = "Smart. You've learned the first lesson without paying for it. I'll keep my eyes on the door, as you like." },
       },
@@ -198,7 +198,7 @@ P:NPC {
       lines = { { id = "gsi_default", text = "If SI:7 had eyes in Booty Bay, you'd never know it, and neither would I, which is just how they'd want it. That said, there's a fellow who's been drinking cider in here for a month and has never once got drunk, and I've decided not to wonder why." } },
       choices = {
         { text = "The crown's watchers keep us safe. Good for them.", next = "BACK", reply = "Perhaps they do, and the crown sleeps easier for it. I'd still not order a drink in front of anyone too forgettable.", fx = { align = { order = 1 }, learn = { "si7" } } },
-        { text = "Spies are spies, whoever happens to pay them.", next = "BACK", reply = "That's a rogue's answer, and the only honest one in this tavern. Coin buys loyalty, and more coin buys it back.", fx = { align = { order = -1 }, learn = { "si7" } } },
+        { text = "Spies are spies, whoever happens to pay them.", next = "BACK", reply = "A rogue's answer, and the only honest one in this tavern. Coin buys loyalty, and more coin buys it back.", fx = { align = { order = -1 }, learn = { "si7" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "hs_horde", when = { faction = "Horde" }, text = "You came, you paid, and you didn't draw on me, which is more than some of my own countrymen manage. A blade in the Barrens doesn't care who trained the hand holding it. Neither do I." },
       },
       choices = {
-        { text = "A trainer should serve his own people first.", next = "BACK", reply = "That's the argument I heard in Stormwind, right before they ran me out of it. My people are whoever pays and listens.", fx = { align = { order = 1 } } },
+        { text = "A trainer should serve his own people first.", next = "BACK", reply = "I heard that argument in Stormwind, right before they ran me out of it. My people are whoever pays and listens.", fx = { align = { order = 1 } } },
         { text = "Skill shouldn't wear colors. You've got the right of it.", next = "BACK", reply = "Booty Bay will suit you, and the trade better. A sharp blade has no flag, only an edge.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -356,7 +356,7 @@ P:NPC {
     higher_how = {
       lines = { { id = "hh_default", text = "By being good enough that someone mentions your name in the wrong room, and lucky enough that the right person hears it. Practise your locks, keep your mouth shut and stay well clear of the Syndicate, because the house in the hills has very little patience with them." } },
       choices = {
-        { text = "I'll earn the invitation by my own work.", next = "BACK", reply = "That's the slow way and the honest one, and it works more often than you'd think. Good work speaks loudly in quiet rooms.", fx = { align = { honor = 1 }, learn = { "alterac" } } },
+        { text = "I'll earn the invitation by my own work.", next = "BACK", reply = "The slow way and the honest one, and it works more often than you'd think. Good work speaks loudly in quiet rooms.", fx = { align = { honor = 1 }, learn = { "alterac" } } },
         { text = "I'll make sure the right people hear my name.", next = "BACK", reply = "Clever, but careful, because the wrong people hear names too. Make sure it's the right room you're whispering in.", fx = { align = { honor = -1 }, learn = { "syndicate" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -419,7 +419,7 @@ P:NPC {
       lines = { { id = "xwar_default", text = "Where to stand, mostly, which is never where the enemy expects you to be. A warrior who learns to watch the doors as well as the blade lives twice as long, and that lesson I'll give away for nothing." } },
       choices = {
         { text = "I'll face my enemy where he can see me.", next = "BACK", reply = "Brave, and I've buried braver, friend. Learn the doors anyway, for the day he brings friends.", fx = { align = { honor = 1 } } },
-        { text = "Watching the doors is just sense. I'll learn it.", next = "BACK", reply = "That's the warrior I like to train, one who knows the doors matter. You'll live longer than most of your sergeants.", fx = { align = { honor = -1 } } },
+        { text = "Watching the doors is just sense. I'll learn it.", next = "BACK", reply = "Now there's a warrior I like to train, one who knows the doors matter. You'll live longer than most of your sergeants.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -767,7 +767,7 @@ P:NPC {
       choices = {
         { text = "Something must have happened to you, back home.", next = "orcs_exile" },
         { text = "The Horde needs every orc it has. Go home.", next = "BACK", reply = "Maybe it does, but it needs orcs who want to be there, not ones dragged back in chains. I'll come home when I'm ready.", fx = { align = { order = 1 } } },
-        { text = "Some orcs aren't made for barracks. I understand.", next = "BACK", reply = "Thank you, that's more than Orgrimmar ever said. Some of us were made for the open road and the long nights.", fx = { align = { order = -1 } } },
+        { text = "Some orcs aren't made for barracks. I understand.", next = "BACK", reply = "That's more than Orgrimmar ever said. Some of us were made for the open road and the long nights.", fx = { align = { order = -1 } } },
       },
     },
     orcs_exile = {
@@ -816,7 +816,7 @@ P:NPC {
       lines = { { id = "ka_default", text = "You'd have to get him here first, and Booty Bay hands nobody over to anybody without the Baron's say-so. And what I did, I didn't do for the Horde. That ought to count for something with you, even if not much." } },
       choices = {
         { text = "The law still matters, even in Booty Bay.", next = "BACK", reply = "I'll answer to it someday, but not to some goblin's bounty hunter. Let the law find me if it wants me that badly.", fx = { align = { order = 1 } } },
-        { text = "I'm no marshal's hound. Your secret stays here.", next = "BACK", reply = "That's a kindness, and I'll remember it. Keep your mouth shut and your purse close, and we'll get along.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "I'm no marshal's hound. Your secret stays here.", next = "BACK", reply = "A kindness, and I'll remember it. Keep your mouth shut and your purse close, and we'll get along.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -832,7 +832,7 @@ P:NPC {
       lines = { { id = "kne_default", text = "I know it, in my head, but my hands haven't learned it yet, and my hands are what kept me alive in Desolace. Sit there a while and don't sell me to anybody, and maybe they'll come round." } },
       choices = {
         { text = "I'll prove it, because my word holds.", next = "BACK", reply = "Then prove it, and I'll learn to trust you a little at a time. My hands will catch up eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Trust nobody. That's the wiser lesson anyway.", next = "BACK", reply = "That's the lesson Desolace taught me too, and it hasn't failed me yet. Trust is for orcs with nothing to lose.", fx = { align = { honor = -1 } } },
+        { text = "Trust nobody. That's the wiser lesson anyway.", next = "BACK", reply = "Desolace taught me the same lesson, and it hasn't failed me yet. Trust is for orcs with nothing to lose.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1235,7 +1235,7 @@ P:NPC {
       },
       choices = {
         { text = "Every grave there is a loss. Both sides need peace.", next = "BACK", reply = "I pray for it every night. I've seen Ashenvale glades burned by both sides, and the trees never asked who lit the fire.", fx = { align = { light = 1 }, learn = { "warsong" } } },
-        { text = "The forest belongs to whoever can hold it.", next = "BACK", reply = "Then the forest belongs to nobody, and that's the saddest thought I've heard all week. I'll keep praying for it anyway.", fx = { align = { light = -1 }, learn = { "warsong" } } },
+        { text = "The forest belongs to whoever can hold it.", next = "BACK", reply = "The forest belongs to nobody, then, and that's the saddest thought I've heard all week. I'll keep praying for it anyway.", fx = { align = { light = -1 }, learn = { "warsong" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
