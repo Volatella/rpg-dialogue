@@ -112,7 +112,7 @@ P:NPC {
     task_favorites = {
       lines = { { id = "tf_default", text = "Most soldiers find a field they like and never leave it, so I have Warsong veterans who couldn't find the Stables in Arathi with a map, and Alterac men who've never seen a flag. It makes for a lopsided army, and the Horde knows it as well as I do." } },
       choices = {
-        { text = "So you're trying to make us all-rounders.", next = "task_reports" },
+        { text = "All-rounders, then. And who reads your reports on us?", next = "task_reports" },
         { text = "A specialist wins more often than an all-rounder.", next = "BACK", fx = { trait = { skeptical = 1 } } },
       },
     },
@@ -142,7 +142,7 @@ P:NPC {
         { id = "ft_human", when = { race = "Human" }, text = "The elves think the dwarves dig too deep, the dwarves think the elves are too proud, and the Arathorians think Stormwind abandoned them after the last war. You and I both know they're not entirely wrong about that last part." },
       },
       choices = {
-        { text = "Then who's right?", next = "fronts_table" },
+        { text = "Can anyone get them to agree, General?", next = "fronts_table" },
         { text = "Old grudges. Let me ask about something else.", next = "BACK" },
       },
     },

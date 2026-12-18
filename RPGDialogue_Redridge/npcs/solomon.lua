@@ -112,7 +112,7 @@ P:NPC {
       choices = {
         { text = "Then I'll find out quietly who reads them.", next = "BACK", reply = "Quietly, yes, and report to me alone, if you would. I'll not have rumours of it in the court.", fx = { align = { honor = -1 } } },
         { text = "Seal them and trust the crown. That's proper.", next = "BACK", reply = "I do seal them, and I do trust the crown, mostly. It's the crown's clerks I'm less sure of.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "What do the letters say?", next = "letters" },
+        { text = "Who have you written to, and who answered?", next = "letters" },
       },
     },
     xmage = {

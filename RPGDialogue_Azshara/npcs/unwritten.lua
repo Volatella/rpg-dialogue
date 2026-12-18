@@ -29,7 +29,7 @@ P:NPC {
       },
       choices = {
         { text = "Who decides who gets the water?", next = "x8_water2" },
-        { text = "Fish and rainwater. It's a hard life on this beach.", next = "x8_water2" },
+        { text = "Fish and rainwater. It's a hard life on this beach.", next = "BACK", reply = "It is, but the Light never promised an easy one, and we're alive to complain about it." },
         { text = "That's grim. Let me ask about something else.", next = "BACK" },
       },
     },
@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do when you saw them?", next = "x8_hills2" },
-        { text = "Satyrs on one side and naga on the other. You're boxed in.", next = "x8_hills2" },
+        { text = "Satyrs on one side and naga on the other. You're boxed in.", next = "BACK", reply = "We are, and the sailors know it. That's why I keep them busy, so they don't have time to count the enemies." },
       },
     },
     x8_hills2 = {
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Borrowed how?", next = "w_going2" },
-        { text = "Patrick seems very devoted.", next = "w_going2" },
+        { text = "Patrick seems very devoted.", next = "BACK", reply = "He is, to the Light and to this crew both. I don't know what I'd do on this beach without him." },
       },
     },
     w_going2 = {
@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you keep him from being cornered?", next = "w_betray2" },
-        { text = "You've thought about this a lot.", next = "w_betray2" },
+        { text = "You've thought about this a lot.", next = "BACK", reply = "Every night, on watch. There isn't much else to do out here but think, and pray I'm thinking right." },
       },
     },
     w_betray2 = {
@@ -451,7 +451,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of him?", next = "x8_raven2" },
-        { text = "A lord who turned on his queen. Bold, or treason?", next = "x8_raven2" },
+        { text = "Do many still remember him?", next = "x8_raven2" },
         { text = "His story can wait. Let me ask another thing.", next = "BACK" },
       },
     },
@@ -559,7 +559,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still forgive her?", next = "w_queen2" },
-        { text = "That's a strange memory to keep.", next = "w_queen2" },
+        { text = "That's a strange memory to keep.", next = "BACK", reply = "It is, child, but the old keep what they cannot put down. I have tried to put it down." },
       },
     },
     w_queen2 = {

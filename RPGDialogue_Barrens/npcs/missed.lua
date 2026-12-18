@@ -105,7 +105,7 @@ P:NPC {
     live = {
       lines = { { id = "lv_default", text = "Carefully. I catch the rain in skins when it comes, I drink from the old well below when it doesn't, and I eat what the plainstriders don't. A shaman who wants to learn water should learn first how little of it a body truly needs." } },
       choices = {
-        { text = "That sounds like penance more than study.", next = "live2" },
+        { text = "That sounds like penance more than study.", next = "BACK", reply = "Call it penance if you like. Up here, every mouthful of water is mine, and that's no punishment." },
         { text = "And when the well runs dry?", next = "live2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
       lines = { { id = "il_default", text = "Well enough to argue with. She sits by the sea and listens, and I sit on a dry hill and wait, and we both think we've found the truer path. She's tauren, so she's patient with me, and I'm orc, so I'm not patient with anyone." } },
       choices = {
         { text = "Which of you is right?", next = "islen2" },
-        { text = "Patience is a kind of water too.", next = "islen2" },
+        { text = "Patience is a kind of water too.", next = "BACK", reply = "A good thought, and Islen would say the same. Hold onto it, and the dust will teach you the rest." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -368,7 +368,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the Kolkar want with the peak?", next = "x4_scouts2" },
-        { text = "You hear more than you let on.", next = "x4_scouts2" },
+        { text = "You hear more than you let on.", next = "BACK", reply = "A scout who talks is a scout who's guessing. I listen, and I keep my guesses to myself." },
         { text = "I'll keep clear of the peak. Something else.", next = "BACK" },
       },
     },
@@ -520,7 +520,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever met them there?", next = "x4_water2" },
-        { text = "A pig for an escort. That's something.", next = "x4_water2" },
+        { text = "A pig for an escort. That's something.", next = "BACK", reply = "He's a better guard than he looks, and he squeals long before anything gets close." },
         { text = "I'll leave you to the walk. Something else.", next = "BACK" },
       },
     },
@@ -683,7 +683,7 @@ P:NPC {
       },
       choices = {
         { text = "It growled?", next = "x4_cart2" },
-        { text = "Merchandise usually clinks.", next = "x4_cart2" },
+        { text = "Merchandise usually clinks.", next = "BACK", reply = "Jorb's merchandise does not clink. Jorb's merchandise growls, sometimes, and Jorb does not ask." },
         { text = "Best not to look, Jorb. Something else.", next = "BACK" },
       },
     },
@@ -843,7 +843,7 @@ P:NPC {
       },
       choices = {
         { text = "Will the Company come looking?", next = "x4_ratchet2" },
-        { text = "Gazlowe sounds like a fair boss.", next = "x4_ratchet2" },
+        { text = "Gazlowe sounds like a fair boss.", next = "BACK", reply = "Fair as a goblin gets, pal. He don't ask where you came from, so long as you pay your dues." },
         { text = "Keep your head down, then. Something else.", next = "BACK" },
       },
     },

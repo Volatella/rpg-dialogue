@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they do in the caves?", next = "x8_maz2" },
-        { text = "Watching dragons for fun. You're braver than most goblins.", next = "x8_maz2" },
+        { text = "Watching dragons for fun. You're braver than most goblins.", next = "BACK", reply = "Braver or dumber, sweetie, and my cousin votes dumber." },
         { text = "Admire them from afar. Ask you something else, Meggi.", next = "BACK" },
       },
     },

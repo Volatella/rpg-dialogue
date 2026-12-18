@@ -99,7 +99,7 @@ P:NPC {
         { id = "rg_default", text = "I asked him to come and live with my parents and me, here, in a city with walls and bread and a Cathedral. He swore he'd stay until he'd purged his home of orcs, and he wouldn't budge an inch, so we parted badly, and we've not spoken since." },
       },
       choices = {
-        { text = "Do you regret not going with him?", next = "argument" },
+        { text = "Why wouldn't you go with him?", next = "argument" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -885,7 +885,7 @@ P:NPC {
         { id = "bc_default", text = "Long and grey, and rough at the turning of the seasons, for the crew keep well wide of the Maelstrom, where the sea still churns from the Sundering. Bring something warm, and do not lean over the rail at night to look for lights in the water." },
       },
       choices = {
-        { text = "Lights in the water?", next = "sundering" },
+        { text = "The Sundering? When was that?", next = "sundering" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

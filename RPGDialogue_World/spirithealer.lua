@@ -2359,7 +2359,7 @@ P:Pool {
           text = "...I had not thought of it that way, and I will need to. You win, and do you know how rare that is? Do not answer, because you would only guess too low." },
       },
       choices = {
-        { text = "What do you get, for losing?", next = "own_file" },
+        { text = "Will you write this in your own file?", next = "own_file" },
         { text = "Let's talk about something else.", next = "talk" },
       },
     },

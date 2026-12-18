@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you fear it?", next = "w_rest2" },
-        { text = "They'll be glad to see you.", next = "w_rest2" },
+        { text = "They'll be glad to see you.", next = "BACK", reply = "I hope so. I have been gone from them a long time, even standing this close." },
       },
     },
     w_rest2 = {

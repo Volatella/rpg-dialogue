@@ -135,7 +135,7 @@ P:NPC {
           text = "Fell, yes, though not as Stormwind fell, if you'll pardon the distinction. We fell to orcs, which is a calamity; Lordaeron fell to its own prince, which is something else entirely, and one does wonder what sort of court raises an Arthas." },
       },
       choices = {
-        { text = "Any kingdom might raise an Arthas, my lord.", next = "hu_ello_2" },
+        { text = "Any kingdom might raise an Arthas, my lord.", next = "BACK", reply = "Perhaps, my dear, though I sit on a council of farmers in a haunted wood, so I'm hardly one to boast. Stormwind's line has held, mostly, and I thank the Light for it." },
         { text = "You think Stormwind's nobles are better men?", next = "hu_ello_2" },
       },
     },

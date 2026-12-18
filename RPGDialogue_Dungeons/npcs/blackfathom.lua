@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "They speak Darnassian?", next = "x6_naga2" },
-        { text = "Highborne, twisted by the sea. That's a dark tale.", next = "x6_naga2" },
+        { text = "Highborne, twisted by the sea. That's a dark tale.", next = "BACK", reply = "It is, and darker to hear. They still speak an old, cruel form of our tongue, like a voice from the bottom of a well." },
       },
     },
     x6_naga2 = {
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "w8_alone_a", text = "Since the last new moon, and before that with two companions who went deeper and did not return. I keep their packs beside my own, in case they find their way back, though I know in my heart they will not." } },
       choices = {
         { text = "Who were they?", next = "w8_alone2" },
-        { text = "You should come away from this place.", next = "w8_alone2" },
+        { text = "You should come away from this place.", next = "BACK", reply = "I will not leave until someone carries word of what my companions found, and if that someone is you, I will finally sleep." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

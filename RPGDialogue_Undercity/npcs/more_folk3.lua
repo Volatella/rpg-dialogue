@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Is Van Brunt's steel good?", next = "d2_forges2" },
-        { text = "A strong opinion of goblins.", next = "d2_forges2" },
+        { text = "A strong opinion of goblins.", next = "BACK", reply = "Strong, and earned. I've seen what a goblin blade does in a real fight, which is break." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "truth_1", text = "Then here it is. The swords are sound and a little soft, so they'll bend before they break, which is the right way round. The axes are better than they look. The daggers are poor, and you should buy those from Charles Seaton instead." } },
       choices = {
         { text = "You send customers to a rival?", next = "truth2" },
-        { text = "An honest merchant, in this city.", next = "truth2" },
+        { text = "An honest merchant, in this city.", next = "BACK", reply = "Honest enough, and it's cheaper than it sounds. A cheated customer never comes back." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -205,7 +205,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they come back?", next = "d2_stalk2" },
-        { text = "That takes nerve.", next = "d2_stalk2" },
+        { text = "That takes nerve.", next = "BACK", reply = "Less than you'd think. They're only dangerous to people who stare." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do?", next = "d2_worst2" },
-        { text = "He must have felt a fool.", next = "d2_worst2" },
+        { text = "He must have felt a fool.", next = "BACK", reply = "He did, poor lad, and the whole Bulwark watched him feel it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "fit_1", text = "Room at the shoulder and none at the waist. You should be able to touch your own back and draw a full breath, if you breathe. Most people buy too large, thinking it's comfortable, and then a blade finds the fold." } },
       choices = {
         { text = "And if it's too tight?", next = "fit2" },
-        { text = "That sounds like experience talking.", next = "fit2" },
+        { text = "That sounds like experience. What of armour bought too tight?", next = "fit2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -370,7 +370,7 @@ P:NPC {
       },
       choices = {
         { text = "Paladins, in the Undercity?", next = "d2_buyers2" },
-        { text = "The Bulwark must go through a lot of plate.", next = "d2_buyers2" },
+        { text = "The Bulwark must go through a lot of plate.", next = "BACK", reply = "It does, and Mr. Ellingson says every dent comes back with a story." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "Who was it made for?", next = "d2_heavy2" },
-        { text = "It sounds like a monument.", next = "d2_heavy2" },
+        { text = "It sounds like a monument.", next = "BACK", reply = "It does, rather, and I polish it like one." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -536,7 +536,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the old cleaver doing here?", next = "d2_mend2" },
-        { text = "Tough plate to hold that.", next = "d2_mend2" },
+        { text = "Tough plate to hold that.", next = "BACK", reply = "Tough, and still not tough enough. Plate buys time, and that's all it ever buys." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -702,7 +702,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you get them the fruit?", next = "d2_living2" },
-        { text = "The tauren are wise to ask.", next = "d2_living2" },
+        { text = "The tauren are wise to ask.", next = "BACK", reply = "Wiser than most, and they've never once bought something meant for a ghoul." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -721,7 +721,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the apothecaries ever turn any away?", next = "d2_meat2" },
-        { text = "A careful city, in its way.", next = "d2_meat2" },
+        { text = "A careful city, in its way.", next = "BACK", reply = "Careful when it suits the apothecaries, which is most of the time." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -868,7 +868,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever wonder?", next = "d2_demand2" },
-        { text = "Sounds exhausting.", next = "d2_demand2" },
+        { text = "Sounds exhausting.", next = "BACK", reply = "It is, but it pays, and the apothecaries never once dispute a bill." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -887,7 +887,7 @@ P:NPC {
       },
       choices = {
         { text = "And when it all runs out?", next = "d2_late2" },
-        { text = "You plan better than most.", next = "d2_late2" },
+        { text = "You plan better than most.", next = "BACK", reply = "I have to, because the goblins plan worse than anybody." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -937,7 +937,7 @@ P:NPC {
       lines = { { id = "read_1", text = "I can't help it. When the tailors buy black thread, there's been a loss at the Bulwark and the shrouds are being cut. When the smiths buy flux, someone's ordered arms. And when the apothecaries clear me out of vials, I simply stay in for a few days." } },
       choices = {
         { text = "What is the city making now?", next = "read2" },
-        { text = "You'd make a fine spy.", next = "read2" },
+        { text = "You'd make a fine spy.", next = "BACK", reply = "A spy wants to know things. I only want to know when to restock." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1033,7 +1033,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the dead even eat bread?", next = "d2_norman2" },
-        { text = "Norman sounds a decent sort.", next = "d2_norman2" },
+        { text = "Norman sounds a decent sort.", next = "BACK", reply = "Decent and fussy, which suits me, since his fussiness becomes my stock." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1102,7 +1102,7 @@ P:NPC {
       lines = { { id = "risen_1", text = "Somebody must. They come down the lift from Deathknell with grave dirt still on them and no notion what they want. I sit them on that crate and give them a candle and tell them where the bank is. It's not much, but it's a start." } },
       choices = {
         { text = "What do they ask you?", next = "risen2" },
-        { text = "That's kinder than this city's known for.", next = "risen2" },
+        { text = "That's kinder than this city's known for.", next = "BACK", reply = "Somebody sat me on a crate once. I'm only passing it along." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1383,7 +1383,7 @@ P:NPC {
       },
       choices = {
         { text = "What keeps him going?", next = "d2_hobb2" },
-        { text = "A man after your own heart.", next = "d2_hobb2" },
+        { text = "A man after your own heart.", next = "BACK", reply = "He is, and he'd deny it, and I'd deny it, and we'd both be lying." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1402,7 +1402,7 @@ P:NPC {
       },
       choices = {
         { text = "And if that fails?", next = "d2_worstcase2" },
-        { text = "That's grim planning.", next = "d2_worstcase2" },
+        { text = "That's grim planning.", next = "BACK", reply = "Grim planning is the only kind that's ever kept anyone fed." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1452,7 +1452,7 @@ P:NPC {
       lines = { { id = "worst_1", text = "I've grounds. I expected a good harvest the year of the plague, and I'd laid in nothing. I watched my neighbours starve behind their doors with coin in their fists. Since then I expect the worst, and I'm stocked for it, and I've not been caught out again." } },
       choices = {
         { text = "Does it never turn out better than you feared?", next = "worst2" },
-        { text = "That's a hard way to have learned it.", next = "worst2" },
+        { text = "That's a hard way to have learned it.", next = "BACK", reply = "It's the only way anyone learns it, I think." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1548,7 +1548,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it?", next = "d2_popular2" },
-        { text = "Blue might be a hard sell, here.", next = "d2_popular2" },
+        { text = "Blue might be a hard sell, here.", next = "BACK", reply = "Hard as stone, and I keep trying anyway, because it's lovely." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1567,7 +1567,7 @@ P:NPC {
       },
       choices = {
         { text = "And when the list gets shorter?", next = "d2_return2" },
-        { text = "You enjoy this work.", next = "d2_return2" },
+        { text = "You enjoy this work.", next = "BACK", reply = "I do, mostly, on the days the lists grow longer." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1617,7 +1617,7 @@ P:NPC {
       lines = { { id = "colours_1", text = "Every one. There's a company of deathguards who took black with a white hand. Four tailors' apprentices who chose violet and call themselves the Seamless. And a pack of orcs with a red axe on black, naturally. I keep a strip of each pinned in a book." } },
       choices = {
         { text = "What becomes of the book when a company ends?", next = "colours2" },
-        { text = "That's a great many strips of cloth.", next = "colours2" },
+        { text = "That's a great many strips of cloth.", next = "BACK", reply = "A great many, and I couldn't part with a single one." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1731,7 +1731,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones who don't?", next = "d2_drill2" },
-        { text = "Old habits, sergeant.", next = "d2_drill2" },
+        { text = "Old habits, sergeant.", next = "BACK", reply = "Old habits are the only ones that came through the grave with me." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1781,7 +1781,7 @@ P:NPC {
       lines = { { id = "soldier_1", text = "Thirty-one years. I carried a pike against the Horde, and then drilled farm boys for a peace that lasted about as long as a pair of boots. When the plague came they gave me a company of militia and told me to hold the Brill road." } },
       choices = {
         { text = "Did you hold it?", next = "soldier2" },
-        { text = "Militia against the Scourge is no fair fight.", next = "soldier2" },
+        { text = "Militia against the Scourge is no fair fight.", next = "BACK", reply = "None of it was fair, and the boys knew it, and they stood anyway." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1876,7 +1876,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of the Barovs?", next = "d2_house2" },
-        { text = "You speak fondly of nobles.", next = "d2_house2" },
+        { text = "You speak fondly of nobles.", next = "BACK", reply = "Of some nobles, and of their swords more than their manners." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1895,7 +1895,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you thought of moving to Brill?", next = "d2_taste2" },
-        { text = "You seem to manage, regardless.", next = "d2_taste2" },
+        { text = "You seem to manage, regardless.", next = "BACK", reply = "I manage, as a gentleman must, with a fresh cloth and a straight back." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1944,7 +1944,7 @@ P:NPC {
       lines = { { id = "history_1", text = "Naturally, and so it should. A sword that was at Blackrock Spire has been proved, in the old sense. Its owner trusted his life to it and was right to. A new blade from the forge is only a promise, and I have known a great many promises broken." } },
       choices = {
         { text = "How do you know the histories are true?", next = "history2" },
-        { text = "A dead man's crest is a grim ornament.", next = "history2" },
+        { text = "A dead man's crest is a grim ornament.", next = "BACK", reply = "Grim, but honest. A crest remembers a man when nobody else does." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2040,9 +2040,13 @@ P:NPC {
       },
       choices = {
         { text = "What was in the crate?", next = "d2_find2" },
-        { text = "You trust the goblins?", next = "d2_find2" },
+        { text = "You trust the goblins?", next = "sa_goblins" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
+    },
+    sa_goblins = {
+      lines = { { id = "sa_goblins_d", text = "I trust them to lie, which is its own kind of trust. Half of what they sell me never belonged to any warlord, and I don't mind, because the stories are what I'm really paying for." } },
+      choices = { { text = "Fair enough. Let me ask something else, Geoffrey.", next = "BACK" } },
     },
     d2_find2 = {
       lines = {
@@ -2059,7 +2063,7 @@ P:NPC {
       },
       choices = {
         { text = "Is Atwood all right?", next = "d2_odd2" },
-        { text = "Gnomes build strange things.", next = "d2_odd2" },
+        { text = "Gnomes build strange things.", next = "BACK", reply = "They do, and goblins sell them, which is worse." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2109,7 +2113,7 @@ P:NPC {
       lines = { { id = "strange_1", text = "Read a weapon rack and you can read a whole people. A dwarf fights in a tunnel, so his pick is short and has a spike behind. A troll fights in jungle, so his blade's curved for a draw cut through vines. Every piece answers a question." } },
       choices = {
         { text = "What does a Forsaken weapon say of us?", next = "strange2" },
-        { text = "You talk like a scholar, not a merchant.", next = "strange2" },
+        { text = "You talk like a scholar, not a merchant.", next = "BACK", reply = "Every blade is a book, if you know how to read it. I only sell the pages." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2209,7 +2213,7 @@ P:NPC {
       },
       choices = {
         { text = "Do any Forsaken stick with it?", next = "d2_buyers2" },
-        { text = "Trolls do love a loud noise.", next = "d2_buyers2" },
+        { text = "Trolls do love a loud noise.", next = "BACK", reply = "They do, and they pay in good coin, so I've learned to love it too." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2228,7 +2232,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the goblins apologise?", next = "d2_source2" },
-        { text = "Pickles, of all things.", next = "d2_source2" },
+        { text = "Pickles, of all things.", next = "BACK", reply = "Goblins think everything's funnier in a pickle crate, and they're not always wrong." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2374,7 +2378,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the ratio?", next = "d2_richard2" },
-        { text = "Every family has one like him.", next = "d2_richard2" },
+        { text = "Every family has one like him.", next = "BACK", reply = "Most families don't keep count, though. That's where I differ." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2393,7 +2397,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the apothecaries offer?", next = "d2_short2" },
-        { text = "Worgen eating charcoal burners. Grim.", next = "d2_short2" },
+        { text = "Worgen eating charcoal burners. Grim.", next = "BACK", reply = "Grim for them, and dear for us. Charcoal costs half again what it did." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2443,7 +2447,7 @@ P:NPC {
       lines = { { id = "brothers_1", text = "Cousins. There's Richard as well, who does nothing in particular and does it near the forge. James and I shared a smithy in life, the same way. He'd make a thing and forget to charge for it, and I'd go round a week later with the bill." } },
       choices = {
         { text = "And he never minded?", next = "brothers2" },
-        { text = "Every craftsman needs someone to send the bill.", next = "brothers2" },
+        { text = "Every craftsman needs someone to send the bill.", next = "BACK", reply = "Every one I've ever met, and James more than most." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2540,7 +2544,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever think of going back?", next = "d2_alterac2" },
-        { text = "Twelve years is a long time underground.", next = "d2_alterac2" },
+        { text = "Twelve years is a long time underground.", next = "BACK", reply = "Not for a miner, it isn't. We'd have stayed twelve more if the ogres had let us." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2559,7 +2563,7 @@ P:NPC {
       },
       choices = {
         { text = "No idea who lit it?", next = "d2_found2" },
-        { text = "I'd have bricked it up too.", next = "d2_found2" },
+        { text = "I'd have bricked it up too.", next = "BACK", reply = "Anyone sensible would, and Brom's the most sensible man I know." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2725,7 +2729,7 @@ P:NPC {
       },
       choices = {
         { text = "Who won it?", next = "d2_big2" },
-        { text = "A Scarlet's armour, for sale. Fitting.", next = "d2_big2" },
+        { text = "A Scarlet's armour, for sale. Fitting.", next = "BACK", reply = "Fitting indeed, and the hall thought so too. I've rarely heard bidding so cheerful." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2936,7 +2940,7 @@ P:NPC {
     hurry = {
       lines = { { id = "hurry_1", text = "That's exactly the mistake. Everyone down here thinks forever means there's no rush, so nothing gets done, and the city silts up. I decided when I woke that I'd treat every day as if it were short. Somebody has to keep the pace." } },
       choices = {
-        { text = "That's a discipline, in its way.", next = "hurry2" },
+        { text = "That's a discipline, in its way.", next = "BACK", reply = "It's the only habit that survived the grave. Everything else I had to learn again." },
         { text = "What was your trade before?", next = "hurry2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3198,7 +3202,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of her?", next = "d2_writ2" },
-        { text = "You still followed the law.", next = "d2_writ2" },
+        { text = "You still followed the law.", next = "BACK", reply = "I did, and I carried her chair out myself. The law asked the first and nothing more." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -3217,7 +3221,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever found an error?", next = "d2_books2" },
-        { text = "That's a great deal of work.", next = "d2_books2" },
+        { text = "That's a great deal of work.", next = "BACK", reply = "It is, and it's the only work in this hall that nobody can sing their way through." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3380,7 +3384,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he ever come back?", next = "d2_fav2" },
-        { text = "Strange things please you.", next = "d2_fav2" },
+        { text = "Strange things please you.", next = "BACK", reply = "Strange things sell, and that pleases me most of all." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -3543,7 +3547,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the best thing in there?", next = "d2_hoard2" },
-        { text = "Your secret's safe.", next = "d2_hoard2" },
+        { text = "Your secret's safe.", next = "BACK", reply = "I know it is, or I'd never have let it slip. Mostly I know it." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3755,7 +3759,7 @@ P:NPC {
       lines = { { id = "book_1", text = "Every sale across my stand since I opened it. The date, the lot, the price. Copper bars, linen bolts, peacebloom by the stack. I'm on the fourth volume. It's very dull, line by line, and when you turn the pages quickly it's the history of the war." } },
       choices = {
         { text = "How is it the history of the war?", next = "book2" },
-        { text = "That's a strange thing to keep.", next = "book2" },
+        { text = "That's a strange thing to keep.", next = "BACK", reply = "Strange to you, perhaps. To me it's the only honest history this city has." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

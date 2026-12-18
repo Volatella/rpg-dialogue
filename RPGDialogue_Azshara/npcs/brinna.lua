@@ -146,7 +146,7 @@ P:NPC {
       },
       choices = {
         { text = "Which half?", next = "w_came2" },
-        { text = "I'm sorry about your sister.", next = "w_came2" },
+        { text = "I'm sorry about your sister.", next = "BACK", reply = "Thank you. She'd have laughed at me for making a posting out of grief, and she'd have been right." },
       },
     },
     w_came2 = {

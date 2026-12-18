@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "w8_frg_a", text = "The forges, aye, for there's no fire on this world hotter than the one under Shadowforge City. The Emperor, no, and the things that walk out of the Firelord's hall, never in this life." } },
       choices = {
         { text = "Could the Brotherhood build its own forge?", next = "w8_frg2" },
-        { text = "A forge is only as good as its master.", next = "w8_frg2" },
+        { text = "Why risk coming down here to trade?", next = "w8_frg2" },
         { text = "I'm a blacksmith. What makes Dark Iron fire different?", next = "w8_frg2", when = { profession = "Blacksmithing" } },
         { text = "I'd like to talk about something else, Lokhtos.", next = "BACK" },
       },
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "lkb_1", text = "Strange is the kindest word for it. Ye've Private Rocknot, who'd drink the barrels dry if Plugger let him, a goblin called Ribbly hidin' from his own family, and the Emperor's guards, who come in for the thunderbrew an' leave wi' no memory o' the evening." } },
       choices = {
         { text = "Why is Ribbly hiding from his family?", next = "lk_bar2" },
-        { text = "Drunk guards make poor watchmen. Clever of you.", next = "lk_bar2" },
+        { text = "Drunk guards make poor watchmen. Clever of you.", next = "BACK", reply = "Clever's the job, friend. Nobody hears a bargain bein' struck in a room where Rocknot's singin'." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Moira know you carry his ring?", next = "x6_magni2" },
-        { text = "A father's grief. That's a heavy charge.", next = "x6_magni2" },
+        { text = "A father's grief. That's a heavy charge.", next = "BACK", reply = "Heavy enough tae bend a stronger back than mine. I showed Moira the ring, an' the Dark Irons took it off me with my boots." },
       },
     },
     x6_magni2 = {
@@ -456,7 +456,7 @@ P:NPC {
       lines = { { id = "w8_str_a", text = "Drill, every morning, in a cell three paces wide, and a prayer every night for the men I brought into these mountains. A soldier's body follows his habits, and I'll not give the Dark Irons the satisfaction of watching me go soft." } },
       choices = {
         { text = "Do the others in the cells drill with you?", next = "w8_str2" },
-        { text = "That's real discipline, Marshal.", next = "w8_str2" },
+        { text = "That's real discipline, Marshal.", next = "BACK", reply = "It's all a man has in a cell, friend. Tobias drills with me when I shout through the wall, and that's discipline enough for two." },
         { text = "I'm a warrior. Stormwind trains its soldiers well.", next = "w8_str2", when = { class = "WARRIOR" } },
         { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
@@ -590,7 +590,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you truly kill him?", next = "x6_windsor2" },
-        { text = "Honour finds strange friends in a prison.", next = "x6_windsor2" },
+        { text = "Honour finds strange friends in a prison.", next = "BACK", reply = "It does, and I respect the human for it. But if the warchief commanded it, I would still kill him, quickly and with respect." },
       },
     },
     x6_windsor2 = {
@@ -800,7 +800,7 @@ P:NPC {
       },
       choices = {
         { text = "You saw the Firelord rise?", next = "x6_death2" },
-        { text = "You died in your own forge. That's cruel.", next = "x6_death2" },
+        { text = "You died in your own forge. That's cruel.", next = "BACK", reply = "Cruel, and fitting, for I laid every stone of that forge for the Emperor who killed me in it." },
       },
     },
     x6_death2 = {
@@ -967,7 +967,7 @@ P:NPC {
       },
       choices = {
         { text = "And what do you do with what you hear?", next = "x6_ways2" },
-        { text = "So you're a spy as much as a hostess.", next = "x6_ways2" },
+        { text = "So you're a spy as much as a hostess.", next = "BACK", reply = "A spy goes looking, love, and a hostess only listens. I keep what walks up to my bar, and I'll not say more with this many ears about." },
       },
     },
     x6_ways2 = {
@@ -1141,7 +1141,7 @@ P:NPC {
       },
       choices = {
         { text = "Can any dwarf learn to throw them?", next = "x6_fight2" },
-        { text = "Half aim, half gryphon. That's a partnership.", next = "x6_fight2" },
+        { text = "Half aim, half gryphon. That's a partnership.", next = "BACK", reply = "Aye, an' the gryphon's the better half, though dinnae tell him I said so. Twenty years it takes, an' a beast who'll put up wi' ye." },
       },
     },
     x6_fight2 = {
@@ -1159,7 +1159,7 @@ P:NPC {
       },
       choices = {
         { text = "Will Grimbald have a mark too?", next = "x6_tattoos2" },
-        { text = "A whole life written on your arms.", next = "x6_tattoos2" },
+        { text = "A whole life written on your arms.", next = "BACK", reply = "Aye, every friend an' every fight, an' there's room left for Grimbald's mark, if I get out o' here." },
       },
     },
     x6_tattoos2 = {
@@ -1306,7 +1306,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still think so?", next = "x6_marshal2" },
-        { text = "He blames himself for your company.", next = "x6_marshal2" },
+        { text = "He blames himself for your company.", next = "BACK", reply = "He does, though it's what a man does in the cell after that tells you who he is. He's held us together with nothing but his voice through a wall." },
       },
     },
     x6_marshal2 = {
@@ -1599,7 +1599,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Fireguts miss you?", next = "x6_firegut2" },
-        { text = "Standing and hitting. Simple work.", next = "x6_firegut2" },
+        { text = "Standing and hitting. Simple work.", next = "BACK", reply = "Simple, yes, little one, and Ograbisi is very good at simple. The Fireguts liked him for it, as much as Fireguts like anybody." },
       },
     },
     x6_firegut2 = {
@@ -1633,7 +1633,7 @@ P:NPC {
       lines = { { id = "w8_time_a", text = "Ograbisi counts the bars, and there are nine, and then he counts them again in case one ran away. Then he sleeps, and then he dreams of goat, and then he wakes up and there is only gruel." } },
       choices = {
         { text = "Do you ever talk to Jaz?", next = "w8_time2" },
-        { text = "Nine bars. That's a lot of counting.", next = "w8_time2" },
+        { text = "Nine bars. That's a lot of counting.", next = "BACK", reply = "Ograbisi counts them every morning, and some mornings there are ten. Counting keeps Ograbisi clever." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1754,7 +1754,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the dead look like, up close?", next = "x6_scourge2" },
-        { text = "Burning the dead must haunt you.", next = "x6_scourge2" },
+        { text = "Burning the dead must haunt you.", next = "BACK", reply = "It does, stranger, every night. I knew the miller's face when I put the torch to him, and the Light gave me the strength to do it anyway." },
       },
     },
     x6_scourge2 = {
@@ -1789,7 +1789,7 @@ P:NPC {
       lines = { { id = "w8_win_a", text = "Uther the Lightbringer, with his hammer raised and the sun behind him, and the light through it used to fall on the altar like water. The plague came through the village before the harvest, and the window was the only thing left standing when we burned the rest." } },
       choices = {
         { text = "You burned your own village?", next = "w8_win2" },
-        { text = "Uther would grieve at what the Crusade has become.", next = "w8_win2" },
+        { text = "Uther would grieve at what the Crusade has become.", next = "BACK", reply = "You may say what you like about Uther and the Crusade, stranger, but you did not stand in that orchard with a torch, and I did." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

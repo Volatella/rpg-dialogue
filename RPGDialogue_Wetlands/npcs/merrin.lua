@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "What's your guess, then?", next = "x6_bones2" },
-        { text = "Ten years of arguing. Sounds like the League.", next = "x6_bones2", fx = { trait = { witty = 1 } } },
+        { text = "Ten years of League arguing. What's your own guess, then?", next = "x6_bones2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_bones2 = {
@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "How do the runners get past the raptors?", next = "x6_supplies2" },
-        { text = "The League will pay it. Eventually.", next = "x6_supplies2" },
+        { text = "The League will pay it. Eventually.", next = "BACK", reply = "Eventually's a long word in the League, an' the diggers eat every day." },
       },
     },
     x6_supplies2 = {
@@ -73,7 +73,7 @@ P:NPC {
       lines = { { id = "w8_rdg_a", text = "Ormer an' Prospector Whelgar, a few diggers wi' raptor bites, an' a lad wi' a red beard who's braver than he's wise. We keep a fire low behind the rocks an' a lookout on the slope, an' we take turns sleepin' when the raptors let us." } },
       choices = {
         { text = "How do you keep the diggers' spirits up?", next = "w8_rdg2" },
-        { text = "You should all go back to Menethil.", next = "w8_rdg2" },
+        { text = "You should all go back to Menethil.", next = "BACK", reply = "An' leave the bones tae the raptors? Nae chance. We'll hold till the work's done." },
         { text = "I have another question for you, Merrin.", next = "BACK" },
       },
     },

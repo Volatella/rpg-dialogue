@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "So you planned it that way?", next = "q4_partner2" },
-        { text = "He seems to enjoy the work more than you.", next = "q4_partner2" },
+        { text = "He seems to enjoy the work more than you.", next = "BACK", reply = "He enjoys the tally more than the work. He's ahead by eleven this year, an' I'm the one who writes the reports, which he never mentions." },
       },
     },
     q4_partner2 = {
@@ -508,8 +508,14 @@ P:NPC {
       },
       choices = {
         { text = "A whole ram? How?", next = "q4_steal2" },
-        { text = "Who would buy a stolen ram?", next = "q4_steal2" },
+        { text = "Who would buy a stolen ram?", next = "sa_ram" },
       },
+    },
+    sa_ram = {
+      lines = {
+        { id = "sa_ram_a", text = "Nobody, which is the daft part. Every ram in the Military Ward has its mark burned intae the horn, an' any stable-master from here tae Thelsamar would know it on sight." },
+      },
+      choices = { { text = "A foolish thief, then.", next = "BACK" } },
     },
     q4_steal2 = {
       lines = {

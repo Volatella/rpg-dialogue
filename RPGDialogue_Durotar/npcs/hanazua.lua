@@ -38,7 +38,7 @@ P:NPC {
       lines = { { id = "w2fo_default", text = "De recruits, mon, when Gornek remembers to send dem. One of dem, a little orc girl wit' a big axe, brings me boar meat every evenin' an' sits wit' me while I eat it, an' she asks me how it felt when de claw went in." } },
       choices = {
         { text = "What do you tell her?", next = "w2food2" },
-        { text = "A strange question to ask a wounded troll.", next = "w2food2" },
+        { text = "A strange question to ask a wounded troll.", next = "BACK", reply = "Strange, maybe, mon, but she be de only one who ever asked it honest." },
         { text = "Can we turn to something else, Hana'zua?", next = "BACK" },
       },
     },

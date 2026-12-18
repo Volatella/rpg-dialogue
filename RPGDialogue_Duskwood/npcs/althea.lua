@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "How do your watchers bear it?", next = "hu_alt_2" },
-        { text = "Stormwind should have learned from the north.", next = "hu_alt_2" },
+        { text = "Stormwind should have learned from the north.", next = "BACK", reply = "It should have, and the watchers who came down from Lordaeron say so every night. Stormwind listens to them about as well as it listens to me." },
       },
     },
     hu_alt_2 = {

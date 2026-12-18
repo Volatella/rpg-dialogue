@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "w9_brig_d", text = "Rarely. The dwarves have their own smiths outside Hive'Zora, and they would sooner wear a dent home than let a tauren put a hammer to Ironforge steel. Once, though, a rifleman came in with his breastplate split down the middle and no smith left alive in his camp." } },
       choices = {
         { text = "Did you fix it?", next = "w9_brig2" },
-        { text = "Dwarves are proud about their steel.", next = "w9_brig2" },
+        { text = "Dwarves are proud about their steel.", next = "BACK", reply = "Proud, and rightly. Their steel is good, if a little stubborn, like them." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -111,7 +111,7 @@ P:NPC {
       lines = { { id = "fa_default", text = "He was a hunter of the Mulgore plains, and he could read a kill the way an elder reads the stars. He used to say the spear only tells you what you did, but the wound tells you what the beast was doing. I bring that to the anvil, and it has served me well." } },
       choices = {
         { text = "What does a broken strap tell you?", next = "father2" },
-        { text = "So a smith is a kind of hunter.", next = "father2" },
+        { text = "So a smith is a kind of hunter.", next = "BACK", reply = "A kind of tracker, at least. Every broken strap leaves a trail." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -123,7 +123,7 @@ P:NPC {
       lines = { { id = "gt_default", text = "Everything, all at once. A giant's fist doesn't dent armor, it folds it, and I've had soldiers carried in with their breastplates bent around them like a kodo's hide around a frame. Usually I have to cut the plate off before the druids can get at the wounds." } },
       choices = {
         { text = "Where do the giants come from?", next = "giants2" },
-        { text = "Then it's better not to be hit at all.", next = "giants2" },
+        { text = "Then it's better not to be hit at all.", next = "BACK", reply = "Much better, and I tell every soldier so, and they are hit anyway." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

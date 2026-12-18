@@ -567,8 +567,8 @@ P:NPC {
       big = true,
       lines = { { id = "c_default", text = "Gnomish, obviously, but I'm a gnome, so you shouldn't trust me. Goblin engineering is louder and gets results faster, and gnomish engineering is cleverer and occasionally turns you into a chicken. Membership is permanent either way, so think hard." } },
       choices = {
-        { text = "Cleverness over noise, so gnomish.", next = "choice_more", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Results are results, so goblin.", next = "choice_more", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Cleverness over noise, so gnomish, chickens and all.", next = "choice_more", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Results are results, so goblin. No chickens for me.", next = "choice_more", fx = { affinity = -1, align = { order = -1 } } },
         { text = "A chicken?", next = "choice_more", fx = { trait = { curious = 1 } } },
       },
     },
@@ -785,8 +785,8 @@ P:NPC {
         { id = "xom_default", text = "Aye, I did, an' they were the finest human masons I ever cut stone beside. The nobles signed for the work an' then forgot their own signatures, an' some o' the lads went west in masks over it, an' I'll no' pretend I didnae understand why." },
       },
       choices = {
-        { text = "The nobles owe them still. Nobody's ever made them pay.", next = "xorig_mason2", fx = { align = { order = -1 } } },
-        { text = "Understanding is one thing. The Defias are murderers now.", next = "xorig_mason2", fx = { align = { order = 1 } } },
+        { text = "The nobles owe them still, and your masons too, I'd wager.", next = "xorig_mason2", fx = { align = { order = -1 } } },
+        { text = "Understanding is one thing. The Defias are murderers, paid or not.", next = "xorig_mason2", fx = { align = { order = 1 } } },
         { text = "Did Ironforge's masons ever get paid?", next = "xorig_mason2" },
       },
     },

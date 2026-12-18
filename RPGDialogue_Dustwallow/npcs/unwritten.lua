@@ -1365,7 +1365,7 @@ P:NPC {
       lines = { { id = "x7_rise_l", text = "You ask a drake about ambition? Every black drake would sit nearer to the throne, mortal, and every one of us knows how little space there is beside it." } },
       choices = {
         { text = "What stands in your way?", next = "x7_rise2" },
-        { text = "Then you are only a servant with wings.", next = "x7_rise2" },
+        { text = "Then you are only a servant with wings.", next = "BACK", reply = "A servant who waits, mortal, and I am very, very good at waiting. A drake who reaches too far is eaten by his betters." },
         { text = "Let us speak of something else.", next = "BACK" },
       },
     },

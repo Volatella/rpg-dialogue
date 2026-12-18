@@ -739,7 +739,7 @@ P:NPC {
         { id = "dwcc_default", text = "No, it wasnae, an' ye're braver than most o' my senators tae say so tae my face. We won the mountain an' lost two thirds o' our people tae exile an' hatred, an' we're still payin' for it in every Dark Iron raid on the Loch Modan roads." },
       },
       choices = {
-        { text = "Then perhaps the debt can be paid down, my king.", next = "dw_wild" },
+        { text = "What became of the Wildhammer, my king?", next = "dw_wild" },
         { text = "I had something else on my mind, my king.", next = "BACK" },
       },
     },

@@ -264,7 +264,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to him?", next = "camps_old_fate" },
-        { text = "So they were people, after all.", next = "camps_old_fate", fx = { affinity = 1 } },
+        { text = "So they were people, after all. I hope he fared well.", next = "camps_old_fate", fx = { affinity = 1 } },
       },
     },
     camps_old_fate = {

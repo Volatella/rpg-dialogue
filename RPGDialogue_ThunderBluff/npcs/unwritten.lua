@@ -326,7 +326,7 @@ P:NPC {
     x7_carve = {
       lines = { { id = "x7_carve_l", text = "The Winterhoof paint their totems for anyone who walks past, and sell them to orcs for coin. A Grimtotem totem is carved for the ones who came before, and it is not a thing for strangers to stare at." } },
       choices = {
-        { text = "Surely sharing your craft honours your ancestors.", next = "x7_carve2" },
+        { text = "Surely sharing your craft honours your ancestors.", next = "BACK", reply = "Sharing it is how the Winterhoof forget it. They paint over what should be cut deep, and the young forget faster for it." },
         { text = "What would a stranger see in one?", next = "x7_carve2" },
         { text = "Fair enough. Something else.", next = "BACK" },
       },

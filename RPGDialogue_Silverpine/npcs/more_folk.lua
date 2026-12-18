@@ -254,7 +254,7 @@ P:NPC {
       },
       choices = {
         { text = "Can mail be made to stand up to claws?", next = "d2_break2" },
-        { text = "Claws are a poor reason to blame the smith.", next = "d2_break2" },
+        { text = "Claws are a poor reason to blame the smith.", next = "BACK", reply = "Then tell the quartermaster. Riveted rings would stand against claws, but the Undercity sends us butted ones by the cartload, because four shirts is a larger number than one." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
       },
       choices = {
         { text = "The staff came from Shadowfang?", next = "d2_render2" },
-        { text = "That sounds like a dangerous hobby.", next = "d2_render2" },
+        { text = "That sounds like a dangerous hobby.", next = "BACK", reply = "It is, which is why I render what I'm brought instead of keeping it. The worst was a staff from under Shadowfang's walls, made by someone who studied the wrong books at Dalaran." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -448,7 +448,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever go down to the Sepulcher?", next = "d2_camp2" },
-        { text = "It sounds lonely.", next = "d2_camp2" },
+        { text = "It sounds lonely.", next = "BACK", reply = "Lonely suits the dead. Once a month I go down to the Sepulcher to sell what I've rendered, and the news is always the same." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -593,7 +593,7 @@ P:NPC {
       },
       choices = {
         { text = "You've gone after it?", next = "d2_deep2" },
-        { text = "A shadow under the boat is enough for me.", next = "d2_deep2" },
+        { text = "A shadow under the boat is enough for me.", next = "BACK", reply = "Wise man. I went after it once, and it cost me my good rod and very nearly the boat, so I've stopped laughing at the old ferrymen." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -612,7 +612,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Deathguard don't protect you?", next = "d2_small2" },
-        { text = "Smart. Nobody raids a poor man.", next = "d2_small2" },
+        { text = "Smart. Nobody raids a poor man.", next = "BACK", reply = "Nobody bothers, anyway, and the Deathguard least of all. On Hadrec's list a fisherman's dock comes somewhere after the bats and before the latrines." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

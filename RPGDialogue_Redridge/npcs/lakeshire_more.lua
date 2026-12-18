@@ -433,7 +433,7 @@ P:NPC {
       lines = { { id = "gn_default", text = "Gnomes build cleverer locks, which isn't the same thing; a clever lock has a clever flaw, and I've opened plenty. Show me one of yours sometime and I'll prove it." } },
       choices = {
         { text = "My locks don't have flaws.", next = "BACK", fx = { trait = { stern = 1 } } },
-        { text = "Then teach me the flaw.", next = "teach", fx = { affinity = 1 } },
+        { text = "Do you teach that sort of thing? Then teach me the flaw.", next = "teach", fx = { affinity = 1 } },
       },
     },
   },

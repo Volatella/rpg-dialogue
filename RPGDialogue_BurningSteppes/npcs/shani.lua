@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "How did the ogre come by it?", next = "x8_ring2" },
-        { text = "A crooked ring carved with love. That's the best kind.", next = "x8_ring2" },
+        { text = "A crooked ring carved with love. That's the best kind.", next = "BACK", reply = "It be de best kind, mon. Thal'trak carved it wit' his own hands, an' it never sat straight." },
       },
     },
     x8_ring2 = {
@@ -99,7 +99,7 @@ P:NPC {
       lines = { { id = "w9_met_d", text = "He tried to scout a ridge I was already scoutin', mon, and he was so loud dat I had to knock him down to keep de ogres from hearin'. He looked up at me from de dirt and asked me to marry him, and I said only if he learned to walk quiet." } },
       choices = {
         { text = "Did he learn?", next = "w9_met2" },
-        { text = "That's a fine story.", next = "w9_met2" },
+        { text = "That's a fine story.", next = "BACK", reply = "It be a true one, mon, an' dat be better than fine." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

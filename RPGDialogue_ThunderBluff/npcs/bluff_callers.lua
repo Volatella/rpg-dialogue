@@ -203,7 +203,7 @@ P:NPC {
       lines = { { id = "x7_source_l", text = "From Tal's wind riders, mostly, who carry the letters in from the Crossroads and Orgrimmar. I meet every flight at the High Rise, and the riders have learned that if they tell me first, they won't be asked the same thing a hundred times on the way to the inn." } },
       choices = {
         { text = "Do you ever get the news wrong?", next = "x7_source2" },
-        { text = "So you're the riders' shield against questions.", next = "x7_source2" },
+        { text = "So you're the riders' shield against questions.", next = "BACK", reply = "Their shield, and their echo! I got it wrong only once, when a quilboar raid became the fall of the Crossroads, and the elders made me run every rise again with the truth." },
         { text = "Never mind where it comes from.", next = "BACK" },
       },
     },

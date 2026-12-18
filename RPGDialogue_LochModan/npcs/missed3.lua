@@ -245,7 +245,7 @@ P:NPC {
       },
       choices = {
         { text = "You've learned to read their signals? Does Rockgar know?", next = "x6_watch2" },
-        { text = "That's a sharp eye, to pick it out over four years.", next = "x6_watch2" },
+        { text = "That's a sharp eye, to pick it out over four years.", next = "BACK", reply = "Sharp or stubborn, it's the same eye. Four years is a long time tae watch smoke." },
       },
     },
     x6_watch2 = {
@@ -415,7 +415,7 @@ P:NPC {
       },
       choices = {
         { text = "Who takes the difference, do you think?", next = "x6_supply2" },
-        { text = "Six days between carts is a long time to wait.", next = "x6_supply2" },
+        { text = "Six days between carts is a long time to wait.", next = "BACK", reply = "Long, an' the cart's always lighter than the list says it should be." },
       },
     },
     x6_supply2 = {
@@ -737,7 +737,7 @@ P:NPC {
       },
       choices = {
         { text = "What would they be burning?", next = "x6_wind2" },
-        { text = "Ash in the wind. You've a nose like a hound.", next = "x6_wind2" },
+        { text = "Ash in the wind. You've a nose like a hound.", next = "BACK", reply = "Twenty years o' Algaz wind will give ye one, whether ye want it or no'." },
       },
     },
     x6_wind2 = {
@@ -929,7 +929,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn marks? From dragons?", next = "x6_pass2" },
-        { text = "Sealing it must have saved Ironforge.", next = "x6_pass2" },
+        { text = "Sealing it must have saved Ironforge.", next = "BACK", reply = "It did, an' the gate still wears the burn marks tae prove it." },
       },
     },
     x6_pass2 = {
@@ -1082,7 +1082,7 @@ P:NPC {
       },
       choices = {
         { text = "Never once? Not even the day of the axe?", next = "x6_kit2" },
-        { text = "A whistle you're too proud to blow. Fitting.", next = "x6_kit2" },
+        { text = "A whistle you're too proud to blow. Fitting.", next = "BACK", reply = "Proud, aye, an' still breathin', so the whistle can wait." },
       },
     },
     x6_kit2 = {
@@ -1109,7 +1109,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever gone in to look?", next = "x6_tunnels2" },
-        { text = "A swept floor is a strange thing to fear.", next = "x6_tunnels2" },
+        { text = "A swept floor is a strange thing to fear.", next = "BACK", reply = "No' when it's orcs doin' the sweepin'. Orcs dinnae tidy for guests." },
       },
     },
     x6_tunnels2 = {
@@ -1259,7 +1259,7 @@ P:NPC {
       },
       choices = {
         { text = "What moves in the reeds, out there?", next = "x6_far2" },
-        { text = "Frogs as sentries. That's clever.", next = "x6_far2" },
+        { text = "Frogs as sentries. That's clever.", next = "BACK", reply = "Cheaper than a Mountaineer, an' they never fall asleep on watch." },
       },
     },
     x6_far2 = {
@@ -1447,7 +1447,7 @@ P:NPC {
       },
       choices = {
         { text = "And do they answer?", next = "x6_speak2" },
-        { text = "That's a gentle thing to do for them.", next = "x6_speak2" },
+        { text = "That's a gentle thing to do for them.", next = "BACK", reply = "Gentle, or daft. They'd have done the same for me." },
       },
     },
     x6_speak2 = {
@@ -1623,7 +1623,7 @@ P:NPC {
         { id = "x6_watch_l0", text = "Naarh by the statues, who talks tae them, an' Kalmir out on the valley floor, who talks tae the mud, an' Captain Rugelfuss in the tower, who talks tae us when he must. It's a lively company, as ye can tell." },
       },
       choices = {
-        { text = "You're a hard man to please, Tyraw.", next = "x6_watch2" },
+        { text = "You're a hard man to please, Tyraw.", next = "BACK", reply = "I am, an' the troggs havenae pleased me yet either." },
         { text = "Is Rugelfuss a good captain, at least?", next = "x6_watch2" },
       },
     },
@@ -1781,7 +1781,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right. How did you see the pack?", next = "x6_mine2" },
-        { text = "I could have been walking that way to fool you.", next = "x6_mine2", fx = { trait = { witty = 1 } } },
+        { text = "Maybe I walked that way to fool you. How'd you see the pack?", next = "x6_mine2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_mine2 = {
@@ -1799,7 +1799,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the clearest reading you ever had?", next = "x6_rain2" },
-        { text = "Before dawn, every time it rains? That's devotion.", next = "x6_rain2" },
+        { text = "Before dawn, every time it rains? That's devotion.", next = "BACK", reply = "Devotion, or a bad habit. Either way, the mud doesnae wait." },
       },
     },
     x6_rain2 = {
@@ -1951,7 +1951,7 @@ P:NPC {
       },
       choices = {
         { text = "You fell in a ditch and still won?", next = "x6_times2" },
-        { text = "A rifle stock is a strange place for a diary.", next = "x6_times2" },
+        { text = "A rifle stock is a strange place for a diary.", next = "BACK", reply = "The rifle goes everywhere I go, so it's the one place the marks cannae get lost." },
       },
     },
     x6_times2 = {
@@ -2119,7 +2119,7 @@ P:NPC {
       },
       choices = {
         { text = "Where were they bound?", next = "x6_newcomer2" },
-        { text = "Refugees from the fall. That must have been hard to see.", next = "x6_newcomer2" },
+        { text = "Refugees from the fall. That must have been hard to see.", next = "BACK", reply = "Hard tae see, an' harder for them. I carried what I could." },
       },
     },
     x6_newcomer2 = {

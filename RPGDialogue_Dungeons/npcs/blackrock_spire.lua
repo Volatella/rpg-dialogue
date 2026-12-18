@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "And what if I fail you?", next = "x6_trust2" },
-        { text = "Hands for hire. I've been called worse.", next = "x6_trust2" },
+        { text = "Hands for hire. I've been called worse.", next = "BACK", reply = "Worse, and truer, I expect. Fail me, and you will die here, and I will wait for the next pair of hands." },
       },
     },
     x6_trust2 = {
@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "w8_move_a", text = "Carefully, mortal, and as something smaller than I am, and never in the same hall twice in a day. The orcs see only another stranger, and the dragonspawn do not look at strangers at all." } },
       choices = {
         { text = "Something smaller than you are?", next = "w8_move2" },
-        { text = "You could teach me that trick.", next = "w8_move2" },
+        { text = "You could teach me that trick.", next = "BACK", reply = "No, mortal, and do not ask what I am beneath it. Be useful to me, and in time you may learn more of who I am." },
         { text = "Let's speak of something else, Vaelan.", next = "BACK" },
       },
     },
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you keep the ring?", next = "x6_stomach2" },
-        { text = "A saddle? It ate a mount?", next = "x6_stomach2" },
+        { text = "What became of the saddle?", next = "x6_stomach2" },
       },
     },
     x6_stomach2 = {

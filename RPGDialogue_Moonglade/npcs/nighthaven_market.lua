@@ -135,8 +135,14 @@ P:NPC {
       },
       choices = {
         { text = "He knelt for you?", next = "w_hard2" },
-        { text = "Horns that wide?", next = "w_hard2" },
+        { text = "Horns that wide?", next = "sa_horns" },
       },
+    },
+    sa_horns = {
+      lines = {
+        { id = "sa_horns_a", text = "Wider, if anything, for I was being polite. Tauren horns were never made with hoods in mind, and every pattern I drew either caught on the tips or sat on his brow like a grain sack." },
+      },
+      choices = { { text = "I can picture it.", next = "BACK" } },
     },
     w_hard2 = {
       lines = {

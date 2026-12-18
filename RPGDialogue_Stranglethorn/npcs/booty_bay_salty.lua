@@ -804,7 +804,7 @@ P:NPC {
     x7_cure = {
       lines = { { id = "x7_cure_l", text = "Antivenom for the jungle spiders and the snakes, and it sells nearly as well as the poison, which tells you something about Booty Bay. A man who buys one often buys the other, and I don't ask which he's planning to use first." } },
       choices = {
-        { text = "So you profit from both sides of the bite.", next = "x7_cure2" },
+        { text = "So you profit from both sides of the bite.", next = "BACK", reply = "I do, friend, and I sleep fine. In Booty Bay a man who sells only half of anything goes hungry." },
         { text = "Who makes the better antivenom around here?", next = "x7_cure2" },
         { text = "Let me ask something else.", next = "BACK" },
       },

@@ -252,8 +252,8 @@ P:NPC {
       big = true,
       lines = { { id = "ma_default", text = "The commander hasn't enough men to spare so far from Darkshire, and Stormwind sends us letters instead of soldiers. I hate to ask strangers to fight our battles, but I'd hate it more to leave the battles unfought." } },
       choices = {
-        { text = "Stormwind owes you better. They should send help.", next = "ma_more", fx = { align = { order = -1 } } },
-        { text = "Stormwind has its reasons. Hold the line.", next = "ma_more", fx = { align = { order = 1 } } },
+        { text = "Stormwind owes you better. They should send help.", next = "ma_more", reply = "I've written to them, friend, and they wrote back about the cost of it.", fx = { align = { order = -1 } } },
+        { text = "Stormwind has its reasons. Hold the line.", next = "ma_more", reply = "That's the plan, friend, with what I've got.", fx = { align = { order = 1 } } },
         { text = "How many men do you have?", next = "ma_more" },
       },
     },

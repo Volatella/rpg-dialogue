@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "What does that road look like these days?", next = "x4_road2" },
-        { text = "Surely a chieftain could ride.", next = "x4_road2" },
+        { text = "Surely a chieftain could ride.", next = "BACK", reply = "I could, but this hall would not keep itself while I was gone." },
         { text = "Let us speak of something nearer.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "How did the clan come to accept him?", next = "x4_thrall2" },
-        { text = "You wanted him left to freeze, then.", next = "x4_thrall2" },
+        { text = "You wanted him left to freeze, then.", next = "BACK", reply = "I did, at first. I was young, and I was wrong." },
         { text = "I've heard enough of old winters.", next = "BACK" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
       },
       choices = {
         { text = "Could an outsider ever earn one?", next = "w2wolf2" },
-        { text = "Our raptors and kodos would be wasted in that snow.", next = "w2wolf2" },
+        { text = "Our raptors and kodos would be wasted in that snow.", next = "BACK", reply = "They would, and a Frostwolf would not trade his wolf for either." },
         { text = "Can we turn to something else, Ambassador?", next = "BACK" },
       },
     },

@@ -310,7 +310,7 @@ P:NPC {
       lines = { { id = "w8_rep_a", text = "Dat depends entirely on you, outsider, and on how many heads you bring me. So far I have written dat you are useful and dat you talk too much, and both are true." } },
       choices = {
         { text = "Who reads these reports?", next = "w8_rep2" },
-        { text = "Write that I talk too much and kill well.", next = "w8_rep2" },
+        { text = "Write that I talk too much and kill well.", next = "BACK", reply = "I will write de second part, outsider, and de king's speakers can guess de first from de length of de report." },
         { text = "Let me ask you about something else, Exzhal.", next = "BACK" },
       },
     },
@@ -344,7 +344,7 @@ P:NPC {
       lines = { { id = "d6_priests_a", text = "Jeklik of de bat, Venoxis of de snake, Mar'li of de spider, Thekal of de tiger and Arlokk of de panther. Each one bound his own loa to de Soulflayer, and each one must die before de god himself can be reached." } },
       choices = {
         { text = "Which of them is the worst?", next = "d6_priests2" },
-        { text = "Five priests and a god. That's a war.", next = "d6_priests2" },
+        { text = "Five priests and a god. That's a war.", next = "BACK", reply = "It is a war, outsider, and de worst of it is not de five priests. Jin'do de Hexxer sang Hakkar back, and his is de head de king wants most." },
         { text = "Let me take this another way, Exzhal.", next = "BACK" },
       },
     },
@@ -528,8 +528,8 @@ P:NPC {
       lines = { { id = "w8_pray_a", text = "Every night, mon, though Exzhal says I waste Zanza's ears on traitors. De Gurubashi in dat city are trolls, and dey were our children once, and many of dem did not choose de priests who now feed dem to a god." } },
       choices = {
         { text = "Can any of them still be saved?", next = "w8_pray2" },
-        { text = "They chose Hakkar. They deserve no prayers.", next = "w8_pray2", fx = { align = { order = 1 } } },
-        { text = "Mercy for the common folk is right, even in war.", next = "w8_pray2", fx = { align = { order = -1 } } },
+        { text = "They chose Hakkar. They deserve no prayers.", next = "w8_pray2", reply = "Many on dis isle would agree, and still I pray, because I do not know who in de city is past savin'.", fx = { align = { order = 1 } } },
+        { text = "Mercy for the common folk is right, even in war.", next = "w8_pray2", reply = "Dat is my hope too, though I do not know who in de city is past savin'.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -552,7 +552,7 @@ P:NPC {
       lines = { { id = "d6_elix_a", text = "De potion is only water and herbs until de prayer is spoken over it, and den it carries a little of Zanza's strength. Rin'wosho sells dem, and I bless dem, and neither of us takes credit for what de loa does." } },
       choices = {
         { text = "Is it safe for an outsider to drink?", next = "d6_elix2" },
-        { text = "It sounds like alchemy with a prayer on top.", next = "d6_elix2" },
+        { text = "It sounds like alchemy with a prayer on top.", next = "BACK", reply = "Dat is not far wrong, outsider, though de prayer is de part dat matters. Zanza does not care whose mouth it goes into, only dat it is used against Hakkar." },
         { text = "Let me ask you about something else, Vinchaxa.", next = "BACK" },
       },
     },
@@ -749,7 +749,7 @@ P:NPC {
       lines = { { id = "d6_only_a", text = "Mail and plate be my craft, mon, and de rest go to dose who know deirs. Al'tabim de All-Seeing serves de mages and priests and warlocks, Falthir and Maywiki see to de rest, and none of us steal from de others." } },
       choices = {
         { text = "What makes a warrior worthy in your eyes?", next = "d6_only2" },
-        { text = "So everyone fights for the Zandalar in their own way.", next = "d6_only2" },
+        { text = "So everyone fights for the Zandalar in their own way.", next = "BACK", reply = "In deir own way, yes, but de way dat counts is comin' back, again and again, and bringin' de pieces with you." },
         { text = "Who are Falthir and Maywiki?", next = "d6_only3" },
         { text = "Let me take this another way, Jin'rokh.", next = "BACK" },
       },

@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "x7_hawk_l", text = "Does he? We have argued for forty winters about how hard the Rite should be, and he still says I fail too many of his calves. Last spring I failed one who would not stop to bind a friend's wound, and Hawkwind came up the mesa himself to tell me I was a stubborn old fool." } },
       choices = {
         { text = "You failed a calf for helping a friend?", next = "x7_hawk2" },
-        { text = "So the chief is softer than the seer.", next = "x7_hawk2" },
+        { text = "So the chief is softer than the seer.", next = "BACK", reply = "Softer of heart, harder of head. We have argued over calves for thirty winters." },
         { text = "Let us speak of other things.", next = "BACK" },
       },
     },

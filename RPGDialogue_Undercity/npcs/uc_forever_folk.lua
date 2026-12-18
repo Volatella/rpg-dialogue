@@ -710,7 +710,7 @@ P:NPC {
       lines = { { id = "sy2_default", text = "There are eleven of them, and two are cookery. The Kirin Tor took their library behind the dome, and what we have was carried out in satchels by students like me, who grabbed whatever was on the desk. I saved a treatise on frost and half a novel." } },
       choices = {
         { text = "How does the novel end?", next = "study3" },
-        { text = "The frost treatise was the better choice.", next = "study3" },
+        { text = "The frost treatise was the better choice.", next = "BACK", reply = "The useful one, certainly, but it's the novel I think about at night." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1356,7 +1356,7 @@ P:NPC {
       lines = { { id = "li_default", text = "Who told you that, the mushroom man? Yes, I keep a list. Pickman is at the top, the felhound is second, and there's a mage called Duggins who called me a promising boy in front of Rakkamar." } },
       choices = {
         { text = "And what happens to people on the list?", next = "list2" },
-        { text = "That's a petty thing to keep.", next = "list2" },
+        { text = "That's a petty thing to keep.", next = "BACK", reply = "Petty is what they call you when you remember things. I remember everything." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

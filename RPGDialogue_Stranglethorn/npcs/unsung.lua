@@ -1812,8 +1812,8 @@ P:NPC {
         { id = "xsc_default", text = "Buy them? Friend, the goblins in this cove would buy the gears out of your pocket watch while you were checking the time! They'll pay well for Gnomeregan work, too, and never ask whose workshop it came out of, which is exactly what bothers me about it." },
       },
       choices = {
-        { text = "Coin is coin. The city isn't using them.", next = "xorig_scav2", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "Then I'll sell to gnomes first, even for less.", next = "xorig_scav2", fx = { align = { honor = 1 } } },
+        { text = "Coin is coin. The city isn't using them.", next = "xorig_scav2", reply = "That's what the goblins say too, friend, and they'll pay you handsomely for believing it.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "Then I'll sell to gnomes first, even for less.", next = "xorig_scav2", reply = "That's good of you, friend, truly, though I know the goblins pay better.", fx = { align = { honor = 1 } } },
         { text = "Who in Booty Bay pays best?", next = "xorig_scav2", fx = { trait = { curious = 1 } } },
       },
     },

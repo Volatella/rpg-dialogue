@@ -61,7 +61,7 @@ P:NPC {
       lines = { { id = "w9_vault_d", text = "Ah, the quiet question, pal. Adventurers go out to Frostwhisper Gorge with a full vault and a confident smile, and some of them don't come back, and their stuff just sits here, gathering interest and dust in equal measure." } },
       choices = {
         { text = "And the bank keeps it?", next = "w9_vault2" },
-        { text = "That's grim.", next = "w9_vault2" },
+        { text = "That's grim.", next = "BACK", reply = "Grim's the word, pal, and the paperwork's grimmer." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they come back before dark?", next = "x8_haul2" },
-        { text = "Renting sledges as well as picks. You've cornered the market.", next = "x8_haul2" },
+        { text = "Renting sledges as well as picks. You've cornered the market.", next = "BACK", reply = "Cornered it and kept it warm, sweetheart. Somebody's gotta haul the ore." },
         { text = "I'll take a sledge if I need one. Something else, Lunny.", next = "BACK" },
       },
     },
@@ -192,7 +192,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you tried following him?", next = "x8_vein2" },
-        { text = "A secret seam. Every miner's dream.", next = "x8_vein2" },
+        { text = "A secret seam. Every miner's dream.", next = "BACK", reply = "And a pick-seller's dream too, sweetheart, 'cause the dreamers buy rope." },
       },
     },
     x8_vein2 = {

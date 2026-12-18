@@ -194,7 +194,7 @@ P:NPC {
       lines = { { id = "w2mw_default", text = "An old grey bitch called Ash, who carried me across the Barrens when the Horde first marched and is too stiff now to carry anyone. She lies by the gate of the yard and bites any young wolf that forgets its manners." } },
       choices = {
         { text = "Do you still ride her?", next = "w2mywolf2" },
-        { text = "So she teaches as well as you do.", next = "w2mywolf2" },
+        { text = "So she teaches as well as you do.", next = "BACK", reply = "Better, some days. The pups listen to her far more than to me." },
         { text = "Let me ask you about something else, Kildar.", next = "BACK" },
       },
     },
@@ -209,7 +209,7 @@ P:NPC {
       lines = { { id = "kd_ogunaro_l", text = "Bigger by half, because Ogunaro breeds them from the best of the wolves that came over with the Frostwolves. A wild Durotar wolf is lean and mean, and one of Ogunaro's is lean and mean and twice the size." } },
       choices = {
         { text = "How does he choose which to breed?", next = "kd_ogunaro2" },
-        { text = "I'd hate to meet one in the dark.", next = "kd_ogunaro2" },
+        { text = "I'd hate to meet one in the dark.", next = "BACK", reply = "So would I, and I raised half of them." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

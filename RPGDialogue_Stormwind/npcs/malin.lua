@@ -202,7 +202,7 @@ P:NPC {
         { id = "av_default", text = "Study them, and then lock them where nobody can find them without asking me first. I'm not sentimental enough to keep a dangerous thing on my desk, whatever Skuerto says about wizards and their trinkets." },
       },
       choices = {
-        { text = "Skuerto has a lot to say about wizards.", next = "pair_skuerto" },
+        { text = "Skuerto has a lot to say about wizards.", next = "BACK", reply = "He has a lot to say about everything, and he's usually right, which is the unbearable part." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

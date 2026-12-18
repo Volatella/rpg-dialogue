@@ -480,7 +480,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of the axe?", next = "x6_finest2" },
-        { text = "Eleven folds. That's patience.", next = "x6_finest2" },
+        { text = "Eleven folds. That's patience.", next = "BACK", reply = "Patience an' a strong arm. I've neither tae spare these days." },
       },
     },
     x6_finest2 = {

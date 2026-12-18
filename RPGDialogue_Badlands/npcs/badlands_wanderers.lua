@@ -103,7 +103,7 @@ P:NPC {
         { id = "pw_default", text = "Kargath, I should think, though the orcs wouldn't have me. Failing that, behind Servo, who has survived two of Lotwil's accidents already and looks no worse for either." },
       },
       choices = {
-        { text = "Servo sounds like a good friend.", next = "servo" },
+        { text = "Servo sounds like a good friend.", next = "BACK", reply = "A very quiet friend, which is the best kind around Lotwil. It's never once complained about an experiment." },
         { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },

@@ -30,7 +30,7 @@ P:NPC {
         { id = "x6_tannery_l0", text = "Sometimes, when I'm caught, and I have to stir the salt vats with a big paddle that's taller than me. It smells awful, worse than a croc's breath, and Dad laughs and says I'll get used to it, but I never do." },
       },
       choices = {
-        { text = "You'll make a fine tanner someday.", next = "x6_tannery2" },
+        { text = "You'll make a fine tanner someday.", next = "BACK", reply = "Maybe, but I'd rather be a sailor and smell of rope and tar, like proper sailors." },
         { text = "Is that why you hide in the tower?", next = "x6_tannery2" },
       },
     },
@@ -364,7 +364,7 @@ P:NPC {
       },
       choices = {
         { text = "Is Stoutfist hard to work for?", next = "x6_complain2" },
-        { text = "Someone has to fix the cracks.", next = "x6_complain2" },
+        { text = "Someone has to fix the cracks.", next = "BACK", reply = "Someone does, and in this damp it's me, every week of the year." },
       },
     },
     x6_complain2 = {
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the stew any good?", next = "x6_deepwater2" },
-        { text = "Dice rolling to the hearth. That explains your luck.", next = "x6_deepwater2", fx = { trait = { witty = 1 } } },
+        { text = "Dice in the hearth, stew on the fire. Is the stew any good?", next = "x6_deepwater2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_deepwater2 = {
@@ -398,7 +398,7 @@ P:NPC {
       lines = { { id = "w8_hv_a", text = "A cannon, off a ship that ran aground below the keep, and it took me, two dwarves and a very unhappy mule a whole afternoon. The dwarves argued about the angle the entire time, and the mule and I just got on with it." } },
       choices = {
         { text = "Where did the cannon end up?", next = "w8_hv2" },
-        { text = "Sounds like the mule did most of the work.", next = "w8_hv2" },
+        { text = "Sounds like the mule did most of the work.", next = "BACK", reply = "The mule did the pulling, but I did the swearing, and that's the harder job." },
         { text = "A dwarf's angle is always the right one.", next = "w8_hv2", when = { race = "Dwarf" } },
         { text = "Let's speak of something else, Thomas.", next = "BACK" },
       },
@@ -528,7 +528,7 @@ P:NPC {
       },
       choices = {
         { text = "And if someone doesn't arrive?", next = "x6_other2" },
-        { text = "A ledger that runs both ends of a tunnel. Thorough.", next = "x6_other2" },
+        { text = "A ledger that runs both ends of a tunnel. Thorough.", next = "BACK", reply = "It has tae be, for the tunnel's long an' dark. A name in both books means a dwarf got through." },
       },
     },
     x6_other2 = {
@@ -546,7 +546,7 @@ P:NPC {
       },
       choices = {
         { text = "And what did you see in me?", next = "x6_look2" },
-        { text = "Ash-grey skin and orc knuckles. Hard to miss.", next = "x6_look2" },
+        { text = "Ash-grey skin and orc knuckles. Hard to miss.", next = "BACK", reply = "Ye'd think so, but a Dark Iron in a hood looks like any dwarf in the rain. So I ask." },
       },
     },
     x6_look2 = {
@@ -696,7 +696,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't it feel strange, using their weapon?", next = "x6_rifle2" },
-        { text = "Their own steel turned on them. Fitting.", next = "x6_rifle2" },
+        { text = "Their own steel turned on them. Fitting.", next = "BACK", reply = "Fittin', aye, an' it shoots straighter than the dwarf who forged it ever did." },
       },
     },
     x6_rifle2 = {
@@ -845,7 +845,7 @@ P:NPC {
       lines = { { id = "w8_slp_a", text = "Under the wagon, with one hand on the wheel, so if anybody tries to take it, I'll know. I've slept that way from Dun Algaz to Menethil and back a dozen times, and nobody's managed it yet, though a gnoll licked my boot once." } },
       choices = {
         { text = "A gnoll licked your boot?", next = "w8_slp2" },
-        { text = "You'd be safer at the inn.", next = "w8_slp2" },
+        { text = "You'd be safer at the inn.", next = "BACK", reply = "The inn costs money and I'd have to leave the wagon in the yard, where anybody could look at it. No, thank you." },
         { text = "I had something else on my mind, Terl.", next = "BACK" },
       },
     },
@@ -907,7 +907,7 @@ P:NPC {
       },
       choices = {
         { text = "You've had trouble with the Dragonmaw?", next = "ta_orcs2" },
-        { text = "I'm Horde. The Dragonmaw aren't my kin.", next = "ta_orcs2", when = { faction = "Horde" } },
+        { text = "I'm Horde. The Dragonmaw aren't my kin.", next = "BACK", reply = "I believe you, but a wagon driver learns to be wary of anyone with tusks. No offence meant.", when = { faction = "Horde" } },
       },
     },
     ta_orcs2 = {
@@ -1011,7 +1011,7 @@ P:NPC {
       },
       choices = {
         { text = "Will the Sentinels believe you?", next = "sd_believe" },
-        { text = "Humans are stubborn, it's true.", next = "sd_believe", when = { race = "Human" }, reply = "You say it as if it were a fault, but I meant it kindly." },
+        { text = "Humans are stubborn, it's true.", next = "BACK", when = { race = "Human" }, reply = "You say it as if it were a fault, but I meant it kindly." },
       },
     },
     sd_believe = {

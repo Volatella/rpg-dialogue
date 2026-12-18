@@ -1076,7 +1076,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think peace will come?", next = "ren_pea2" },
-        { text = "I'm a druid. I've felt that quiet too.", next = "ren_pea2", when = { class = "DRUID" } },
+        { text = "I'm a druid. I've felt that quiet too.", next = "BACK", reply = "Then you know how rare it is here. Hold onto it, druid; the valley will need it when the fighting ends.", when = { class = "DRUID" } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1248,7 +1248,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever lost a ram to a wolf?", next = "dur_wolf2" },
-        { text = "I've ridden a ram in Dun Morogh.", next = "dur_wolf2", when = { race = { "Dwarf", "Gnome" } } },
+        { text = "I've ridden a ram in Dun Morogh.", next = "BACK", reply = "Then ye know what a good ram's worth. Here the wolves take too many, an' I carve every name on the stable post.", when = { race = { "Dwarf", "Gnome" } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2813,7 +2813,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they whisper?", next = "thl_col2" },
-        { text = "I hear the earth's voice too.", next = "thl_col2", when = { race = "Tauren" } },
+        { text = "I hear the earth's voice too.", next = "BACK", reply = "Then listen with me some night. The dead here whisper their names, so that someone remembers them.", when = { race = "Tauren" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2985,7 +2985,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ride yourself?", next = "jot_har2" },
-        { text = "I'm an orc. I've ridden wolves since I was young.", next = "jot_har2", when = { race = "Orc" } },
+        { text = "I'm an orc. I've ridden wolves since I was young.", next = "BACK", reply = "Then you know a harness by feel. I ride each new one myself, around the keep, before a warrior trusts it.", when = { race = "Orc" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -9994,7 +9994,7 @@ P:NPC {
       lines = { { id = "q7_dead_l", text = "A dead man, yes, and the clan is still deciding what it thinks of him. The dead commander at Tower Point holds his walls better than most orcs would, but he does not eat, and warriors do not trust a man who does not eat." } },
       choices = {
         { text = "Do you trust him?", next = "q7_dead2" },
-        { text = "I trust the Dark Lady's people.", next = "q7_dead2", when = { race = "Scourge" } },
+        { text = "I trust the Dark Lady's people.", next = "BACK", reply = "Good. I trust him to hold Tower Point, and he has never once failed.", when = { race = "Scourge" } },
         { text = "Strange allies. Something else.", next = "BACK" },
       },
     },

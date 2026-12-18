@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you see?", next = "q4_powder2" },
-        { text = "Grinding it by hand sounds slow and dangerous.", next = "q4_powder2" },
+        { text = "Grinding it by hand sounds slow and dangerous.", next = "BACK", reply = "Slow, aye, but slow is safe. I saw a gnome's grindin' engine wi' a spark-wheel once, an' he draws his eyebrows on wi' charcoal now." },
         { text = "Best not to ask more. Something else, Loslor.", next = "BACK" },
       },
     },
@@ -782,7 +782,7 @@ P:NPC {
       lines = { { id = "d0af_default", text = "Tae Ironforge, an' the Hall o' Mysteries. Theodrus Frostbeard an' Braenna Flintcrag teach there, an' High Priest Rohan will take the best of them, if they're willin' tae be humbled first." } },
       choices = {
         { text = "What does Rohan look for?", next = "d0_after_rohan" },
-        { text = "I mean to study under Rohan one day.", next = "d0_after_rohan", when = { class = "PRIEST" } },
+        { text = "I mean to study under Rohan one day.", next = "BACK", reply = "Then be ready tae sweep the floor o' the Hall wi'out askin' why, for that's the first thing Rohan looks for.", when = { class = "PRIEST" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1474,7 +1474,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you believe, the carters or Belm?", next = "q4_news2" },
-        { text = "I've heard the same about the Wetlands.", next = "q4_news2" },
+        { text = "I've heard the same about the Wetlands.", next = "BACK", reply = "Then ye've heard more truth than Belm will admit. He disbelieves bad news because it's bad for trade, but a carter's got every reason tae get home an' none tae lie." },
         { text = "Troubling news. Anything else, Kogan?", next = "BACK" },
       },
     },

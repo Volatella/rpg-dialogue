@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he do with the names?", next = "x4_shen2" },
-        { text = "That's a dangerous arrangement.", next = "x4_shen2" },
+        { text = "That's a dangerous arrangement.", next = "BACK", reply = "Dangerous for the names, friend, not for us. Shenthul and I both sleep well enough." },
         { text = "I'll stay out of his ledger. Something else.", next = "BACK" },
       },
     },
@@ -79,7 +79,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you caught anyone yet?", next = "w2watch2" },
-        { text = "That sounds like guard work, not yours.", next = "w2watch2" },
+        { text = "That sounds like guard work, not yours.", next = "BACK", reply = "Guards wear armor, and armor gets noticed. Nobody looks twice at an orc who paces." },
         { text = "Let's speak of something else, Drok.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it true the Blade gathers in Desolace?", next = "x4_deso2" },
-        { text = "Takata will need more than one warrior.", next = "x4_deso2" },
+        { text = "Takata will need more than one warrior.", next = "BACK", reply = "He will, and Desolace swallows warriors faster than the Horde can send them." },
         { text = "I'll leave Desolace to Takata.", next = "BACK" },
       },
     },
@@ -229,7 +229,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's testing them?", next = "x4_ward2" },
-        { text = "A ward that's tested is a ward that works.", next = "x4_ward2" },
+        { text = "A ward that's tested is a ward that works.", next = "BACK", reply = "Until the day it isn't, and I would rather not learn which day that is." },
         { text = "I'll not go near the seals. Something else.", next = "BACK" },
       },
     },
@@ -250,7 +250,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why work so close to them?", next = "w2locks2" },
-        { text = "Some doors should stay shut.", next = "w2locks2" },
+        { text = "Some doors should stay shut.", next = "BACK", reply = "And someone has to stand beside them to keep them that way. That someone is me." },
         { text = "I have another question for you, Keldran.", next = "BACK" },
       },
     },
@@ -376,7 +376,7 @@ P:NPC {
       },
       choices = {
         { text = "Would the Hand ask that of me?", next = "w2finger2" },
-        { text = "That seems a high price for a name.", next = "w2finger2" },
+        { text = "That seems a high price for a name.", next = "BACK", reply = "High, aye, and that was the point. An oath you don't bleed for is an oath you forget." },
         { text = "I'd like to talk about something else, Therzok.", next = "BACK" },
       },
     },
@@ -388,7 +388,7 @@ P:NPC {
       lines = { { id = "tz_shenthul_l", text = "Shenthul leads, and I follow, as the Hand always has. But Shenthul answers to the Warchief, and I answer to the Hand, and on most days those are the same thing." } },
       choices = {
         { text = "And on the other days?", next = "tz_shenthul2" },
-        { text = "That's a careful answer.", next = "tz_shenthul2" },
+        { text = "That's a careful answer.", next = "BACK", reply = "Careful answers keep a recruiter's fingers where they belong, recruit." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -403,7 +403,7 @@ P:NPC {
       lines = { { id = "tz_pirates_l", text = "They don't worry me, they disgust me. The Southsea Freebooters sell whatever they steal to whoever pays, and they've bought more Horde secrets from traitors like Tazan than I care to count." } },
       choices = {
         { text = "Who's stopping the Horde from clearing the coast?", next = "tz_pirates2" },
-        { text = "Pirates are only another kind of merchant.", next = "tz_pirates2" },
+        { text = "Pirates are only another kind of merchant.", next = "BACK", reply = "That's what the goblins of Ratchet say, and they've grown fat saying it. The Hand remembers who was robbed." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -533,7 +533,7 @@ P:NPC {
       lines = { { id = "w2p_default", text = "Everything worth seein', mon. Me can watch the Drag fill up of a mornin', count who go into the Cleft and how long they stay, and when the wind be right, me can hear the zeppelin masters cursin' each other from the towers outside the gate." } },
       choices = {
         { text = "And who's been worth watching lately?", next = "w2perch2" },
-        { text = "I'd go mad sitting still that long.", next = "w2perch2" },
+        { text = "I'd go mad sitting still that long.", next = "BACK", reply = "Dat be why you not a watcher, mon. Jes'rimon been sittin' still since before you could walk." },
         { text = "Let me ask you about something else, Jes'rimon.", next = "BACK" },
       },
     },

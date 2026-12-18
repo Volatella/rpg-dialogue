@@ -27,7 +27,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the holy water truly work against plague?", next = "q4_vials2" },
-        { text = "So you're the mountain's first line of defence.", next = "q4_vials2" },
+        { text = "So you're the mountain's first line of defence.", next = "BACK", reply = "A thin line, child, made of vials and prayers. Holy water cleans the taint from a cart or a coat, but the plague in a man's blood is the Light's to judge." },
       },
     },
     q4_vials2 = {
@@ -345,7 +345,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you bless the picks?", next = "q4_miners2" },
-        { text = "They trust you now.", next = "q4_miners2" },
+        { text = "They trust you now.", next = "BACK", reply = "They do, and I bless every pick they bring, though I doubt the Light cares much for picks. It is the hands that hold them I pray for." },
       },
     },
     q4_miners2 = {
@@ -941,7 +941,7 @@ P:NPC {
       },
       choices = {
         { text = "Has it worked?", next = "q4_cloak2" },
-        { text = "That's a clever trick.", next = "q4_cloak2" },
+        { text = "That's a clever trick.", next = "BACK", reply = "It's worked twice, an' the second time a troll stood on my hand an' never noticed. Thalos says that's the day I became a scout." },
       },
     },
     q4_cloak2 = {
@@ -959,7 +959,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you seen him yourself?", next = "q4_leader2" },
-        { text = "A troll who steals journals. Interesting.", next = "q4_leader2" },
+        { text = "A troll who steals journals. Interesting.", next = "BACK", reply = "Interestin' is one word for it. I've seen him once from the cave mouth, an' he moves slow, like the cold doesnae touch him at all." },
       },
     },
     q4_leader2 = {
@@ -1106,7 +1106,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you offered to improve it?", next = "q4_still2" },
-        { text = "So you're sitting on a pipe for warmth.", next = "q4_still2" },
+        { text = "So you're sitting on a pipe for warmth.", next = "BACK", reply = "For warmth and for science! I offered Ragnar diagrams to improve it, and he gave me a free ale, which I took as a no." },
       },
     },
     q4_still2 = {
@@ -1284,7 +1284,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone sleep down there?", next = "q4_life2" },
-        { text = "It sounds like a hard place to live.", next = "q4_life2" },
+        { text = "It sounds like a hard place to live.", next = "BACK", reply = "It is hard, but it's ours, and the dwarves have never once asked us to leave. I've written that in the ledger too, in a special column." },
       },
     },
     q4_life2 = {
@@ -1576,7 +1576,7 @@ P:NPC {
       },
       choices = {
         { text = "What word does he usually say?", next = "q4_snowfall2" },
-        { text = "Sounds like he knows his soldiers.", next = "q4_snowfall2" },
+        { text = "Sounds like he knows his soldiers.", next = "BACK", reply = "He does, and he never needs to say much. One word over Fizzlebolt's board each morning, usually \"More,\" and the whole ward works harder for it." },
       },
     },
     q4_snowfall2 = {
@@ -1594,7 +1594,7 @@ P:NPC {
       },
       choices = {
         { text = "Who taught you that?", next = "q4_check2" },
-        { text = "I hope none of mine have thudded.", next = "q4_check2" },
+        { text = "I hope none of mine have thudded.", next = "BACK", reply = "Not yet, but you'd have a polite note if they did. An old smith from the Great Forge taught me to listen, and I've been humble about it ever since." },
       },
     },
     q4_check2 = {
@@ -1742,7 +1742,7 @@ P:NPC {
       },
       choices = {
         { text = "Kerri Hicks beats dwarves?", next = "q4_folk2" },
-        { text = "Racing frogs. That I'd pay to see.", next = "q4_folk2" },
+        { text = "Racing frogs. That I'd pay to see.", next = "BACK", reply = "Then come tae the Faire, but never wager on the green one. I've seen grown warriors weep over a frog that came second." },
       },
     },
     q4_folk2 = {
@@ -1910,7 +1910,7 @@ P:NPC {
       },
       choices = {
         { text = "Sealed by dragons? Who told you that?", next = "q4_aq2" },
-        { text = "A thousand years is a long time to wait.", next = "q4_aq2" },
+        { text = "A thousand years is a long time to wait.", next = "BACK", reply = "Long enough to grow hungry, I suspect. The Circle says the wall can be opened, but only once an army is ready, which is why I've stopped sleeping." },
       },
     },
     q4_aq2 = {
@@ -2222,7 +2222,7 @@ P:NPC {
         { id = "q4_gifts_l", text = "Ahh, now that's the question my accountant asks me every year. Smokywood puts up the wrapping, Greatfather Winter puts up the magic, an' somehow on the day there's a present under the tree for every kid in Ironforge, an' the numbers never add up." },
       },
       choices = {
-        { text = "Maybe that's the magic.", next = "q4_gifts2" },
+        { text = "Maybe that's the magic.", next = "BACK", reply = "Maybe it is. There's a column in every ledger that just says 'Winter' in nobody's handwriting, so I've started leavin' a cookie out, just in case." },
         { text = "You don't know who pays?", next = "q4_gifts2" },
       },
     },
@@ -2492,7 +2492,7 @@ P:NPC {
       },
       choices = {
         { text = "Cultists, worshipping the qiraji?", next = "q4_hold2" },
-        { text = "The druids must be stretched thin.", next = "q4_hold2" },
+        { text = "The druids must be stretched thin.", next = "BACK", reply = "Thinner than any wall I have known, and the first to bleed in Silithus will be my own kin at the Hold. That is why these bandages matter." },
       },
     },
     q4_hold2 = {
@@ -3135,7 +3135,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the letters say?", next = "q4_complain2" },
-        { text = "You can't please everyone.", next = "q4_complain2" },
+        { text = "You can't please everyone.", next = "BACK", reply = "No, dear, but I can label them. S for salty, M for mild, and a little leaf for the elves, which is a fib, but they find it comforting." },
       },
     },
     q4_complain2 = {
@@ -3443,7 +3443,7 @@ P:NPC {
       },
       choices = {
         { text = "Which one matters most to you?", next = "q4_rings2" },
-        { text = "Eleven campaigns is a long career.", next = "q4_rings2" },
+        { text = "Eleven campaigns is a long career.", next = "BACK", reply = "Long enough. The one I'd keep is the plain one at the bottom, from the first train I got through after Grim Batol, for I hammered it myself." },
       },
     },
     q4_rings2 = {
@@ -3754,7 +3754,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you go back?", next = "q4_thel2" },
-        { text = "That's good news, at last.", next = "q4_thel2" },
+        { text = "That's good news, at last.", next = "BACK", reply = "It is, at last, an' I've thought about goin' back every spring. But a seamstress who goes home leaves a lot o' cold miners behind her." },
       },
     },
     q4_thel2 = {
@@ -3772,7 +3772,7 @@ P:NPC {
       },
       choices = {
         { text = "And if the two measures disagree?", next = "q4_twice2" },
-        { text = "I'd never have thought of that.", next = "q4_twice2" },
+        { text = "I'd never have thought of that.", next = "BACK", reply = "Few do, till a bandage comes up short. If the two measures disagree, I cut tae the cold one, for that's where it'll be used." },
       },
     },
     q4_twice2 = {
@@ -3921,7 +3921,7 @@ P:NPC {
       },
       choices = {
         { text = "So the gloating is just for show?", next = "q4_tea2" },
-        { text = "That's decent of you, Sergeant.", next = "q4_tea2" },
+        { text = "That's decent of you, Sergeant.", next = "BACK", reply = "Decent, aye, but dinnae spread it about. The gloatin's half for show, an' the Field Marshal thinks the rivalry's good for production." },
       },
     },
     q4_tea2 = {
@@ -3939,7 +3939,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever met him?", next = "q4_kin2" },
-        { text = "Stonebrow must be a common name.", next = "q4_kin2" },
+        { text = "Stonebrow must be a common name.", next = "BACK", reply = "Common enough tae be a nuisance. We met at a feast once an' spent an hour provin' we werenae related, then agreed we'd rather be kin than argue." },
       },
     },
     q4_kin2 = {
@@ -4086,7 +4086,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you treated venom before?", next = "q4_wounds2" },
-        { text = "You've done your homework.", next = "q4_wounds2" },
+        { text = "You've done your homework.", next = "BACK", reply = "I have, dear, and I've treated spider bites from Duskwood and scorpid stings from the Barrens. Venom is venom, mostly, and the trick is to keep the wound draining." },
       },
     },
     q4_wounds2 = {
@@ -4420,7 +4420,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the vow?", next = "q4_bow2" },
-        { text = "It's a reasonable joke.", next = "q4_bow2" },
+        { text = "It's a reasonable joke.", next = "BACK", reply = "Perhaps it is, and I let them enjoy it. But a Sentinel's vow does not say where the night will be, so I keep my bow near, even among the fish." },
       },
     },
     q4_bow2 = {
@@ -4727,7 +4727,7 @@ P:NPC {
       },
       choices = {
         { text = "Which tale is your favourite?", next = "q4_book2" },
-        { text = "That's a lot of singed beards.", next = "q4_book2" },
+        { text = "That's a lot of singed beards.", next = "BACK", reply = "A good many, an' every one worth it. My favourite's the farmer's tale, for it ends wi' the son walkin' home toward the light in the window." },
       },
     },
     q4_book2 = {
@@ -5036,7 +5036,7 @@ P:NPC {
       },
       choices = {
         { text = "Where do they come from?", next = "q4_helpers2" },
-        { text = "They must be tired by the end of it.", next = "q4_helpers2" },
+        { text = "They must be tired by the end of it.", next = "BACK", reply = "Ho ho, tired and merry both, little one! Some of them are goblins from Smokywood, though they'd rather their accountants never heard how much they enjoy it." },
       },
     },
     q4_helpers2 = {
@@ -5054,7 +5054,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes the gnomes' lights hum?", next = "q4_tree2" },
-        { text = "It's a long way to drag a tree.", next = "q4_tree2" },
+        { text = "It's a long way to drag a tree.", next = "BACK", reply = "It is, and the dwarves argue every step of the way. But on the morning of the Feast there are gifts beneath it for everyone, and that makes the dragging worth it." },
       },
     },
     q4_tree2 = {
@@ -5395,7 +5395,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the tunnel guarded?", next = "q4_pass2" },
-        { text = "I'll stay on the road.", next = "q4_pass2" },
+        { text = "I'll stay on the road.", next = "BACK", reply = "Good, for we hold both ends o' the tunnel. The road beyond climbs tae Dun Algaz an' the Wetlands, an' that's where the real trouble starts these days." },
       },
     },
     q4_pass2 = {
@@ -5569,7 +5569,7 @@ P:NPC {
       },
       choices = {
         { text = "Could I have a pair?", next = "q4_useful2" },
-        { text = "Sometimes small things matter most.", next = "q4_useful2" },
+        { text = "Sometimes small things matter most.", next = "BACK", reply = "They do! We're trying to reclaim a whole city, and what keeps the team going is warm hands. I've made eleven pairs, and there's a waiting list." },
       },
     },
     q4_useful2 = {

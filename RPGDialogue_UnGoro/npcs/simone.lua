@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Oh, one of the jungle ones, the big one, with all the vines. You'd know it if I said the name, darling, but it's ever so hard to pronounce before lunch." } },
       choices = {
         { text = "Darkspear? Gurubashi? Which one?", next = "tribe_more" },
-        { text = "No troll forgets her tribe's name.", next = "tribe_more" },
+        { text = "No troll forgets her tribe's name.", next = "BACK", reply = "Don't I? How rude of me, cousin. Let's talk about something prettier." },
       },
     },
     tribe_more = {
@@ -182,7 +182,7 @@ P:NPC {
     warlock = {
       lines = { { id = "wl_default", text = "Hush, sweet! You'll spoil the whole thing. I'm sure you've a little friend of your own tucked away somewhere, so let's not be rude about each other's company." } },
       choices = {
-        { text = "Whoever you serve, you don't frighten me.", next = "warlock_stance" },
+        { text = "Whoever you serve, you don't frighten me.", next = "BACK", reply = "Brave little thing. I'm not here for you, darling, so you needn't be." },
         { text = "What are you doing here?", next = "warlock_stance" },
       },
     },

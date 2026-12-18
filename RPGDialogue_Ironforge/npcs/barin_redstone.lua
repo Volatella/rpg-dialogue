@@ -137,7 +137,7 @@ P:NPC {
       choices = {
         { text = "The Senate should have its say.", next = "reports_say", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Trolls don't wait for the Senate to sit.", next = "reports_trolls", fx = { affinity = -1, align = { order = -1 } } },
-        { text = "Does the King often go around the Senate?", next = "senate" },
+        { text = "Does the King often go around the Senate?", next = "sa_king" },
       },
     },
     reports_say = {
@@ -149,6 +149,12 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" }, { text = "I'll be on my way.", next = "BUSINESS" } },
     },
 
+    sa_king = {
+      lines = {
+        { id = "sa_king_a", text = "More than he should, an' less than he'd like. Magni's a fine king wi' a hammer an' a poor one wi' patience, an' every time he signs somethin' on his own, the Senate spends a month gettin' its dignity back." },
+      },
+      choices = { { text = "I'll keep that in mind, Senator.", next = "BACK" } },
+    },
     senate = {
       lines = {
         { id = "s_default", text = "It keeps the mines producin' an' decides what goes tae the soldiers an' what goes tae the forges, an' it argues. Mostly it argues. Some o' my colleagues will tell ye there are nae Dark Iron in Dun Morogh at all, an' they'll tell ye wi' a straight face." },

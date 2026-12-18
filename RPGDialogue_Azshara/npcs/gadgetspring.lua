@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "He won't let you fix it?", next = "w_best2" },
-        { text = "Only twice! Impressive.", next = "w_best2" },
+        { text = "Only twice! Impressive.", next = "BACK", reply = "Twice is practically a record, dear! Blimo still flinches at the top of every hour, though." },
       },
     },
     w_best2 = {
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "Is anywhere here that peaceful?", next = "w_miss2" },
-        { text = "Sorting valves. Peaceful.", next = "w_miss2" },
+        { text = "Sorting valves. Peaceful.", next = "BACK", reply = "You'd be surprised! There's a rhythm to it, like counting sheep with your hands. Jubie never understood it." },
       },
     },
     w_miss2 = {

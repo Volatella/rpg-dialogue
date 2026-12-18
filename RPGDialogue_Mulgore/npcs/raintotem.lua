@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "x7_rite_l", text = "Facing the dawn, {class}, so that An'she is the first thing they see each morning, with their weapon at their side and a token from each of their kin. The lorekeeper speaks the name three times, and then the tribe does not speak it again until the next season's telling." } },
       choices = {
         { text = "The name is never spoken again?", next = "x7_rite2" },
-        { text = "A token from each kin? That's beautiful.", next = "x7_rite2" },
+        { text = "A token from each kin? That's beautiful.", next = "BACK", reply = "It is, and each token is a promise that the one who carried it is remembered." },
         { text = "Let me ask about other things.", next = "BACK" },
       },
     },

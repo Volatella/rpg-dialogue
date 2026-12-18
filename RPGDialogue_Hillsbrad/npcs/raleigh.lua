@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "They turned on their own people?", next = "hu_ral_2" },
-        { text = "After Lordaeron, I can see why they're afraid.", next = "hu_ral_2" },
+        { text = "After Lordaeron, I can see why they're afraid.", next = "BACK", reply = "The fear I understand. What they did with it, I never will." },
       },
     },
     hu_ral_2 = {

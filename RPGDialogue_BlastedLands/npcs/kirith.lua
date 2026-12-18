@@ -63,8 +63,8 @@ P:NPC {
         { id = "to_default", text = "We were both taken, my captain and I, and caged in the caves by Archmage Allistarj of the Shadowsworn. He worked on me for a long time, and my strength of will faltered where my captain's didn't, and so I became the thing you killed." },
       },
       choices = {
-        { text = "It wasn't weakness. No one should have to endure that.", next = "torture_shame", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "He held, and you didn't. That's the truth of it.", next = "torture_shame", fx = { align = { light = -1 } } },
+        { text = "It wasn't weakness. Whatever it was like, no one should endure it.", next = "torture_shame", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "He held, and you didn't. Whatever it was like, that's the truth.", next = "torture_shame", fx = { align = { light = -1 } } },
         { text = "What was it like?", next = "torture_shame" },
       },
     },

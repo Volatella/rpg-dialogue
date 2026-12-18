@@ -34,7 +34,7 @@ P:NPC {
       lines = { { id = "w8_wst_a", text = "Boiled crocolisk tail, the week the caravan was late, with no salt and no onions and a sauce made of hope. The grunts ate it, because a grunt eats anything, and then three of them went to see the shaman." } },
       choices = {
         { text = "Did they recover?", next = "w8_wst2" },
-        { text = "Karakul would never let that happen.", next = "w8_wst2" },
+        { text = "Karakul would never let that happen.", next = "BACK", reply = "Karakul's never cooked through a late caravan with no salt. The grunts still call it 'Thultash's revenge,' and don't you go repeating that to him." },
         { text = "I cook. Crocolisk wants long smoking, not boiling.", next = "w8_wst2", when = { profession = "Cooking" } },
         { text = "Let me take this another way, Thultash.", next = "BACK" },
       },
@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "Has it ever saved the garrison?", next = "thu_store2" },
-        { text = "I'd have done the same, quartermaster.", next = "thu_store2" },
+        { text = "I'd have done the same, quartermaster.", next = "BACK", reply = "Then you'd have saved the garrison twice, as I did, when the Grom'gol caravan was cut off for a month. Commander Ruag thanked me once, which from him is a speech." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -226,7 +226,7 @@ P:NPC {
       lines = { { id = "w8_care_a", text = "Rogvar's students, every one of them, who come in with wet hands and leave with cracked vials and then blame my glass. Rogvar himself is the worst, but he pays for his breakages without complaint, so I forgive him a little." } },
       choices = {
         { text = "How does Rogvar break so much?", next = "w8_care2" },
-        { text = "You could charge a deposit.", next = "w8_care2" },
+        { text = "You could charge a deposit.", next = "BACK", reply = "I could, and the students would pay it in cracked vials. Rogvar's the worst of them, so I keep a low, padded shelf just for him, and he thinks it's a mark of respect." },
         { text = "I'm an alchemist. Wet hands are the enemy.", next = "w8_care2", when = { profession = "Alchemy" } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -440,7 +440,7 @@ P:NPC {
       lines = { { id = "w8_frg_a", text = "In the internment camps, if you'll believe it, mending the humans' tools when they weren't looking and making knives from the scraps when they were asleep. When Thrall broke the gates, I walked out with a hammer I'd made myself, and I've carried it ever since." } },
       choices = {
         { text = "Do you still have that hammer?", next = "w8_frg2" },
-        { text = "That took courage.", next = "w8_frg2" },
+        { text = "That took courage.", next = "BACK", reply = "It took spite, mostly, and spite makes a fine forge-fire. That hammer hangs over my forge now, ugly and bent, and I'd not trade it for all the gold in Booty Bay." },
         { text = "I was in the camps too, smith.", next = "w8_frg2", when = { race = "Orc" } },
         { text = "I'd like to talk about something else, Hartash.", next = "BACK" },
       },

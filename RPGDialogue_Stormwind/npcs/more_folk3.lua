@@ -2296,7 +2296,7 @@ P:NPC {
     d6_dye = {
       lines = { { id = "d6_dye_a", text = "Blue from a dyer in the canals who won't tell me his recipe, and red from madder grown out past Goldshire. Gold is the dear one, because it's thread and not dye, and a guild that wants gold trim had better have something in its coffers besides ambition." } },
       choices = {
-        { text = "Ironforge guilds want their clan colours, surely.", next = "d6_dye2", when = { race = "Dwarf" } },
+        { text = "Ironforge guilds want their clan colours, surely.", next = "BACK", reply = "They do, and they bring their own thread, which I respect. A dwarf trusts nobody's dye but his clan's.", when = { race = "Dwarf" } },
         { text = "What colour do you refuse to sell?", next = "d6_dye2" },
         { text = "Never mind the dyes.", next = "BACK" },
       },
@@ -2314,7 +2314,7 @@ P:NPC {
     d6_best = {
       lines = { { id = "d6_best_a", text = "A small company of healers who wanted a white field and a single green leaf, nothing else. They sent me a letter from Arathi a year later to say the tabards had washed clean every time, and I kept the letter, which I don't do." } },
       choices = {
-        { text = "Simple designs last longest.", next = "d6_best2" },
+        { text = "Simple designs last longest.", next = "BACK", reply = "They do, and they wash cleanest. The grand ones fade by the second winter." },
         { text = "Do you hear from many guilds after?", next = "d6_best2" },
         { text = "Let's talk about something else.", next = "BACK" },
       },

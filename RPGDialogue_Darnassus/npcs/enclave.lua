@@ -363,8 +363,8 @@ P:NPC {
           text = "You stand with your back to the wall, like the Watchers teach, and I won't ask who taught you. Then you already know we don't take a life for coin; we take it for the forest, or not at all." },
       },
       choices = {
-        { text = "Shadows or not, I keep my word.", next = "rogue_s2", fx = { align = { honor = 1 } } },
-        { text = "I work in the dark because it works. Nothing more.", next = "rogue_s2", fx = { align = { honor = -1 } } },
+        { text = "Shadows or not, I keep my word. Teach me the first lesson.", next = "rogue_s2", fx = { align = { honor = 1 } } },
+        { text = "I work in the dark because it works. Teach me the first lesson.", next = "rogue_s2", fx = { align = { honor = -1 } } },
         { text = "What's the first lesson, then?", next = "rogue_s2" },
       },
     },
@@ -990,8 +990,8 @@ P:NPC {
         { id = "fm_default", text = "Every young druid asks me that, and every old one has a different answer. The bear stands and holds, the cat hunts unseen, the seal goes where we can't, and your true shape is the one you are when you come back from them." },
       },
       choices = {
-        { text = "The bear. Stand where everyone can see you.", next = "forms2", fx = { align = { honor = 1 } } },
-        { text = "The cat. Strike before they know you're there.", next = "forms2", fx = { align = { honor = -1 } } },
+        { text = "The bear, standing in the open, if I don't lose myself in it.", next = "forms2", fx = { align = { honor = 1 } } },
+        { text = "The cat, striking unseen, if I don't come to love it too much.", next = "forms2", fx = { align = { honor = -1 } } },
         { text = "And what if I don't come back?", next = "forms2" },
       },
     },

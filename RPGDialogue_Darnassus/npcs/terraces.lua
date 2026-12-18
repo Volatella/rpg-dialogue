@@ -757,7 +757,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you worked with a human smith?", next = "hu_view2" },
-        { text = "Most kaldorei seem to find humans tiresome.", next = "hu_view2" },
+        { text = "Most kaldorei seem to find humans tiresome.", next = "BACK", reply = "Many do, and I can't always blame them. But a tiresome people can still forge an honest blade." },
         { text = "I'd like to talk about something else, Mathiel.", next = "BACK" },
       },
     },
@@ -1755,7 +1755,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes them regret the dagger?", next = "w_boats2" },
-        { text = "You must know the boat days by heart.", next = "w_boats2" },
+        { text = "You must know the boat days by heart.", next = "BACK", reply = "By heart, and by the leaking canteens. I can tell which ship came in by what its passengers buy first." },
       },
     },
     w_boats2 = {

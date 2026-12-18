@@ -245,7 +245,7 @@ P:NPC {
       },
       choices = {
         { text = "Are you, sometimes?", next = "w2hard2" },
-        { text = "A roof keeps out the rain, at least.", next = "w2hard2" },
+        { text = "A roof keeps out the rain, at least.", next = "BACK", reply = "It does, though I would trade it for the rain gladly." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -257,7 +257,7 @@ P:NPC {
       lines = { { id = "ae_corswyn_l", text = "Whatever he asks, and he asks more than I expected of a warchief. He wants to know how our shaman speak to the wind, and Corswyn answers carefully, because she says every word we give here is a promise someone will remember." } },
       choices = {
         { text = "Does she trust the Warchief?", next = "ae_corswyn2" },
-        { text = "Careful words make sense in a new home.", next = "ae_corswyn2" },
+        { text = "Careful words make sense in a new home.", next = "BACK", reply = "They do, and Corswyn chooses hers more carefully than anyone I know." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -272,7 +272,7 @@ P:NPC {
       lines = { { id = "ae_camp_l", text = "I did, though I spent only a little time there before Corswyn asked me to come with her. Ayessa Dawnsinger leads the Windshapers from the camp, and the tauren of Mulgore have been kinder to us than we had any right to hope." } },
       choices = {
         { text = "Do you miss the camp?", next = "ae_camp2" },
-        { text = "The tauren are generous to strangers.", next = "ae_camp2" },
+        { text = "The tauren are generous to strangers.", next = "BACK", reply = "They are, and they never once asked us to explain ourselves first." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -166,7 +166,7 @@ P:NPC {
           text = "Stromgarde thinks what it always thinks of newcomers: they'll be worth something once they've bled beside us. The quel'dorei bled with Arathor in the Troll Wars and had our oath for two thousand years, and the kaldorei have had one year and a war on the far side of the sea." },
       },
       choices = {
-        { text = "Hyjal was bleeding enough, surely.", next = "ni_nelf_2" },
+        { text = "Hyjal was bleeding enough, surely.", next = "BACK", reply = "Hyjal was their own war, on their own soil. Stromgarde counts the blood spilled beside us, not near us." },
         { text = "Aren't all elves alike to Stromgarde?", next = "ni_nelf_2" },
       },
     },

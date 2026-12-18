@@ -422,11 +422,15 @@ P:NPC {
       lines = { { id = "w9_cart_d", text = "Twelve years, friend, and three new wheels, and an axle I forged myself from an old gate hinge off the Barov stables. She's the finest cart on the island, and she carries more than any two men, so long as you oil her on the quarter day." } },
       choices = {
         { text = "Does she have a name?", next = "w9_cart2" },
-        { text = "You built the axle yourself?", next = "w9_cart2" },
+        { text = "You built the axle yourself?", next = "sa_axle" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
 
+    sa_axle = {
+      lines = { { id = "sa_axle_d", text = "Forged it myself over a smith's fire, friend, from that old gate hinge, and it took me three nights to get it true. It's the straightest thing I ever made, and the only thing on this island that's never once broken." } },
+      choices = { { text = "Good work. Something else.", next = "BACK" } },
+    },
     w9_cart2 = {
       lines = { { id = "w9_cart2_d", text = "Brandy's the only lady I name, friend, but the cart's a close second, and I call her \"Old Faithful\" when nobody's listening. Funny thing, though, she's rolled lighter lately, like there's nothing in the bins at all, and I can't for the life of me work out why." } },
       choices = {
@@ -631,11 +635,15 @@ P:NPC {
       lines = { { id = "w9_table_d", text = "Oh, a feast, dear, the same as every night now! Lord Alexei's guests come up from the cellars after dark, the gentlemen in the black robes, and they've no appetite to speak of, but his lordship insists the table's laid properly." } },
       choices = {
         { text = "They never eat?", next = "w9_table2" },
-        { text = "Gentlemen in black robes?", next = "w9_table2" },
+        { text = "Gentlemen in black robes?", next = "sa_robes" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
+    sa_robes = {
+      lines = { { id = "sa_robes_d", text = "Scholars, his lordship calls them, and they come and go by the cellar stair. They speak very softly and never look at me, dear, and I've learned not to look back at them." } },
+      choices = { { text = "I see. Something else, then.", next = "BACK" } },
+    },
     w9_table2 = {
       lines = { { id = "w9_table2_d", text = "Not a crumb, dear, and the loaves come back down to me untouched, every one, which is a terrible waste. I tell myself they're scholars and too busy to think of supper, and I don't let myself think about it past that." } },
       choices = {
@@ -676,7 +684,7 @@ P:NPC {
       lines = { { id = "bd_default", text = "Darrowmere water and Andorhal flour, dear, and a starter my father kept going for thirty years before me. The flour comes over on the ferry every week, and the last few sacks have been lovely, so fine and so pale." } },
       choices = {
         { text = "Andorhal flour? Are you sure it's sound?", next = "bread2" },
-        { text = "It sounds like honest bread.", next = "bread2" },
+        { text = "It sounds like honest bread.", next = "BACK", reply = "Honest as the day, dear, and made from the best grain in Lordaeron. The king's own table gets the same flour." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -790,11 +798,15 @@ P:NPC {
       lines = { { id = "w9_court_d", text = "The dead, {class}. Every ghost of Caer Darrow who remembers enough to bring a complaint comes to this door, and I hear it, and I write it down in a ledger that only I can read. Most of the cases are against the same three names." } },
       choices = {
         { text = "Which three names?", next = "w9_court2" },
-        { text = "Do the ghosts accept your rulings?", next = "w9_court2" },
+        { text = "Do the ghosts accept your rulings?", next = "sa_rulings" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
+    sa_rulings = {
+      lines = { { id = "sa_rulings_d", text = "Most of them do, {class}, because being heard is what they came for. A few go away angry and come back the next night to argue it again, which is very like the living, I find." } },
+      choices = { { text = "Fair enough. Something else, magistrate.", next = "BACK" } },
+    },
     w9_court2 = {
       lines = { { id = "w9_court2_d", text = "Alexei Barov, who sold the cellars, Ras Frostwhisper, who filled them, and Kel'Thuzad, who taught them both that it could be done. I cannot try them, of course, but a magistrate who stops recording the evidence has stopped being a magistrate." } },
       choices = {
@@ -947,7 +959,7 @@ P:NPC {
       lines = { { id = "mfr_1", text = "Still? Aye, they would be; they've no sense of when a welcome's worn out. They call themselves scholars, but they keep a list of every family on the island, and nae scholar I ever met needed one of those." } },
       choices = {
         { text = "Did anyone in town stand against them?", next = "mf_robes2" },
-        { text = "A list like that is for a harvest of people.", next = "mf_robes2" },
+        { text = "A list like that is for a harvest of people.", next = "BACK", reply = "I see that now, an' I didnae then. Eva Sarkhoff told me plain tae stop selling iron up the hill, an' I should have listened." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1142,7 +1154,7 @@ P:NPC {
       lines = { { id = "w9_prize_d", text = "Sammy's ribbon! The blue one his mother tied in his hair for the harvest, and he says it's not a hair ribbon, it's a soldier's sash, but it's a ribbon. I've won it three times and he keeps winning it back while I'm not looking." } },
       choices = {
         { text = "How does he win it back?", next = "w9_prize2" },
-        { text = "That's a fine prize.", next = "w9_prize2" },
+        { text = "That's a fine prize.", next = "BACK", reply = "It is, the finest! He always wins it back, though, and I don't mind, because then we have something left to race for." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1322,7 +1334,7 @@ P:NPC {
       lines = { { id = "w9_after_d", text = "Go home for supper, I think, only I've been thinking that for a while and I haven't been hungry once. Mum always calls from the window when the bells ring, and the bells haven't rung, so we just keep racing." } },
       choices = {
         { text = "When did the bells last ring?", next = "w9_after2" },
-        { text = "Maybe she's calling and you can't hear.", next = "w9_after2" },
+        { text = "Maybe she's calling and you can't hear.", next = "BACK", reply = "Maybe. Rory says I shouldn't think about it too much, and I'm trying, but it's very hard." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1337,7 +1349,7 @@ P:NPC {
     cheat = {
       lines = { { id = "c_default", text = "She starts early. Every time. And when I say so, she says I pushed her at the corner, and I only pushed her once, a long time ago, and I said sorry. But she's my friend, so I keep racing." } },
       choices = {
-        { text = "You could refuse to race until she's fair.", next = "cheat2" },
+        { text = "You could refuse to race until she's fair.", next = "BACK", reply = "But then we'd stop racing, and if we stopped there'd be nothing to do but go home, and it's quiet at home." },
         { text = "Why keep racing, if it's not fair?", next = "cheat2" },
         { text = "I have another question for you.", next = "BACK" },
       },

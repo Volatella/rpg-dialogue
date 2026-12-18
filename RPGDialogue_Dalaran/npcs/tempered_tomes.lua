@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "w8_free_a", text = "Write letters home that I'm not sure will arrive, and walk the city's walls to see how the Kirin Tor anchored them. I'm told that's not a hobby, but it's the closest thing I have." } },
       choices = {
         { text = "What have you learned from the walls?", next = "w8_free2" },
-        { text = "You should rest sometimes.", next = "w8_free2" },
+        { text = "You should rest sometimes.", next = "BACK", reply = "Walking the walls is resting, for me. My hands would only fidget otherwise." },
         { text = "Let me take this another way, La'tanja.", next = "BACK" },
       },
     },
@@ -396,7 +396,7 @@ P:NPC {
     w8_fam = {
       lines = { { id = "w8_fam_a", text = "Not by name, but there's a line in a human traveller's journal about a magister of Eldre'Thalas who wore a brooch like my grandmother's. It might mean nothing, and I've read it so often that the page has gone soft." } },
       choices = {
-        { text = "It might mean everything.", next = "w8_fam2" },
+        { text = "It might mean everything.", next = "BACK", reply = "That's what I tell myself when the page feels thinnest." },
         { text = "Have you asked Ranath about it?", next = "w8_fam2" },
         { text = "I'd like to talk about something else, Ysa'bel.", next = "BACK" },
       },

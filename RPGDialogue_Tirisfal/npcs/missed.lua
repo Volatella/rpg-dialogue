@@ -1166,7 +1166,7 @@ P:NPC {
         { id = "d2_chapel_1", text = "It suits it better than it ever suited the old priest who preached here, who stands in the yard now and cannot remember a word of his sermons. Deathknell was a parish of farmers who prayed for rain, and the Light sent them a plague instead." },
       },
       choices = {
-        { text = "You enjoy that irony.", next = "d2_chapel2" },
+        { text = "You enjoy that irony.", next = "BACK", reply = "Enjoy is a living word, but I'll grant it pleases me. Duesten keeps to the altar, and I keep to the shadows behind it." },
         { text = "Does Dark Cleric Duesten share the chapel?", next = "d2_chapel2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1186,7 +1186,7 @@ P:NPC {
       },
       choices = {
         { text = "What should make him hesitate?", next = "d2_venya2" },
-        { text = "Judgement can't be taught, surely.", next = "d2_venya2" },
+        { text = "Judgement can't be taught, surely.", next = "BACK", reply = "It can, if the student is shown what comes of lacking it. The orcs' history is the proof, and I make every pupil learn it." },
         { text = "Speak of something else.", next = "BACK" },
       },
     },
@@ -1331,7 +1331,7 @@ P:NPC {
       },
       choices = {
         { text = "William Pickman, the cook?", next = "d2_food2" },
-        { text = "At least you're fed.", next = "d2_food2" },
+        { text = "At least you're fed.", next = "BACK", reply = "Fed, aye, an' the cook comes down himself sometimes tae ask how the seasoning is. The worst of it is, I tell him." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

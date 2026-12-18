@@ -34,7 +34,7 @@ P:NPC {
       lines = { { id = "mrl_1", text = "Every wagon that came up the road into this fortress, stranger, what it carried and how many guarded it. I counted iron and grain and cages, and the cages were the part that frightened me, because they were coming in empty and going out full." } },
       choices = {
         { text = "Full of what? Prisoners?", next = "mr_log2" },
-        { text = "Then the log matters more than any of us.", next = "mr_log2" },
+        { text = "Then the log matters more than any of us.", next = "BACK", reply = "It might, stranger, so I keep it closer than my own sword." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -396,7 +396,7 @@ P:NPC {
     jj_ogre = {
       lines = { { id = "jjo_1", text = "Kid, I tried, believe me, I walked right up to Sunnyglade with a contract and a smile. Clubtoe took the contract, ate half of it, and told me he only fights the cultists, and he does it for free, which broke my heart a second time." } },
       choices = {
-        { text = "Some fighters care about more than the purse.", next = "jj_ogre2" },
+        { text = "Some fighters care about more than the purse.", next = "BACK", reply = "Sure, kid, and those are the ones who die poor." },
         { text = "Did he at least eat the half with the fees?", next = "jj_ogre2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

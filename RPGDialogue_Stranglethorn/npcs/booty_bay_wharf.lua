@@ -1019,7 +1019,7 @@ P:NPC {
       lines = { { id = "w8_un_a", text = "They sit, friend, and then they sit a while longer, and then the Cartel sells them by the crate to the shops on the lower docks. A drowned man's boots are a hard sell, though you'd be surprised how often someone takes them in the end." } },
       choices = {
         { text = "Who would buy a drowned man's boots?", next = "w8_un2" },
-        { text = "That's a grim way to stock a shop.", next = "w8_un2" },
+        { text = "That's a grim way to stock a shop.", next = "BACK", reply = "Grim, maybe, but the sea never gives back what it takes, friend, so somebody may as well put it to use." },
         { text = "Every lot sells eventually. That's the Cartel way.", next = "w8_un2", when = { race = "Goblin" } },
         { text = "Let's speak of something else, Graves.", next = "BACK" },
       },
@@ -1039,7 +1039,7 @@ P:NPC {
       lines = { { id = "d6_odd_a", text = "A ship's figurehead, friend, a mermaid with half her face gone, pulled off the reef after a storm. It sat behind the counter for thirty days and watched me while I worked, and I'll admit I didn't mind the company." } },
       choices = {
         { text = "Who bought a mermaid with half a face?", next = "d6_odd2" },
-        { text = "You sound sorry to see her go.", next = "d6_odd2" },
+        { text = "Who was soft-hearted enough to buy her?", next = "d6_odd2" },
         { text = "I have another question for you, Graves.", next = "BACK" },
       },
     },
@@ -1180,7 +1180,7 @@ P:NPC {
       lines = { { id = "w8_sea_a", text = "Oh, oh, chief, you didn't hear it from me, but Fleet Master Seahorn's people have been buyin' every Bloodsail chart that turns up, every one, top bid, no haggling. Somebody up in the Baron's tower wants to know where those pirates sleep, and it ain't for a social call." } },
       choices = {
         { text = "Why would Seahorn want their charts?", next = "w8_sea2" },
-        { text = "You'll get yourself killed talking like that.", next = "w8_sea2" },
+        { text = "You'll get yourself killed talking like that.", next = "BACK", reply = "Maybe, chief, but every sailor on these docks already knows it, so I'm hardly spilling secrets." },
         { text = "A rogue could fetch those charts cheaper.", next = "w8_sea2", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Kresky?", next = "BACK" },
       },
@@ -1223,7 +1223,7 @@ P:NPC {
       lines = { { id = "gs_default", text = "Right, right, so a Blackwater bosun posted a Bloodsail captain's spyglass, but it's got a Stormwind maker's mark, chief, which means somebody stole it twice. And somebody's been buyin' up every bolt of red cloth in the house, and red cloth's only good for one thing on this coast." } },
       choices = {
         { text = "Red cloth? Someone's making Bloodsail sashes?", next = "gossip_red" },
-        { text = "You shouldn't spread other people's business.", next = "gossip_red" },
+        { text = "You shouldn't spread other people's business.", next = "BACK", reply = "Other folks' business is the only business I've got, chief. They bid, I watch, and a little talk keeps the whole room honest." },
         { text = "Tell me about this spyglass.", next = "spyglass" },
       },
     },
@@ -1336,7 +1336,7 @@ P:NPC {
       lines = { { id = "w8_ar_a", text = "Does it, champ! Every time Short John drops that chest in the pit, somebody fights their way to it, and somebody else stabs 'em on the way out, and the winner comes straight to O'reely to sell the prize. Blood on the lot, champ, and the bids go through the roof." } },
       choices = {
         { text = "Does a bit of blood really make the bids go up?", next = "w8_ar2" },
-        { text = "I'd sooner win the chest than buy it.", next = "w8_ar2" },
+        { text = "I'd sooner win the chest than buy it.", next = "BACK", reply = "Then win it, champ, and bring it here still bleedin', because a chest with a story sells for twice the price." },
         { text = "I've fought in that pit myself.", next = "w8_ar2", when = { class = "WARRIOR" } },
         { text = "Let me take this another way, O'reely.", next = "BACK" },
       },

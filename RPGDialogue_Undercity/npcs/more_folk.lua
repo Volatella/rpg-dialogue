@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "What do your agents see there?", next = "d2_home2" },
-        { text = "The Bulwark seems strong enough.", next = "d2_home2" },
+        { text = "The Bulwark seems strong enough.", next = "BACK", reply = "Strong enough against the mindless dead, yes. It's the ones who still think that worry me." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "Which report was that?", next = "d2_bad2" },
-        { text = "A grim outlook.", next = "d2_bad2" },
+        { text = "A grim outlook.", next = "BACK", reply = "Grim, and earned. I filed a cheerful report once, and I've regretted it ever since." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2247,7 +2247,7 @@ P:NPC {
       lines = { { id = "l_default", text = "The brown caps and the pale flat ones, and nothing with spots. The spotted ones do no harm to us, because there's little left in us to harm, but an orc who ate one last spring saw his ancestors for two days." } },
       choices = {
         { text = "Was he all right afterwards?", next = "living2" },
-        { text = "Some shamans would pay for that.", next = "living2" },
+        { text = "Some shamans would pay for that.", next = "BACK", reply = "One tried, and I turned him away. I've no wish to be blamed for a dead shaman." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3726,7 +3726,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you guessed quietly?", next = "d2_odd2" },
-        { text = "Discretion is part of the trade.", next = "d2_odd2" },
+        { text = "Discretion is part of the trade.", next = "BACK", reply = "It's the whole of the trade, friend. The coin is only how we keep score." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -3745,7 +3745,7 @@ P:NPC {
       },
       choices = {
         { text = "Thieves trust a bank?", next = "d2_thieves2" },
-        { text = "Clever arrangement.", next = "d2_thieves2" },
+        { text = "Clever arrangement.", next = "BACK", reply = "Not clever, only honest. Nobody knows a good lock better than a thief." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -4075,7 +4075,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you sell it?", next = "d2_strange2" },
-        { text = "That sounds like the Apothecarium's doing.", next = "d2_strange2" },
+        { text = "That sounds like the Apothecarium's doing.", next = "BACK", reply = "I wondered that myself, love, and I decided I'd rather not know." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -4094,7 +4094,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the troll do with them?", next = "d2_buyers2" },
-        { text = "Eunice sounds like a good customer.", next = "d2_buyers2" },
+        { text = "Eunice sounds like a good customer.", next = "BACK", reply = "The best I have, love, and she's never once haggled over a root." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

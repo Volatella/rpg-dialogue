@@ -136,8 +136,8 @@ P:NPC {
       big = true,
       lines = { { id = "ab_default", text = "A great stitched thing of corpses that marches on the town some nights, overrunning the Night Watch camps on the road. When it comes I shout 'Rouse to arms, citizens of Darkshire!' and everybody who can hold a weapon gathers in the center of town." } },
       choices = {
-        { text = "When it comes, I'll stand with the town.", next = "ab_more", fx = { align = { honor = 1 } } },
-        { text = "Let the Watch handle it. That's their job.", next = "ab_more", fx = { align = { honor = -1 } } },
+        { text = "When it comes, I'll stand with the town.", next = "ab_more", reply = "Good, friend, because Darkshire needs every arm against that thing, and against whoever made it.", fx = { align = { honor = 1 } } },
+        { text = "Let the Watch handle it. That's their job.", next = "ab_more", reply = "The Watch is spread thin, friend, and nobody's told them who's making such things.", fx = { align = { honor = -1 } } },
         { text = "Who made such a thing?", next = "ab_more" },
       },
     },
@@ -276,8 +276,8 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "After Gnomeregan fell, I wandered, and Darkshire was the first place that let me set up a bench without asking questions. The town needs engineers, too: lamps, traps, wagon axles, all the little things that keep the dark back." } },
       choices = {
-        { text = "That's good work, and you're helping people who need it.", next = "wh_more", fx = { align = { light = 1 } } },
-        { text = "You should go back and fight for Gnomeregan.", next = "wh_more", fx = { align = { light = -1 } } },
+        { text = "That's good work, and you're helping people who need it.", next = "wh_more", reply = "Thank you, friend, though some days I wonder if I'm needed more at home.", fx = { align = { light = 1 } } },
+        { text = "You should go back and fight for Gnomeregan.", next = "wh_more", reply = "Maybe I should, and believe me, I think about it.", fx = { align = { light = -1 } } },
         { text = "Do you miss Gnomeregan?", next = "wh_more" },
       },
     },

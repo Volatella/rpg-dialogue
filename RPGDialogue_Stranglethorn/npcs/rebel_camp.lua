@@ -260,8 +260,8 @@ P:NPC {
         { id = "l_default", text = "With what? Most of the expedition went with him. We'd have been killing our own friends in the dark, and losing." },
       },
       choices = {
-        { text = "You did the right thing.", next = "left_stormwind", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Stormwind will call it desertion.", next = "left_stormwind", fx = { affinity = -1, align = { order = 2 } } },
+        { text = "You did the right thing.", next = "left_stormwind", reply = "I hope so, and I hope Stormwind sees it the same way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Stormwind will call it desertion.", next = "left_stormwind", reply = "It might, and that's why I've tried to tell the city our side of it.", fx = { affinity = -1, align = { order = 2 } } },
         { text = "Does Stormwind even know?", next = "left_stormwind", fx = { trait = { curious = 1 } } },
       },
     },

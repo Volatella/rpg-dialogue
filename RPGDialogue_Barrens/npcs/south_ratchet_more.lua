@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "dk_default", text = "Sailors, grunts and anybody waiting on a boat, which in Ratchet is everybody sooner or later. The goblins drink it fastest, the orcs drink it loudest, and the tauren drink it slowest and tell me what herbs I've left out, which I resent and then fix." } },
       choices = {
         { text = "What herbs did the tauren tell you to add?", next = "drinkers2" },
-        { text = "A tauren critic is a patient one.", next = "drinkers2" },
+        { text = "A tauren critic is a patient one.", next = "BACK", reply = "Patient and right, which is the worst kind of critic. My summer batch sells out because of one." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "mn_default", text = "Once, in a trogg cave, and he got out alive by rolling a barrel of trogg brew into their tunnel and walking out while they fought over it. He used to say it was the only time a bad beer saved a good brewer. He was a dwarf-sized orc with a laugh you could hear from the docks." } },
       choices = {
         { text = "Is he still living?", next = "mentor2" },
-        { text = "A barrel's a fine weapon, used right.", next = "mentor2" },
+        { text = "A barrel's a fine weapon, used right.", next = "BACK", reply = "It is, and my old master could use one better than any axeman I've known." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

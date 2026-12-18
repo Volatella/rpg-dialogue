@@ -31,7 +31,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Stonard trouble them?", next = "x8_broken2" },
-        { text = "The shame of the old Horde runs deep.", next = "x8_broken2" },
+        { text = "The shame of the old Horde runs deep.", next = "BACK", reply = "Deep as this swamp. Our orders are to leave the draenei alone, and most of us are glad, for I would not know how to begin an apology for a world." },
         { text = "That's a heavy thing. Let me ask about something else.", next = "BACK" },
       },
     },
@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "w8_duty_a", text = "The wall on the Nethergarde side, at night, when the mist comes up and you cannot see your own axe. The humans' mages send lights over the trees sometimes, just to remind us they are there." } },
       choices = {
         { text = "Do the humans ever attack?", next = "w8_duty2" },
-        { text = "A wall is only as strong as its watch.", next = "w8_duty2" },
+        { text = "A wall is only as strong as its watch.", next = "BACK", reply = "So it is, and so I keep my axe sharp. The humans are busy watching the Dark Portal, but a quiet enemy is still an enemy." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "And when the frogs go quiet near you?", next = "x8_track2" },
-        { text = "Listening to frogs. That's a hunter's trick.", next = "x8_track2" },
+        { text = "Listening to frogs. That's a hunter's trick.", next = "BACK", reply = "The best one I know. Last spring the frogs went silent around me in the Sorrowmurk, and I stood still half a day until something huge slid past and away." },
         { text = "I'll listen for frogs. Something else.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
       lines = { { id = "w8_str_a", text = "Wax, and a pouch of oiled leather from Thralosh, and I string the bow only when I see the beast. A wet string throws the arrow low, and a crocolisk does not give you a second chance." } },
       choices = {
         { text = "How many strings do you carry?", next = "w8_str2" },
-        { text = "You could use a gun instead.", next = "w8_str2" },
+        { text = "You could use a gun instead.", next = "BACK", reply = "A gun is loud, and loud frightens the frogs, and if the frogs are frightened the grunts eat bread. They'd grumble less about the bread than about me, but still." },
         { text = "I'm a hunter. I carry three spares.", next = "w8_str2", when = { class = "HUNTER" } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -384,7 +384,7 @@ P:NPC {
       },
       choices = {
         { text = "Mourning what?", next = "x8_drag2" },
-        { text = "A dragon in mourning. That's a strange neighbour.", next = "x8_drag2" },
+        { text = "A dragon in mourning. That's a strange neighbour.", next = "BACK", reply = "Strange, but quiet. I think it mourns the temple, or what lies under it, for the green dragons watch the Atal'ai as we do." },
         { text = "Let the dragon grieve. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -835,7 +835,7 @@ P:NPC {
       },
       choices = {
         { text = "Who were the travellers?", next = "x8_dead2" },
-        { text = "A silent pass and a watching tower. I'd turn back too.", next = "x8_dead2" },
+        { text = "A silent pass and a watching tower. I'd turn back too.", next = "BACK", reply = "Most do. I once led a lone human in a long coat who paid in old gold, and he went straight toward that tower. I hope for his sake he knew what he was doing." },
         { text = "I'll keep clear of the pass. Ask you something else.", next = "BACK" },
       },
     },
@@ -854,7 +854,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you know when a path has gone bad?", next = "x8_season2" },
-        { text = "So a map of the swamp is worthless.", next = "x8_season2" },
+        { text = "So a map of the swamp is worthless.", next = "BACK", reply = "Worthless by autumn. Trust the reeds instead: when they lean and the water darkens, the path has gone bad." },
       },
     },
     x8_season2 = {
@@ -870,7 +870,7 @@ P:NPC {
       lines = { { id = "w8_mark_a", text = "Knots in the reeds, mostly, two for firm ground and three for a turn, and a red rag on a stick where the path goes under water at high tide. The trolls cut my rags down sometimes, and I tie them up again, and that's the whole war between us." } },
       choices = {
         { text = "Why do the trolls cut them?", next = "w8_mark2" },
-        { text = "Two knots firm, three a turn. Got it.", next = "w8_mark2" },
+        { text = "Two knots firm, three a turn. Got it.", next = "BACK", reply = "Good, and if you see a path with no knots at all, turn back, even if it looks dry. The trolls cut my rags to lead travellers toward the temple." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1007,7 +1007,7 @@ P:NPC {
       },
       choices = {
         { text = "Can anything be done for them?", next = "x8_lost2" },
-        { text = "Your own kin, turned against you. That's cruel.", next = "x8_lost2" },
+        { text = "Your own kin, turned against you. That's cruel.", next = "BACK", reply = "Cruel, yes, and yet I do not let myself call them monsters. When I see one through the trees, I remember they were once a weaver, a farmer, a singer." },
         { text = "I'll go carefully near Fallow Sanctuary. Something else.", next = "BACK" },
       },
     },

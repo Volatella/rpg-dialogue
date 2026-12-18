@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "w9_sammy_d", text = "Young Sammy, the one forever racing round the fountain? Course I do, his uncle stands the wall with me, by the big cannon. The lad brings him bread every noon, though I've not seen him do it for a while now, come to think of it." } },
       choices = {
         { text = "Where is his uncle now?", next = "w9_sammy2" },
-        { text = "The boy is still racing.", next = "w9_sammy2" },
+        { text = "The boy is still racing.", next = "BACK", reply = "Is he? Good. His uncle's on the wall, I expect, though I can't picture his face right now, which is strange." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
       lines = { { id = "cnc_1", text = "Four guns on this wall, friend, and a crew of three to each, with a powder boy running between. My loader went up to the keep for fresh powder the grey morning, and he must have been kept there, because he's not come back." } },
       choices = {
         { text = "Who kept the guns in good repair?", next = "cn_crew2" },
-        { text = "The keep is no place to send a boy now.", next = "cn_crew2" },
+        { text = "The keep is no place to send a boy now.", next = "BACK", reply = "Nonsense, traveller, the boy loves the guns. Frostwake the smith keeps them in good repair, and he'll look after him." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -478,7 +478,7 @@ P:NPC {
       lines = { { id = "ctb_1", text = "Seed cakes, dear, hundreds of them, and honey loaves for the Barov table, and little bread horses for the children. The whole town smelled of my ovens for a week, and folk came across the lake from the farms just to buy them." } },
       choices = {
         { text = "Where did the honey come from?", next = "ct_bake2" },
-        { text = "It sounds like a happy festival.", next = "ct_bake2" },
+        { text = "It sounds like a happy festival.", next = "BACK", reply = "The happiest of the year, and the honey cakes go first. Funny, I've not had a jar of honey from the Dalsons since the grain came." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -679,11 +679,15 @@ P:NPC {
       lines = { { id = "w9_inn_d", text = "It's the busiest building in Brill, and the only one where the living and the dead drink under the same roof without anybody being sick, mostly. Innkeeper Renee keeps it tidy, and she charges the living a little extra, which I suspect is the only justice they'll find here." } },
       choices = {
         { text = "Do you drink there yourself?", next = "w9_inn2" },
-        { text = "The living pay more?", next = "w9_inn2" },
+        { text = "The living pay more?", next = "sa_pay" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
+    sa_pay = {
+      lines = { { id = "sa_pay_d", text = "A copper or two a cup, and Renee calls it a tax on having a pulse. The living grumble and pay it anyway, because hers is the only honest ale in Tirisfal." } },
+      choices = { { text = "Fair enough. Something else.", next = "BACK" } },
+    },
     w9_inn2 = {
       lines = { { id = "w9_inn2_d", text = "I sit there of an evening, for the habit of it, and order a cup of something I can no longer taste. It reminds me of who I was, which some Forsaken avoid, but I would rather remember badly than forget entirely." } },
       choices = {
@@ -844,7 +848,7 @@ P:NPC {
       lines = { { id = "w9_desert_d", text = "Hunt them down, usually, because a Forsaken who walks away from Brill rarely walks anywhere good. Some go to the Scourge, some to the Scarlets with a story to sell, and a few just wander into the hills and stand there until something eats them." } },
       choices = {
         { text = "Do you ever let one go?", next = "w9_desert2" },
-        { text = "That's a cold way to treat your own.", next = "w9_desert2" },
+        { text = "That's a cold way to treat your own.", next = "BACK", reply = "Cold is what the Dark Lady asks of us. Still, I looked the other way once, for a farmer's daughter, and I've wondered since whether it was mercy." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1145,7 +1149,7 @@ P:NPC {
       lines = { { id = "w9_tell_d", text = "That the people who lived here loved their fields, child, for I can feel it still in the grey earth, beneath the plague. The ancestors of my people do not know the humans of Lordaeron, and someone should speak for them, even an elf who never met them." } },
       choices = {
         { text = "Why you, of all people?", next = "w9_tell2" },
-        { text = "They'd want to be remembered well.", next = "w9_tell2" },
+        { text = "They'd want to be remembered well.", next = "BACK", reply = "They would, and so I remember them. I stood at Hyjal and learned that the only cruelty worse than death is being forgotten after it." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1319,11 +1323,15 @@ P:NPC {
       },
       choices = {
         { text = "Does it ever get through?", next = "w9_dark2" },
-        { text = "Could the students learn that?", next = "w9_dark2" },
+        { text = "Could the students learn that?", next = "sa_students" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
 
+    sa_students = {
+      lines = { { id = "sa_students_d", text = "Some of them might, young one, if anyone in that school still wished to be taught such things. The students I see have already chosen their teachers, and the moon is not among them." } },
+      choices = { { text = "I understand. Something else, Elder.", next = "BACK" } },
+    },
     w9_dark2 = {
       lines = { { id = "w9_dark2_d", text = "Once, in the first year, when I heard a child weeping beyond those doors and could not go to it. That was the closest the dark came, for grief opens doors that fear does not, and I learned to grieve with my eyes on the sky." } },
       choices = {

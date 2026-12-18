@@ -33,7 +33,7 @@ P:NPC {
       },
       choices = {
         { text = "And Weegli?", next = "x6_share2" },
-        { text = "A boat sounds peaceful. I'm surprised.", next = "x6_share2" },
+        { text = "A boat sounds peaceful. I'm surprised.", next = "BACK", reply = "Surprised? An old sergeant can want a quiet boat, friend, somewhere the trolls can't reach, where I can count my share twice." },
       },
     },
     x6_share2 = {
@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "w8_long_a", text = "Long enough that Murta's started naming the vultures, pal, and that's a bad sign for everybody's sanity. The trolls feed us just enough to keep us fresh for the sacrifice, which is very thoughtful of them, if you think about it." } },
       choices = {
         { text = "What has Murta named them?", next = "w8_long2" },
-        { text = "You don't seem too worried.", next = "w8_long2" },
+        { text = "You don't seem too worried.", next = "BACK", reply = "Worried? Sure I'm worried, but worryin' don't open cages, and you just might." },
         { text = "Let me ask you about something else, Sergeant.", next = "BACK" },
       },
     },

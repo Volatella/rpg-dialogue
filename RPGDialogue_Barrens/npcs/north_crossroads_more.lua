@@ -160,7 +160,7 @@ P:NPC {
       lines = { { id = "fl_default", text = "Some come back from the mountaintop burned and angry, and I sit them by this fire until the anger goes. A few never climb at all, and that's no shame, because the earth will still answer them. The fire only wants those it can trust." } },
       choices = {
         { text = "And the ones who want it too much?", next = "fail2" },
-        { text = "Fire trusting anyone sounds dangerous.", next = "fail2" },
+        { text = "Fire trusting anyone sounds dangerous.", next = "BACK", reply = "It is, and that's why I choose my students carefully. Fire forgives nothing." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

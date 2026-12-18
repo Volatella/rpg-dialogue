@@ -34,7 +34,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you know what was in the casket?", next = "x8_relic2" },
-        { text = "That casket would worry me too.", next = "x8_relic2" },
+        { text = "That casket would worry me too. Any idea what was in it?", next = "x8_relic2" },
         { text = "Enough of relics. I'll ask something else.", next = "BACK" },
       },
     },
@@ -52,7 +52,7 @@ P:NPC {
       },
       choices = {
         { text = "How does a mage come to keep a demon?", next = "x8_door2" },
-        { text = "A demon as a doorman. That's bold of Xylem.", next = "x8_door2" },
+        { text = "A demon as a doorman. That's bold of Xylem.", next = "BACK", reply = "Bold is one word for it. My people had another word for it, ten thousand years ago, and it was not a kind one." },
       },
     },
     x8_door2 = {
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you told anyone?", next = "w_night2" },
-        { text = "A star in the tower.", next = "w_night2" },
+        { text = "A star in the tower.", next = "BACK", reply = "A star, or something wearing a star's light. I have watched it too long to call it beautiful anymore." },
       },
     },
     w_night2 = {
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she right to be wary?", next = "x8_coral2" },
-        { text = "Bringing bread to your master's watcher is generous.", next = "x8_coral2" },
+        { text = "Bringing bread to your master's watcher is generous.", next = "BACK", reply = "It's only bread, and she's out on that cliff in all weathers. Somebody ought to." },
         { text = "I'll leave the watching to her. Something else.", next = "BACK" },
       },
     },
@@ -207,7 +207,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens on the tenth try?", next = "x8_ward2" },
-        { text = "Smoking chalk sounds like a lesson in waiting.", next = "x8_ward2" },
+        { text = "Smoking chalk sounds like a lesson in waiting.", next = "BACK", reply = "It is, and a lesson in sweeping up, too. I've become very good with a broom." },
       },
     },
     x8_ward2 = {
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever find out what it was?", next = "w_hard2" },
-        { text = "Eleven hours is a long time.", next = "w_hard2" },
+        { text = "Eleven hours is a long time.", next = "BACK", reply = "It was, and my arms shook for most of it. I don't think I'd do it again, and I don't think I'd say no." },
       },
     },
     w_hard2 = {

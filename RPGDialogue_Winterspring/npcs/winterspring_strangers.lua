@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "w9_manners_d", text = "Why, thank you, friend! I have studied manners in many courts, in many places very far from here, and I have found that a pleasant word opens more doors than a battering ram, and leaves the doors in much better condition." } },
       choices = {
         { text = "What courts were those?", next = "w9_manners2" },
-        { text = "Manners can hide a great deal.", next = "w9_manners2" },
+        { text = "Manners can hide a great deal.", next = "BACK", reply = "They can, friend, and they do, and that is rather the point of them." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -457,7 +457,7 @@ P:NPC {
       lines = { { id = "rd_default", text = "Every day, from the springs to the gates of Everlook and back, rain or snow or the other sort of snow. I nod to the bruisers at the gate, I wave to the furbolgs on the hill, and I count the travellers who pass me, which is a little hobby of mine." } },
       choices = {
         { text = "What do you count them for?", next = "road2" },
-        { text = "That sounds like a very lonely hobby.", next = "road2" },
+        { text = "That sounds like a very lonely hobby.", next = "BACK", reply = "Lonely? Oh, no, friend. I meet the most interesting people, once." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -171,7 +171,7 @@ P:NPC {
       lines = { { id = "x7_siln_l", text = "Siln laughs at Tigor and at me, about equally, and the students like her best for it. She teaches the water and the healing, and she says I carve totems as if the spirits might judge the grain." } },
       choices = {
         { text = "Do they judge the grain?", next = "x7_siln2" },
-        { text = "So she keeps the peace between you two.", next = "x7_siln2" },
+        { text = "So she keeps the peace between you two.", next = "BACK", reply = "She keeps us both humble, which is close enough. A cracked totem fails in a fight and she knows it; she just likes to see my ears go back." },
         { text = "Let's speak of something else, Beram.", next = "BACK" },
       },
     },
@@ -1522,7 +1522,7 @@ P:NPC {
       lines = { { id = "l_default", text = "Not easily, and not without cost. When I woke in the grave I was certain the Light had turned its back on me, so I turned mine on it for a long while, until I learned it had only been waiting for me to ask again." } },
       choices = {
         { text = "And it simply answered?", next = "light2" },
-        { text = "The Light abandoned Lordaeron. Why trust it now?", next = "light2" },
+        { text = "The Light abandoned Lordaeron. What does it cost you now?", next = "light2" },
       },
     },
     light2 = {

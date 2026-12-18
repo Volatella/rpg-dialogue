@@ -558,7 +558,7 @@ P:NPC {
       lines = { { id = "x7_dye_l", text = "Black hides stains, and grey hides more, and the Dark Lady's purple is the only colour the deathguards will wear with any pride. I'd give a week's thread for a bolt of honest red, but the orcs keep all the red for themselves." } },
       choices = {
         { text = "Would the deathguards wear red?", next = "x7_dye2" },
-        { text = "Purple suits the Forsaken well enough.", next = "x7_dye2" },
+        { text = "Purple suits the Forsaken well enough.", next = "BACK", reply = "Well enough, and they'd never let me try anything else." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -750,7 +750,7 @@ P:NPC {
       lines = { { id = "x7_south_l", text = "I bought my fish at the Southshore market every week for twenty years. The fishmonger's wife used to put a crab in the basket for nothing, because she said I looked too thin to be a cook." } },
       choices = {
         { text = "Is she still there?", next = "x7_south2" },
-        { text = "Southshore would shoot you now.", next = "x7_south2" },
+        { text = "Southshore would shoot you now.", next = "BACK", reply = "They would, and I'd not blame them. The living have long memories, and so do I." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -931,7 +931,7 @@ P:NPC {
       },
       choices = {
         { text = "What was in it?", next = "d2_danger2" },
-        { text = "You don't seem the kind to scare easily.", next = "d2_danger2" },
+        { text = "You don't seem the kind to scare easily.", next = "BACK", reply = "Fear's for the living, mostly. I keep what's left of mine in a sealed jar." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1246,7 +1246,7 @@ P:NPC {
       },
       choices = {
         { text = "And what do you do with the shanks?", next = "d2_inn2" },
-        { text = "Sounds like you resent him.", next = "d2_inn2" },
+        { text = "Sounds like you resent him.", next = "BACK", reply = "Resent him? He's the only man in town who knows a good cut, and that's the trouble." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1265,7 +1265,7 @@ P:NPC {
       },
       choices = {
         { text = "Which farms are left?", next = "d2_count2" },
-        { text = "That's a grim thing to count.", next = "d2_count2" },
+        { text = "That's a grim thing to count.", next = "BACK", reply = "It's grimmer not to. Somebody has to say the number out loud." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1431,7 +1431,7 @@ P:NPC {
       },
       choices = {
         { text = "And Lieutenant Orinelle?", next = "d2_best2" },
-        { text = "A modest marshal. That's rare.", next = "d2_best2" },
+        { text = "A modest marshal. That's rare.", next = "BACK", reply = "Rare and maddening, from where I stand. My best work, and nobody sees it." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1607,7 +1607,7 @@ P:NPC {
       },
       choices = {
         { text = "Can't you order more?", next = "d2_stock2" },
-        { text = "String will do in a pinch.", next = "d2_stock2" },
+        { text = "String will do in a pinch.", next = "BACK", reply = "It will, love, but nobody's ever thanked me for it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1626,7 +1626,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you think will happen?", next = "d2_breath2" },
-        { text = "Waiting's harder than fighting.", next = "d2_breath2" },
+        { text = "Waiting's harder than fighting.", next = "BACK", reply = "It is, love, and nobody gives you a medal for it either." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1764,7 +1764,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you thank him?", next = "d2_raleigh2" },
-        { text = "He sounds like a good man.", next = "d2_raleigh2" },
+        { text = "He sounds like a good man.", next = "BACK", reply = "He is, more's the pity. I'd find him easier to bear if he weren't." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1783,7 +1783,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you move it?", next = "d2_back2" },
-        { text = "The smell must drive the customers off.", next = "d2_back2" },
+        { text = "The smell must drive the customers off.", next = "BACK", reply = "Not the ones who need what I sell. They hold their noses and pay." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1927,7 +1927,7 @@ P:NPC {
       lines = { { id = "x7_snow_l", text = "It gets easier. Snow keeps a record of everyone who walks on it, and nobody can sweep it clean without leaving a broom mark. The hard weeks are the thaw, when the path is slush and every print fills in by noon." } },
       choices = {
         { text = "And has anyone tried to use the thaw?", next = "x7_snow2" },
-        { text = "So winter is your friend.", next = "x7_snow2" },
+        { text = "So winter is your friend.", next = "BACK", reply = "A friend who tells on everyone, yes. It's the thaw that turns on me." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -1942,7 +1942,7 @@ P:NPC {
       lines = { { id = "x7_ogre_l", text = "Once a season, a hunting party wanders down from the high passes and finds Simone's hedges. They're not subtle, so I hear them half a mile off, and I let the hedges do most of the arguing." } },
       choices = {
         { text = "The hedges stop ogres?", next = "x7_ogre2" },
-        { text = "Ogres must be easier to watch than the Syndicate.", next = "x7_ogre2" },
+        { text = "Ogres must be easier to watch than the Syndicate.", next = "BACK", reply = "Easier to hear, certainly. Simone's hedges do most of the work with ogres." },
         { text = "Never mind the ogres.", next = "BACK" },
       },
     },
@@ -2172,7 +2172,7 @@ P:NPC {
     silence = {
       lines = { { id = "silence_1", text = "A word spoken cannot be recovered. In my first trade, a whisper on a stair lost us four good people. Afterward I resolved to say only what I would be content to have an enemy overhear." } },
       choices = {
-        { text = "That's a hard rule to live by.", next = "silence2" },
+        { text = "That's a hard rule to live by.", next = "BACK", reply = "Hard, and it has kept me alive. Few of my old company can say the same." },
         { text = "Do you never simply talk?", next = "silence2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2439,7 +2439,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of the rats?", next = "d2_strange2" },
-        { text = "A purring crate. That's a little sad.", next = "d2_strange2" },
+        { text = "A purring crate. That's a little sad.", next = "BACK", reply = "It is a little sad, isn't it? I visit it sometimes, which is sadder." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2457,7 +2457,7 @@ P:NPC {
         { id = "d2_smudge_1", text = "We do, half and half, with a curtain down the middle so his fumes don't get in my gears and my sparks don't get in his barrels. The curtain's caught fire twice, which isn't anyone's fault, it's just what happens when you share a room." },
       },
       choices = {
-        { text = "Twice seems like someone's fault.", next = "d2_smudge2" },
+        { text = "Twice seems like someone's fault.", next = "BACK", reply = "Well, it isn't mine, and Smudge says it isn't his, so it must be the curtain's." },
         { text = "Does Fahrad know?", next = "d2_smudge2" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2602,7 +2602,7 @@ P:NPC {
       lines = { { id = "x7_clan_l", text = "The Burning Blade, when that name still meant a blademaster and not a cultist. Now the name is worn by fools who serve demons in the caves beneath Orgrimmar and in the wastes of Desolace, and it shames me to hear it." } },
       choices = {
         { text = "Does the shame keep you from going home?", next = "x7_clan2" },
-        { text = "A name can be taken back.", next = "x7_clan2" },
+        { text = "A name can be taken back.", next = "BACK", reply = "Perhaps, by someone younger than I am, with a sharper blade." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -2953,7 +2953,7 @@ P:NPC {
       lines = { { id = "x7_alterac_l", text = "Walls, and the bones of a palace, and the Syndicate living in it like moths in a cloak. Ogres hold the lower streets, and the two quarrel over a kingdom that ended when its king sold it." } },
       choices = {
         { text = "You've walked there?", next = "x7_alterac2" },
-        { text = "A kingdom that betrayed its allies deserves its ruins.", next = "x7_alterac2" },
+        { text = "A kingdom that betrayed its allies deserves its ruins.", next = "BACK", reply = "Perhaps. The ruins don't care what it deserved, and the roses grow there still." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -2968,7 +2968,7 @@ P:NPC {
       lines = { { id = "x7_help_l", text = "Master Kang's sentries, when they have displeased him. He sends them to me to weed the terraces, and they learn more patience from the thistles than from his drills." } },
       choices = {
         { text = "Does Kang know that?", next = "x7_help2" },
-        { text = "Weeding seems a strange punishment for a sentry.", next = "x7_help2" },
+        { text = "A strange punishment. Does Kang know what it teaches?", next = "x7_help2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -3023,7 +3023,7 @@ P:NPC {
       lines = { { id = "garden_1", text = "A wall that does not look like one. Every hedge is thorn at the core. Every terrace gives a watcher above a clear view of whoever stands below. There are three true paths to the door, and I change which three with the seasons. Winstone grumbles at it, and follows my markers." } },
       choices = {
         { text = "And those who take the wrong path?", next = "garden2" },
-        { text = "You've made a fortress out of flowers.", next = "garden2" },
+        { text = "You've made a fortress out of flowers.", next = "BACK", reply = "A garden is a fortress, if you plant it with a little spite." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -3314,7 +3314,7 @@ P:NPC {
       },
       choices = {
         { text = "They steal salt?", next = "d2_gnolls2" },
-        { text = "Lucky you, being so unappetising.", next = "d2_gnolls2" },
+        { text = "Lucky you, being so unappetising.", next = "BACK", reply = "Lucky until they want the salt, and they always want the salt." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3467,7 +3467,7 @@ P:NPC {
       lines = { { id = "x7_crows_l", text = "Mind me? They sit on my shoulders while I hoe. A scarecrow works because a crow thinks it's a man, and I suppose I don't smell enough like one any more to be worth the fright." } },
       choices = {
         { text = "Do they eat your seed?", next = "x7_crows2" },
-        { text = "That must be a lonely thing to learn.", next = "x7_crows2" },
+        { text = "That must be a lonely thing to learn.", next = "BACK", reply = "Lonely enough, but the crows don't seem to mind me, which is something." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -3991,7 +3991,7 @@ P:NPC {
       lines = { { id = "x7_beasts_l", text = "They give me a wide berth, the way they would a dead thing in the road. The deer go round me by fifty paces, and a fox I watched for a whole week never once stopped looking at me sideways." } },
       choices = {
         { text = "Does that trouble a trapper?", next = "x7_beasts2" },
-        { text = "Animals know what's natural.", next = "x7_beasts2" },
+        { text = "Animals know what's natural.", next = "BACK", reply = "They do, and I've learned to make use of it. They're the best sentries I have." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -4064,7 +4064,7 @@ P:NPC {
       lines = { { id = "road_1", text = "Dust, first. A patrol raises a low steady haze, and a raid raises it in bursts. Then birds. Crows go up for men on foot, and they stay down for riders. And at night, the frogs by the ford. When the frogs stop, something is crossing, and I wake Samsa." } },
       choices = {
         { text = "Has Southshore ever caught you off guard?", next = "road2" },
-        { text = "You read the land like a page.", next = "road2" },
+        { text = "You read the land like a page.", next = "BACK", reply = "Most days. The page I misread cost six lives, and I read slower since." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

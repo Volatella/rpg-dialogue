@@ -189,14 +189,14 @@ P:NPC {
       lines = { { id = "ti_default", key = true, text = "A paladin named Tirion Fordring found me living in an old tower near Hearthglen. We fought, the tower came down, and I pulled him out of the rubble because I was too tired of killing to leave him there." } },
       choices = {
         { text = "And then?", next = "tirion2" },
-        { text = "An orc saving a paladin. Strange.", next = "tirion2" },
+        { text = "An orc saving a paladin. What happened then?", next = "tirion2" },
       },
     },
     tirion2 = {
       lines = { { id = "t2_default", text = "His own people came to take me to Stratholme for execution, and Tirion stood between us. For that, they stripped him of his title and his lands, and still he came for me, with Thrall and the new Horde beside him." } },
       choices = {
         { text = "Where is Tirion now?", next = "tirion3" },
-        { text = "Your enemy gave everything for you.", next = "tirion3" },
+        { text = "He gave everything for you. Where is he now?", next = "tirion3" },
       },
     },
     tirion3 = {

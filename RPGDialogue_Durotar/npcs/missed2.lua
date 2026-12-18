@@ -34,7 +34,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Jark pay you fairly?", next = "x4_buy2" },
-        { text = "That's a better trade than most.", next = "x4_buy2" },
+        { text = "That's a better trade than most.", next = "BACK", reply = "It is, and I've made worse ones to stay fed. A turnip never asked me to kill anybody." },
         { text = "I'll buy some, if you sell. Something else.", next = "BACK" },
       },
     },
@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "Which foot do I favour?", next = "x4_ears2" },
-        { text = "That must keep you from sleeping.", next = "x4_ears2" },
+        { text = "That must keep you from sleeping.", next = "BACK", reply = "Sleep comes when it wants to. I've learned to wake quickly instead." },
         { text = "I'll walk more carefully, then. Something else.", next = "BACK" },
       },
     },
@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "w2fs_default", text = "Turnips, from seed I traded off a Mulgore caravan. Every one of them came up the size of a pebble and as hard as one, and I ate them anyway, all winter, because I had planted them myself." } },
       choices = {
         { text = "What made the second season better?", next = "w2first2" },
-        { text = "A winter of pebbles. That's devotion.", next = "w2first2" },
+        { text = "A winter of pebbles. That's devotion.", next = "BACK", reply = "Devotion, or stubbornness. In Durotar the two look much the same." },
         { text = "I have another question for you, Rokar.", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "How does Rokar scare them without a word?", next = "x4_harpy2" },
-        { text = "A stick against harpies? Bold.", next = "x4_harpy2" },
+        { text = "A stick against harpies? Bold.", next = "BACK", reply = "Bold, or foolish. With Rokar I have never been able to tell which." },
         { text = "I'll keep an eye out for them. Something else.", next = "BACK" },
       },
     },
@@ -419,7 +419,7 @@ P:NPC {
       lines = { { id = "jn_kin_l", text = "More of them every year. The tauren bring their drums and the Darkspear bring their dances, and last year the Forsaken sent a cask of something I'd rather not describe." } },
       choices = {
         { text = "Did anyone drink it?", next = "jn_kin2" },
-        { text = "The Forsaken have strange gifts.", next = "jn_kin2" },
+        { text = "The Forsaken have strange gifts.", next = "BACK", reply = "Strange, and they smell worse than they look. The tauren drums were a kinder gift." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

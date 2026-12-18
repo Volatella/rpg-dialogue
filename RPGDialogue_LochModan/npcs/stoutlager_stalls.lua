@@ -37,7 +37,7 @@ P:NPC {
       },
       choices = {
         { text = "Half price for the carter? How did you manage that?", next = "x6_prices2" },
-        { text = "Thin margins and loyal customers. That's sound.", next = "x6_prices2" },
+        { text = "Thin margins and loyal customers. That's sound.", next = "BACK", reply = "Sound enough tae keep the stall open, which is all a Stoutlager asks." },
       },
     },
     x6_prices2 = {
@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "I tailor. Is his thread any good?", next = "x6_rann2", when = { profession = "Tailoring" } },
-        { text = "A fussy man with thread sounds harmless enough.", next = "x6_rann2" },
+        { text = "A fussy man with thread sounds harmless enough.", next = "BACK", reply = "Harmless, aye, till ye tell him his stitchin's crooked." },
       },
     },
     x6_rann2 = {
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did the troggs come up?", next = "ys_why" },
-        { text = "I've fought troggs. They're relentless.", next = "ys_why", when = { minLevel = 12 } },
+        { text = "I've fought troggs. They're relentless.", next = "BACK", reply = "Then ye know why the miners willnae go back up there.", when = { minLevel = 12 } },
       },
     },
     ys_why = {
@@ -265,7 +265,7 @@ P:NPC {
       },
       choices = {
         { text = "And the worst?", next = "x6_best2" },
-        { text = "High praise from a gruff dwarf.", next = "x6_best2" },
+        { text = "High praise from a gruff dwarf.", next = "BACK", reply = "He's earned it, an' I dinnae give it often." },
       },
     },
     x6_best2 = {
@@ -430,7 +430,7 @@ P:NPC {
       },
       choices = {
         { text = "And the way the Magistrate thinks?", next = "x6_test2" },
-        { text = "A barrel on a raft. Very scientific.", next = "x6_test2", fx = { trait = { witty = 1 } } },
+        { text = "A barrel on a raft. And the way the Magistrate thinks?", next = "x6_test2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_test2 = {
@@ -528,7 +528,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever sell it?", next = "vb_sell" },
-        { text = "I'd like to fire the Thunderclap.", next = "vb_sell", when = { race = "Dwarf" } },
+        { text = "I'd like to fire the Thunderclap.", next = "BACK", reply = "So would every dwarf in Thelsamar, but it's gone tae the dam now, more's the pity.", when = { race = "Dwarf" } },
       },
     },
     vb_sell = {

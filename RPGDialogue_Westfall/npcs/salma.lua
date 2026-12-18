@@ -156,7 +156,7 @@ P:NPC {
       },
       choices = {
         { text = "Are they the same as the high elves?", next = "sm_nelf_2" },
-        { text = "You don't seem to mind them.", next = "sm_nelf_2" },
+        { text = "You don't seem to mind them.", next = "BACK", reply = "Mind them? I've never met one to mind. Feed my family and I'll think kindly of anybody." },
       },
     },
     sm_nelf_2 = {

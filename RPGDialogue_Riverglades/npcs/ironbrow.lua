@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the cultists bother the quarry?", next = "x8_stone2" },
-        { text = "Mud and opinions. That's Farholde in four words.", next = "x8_stone2" },
+        { text = "Mud and opinions. That's Farholde in four words.", next = "BACK", reply = "Four words, an' every one o' them true." },
         { text = "Enough about rocks. I'll ask ye something else.", next = "BACK" },
       },
     },
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "A beacon, of all things?", next = "x8_build2" },
-        { text = "A dry roof sounds like the real prize.", next = "x8_build2" },
+        { text = "A dry roof sounds like the real prize.", next = "BACK", reply = "Ye'd think so, but a dry roof willnae bring a rider home in the rain." },
       },
     },
     x8_build2 = {
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "w9_help_d", text = "Thaddeus Brillyard, when he's no' busy wi' his own work, an' whatever soldiers the Commander lets me borrow on their rest days. Half o' them cannae tell mortar from porridge, but they carry stone well enough, an' I teach 'em the rest while they grumble." } },
       choices = {
         { text = "Are any of them any good?", next = "w9_help2" },
-        { text = "Sounds like a hard school.", next = "w9_help2" },
+        { text = "Sounds like a hard school.", next = "BACK", reply = "Hard, aye, but a wall built by a soft school falls on ye." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "w8_house_a", text = "Since the Dark Iron fool's summoning tore my master from the Firelands, three hundred of your years and more. I have tended every hall, ordered every servant and greeted every guest, and none of them has ever stood where you stand." } },
       choices = {
         { text = "Do you hate us for it?", next = "w8_house2" },
-        { text = "You're a servant, nothing more.", next = "w8_house2" },
+        { text = "You're a servant, nothing more.", next = "BACK", reply = "A servant, yes, mortal, and I serve the greatest flame in this world, which is more than any of you can say of your little kings." },
         { text = "I'm a shaman. Fire should not serve only rage.", next = "w8_house2", when = { class = "SHAMAN" } },
         { text = "Can we turn to something else, Executus?", next = "BACK" },
       },

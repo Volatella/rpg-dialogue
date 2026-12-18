@@ -717,7 +717,7 @@ P:NPC {
       lines = { { id = "w9_count_d", text = "Six, and each one bites differently. The old grey one, Skarr, has flown for the Horde since the Warchief's first winter in Durotar, and she's the only rider in Kargath I'd trust to fly through the smoke of the Steppes without me." } },
       choices = {
         { text = "What makes Skarr so good?", next = "w9_count2" },
-        { text = "Do they all bite?", next = "w9_count2" },
+        { text = "What will you do when Skarr's too old to fly?", next = "w9_count2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -903,7 +903,7 @@ P:NPC {
       lines = { { id = "w9_jarkal_d", text = "Jarkal Mossmeld, who keeps the other stores in Kargath and thinks his shelves are more important than mine. He buys from the Gorge road too, so when a caravan comes in, we both stand at the gate and pretend we aren't racing each other to the first crate." } },
       choices = {
         { text = "Who usually wins?", next = "w9_jarkal2" },
-        { text = "Couldn't you two share the caravan?", next = "w9_jarkal2" },
+        { text = "Do you two get along at all?", next = "w9_jarkal2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

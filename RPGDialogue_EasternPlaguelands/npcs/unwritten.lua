@@ -31,7 +31,7 @@ P:NPC {
       lines = { { id = "asw_1", text = "Field Marshal Chambers draws it up, and Lord Tyrosus signs it, and nobody argues with either of them. Four hours on the wall and eight off, and the worst shift is the one before dawn, when the dead push hardest." } },
       choices = {
         { text = "Why do they push hardest before dawn?", next = "as_watch2" },
-        { text = "Eight hours off sounds generous, for a war.", next = "as_watch2" },
+        { text = "Eight hours off sounds generous, for a war.", next = "BACK", reply = "It sounds it, until you learn how much of it goes to mending armour and burying friends." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -179,7 +179,7 @@ P:NPC {
       lines = { { id = "fcd_1", text = "The Scourge came for it in the first winter of the plague, and Joseph Redpath held the town with farmers and a handful of guards until he fell. Then he rose again, fighting for the other side, and that's the part nobody at Light's Hope forgets." } },
       choices = {
         { text = "Does anyone still go to Darrowshire?", next = "fc_darrow2" },
-        { text = "A hero raised against his own people. That's cruel.", next = "fc_darrow2" },
+        { text = "A hero raised against his own people. That's cruel.", next = "BACK", reply = "Cruelty is the Scourge's whole craft. Joseph deserved far better." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -229,7 +229,7 @@ P:NPC {
       lines = { { id = "w9_orders_d", text = "Lord Maxwell Tyrosus, here at the chapel, and the Dawn's council above him, though most days the Scourge gives my orders more plainly than either. I draw the plans, Lord Tyrosus approves them, and the dead decide what's left of them by morning." } },
       choices = {
         { text = "Do you and Tyrosus agree?", next = "w9_orders2" },
-        { text = "Councils don't fight wars.", next = "w9_orders2" },
+        { text = "Councils don't fight wars.", next = "BACK", reply = "No, but they pay for them, and someone must sign the orders." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1118,7 +1118,7 @@ P:NPC {
       lines = { { id = "w9_wait_d", text = "I am a warrior made into a messenger, and a warrior who waits is a blade left to rust. The Warchief sent me to speak for the Horde, so I speak, but every day I stand in this chapel the towers are held by someone else's banner." } },
       choices = {
         { text = "Couldn't you go and take one yourself?", next = "w9_wait2" },
-        { text = "Talking is also a kind of battle.", next = "w9_wait2" },
+        { text = "Talking is also a kind of battle.", next = "BACK", reply = "So the Warchief tells me, and so I fight it, badly." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1144,7 +1144,7 @@ P:NPC {
     task = {
       lines = { { id = "ta_default", text = "Go to the towers and raise the Horde's banner over them. When we hold them, our defenses are stronger, and the Scourge dies faster for it." } },
       choices = {
-        { text = "And if the Alliance holds them already?", next = "rivals" },
+        { text = "Won't the Alliance be raising their own banners?", next = "rivals" },
         { text = "It will be done.", next = "BACK" },
       },
     },
@@ -1242,7 +1242,7 @@ P:NPC {
       lines = { { id = "w9_orders_d", text = "Ironforge, by way of Stormwind, by way of a goblin courier who reads every letter and pretends he doesnae. The king's people want the towers, an' Highlord Bolvar's people want 'em taken without startin' a war wi' the Horde inside the chapel." } },
       choices = {
         { text = "Can both be done?", next = "w9_orders2" },
-        { text = "Sounds like politics.", next = "w9_orders2" },
+        { text = "Sounds like politics.", next = "BACK", reply = "Politics, aye, wi' the Scourge waitin' at the door." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1599,7 +1599,7 @@ P:NPC {
       lines = { { id = "w9_sleep_d", text = "Three, if ye're countin', an' I'd rather ye didnae. There's always another lad off the Plaguewood road wi' a ghoul bite goin' green, an' ye cannae sleep through that, not if ye've a conscience." } },
       choices = {
         { text = "Who looks after you?", next = "w9_sleep2" },
-        { text = "You'll be no use to anyone exhausted.", next = "w9_sleep2" },
+        { text = "You'll be no use to anyone exhausted.", next = "BACK", reply = "So I'm told, every day, by folk who sleep more than I do." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2027,7 +2027,7 @@ P:NPC {
       lines = { { id = "w9_press_d", text = "Smashed, the first night, when an abomination came through the orchard wall and took the press house with it. Forty barrels I'd made that autumn, every one sealed, and the cider ran down the hill into the square and the ghouls walked through it." } },
       choices = {
         { text = "Did any barrels survive?", next = "w9_press2" },
-        { text = "Forty barrels is a lot of work.", next = "w9_press2" },
+        { text = "Forty barrels is a lot of work.", next = "BACK", reply = "A season's work, and the best I ever made." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

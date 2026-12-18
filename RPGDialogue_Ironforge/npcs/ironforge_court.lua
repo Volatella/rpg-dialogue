@@ -344,8 +344,8 @@ P:NPC {
         { id = "xor_default", text = "The rearguard. Oh, my dear, I've read every name on that roster and I still read it most nights, because the radiation was my decision, made to drive out the troggs, and it drove out a great many of my own people with them. You held while the others ran, and then you had to run from me." },
       },
       choices = {
-        { text = "You did what you thought would save the city.", next = "xorig_rear2", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "It cost us everything. I haven't forgiven it.", next = "xorig_rear2", fx = { affinity = -1, trait = { stern = 1 } } },
+        { text = "You did what you could. Did the rest of my corridor make it?", next = "xorig_rear2", fx = { affinity = 2, trait = { kind = 1 } } },
+        { text = "I haven't forgiven it. Did any of my corridor make it out?", next = "xorig_rear2", fx = { affinity = -1, trait = { stern = 1 } } },
         { text = "What happened to the others in my corridor?", next = "xorig_rear2" },
       },
     },
@@ -1582,7 +1582,7 @@ P:NPC {
       choices = {
         { text = "I hunt for food and safety, not for your catalogue.", next = "BACK", reply = "Fair enough; the catalogue will survive without you. I'll still pester you about any strange tracks, though.", fx = { align = { order = -1 } } },
         { text = "Put me on the League's rolls, then.", next = "BACK", reply = "Splendid, I'll put your name down at once, and the Badlands crew will be delighted to have someone who knows a basilisk when it bites them.", fx = { align = { order = 1 }, affinity = 2 } },
-        { text = "Where's the League short most?", next = "sites" },
+        { text = "Where would the League send me?", next = "sites" },
       },
     },
     stone = {

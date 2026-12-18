@@ -237,7 +237,7 @@ P:NPC {
       lines = { { id = "w2bw_default", text = "A young rogue of Ormok's, who leaves a bowl by my foot every evening and thinks I don't know which one he is. He walks like a boar with a sore hoof, and he breathes through his mouth, and I have never once told him." } },
       choices = {
         { text = "Why not thank him?", next = "w2bowl2" },
-        { text = "Kindness in the Cleft is rare.", next = "w2bowl2" },
+        { text = "Kindness in the Cleft is rare.", next = "BACK", reply = "Rare enough that I would not frighten it off by naming it." },
         { text = "I'd like to talk about something else, Cazul.", next = "BACK" },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
       lines = { { id = "cz_ganrul_l", text = "He does, when they need something he can't be bothered to explain. Gan'rul teaches the binding of demons, and I teach the cost of it, and the young ones generally like his lessons better." } },
       choices = {
         { text = "Do you and Gan'rul agree on much?", next = "cz_ganrul2" },
-        { text = "His lessons sound more useful.", next = "cz_ganrul2" },
+        { text = "His lessons sound more useful.", next = "BACK", reply = "Useful, perhaps. Whether they are wise is another matter." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -382,7 +382,7 @@ P:NPC {
     w2others = {
       lines = { { id = "w2ot_default", text = "Some evenings a tauren mother comes, whose son rides with the Crossroads patrols, and we stand together without talking. She brought me milk tea once, and I brought her a cushion for the rock, and that's how we say it." } },
       choices = {
-        { text = "That sounds like a good friendship.", next = "w2others2" },
+        { text = "That sounds like a good friendship.", next = "BACK", reply = "It is, and the waiting would be much harder without it." },
         { text = "Does it help, waiting together?", next = "w2others2" },
         { text = "Can we turn to something else, Zankaja?", next = "BACK" },
       },
@@ -395,7 +395,7 @@ P:NPC {
       lines = { { id = "zk_riders_l", text = "Tired or not, I've learned to tell from how they fly whether the news is good. A wind rider that comes in low and slow is carrying the wounded, and one that comes in high and fast is carrying orders." } },
       choices = {
         { text = "Who looks after the wind riders here?", next = "zk_riders2" },
-        { text = "That's a sharp eye you've developed.", next = "zk_riders2" },
+        { text = "That's a sharp eye you've developed.", next = "BACK", reply = "Waiting sharpens it. I know every rider's wings by now." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

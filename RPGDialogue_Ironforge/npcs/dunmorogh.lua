@@ -653,6 +653,12 @@ P:NPC {
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
+    sa_numbers = {
+      lines = {
+        { id = "sa_numbers_a", text = "Because the Senate'll no' send a single rifle on one dwarf's say-so. Give 'em a count o' troggs an' a map o' the caves, an' they'll argue for a week instead o' a month." },
+      },
+      choices = { { text = "Then I'll get you your count.", next = "BACK" } },
+    },
     sent = {
       lines = {
         { id = "se_default", text = "The Senate, officially. But the letter that sent me was signed by the King's own hand, since the Senate has its hands full wi' the troggs." },
@@ -684,7 +690,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll count them for you, envoy.", next = "BACK", fx = { affinity = 2, standing = { coldridge = 1 } } },
-        { text = "Why does the Senate need numbers?", next = "sent" },
+        { text = "Why does the Senate need numbers?", next = "sa_numbers" },
       },
     },
     dw_trolls = {
@@ -1017,7 +1023,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do about the watered ale?", next = "hu_view2" },
-        { text = "Perhaps they just can't handle dwarven strength.", next = "hu_view2" },
+        { text = "Perhaps they just can't handle dwarven strength.", next = "BACK", reply = "Strength's got nothin' tae do wi' it, {g:lad|lass}. Humans water a good thing down so it lasts, because they're never sure they'll be around tae finish it." },
         { text = "I have another question for you, Ragnar.", next = "BACK" },
       },
     },
@@ -1288,8 +1294,8 @@ P:NPC {
         { id = "xob_default", text = "Ha! Ye're no' the first youngest tae run off from the mash tun, an' ye'll no' be the last. Yer folk will be sore about it, though, for a brewin' family counts its hands like it counts its casks." },
       },
       choices = {
-        { text = "They'll forgive me. The brew will still be there.", next = "xorig_brew2", fx = { trait = { witty = 1 } } },
-        { text = "I still feel guilty about it.", next = "xorig_brew2", fx = { trait = { kind = 1 } } },
+        { text = "They'll forgive me. Surely you wanted to leave once, too?", next = "xorig_brew2", fx = { trait = { witty = 1 } } },
+        { text = "I still feel guilty. Did you never want to leave yourself?", next = "xorig_brew2", fx = { trait = { kind = 1 } } },
         { text = "Did you ever want to leave the distillery?", next = "xorig_brew2", fx = { trait = { curious = 1 } } },
       },
     },

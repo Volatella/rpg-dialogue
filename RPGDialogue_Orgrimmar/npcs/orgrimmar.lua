@@ -392,7 +392,7 @@ P:NPC {
     grom = {
       lines = { { id = "gr_default", text = "Grom was the first to drink Mannoroth's blood and the last to be free of it, and he paid for that freedom with his life in Ashenvale. He killed the demon who chained us and told me he was free as I held him, so when an orc says our people are cursed for good, I think of that." } },
       choices = {
-        { text = "Then the blood can be overcome.", next = "grom2", fx = { affinity = 1 } },
+        { text = "Then the blood can be overcome. What became of his clan?", next = "grom2", fx = { affinity = 1 } },
         { text = "What became of his clan?", next = "grom2" },
       },
     },
@@ -2197,7 +2197,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not go back to them?", next = "w2herd2" },
-        { text = "It sounds like a good place to be from.", next = "w2herd2" },
+        { text = "It sounds like a good place to be from.", next = "BACK", reply = "It is, and I'll go back to it one day, standing on my own hooves." },
         { text = "Let's speak of something else, Gamon.", next = "BACK" },
       },
     },
@@ -2391,7 +2391,7 @@ P:NPC {
       lines = { { id = "w2ow_default", text = "I go to the Valley of Honor and fight the sparring posts until my arms shake. The rage has to be burned out before I sleep. Leave any of it, and I wake in the night with my hands already reaching for an axe." } },
       choices = {
         { text = "Does it ever burn out completely?", next = "w2offwatch2" },
-        { text = "That sounds like no way to live.", next = "w2offwatch2" },
+        { text = "That sounds like no way to live.", next = "BACK", reply = "It is the only way I know, and it keeps the doors shut." },
         { text = "Let's speak of something else, grunt.", next = "BACK" },
       },
     },
@@ -2406,7 +2406,7 @@ P:NPC {
       lines = { { id = "eg_doors_l", text = "They never will. Every soul who walks into Grommash Hold walks past me first, and I look at every face, and I remember it." } },
       choices = {
         { text = "Who do you watch for most?", next = "eg_doors2" },
-        { text = "That must wear on you.", next = "eg_doors2" },
+        { text = "That must wear on you.", next = "BACK", reply = "It does, and I let it. A weary guard is still a guard." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

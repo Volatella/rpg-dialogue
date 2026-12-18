@@ -84,7 +84,7 @@ P:NPC {
       choices = {
         { text = "Keep your watch, Captain. It's an honest duty.", next = "BACK", reply = "That it is, and I'll keep it honest till the oil runs dry or the sea takes the rocks. Thank you for seeing it so.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the ships fend for themselves. You've earned your rest.", next = "BACK", reply = "Earned it, have I? A pirate doesn't earn rest, {class}, he steals it, and I'd rather not steal from the ships.", fx = { align = { honor = -1 } } },
-        { text = "How did your ship go down?", next = "ship" },
+        { text = "What was your ship's name, Captain?", next = "ship" },
       },
     },
     xlock = {

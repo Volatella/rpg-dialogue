@@ -188,7 +188,7 @@ P:NPC {
         { id = "q4_jemma_l", text = "Everything I do, with the time and the measurements and the result, which is usually 'smoke'. She says one day my notes will be worth more than my inventions, because they'll tell the next gnome what not to try, and I'm almost sure that's a compliment." },
       },
       choices = {
-        { text = "It is a compliment, of a sort.", next = "q4_jemma2" },
+        { text = "It is a compliment, of a sort.", next = "BACK", reply = "I've decided it is, mostly. Jemma underlines anything that worked by accident in red, and Master Springspindle says the red lines are the most valuable thing in the shop." },
         { text = "Do you ever read them yourself?", next = "q4_jemma2" },
       },
     },
@@ -860,7 +860,7 @@ P:NPC {
       },
       choices = {
         { text = "So you compete with the war effort?", next = "q4_hides2" },
-        { text = "Good leather costs good coin.", next = "q4_hides2" },
+        { text = "Good leather costs good coin.", next = "BACK", reply = "It does, and the best leather goes to the war effort first. I buy what Bonnie turns down, so I've become very good at stitching around a scar." },
       },
     },
     q4_hides2 = {
@@ -1017,7 +1017,7 @@ P:NPC {
       },
       choices = {
         { text = "Has Dorius written lately?", next = "q4_thorius2" },
-        { text = "The Searing Gorge is dangerous ground.", next = "q4_thorius2" },
+        { text = "The Searing Gorge is dangerous ground.", next = "BACK", reply = "It is, an' Thorius has started readin' Dorius's old letters again, which is never a good sign. If ye're ever down that way, ask after his diggers for him." },
       },
     },
     q4_thorius2 = {
@@ -1035,7 +1035,7 @@ P:NPC {
       },
       choices = {
         { text = "Why pour it at all, then?", next = "q4_mug2" },
-        { text = "Tea, in Ironforge? Scandalous.", next = "q4_mug2" },
+        { text = "Tea, in Ironforge? Scandalous.", next = "BACK", reply = "Scandalous, aye, an' I've had forty years o' Senate mornings tae get used tae the looks. A dwarf needs somethin' in his hand while the thanes argue." },
       },
     },
     q4_mug2 = {
@@ -1172,7 +1172,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's right, then?", next = "q4_silk2" },
-        { text = "Confidence does matter in a fight.", next = "q4_silk2" },
+        { text = "Confidence does matter in a fight.", next = "BACK", reply = "It does, dear, though Ingrys would tell ye warm fingers matter more. My silk on the outside an' her wool on the inside, an' the Mystic Ward gets both." },
       },
     },
     q4_silk2 = {
@@ -1329,7 +1329,7 @@ P:NPC {
       },
       choices = {
         { text = "Who did steal it?", next = "q4_bromiir2" },
-        { text = "Two rival knocks. That's very dwarven.", next = "q4_bromiir2" },
+        { text = "Two rival knocks. That's very dwarven.", next = "BACK", reply = "It is, an' we're proud o' it. Likely we both got it from some older smith whose name nobody kept, which we agreed on last winter an' forgot by mornin'." },
       },
     },
     q4_bromiir2 = {
@@ -1486,7 +1486,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever keep anything to yourself?", next = "q4_gossip2" },
-        { text = "Remind me never to tell you a secret.", next = "q4_gossip2" },
+        { text = "Remind me never to tell you a secret.", next = "BACK", reply = "Tell me one an' see, for I keep the ones that matter. A good blether shares what folk would want shared, an' keeps the rest." },
       },
     },
     q4_gossip2 = {

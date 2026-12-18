@@ -59,7 +59,7 @@ P:NPC {
         { id = "d2_names_1", text = "No, and I'll not give them any, because a thing with a name is a thing you'll miss. The rogues name the ones they buy, though, and one came back to tell me hers was called Duchess and had been very brave in a Scarlet cellar." },
       },
       choices = {
-        { text = "Duchess the roach.", next = "d2_names2" },
+        { text = "Duchess the roach.", next = "BACK", reply = "Duchess the roach, and a braver lady than most I've sold to." },
         { text = "Brave how?", next = "d2_names2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

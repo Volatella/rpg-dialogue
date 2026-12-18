@@ -33,7 +33,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you tell the warriors what you see?", next = "x4_dent2" },
-        { text = "Armor is a better witness than a soldier.", next = "x4_dent2" },
+        { text = "Armor is a better witness than a soldier.", next = "BACK", reply = "It is. Armor never forgets a blow, and it never boasts about one either." },
         { text = "I'll keep my shield up. Something else.", next = "BACK" },
       },
     },
@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "w2pr_default", text = "A breastplate I made for a Warsong outrider four winters past. She has worn it through every season in Ashenvale since, and it came back to me last month with eleven arrowheads in it and not one of them through." } },
       choices = {
         { text = "What did she say when she brought it back?", next = "w2proud2" },
-        { text = "Eleven arrows. The elves must hate that plate.", next = "w2proud2" },
+        { text = "Eleven arrows. The elves must hate that plate.", next = "BACK", reply = "I hope they do. Every arrow that stopped there was one that did not find her." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "And do the orcs here waste much?", next = "w2forge2" },
-        { text = "Fire and iron seem far from the plains.", next = "w2forge2" },
+        { text = "Fire and iron seem far from the plains.", next = "BACK", reply = "Farther than you know, friend, but the Earth Mother gave us iron too, and she hates waste." },
         { text = "Let me take this another way, Ox.", next = "BACK" },
       },
     },
@@ -202,7 +202,7 @@ P:NPC {
       lines = { { id = "ox_okothos_l", text = "He does, and the forge answers him as a herd answers its strongest bull. Okothos Ironrager is the finest armorsmith in Orgrimmar, and the Order sent me to stand beside him so that his best students would not have to search for us." } },
       choices = {
         { text = "Does he welcome the Order?", next = "ox_okothos2" },
-        { text = "So you wait for his students.", next = "ox_okothos2" },
+        { text = "So you wait for his students.", next = "BACK", reply = "I do, and he sends me the best of them without a word. I take that as praise." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -217,7 +217,7 @@ P:NPC {
       lines = { { id = "ox_mithril_l", text = "That it is the most patient of metals, and so it suits a tauren well. Mithril will not be rushed and will not be bullied, and a smith who forces it gets a brittle plate and a lesson." } },
       choices = {
         { text = "Where is mithril found?", next = "ox_mithril2" },
-        { text = "Patience seems to be the root of every craft.", next = "ox_mithril2" },
+        { text = "Patience seems to be the root of every craft.", next = "BACK", reply = "It is, friend, and the Order teaches it before it ever teaches the hammer." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -362,7 +362,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they complain about most?", next = "x4_tumi2" },
-        { text = "You listen more than you admit.", next = "x4_tumi2" },
+        { text = "You listen more than you admit.", next = "BACK", reply = "Don't spread it around. A smith who listens gets asked for things." },
         { text = "I'll go and see her racks. Something else.", next = "BACK" },
       },
     },
@@ -381,7 +381,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that slow the warriors down?", next = "x4_ash2" },
-        { text = "The elves must fight dirty.", next = "x4_ash2" },
+        { text = "The elves must fight dirty.", next = "BACK", reply = "From the trees and in the dark, which they'd call fighting well. I just make the plate thicker." },
         { text = "Let's leave Ashenvale to the Warsong.", next = "BACK" },
       },
     },
@@ -399,7 +399,7 @@ P:NPC {
       lines = { { id = "w2ar_default", text = "I don't, so I swap hands. Saru made me strike left-handed for a whole summer when I was young, until I could set a rivet with either fist, and I cursed him for every day of it." } },
       choices = {
         { text = "Was he right to make you?", next = "w2arm2" },
-        { text = "A whole summer sounds cruel.", next = "w2arm2" },
+        { text = "A whole summer sounds cruel.", next = "BACK", reply = "It was, and it worked, which I find even harder to forgive." },
         { text = "I'd like to talk about something else, Shayis.", next = "BACK" },
       },
     },
@@ -518,7 +518,7 @@ P:NPC {
       lines = { { id = "w2pl_default", text = "Nothing, which is how you know. When the work is bad he shouts and when it is good he says nothing at all and walks away, and once, only once, he tapped my hinge with his hammer and grunted." } },
       choices = {
         { text = "What did the grunt mean?", next = "w2pleased2" },
-        { text = "That sounds like a hard way to learn.", next = "w2pleased2" },
+        { text = "That sounds like a hard way to learn.", next = "BACK", reply = "It is the only way the master teaches, so I have stopped wishing for another." },
         { text = "Let's speak of something else, Snarl.", next = "BACK" },
       },
     },
@@ -640,7 +640,7 @@ P:NPC {
       lines = { { id = "w2mk_default", text = "A wolf's tooth, cut deep into the haft just below the head. I carved the stamp myself from a tooth my grandfather pulled out of a Stormwind horse, though he said it was a wolf's, and nobody can prove otherwise." } },
       choices = {
         { text = "Has Saru let you use it yet?", next = "w2mark2" },
-        { text = "A horse's tooth? That's funny.", next = "w2mark2" },
+        { text = "A horse's tooth? That's funny.", next = "BACK", reply = "It made me laugh too, but it's mine, and I'm keeping it." },
         { text = "I'd like to talk about something else, Ug'thok.", next = "BACK" },
       },
     },
@@ -669,7 +669,7 @@ P:NPC {
     ug_shayis = {
       lines = { { id = "ug_shayis_l", text = "She is the master's kin, and she sees everything that comes off this anvil, and she tells me what is wrong with it before the master does. I think she does it to save me from his shouting, though she would never say so." } },
       choices = {
-        { text = "So she's kinder than she looks.", next = "ug_shayis2" },
+        { text = "So she's kinder than she looks.", next = "BACK", reply = "Much kinder, though please don't tell her I said so." },
         { text = "Do you listen to her?", next = "ug_shayis2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -816,7 +816,7 @@ P:NPC {
       lines = { { id = "w2en_default", text = "Dwarven plate, though I'll deny I said so. The Warsong brought back a breastplate from Ashenvale made in Ironforge, and it was heavier than ours but sat on the body like it grew there, and my father spent a whole night taking it apart." } },
       choices = {
         { text = "What did he learn from it?", next = "w2envy2" },
-        { text = "The dwarves have had a long time to practise.", next = "w2envy2" },
+        { text = "The dwarves have had a long time to practise.", next = "BACK", reply = "They have, and my father hates how good they've become at it." },
         { text = "Let's speak of something else, Tumi.", next = "BACK" },
       },
     },
@@ -931,7 +931,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever lose a fight there?", next = "x4_pit2" },
-        { text = "The guards made beasts of you for sport.", next = "x4_pit2" },
+        { text = "The guards made beasts of you for sport.", next = "BACK", reply = "They did, and some of us learned to fight like beasts because of it." },
         { text = "I'll not ask you to remember more. Something else.", next = "BACK" },
       },
     },
@@ -950,7 +950,7 @@ P:NPC {
       },
       choices = {
         { text = "Should a fallen warrior's weapon pass to another?", next = "x4_return2" },
-        { text = "That's a heavy duty for a merchant.", next = "x4_return2" },
+        { text = "That's a heavy duty for a merchant.", next = "BACK", reply = "It is heavier than any blade on my racks, and I carry it gladly." },
         { text = "Let's speak of lighter things.", next = "BACK" },
       },
     },
@@ -968,7 +968,7 @@ P:NPC {
       lines = { { id = "w2gf_default", text = "Once. A boy from Matron Battlewail's house came every day for a season to look at one plain axe on my rack, and when he was sent to the Valley of Trials, I gave it to him and told him the price was to come back alive." } },
       choices = {
         { text = "Did he come back?", next = "w2gift2" },
-        { text = "That was a kind thing to do.", next = "w2gift2" },
+        { text = "That was a kind thing to do.", next = "BACK", reply = "Kind, or a good wager. He has paid me back in stories every winter since." },
         { text = "Let me ask you about something else, Shoma.", next = "BACK" },
       },
     },
@@ -1129,7 +1129,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Shoma mind the noise?", next = "w2target2" },
-        { text = "I'd like to try a throw myself.", next = "w2target2" },
+        { text = "I'd like to try a throw myself.", next = "BACK", reply = "Step up to de line, mon, an' mind de handle. Shoma already used up de funny miss." },
         { text = "I have another question for you, Zendo'jian.", next = "BACK" },
       },
     },

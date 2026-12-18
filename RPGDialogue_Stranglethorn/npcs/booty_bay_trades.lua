@@ -213,8 +213,8 @@ P:NPC {
       big = true,
       lines = { { id = "bn_default", text = "Twice a year, to look over the brackets that hold the shark's jaws above the gate, because I forged every one of 'em and he likes to know they're still holding. He also had me forge leg irons for the Bloodsail prisoners, and I did, and I charged him double for the smell." } },
       choices = {
-        { text = "Chaining men for coin is ugly work, Brikk.", next = "baron_jaws", fx = { align = { light = 1 } } },
-        { text = "They're pirates. Sell the Baron all the irons he wants.", next = "baron_jaws", fx = { align = { light = -1 }, learn = { "bloodsail" } } },
+        { text = "Chaining men for coin is ugly work, Brikk.", next = "baron_jaws", reply = "Ugly work pays the same as pretty work, pal, and it's the Baron who turns the key, not me. The jaws, though, those I'm proud of.", fx = { align = { light = 1 } } },
+        { text = "They're pirates. Sell the Baron all the irons he wants.", next = "baron_jaws", reply = "Oh, he wants plenty, pal, and I'm happy to oblige. The jaws, though, those are the work I'm proud of.", fx = { align = { light = -1 }, learn = { "bloodsail" } } },
         { text = "You forged the brackets over the gate?", next = "baron_jaws" },
       },
     },
@@ -420,8 +420,8 @@ P:NPC {
       big = true,
       lines = { { id = "pad_default", text = "I walked away, and you can call it deserting if you like, soldier, because I've called it worse on bad nights. I swore to fit the King's soldiers, not to arm a madman, and I've never found a better answer than the one my feet gave me." } },
       choices = {
-        { text = "An oath to a madman binds nobody. You chose right.", next = "past_looking", fx = { align = { order = -1 } } },
-        { text = "A soldier stays with his column, mad colonel or not.", next = "past_looking", fx = { align = { order = 1 } } },
+        { text = "An oath to a madman binds nobody. You chose right.", next = "past_looking", reply = "Kind of you, soldier, and it's what I tell myself on the good nights. For a long while I waited for Stormwind to come and argue the point.", fx = { align = { order = -1 } } },
+        { text = "A soldier stays with his column, mad colonel or not.", next = "past_looking", reply = "Maybe so, soldier, and for a long while I waited for Stormwind to come and tell me the same.", fx = { align = { order = 1 } } },
         { text = "Did anyone ever come looking for you?", next = "past_looking" },
       },
     },
@@ -695,8 +695,8 @@ P:NPC {
       big = true,
       lines = { { id = "bru_default", text = "I asked them once, and the captain laughed and said I was too gentle to be a Bruiser, because I told him I would rather walk a drunk sailor home than throw him off the pier. Maybe he was right, but I still think talking is better than throwing, most of the time." } },
       choices = {
-        { text = "You were right. Gentleness is a strength, not a flaw.", next = "bruisers_still", fx = { align = { light = 1 } } },
-        { text = "A guard has to hit hard. The captain was right.", next = "bruisers_still", fx = { align = { light = -1 } } },
+        { text = "You were right. Gentleness is a strength, not a flaw.", next = "bruisers_still", reply = "Thank you, that's kind. Some days I still wonder whether I should have asked them again.", fx = { align = { light = 1 } } },
+        { text = "A guard has to hit hard. The captain was right.", next = "bruisers_still", reply = "Maybe he was. Some days I still wonder whether I should have asked them again.", fx = { align = { light = -1 } } },
         { text = "Do you still want to join them?", next = "bruisers_still" },
       },
     },
@@ -1320,8 +1320,8 @@ P:NPC {
       big = true,
       lines = { { id = "exw_default", text = "I have theories, my friend, several of them, and three involve Overspark, who never liked my plans for the Pummeler and liked them even less once they worked. I can't prove a thing, of course, which is exactly what a clever saboteur would arrange." } },
       choices = {
-        { text = "Without proof, the council's ruling should stand.", next = "exile_pummeler", fx = { align = { order = 1 } } },
-        { text = "Councils protect their own. I think you were framed.", next = "exile_pummeler", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Without proof, the council's ruling should stand.", next = "exile_pummeler", reply = "Spoken like a councilman, my friend, and the council's ruling hasn't caught my machine either.", fx = { align = { order = 1 } } },
+        { text = "Councils protect their own. I think you were framed.", next = "exile_pummeler", reply = "At last, somebody with sense! And while the council argues about blame, my poor machine is still loose.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Is the Crowd Pummeler still out there?", next = "exile_pummeler" },
       },
     },

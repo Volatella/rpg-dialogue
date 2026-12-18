@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the loa mind?", next = "w9_holy2" },
-        { text = "The priests might not like that view.", next = "w9_holy2" },
+        { text = "The priests might not like that view.", next = "BACK", reply = "De priests can think what dey like, mon. Hasana figure de loa be laughin' every time a bottle of holy water break on a skeleton." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "bdr_1", text = "A dwarf at the Alliance camp to the south, so the scouts say, a woman named Ironknife who heard the same tale I did. The wind carries rumours to everyone, it seems, and it does not ask whose side they are on." } },
       choices = {
         { text = "Will you race her to Hearthglen?", next = "bd_rival2" },
-        { text = "Two hunters on one trail rarely end well.", next = "bd_rival2" },
+        { text = "Two hunters on one trail rarely end well.", next = "BACK", reply = "Maybe not, but either way the Scarlets lose those weapons, and that matters more to me than whose hands they end in." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -284,11 +284,15 @@ P:NPC {
       lines = { { id = "w9_dawn_d", text = "Hasana, the troll who keeps their stores, who laughs at everything and misses nothing, and Garush, who takes their scourgestones. They are good people, and they do not ask what tribe a tauren comes from, only whether he will carry water to the wall." } },
       choices = {
         { text = "Will you join the Dawn?", next = "w9_dawn2" },
-        { text = "Do they trust a Horde hunter?", next = "w9_dawn2" },
+        { text = "Do they trust a Horde hunter?", next = "sa_trust" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
 
+    sa_trust = {
+      lines = { { id = "sa_trust_d", text = "They trust the water I carry, and that is enough for a beginning. Hasana watches me with one eye, as she watches everyone, but she has never once counted my buckets." } },
+      choices = { { text = "Fair enough. Something else, Bardu.", next = "BACK" } },
+    },
     w9_dawn2 = {
       lines = { { id = "w9_dawn2_d", text = "I carry their water already, and that is a kind of joining. When I have found what I came for, I may stay and hunt the plague's beasts for them, for the Earth Mother's land is sick here, and a hunter is a kind of healer too." } },
       choices = {
@@ -662,11 +666,15 @@ P:NPC {
       lines = { { id = "w9_keep_d", text = "Rotten wood, damp cloth and a warm corner of the cellar, and I talk to them, which the Forsaken find more unsettling than the termites themselves. They eat about a plank a day each, and I've been feeding them from the Bulwark's woodpile, which nobody's noticed yet." } },
       choices = {
         { text = "Nobody's noticed the woodpile shrinking?", next = "w9_keep2" },
-        { text = "You talk to them?", next = "w9_keep2" },
+        { text = "You talk to them?", next = "sa_talk" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
+    sa_talk = {
+      lines = { { id = "sa_talk_d", text = "Every morning, about the weather and the Scourge and how good the wood is. They never answer, but they eat better for it, and the Deathguard step around the cellar door as if I'd summoned something down there." } },
+      choices = { { text = "Fair enough, Mickey. Something else.", next = "BACK" } },
+    },
     w9_keep2 = {
       lines = { { id = "w9_keep2_d", text = "The Forsaken don't burn much wood, since they don't feel the cold, so the pile's been there since before the plague, and nobody counts it. By the time anyone does, the termites will be eating Crusade timber at Northridge, and the Bulwark's woodpile will be a small price for that." } },
       choices = {

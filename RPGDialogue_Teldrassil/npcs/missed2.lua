@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you tell, then?", next = "w_day2" },
-        { text = "Counting is a kind of keeping.", next = "w_day2" },
+        { text = "Counting is a kind of keeping.", next = "BACK", reply = "It is the only kind I have left to give. I count them so that somebody does." },
       },
     },
     w_day2 = {
@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "Whose saber is faster?", next = "w_quiet2" },
-        { text = "Amara sounds wise.", next = "w_quiet2" },
+        { text = "Amara sounds wise.", next = "BACK", reply = "Wise, and very good at ending arguments she did not start." },
       },
     },
     w_quiet2 = {

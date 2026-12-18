@@ -435,7 +435,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you understand it now?", next = "w_learn2" },
-        { text = "Your grandmother sounds wise.", next = "w_learn2" },
+        { text = "Your grandmother sounds wise.", next = "BACK", reply = "She was, outsider. Kernda did not understand her then, and understands her a little more each year." },
       },
     },
     w_learn2 = {
@@ -626,7 +626,7 @@ P:NPC {
       lines = { { id = "hd_default", text = "Warm, and dark, and full of the sound of the tribe, which is good. The tunnels run all the way through the mountain to Winterspring, and the furless use them to walk from one to the other without the cold. Meilosh thinks the furless should be more grateful." } },
       choices = {
         { text = "How is it the Timbermaw let us through at all?", next = "hold2" },
-        { text = "I'm grateful. It's a long walk otherwise.", next = "hold2" },
+        { text = "I'm grateful. It's a long walk otherwise.", next = "BACK", reply = "Good. Meilosh will tell the elders that one of the furless said so, and they will not believe him." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -638,7 +638,7 @@ P:NPC {
       lines = { { id = "gt_default", text = "Grazle is a warrior, and Nafien is a hunter, and they watch the southern gate for the hold. They will tell you which Deadwood must die and which feathers to bring, and they will remember whether you did it well or badly. They remember everything, which is tiring." } },
       choices = {
         { text = "Why feathers?", next = "gate2" },
-        { text = "Remembering everything is a fine trait in a guard.", next = "gate2" },
+        { text = "Remembering everything is a fine trait in a guard.", next = "BACK", reply = "Meilosh supposes so. It is less fine when they remember what Meilosh said three winters ago." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -655,7 +655,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the elder still wear it?", next = "w_long2" },
-        { text = "Three seasons for one cloak.", next = "w_long2" },
+        { text = "Three seasons for one cloak.", next = "BACK", reply = "Three seasons, and Meilosh would give it three more. Some work should not be hurried, outsider." },
       },
     },
     w_long2 = {

@@ -89,7 +89,7 @@ P:NPC {
       lines = { { id = "w8_wr_a", text = "No, and I am glad of it. Thysta keeps the wind riders on the tower, and a wyvern in this damp is a sour beast, with a sting that weeps and wings that will not dry." } },
       choices = {
         { text = "What does Thysta do about the damp?", next = "w8_wr2" },
-        { text = "A wyvern is no harder than a raptor, surely.", next = "w8_wr2" },
+        { text = "A wyvern is no harder than a raptor, surely.", next = "BACK", reply = "A raptor bites and is done with it, but a wyvern remembers who was rough with it for a long time. Ask Thysta, if you doubt me." },
         { text = "My people raise kodo. These beasts are strange to me.", next = "w8_wr2", when = { race = "Tauren" } },
         { text = "I had something else on my mind, Durik.", next = "BACK" },
       },
@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "d6_mok_a", text = "He does, and I pay for it in bandages. Mok'thardin sends them out for crocolisk skins and stalker feathers for his enchantments, and the beasts come back to me with bites the hunters never noticed them take." } },
       choices = {
         { text = "Which beast here do you fear most?", next = "d6_mok2" },
-        { text = "The Far Seer's work matters more than a few bites.", next = "d6_mok2" },
+        { text = "The Far Seer's work matters more than a few bites.", next = "BACK", reply = "It matters, yes, but it is not the Far Seer's arm in my bandages. A small bite in this jungle turns bad by morning." },
         { text = "Let's speak of something else, Durik.", next = "BACK" },
       },
     },
@@ -274,8 +274,16 @@ P:NPC {
       lines = { { id = "x7_trolls_l", text = "Every landing, pal! The Bloodscalp throw spears at the gas bag like it's a big angry fruit, and they never get within forty feet, but the pilot ducks every time, and ducking costs fuel." } },
       choices = {
         { text = "Has one ever hit?", next = "x7_trolls2" },
-        { text = "Ducking costs fuel?", next = "x7_trolls2" },
+        { text = "Ducking costs fuel?", next = "sa_fuel" },
         { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    sa_fuel = {
+      lines = {
+        { id = "sa_fuel_1", text = "Every duck tips the bag, pal, and every tip means the pilot burns more gas to level her out. I've started billing the Bloodscalp for it, in my head, where they can't argue." },
+      },
+      choices = {
+        { text = "Put it on their tab, then.", next = "BACK" },
       },
     },
     x7_trolls2 = {
@@ -469,7 +477,7 @@ P:NPC {
       lines = { { id = "w8_rust_a", text = "Crocolisk fat, rubbed into every blade at dusk, and a dry cloth over the rack before the night mists come off the river. Mudduk says I steal his fat, and he is right, but a rusted axe gets a grunt killed and a thin stew does not." } },
       choices = {
         { text = "Does Mudduk ever catch you at it?", next = "w8_rust2" },
-        { text = "A good warrior oils their own blade.", next = "w8_rust2" },
+        { text = "A good warrior oils their own blade.", next = "BACK", reply = "He does, with Mudduk's fat, which is why Mudduk shouts every night. We are old men of the Horde, and shouting is how we say hello." },
         { text = "I smith too. Fat or oil, which is better?", next = "w8_rust2", when = { profession = "Blacksmithing" } },
         { text = "I had something else on my mind, Vharr.", next = "BACK" },
       },
@@ -673,7 +681,7 @@ P:NPC {
       lines = { { id = "w8_dur_a", text = "Scorpid, roasted in the shell on hot stones, and cactus apples split open with the juice running down your arm. Nothing in this jungle tastes of sun and dust, and an orc's belly remembers Durotar even when his feet have forgotten it." } },
       choices = {
         { text = "Could you get scorpid on the zeppelin?", next = "w8_dur2" },
-        { text = "Raptor is good enough for any orc.", next = "w8_dur2" },
+        { text = "Raptor is good enough for any orc.", next = "BACK", reply = "Good enough to fill a belly, yes, but not to remind a grunt of home. I tried bringing scorpid south once, and the goblin on the zeppelin lost them over the Badlands." },
         { text = "My mother cooked scorpid every harvest festival.", next = "w8_dur2", when = { race = "Orc" } },
         { text = "Let's speak of something else, Mudduk.", next = "BACK" },
       },
@@ -857,7 +865,7 @@ P:NPC {
       lines = { { id = "w8_thf_a", text = "The monkeys, the rats and the grunts, in that order, and the monkeys are the only ones honest enough to run when they are caught. A jungle monkey can untie a knot faster than any goblin, and it takes the salt, which nobody else would think to steal." } },
       choices = {
         { text = "Why would a monkey want salt?", next = "w8_thf2" },
-        { text = "Set a trap, and the problem's solved.", next = "w8_thf2" },
+        { text = "Set a trap, and the problem's solved.", next = "BACK", reply = "I tried a trap once and caught a grunt, which settled who was taking the dried meat, but not who was taking the salt." },
         { text = "The jungle monkeys are clever, mon. Don't fight them.", next = "w8_thf2", when = { race = "Troll" } },
         { text = "I'd like to talk about something else, Nerrist.", next = "BACK" },
       },

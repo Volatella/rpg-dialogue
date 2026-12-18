@@ -37,7 +37,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it still blue?", next = "x8_curse2" },
-        { text = "A glowing lizard. Your first familiar.", next = "x8_curse2" },
+        { text = "A glowing lizard. Your first familiar.", next = "BACK", reply = "My first, mon, and maybe my last, since he gets bluer every week. I named him Zil, after Jin'Zil." },
         { text = "Leave the lizard be. Something else, Jeeda.", next = "BACK" },
       },
     },

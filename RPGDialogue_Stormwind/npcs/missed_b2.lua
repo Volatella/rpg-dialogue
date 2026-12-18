@@ -201,7 +201,7 @@ P:NPC {
     d6_hard = {
       lines = { { id = "d6_hard_a", text = "Buttonholes, which sounds like nothing until you've done forty of them and Mistress Larson has unpicked thirty-nine. The stitches have to be tight and even and all the same size, and my hands get bored halfway round and start doing it wrong on their own." } },
       choices = {
-        { text = "I'm a tailor too. It gets better.", next = "d6_hard2", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor too. Why did she leave the fortieth?", next = "d6_hard2", when = { profession = "Tailoring" } },
         { text = "Why did she leave the fortieth?", next = "d6_hard2" },
         { text = "Let's leave buttonholes there.", next = "BACK" },
       },
@@ -226,7 +226,7 @@ P:NPC {
     d6_cust = {
       lines = { { id = "d6_cust_a", text = "Nobles' wives who want something nobody else has, and mages from the Quarter who want robes with pockets in places robes don't usually have pockets. One wizard wanted a pocket inside a pocket, for a smaller book, and he didn't laugh when I asked if he wanted a third." } },
       choices = {
-        { text = "Mages never laugh about their pockets.", next = "d6_cust2" },
+        { text = "Mages never laugh about their pockets.", next = "BACK", reply = "Never! They want their pockets the way a squirrel wants its nuts, very seriously and in a great many places." },
         { text = "Do the nobles treat you well?", next = "d6_cust2" },
         { text = "Let's talk about something else.", next = "BACK" },
       },

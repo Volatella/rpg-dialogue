@@ -742,7 +742,7 @@ P:NPC {
       lines = { { id = "d6_push_a", text = "South, soldier, past Tanaris and into Silithus, where the Cenarion Circle says something is stirring under the sand. I'm not told more than that, and I don't need to be, because an army that's fed and armed can march anywhere it's sent." } },
       choices = {
         { text = "What's stirring in Silithus?", next = "d6_push2" },
-        { text = "Marching blind into a desert is bad soldiering.", next = "d6_push2" },
+        { text = "Marching blind into a desert is bad soldiering.", next = "BACK", reply = "Perhaps, but I'm a quartermaster, not a general. I feed them and arm them, and the generals do the worrying." },
         { text = "Back to the matter at hand.", next = "BACK" },
       },
     },
@@ -1947,7 +1947,7 @@ P:NPC {
     d6_lamb = {
       lines = { { id = "d6_lamb_a", text = "They make nothing of us, which is the point of drinking at the Slaughtered Lamb. The barkeep pours and looks at the wall, and the patrons have their own reasons for not wanting to be seen, so nobody asks why the cellar door is warm." } },
       choices = {
-        { text = "A tavern of people who don't ask questions.", next = "d6_lamb2" },
+        { text = "A tavern of people who don't ask questions.", next = "BACK", reply = "Exactly that, friend, and the ale's terrible, which keeps the honest drinkers out." },
         { text = "Does anyone ever wander down by mistake?", next = "d6_lamb2" },
         { text = "Let's speak of other things.", next = "BACK" },
       },

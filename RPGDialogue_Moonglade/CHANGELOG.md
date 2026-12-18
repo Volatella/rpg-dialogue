@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.40.0 (2026-12-17): Answers That Fit
+- Questions that shared someone else's answer now get one that fits.
+
 ## 1.39.0 (2026-12-17): Every Tongue Its Own
 - Lines that leaned on someone else's opinion rewritten in each NPC's own words.
 

@@ -34,7 +34,7 @@ P:NPC {
       lines = { { id = "x7_dare_l", text = "Every year, with a new dare. This spring it is to touch the topmost rib at dusk and come down before Mu'sha rises, and I have chased six of them off the bones since the last new moon." } },
       choices = {
         { text = "Did you ever climb them as a calf?", next = "x7_dare2" },
-        { text = "Let them be. It's a small danger.", next = "x7_dare2" },
+        { text = "Let them be. It's a small danger.", next = "BACK", reply = "Small until one falls, and then it is the largest danger in Mulgore." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -575,7 +575,7 @@ P:NPC {
       lines = { { id = "x7_others_l", text = "Proudsnout does, and he says it kindly, which is worse. Greathoof says nothing at all, and only looks at me the way he looks at the calves who want to climb the bones." } },
       choices = {
         { text = "Are they wrong?", next = "x7_others2" },
-        { text = "They worry for you, that's all.", next = "x7_others2" },
+        { text = "They worry for you, that's all.", next = "BACK", reply = "I know, and that is why I listen, even when I would rather not." },
         { text = "Never mind the others.", next = "BACK" },
       },
     },
@@ -757,7 +757,7 @@ P:NPC {
       lines = { { id = "x7_lightning_l", text = "In the summer storms, yes, which is how the bluffs got their name long before there was a city on them. From this bridge I have counted a dozen strikes in one night, all on the high mesas, and never once on the village." } },
       choices = {
         { text = "The Earth Mother spares the village, then?", next = "x7_lightning2" },
-        { text = "A dozen strikes? Surely you exaggerate.", next = "x7_lightning2" },
+        { text = "A dozen strikes? Surely you exaggerate.", next = "BACK", reply = "Count them yourself next summer. I will lend you a dry corner of the bridge." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -1204,7 +1204,7 @@ P:NPC {
       lines = { { id = "x7_east_l", text = "Whenever I can, because the east side looks toward the Venture Company's camp, and their lights burn all night. Some nights I can hear their saws over the hills, and I count the hours by them." } },
       choices = {
         { text = "Have they ever come close to the village?", next = "x7_east2" },
-        { text = "That must wear on you.", next = "x7_east2" },
+        { text = "That must wear on you.", next = "BACK", reply = "It does, but a brave who listens to saws knows where the goblins are." },
         { text = "Let's speak of something else, Ironhorn.", next = "BACK" },
       },
     },

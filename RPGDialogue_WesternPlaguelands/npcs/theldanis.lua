@@ -72,7 +72,7 @@ P:NPC {
         { text = "Does anyone still come here to pray?", next = "th_pilgrims" },
         { text = "You pray for the Scarlets I killed?", next = "dd_scarlet", when = { killed = { name = "Scarlet", min = 50 } } },
         { text = "Tell me about Uther.", next = "uther" },
-        { text = "How long have you kept this place alone?", next = "stay" },
+        { text = "Why do you keep this place alone?", next = "stay" },
         { text = "I'm surprised a garden lives up here at all.", next = "garden" },
         { text = "What do you see from this hill?", next = "hill" },
         { text = "Lightbringer. Did he teach you, too?", next = "paladin", when = { class = "PALADIN" } },

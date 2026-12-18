@@ -96,11 +96,19 @@ P:NPC {
       lines = { { id = "w9_after_d", text = "That's for the Commander to decide, and he decides slowly, which I respect. Most go into the cells under the keep until a ship can take them south, and a few are turned loose with a story we want the Hammer to hear." } },
       choices = {
         { text = "You let some of them go?", next = "w9_after2" },
-        { text = "Do any of them repent?", next = "w9_after2" },
+        { text = "Do any of them repent?", next = "sa_repent" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
 
+    sa_repent = {
+      lines = {
+        { id = "sa_repent_1", text = "A few weep, which isn't the same thing. Most still believe the world is ending, and they think me a fool for guarding a keep in the meantime." },
+      },
+      choices = {
+        { text = "Then I'll leave them to you.", next = "BACK" },
+      },
+    },
     w9_after2 = {
       lines = { { id = "w9_after2_d", text = "A few, on purpose, with the wrong maps in their pockets. If the Hammer believes them, their raiders hit an empty field, and if they don't, they kill their own messenger, and either way I've learned something about how they think." } },
       choices = {

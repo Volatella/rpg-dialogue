@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "Do vulture feathers not serve?", next = "x8_fletch2" },
-        { text = "Arrows made from your enemies. That's a hunter's joke.", next = "x8_fletch2" },
+        { text = "Arrows made from your enemies. That's a hunter's joke.", next = "BACK", reply = "It is a joke the harpies do not laugh at, which makes it funnier to me." },
         { text = "Keep your fletching. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -497,7 +497,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the feathers say?", next = "x8_pouch2" },
-        { text = "A naming gift. That's a light load to carry.", next = "x8_pouch2" },
+        { text = "A naming gift. That's a light load to carry.", next = "BACK", reply = "Light in the pouch, heavy in the heart. Those are the messages I run fastest with." },
         { text = "Keep your messages safe. Ask you something else.", next = "BACK" },
       },
     },
@@ -516,7 +516,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever sleep well?", next = "x8_sleep2" },
-        { text = "Sleeping with a spear in hand sounds restless.", next = "x8_sleep2" },
+        { text = "Sleeping with a spear in hand sounds restless.", next = "BACK", reply = "It is, but a runner learns to rest in pieces, an hour here and an hour there." },
       },
     },
     x8_sleep2 = {
@@ -815,7 +815,7 @@ P:NPC {
       },
       choices = {
         { text = "He turned down the hat?", next = "x8_zuzu2" },
-        { text = "An ogre loyal to gnomes. Now I've seen everything.", next = "x8_zuzu2" },
+        { text = "An ogre loyal to gnomes. Now I've seen everything.", next = "BACK", reply = "You haven't seen him carry the car over the finish line on a bad day. Then you'll have seen everything!" },
       },
     },
     x8_zuzu2 = {
@@ -972,7 +972,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the goblins know that?", next = "x8_heat2" },
-        { text = "A clock that doesn't care about mirages. Reassuring.", next = "x8_heat2" },
+        { text = "A clock that doesn't care about mirages. Reassuring.", next = "BACK", reply = "Reassuring to me, certainly. Less so to the goblins, who prefer their results with a little shimmer in them." },
         { text = "Keep timing in the mornings. I'll ask something else.", next = "BACK" },
       },
     },
@@ -1433,7 +1433,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you read what it says?", next = "x8_paint2" },
-        { text = "It suits you, Zuzubee.", next = "x8_paint2" },
+        { text = "It suits you, Zuzubee.", next = "BACK", reply = "Zuzubee think so too! Zuzubee stand by water and look at belly every morning." },
         { text = "Keep it bright. Ask Zuzubee something else.", next = "BACK" },
       },
     },
@@ -1883,7 +1883,7 @@ P:NPC {
       },
       choices = {
         { text = "How much did they offer?", next = "x8_sell2" },
-        { text = "A seed in a case is just a curiosity.", next = "x8_sell2" },
+        { text = "A seed in a case is just a curiosity.", next = "BACK", reply = "That is what I told the goblin, and he heard only that I wanted a bigger price." },
         { text = "Keep it safe, Quentin. Something else.", next = "BACK" },
       },
     },
@@ -2226,7 +2226,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones who don't come back?", next = "x8_high2" },
-        { text = "A feather for courage. That's an old custom.", next = "x8_high2" },
+        { text = "A feather for courage. That's an old custom.", next = "BACK", reply = "Older than Freewind, they say. The feather is easy to carry; the climb is what proves you." },
         { text = "I'll keep away from Highperch. Something else.", next = "BACK" },
       },
     },

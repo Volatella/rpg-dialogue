@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the numbers tell you?", next = "w_nights2" },
-        { text = "That sounds lonely.", next = "w_nights2" },
+        { text = "That sounds lonely.", next = "BACK", reply = "Lonely, but not idle. A watcher who stops counting is only someone standing in the dark." },
       },
     },
     w_nights2 = {
@@ -408,7 +408,7 @@ P:NPC {
       },
       choices = {
         { text = "That's all I wanted to hear.", next = "BACK", fx = { affinity = 2 } },
-        { text = "Tell me about that gnome's box.", next = "young_why" },
+        { text = "Why did you think so little of outsiders before?", next = "young_why" },
       },
     },
     xyoung_fail = {

@@ -268,7 +268,7 @@ P:NPC {
       },
       choices = {
         { text = "And when the plague came, who fed Lordaeron's people?", next = "hu_rp_2" },
-        { text = "Stormwind never forgot that, Marshal.", next = "hu_rp_2" },
+        { text = "Stormwind never forgot that, Marshal.", next = "BACK", reply = "Didn't it? I'd like to have seen it remember when the plague came." },
       },
     },
     hu_rp_2 = {
@@ -904,7 +904,7 @@ P:NPC {
           text = "They were, and some of them still sign their letters that way. They're Alterac's nobility, or what's left of it: the same houses that stood behind Lord Perenolde when he sold the Alliance's passes to the Horde in the Second War, and lost their kingdom for it." },
       },
       choices = {
-        { text = "Then they've been traitors twice over.", next = "hu_mal_2" },
+        { text = "Then they've been traitors twice over.", next = "BACK", reply = "Twice over and counting, and they call every robbery a homecoming." },
         { text = "What happened to Alterac after the war?", next = "hu_mal_2" },
       },
     },

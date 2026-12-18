@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "d6_wolves_a", text = "They come sniffing round the fence in winter, dear, but a wolf's no match for seventeen cats on a rooftop all hissing at once. I once watched a big grey prowler turn tail and run from the cornish rex, who weighs less than a loaf of bread." } },
       choices = {
         { text = "Surely you worry for them at night?", next = "d6_wolves2" },
-        { text = "A loaf of bread chasing a wolf. Brave cat.", next = "d6_wolves2" },
+        { text = "A loaf of bread chasing a wolf. Brave cat.", next = "BACK", reply = "The bravest, dear, and the smallest. They all come in at dusk now and I count them on the hearth, because I lost a little silver tabby to the woods once." },
         { text = "Let's leave the wolves.", next = "BACK" },
       },
     },
@@ -371,7 +371,7 @@ P:NPC {
       lines = { { id = "d6_eastvale_a", text = "Quiet, at least between the axes, and the air smells of cut pine all day, which I find agrees with me. Marshal Haggard keeps the camp, and Rallic Finn makes bows two doors down, and between us we're very nearly a village." } },
       choices = {
         { text = "Is the camp safe this far from Goldshire?", next = "d6_eastvale2" },
-        { text = "A tailor, a bowyer and a marshal. Quite a village.", next = "d6_eastvale2" },
+        { text = "A tailor, a bowyer and a marshal. Quite a village.", next = "BACK", reply = "Very nearly, though Marshal Haggard says the prowlers and bears grow bolder every season. I mend the coats of those who thin them, which keeps me busier than I expected." },
         { text = "Let us move to another subject.", next = "BACK" },
       },
     },
@@ -387,8 +387,14 @@ P:NPC {
       choices = {
         { text = "Can you line my robes against the cold?", next = "d6_finest2", when = { class = "MAGE" } },
         { text = "Why unpick it twice?", next = "d6_finest2" },
-        { text = "Plain work done perfectly. I see.", next = "d6_finest2" },
+        { text = "Plain work done perfectly. I see.", next = "sa_plain" },
       },
+    },
+    sa_plain = {
+      lines = {
+        { id = "sa_plain_a", text = "Plain work hides nothing, which is why so few tailors will touch it. Lace and beading will cover a crooked seam, but white linen shows every stitch, and I would rather be judged honestly." },
+      },
+      choices = { { text = "An honest standard.", next = "BACK" } },
     },
     d6_finest2 = {
       lines = {
@@ -550,8 +556,14 @@ P:NPC {
       choices = {
         { text = "What's the best way to cook longjaw snapper?", next = "d6_catch2", when = { profession = "Cooking" } },
         { text = "Does Farley pay you fairly?", next = "d6_catch2" },
-        { text = "Boar every night does wear thin.", next = "d6_catch2" },
+        { text = "Boar every night does wear thin.", next = "sa_boar" },
       },
+    },
+    sa_boar = {
+      lines = {
+        { id = "sa_boar_a", text = "It does, and that's half my trade. A hunter comes down off the hills with a pack full of boar and a face like a wet week, and he'll pay twice the price for anything with fins." },
+      },
+      choices = { { text = "I can believe it.", next = "BACK" } },
     },
     d6_catch2 = {
       lines = {
@@ -567,7 +579,7 @@ P:NPC {
       lines = { { id = "d6_night_a", text = "Still as glass, mostly, and then you hear the murlocs singing on the east shore, if you can call it singing. Lee Brown says it's how they call each other in for the night, and I say it's how they tell each other where my nets are." } },
       choices = {
         { text = "Have you ever seen them come this far?", next = "d6_night2" },
-        { text = "Lee Brown might be right.", next = "d6_night2" },
+        { text = "Lee Brown might be right.", next = "BACK", reply = "He might, and I'd never tell him so. Three of them came up this very pier last autumn, and I threw a bucket at them, and they threw it back." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -725,7 +737,7 @@ P:NPC {
       lines = { { id = "d6_thin_a", text = "It is. A dozen guards for a road that wants forty, because the rest went north with the army or east to Redridge. Deputy Rainer posts bounties so that adventurers do the work the men can't." } },
       choices = {
         { text = "And does it work?", next = "d6_thin2" },
-        { text = "So we're the garrison's missing men.", next = "d6_thin2" },
+        { text = "So we're the garrison's missing men.", next = "BACK", reply = "You are, when you stay. Most leave for Westfall within the month and the gnolls come back the week after, so I keep the racks full for whoever's next." },
         { text = "On to something else.", next = "BACK" },
       },
     },
@@ -921,7 +933,7 @@ P:NPC {
       lines = { { id = "d6_rainer_a", text = "He's a good deputy with too much road and too few men, and he knows it, and he still gets up every morning and posts another bounty. He tells me I'm too gloomy, and I tell him he's too hopeful, and between us we're about right." } },
       choices = {
         { text = "Does he ever take your warnings?", next = "d6_rainer2" },
-        { text = "You two balance each other.", next = "d6_rainer2" },
+        { text = "You two balance each other.", next = "BACK", reply = "Between us we're about right, aye. I told him Hogger was more than a big gnoll, and he laughed, and then he posted the bounty the next week." },
         { text = "Let's talk of other things.", next = "BACK" },
       },
     },
@@ -1081,7 +1093,7 @@ P:NPC {
       choices = {
         { text = "Soft-soled boots? I'll take a pair of those.", next = "d6_bargain2", when = { class = "ROGUE" } },
         { text = "Do they listen to you?", next = "d6_bargain2" },
-        { text = "Tea and honesty. A good method.", next = "d6_bargain2" },
+        { text = "Tea and honesty. A good method.", next = "BACK", reply = "It works on the good ones, and they come back with better hides. The others try Goldshire first and come back to me anyway, a little humbler." },
       },
     },
     d6_bargain2 = {

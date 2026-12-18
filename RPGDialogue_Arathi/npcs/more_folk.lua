@@ -2167,7 +2167,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it working?", next = "af_working" },
-        { text = "I'm from Lordaeron too. Arathor was our root.", next = "af_working", when = { race = "Human" } },
+        { text = "I'm from Lordaeron too. Is the League's work going well?", next = "af_working", when = { race = "Human" } },
         { text = "A camp of farmers' sons. That's a hard army.", next = "BACK" },
       },
     },

@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "What else did Ruga say?", next = "x4_tauren2" },
-        { text = "A desert full of these things. That's grim.", next = "x4_tauren2" },
+        { text = "A desert full of these things. That's grim.", next = "BACK", reply = "Grim enough, mon. Even de old tauren never went dere, an' dey went everywhere." },
         { text = "I'll ask Ruga myself. Something else.", next = "BACK" },
       },
     },
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone fight them off?", next = "x4_attack2" },
-        { text = "Like the ground swallowed the herd.", next = "x4_attack2" },
+        { text = "Like the ground swallowed the herd.", next = "BACK", reply = "Dat be just what de herders said, mon. One moment dere be kodo, de next only dust." },
         { text = "That's enough, Korran. Something else.", next = "BACK" },
       },
     },

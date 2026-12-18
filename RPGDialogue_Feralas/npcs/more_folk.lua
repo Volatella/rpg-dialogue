@@ -1747,7 +1747,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still eat rocks?", next = "x8_name2" },
-        { text = "A name earned by curiosity. That's a good name.", next = "x8_name2" },
+        { text = "A name earned by curiosity. That's a good name.", next = "BACK", reply = "Rockbiter thinks so too, though Shay says it was earned by bad manners." },
         { text = "Keep your name proudly. I'll ask something else.", next = "BACK" },
       },
     },

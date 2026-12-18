@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the hunter just leave?", next = "hu_view2" },
-        { text = "He went in first. That counts for something.", next = "hu_view2" },
+        { text = "He went in first. That counts for something.", next = "BACK", reply = "It does, an' I'll no' forget it. But he had a family in Redridge, an' he went back tae them." },
         { text = "I have another question for you, Prospector.", next = "BACK" },
       },
     },

@@ -402,7 +402,7 @@ P:NPC {
       lines = { { id = "kz_default", text = "The dwarf who leads the excavation at Bael Modan, and the one who laughed at me. He works for the Explorers' League out of Ironforge, and he writes everything down, every blast and every bone, as if writing it makes it his." } },
       choices = {
         { text = "What does he write about the bones?", next = "khaz2" },
-        { text = "Dwarves record everything. It's their way.", next = "khaz2" },
+        { text = "Dwarves record everything. It's their way.", next = "BACK", reply = "They write everything down and understand very little. He has no idea whose dead he is digging." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

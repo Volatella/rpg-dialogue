@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "Was the water happy to be heard?", next = "w_ring2" },
-        { text = "Your grandmother sounds like a character.", next = "w_ring2" },
+        { text = "Your grandmother sounds like a character.", next = "BACK", reply = "She was, mon. She talk to de water louder dan anybody, an' it answer her, most days." },
       },
     },
     w_ring2 = {
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Has he thought of asking for help?", next = "w_best2" },
-        { text = "Twenty grunts against the naga?", next = "w_best2" },
+        { text = "Twenty grunts against the naga?", next = "sa_naga" },
       },
     },
     w_best2 = {
@@ -410,6 +410,10 @@ P:NPC {
         { text = "Pride gets people killed.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Dat's what I say, mon. Say it to Karang, and duck." },
         { text = "Can we turn to something else, Marukai?", next = "BACK" },
       },
+    },
+    sa_naga = {
+      lines = { { id = "sa_naga_d", text = "Twenty, mon, and most nights it be enough, because de naga come up de beach slow and dey sing before dey strike. De grunts know de song now, and when it start, every one of dem be on de wall before de first naga leave de water." } },
+      choices = { { text = "Let's hope the song stays quiet, then.", next = "BACK" } },
     },
   },
   topics = {
@@ -577,7 +581,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you sing it alone?", next = "w_charms2" },
-        { text = "They'll rest easier then.", next = "w_charms2" },
+        { text = "They'll rest easier then.", next = "BACK", reply = "Dat be de hope, mon. De loa don't mind a bad voice, only an empty beach." },
       },
     },
     w_charms2 = {
@@ -1302,7 +1306,7 @@ P:NPC {
       },
       choices = {
         { text = "The camp burned?", next = "w_names2" },
-        { text = "Thunder and Ashes. Good names.", next = "w_names2" },
+        { text = "Thunder and Ashes. Good names.", next = "BACK", reply = "They earned them. Thunder for the noise she makes landing, and Ashes because she hatched while the camp burned." },
       },
     },
     w_names2 = {
@@ -1483,7 +1487,7 @@ P:NPC {
       },
       choices = {
         { text = "You never found his hunter?", next = "w_fav2" },
-        { text = "He's lucky to have you.", next = "w_fav2" },
+        { text = "He's lucky to have you.", next = "BACK", reply = "We be lucky to have each other, mon. He lean on me till I fall over, an' dat be our arrangement." },
       },
     },
     w_fav2 = {

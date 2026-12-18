@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you wish you were still out there?", next = "q4_wet2" },
-        { text = "The Wetlands sound like a lost cause.", next = "q4_wet2" },
+        { text = "The Wetlands sound like a lost cause.", next = "BACK", reply = "It's no' lost, mind, it's only slow. A swamp war's won by whoever's still standin' in the mud the longest, an' that's always been us." },
         { text = "Grim news. Let me ask about something else.", next = "BACK" },
       },
     },
@@ -236,7 +236,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I fix it?", next = "q4_stance2" },
-        { text = "I've done well enough so far.", next = "q4_stance2" },
+        { text = "I've done well enough so far.", next = "BACK", reply = "So far, aye, but the trogg that puts ye on yer back only needs the once. Stand in the Hall an hour a day an' let a recruit shove ye till ye stop movin'." },
       },
     },
     q4_stance2 = {
@@ -398,7 +398,7 @@ P:NPC {
       },
       choices = {
         { text = "Whose beard, do you think?", next = "q4_strange2" },
-        { text = "That's oddly touching.", next = "q4_strange2" },
+        { text = "That's oddly touching.", next = "BACK", reply = "It is, an' I've never looked at the name on the ledger line. Whoever pays for that box hasnae given up yet, an' that's their business." },
       },
     },
     q4_strange2 = {
@@ -714,7 +714,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever fish yourself?", next = "q4_pool2" },
-        { text = "Odd place for a fishing trainer.", next = "q4_pool2" },
+        { text = "Odd place for a fishing trainer.", next = "BACK", reply = "Odd for a trainer, maybe, but no' for a fish. A dwarf wi' a rod in his hand is a dwarf nobody looks at twice, an' that suits the Forlorn Cavern." },
       },
     },
     q4_pool2 = {
@@ -733,7 +733,7 @@ P:NPC {
       choices = {
         { text = "What did you do?", next = "q4_locks2" },
         { text = "I'd have liked to see that.", next = "q4_locks2" },
-        { text = "I keep a tight hold on mine.", next = "q4_locks2", when = { class = "WARLOCK" } },
+        { text = "I keep a tight hold on mine.", next = "BACK", reply = "Good, for I keep a bucket by the wall all the same. The last one that slipped its leash set my boots alight an' laughed all the way home.", when = { class = "WARLOCK" } },
       },
     },
     q4_locks2 = {
@@ -878,7 +878,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you never thought of going to Feralas yourself?", next = "q4_wish2" },
-        { text = "I've seen them. They really do hum.", next = "q4_wish2", when = { minLevel = 40 } },
+        { text = "I've seen them. They really do hum.", next = "BACK", reply = "Do they? Then tell me every word of it, for I've a book o' things folk have seen that I'll likely never see myself.", when = { minLevel = 40 } },
       },
     },
     q4_wish2 = {
@@ -896,7 +896,7 @@ P:NPC {
       },
       choices = {
         { text = "Which one did you hear most at Loch Modan?", next = "q4_speak2" },
-        { text = "Ransin's probably right.", next = "q4_speak2" },
+        { text = "Ransin's probably right.", next = "BACK", reply = "Probably, an' I'll no' tell him so. The big ones are no' friends tae anyone, but I've never met a wee one that wasnae curious first an' cross second." },
       },
     },
     q4_speak2 = {

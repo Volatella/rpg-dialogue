@@ -31,7 +31,7 @@ P:NPC {
       lines = { { id = "gcb_1", text = "The Brotherhood's own guards, for one, who say Dark Iron mail is better an' then buy mine when theirs splits. An' the Horde lot who come up from Kargath in the Badlands, who pay in good silver an' never haggle, which I find unsettlin'." } },
       choices = {
         { text = "You sell to the Horde?", next = "gc_buy2" },
-        { text = "Coin from Kargath spends the same as Ironforge's.", next = "gc_buy2" },
+        { text = "Coin from Kargath spends the same as Ironforge's.", next = "BACK", reply = "It does, an' I'd thank ye not tae say so where my cousins can hear." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -82,12 +82,20 @@ P:NPC {
     w9_friends = {
       lines = { { id = "w9_friends_d", text = "One, an' it surprised us both. An old bellows-hand o' the Brotherhood sat down at my fire one night wi' a jug, an' we argued about ore till dawn, an' I've no' found a dwarf in Ironforge who argues better." } },
       choices = {
-        { text = "A Dark Iron friend?", next = "w9_friends2" },
+        { text = "A Dark Iron friend?", next = "sa_darkiron" },
         { text = "What did you argue about?", next = "w9_friends2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
 
+    sa_darkiron = {
+      lines = {
+        { id = "sa_darkiron_1", text = "Aye, a Dark Iron, an' I'll thank ye no' tae tell the Explorers' League. Ye can hate a clan an' still like the one fella in it who brings his own jug." },
+      },
+      choices = {
+        { text = "Your secret's safe with me.", next = "BACK" },
+      },
+    },
     w9_friends2 = {
       lines = { { id = "w9_friends2_d", text = "Whether thorium's better smelted hot or slow, which is the oldest quarrel in dwarven smithing, an' it turns out the Dark Irons have the same quarrel. We'll never agree, an' that's why we keep drinkin' together." } },
       choices = {
@@ -174,7 +182,7 @@ P:NPC {
       lines = { { id = "tle_1", text = "Work. Overseer Oilfist up in the camp keeps a list of the Gorge's troubles as long as your arm, and every one you strike off is a step up the stairs. Do enough of them and Lokhtos might even deal with you, down in the Depths." } },
       choices = {
         { text = "Lokhtos trades from inside Blackrock Depths?", next = "tl_earn2" },
-        { text = "A list of troubles. Sounds like the Gorge.", next = "tl_earn2" },
+        { text = "A list of troubles. Sounds like the Gorge.", next = "BACK", reply = "It is, and the list grows faster than anyone can strike it off." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -225,7 +233,7 @@ P:NPC {
       lines = { { id = "w9_worst_d", text = "A slave column out of the Cauldron, forty of them, dwarves and humans both, marched up the Slag Pit road in the noon heat. Three of them fell, and the overseers didn't stop, and I watched through the sight of my crossbow and couldn't do anything about it." } },
       choices = {
         { text = "Why couldn't you?", next = "w9_worst2" },
-        { text = "You still think about it.", next = "w9_worst2" },
+        { text = "You still think about it.", next = "BACK", reply = "Every noon, when the heat comes up off the Pit. I don't think I'll ever stop." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -324,7 +332,7 @@ P:NPC {
       },
       choices = {
         { text = "Have they ever come near the pit?", next = "q4_thorium2" },
-        { text = "Not every Dark Iron serves the Firelord.", next = "q4_thorium2" },
+        { text = "Not every Dark Iron serves the Firelord.", next = "BACK", reply = "Maybe no', but from the bottom o' the Pit they all look the same." },
         { text = "I'll judge them myself. Something else.", next = "BACK" },
       },
     },
@@ -489,7 +497,7 @@ P:NPC {
       lines = { { id = "rzs_1", text = "For their silk, which does not burn, and which she spins into things she does not show me. The heat of the Gorge makes them grow large and the poachers come for them, and the poachers I am permitted to break." } },
       choices = {
         { text = "Who are these poachers?", next = "rz_spiders2" },
-        { text = "Silk that doesn't burn would fetch a fortune.", next = "rz_spiders2" },
+        { text = "Silk that doesn't burn would fetch a fortune.", next = "BACK", reply = "So the poachers believe, little flesh, and so they come, and so I break them." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -538,7 +546,7 @@ P:NPC {
       lines = { { id = "w9_dream_d", text = "The stone of me does not sleep, little flesh, but sometimes, in the cold hours, the fire inside me remembers falling. A sky of green flame, and the ground rushing up, and a city of white towers breaking under me like eggshell." } },
       choices = {
         { text = "Do you miss it?", next = "w9_dream2" },
-        { text = "That's not a dream. That's a memory.", next = "w9_dream2" },
+        { text = "That's not a dream. That's a memory.", next = "BACK", reply = "Yes, little flesh. A demon does not dream; it only remembers." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

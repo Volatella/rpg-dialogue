@@ -551,7 +551,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they go quietly?", next = "d2_wander2" },
-        { text = "That's kinder work than I'd expect from you.", next = "d2_wander2" },
+        { text = "That's kinder work than I'd expect from you.", next = "BACK", reply = "Somebody has to walk them out, and they don't argue with me. The ones from Agamand are the worst." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -570,7 +570,7 @@ P:NPC {
       },
       choices = {
         { text = "Who walks the road while you stop?", next = "d2_post2" },
-        { text = "That sounds miserable.", next = "d2_post2" },
+        { text = "That sounds miserable.", next = "BACK", reply = "Miserable is a word for the living, friend. The Bulwark takes every spare guard, so the road gets what's left over, and that's me." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3489,7 +3489,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he pay well?", next = "d2_orders2" },
-        { text = "The Executor doesn't strike me as a pleaser.", next = "d2_orders2" },
+        { text = "The Executor doesn't strike me as a pleaser.", next = "BACK", reply = "He isn't, and nor is his list. I keep a stack of plain gloves ready, so he only has to wait for the fancy ones." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3508,7 +3508,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever lost a pupil?", next = "d2_pupils2" },
-        { text = "A firm hand makes good work.", next = "d2_pupils2" },
+        { text = "A firm hand makes good work.", next = "BACK", reply = "And keeps pupils alive, which matters more. I lost two to the Crusade near Solliden's farm, and now I tell every new one the story." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -3662,7 +3662,7 @@ P:NPC {
       },
       choices = {
         { text = "Was the hide worth anything?", next = "d2_other2" },
-        { text = "I'd have taken that bet.", next = "d2_other2" },
+        { text = "I'd have taken that bet.", next = "BACK", reply = "You'd have lost, then, though I did too in the end. The hide went stiff as a board, and then it went green." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

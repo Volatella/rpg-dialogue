@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "So you two argue about everything?", next = "q4_wire2" },
-        { text = "He sounded fond of you, really.", next = "q4_wire2" },
+        { text = "He sounded fond of you, really.", next = "BACK", reply = "Did he? Well, he'll no' say it tae my face, an' I'll no' say it tae his. Dolkin's the cleverer one an' I'm the louder, an' a shop needs both." },
       },
     },
     q4_wire2 = {
@@ -341,7 +341,7 @@ P:NPC {
       },
       choices = {
         { text = "And which was mine?", next = "q4_step2" },
-        { text = "That's a useful habit.", next = "q4_step2" },
+        { text = "That's a useful habit.", next = "BACK", reply = "It is, and yours was careful, but you still put your heel down first. Step on the right side of the stair, toe first, and only I will hear you." },
       },
     },
     q4_step2 = {
@@ -360,8 +360,14 @@ P:NPC {
       },
       choices = {
         { text = "Do you two talk much?", next = "q4_binny2" },
-        { text = "A hair toward the tip makes a difference?", next = "q4_binny2" },
+        { text = "A hair toward the tip makes a difference?", next = "sa_tip" },
       },
+    },
+    sa_tip = {
+      lines = {
+        { id = "sa_tip_a", text = "All the difference there is. A knife that's heavy at the hilt wobbles in the air, and one that's heavy at the tip turns over too soon, and Binny can find the right spot with her eyes shut, which I can't." },
+      },
+      choices = { { text = "I'll take your word for it.", next = "BACK" } },
     },
     q4_binny2 = {
       lines = {
@@ -519,7 +525,7 @@ P:NPC {
       },
       choices = {
         { text = "And the second trick?", next = "q4_tricks2" },
-        { text = "That's not a trick, Ransin.", next = "q4_tricks2" },
+        { text = "That's not a trick, Ransin.", next = "BACK", reply = "It is if ye count it wi' joy, an' I do. His other one's better, mind: he knows when Gremlock's comin' down the stair wi' sausages a full minute early." },
       },
     },
     q4_tricks2 = {
@@ -656,7 +662,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that feel strange?", next = "q4_ore2" },
-        { text = "A miner's eye is useful at the anvil.", next = "q4_ore2" },
+        { text = "A miner's eye is useful at the anvil.", next = "BACK", reply = "Useful, an' a wee bit strange. I spent forty years diggin' the ore out an' never saw what it became, an' now I hold the end o' its story in my tongs." },
       },
     },
     q4_ore2 = {
@@ -673,7 +679,7 @@ P:NPC {
         { id = "q4_young_l", text = "They call me Grandda, every one o' them, an' they ask me about the deep seams while we wait for the iron tae heat. I tell them about troggs an' cave-ins an' the tin vein that shone like silver, an' they forget tae laugh at my nails." },
       },
       choices = {
-        { text = "So they learn from you too.", next = "q4_young2" },
+        { text = "So they learn from you too.", next = "BACK", reply = "Aye, an' I learn from them. A lad who knows where his iron came from swings his hammer different, so I reckon we trade lessons fairly." },
         { text = "Do you mind being called Grandda?", next = "q4_young2" },
       },
     },

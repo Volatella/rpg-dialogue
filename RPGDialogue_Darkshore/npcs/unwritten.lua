@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you shown the book to anyone?", next = "w_name2" },
-        { text = "Forty pages of strange fish.", next = "w_name2" },
+        { text = "Forty pages of strange fish.", next = "BACK", reply = "Forty pages, and every one a fish that ought not to be in these waters. That is what worries me." },
       },
     },
     w_name2 = {
@@ -594,7 +594,7 @@ P:NPC {
       },
       choices = {
         { text = "What has changed most, since your time?", next = "es_changed" },
-        { text = "I'm a night elf. I'll honour your memory.", next = "es_changed", when = { race = "NightElf" } },
+        { text = "I'm a night elf. What has changed most, since your time?", next = "es_changed", when = { race = "NightElf" } },
       },
     },
     es_changed = {
@@ -638,7 +638,7 @@ P:NPC {
       },
       choices = {
         { text = "Could you finish it now?", next = "w_song2" },
-        { text = "That's a heavy song to carry.", next = "w_song2" },
+        { text = "That's a heavy song to carry.", next = "BACK", reply = "Heavy, and unfinished, which is heavier still. I carry it anyway." },
       },
     },
     w_song2 = {

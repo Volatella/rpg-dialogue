@@ -55,7 +55,7 @@ P:NPC {
         { id = "x6_kraul_l0", text = "Kin to it, but not the same. The Kraul to the north is the old warren of the quilboar, where Charlga Razorflank keeps her own dark rites, and the Downs were their sacred barrows until the Coldbringer made them his." },
       },
       choices = {
-        { text = "So the quilboar lost their own holy ground.", next = "x6_kraul2" },
+        { text = "So the quilboar lost their own holy ground.", next = "BACK", reply = "They lost it, yes, and most of them do not yet know it. If the lich falls, they may come back to themselves, a little." },
         { text = "Charlga serves the Scourge too?", next = "x6_kraul2" },
       },
     },
@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "w8_watch_a", text = "Since the cold first crept south from the barrows, and the thorns began to grey at their tips. I have watched quilboar die and rise, and I have counted every one, and the number grows each night." } },
       choices = {
         { text = "Why not call for help sooner?", next = "w8_watch2" },
-        { text = "You've carried this alone too long.", next = "w8_watch2" },
+        { text = "You've carried this alone too long.", next = "BACK", reply = "Not by choice. The Crossroads sent scouts, and the scouts went into the thorns and did not come out, so I waited for someone like you." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -198,7 +198,7 @@ P:NPC {
     w8_meal = {
       lines = { { id = "w8_meal_a", text = "A shark-fin soup in a Booty Bay galley during a storm, with the whole ship rolling and the captain shouting for it, and I never spilled a drop! The crew called it the best thing they'd eaten in a year, and then they all got seasick, so I never knew if they meant it." } },
       choices = {
-        { text = "That's a cook's victory, either way.", next = "w8_meal2" },
+        { text = "That's a cook's victory, either way.", next = "BACK", reply = "A victory, sure, friend, and it's the reason I'm tied to a post in a field of dead pigs. Every recipe's got a price." },
         { text = "Shark-fin soup? What's the secret?", next = "w8_meal2" },
         { text = "I cook too. I'd love that recipe.", next = "w8_meal2", when = { profession = "Cooking" } },
         { text = "Can we turn to something else, Henry?", next = "BACK" },

@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "w9_pillar_d", text = "Ah, my only colleague! It's a broken troll column I dragged out of the sand, carved with Gahz'rilla from top to bottom, and it's the only one in camp that's never interrupted me. I tell it my theories, and it gives me exactly the same expression every time, which I've decided is approval." } },
       choices = {
         { text = "What do the carvings show?", next = "w9_pillar2" },
-        { text = "You need more company, Marvon.", next = "w9_pillar2" },
+        { text = "You need more company, Marvon.", next = "BACK", reply = "Company talks, my friend. The pillar only listens, and it never argues." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

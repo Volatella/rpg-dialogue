@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "A dead fish on the door? Who did that?", next = "x6_smell2" },
-        { text = "Downwind of the crocs. Fair revenge.", next = "x6_smell2", fx = { trait = { witty = 1 } } },
+        { text = "A dead fish on your door? Somebody wanted revenge.", next = "x6_smell2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_smell2 = {
@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever see the finished goods?", next = "x6_where2" },
-        { text = "Booty Bay goblins paying well? That's new.", next = "x6_where2" },
+        { text = "Booty Bay goblins paying well? That's new.", next = "BACK", reply = "Gold's gold, and goblins pay on the nail if the leather's good. They just never say thank you." },
       },
     },
     x6_where2 = {

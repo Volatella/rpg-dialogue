@@ -667,7 +667,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's usually right?", next = "d2_yarly2" },
-        { text = "A friendly rivalry.", next = "d2_yarly2" },
+        { text = "A friendly rivalry.", next = "BACK", reply = "Friendly enough. We'd both be bored into a second grave without the other." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

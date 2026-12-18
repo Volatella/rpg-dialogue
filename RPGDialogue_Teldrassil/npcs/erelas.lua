@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Never when you're watching?", next = "w_fly2" },
-        { text = "Moss for a landing. Kind.", next = "w_fly2" },
+        { text = "Moss for a landing. Kind.", next = "BACK", reply = "Kind, and practical. A chick who lands soft tries again sooner." },
       },
     },
     w_fly2 = {

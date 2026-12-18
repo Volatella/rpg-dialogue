@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the Horde gain there?", next = "x4_hills2" },
-        { text = "Southshore has always been a stubborn town.", next = "x4_hills2" },
+        { text = "Southshore has always been a stubborn town.", next = "BACK", reply = "Stubborn, yes. Stubborn towns make for long reports and short tempers." },
         { text = "Let's hope it ends soon. Something else.", next = "BACK" },
       },
     },
@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "What was in the bags they lost?", next = "w2post2" },
-        { text = "I'd have done the same in their place.", next = "w2post2" },
+        { text = "I'd have done the same in their place.", next = "BACK", reply = "Then I shall take care never to hand you my post bags." },
         { text = "I'd like to talk about something else, Advisor.", next = "BACK" },
       },
     },
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Darkspear still hunt heads?", next = "x4_head2" },
-        { text = "That's a grim way to learn tailoring.", next = "x4_head2" },
+        { text = "That's a grim way to learn tailoring.", next = "BACK", reply = "Grim, maybe, but de stitches hold, mon. Dat be what matters to a tailor." },
         { text = "I'll keep my head, thanks. Something else.", next = "BACK" },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't that frighten the new wearer?", next = "x4_names2" },
-        { text = "That's a fine way to honour them.", next = "x4_names2" },
+        { text = "That's a fine way to honour them.", next = "BACK", reply = "Dat be de idea, mon. A name sewn in a collar don't get forgotten." },
         { text = "I'll not ask whose luck I wear. Something else.", next = "BACK" },
       },
     },
@@ -378,7 +378,7 @@ P:NPC {
       lines = { { id = "w2bn_default", text = "Each one is a clan that marched under the Warchief, or a battle the Horde won in his name. The Warsong hang nearest the door because Hellscream would accept no other place, and the Frostwolf banner hangs highest because Thrall is of their blood." } },
       choices = {
         { text = "Is your own clan's banner among them?", next = "w2banner2" },
-        { text = "A lot of cloth for so few words.", next = "w2banner2" },
+        { text = "A lot of cloth for so few words.", next = "BACK", reply = "Every banner here is a word, if you know how to read it." },
         { text = "I'd like to talk about something else, grunt.", next = "BACK" },
       },
     },
@@ -393,7 +393,7 @@ P:NPC {
       lines = { { id = "gk_zarg_l", text = "He says what needs saying, and that is less than most think. Zarg has stood in this hall since it was built, and he knows every champion's name and every champion's weapon." } },
       choices = {
         { text = "Do you hope to stand where he stands?", next = "gk_zarg2" },
-        { text = "He seems a hard orc to impress.", next = "gk_zarg2" },
+        { text = "He seems a hard orc to impress.", next = "BACK", reply = "Hard to impress and harder to please. I have stopped trying and started standing straighter." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -529,7 +529,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the officers complain about it?", next = "w2voice2" },
-        { text = "It must be a useful gift in battle.", next = "w2voice2" },
+        { text = "It must be a useful gift in battle.", next = "BACK", reply = "I hope so! Until then, it is very useful for calling the hall to supper." },
         { text = "I had something else on my mind, Bek'rah.", next = "BACK" },
       },
     },
@@ -541,7 +541,7 @@ P:NPC {
       lines = { { id = "bk_korf_l", text = "Korf barely speaks to anyone, {class}, and I've stopped taking it personally! He thinks a guard should be a statue, and I think a guard should be awake, and talking keeps me awake." } },
       choices = {
         { text = "Does he ever smile?", next = "bk_korf2" },
-        { text = "He might have a point about statues.", next = "bk_korf2" },
+        { text = "He might have a point about statues.", next = "BACK", reply = "Maybe, but a statue doesn't scowl at you for slouching. Korf does." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -556,7 +556,7 @@ P:NPC {
       lines = { { id = "bk_off_l", text = "I go down to the Valley of Honor and fight anyone who'll have me in the training ring! Then I eat at Borstan's pit in the Drag, and then I sleep like a stone until the horn." } },
       choices = {
         { text = "Do you win in the ring?", next = "bk_off2" },
-        { text = "That's a full day.", next = "bk_off2" },
+        { text = "That's a full day.", next = "BACK", reply = "It is, and I sleep like a felled tree at the end of it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -672,7 +672,7 @@ P:NPC {
       lines = { { id = "w2f_default", text = "Me? Pal, I'm a promoter, not a fisherman, and there's a big difference in the profit margins. I tried it once off the docks in Booty Bay and caught a boot, and then the boot's owner, who was still wearing it, and he was not a happy pirate." } },
       choices = {
         { text = "So you sell what you can't do?", next = "w2fish2" },
-        { text = "A boot's still a catch, technically.", next = "w2fish2" },
+        { text = "A boot's still a catch, technically.", next = "BACK", reply = "Ha! That's the spirit, pal. I'll put it on the prize board." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -687,7 +687,7 @@ P:NPC {
       lines = { { id = "gr_bay_l", text = "Long way? Pal, it's a zeppelin to Grom'gol and a nice jungle stroll south, and the stroll only eats one in ten travellers, which are great odds by Stranglethorn standards. I've done it twelve times, and I've still got all my fingers, mostly." } },
       choices = {
         { text = "Mostly?", next = "gr_bay2" },
-        { text = "One in ten seems high to me.", next = "gr_bay2" },
+        { text = "One in ten seems high to me.", next = "BACK", reply = "High? Pal, by Stranglethorn standards that's practically a guarantee of safe passage." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -810,7 +810,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you give me such a telling?", next = "w2gift2" },
-        { text = "A story won't fill a hungry belly, Furmund.", next = "w2gift2" },
+        { text = "A story won't fill a hungry belly, Furmund.", next = "BACK", reply = "No, but it reminds the full ones to share, friend, and that is nearly as good." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -837,7 +837,7 @@ P:NPC {
       lines = { { id = "fm_snow_l", text = "It is not, though the goblins will tell you it fell from the sky over Winterspring. I believe it is ground salt and white flour, and I have seen a grunt try to eat it." } },
       choices = {
         { text = "Did he like it?", next = "fm_snow2" },
-        { text = "A little false snow does no harm.", next = "fm_snow2" },
+        { text = "A little false snow. Did he like it?", next = "fm_snow2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -994,7 +994,7 @@ P:NPC {
       },
       choices = {
         { text = "What troubles them?", next = "w2dream2" },
-        { text = "Dreams seem a poor place to fight a war.", next = "w2dream2" },
+        { text = "Dreams seem a poor place to fight a war.", next = "BACK", reply = "The druids would not agree, but I confess I am happier with sand under my hooves." },
         { text = "I'd like to talk about something else, Emissary.", next = "BACK" },
       },
     },

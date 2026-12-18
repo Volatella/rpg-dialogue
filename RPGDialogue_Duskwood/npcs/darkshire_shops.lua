@@ -405,7 +405,7 @@ P:NPC {
         { text = "An armorer should say plainly when your plate won't hold.", next = "BACK", reply = "I tell every soul who walks in here, and most of them don't like it. Better a sour word from me than a ghoul finding the gap.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Patch the dents with paint and nobody looks closer.", next = "BACK", reply = "Paint! The worgen look closer, friend, with their teeth. Say that again and you can buy your armour in Lakeshire.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Where do these worgen come from?", next = "dd_morg_w2" },
-        { text = "I'll keep that in mind. Thanks, Morg.", next = "dd_morg_w2" },
+        { text = "I'll keep that in mind. Thanks, Morg.", next = "BACK", reply = "Mind you do, friend. I'd like to keep making armour for people who come back." },
       },
     },
     dd_morg_w2 = {

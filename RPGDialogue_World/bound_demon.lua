@@ -331,7 +331,7 @@ P:Pool {
         { id = "r_mann", when = { npcNamed = MANN }, text = "I was a lasher, the whip at the back of Mannoroth's line. We drove the orcs before us once, warlock, and they ran very fast." },
       },
       choices = {
-        { text = "And now you carry my bags. How the mighty fall.", next = "rank_fall", fx = { trait = { witty = 1 } } },
+        { text = "How the mighty fall. And who did you answer to, then?", next = "rank_fall", fx = { trait = { witty = 1 } } },
         { text = "Who did you answer to?", next = "rank_fall" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -31,7 +31,7 @@ P:NPC {
       lines = { { id = "w2a_default", text = "I have taken six, and not one of them lasted past the first winter. They come to me wanting to make champions' plate, and I set them to rivets for a season, and they go off to Okothos complaining that the old anvil is cracked after all." } },
       choices = {
         { text = "What would keep one at your forge?", next = "w2appr2" },
-        { text = "A season of rivets would drive me off too.", next = "w2appr2" },
+        { text = "A season of rivets would drive me off too.", next = "BACK", reply = "Then you'd be no smith of mine. The rivets are where the real ones show themselves." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "w2bk_default", text = "It goes into the crucible with the others, and comes out as three new heads by the end of the week. I keep the hafts, though, because a haft that broke tells me where the grunt was holding it wrong, and I cut the next ones to suit." } },
       choices = {
         { text = "Do the grunts ever ask for the old axe back?", next = "w2broken2" },
-        { text = "That's a thrifty way to work.", next = "w2broken2" },
+        { text = "That's a thrifty way to work.", next = "BACK", reply = "Thrift is a smith's virtue. Iron does not grow on trees in Durotar." },
         { text = "Let's speak of something else, Kelgruk.", next = "BACK" },
       },
     },
@@ -322,7 +322,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there ore down in the chasm?", next = "x4_under2" },
-        { text = "Strange place to build a capital.", next = "x4_under2" },
+        { text = "Strange place to build a capital.", next = "BACK", reply = "The Warchief chose this canyon for its walls, not its comfort. The fire below came free." },
         { text = "I'll dig elsewhere. Another matter.", next = "BACK" },
       },
     },
@@ -341,7 +341,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you two ever disagree?", next = "x4_makaru2" },
-        { text = "A good partnership, then.", next = "x4_makaru2" },
+        { text = "A good partnership, then.", next = "BACK", reply = "Good enough, though we argue over picks more than an old married pair." },
         { text = "I'll go see him. Something else.", next = "BACK" },
       },
     },
@@ -359,7 +359,7 @@ P:NPC {
       lines = { { id = "w2v_default", text = "Not near enough for my grunts to reach them, more's the pity. They're stripping the hills in Stonetalon and the Barrens, with machines that chew through a mountain faster than ten orcs with picks, and they pay nothing to anybody for what they take." } },
       choices = {
         { text = "Are their machines any good?", next = "w2venture2" },
-        { text = "The Horde should drive them out.", next = "w2venture2" },
+        { text = "The Horde should drive them out.", next = "BACK", reply = "Plenty of miners would cheer that day. Until then, I sell picks to those who go around them." },
         { text = "I'd like to talk about something else, Gorina.", next = "BACK" },
       },
     },
@@ -490,7 +490,7 @@ P:NPC {
       },
       choices = {
         { text = "How did Thrall come to carry it?", next = "x4_doom2" },
-        { text = "That must be good for your trade.", next = "x4_doom2" },
+        { text = "That must be good for your trade.", next = "BACK", reply = "It is. Every grunt in the city wants a hammer like the Warchief's, and I sell the closest thing." },
         { text = "Let's leave the Warchief's hammer be.", next = "BACK" },
       },
     },
@@ -510,7 +510,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I know when it's cracked?", next = "x4_care2" },
-        { text = "Easier than sharpening. I like that.", next = "x4_care2" },
+        { text = "Easier than sharpening. I like that.", next = "BACK", reply = "Easier, but not free of care. A cracked head will fail you when it counts most." },
         { text = "I'll oil it tonight. Something else.", next = "BACK" },
       },
     },
@@ -527,7 +527,7 @@ P:NPC {
       lines = { { id = "w2s_default", text = "A length of black ironwood a troll brought me from Ashenvale, which I would not ask how she came by. I only shaped it and fitted the iron caps, and a witch doctor from Sen'jin bought it the same day for more than I make in a month of maces." } },
       choices = {
         { text = "What did she want with it?", next = "w2staff2" },
-        { text = "So the staves pay better than you admit.", next = "w2staff2" },
+        { text = "So the staves pay better than you admit.", next = "BACK", reply = "Now and then they do. I'll say no more, or every shaman in the city will haggle." },
         { text = "Let's speak of something else, Koru.", next = "BACK" },
       },
     },
@@ -681,7 +681,7 @@ P:NPC {
         { id = "x4_warsong_1", text = "They buy everything I make and ask for more, because a grunt cutting timber in that forest wants his arms free and his axe close. The night elves strike from the trees, and a warrior in heavy plate cannot turn fast enough to see them." },
       },
       choices = {
-        { text = "Then a harness is a death sentence there.", next = "x4_warsong2" },
+        { text = "Then a harness is a death sentence there.", next = "BACK", reply = "Not one of mine. A good harness keeps a grunt's arms free and his axe close." },
         { text = "What do the Warsong ask for most?", next = "x4_warsong2" },
         { text = "I'll hear more of Ashenvale elsewhere.", next = "BACK" },
       },
@@ -703,7 +703,7 @@ P:NPC {
       },
       choices = {
         { text = "Which do you most enjoy fitting?", next = "w2fit2" },
-        { text = "Every body is a puzzle, then.", next = "w2fit2" },
+        { text = "Every body is a puzzle, then.", next = "BACK", reply = "Every one, and a good harness maker never solves the same one twice." },
         { text = "Can we turn to something else, Kiro?", next = "BACK" },
       },
     },

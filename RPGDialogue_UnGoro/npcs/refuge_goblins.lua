@@ -558,7 +558,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you thought of dropping the price?", next = "w9_worst2" },
-        { text = "An axe does sound better.", next = "w9_worst2" },
+        { text = "An axe does sound better.", next = "BACK", reply = "Sure it does, pal, right up until the raptor's close enough to use it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -622,7 +622,7 @@ P:NPC {
       lines = { { id = "kd_default", text = "Shizzle's a goblin with a flyin' machine that won't fly and a dream that won't quit, pal. He's tinkering at the edge of the camp from sunup to sundown, and every week he asks somebody to go fetch him somethin' from the crater that'll make the difference." } },
       choices = {
         { text = "What's he missing this time?", next = "kid2" },
-        { text = "A goblin with a dream. That's half of Gadgetzan.", next = "kid2" },
+        { text = "A goblin with a dream. That's half of Gadgetzan.", next = "BACK", reply = "Half of Gadgetzan, pal, and the other half's sellin' to 'em." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
       lines = { { id = "dn_default", text = "Once, and that was my devilsaur story, and that was enough for a lifetime. I'm a merchant, pal, I sell the sword and then I wave from up here while you go use it. The view's great from the Refuge, you can see the Fire Plume smokin' and the whole jungle movin'." } },
       choices = {
         { text = "The whole jungle moving?", next = "down2" },
-        { text = "A merchant should know his customer's work.", next = "down2" },
+        { text = "A merchant should know his customer's work.", next = "BACK", reply = "I know it fine from up here, pal. The view tells ya plenty." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

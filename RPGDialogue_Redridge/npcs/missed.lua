@@ -180,7 +180,7 @@ P:NPC {
       choices = {
         { text = "I'm a hunter. What's your longest shot?", next = "d6_learn2", when = { class = "HUNTER" } },
         { text = "Does the watch train its own archers?", next = "d6_learn2" },
-        { text = "Cold water's a good teacher.", next = "d6_learn2" },
+        { text = "Cold water's a good teacher.", next = "BACK", reply = "It is, and I've not let an arrow fall short since, for fear of fetching it." },
       },
     },
     d6_learn2 = {
@@ -197,7 +197,7 @@ P:NPC {
       lines = { { id = "d6_marris_a", text = "He's hard, and he's fair, and his curfew keeps children off the streets at night, whatever the grumblers say. He lost a whole company up at Stonewatch, and he hasn't stopped trying to get them back." } },
       choices = {
         { text = "Keeshan's regiment, you mean?", next = "d6_marris2" },
-        { text = "Hard men make for safe towns.", next = "d6_marris2" },
+        { text = "Hard men make for safe towns.", next = "BACK", reply = "Safe enough, while he's watching. I only wish someone was watching out for him." },
         { text = "Let's leave the Marshal be.", next = "BACK" },
       },
     },

@@ -349,7 +349,7 @@ P:NPC {
       lines = { { id = "bf_default", text = "I was a barber-surgeon in a market town north of Andorhal, as far as I can piece it together. I pulled teeth, I let blood, I set the legs of farmers who fell off their own carts. Then the grain came, and I died in my own shop with a patient on the table." } },
       choices = {
         { text = "Do you remember the patient?", next = "before2" },
-        { text = "The plagued grain took a great many.", next = "before2" },
+        { text = "The plagued grain took a great many.", next = "BACK", reply = "It took me with it, and the patient too, I expect. The grain was never particular about whom it killed." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1205,7 +1205,7 @@ P:NPC {
       },
       choices = {
         { text = "Which is the hardest to make?", next = "x4_dye2" },
-        { text = "Dust into dye. That's clever.", next = "x4_dye2" },
+        { text = "Dust into dye. Which colour gives you the most trouble?", next = "x4_dye2" },
         { text = "I'll leave the dyeing to you. Something else.", next = "BACK" },
       },
     },
@@ -1225,7 +1225,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he really try that?", next = "x4_haggle2" },
-        { text = "You let a goblin win?", next = "x4_haggle2" },
+        { text = "Wasn't he ashamed to try that on you?", next = "x4_haggle2" },
         { text = "I'll pay what you ask. Something else.", next = "BACK" },
       },
     },
@@ -1504,7 +1504,7 @@ P:NPC {
       },
       choices = {
         { text = "Is he a good master?", next = "x4_oka2" },
-        { text = "He must know every mile of the road.", next = "x4_oka2" },
+        { text = "He must know every mile of the road.", next = "BACK", reply = "Every mile and every waterhole, and his kodo know them as well as he does." },
         { text = "I'll look for him by the pens. Something else.", next = "BACK" },
       },
     },
@@ -1802,7 +1802,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the gnome want with it?", next = "x4_strange2" },
-        { text = "Sacred dung. Only in the Barrens.", next = "x4_strange2" },
+        { text = "Sacred dung. Only in the Barrens.", next = "BACK", reply = "Only in the Barrens, pal, and only to a gnome. I don't judge a sale, I just take my cut." },
         { text = "I'll keep my dung to myself. Something else.", next = "BACK" },
       },
     },
@@ -1821,7 +1821,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens if the books don't balance?", next = "x4_track2" },
-        { text = "You must remember every face, too.", next = "x4_track2" },
+        { text = "You must remember every face, too.", next = "BACK", reply = "Every face and every price, pal. Forgetting is bad for business." },
         { text = "I'll leave you to your numbers. Something else.", next = "BACK" },
       },
     },
@@ -2067,7 +2067,7 @@ P:NPC {
       lines = { { id = "bo_default", text = "The postmaster down in Ratchet, pal, a goblin with a pocket watch for a heart. He's got a chart on the wall with every run timed to the minute, and if I'm late he docks me, and if I'm early he asks why I didn't take another sack." } },
       choices = {
         { text = "Ever thought of working for yourself?", next = "boss2" },
-        { text = "Sounds like every goblin boss I've heard of.", next = "boss2" },
+        { text = "Sounds like every goblin boss. Why not work for yourself?", next = "boss2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2079,7 +2079,7 @@ P:NPC {
       lines = { { id = "dn_default", text = "The north road, past the Forgotten Pools, 'cause the Kolkar love a mail cart, they think it's full of gold. It's full of letters to grandmothers, pal, but you try explainin' that to a centaur with a spear." } },
       choices = {
         { text = "How do you get through?", next = "danger2" },
-        { text = "I could ride with you sometime.", next = "danger2" },
+        { text = "I could ride with you sometime.", next = "BACK", reply = "Sure, buddy, the more the merrier out there. Bandits like a lonely goblin better than a crowd." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

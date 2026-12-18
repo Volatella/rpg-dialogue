@@ -53,7 +53,7 @@ P:NPC {
     an_stare = {
       lines = { { id = "an_stare_l", text = "All day, and he lets them, which surprises everyone who knew him as a young wolf. He used to growl at anyone who came within an axe's length of me, and now he lies in the sun and lets children count his scars." } },
       choices = {
-        { text = "Age has made him gentle.", next = "an_stare2" },
+        { text = "Age has made him gentle.", next = "BACK", reply = "Gentle with me, maybe. Anything that comes at me still learns otherwise." },
         { text = "How many scars does he have?", next = "an_stare2" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "an_barrens_l", text = "Everywhere from the Crossroads to the Great Lift, and out to the edge of Ashenvale when the hunting was thin. The Barrens look empty to a stranger, but there's more to hunt there than anywhere I know, if you know where to look." } },
       choices = {
         { text = "What did you hunt most?", next = "an_barrens2" },
-        { text = "The Barrens seemed empty to me, honestly.", next = "an_barrens2" },
+        { text = "The Barrens seemed empty to me, honestly.", next = "BACK", reply = "Empty to the eye, maybe. Walk it with a wolf's nose beside you and it's crowded." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
       lines = { { id = "w2c_default", text = "A tauren brave, mon, who wanted his shoulders to look smaller so the orcs would stop asking him to carry things. Mon'ye wove him the slimmest pauldrons this side of Silvermoon, and they still had to send for a second mirror." } },
       choices = {
         { text = "Did it work?", next = "w2cust2" },
-        { text = "That seems like an odd thing to hide.", next = "w2cust2" },
+        { text = "An odd thing to hide. Did it work?", next = "w2cust2" },
         { text = "Let's speak of something else, Mon'ye.", next = "BACK" },
       },
     },

@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "w8_spy_a", text = "I was a clerk in the Stormwind Keep, copying letters for men who couldn't spell, and one of them noticed I remembered everything I copied. A month later I was in a ditch in Duskwood with a notebook, and I've been in one ditch or another ever since." } },
       choices = {
         { text = "Do you regret it?", next = "w8_spy2" },
-        { text = "A clerk with a good memory. Dangerous.", next = "w8_spy2" },
+        { text = "A clerk with a good memory. Dangerous.", next = "BACK", reply = "Dangerous to me, mostly. I regret it every day, but I've seen things no clerk ever saw, and if I live I'll be very grateful for the dullness." },
         { text = "I'm a rogue. We've all started in a ditch.", next = "w8_spy2", when = { class = "ROGUE" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -143,7 +143,7 @@ P:NPC {
       },
       choices = {
         { text = "Jaina keeps the peace with Thrall. Should we fight?", next = "theramore_peace" },
-        { text = "Then why does it matter now, after so long?", next = "stayed" },
+        { text = "Why go back to the islands now, after so long?", next = "stayed" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

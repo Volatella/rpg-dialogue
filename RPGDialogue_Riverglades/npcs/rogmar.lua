@@ -522,7 +522,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't that risk a war with Farholde?", next = "x8_camp2" },
-        { text = "Holding ground against walls is the orc way.", next = "x8_camp2" },
+        { text = "Holding ground against walls is the orc way.", next = "BACK", reply = "It is, and Krom'rosh is more orc than most." },
       },
     },
     x8_camp2 = {
@@ -580,7 +580,7 @@ P:NPC {
       },
       choices = {
         { text = "You've never fought them?", next = "w9_humans2" },
-        { text = "Never looking up is a fatal habit.", next = "w9_humans2" },
+        { text = "Never looking up is a fatal habit.", next = "BACK", reply = "It is, and one day the Hammer will teach it to them before I do." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -716,7 +716,7 @@ P:NPC {
       },
       choices = {
         { text = "Which loa do you ask?", next = "x8_loa2" },
-        { text = "Feeding the spirits sounds like a fair trade.", next = "x8_loa2" },
+        { text = "Feeding the spirits sounds like a fair trade.", next = "BACK", reply = "Fair as any trade, mon, an' de spirits never haggle." },
         { text = "Keep the loa happy. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -734,7 +734,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she right?", next = "x8_kreza2" },
-        { text = "Sounds like the two of you enjoy arguing.", next = "x8_kreza2" },
+        { text = "Sounds like the two of you enjoy arguing.", next = "BACK", reply = "We do, mon, an' de spears be better for it." },
       },
     },
     x8_kreza2 = {
@@ -916,7 +916,7 @@ P:NPC {
       },
       choices = {
         { text = "Would sturdier spears not serve him better?", next = "x8_tan2" },
-        { text = "A good arm deserves a good point.", next = "x8_tan2" },
+        { text = "A good arm deserves a good point.", next = "BACK", reply = "It does, and Neza's arm gets the best points I make, bent or not." },
         { text = "Leave the troll to his rocks. Ask you something else.", next = "BACK" },
       },
     },
@@ -935,7 +935,7 @@ P:NPC {
       },
       choices = {
         { text = "Could it be some kind of enchantment?", next = "x8_cult2" },
-        { text = "A puzzle you can't solve. That must sting.", next = "x8_cult2" },
+        { text = "A puzzle you can't solve. That must sting.", next = "BACK", reply = "It does. A smith who can't name a metal sleeps badly." },
       },
     },
     x8_cult2 = {
@@ -998,7 +998,7 @@ P:NPC {
       lines = { { id = "w9_worst_d", text = "An axe that had been used as a shovel, a tent peg and, by the smell, a cooking spit, all in one season. The grunt wanted it sharpened by morning, and I told him I could sharpen it or I could bury it, and he'd have to choose." } },
       choices = {
         { text = "Which did he choose?", next = "w9_worst2" },
-        { text = "Grunts have to make do out here.", next = "w9_worst2" },
+        { text = "Grunts have to make do out here.", next = "BACK", reply = "Making do is one thing. Making a cooking spit of an axe is another." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

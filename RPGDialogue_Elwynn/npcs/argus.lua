@@ -40,7 +40,7 @@ P:NPC {
         { id = "dd_argus_k_a", text = "I can tell, because there's candle wax in the joints of your gear and the stink of the mine on you. Those kobolds dig with stolen picks, mostly ours, so every one you put down is a tool I don't have to make again." },
       },
       choices = {
-        { text = "Then I'm saving you work. I'll take that as thanks.", next = "dd_argus_k2" },
+        { text = "Then I'm saving you work. I'll take that as thanks.", next = "BACK", reply = "Take it as thanks, then, and take some advice with it: mind the ones with candles on their heads, because they'll set your cloak alight." },
         { text = "Can you tell me anything about kobold weapons?", next = "dd_argus_k2" },
       },
     },

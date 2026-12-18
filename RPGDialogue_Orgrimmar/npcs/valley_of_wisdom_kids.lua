@@ -69,7 +69,7 @@ P:NPC {
       lines = { { id = "mi_rock_l", text = "It is a throne! It's the war chief's throne, and the war chief has to sit on it and give orders, and nobody else can sit there, not even if they're tired. Thra found it behind the hold and we all carried it, even Puk." } },
       choices = {
         { text = "Does the real Warchief have a throne like that?", next = "mi_rock2" },
-        { text = "That sounds like hard work.", next = "mi_rock2" },
+        { text = "That sounds like hard work.", next = "BACK", reply = "It was! It took all of us, and Puk mostly sat on it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -424,7 +424,7 @@ P:NPC {
       lines = { { id = "w2gm_default", text = "A leaf and a song. I put the leaf on the wound and sing the song my grandmother hums when she's cooking, and then they're better, except Migi, who always says he needs a second leaf." } },
       choices = {
         { text = "Does Migi really need the second leaf?", next = "w2game2" },
-        { text = "That sounds like real healing to me.", next = "w2game2" },
+        { text = "That sounds like real healing to me.", next = "BACK", reply = "Really? I'll tell Migi, and then he'll want three leaves." },
         { text = "I have another question for you, Puk.", next = "BACK" },
       },
     },
@@ -660,7 +660,7 @@ P:NPC {
       lines = { { id = "br_tr_l", text = "My uncle says he saw one in Ashenvale, a tree as big as Grommash Hold that pulled its roots up and walked off, and three grunts ran away. Mogra doesn't believe it, but I do, because my uncle never tells stories, he hardly even talks." } },
       choices = {
         { text = "Does your uncle come home often?", next = "br_trees2" },
-        { text = "Some things are true even if nobody believes them.", next = "br_trees2" },
+        { text = "Some things are true even if nobody believes them.", next = "BACK", reply = "That's what my uncle says, very quietly, when Mogra's uncle isn't there." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -863,7 +863,7 @@ P:NPC {
       lines = { { id = "th_ga_l", text = "From listening to the grunts by the Hold, when they talk about the Barrens and Ashenvale and the Crossroads, and I drew it all in the dirt so we'd know where everything goes. Migi did the wolves and Brog wanted night elves, so I made up hiding, and then it just kept growing." } },
       choices = {
         { text = "What happens when somebody wins?", next = "th_game2" },
-        { text = "You should be a strategist one day.", next = "th_game2" },
+        { text = "You should be a strategist one day.", next = "BACK", reply = "That's what Brog says, but I'd rather be the one who makes the rules." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

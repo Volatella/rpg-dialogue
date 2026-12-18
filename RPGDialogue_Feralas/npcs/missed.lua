@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "What did Brannock make of it?", next = "x8_hook2" },
-        { text = "A warning on the wall. That's practical.", next = "x8_hook2" },
+        { text = "A warning on the wall. That's practical.", next = "BACK", reply = "Practical, and it keeps the naga's jewellery where I can see it." },
         { text = "Keep it hung. Let me ask something else.", next = "BACK" },
       },
     },
@@ -535,7 +535,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Sentinels know you sleep on the salt?", next = "x8_prec2" },
-        { text = "Guarding salt like gold. That's a quartermaster's heart.", next = "x8_prec2" },
+        { text = "Guarding salt like gold. That's a quartermaster's heart.", next = "BACK", reply = "On this island salt is worth more than gold, and I guard it accordingly." },
         { text = "Keep it locked. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -711,7 +711,7 @@ P:NPC {
       },
       choices = {
         { text = "And what does gromsblood cost them?", next = "x8_herb2" },
-        { text = "Learning by gathering. That's a wise rule.", next = "x8_herb2" },
+        { text = "Learning by gathering. That's a wise rule.", next = "BACK", reply = "Wise, and sometimes painful. The forest is a strict teacher." },
         { text = "I'll gather my own. Ask you something else.", next = "BACK" },
       },
     },
@@ -729,7 +729,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the tincture?", next = "x8_brew2" },
-        { text = "A tincture that eats tables. Useful, in its way.", next = "x8_brew2" },
+        { text = "A tincture that eats tables. Useful, in its way.", next = "BACK", reply = "Useful to nobody but the carpenter, I fear." },
       },
     },
     x8_brew2 = {
@@ -886,7 +886,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the mainland meat any good?", next = "x8_meat2" },
-        { text = "Meat from across the water. That's a long road for supper.", next = "x8_meat2" },
+        { text = "Meat from across the water. That's a long road for supper.", next = "BACK", reply = "It is, and the meat complains about the journey less than the hunters do." },
         { text = "I'll leave the hunting to them. Something else, Mardrack.", next = "BACK" },
       },
     },
@@ -1236,7 +1236,7 @@ P:NPC {
       },
       choices = {
         { text = "The stone sways?", next = "x8_storm2" },
-        { text = "Tied to a stone in a storm. That's devotion.", next = "x8_storm2" },
+        { text = "Tied to a stone in a storm. That's devotion.", next = "BACK", reply = "Devotion, or stubbornness. On a stone that sways, there is little difference." },
         { text = "I'll take your word for it. Something else, Kalin.", next = "BACK" },
       },
     },
@@ -1255,7 +1255,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Thief ever bring anything back?", next = "x8_hippo2" },
-        { text = "A thief for a neighbour. That's good company.", next = "x8_hippo2" },
+        { text = "A thief for a neighbour. That's good company.", next = "BACK", reply = "The best, so long as you keep your shiny things indoors." },
       },
     },
     x8_hippo2 = {

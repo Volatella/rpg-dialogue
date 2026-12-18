@@ -177,7 +177,7 @@ P:NPC {
       },
       choices = {
         { text = "Can Celebras be saved?", next = "x8_cele2" },
-        { text = "So the curse fell on the children too.", next = "x8_cele2" },
+        { text = "So the curse fell on the children too.", next = "BACK", reply = "On all of them, and on Celebras hardest, because he still remembers enough to grieve it." },
         { text = "That's enough grief for now. Something else.", next = "BACK" },
       },
     },

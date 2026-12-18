@@ -301,7 +301,7 @@ P:NPC {
       },
       choices = {
         { text = "Who stays at the Gallows' End?", next = "d2_renee2" },
-        { text = "Pepper won't help if you can't taste it.", next = "d2_renee2" },
+        { text = "Pepper won't help if you can't taste it.", next = "BACK", reply = "It helps the living ones, and they're the ones who pay. The rest of us like the smell, I think, or remember liking it." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the dwarf say about it?", next = "d2_dwarf2" },
-        { text = "You're softening him up regardless.", next = "d2_dwarf2" },
+        { text = "You're softening him up regardless.", next = "BACK", reply = "Maybe I am, but he's the only honest critic I've had since I died, and I'll not let him go hungry." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

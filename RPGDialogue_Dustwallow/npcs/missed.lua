@@ -622,7 +622,7 @@ P:NPC {
       lines = { { id = "x7_smile_l", text = "Lynn's doing, friend! She told me on the day we opened that a frown never paid for a single bed, so I've smiled at every traveller since, the rude ones twice." } },
       choices = {
         { text = "Even the rude ones?", next = "x7_smile2" },
-        { text = "It must be hard, smiling all the time.", next = "x7_smile2" },
+        { text = "It must be hard, smiling all the time.", next = "BACK", reply = "Hard? Not a bit of it, friend! Lynn says I'd smile at a crocolisk if it came in asking for a room, and I suppose I would, if it paid in advance." },
         { text = "Let me ask about something else, Jim.", next = "BACK" },
       },
     },
@@ -969,7 +969,7 @@ P:NPC {
       lines = { { id = "x7_feather_l", text = "Gulls off the harbour, mostly, which the guard's lads shoot for me off the wall for a copper apiece. They're poor feathers, if I'm honest, and they make an arrow that wanders, so the good shafts get goose instead." } },
       choices = {
         { text = "Goose? On an island in a swamp?", next = "x7_feather2" },
-        { text = "Wandering arrows can't please the guard.", next = "x7_feather2" },
+        { text = "Wandering arrows can't please the guard.", next = "BACK", reply = "They don't, so the good shafts get goose from the woman behind the barracks. The recruits get gull, and they'll be happier about it once they can hit the straw." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1151,7 +1151,7 @@ P:NPC {
       lines = { { id = "x7_storm_l", text = "The ship stays in harbour and I stay on the pier, counting heads, because there's always someone who wants to sail anyway. I've sent home more than one officer who swore the Lady herself had ordered him across." } },
       choices = {
         { text = "Had she?", next = "x7_storm2" },
-        { text = "You're braver than the officers, then.", next = "x7_storm2" },
+        { text = "You're braver than the officers, then.", next = "BACK", reply = "Not braver, only better at reading gulls. If the gulls come inland, nobody boards, and I don't care whose dispatches they're carrying." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1169,7 +1169,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever stop here?", next = "x7_ships2" },
-        { text = "Kul Tiras has every right to be angry.", next = "x7_ships2" },
+        { text = "Kul Tiras has every right to be angry.", next = "BACK", reply = "Perhaps, but the tide doesn't care whose daughter the Lady is, and neither do I. The last Kul Tiran ship that stopped here wouldn't let its sailors past the end of the pier." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },

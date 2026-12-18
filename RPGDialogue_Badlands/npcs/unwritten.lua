@@ -33,7 +33,7 @@ P:NPC {
       },
       choices = {
         { text = "Is scorpid really good practice for dragon hide?", next = "q4_path2" },
-        { text = "There are other schools of leather, surely.", next = "q4_path2" },
+        { text = "There are other schools of leather, surely.", next = "BACK", reply = "There are, elemental and tribal, but you walk one of them to the end or none at all." },
         { text = "Scorpids, then. Let me ask something else.", next = "BACK" },
       },
     },
@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you keep them away now?", next = "q4_racks2" },
-        { text = "An ogre eating raw hide. That I'd pay to see.", next = "q4_racks2" },
+        { text = "An ogre eating raw hide. That I'd pay to see.", next = "BACK", reply = "You would pay in hides, as I did. The ogres eat what they steal." },
         { text = "I'll leave you to your racks. Another question.", next = "BACK" },
       },
     },
@@ -204,7 +204,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever talk?", next = "q4_angor2" },
-        { text = "I'd have thought you'd prefer them bleeding.", next = "q4_angor2" },
+        { text = "I'd have thought you'd prefer them bleeding.", next = "BACK", reply = "Bleeding men talk too fast and lie too much. A quiet cell gets the truth." },
         { text = "Dwarves can wait. Something else, Nuzrak.", next = "BACK" },
       },
     },
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "w9_names_d", text = "I cut a mark into the axe's haft for each one, and I say the name aloud as I cut it. The haft has been replaced twice, and I kept the old ones, wrapped in hide, under my bed." } },
       choices = {
         { text = "Why keep them?", next = "w9_names2" },
-        { text = "That's a heavy burden.", next = "w9_names2" },
+        { text = "That's a heavy burden.", next = "BACK", reply = "It is the executioner's burden, {class}, and I carry it gladly. Someone must speak their names." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

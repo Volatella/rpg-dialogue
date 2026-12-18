@@ -52,7 +52,7 @@ P:NPC {
         { id = "x4_after_1", text = "I practise with my half a spear on the old fence post, and I pretend it's a quilboar. Then I go home and help my mother with the water, and then I practise again until she makes me stop." },
       },
       choices = {
-        { text = "That's a lot of practice.", next = "x4_after2" },
+        { text = "That's a lot of practice.", next = "BACK", reply = "Every day, until my arms hurt. Then a bit more, 'cause Papa says that's the bit that counts." },
         { text = "What do you pretend the post says?", next = "x4_after2" },
         { text = "Practise well, Gruk. Something else.", next = "BACK" },
       },
@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "pa_default", text = "He does! Young shaman come from all over to see him, and he makes them sit by the fire for ages before he says anything. I bring them water, because they always forget to bring their own, and Papa says that's an important job." } },
       choices = {
         { text = "Do the young shaman ever talk to you?", next = "papa2" },
-        { text = "Bringing water to shaman sounds like a real job.", next = "papa2" },
+        { text = "Bringing water to shaman sounds like a real job.", next = "BACK", reply = "It is a real job! Papa says the shaman can't talk to the water if they've drunk it all." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "ok_default", text = "She is, and it's taking forever, because every rock has to be the right rock. She says she'll make one for me too, but she always says that and then gives the good ones away to Gruk for his spear." } },
       choices = {
         { text = "Who's Gruk?", next = "okla2" },
-        { text = "Maybe this time she'll keep her promise.", next = "okla2" },
+        { text = "Maybe this time she'll keep her promise.", next = "BACK", reply = "Maybe! But Gruk's spear needs an awful lot of rocks, so I'm not counting on it." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -422,7 +422,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "By the dry creek, where the water used to be, because the water rubbed them smooth before it went away. And sometimes in the dirt by the road, where the kodo carts kick them up, but Papa doesn't like me going near the road." } },
       choices = {
         { text = "What has he got against the road?", next = "where2" },
-        { text = "Water makes the prettiest rocks, I think.", next = "where2" },
+        { text = "Water makes the prettiest rocks, I think.", next = "BACK", reply = "Me too! The ones from the oasis are all smooth, like somebody polished them." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -629,7 +629,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you run short of most?", next = "x4_supply2" },
-        { text = "That sounds like a costly road.", next = "x4_supply2" },
+        { text = "That sounds like a costly road.", next = "BACK", reply = "Costly in coin and costlier in lads, and Ironforge only counts the coin." },
         { text = "I'll leave your supply lines alone. Something else.", next = "BACK" },
       },
     },
@@ -648,7 +648,7 @@ P:NPC {
       },
       choices = {
         { text = "So you trust a barkeep's word?", next = "x4_malgin2" },
-        { text = "He's a good officer, then.", next = "x4_malgin2" },
+        { text = "He's a good officer, then.", next = "BACK", reply = "The best I've got, and he's never held a rifle in his life. Some days ears matter more than aim." },
         { text = "I'll buy a round from him. Something else.", next = "BACK" },
       },
     },
@@ -791,7 +791,7 @@ P:NPC {
       },
       choices = {
         { text = "How long does the last inch take?", next = "x4_brush2" },
-        { text = "The blasting crews must hate you.", next = "x4_brush2" },
+        { text = "The blasting crews must hate you.", next = "BACK", reply = "Hate's a strong word, lad. They think I'm slow and I think they're loud, and the stones agree with me." },
         { text = "I'll leave you to your inch. Something else.", next = "BACK" },
       },
     },
@@ -810,7 +810,7 @@ P:NPC {
       },
       choices = {
         { text = "Was Feegly a thief?", next = "x4_feegly2" },
-        { text = "You sound like you miss him.", next = "x4_feegly2" },
+        { text = "You sound like you miss him.", next = "BACK", reply = "I do. He was the best pair of hands on the dig, whatever the League says he was." },
         { text = "I'll stay out of trogg business. Something else.", next = "BACK" },
       },
     },
@@ -953,7 +953,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to him?", next = "x4_gnome2" },
-        { text = "The gnomes lost everything there.", next = "x4_gnome2" },
+        { text = "The gnomes lost everything there.", next = "BACK", reply = "They did, and plenty of them still came out here to help us dig. That says a good deal about gnomes." },
         { text = "I'll not pry into his grief. Something else.", next = "BACK" },
       },
     },
@@ -972,7 +972,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the heaviest thing it's lifted?", next = "x4_crane2" },
-        { text = "A crane like that could lift a siege engine.", next = "x4_crane2" },
+        { text = "A crane like that could lift a siege engine.", next = "BACK", reply = "Aye, near enough. Nothing on this dig has been too heavy for her yet." },
         { text = "I'll keep clear of the chain. Something else.", next = "BACK" },
       },
     },

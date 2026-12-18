@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "What did they become?", next = "x8_pass2" },
-        { text = "Not knowing must be hard.", next = "x8_pass2" },
+        { text = "Not knowing must be hard.", next = "BACK", reply = "It was, once. Now I let the Earth Mother keep the ones I lost track of; she is better at counting than I am." },
         { text = "The tests can speak for themselves. Something else.", next = "BACK" },
       },
     },

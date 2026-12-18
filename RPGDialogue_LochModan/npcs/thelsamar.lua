@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "Has Ironforge asked Stormwind for soldiers?", next = "hu_view2" },
-        { text = "You sound like you're still waiting for them.", next = "hu_view2" },
+        { text = "You sound like you're still waiting for them.", next = "BACK", reply = "Waitin', aye, though I've stopped holdin' my breath." },
         { text = "I have another question for you, Mountaineer.", next = "BACK" },
       },
     },

@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Who got the bars?", next = "q4_brawl2" },
-        { text = "Your voice must be useful in a fight.", next = "q4_brawl2" },
+        { text = "Your voice must be useful in a fight.", next = "BACK", reply = "It is, an' it's louder than any mug they can throw. I sent the bars back tae the seller tae list in two halves, an' the pair o' them went for an ale after." },
       },
     },
     q4_brawl2 = {
@@ -190,7 +190,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that happen often?", next = "q4_soleil2" },
-        { text = "Sounds like the kindest of you.", next = "q4_soleil2" },
+        { text = "Sounds like the kindest of you.", next = "BACK", reply = "She is, though she'd deny it wi' her last breath. She keeps a wee tin o' honeycakes under her counter for the hard days, an' Dinita pretends she's never seen it." },
       },
     },
     q4_soleil2 = {
@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "What if he fell ill?", next = "q4_brombar2" },
-        { text = "That's a lot of trust in one dwarf.", next = "q4_brombar2" },
+        { text = "That's a lot of trust in one dwarf.", next = "BACK", reply = "It is, an' Brombar says a door that can open wi'out the Keymaster is a door that can open wi'out anyone. I've never thought of a good answer tae that." },
       },
     },
     q4_brombar2 = {
@@ -532,7 +532,7 @@ P:NPC {
       },
       choices = {
         { text = "I fish. Any other tricks?", next = "q4_lure2", when = { profession = "Fishing" } },
-        { text = "A humming lure. Of course there is.", next = "q4_lure2" },
+        { text = "A humming lure. Of course there is.", next = "BACK", reply = "Of course there is, an' a goblin sellin' it for twice what it's worth. Cast long an' reel slow, though, an' ye'll no' need it." },
       },
     },
     q4_lure2 = {
@@ -821,7 +821,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you make him one?", next = "q4_gerrig2" },
-        { text = "That's not an encouraging question.", next = "q4_gerrig2" },
+        { text = "That's not an encouraging question.", next = "BACK", reply = "It wasn't, and I made him a lovely little bolt anyway and didn't ask what it was for. He pays promptly, which answers a great many questions." },
       },
     },
     q4_gerrig2 = {
@@ -839,7 +839,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the answer, then?", next = "q4_own2" },
-        { text = "So Hjoldir's plainness rubbed off on you.", next = "q4_own2" },
+        { text = "So Hjoldir's plainness rubbed off on you.", next = "BACK", reply = "A little, and I'll never admit it to him. One spring done perfectly beats twelve done cleverly, but don't you dare repeat that." },
       },
     },
     q4_own2 = {
@@ -980,7 +980,7 @@ P:NPC {
       },
       choices = {
         { text = "Has she ever caught you out?", next = "q4_apprentice2" },
-        { text = "She sounds ready.", next = "q4_apprentice2" },
+        { text = "She sounds ready.", next = "BACK", reply = "Near enough. She caught me out the once, an' I found her key at noon instead o' breakfast, an' I've never been so proud or so ashamed in the same hour." },
       },
     },
     q4_apprentice2 = {
@@ -999,7 +999,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever succeeded?", next = "q4_rogues2" },
-        { text = "That's almost cruel.", next = "q4_rogues2" },
+        { text = "That's almost cruel.", next = "BACK", reply = "Cruel's the point, {g:lad|lass}. The one rogue who got through found nothin' but a note in my hand sayin' 'Well done, now go home.'" },
       },
     },
     q4_rogues2 = {

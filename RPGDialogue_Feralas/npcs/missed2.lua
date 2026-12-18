@@ -35,7 +35,7 @@ P:NPC {
       },
       choices = {
         { text = "Which do the braves prefer?", next = "x8_hide2" },
-        { text = "A tauren tanner who knows his hides. Good.", next = "x8_hide2" },
+        { text = "A tauren tanner who knows his hides. Good.", next = "BACK", reply = "A tanner who doesn't is only a tauren with a knife." },
         { text = "I'll leave the hides to you. Something else, Worb.", next = "BACK" },
       },
     },
@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "How does he wear through his sandals so fast?", next = "x8_orik2" },
-        { text = "A troll and a tauren trading stories. That's a fine camp.", next = "x8_orik2" },
+        { text = "A troll and a tauren trading stories. That's a fine camp.", next = "BACK", reply = "It is, though his stories last longer than his sandals do." },
       },
     },
     x8_orik2 = {
@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "Which is the worst?", next = "x8_fear2" },
-        { text = "Throwing apes. Feralas has a sense of humour.", next = "x8_fear2" },
+        { text = "Throwing apes. Feralas has a sense of humour.", next = "BACK", reply = "Feralas laughs, mon, but it laughs with its teeth." },
         { text = "I'll watch the jungle. Something else, Orik'ando.", next = "BACK" },
       },
     },

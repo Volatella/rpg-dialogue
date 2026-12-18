@@ -376,7 +376,7 @@ P:NPC {
       choices = {
         { text = "A good stew takes its time, and there's no rushing it.", next = "BACK", reply = "Finally, someone who understands! Hours on the fire, and not a minute less.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Drown it in spice, and nobody will notice the meat's off.", next = "BACK", reply = "Out! No, stay, but you're scrubbing pots until you take that back.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Then I'm glad to have fed them.", next = "dd_crystal_g2" },
+        { text = "Then I'm glad to have fed them.", next = "BACK", reply = "So you should be. A full soldier is a careful one, and that's your doing as much as Breanna's." },
         { text = "Could you teach me to make it?", next = "dd_crystal_g2" },
       },
     },

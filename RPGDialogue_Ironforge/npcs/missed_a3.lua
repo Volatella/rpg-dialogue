@@ -334,7 +334,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they let you work on the orders?", next = "q4_orders2" },
-        { text = "War is good for smiths, I suppose.", next = "q4_orders2" },
+        { text = "War is good for smiths, I suppose.", next = "BACK", reply = "Good for the forge, aye, though Da says it's bad for everybody else. I cut the rivets for the shield rims, an' Master Bengus checks every one I make." },
         { text = "Troggs everywhere, it seems. Something else, Groum.", next = "BACK" },
       },
     },
@@ -1002,7 +1002,7 @@ P:NPC {
       },
       choices = {
         { text = "Is ram's wool better than silk?", next = "q4_wool2" },
-        { text = "You outbid the tailors? That's ruthless.", next = "q4_wool2" },
+        { text = "You outbid the tailors? That's ruthless.", next = "BACK", reply = "Ruthless keeps a caster's fingers warm. Ram's wool beats silk for warmth every time, for ye cannae cast frost wi' frost already in yer fingers." },
         { text = "Warm rams. Good to know. Something else, then.", next = "BACK" },
       },
     },
@@ -1022,7 +1022,7 @@ P:NPC {
       },
       choices = {
         { text = "Why tight at the wrist?", next = "q4_tall2" },
-        { text = "Twice the cloth should mean twice the price.", next = "q4_tall2" },
+        { text = "Twice the cloth should mean twice the price.", next = "BACK", reply = "It should, an' it doesnae, for I'll nae charge folk extra for growin' tall. I mutter about it after they leave, mind." },
       },
     },
     q4_tall2 = {

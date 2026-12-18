@@ -133,7 +133,7 @@ P:NPC {
     foe_drekthar = {
       lines = { { id = "fd_default", text = "An old shaman called Drek'Thar, blind as a stone and sharper than most who can see. Captain Galvangar holds Iceblood for him, and when things go badly for the orcs, the old one calls up Lokholar the Ice Lord out of the snow itself." } },
       choices = {
-        { text = "An ice lord sounds like a hard thing to fight.", next = "foe_ivus" },
+        { text = "An ice lord? How do you fight a thing like that?", next = "foe_ivus" },
         { text = "Blind or not, does Drek'Thar have a claim to the valley?", next = "foe_claim", fx = { trait = { curious = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -243,8 +243,8 @@ P:NPC {
     xorig_stormpike = {
       lines = { { id = "xs_default", text = "Holding, which is all the clan's ever done up there. Irondeep's ours this week and Coldtooth's theirs, and Vanndar still walks the wall every night as though he expects Drek'Thar himself to come over it. Ye left, though, and I've always wondered what makes one of us go south." } },
       choices = {
-        { text = "I wanted to see the world before the war took me.", next = "xorig_stormpike2", fx = { trait = { curious = 1 } } },
-        { text = "I'm learning to fight properly. Then I'll go back.", next = "xorig_stormpike2", fx = { trait = { brave = 1 } } },
+        { text = "I wanted to see the world before the war took me. Does the clan mind?", next = "xorig_stormpike2", fx = { trait = { curious = 1 } } },
+        { text = "I'm learning to fight properly, then I'll go back. Will the clan mind?", next = "xorig_stormpike2", fx = { trait = { brave = 1 } } },
         { text = "Does the clan think less of those who leave?", next = "xorig_stormpike2" },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
     drek = {
       lines = { { id = "dr_default", text = "Drek'Thar, the eldest of our shamans, who lost his sight long ago and sees more without it than most do with two eyes. He holds Frostwolf Keep and speaks with the spirits of the valley, and the clan obeys him without question." } },
       choices = {
-        { text = "What do the spirits tell him?", next = "drek_lokholar" },
+        { text = "Do the spirits ever fight for him?", next = "drek_lokholar" },
         { text = "A blind shaman must have warriors to fight for him.", next = "drek_galvangar" },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -32,7 +32,7 @@ P:NPC {
         { id = "x6_laugh_l0", text = "Does it? Good, for that's how Gimlok knows where I am, an' I'll tell ye a secret: it's also how Gruham knew he'd marry me, for he heard me laughin' across the market square at Dun Modr an' followed the sound." },
       },
       choices = {
-        { text = "That's a lovely story.", next = "x6_laugh2" },
+        { text = "That's a lovely story.", next = "BACK", reply = "It is, an' he tells it tae every customer, so ye'll hear it again. He's a soft-hearted lump, my Gruham." },
         { text = "And he's been following it ever since?", next = "x6_laugh2", fx = { trait = { witty = 1 } } },
       },
     },
@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "A bell? How does that work?", next = "x6_hallorans2" },
-        { text = "Children need some mischief.", next = "x6_hallorans2" },
+        { text = "Children need some mischief.", next = "BACK", reply = "Aye, an' they get plenty. That's why the Hallorans ring a bell tae call them home." },
       },
     },
     x6_hallorans2 = {
@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "w8_led_a", text = "Wi' a sharp pencil an' a sharper tongue, {g:lad|lass}, for half the harbor buys on account an' the other half forgets they did. Gruham would give rope away tae anybody wi' a sad story, so I keep the book, an' I keep it shut." } },
       choices = {
         { text = "Who owes you the most?", next = "w8_led2" },
-        { text = "Gruham sounds soft-hearted.", next = "w8_led2" },
+        { text = "Gruham sounds soft-hearted.", next = "BACK", reply = "He is, an' I married him for it, but I'll no' let it sink the shop." },
         { text = "Let me ask you about something else, Derina.", next = "BACK" },
       },
     },

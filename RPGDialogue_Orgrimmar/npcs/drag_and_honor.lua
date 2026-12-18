@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you learn from it?", next = "w2bug2" },
-        { text = "A twitching leg sounds like your imagination.", next = "w2bug2" },
+        { text = "A twitching leg sounds like your imagination.", next = "BACK", reply = "My imagination don't scratch at the lid of the jar all night, friend." },
         { text = "I have another question for you, Zil.", next = "BACK" },
       },
     },
@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "zz_nerog_l", text = "Nerog minds, but I buy more ink than anyone else in Orgrimmar, so he minds quietly. He keeps threatenin' to file me with the old scrolls if I sit still too long, and some days I think he means it." } },
       choices = {
         { text = "Does Nerog believe your warnings?", next = "zz_nerog2" },
-        { text = "You do sit very still when you read.", next = "zz_nerog2" },
+        { text = "You do sit very still when you read.", next = "BACK", reply = "Still as a stone, so I don't miss a word. Somebody in this city has to read them." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "zz_isles_l", text = "I left before Zalazane took them, which I count as luck and not wisdom. My elders thought a troll who wanted to read was a troll who didn't want to hunt, and dey weren't entirely wrong." } },
       choices = {
         { text = "Do you regret it?", next = "zz_isles2" },
-        { text = "Reading has its own kind of hunting.", next = "zz_isles2" },
+        { text = "Reading has its own kind of hunting.", next = "BACK", reply = "It does, and the tracks I follow be on paper. They lead somewhere worse than any jungle." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -191,7 +191,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the forge look like?", next = "x4_drae2" },
-        { text = "A hammer is a strange thing to remember first.", next = "x4_drae2" },
+        { text = "A hammer is a strange thing to remember first.", next = "BACK", reply = "Not for an Omosh. Orokk heard the hammer before he ever heard his father's voice." },
         { text = "Orokk has kept the best of it. Something else.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Could someone carry it who is not Omosh?", next = "x4_name2" },
-        { text = "I'll remember the name, Orokk.", next = "x4_name2" },
+        { text = "I'll remember the name, Orokk.", next = "BACK", reply = "Then the name lives a little longer, friend. Orokk thanks you for that." },
         { text = "That's a lonely thing. Something else.", next = "BACK" },
       },
     },
@@ -228,7 +228,7 @@ P:NPC {
       lines = { { id = "w2h_default", text = "This hammer came through the Dark Portal on the back of Orokk's grandfather, wrapped in a wolfskin, because he would not leave it on Draenor. When the humans put Orokk in the camps, Orokk buried it under the floor of his pen and slept on top of it for nine winters." } },
       choices = {
         { text = "The guards never found it?", next = "w2hammer2" },
-        { text = "Nine winters sleeping on iron. That is stubborn.", next = "w2hammer2" },
+        { text = "Nine winters sleeping on iron. That is stubborn.", next = "BACK", reply = "Stubborn is the Omosh way. Orokk would sleep on it nine more winters if he had to." },
         { text = "Let's speak of something else, Orokk.", next = "BACK" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
       },
       choices = {
         { text = "Grass? That's his name?", next = "x4_names2" },
-        { text = "Those are good tauren names.", next = "x4_names2" },
+        { text = "Those are good tauren names.", next = "BACK", reply = "Thank you! I picked every one of them myself." },
         { text = "I can't keep track of them all. Something else.", next = "BACK" },
       },
     },
@@ -370,7 +370,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you miss most?", next = "x4_home2" },
-        { text = "You're very brave already.", next = "x4_home2" },
+        { text = "You're very brave already.", next = "BACK", reply = "Do you really think so? I'm only brave in the daytime, though." },
         { text = "Then I hope he sells them quickly. Something else.", next = "BACK" },
       },
     },
@@ -391,7 +391,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Little Thunder share with the others?", next = "w2feed2" },
-        { text = "Sweeping for bones. You work hard for them.", next = "w2feed2" },
+        { text = "Sweeping for bones. You work hard for them.", next = "BACK", reply = "Somebody has to! They'd eat the floor if I let them." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

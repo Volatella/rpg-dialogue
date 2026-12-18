@@ -30,7 +30,7 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone search?", next = "blo_hope2" },
-        { text = "Leave it as it is. Hope costs nothing.", next = "blo_hope2" },
+        { text = "Leave it as it is. Hope costs nothing.", next = "BACK", reply = "I'll leave it, then. Hutchins says I should let her go, and then he asks about her every winter, so I don't think he means it." },
         { text = "Let's speak of something else, Blomberg.", next = "BACK" },
       },
     },
@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones who left?", next = "x6_families2" },
-        { text = "The Carevins seem to be everywhere.", next = "x6_families2" },
+        { text = "The Carevins seem to be everywhere.", next = "BACK", reply = "They do, and they're the ones who stayed. The rest have gone to Stormwind or Elwynn, with their houses nailed shut behind them." },
       },
     },
     x6_families2 = {
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "And what's my one thing?", next = "x6_faces2" },
-        { text = "That's a clever trick.", next = "x6_faces2" },
+        { text = "That's a clever trick.", next = "BACK", reply = "Not a trick, only habit. Watch faces long enough, and everyone shows you one thing they didn't mean to." },
       },
     },
     x6_faces2 = {
@@ -503,7 +503,7 @@ P:NPC {
       },
       choices = {
         { text = "Has the Watch tried to clear them?", next = "x6_ogres2" },
-        { text = "Bored ogres. I'd not thought of that.", next = "x6_ogres2" },
+        { text = "Bored ogres. I'd not thought of that.", next = "BACK", reply = "Nobody does, until one wanders down. Then I ring the bell, and everyone in earshot stays indoors till it's gone." },
       },
     },
     x6_ogres2 = {
@@ -1291,7 +1291,7 @@ P:NPC {
       },
       choices = {
         { text = "Does your father still farm it?", next = "x6_land2" },
-        { text = "Forty acres of toadstools. Scott Carevin would love it.", next = "x6_land2", fx = { trait = { witty = 1 } } },
+        { text = "Forty acres of toadstools. Scott Carevin would love it.", next = "x6_land2", reply = "Ha, he would, and he'd charge you to look at it. My father doesn't laugh about it, though.", fx = { trait = { witty = 1 } } },
       },
     },
     x6_land2 = {

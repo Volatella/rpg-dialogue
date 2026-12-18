@@ -35,7 +35,7 @@ P:NPC {
       },
       choices = {
         { text = "What would you do with a colossus?", next = "x8_nest2" },
-        { text = "Two gnomes arguing over tea in a desert. Lovely.", next = "x8_nest2" },
+        { text = "Two gnomes arguing over tea in a desert. Lovely.", next = "BACK", reply = "It is lovely, and the tea is terrible, which gives us something to agree on." },
         { text = "Give Nestor my regards. Something else.", next = "BACK" },
       },
     },
@@ -54,7 +54,7 @@ P:NPC {
       },
       choices = {
         { text = "Only eleven survivable?", next = "x8_after2" },
-        { text = "Blowing up home to save it. That's very gnomish.", next = "x8_after2" },
+        { text = "Blowing up home to save it. That's very gnomish.", next = "BACK", reply = "Thank you! It's the most gnomish thing I've ever planned, and I've planned a lot." },
       },
     },
     x8_after2 = {
@@ -104,11 +104,19 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone get hurt?", next = "w9_boom2" },
-        { text = "You moved a dune?", next = "w9_boom2" },
+        { text = "You moved a dune?", next = "sa_dune" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
+    sa_dune = {
+      lines = {
+        { id = "sa_dune_1", text = "About forty yards to the east, which is further than the Captain has moved anything all year. The scorpids were furious, but the scorpids are always furious." },
+      },
+      choices = {
+        { text = "I'll keep clear of your workbench.", next = "BACK" },
+      },
+    },
     w9_boom2 = {
       lines = { { id = "w9_boom2_d", text = "Only my eyebrows and the dignity of a passing scorpid, both of which grew back. The Captain asked me to write a report, and I wrote fourteen pages, and he read the first line and asked if I could move the next dune somewhere useful." } },
       choices = {
@@ -190,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "Three weeks without a fire?", next = "x8_eat2" },
-        { text = "Dreaming of fish stew in a bug's nest. That's very mortal.", next = "x8_eat2" },
+        { text = "Dreaming of fish stew in a bug's nest. That's very mortal.", next = "BACK", reply = "I am very mortal, in here more than anywhere, and the stew is the proof." },
         { text = "I'll let you rest. Let me ask something else.", next = "BACK" },
       },
     },
@@ -209,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "Will she believe you?", next = "x8_report2" },
-        { text = "Bowing insects. That's a chilling detail.", next = "x8_report2" },
+        { text = "Bowing insects. That's a chilling detail.", next = "BACK", reply = "It chilled me too, and it is why I have not left this hive." },
       },
     },
     x8_report2 = {
@@ -245,7 +253,7 @@ P:NPC {
       lines = { { id = "w9_count_d", text = "With knots, in a cord tied around my wrist, because ink smells and paper rustles and the silithid notice both. One knot for a drone, two for a warrior, and a knot with a bead for the things I have no name for yet." } },
       choices = {
         { text = "How many beads are there?", next = "w9_count2" },
-        { text = "That's clever.", next = "w9_count2" },
+        { text = "That's clever.", next = "BACK", reply = "It keeps me alive, which is the only cleverness that matters in here." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -340,7 +348,7 @@ P:NPC {
       },
       choices = {
         { text = "How many did you count?", next = "x8_meld2" },
-        { text = "An afternoon without moving. That's discipline.", next = "x8_meld2" },
+        { text = "An afternoon without moving. That's discipline.", next = "BACK", reply = "Discipline, and a cramp I still remember on cold nights." },
         { text = "Hold it well. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -358,7 +366,7 @@ P:NPC {
       },
       choices = {
         { text = "Which is better, then?", next = "x8_azen2" },
-        { text = "Arguing about home in a hive sounds like a comfort.", next = "x8_azen2" },
+        { text = "Arguing about home in a hive sounds like a comfort.", next = "BACK", reply = "It is, and the only comfort in here that does not smell of resin." },
       },
     },
     x8_azen2 = {
@@ -394,11 +402,19 @@ P:NPC {
       lines = { { id = "w9_time_d", text = "By the patrols. A drone column passes this chamber every hour or so, and a larger one at what I think is dusk, so I count columns the way a sailor counts bells. I have lost track of the days twice, which is a strange thing for an elf who has seen centuries." } },
       choices = {
         { text = "What do you do between columns?", next = "w9_time2" },
-        { text = "You've lost track of days?", next = "w9_time2" },
+        { text = "You've lost track of days?", next = "sa_days" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
 
+    sa_days = {
+      lines = {
+        { id = "sa_days_1", text = "Twice, and I only knew it because the moon was wrong when I finally climbed out to look. Down here there is no sun to argue with, so the hours go wherever they please." },
+      },
+      choices = {
+        { text = "Then I'll leave you to your counting.", next = "BACK" },
+      },
+    },
     w9_time2 = {
       lines = { { id = "w9_time2_d", text = "Sleep, a little, in the shadow by the wall, and draw maps of the chambers I have seen. The maps are the only thing I will be proud of when I leave, and I mean to give them to the Circle and never look at them again." } },
       choices = {

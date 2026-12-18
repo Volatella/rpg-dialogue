@@ -32,7 +32,7 @@ P:NPC {
       lines = { { id = "w2nw_default", text = "A Forsaken who came up the road carrying a little pot of Tirisfal soil with a sprout in it. He'd brought it all the way from Brill, he said, so that something of home would be alive in Durotar even if he wasn't." } },
       choices = {
         { text = "Did the sprout survive?", next = "w2newcomer2" },
-        { text = "A plant? That's a strange thing to carry.", next = "w2newcomer2" },
+        { text = "A plant? That's a strange thing to carry.", next = "BACK", reply = "Strange, yes, but he carried it like it was the last warm thing he owned." },
         { text = "I had something else on my mind, Magga.", next = "BACK" },
       },
     },
@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "mg_back_l", text = "Some do, older and taller and with scars they want to show me. One came back last month in armor from the Crossroads and told me I'd been the first orc to smile at him in Durotar, and I've been smiling ever since." } },
       choices = {
         { text = "And the ones who don't come back?", next = "mg_back2" },
-        { text = "A smile can matter more than people think.", next = "mg_back2" },
+        { text = "A smile can matter more than people think.", next = "BACK", reply = "It can, and I learned that from him, not the other way round." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "mg_inn_l", text = "Lively after the patrols come in, and loud enough that you can hear it from the barracks. Grosk keeps the fire going and the stew warm, and the grunts argue about whose kill was bigger until he throws them out." } },
       choices = {
         { text = "Is it safe to sleep there?", next = "mg_inn2" },
-        { text = "I could use a warm stew.", next = "mg_inn2" },
+        { text = "I could use a warm stew.", next = "BACK", reply = "Then go and see Grosk, and get there before the patrols come in and eat it all." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
       lines = { { id = "w2kp_default", text = "Grey stone and blue banners on the coast, built by Proudmoore's men when they came to drive us out of Durotar and failed. The ones left behind never went home, and now they sit behind their walls and send patrols up my road to remind us they're there." } },
       choices = {
         { text = "How has Razor Hill not taken it yet?", next = "w2keep2" },
-        { text = "They sound more stubborn than dangerous.", next = "w2keep2" },
+        { text = "They sound more stubborn than dangerous.", next = "BACK", reply = "Stubborn men with crossbows are dangerous enough, and these ones sit on my road." },
         { text = "I had something else on my mind, grunt.", next = "BACK" },
       },
     },
@@ -195,7 +195,7 @@ P:NPC {
       lines = { { id = "kj_road_l", text = "Quiet is when they come. The marines learned that the hard way, because I was waiting on the hill where they thought nobody would be, and four of them didn't see the morning." } },
       choices = {
         { text = "What else comes up this road?", next = "kj_road2" },
-        { text = "You chose your position well.", next = "kj_road2" },
+        { text = "You chose your position well.", next = "BACK", reply = "I did, and I'd choose it again. Nothing reaches Razor Hill from the south without passing that hill." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

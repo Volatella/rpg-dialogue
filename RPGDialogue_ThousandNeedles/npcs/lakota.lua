@@ -128,7 +128,7 @@ P:NPC {
     hurt = {
       lines = { { id = "hu_default", text = "Not with his hands, not yet. He thinks he's being patient with me, and he talks about the wedding as if I'd agreed to it, and every day I tell him no, and every day he smiles." } },
       choices = {
-        { text = "You've been very brave.", next = "hurt_end" },
+        { text = "You've been very brave.", next = "BACK", reply = "I don't feel brave. I feel tired, and I want to go home." },
         { text = "What will you do when you're free?", next = "hurt_end" },
       },
     },

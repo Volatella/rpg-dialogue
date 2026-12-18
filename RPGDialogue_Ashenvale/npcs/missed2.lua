@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "And if you don't come back?", next = "w_battle2" },
-        { text = "Your father would be proud.", next = "w_battle2" },
+        { text = "Your father would be proud.", next = "BACK", reply = "I hope so. I mean to give him reason when the horns sound." },
       },
     },
     w_battle2 = {
@@ -489,7 +489,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the saw crews mind?", next = "w_plant2" },
-        { text = "Three a night is a slow forest.", next = "w_plant2" },
+        { text = "Three a night is a slow forest.", next = "BACK", reply = "Slow, yes, but a forest is always slow. Three a night is more than none." },
       },
     },
     w_plant2 = {
@@ -664,7 +664,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you envy them?", next = "w_amuse2" },
-        { text = "That's oddly fond.", next = "w_amuse2" },
+        { text = "That's oddly fond.", next = "BACK", reply = "Fond is a strong word for something I no longer feel strongly. Curious, perhaps." },
       },
     },
     w_amuse2 = {
@@ -829,7 +829,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he see the sea?", next = "w_garn2" },
-        { text = "He sounds like good company.", next = "w_garn2" },
+        { text = "He sounds like good company.", next = "BACK", reply = "He was. He laughed like a calf at everything, even here." },
       },
     },
     w_garn2 = {
@@ -1011,7 +1011,7 @@ P:NPC {
       },
       choices = {
         { text = "And when it doesn't behave?", next = "w_enjoy2" },
-        { text = "That sounds bleak.", next = "w_enjoy2" },
+        { text = "That sounds bleak.", next = "BACK", reply = "Bleak is a word for the living. I find it tidy, and tidiness is the only comfort I need." },
       },
     },
     w_enjoy2 = {
@@ -1179,7 +1179,7 @@ P:NPC {
       },
       choices = {
         { text = "How can remembering be worse?", next = "w_forest2" },
-        { text = "This forest isn't Lordaeron.", next = "w_forest2" },
+        { text = "This forest isn't Lordaeron.", next = "BACK", reply = "No, it is lovelier, and I cannot feel that it is. That is the theft the Scourge made from me." },
       },
     },
     w_forest2 = {

@@ -92,7 +92,7 @@ P:NPC {
         { text = "How did the Horde get ahead?", next = "late" },
         { text = "What happens to the silithyst we gather?", next = "extractor" },
         { text = "Who serves under you here?", next = "camp" },
-        { text = "Ironforge should have sent more soldiers sooner.", next = "late", when = { race = "Dwarf" } },
+        { text = "Ironforge should have sent more soldiers sooner.", next = "BACK", reply = "Aye, they should have, and I've written to say so, in words the clerks won't copy.", when = { race = "Dwarf" } },
         { text = "How do you keep morale up out here?", next = "morale" },
         { text = "What do you think of the Cenarion Circle's rules?", next = "circle" },
         { text = "What do you make of General Kirika?", next = "w9_kirika" },
@@ -104,7 +104,7 @@ P:NPC {
       lines = { { id = "w9_kirika_d", text = "She's the reason the Horde got ahead of us, and I'll not pretend otherwise. She had her people on the silithyst while we were still arguing about whether the desert was worth the trouble, and a commander who moves first is a commander to be watched." } },
       choices = {
         { text = "Do you respect her?", next = "w9_kirika2" },
-        { text = "She's just an orc with a head start.", next = "w9_kirika2" },
+        { text = "She's just an orc with a head start.", next = "BACK", reply = "A head start's all an orc needs, recruit. Never mistake it for luck." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -148,7 +148,7 @@ P:NPC {
       lines = { { id = "mr_default", text = "With ale when we have it and shouting when we don't. A dwarf in the desert is a miserable creature, recruit, and the only cure I know is to give him something to do and someone to beat. The silithyst gives him the first, and the Horde gives him the second." } },
       choices = {
         { text = "Does the ale ever arrive?", next = "morale2" },
-        { text = "Shouting seems to come easily to you.", next = "morale2" },
+        { text = "Shouting seems to come easily to you.", next = "BACK", reply = "Forty years of practice, recruit, and the sand gives me plenty more." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -390,7 +390,7 @@ P:NPC {
         { text = "What does the Brigade need most?", next = "need" },
         { text = "You're of the Silver Hand?", next = "hand" },
         { text = "What's Captain Blackanvil like?", next = "captain" },
-        { text = "I serve the Light too. How do you keep faith out here?", next = "hand", when = { class = "PALADIN" } },
+        { text = "I serve the Light too. How do you keep faith out here?", next = "sa_faith", when = { class = "PALADIN" } },
         { text = "Your ledger has more red ink than black.", next = "ledger" },
         { text = "Who do you bargain with at the Hold?", next = "bargain" },
         { text = "What would you have a crafter make first?", next = "crafter", when = { profession = { "Blacksmithing", "Leatherworking" } } },
@@ -406,7 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "What have you learned out there?", next = "w9_front2" },
-        { text = "Your captain is right to worry.", next = "w9_front2" },
+        { text = "Your captain is right to worry.", next = "BACK", reply = "Perhaps, but the notes are worth the bruises, and the captain knows it." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -425,6 +425,14 @@ P:NPC {
     need = {
       lines = { { id = "ne_default", text = "Blades, armor kits, bandages and water, in that order, except on hot days, when it's water first. The Circle sends what it can, and adventurers like you make up the rest, and I write every bit of it down." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
+    },
+    sa_faith = {
+      lines = {
+        { id = "sa_faith_1", text = "Badly, if I'm honest with you. I say the old words at dawn whether I feel them or not, and some mornings the saying is all the faith I have." },
+      },
+      choices = {
+        { text = "Some mornings that's enough.", next = "BACK" },
+      },
     },
     hand = {
       big = true,
@@ -611,7 +619,7 @@ P:NPC {
       lines = { { id = "w9_org_d", text = "Recruits, too young, and rations, too few, and once a month a letter asking why I need more of both. The Warchief has a whole Horde to feed, so I do not blame him, but I do keep the letters, and I count them." } },
       choices = {
         { text = "What's the point of counting them?", next = "w9_org2" },
-        { text = "You could ask the Circle for help.", next = "w9_org2" },
+        { text = "You could ask the Circle for help.", next = "BACK", reply = "The Circle has its own wall to watch. The Legion feeds itself, or it starves proudly." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

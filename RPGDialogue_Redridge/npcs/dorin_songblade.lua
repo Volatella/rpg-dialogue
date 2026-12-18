@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "d6_smiths_a", text = "Verner Osgood does the nails an' the hinges an' the honest wee jobs that keep a town standin', an' I do the plate. We share a coal bin an' an argument about who's been at it, an' I've never once caught him, though I've tried." } },
       choices = {
         { text = "What's the argument really about?", next = "d6_smiths2" },
-        { text = "Two smiths, one coal bin. Of course.", next = "d6_smiths2" },
+        { text = "Two smiths, one coal bin. Is that all it's about?", next = "d6_smiths2" },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
     },
@@ -57,8 +57,14 @@ P:NPC {
       choices = {
         { text = "Do ye ever think of going home to Ironforge?", next = "d6_dwarf2", when = { race = "Dwarf" } },
         { text = "Do they treat you as one of their own?", next = "d6_dwarf2" },
-        { text = "You talk to the forge?", next = "d6_dwarf2" },
+        { text = "You talk to the forge?", next = "sa_forge" },
       },
+    },
+    sa_forge = {
+      lines = {
+        { id = "sa_forge_a", text = "Every smith does, though most won't admit it. A forge tells ye when it's too hot or too cold if ye listen, an' I answer it back, which the humans find stranger than they ought tae." },
+      },
+      choices = { { text = "Fair enough.", next = "BACK" } },
     },
     d6_dwarf2 = {
       lines = {

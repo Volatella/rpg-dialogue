@@ -164,7 +164,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "I needed work, and Captain Brightsun needed a deckhand who could climb rigging and keep his mouth shut. The Thalo'dan sail for coin, not for any banner, and I liked that, after a childhood of being told which flag to love." } },
       choices = {
         { text = "Where did you grow up?", next = "crew2" },
-        { text = "Privateers are pirates with paperwork.", next = "crew2" },
+        { text = "Privateers are pirates with paperwork.", next = "BACK", reply = "Paperwork is the difference between a hanging and a pardon, friend. I'd thank you to remember it." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -630,7 +630,7 @@ P:NPC {
       lines = { { id = "x7_patrol_l", text = "Once, out to North Point Tower with a supply cart, and a pack of Bloodfen raptors came out of the reeds at us. I broke a spear on the first one and finished it with my fists, and the sergeant still tells it at supper." } },
       choices = {
         { text = "With your fists? Truly?", next = "x7_patrol2" },
-        { text = "That sounds like luck more than strength.", next = "x7_patrol2" },
+        { text = "That sounds like luck more than strength.", next = "BACK", reply = "Luck, and Lana. The second raptor would have had my leg if she hadn't put her blade in its neck, and that's the part the sergeant leaves out." },
         { text = "I have another question for you, Jarad.", next = "BACK" },
       },
     },
@@ -1437,7 +1437,7 @@ P:NPC {
       lines = { { id = "x7_read_l", text = "Old accounts of the Second War, borrowed from the tower's library with a mage's note to say I may. Lordaeron's generals wrote down everything they did wrong, at great length, and it's cheaper to learn from their mistakes than from my own." } },
       choices = {
         { text = "What's the best lesson you've found?", next = "x7_read2" },
-        { text = "Wars aren't won in books.", next = "x7_read2" },
+        { text = "Wars aren't won in books.", next = "BACK", reply = "No, but they're lost in them often enough. Lordaeron's generals wrote down every mistake, and most of them came from the Alliance failing to agree on anything." },
         { text = "Let's speak of something else, Narrisha.", next = "BACK" },
       },
     },
@@ -1963,7 +1963,7 @@ P:NPC {
       lines = { { id = "x7_tide_l", text = "You don't, unless you want a mouthful of the sea. The tide covers the low stones twice a day, and we keep a slate at the tower door with the hours chalked on it, because more than one courier has been swept off trying to beat it." } },
       choices = {
         { text = "Does the tide keep enemies off too?", next = "x7_tide2" },
-        { text = "I'll check your slate next time.", next = "x7_tide2" },
+        { text = "I'll check your slate next time.", next = "BACK", reply = "Do, for more than one courier has been swept off the causeway. The sea guards it twice a day while I guard the road." },
         { text = "Let me ask something else, Captain.", next = "BACK" },
       },
     },

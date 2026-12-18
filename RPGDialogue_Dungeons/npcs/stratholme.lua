@@ -226,7 +226,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you know what was done to them?", next = "x6_others2" },
-        { text = "You remembered their names. That matters.", next = "x6_others2" },
+        { text = "You remembered their names. That matters.", next = "BACK", reply = "It's the one thing I could do for them. I'll tell every name to Anthion, and someone will light a candle for each." },
       },
     },
     x6_others2 = {
@@ -260,7 +260,7 @@ P:NPC {
     w8_sane = {
       lines = { { id = "w8_sane_a", text = "I recited the names of every street in Stratholme, from the gate to the cathedral, and then the names of the bakers on each one. When I forgot one, I cried, and when I remembered it, I started over." } },
       choices = {
-        { text = "That was clever.", next = "w8_sane2" },
+        { text = "That was clever.", next = "BACK", reply = "Clever, or desperate, and in Stratholme there's not much difference. I only lost three names by the end." },
         { text = "Did you forget many?", next = "w8_sane2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

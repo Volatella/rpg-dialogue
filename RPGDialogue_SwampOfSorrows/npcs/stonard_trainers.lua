@@ -697,7 +697,7 @@ P:NPC {
     w8_prd = {
       lines = { { id = "w8_prd_a", text = "A swamp-fever draught, made from Sungrass and a little blindweed, which has kept half the garrison on its feet through the wet season. Nobody thanks an alchemist for a fever that didn't happen, but I count the grunts on the wall every morning, and there are more than there were." } },
       choices = {
-        { text = "That's real work for the Horde.", next = "w8_prd2" },
+        { text = "That's real work for the Horde.", next = "BACK", reply = "It is, though nobody thanks an alchemist for a fever that didn't happen. Thrall asked me to understand what grows here, and every root in it is a cure waiting for somebody patient." },
         { text = "Does it taste as bad as it sounds?", next = "w8_prd2" },
         { text = "I brew too. How do you stop the blindweed curdling?", next = "w8_prd2", when = { profession = "Alchemy" } },
         { text = "Let me ask you about something else, Rogvar.", next = "BACK" },
@@ -939,7 +939,7 @@ P:NPC {
       lines = { { id = "w8_came_a", text = "I asked the Warchief where shamans were most needed and least wanted, and he smiled and said Stonard. The orcs here held this fortress through the camps, and many of them still do not trust the spirits, because they remember the warlocks." } },
       choices = {
         { text = "Do they trust you now?", next = "w8_came2" },
-        { text = "That's a hard place to teach.", next = "w8_came2" },
+        { text = "That's a hard place to teach.", next = "BACK", reply = "It is, but the children make it easier, for they have never known anything but the water and me. Trust grows slowly in a swamp, like everything else, but it does grow." },
         { text = "I'd like to talk about something else, Haromm.", next = "BACK" },
       },
     },
@@ -983,7 +983,7 @@ P:NPC {
       },
       choices = {
         { text = "What kind of thing?", next = "hrm_wat2" },
-        { text = "I feel it too, when I call on the water.", next = "hrm_wat2", when = { class = "SHAMAN" } },
+        { text = "I feel it too, when I call on the water.", next = "BACK", reply = "Then you feel what I feel, and neither of us knows what it is. The green dragons let no one near the temple, and that is enough to keep me from asking.", when = { class = "SHAMAN" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

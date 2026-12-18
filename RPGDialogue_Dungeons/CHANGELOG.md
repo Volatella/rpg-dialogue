@@ -1,5 +1,8 @@
 # RPG Dialogue: Dungeons changelog
 
+## 1.14.0 (2026-12-17): Answers That Fit
+- Questions that shared someone else's answer now get one that fits.
+
 ## 1.13.0 (2026-12-17): Every Tongue Its Own
 - Lines that leaned on someone else's opinion rewritten in each NPC's own words.
 

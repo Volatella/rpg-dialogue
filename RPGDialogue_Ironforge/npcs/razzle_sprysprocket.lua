@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "Did Stormwind take in gnomish refugees?", next = "hu_view2" },
-        { text = "A sugar cake is better than nothing, surely.", next = "hu_view2" },
+        { text = "A sugar cake is better than nothing, surely.", next = "BACK", reply = "It's better than nothing, which is what most of us got. Stormwind took the engineers with patents, and Ironforge took the rest of us." },
         { text = "Let me take this another way, Razzle.", next = "BACK" },
       },
     },

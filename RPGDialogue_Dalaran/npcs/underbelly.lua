@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "That's not a joke, is it?", next = "rex_pipe3" },
-        { text = "I'd keep that route to myself.", next = "rex_pipe3" },
+        { text = "I'd keep that route to myself.", next = "BACK", reply = "Sure, pal, but secrets don't pay. Maps do, at a real reasonable fee." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

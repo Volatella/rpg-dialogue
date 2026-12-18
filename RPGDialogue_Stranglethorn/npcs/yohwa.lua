@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "w8_drill_a", text = "There are no recruits, {g:son|lass}, only the men who walked out with us, and I drill them as if there were. Every morning, before the heat, shields up and spears level, because the day they stop drilling is the day Kurzen walks in." } },
       choices = {
         { text = "Don't they resent it?", next = "w8_drill2" },
-        { text = "Discipline keeps soldiers alive.", next = "w8_drill2" },
+        { text = "Discipline keeps soldiers alive.", next = "BACK", reply = "It does, and it keeps them busy, which matters as much. A soldier hating his sergeant isn't lying awake over the friends he left in that compound." },
         { text = "I'm a warrior. Would you let me drill with them?", next = "w8_drill2", when = { class = "WARRIOR" } },
         { text = "I'd like to talk about something else, Sergeant.", next = "BACK" },
       },

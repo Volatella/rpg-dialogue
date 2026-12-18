@@ -112,7 +112,7 @@ P:NPC {
         { id = "fb_default", text = "Now there's someone who talks sense. Marshal Redpath says we've not the men to take the hill, and maybe he's right, but I'd carry a torch up there myself if he asked." },
       },
       choices = {
-        { text = "Would you really go up there yourself?", next = "road" },
+        { text = "Why does that hill road matter so much to you?", next = "road" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

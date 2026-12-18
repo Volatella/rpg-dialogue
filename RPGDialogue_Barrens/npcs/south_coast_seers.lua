@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "mh_default", text = "She does, further up the shore, and she listens to the wind as I listen to the tide. We share fish and silence, and once a season we share a fire and tell each other what the spirits have said. Hers talk more than mine, and they gossip." } },
       choices = {
         { text = "What do the winds gossip about?", next = "mahren2" },
-        { text = "Two seers on one shore. The spirits must be busy.", next = "mahren2" },
+        { text = "Two seers on one shore. The spirits must be busy.", next = "BACK", reply = "Busy enough, but Mahren and I listen to different voices. She hears the wind, and I hear the sea." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "se3_default", text = "That a storm is coming from the south in three days, and that the fish have gone deep. It says what it always says, little one, that it was here before us and will be here after, and that we should listen while we can." } },
       choices = {
         { text = "Does the sea ever speak of anything else?", next = "sea2" },
-        { text = "I'll keep off the boats for three days, then.", next = "sea2" },
+        { text = "I'll keep off the boats for three days, then.", next = "BACK", reply = "That is wise. The sea does not warn twice, and it does not warn everyone." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -295,7 +295,7 @@ P:NPC {
       lines = { { id = "mis_default", text = "She does, and she thinks I spend too much time with a spear in my hand and too little with my ears open. She may be right. Islen hears the water, I hear the wind, and between the two of us very little happens on this coast that we do not know." } },
       choices = {
         { text = "What does the wind tell you lately?", next = "islen2" },
-        { text = "A hunter and a seer make good neighbours.", next = "islen2" },
+        { text = "A hunter and a seer make good neighbours.", next = "BACK", reply = "We do. Islen listens to the sea and I listen to the wind, and little reaches this shore unheard." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "sl_default", text = "Makrura, the clawed ones that walk the bottom, and the murlocs who steal from every nest and net on this shore. Sharks come close on the warm days, and the turtles come up onto the sand to lay their eggs, and those I leave alone." } },
       choices = {
         { text = "Why leave the turtles?", next = "shallows2" },
-        { text = "Murlocs are a pest wherever there's water.", next = "shallows2" },
+        { text = "Murlocs are a pest wherever there's water.", next = "BACK", reply = "They are, and I would gladly thin them, if they did not breed faster than I can throw." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -381,7 +381,7 @@ P:NPC {
       lines = { { id = "d6_class_a", text = "Andi, who likes statues, and Geoff, who wants to hit everything with a stick, and Jimmy and Twain, who just want to go home. I'm the only one who's written down everything Miss Danna's said, so they'll all want to copy me later, and I'll let them, probably." } },
       choices = {
         { text = "What's Miss Danna like?", next = "d6_class2" },
-        { text = "Make them ask nicely first.", next = "d6_class2" },
+        { text = "Make them ask nicely first.", next = "BACK", reply = "I will. Geoff will have to say please twice, because he laughed at my handwriting." },
         { text = "Ask me something else.", next = "BACK" },
       },
     },

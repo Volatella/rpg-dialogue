@@ -513,7 +513,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you complain less?", next = "x4_wall2" },
-        { text = "Thork seems to know his people.", next = "x4_wall2" },
+        { text = "Thork seems to know his people.", next = "BACK", reply = "He does, mon. He know who to shout at an' who to leave alone, an' dat be most of leadin'." },
         { text = "I'll take a turn on watch some night. Something else.", next = "BACK" },
       },
     },
@@ -3806,7 +3806,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you tell them apart?", next = "x4_kurall2" },
-        { text = "Guard Kurall sounds like a good teacher.", next = "x4_kurall2" },
+        { text = "Guard Kurall sounds like a good teacher.", next = "BACK", reply = "He's the best! He says it's better to shout and be wrong than stay quiet and be right." },
         { text = "I'll watch the dust too. Something else.", next = "BACK" },
       },
     },

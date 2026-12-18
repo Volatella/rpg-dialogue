@@ -890,7 +890,7 @@ P:NPC {
       lines = { { id = "d6_vine_a", text = "Oh, lovely things, peacebloom along the rows and silverleaf by the stones, but I don't go up there now. Milly Osworth's grapes are up there, and the bandits have been camping among the vines and eating them, and she's beside herself about it." } },
       choices = {
         { text = "Who's Milly Osworth?", next = "d6_vine2" },
-        { text = "Bandits eating grapes. That's almost funny.", next = "d6_vine2" },
+        { text = "Bandits eating grapes. That's almost funny.", next = "BACK", reply = "It would be, dear, if they weren't Milly Osworth's grapes. She makes the Abbey's wine, and she asks every new recruit on the road to go and fetch her harvest back." },
         { text = "Let's talk about other things.", next = "BACK" },
       },
     },
@@ -913,8 +913,14 @@ P:NPC {
       choices = {
         { text = "I heal with the Light. Why bother with herbs?", next = "d6_abbey2", when = { class = "PRIEST" } },
         { text = "How do you make a poultice?", next = "d6_abbey2" },
-        { text = "So the herbs spare the priests' strength.", next = "d6_abbey2" },
+        { text = "So the herbs spare the priests' strength.", next = "sa_spare" },
       },
+    },
+    sa_spare = {
+      lines = {
+        { id = "sa_spare_a", text = "That's it exactly, and it spares their pride a little too, since none of them likes to admit a scraped knee tires them. I don't mind, because peacebloom grows along every road in Elwynn and it costs nobody a prayer." },
+      },
+      choices = { { text = "A sensible arrangement.", next = "BACK" } },
     },
     d6_abbey2 = {
       lines = {
@@ -1067,8 +1073,14 @@ P:NPC {
       choices = {
         { text = "My hides keep tearing at the belly. Why?", next = "d6_sell2", when = { profession = "Skinning" } },
         { text = "Do you ever sell in Stormwind?", next = "d6_sell2" },
-        { text = "Bread and blessings is a fair price.", next = "d6_sell2" },
+        { text = "Bread and blessings is a fair price.", next = "sa_bread" },
       },
+    },
+    sa_bread = {
+      lines = {
+        { id = "sa_bread_a", text = "It is, and I'd not trade it for silver. The brothers set my arm one winter when a wolf got the better of me, and they never asked a copper for it, so boots for their recruits is the least I can do." },
+      },
+      choices = { { text = "That's a good trade.", next = "BACK" } },
     },
     d6_sell2 = {
       lines = {
@@ -1091,7 +1103,7 @@ P:NPC {
       lines = { { id = "d6_bold_a", text = "Bolder by the week, and Eagan says it's because they've come over from across the border where they've had no one to fear. A wolf that isn't afraid of people is a wolf that comes to the door, and we've had two at ours this month." } },
       choices = {
         { text = "What did you do about the ones at the door?", next = "d6_bold2" },
-        { text = "Hungry beasts make bold beasts.", next = "d6_bold2" },
+        { text = "Hungry beasts make bold beasts.", next = "BACK", reply = "They do, and two came to our door this month. Eagan shot one and I skinned it, which is how the Peltskinners deal with most things." },
         { text = "Let's move on.", next = "BACK" },
       },
     },

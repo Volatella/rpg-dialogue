@@ -104,7 +104,7 @@ P:NPC {
       },
       choices = {
         { text = "Who usually moves first?", next = "w9_orc2" },
-        { text = "You almost sound like you respect him.", next = "w9_orc2" },
+        { text = "You almost sound like you respect him.", next = "BACK", reply = "Respect's a strong word for an orc. Call it a grudging acquaintance." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -162,7 +162,7 @@ P:NPC {
       lines = { { id = "ht_default", text = "Badly, and I'll thank ye not to tell the marshal. A dwarf's built for a cold mountain and a warm tunnel, not for standing in a furnace with a rifle that gets too hot to hold by noon. I wet my beard every hour and pretend it's Dun Morogh snow." } },
       choices = {
         { text = "Does it work?", next = "heat2" },
-        { text = "Ironforge must miss its riflemen.", next = "heat2" },
+        { text = "Ironforge must miss its riflemen.", next = "BACK", reply = "Ironforge misses its beer more, I'd wager, and so do I." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -177,7 +177,7 @@ P:NPC {
       lines = { { id = "bg_default", text = "Tents, sand, and the marshal shouting, mostly. Captain Blackanvil runs the soldiers on field duty, and Janela Stouthammer keeps the blades sharp, and the rest of us carry crystals and watch the Horde watching us from their own camp across the dunes." } },
       choices = {
         { text = "Do the two camps ever come to blows?", next = "brigade2" },
-        { text = "It sounds a cheerless posting.", next = "brigade2" },
+        { text = "It sounds a cheerless posting.", next = "BACK", reply = "Cheerless, aye, but it's dry, which is more than Dun Morogh can say." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -337,7 +337,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "At night, low, and slow. The bugs hunt by the sound of footsteps in the sand, so I walk on the rocks when I can and lie still when I can't. A scout who runs in Silithus is a scout the hive finds by morning." } },
       choices = {
         { text = "What do you watch for, out there?", next = "scout2" },
-        { text = "Lying still among silithid takes nerve.", next = "scout2" },
+        { text = "Lying still among silithid takes nerve.", next = "BACK", reply = "It takes stillness. Nerve is what gets a scout killed out there." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -356,7 +356,7 @@ P:NPC {
       lines = { { id = "kr_default", text = "Hard and fair. She does not waste words or grunts, and she remembers the name of every warrior she sends out who does not come back. The dwarves fear her, and that is how it should be." } },
       choices = {
         { text = "Do the grunts love her?", next = "kirika2" },
-        { text = "Fear is a poor thing to build a peace on.", next = "kirika2" },
+        { text = "Fear is a poor thing to build a peace on.", next = "BACK", reply = "This is not a peace, only a truce, and fear keeps a truce well enough." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -595,7 +595,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't that ever cause trouble?", next = "x8_buy2" },
-        { text = "Neutral trade in a war zone takes a steady nerve.", next = "x8_buy2" },
+        { text = "Neutral trade in a war zone takes a steady nerve.", next = "BACK", reply = "A steady nerve and a short memory, friend. I forget who bought what by supper." },
       },
     },
     x8_buy2 = {
@@ -635,7 +635,7 @@ P:NPC {
       lines = { { id = "w9_cult_d", text = "One came in once, a pale man with good manners and a robe he'd tried to hide under a traveller's cloak. He wanted lamp oil, a great deal of it, and he paid in old Lordaeron silver, which nobody out here carries unless they've come a long way for bad reasons." } },
       choices = {
         { text = "Did you sell it to him?", next = "w9_cult2" },
-        { text = "You'd know their robes by now, surely.", next = "w9_cult2" },
+        { text = "You didn't know the robes? Did you sell him the oil?", next = "w9_cult2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -789,7 +789,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the dwarf?", next = "w9_ally2" },
-        { text = "The grunts were right to grumble.", next = "w9_ally2" },
+        { text = "The grunts were right to grumble.", next = "BACK", reply = "Maybe so, but de spirits don't check banners, and neither do I." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

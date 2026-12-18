@@ -1196,7 +1196,7 @@ P:NPC {
         { id = "wd_alliance", when = { faction = "Alliance" }, text = "Your people still talk about the admiral, I suppose. He came across the sea and burned our camps, his own daughter stood aside, and I'm the one who killed him, so say what you came to say, and Misha and I will listen." },
       },
       choices = {
-        { text = "Theramore remembers. Some there call it murder.", next = "war_daelin2", when = { faction = "Alliance" } },
+        { text = "Theramore remembers. Some there call it murder.", next = "BACK", reply = "Let them. Daelin came to burn a people who wanted only to be left alone, and I'd answer for it again.", when = { faction = "Alliance" } },
         { text = "Did Jaina ever forgive you?", next = "war_daelin2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

@@ -273,7 +273,7 @@ P:NPC {
       lines = { { id = "w8_boom_a", text = "Pal, pal, define 'blown up', because there's a big difference between a little flash and a whole customer goin' missing! One blunderbuss went off backwards on a dwarf last spring, and he lost his eyebrows and half his beard, and then he bought two more." } },
       choices = {
         { text = "Why would he buy two more?", next = "w8_boom2" },
-        { text = "You should be ashamed to sell faulty guns.", next = "w8_boom2" },
+        { text = "You should be ashamed to sell faulty guns.", next = "BACK", reply = "Ashamed, chum? He came back the next week and bought two more, so the market's spoken, and the market's never wrong." },
         { text = "I build guns myself. Bad powder, or a cracked barrel?", next = "w8_boom2", when = { profession = "Engineering" } },
         { text = "Let's speak of something else, Mazk.", next = "BACK" },
       },

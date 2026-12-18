@@ -147,7 +147,7 @@ P:NPC {
       lines = { { id = "ms_default", text = "Raptors, obviously, and big ugly crocolisks in the pools, and dragonkin further west, toward the Wyrmbog, where nobody sane goes. And there's a lot of bugs, friend, so many bugs, and every one of them thinks I'm supper." } },
       choices = {
         { text = "Dragonkin? This close to Theramore?", next = "marsh2" },
-        { text = "The bugs seem to like your smell, at least.", next = "marsh2" },
+        { text = "The bugs seem to like your smell, at least.", next = "BACK", reply = "They love it, and so would the dragonkin, I expect, which is why I pick my leaves quietly and try very hard not to be interesting." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -209,7 +209,7 @@ P:NPC {
       lines = { { id = "x7_wyrm_l", text = "Every clear night, black shapes going south over the marsh toward the Wyrmbog. The lads used to wake me for it, and now they don't bother, because there's nothing a tower full of deserters can do about a dragon except keep the lamps low." } },
       choices = {
         { text = "Does Theramore know what's down there?", next = "x7_wyrm2" },
-        { text = "Keeping the lamps low sounds wise.", next = "x7_wyrm2" },
+        { text = "Keeping the lamps low sounds wise.", next = "BACK", reply = "Wise, or cowardly; out here it's the same thing. I sent word to Theramore once and got a note thanking me for my diligence, which I used to light the stove." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -509,7 +509,7 @@ P:NPC {
       lines = { { id = "se_default", text = "Friends is a strong word. I've got men I'd trust with my rum and not my purse, scattered from Booty Bay to the Baradin coast. Bloads is one of 'em, and the rest are either dead, rich or in irons, and I'd not want to guess the proportions." } },
       choices = {
         { text = "Do you ever miss the sea?", next = "sea2" },
-        { text = "Dead, rich or in irons. The privateer's life, I suppose.", next = "sea2" },
+        { text = "Dead, rich or in irons. The privateer's life, I suppose.", next = "BACK", reply = "Or ashore, like me, which is the fourth way out. The sea tried to drown me twice and never once paid on time." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -655,7 +655,7 @@ P:NPC {
       lines = { { id = "fv_default", text = "The grey gelding at the end, there, with the white sock. He's not the fastest and he's not the prettiest, but he's never once thrown a rider, and he'll stand still in a thunderstorm while the others are trying to climb the fence." } },
       choices = {
         { text = "Why isn't he for sale?", next = "favourite2" },
-        { text = "Calm matters more than speed, sometimes.", next = "favourite2" },
+        { text = "Calm matters more than speed, sometimes.", next = "BACK", reply = "It does, which is why I've priced him so high that nobody's bought him. The stable lads say it's because I'm a soft old fool, and they may be right." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1721,7 +1721,7 @@ P:NPC {
       lines = { { id = "dl_default", text = "Near enough. I was an apprentice to an alchemist who served the Kirin Tor's lesser halls, grinding powders and cleaning retorts for six years. When the city was broken, I followed the Lady west, because she was one of the few mages who'd ever spoken to me as an equal." } },
       choices = {
         { text = "What happened to your master?", next = "dalaran2" },
-        { text = "Six years of cleaning retorts. That's devotion.", next = "dalaran2" },
+        { text = "Six years of cleaning retorts. That's devotion.", next = "BACK", reply = "Devotion to him, mostly. I still keep his notebooks on the top shelf, and when I'm stuck on a formula I read them; his handwriting is still dreadful." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

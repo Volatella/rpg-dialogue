@@ -1003,7 +1003,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he ever learn?", next = "w_worst2" },
-        { text = "Poor dwarf.", next = "w_worst2" },
+        { text = "Poor dwarf.", next = "BACK", reply = "Poor saber, I should say. She had to listen to him talk about rams all morning." },
       },
     },
     w_worst2 = {
@@ -1401,7 +1401,7 @@ P:NPC {
       },
       choices = {
         { text = "Why was that so hard?", next = "w_proud2" },
-        { text = "That sounds like a beautiful tabard anyway.", next = "w_proud2" },
+        { text = "That sounds like a beautiful tabard anyway.", next = "BACK", reply = "Plain, and true, which is its own beauty. They tell me the wounded can find it from across a field." },
       },
     },
     w_proud2 = {

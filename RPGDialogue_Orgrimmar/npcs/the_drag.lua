@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there real treasure down there?", next = "x4_uld2" },
-        { text = "You'd love to get in there yourself.", next = "x4_uld2" },
+        { text = "You'd love to get in there yourself.", next = "BACK", reply = "Me? Kid, I like my fingers attached. I'll buy what you bring back instead." },
         { text = "I'll leave the dwarves to their digging.", next = "BACK" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
       lines = { { id = "w2ck_default", text = "A gnome's mechanical chicken, buddy, salvaged out of the Barrens. It clucked, it walked, it laid little copper eggs, and it never stopped clucking, day or night, not once, not ever." } },
       choices = {
         { text = "Who bought it?", next = "w2chicken2" },
-        { text = "Copper eggs sound like a bargain.", next = "w2chicken2" },
+        { text = "Copper eggs sound like a bargain.", next = "BACK", reply = "They were, buddy, until you heard the clucking. Nobody ever bought it for the eggs." },
         { text = "Let me ask you about something else, Malton.", next = "BACK" },
       },
     },
@@ -559,7 +559,7 @@ P:NPC {
       lines = { { id = "w2bt_default", text = "Fire oil, a whole barrel of it, for the Warsong in Ashenvale, who want something that will light a wet tree on the first try. It's meant to be stable, mostly, which is why Whuut is stirring it and not me." } },
       choices = {
         { text = "Is that fair to Whuut?", next = "w2batch2" },
-        { text = "Fire oil for burning a forest seems a grim order.", next = "w2batch2" },
+        { text = "Fire oil for burning a forest seems a grim order.", next = "BACK", reply = "Grim, but the Warsong pay on time, and I don't ask where they pour it." },
         { text = "Let me take this another way, Yelmak.", next = "BACK" },
       },
     },

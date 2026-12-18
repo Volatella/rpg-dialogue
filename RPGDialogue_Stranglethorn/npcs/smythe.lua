@@ -144,8 +144,8 @@ P:NPC {
       big = true,
       lines = { { id = "wb_default", text = "Once, a man who said he was a cloth trader offered me forty gold to swear that a cargo of rum had never arrived. I said no, and he opened my right hand with a knife for it, so these days I sign my name with my left." } },
       choices = {
-        { text = "A witness who sells his word is worthless. You did right.", next = "work_scar", fx = { align = { honor = 1 } } },
-        { text = "Forty gold? I'd have taken it and told a good lie.", next = "work_scar", fx = { align = { honor = -1 } } },
+        { text = "A witness who sells his word is worthless. You did right.", next = "work_scar", reply = "That's what I told myself while they stitched my hand, and I've not changed my mind since.", fx = { align = { honor = 1 } } },
+        { text = "Forty gold? I'd have taken it and told a good lie.", next = "work_scar", reply = "Plenty would have, and the man who offered it was counting on that.", fx = { align = { honor = -1 } } },
         { text = "What happened to the cloth trader?", next = "work_scar" },
       },
     },
@@ -288,7 +288,7 @@ P:NPC {
       choices = {
         { text = "Still pouring, still crowded, and the ale's no better.", next = "BACK", fx = { affinity = 2 } },
         { text = "The city's uneasy. The Defias have everyone on edge.", next = "BACK", fx = { affinity = 1, learn = { "defias" } } },
-        { text = "You could go and hear the bells yourself.", next = "home" },
+        { text = "You could go and hear the bells yourself.", next = "BACK", reply = "I could, but the Ellery's Promise was posted lost with all hands, and a drowned man has a great deal of freedom. I'd hate to spoil it." },
       },
     },
     k_horde = {

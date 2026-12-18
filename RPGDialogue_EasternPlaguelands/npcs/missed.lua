@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "How many letters have you written?", next = "w9_days2" },
-        { text = "That sounds lonely.", next = "w9_days2" },
+        { text = "That sounds lonely.", next = "BACK", reply = "Lonely, yes, though the letters help." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

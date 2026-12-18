@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the coughing getting any better?", next = "x8_chap2" },
-        { text = "Broth and prayer together. That's a good pairing.", next = "x8_chap2" },
+        { text = "Broth and prayer together. That's a good pairing.", next = "BACK", reply = "It is, love, and the broth works faster, though don't tell Sister Rowland." },
         { text = "Bless you for it. Let's talk of something else.", next = "BACK" },
       },
     },
@@ -56,7 +56,15 @@ P:NPC {
       },
       choices = {
         { text = "How do you get them to eat?", next = "x8_skip2" },
-        { text = "You keep a close eye on everyone, don't you?", next = "x8_skip2" },
+        { text = "You keep a close eye on everyone, don't you?", next = "sa_eye" },
+      },
+    },
+    sa_eye = {
+      lines = {
+        { id = "sa_eye_1", text = "Somebody has to, love, because soldiers will mind their swords and forget their own bellies. I know who's eaten, who's slept and who's been crying behind the stables, and I keep all three to myself." },
+      },
+      choices = {
+        { text = "I'll mind my own belly, then.", next = "BACK" },
       },
     },
     x8_skip2 = {
@@ -121,7 +129,7 @@ P:NPC {
       lines = { { id = "w9_stew_d", text = "Crawdad from the river, boar if the hunters were lucky, and onions, because onions are always lucky, love. There's a little of everything in it, and if you ask what the green bits are, I'll tell you they're herbs and you'll believe me." } },
       choices = {
         { text = "What are the green bits?", next = "w9_stew2" },
-        { text = "It smells wonderful.", next = "w9_stew2" },
+        { text = "It smells wonderful.", next = "BACK", reply = "Course it does, love. Onions always smell like home." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

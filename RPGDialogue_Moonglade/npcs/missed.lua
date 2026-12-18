@@ -96,7 +96,7 @@ P:NPC {
       lines = { { id = "rm_default", text = "He is the son of Cenarius, {class}, and the guardian of this glade, and he has been both for longer than most of the Circle can remember. He seldom raises his voice. When he does, the whole glade goes still, and I have heard it only twice." } },
       choices = {
         { text = "What made him raise it?", next = "remulos2" },
-        { text = "A son of Cenarius. That's no small thing to stand beside.", next = "remulos2" },
+        { text = "A son of Cenarius. That's no small thing to stand beside.", next = "BACK", reply = "It is not, and he bears it lightly most days. Some days I see the weight of it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -266,7 +266,7 @@ P:NPC {
       lines = { { id = "kl_default", text = "With courtesy, which is not the same as warmth, though in some it has become warmth with time. The elders of the Circle remember when no tauren had walked this glade at all, and they watch my hooves on their moss very carefully." } },
       choices = {
         { text = "Does that trouble you?", next = "kaldorei2" },
-        { text = "Courtesy is a beginning.", next = "kaldorei2" },
+        { text = "Courtesy is a beginning.", next = "BACK", reply = "It is, and it grew into friendship. Celes came to our fire one evening with moonbloom seeds." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "lk_default", text = "She does say that, and it is true. Lake Elune'ara is the stillest water I have ever known, and when I speak to it, my own voice comes back softer. At home I would speak to the wind on the plains, but here there is no wind, only the lake and the moon in it." } },
       choices = {
         { text = "What do you tell it?", next = "lake2" },
-        { text = "A lake that listens. I'd like that.", next = "lake2" },
+        { text = "A lake that listens. I'd like that.", next = "BACK", reply = "Then come to the shore at dusk and tell it something. It keeps every word." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -299,7 +299,7 @@ P:NPC {
       },
       choices = {
         { text = "What was that tree?", next = "w_before2" },
-        { text = "A kodo herder among druids.", next = "w_before2" },
+        { text = "A kodo herder among druids.", next = "BACK", reply = "A kodo herder among druids, and still learning. The trees here are slower than any kodo." },
       },
     },
     w_before2 = {
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the hardest thing to come by?", next = "x8_sup2" },
-        { text = "Bessany sounds like a good friend to the lodge.", next = "x8_sup2" },
+        { text = "Bessany sounds like a good friend to the lodge.", next = "BACK", reply = "She is. Without her we would have no salt at all, and very little honey." },
         { text = "I'll leave you to your stores. Something else.", next = "BACK" },
       },
     },
@@ -451,7 +451,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the elves cook for you?", next = "w_cook2" },
-        { text = "Corn bread in Moonglade.", next = "w_cook2" },
+        { text = "Corn bread in Moonglade.", next = "BACK", reply = "Corn bread in Moonglade, and the kaldorei eat it politely. Dargon even asked for the recipe." },
       },
     },
     w_cook2 = {

@@ -61,7 +61,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the kitchens ever turn any away?", next = "q4_meat2" },
-        { text = "I've seen a recruit with tusks on his helmet.", next = "q4_meat2" },
+        { text = "I've seen a recruit with tusks on his helmet.", next = "BACK", reply = "That'll be one o' mine, an' he paid too much for them. Nothin' goes tae waste, mind, an' the spare haunches I smoke by the lake for folk headed tae Kharanos." },
         { text = "Practical. Ask you something else, Talin?", next = "BACK" },
       },
     },

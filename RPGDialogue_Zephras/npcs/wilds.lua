@@ -753,7 +753,7 @@ P:NPC {
       lines = { { id = "w8_bait_a", text = "Crushed flutterfly, if you can catch them, and a little dough rolled in stormapple juice if you can't. The fish here have been fed by the wind for a thousand years, and they like sweet things that look like they've fallen out of the sky." } },
       choices = {
         { text = "Flutterflies? Isn't that cruel?", next = "w8_bait2" },
-        { text = "Sweet bait for sky fish. Makes sense.", next = "w8_bait2" },
+        { text = "Sweet bait for sky fish. Makes sense.", next = "BACK", reply = "It does, and the fish agree, which is all that matters on a line." },
         { text = "I fish below. We use worms.", next = "w8_bait2", when = { profession = "Fishing" } },
         { text = "Can we turn to something else, Baelann?", next = "BACK" },
       },

@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it hurt you?", next = "x8_fel2" },
-        { text = "So you can warn us before they strike.", next = "x8_fel2" },
+        { text = "So you can warn us before they strike.", next = "BACK", reply = "I can, little one, and I will, if you are patient with an old tree when the humming grows loud." },
         { text = "I'll keep the fel away from you. Something else.", next = "BACK" },
       },
     },
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "The birds got away?", next = "w_fall2" },
-        { text = "That must have been terrible.", next = "w_fall2" },
+        { text = "That must have been terrible.", next = "BACK", reply = "It was, little one, and it still is. But most of the birds flew, and I hold on to that." },
       },
     },
     w_fall2 = {

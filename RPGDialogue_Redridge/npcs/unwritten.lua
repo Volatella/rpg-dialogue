@@ -174,7 +174,7 @@ P:NPC {
       lines = { { id = "d6_solomon_a", text = "He sits in the town hall and writes letters, lots and lots of letters, to the king, I think, and then he looks out of the window and sighs. Mama says he's trying to get soldiers to come and help, and I asked if I could help, and he gave me a sweet." } },
       choices = {
         { text = "Did he ever let you help?", next = "d6_solomon2" },
-        { text = "A sweet is a good wage for helping.", next = "d6_solomon2" },
+        { text = "A sweet is a good wage for helping.", next = "BACK", reply = "That's what Mama said, but I ate it before I could find out if it was a wage." },
         { text = "Tell me something else.", next = "BACK" },
       },
     },
@@ -190,7 +190,7 @@ P:NPC {
       choices = {
         { text = "I can turn into a bear, you know.", next = "d6_flower2", when = { class = "DRUID" } },
         { text = "What do you wish for?", next = "d6_flower2" },
-        { text = "Wishes don't get used up.", next = "d6_flower2" },
+        { text = "Wishes don't get used up.", next = "BACK", reply = "That's what I told Erin! Now I'm going to tell her a grown-up said so too." },
       },
     },
     d6_flower2 = {
@@ -490,7 +490,7 @@ P:NPC {
       choices = {
         { text = "I'm a warrior. I'd make you captain.", next = "d6_erin2", when = { class = "WARRIOR" } },
         { text = "Do you ever win, as the gnoll?", next = "d6_erin2" },
-        { text = "That's a lot of falling down.", next = "d6_erin2" },
+        { text = "That's a lot of falling down.", next = "BACK", reply = "It is, and my knees are all bruised, but the gnoll always has to fall down. That's the rules." },
       },
     },
     d6_erin2 = {
@@ -507,7 +507,7 @@ P:NPC {
       lines = { { id = "d6_carve_a", text = "Fish, mostly, little wooden ones, and he sells them at the inn to people who want to remember the lake. He made me a gnoll once, so I'd know what I was pretending to be, but it came out looking like a dog with a hat." } },
       choices = {
         { text = "Do you still have the gnoll?", next = "d6_carve2" },
-        { text = "A dog with a hat sounds friendlier.", next = "d6_carve2" },
+        { text = "A dog with a hat sounds friendlier.", next = "BACK", reply = "He is friendlier, and that's why I like him better than the real ones." },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },

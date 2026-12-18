@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "You sell to both sides?", next = "rz_both" },
-        { text = "I'm an engineer. Gryphon harnesses sound fascinating.", next = "rz_both", when = { profession = "Engineering" } },
+        { text = "I'm an engineer. Gryphon harnesses sound fascinating.", next = "BACK", reply = "Fascinating and profitable! The Wildhammer pay well for a harness that holds in a dive, and a spring doesn't care who winds it.", when = { profession = "Engineering" } },
       },
     },
     rz_both = {

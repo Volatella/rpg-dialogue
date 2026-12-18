@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "Has one ever turned toward you?", next = "x8_drag2" },
-        { text = "Pouring drinks under a dragon takes nerve.", next = "x8_drag2" },
+        { text = "Pouring drinks under a dragon takes nerve.", next = "BACK", reply = "Nerve, or not enough sense to leave. Oralius says it's the second, and he's usually right." },
         { text = "I'll keep an eye on the sky. Something else, Gabrielle.", next = "BACK" },
       },
     },
@@ -61,7 +61,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he complain about, exactly?", next = "x8_feld2" },
-        { text = "Every outpost needs a pair like you two.", next = "x8_feld2" },
+        { text = "Every outpost needs a pair like you two.", next = "BACK", reply = "Every outpost needs someone to grumble and someone to feed him. Felder and I have it worked out." },
       },
     },
     x8_feld2 = {
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Borgus mind carrying cheese?", next = "w9_cheese2" },
-        { text = "Smoked on purpose. Clever.", next = "w9_cheese2" },
+        { text = "Smoked on purpose. Clever.", next = "BACK", reply = "Clever, and necessary. Up here everything ends up smoked anyway, so I may as well do it properly." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

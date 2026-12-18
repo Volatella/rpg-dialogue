@@ -39,7 +39,7 @@ P:NPC {
       },
       choices = {
         { text = "Have the harpies ever given you away?", next = "x4_harp2" },
-        { text = "The harpies might be useful.", next = "x4_harp2" },
+        { text = "The harpies might be useful.", next = "BACK", reply = "Useful to whoever dey scream for, mon, an' dey never scream for me." },
         { text = "I'll stay out of the canyon. Something else.", next = "BACK" },
       },
     },
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Gar'Thok know?", next = "x4_voljin2" },
-        { text = "Vol'jin is wise.", next = "x4_voljin2" },
+        { text = "Vol'jin is wise.", next = "BACK", reply = "Wise an' patient, mon, an' dat be why I go where he points an' don't ask twice." },
         { text = "I'll leave that between you two. Something else.", next = "BACK" },
       },
     },
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "w2rt_default", text = "Dried fish from Sen'jin an' a little cactus fruit, mon, an' never a fire. De Kolkar can smell smoke from de Crag, an' a scout who wants a hot supper be a scout who gets an arrow for dessert." } },
       choices = {
         { text = "Don't you get cold?", next = "w2ration2" },
-        { text = "I couldn't go a night without a fire.", next = "w2ration2" },
+        { text = "I couldn't go a night without a fire.", next = "BACK", reply = "Den you'd be seen by every centaur from here to de Crag, mon. A scout learns to sit wit' de cold." },
         { text = "Let me ask you about something else, scout.", next = "BACK" },
       },
     },
@@ -131,7 +131,7 @@ P:NPC {
     plans_wait = {
       lines = { { id = "pw_default", text = "Gar'Thok in Razor Hill would love that, mon, a big fight on open ground. But every warrior who fall on that ground be one the Horde lose for nothing, when we could have stopped it with a torch." } },
       choices = {
-        { text = "Then we stop it with a torch.", next = "bloodshed" },
+        { text = "Then we stop it with a torch.", next = "BACK", reply = "Dat be de plan, mon, an' de Kolkar won't know it until de smoke reaches dem." },
         { text = "Let me ask you about something else, Lar.", next = "BACK" },
       },
     },

@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "w9_libram_d", text = "Every prayer I learned in the Silver Hand's chapter house, in my own clumsy hand, and the names of every soul I failed to save, written in the margins. I meant it as a record of my faith, and it turned into a record of my failures, which I think is what faith is for." } },
       choices = {
         { text = "You write down your failures?", next = "w9_libram2" },
-        { text = "Your failures weren't your fault.", next = "w9_libram2" },
+        { text = "Your failures weren't your fault.", next = "BACK", reply = "Kind of you, friend, but I still pray for them by name." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

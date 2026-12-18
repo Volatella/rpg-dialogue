@@ -47,7 +47,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the elves here like humans any better?", next = "hu_view2" },
-        { text = "Every dwarf I meet has a story like that.", next = "hu_view2" },
+        { text = "Every dwarf I meet has a story like that.", next = "BACK", reply = "Aye, and every one of them is true, more's the pity! Humans are grand company, but keep them well away from your notes." },
         { text = "Let me take this another way, Chief Archaeologist.", next = "BACK" },
       },
     },

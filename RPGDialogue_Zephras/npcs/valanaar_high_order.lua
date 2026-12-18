@@ -1006,7 +1006,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you leave blankets too?", next = "refugees_help" },
-        { text = "A town shows what it is at times like these.", next = "refugees_help" },
+        { text = "A town shows what it is at times like these.", next = "BACK", reply = "It does, and Valanaar has shown itself kinder than I feared." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1154,7 +1154,7 @@ P:NPC {
       lines = { { id = "w8_fly_a", text = "Once, as a young rigger, on the last run to Anvilas before the skystreams closed. I've not been aboard since, because a dockmaster's place is the dock, and because I remember what the sky looked like when the stream gave way behind us." } },
       choices = {
         { text = "What did it look like?", next = "w8_fly2" },
-        { text = "So you stayed to keep others safe.", next = "w8_fly2" },
+        { text = "So you stayed to keep others safe.", next = "BACK", reply = "Someone had to, and I'd sooner it be me than lose another Anvilas." },
         { text = "I have another question for you, Dockmaster.", next = "BACK" },
       },
     },

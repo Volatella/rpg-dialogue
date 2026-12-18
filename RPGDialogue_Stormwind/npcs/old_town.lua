@@ -266,7 +266,7 @@ P:NPC {
       big = true,
       lines = { { id = "bgs_default", text = "That's the point of it. The stance is there to make you slow and hard to shift. You hit softer and you get hit less, and the rage comes off every blow they land on you, so the mud's what's keeping you upright, not dragging you down." } },
       choices = {
-        { text = "Then I'll stand in the mud and let them come.", next = "bg_stance_taunt", fx = { align = { order = 1 } } },
+        { text = "I'll stand in the mud and let them come. Tell me when to switch.", next = "bg_stance_taunt", fx = { align = { order = 1 } } },
         { text = "I'll keep to battle stance and finish things quick.", next = "BACK", reply = "Quick's grand when it works, and when it doesn't, you'll wish you'd learned to stand. Ask Haggard about his patrol sometime.", fx = { align = { order = -1 } } },
         { text = "When do I change between them?", next = "bg_stance_taunt" },
       },

@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Couldn't I just sell the raw ore?", next = "q4_smelt2" },
-        { text = "I already smelt my own copper.", next = "q4_smelt2", when = { profession = "Mining" } },
+        { text = "I already smelt my own copper.", next = "BACK", reply = "Good, then ye'll ken the fire shows ye every flaw the rock was hidin'. Keep at it, for the smiths pay better for bars than for rocks.", when = { profession = "Mining" } },
         { text = "Fire and ore, then. Another question, Yarr.", next = "BACK" },
       },
     },
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do with it?", next = "q4_odd2" },
-        { text = "Maybe the stone told them to stop.", next = "q4_odd2" },
+        { text = "Maybe the stone told them to stop.", next = "BACK", reply = "That's what I like tae think, that he heard the stone sigh an' stopped in time. I'd rather believe he lived than that the roof caught him." },
       },
     },
     q4_odd2 = {
@@ -493,7 +493,7 @@ P:NPC {
       },
       choices = {
         { text = "Wouldn't iron barrels last longer?", next = "q4_cask2" },
-        { text = "Twenty years with one cask is loyalty.", next = "q4_cask2" },
+        { text = "Twenty years with one cask is loyalty.", next = "BACK", reply = "It is, an' she's earned it. Every cask gives a bit o' itself tae what's inside, so an old cask makes better ale, the way an old friend makes a better evenin'." },
         { text = "I'll let you two be. Something else, Keeg.", next = "BACK" },
       },
     },
@@ -512,7 +512,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you lose many?", next = "q4_tristane2" },
-        { text = "She seems a hard one to thank.", next = "q4_tristane2" },
+        { text = "She seems a hard one to thank.", next = "BACK", reply = "She is. I send her a cup o' the warm stuff every evenin', an' she pretends it's from the Barleybrews, an' that suits us both." },
       },
     },
     q4_tristane2 = {
@@ -672,7 +672,7 @@ P:NPC {
       },
       choices = {
         { text = "Am I in the book?", next = "q4_tally2" },
-        { text = "That's a lot of counting for one village.", next = "q4_tally2" },
+        { text = "That's a lot of counting for one village.", next = "BACK", reply = "It is, an' ye're in it, {class}, as a stranger from the Kharanos road who stopped tae talk, which is more than most do." },
       },
     },
     q4_tally2 = {
@@ -951,7 +951,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone gone through?", next = "q4_ice2" },
-        { text = "Ice that sings. I'd run.", next = "q4_ice2" },
+        { text = "Ice that sings. I'd run.", next = "BACK", reply = "Walk, don't run, for runnin' is how a young mountaineer went through three springs back. Gretta an' I had him out wi' a rope an' a ladder." },
       },
     },
     q4_ice2 = {

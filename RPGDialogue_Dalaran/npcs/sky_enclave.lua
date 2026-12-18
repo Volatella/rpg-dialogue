@@ -269,7 +269,7 @@ P:NPC {
       lines = { { id = "w8_who_a", text = "The young ones from the High Order, going to Stormwind to see the markets and coming back with their purses empty and their eyes full. And Belanaa, every week, to buy cloth, because she says Stormwind wool is the only thing that keeps out these mountains' cold." } },
       choices = {
         { text = "Do any of them stay in Stormwind?", next = "w8_who2" },
-        { text = "Stormwind must seem huge to them.", next = "w8_who2" },
+        { text = "Do their families miss them?", next = "w8_who2" },
         { text = "I'm Skyborne too. What's the trick to Stormwind?", next = "w8_who2", when = { race = "Skyborne" } },
         { text = "Can we turn to something else, Denaaris?", next = "BACK" },
       },
@@ -635,7 +635,7 @@ P:NPC {
       lines = { { id = "w8_grow_a", text = "Peacebloom from Teldrassil, mageroyal from Elwynn, and a little silverleaf my Skyborne students brought down from Zephras, which has never once grown in the same direction twice. The Kirin Tor's ley lines pull everything slightly sideways, and the plants are learning to live with it." } },
       choices = {
         { text = "Does it harm them?", next = "w8_grow2" },
-        { text = "Sideways plants. That's Dalaran for you.", next = "w8_grow2" },
+        { text = "Do you keep a close eye on them?", next = "w8_grow2" },
         { text = "I'm an herbalist. Can I see the silverleaf?", next = "w8_grow2", when = { profession = "Herbalism" } },
         { text = "Let me ask you about something else, Alfina.", next = "BACK" },
       },

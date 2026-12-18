@@ -26,7 +26,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you sing it for me?", next = "x6_ancestor2" },
-        { text = "Ten thousand years of the same song. That's devotion.", next = "x6_ancestor2" },
+        { text = "Ten thousand years of the same song. That's devotion.", next = "BACK", reply = "Devotion, or stubbornness, child, and the two are close kin among my people. Come to the Moonglade one year, and I will sing it all." },
       },
     },
     x6_ancestor2 = {
@@ -69,7 +69,7 @@ P:NPC {
       lines = { { id = "w8_grn_a", text = "They know me, though they do not speak to me, for they are troubled in their sleep and their eyes see something I cannot. Each festival I sing them an old kaldorei song from before the Sundering, and each year they listen a little less." } },
       choices = {
         { text = "What troubles their sleep?", next = "w8_grn2" },
-        { text = "Keep singing to them, Elder.", next = "w8_grn2" },
+        { text = "Keep singing to them, Elder.", next = "BACK", reply = "I will, child, for a song is the only thing I have left to give them." },
         { text = "I know some of those songs, Elder.", next = "w8_grn2", when = { race = "NightElf" } },
         { text = "Let me take this another way, Elder.", next = "BACK" },
       },

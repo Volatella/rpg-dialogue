@@ -283,7 +283,7 @@ P:NPC {
       choices = {
         { text = "I'll clear them quietly, before they know I'm there.", next = "BACK", reply = "Upwind and slow, then, and they'll never smell you coming. Good luck with it.", fx = { align = { honor = -1 } } },
         { text = "I'd sooner face them head on, Kriggon.", next = "BACK", reply = "Head on works too, if you've the stomach for the shrieking. Mind your ears.", fx = { align = { honor = 1 } } },
-        { text = "What drives the murlocs up the beach?", next = "murlocs" },
+        { text = "Are the murlocs much of a danger, Kriggon?", next = "murlocs" },
       },
     },
     xlock = {

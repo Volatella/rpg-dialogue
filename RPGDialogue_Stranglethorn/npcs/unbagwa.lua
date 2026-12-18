@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "w8_sp_a", text = "Plenty, mon, plenty! The river spirit be grumpy, the tree spirits be gossips, and there be one old panther spirit up the hill who never say nothing, just watch Unbagwa with one yellow eye." } },
       choices = {
         { text = "What does the panther spirit want?", next = "w8_sp2" },
-        { text = "Gossiping trees? You're having me on.", next = "w8_sp2" },
+        { text = "Gossiping trees? You're having me on.", next = "BACK", reply = "Unbagwa never have you on, mon. De trees talk all day, and de old panther spirit up de hill be talkin' loudest of all." },
         { text = "The loa speak through many beasts, cousin.", next = "w8_sp2", when = { race = "Troll" } },
         { text = "I have another question for you, Unbagwa.", next = "BACK" },
       },

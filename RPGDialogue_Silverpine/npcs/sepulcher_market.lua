@@ -82,7 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "So you inspect them yourself?", next = "d2_cold2" },
-        { text = "That sounds grim, even for here.", next = "d2_cold2" },
+        { text = "That sounds grim, even for here.", next = "BACK", reply = "Grim, and avoidable. I watch their boots when the patrols come back and send the worst to Meloche and to me, and Hadrec has never once told me to stop." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -101,7 +101,7 @@ P:NPC {
       },
       choices = {
         { text = "You and Guillaume get on?", next = "d2_market2" },
-        { text = "Every market has its proud one.", next = "d2_market2" },
+        { text = "Every market has its proud one.", next = "BACK", reply = "This one has two, and Guillaume is the other. He once told me my rivets were adequate, and I have been trying to forgive him for the compliment ever since." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

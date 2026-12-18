@@ -31,7 +31,7 @@ P:NPC {
       lines = { { id = "x7_price_l", text = "I don't, friend, that's the beauty of it! I set a starting bid I would not be ashamed of and let the crowd tell me what it is worth, and the crowd is always cleverer than I am, though they are not always kinder." } },
       choices = {
         { text = "And when the crowd won't bid at all?", next = "x7_price2" },
-        { text = "I'd have priced that brass bird higher.", next = "x7_price2" },
+        { text = "I'd have priced that brass bird higher.", next = "BACK", reply = "Then you should have bid, friend, for the crowd did not agree with you. The crowd is always cleverer than I am, though not always richer." },
         { text = "Let me ask you about something else, Stampi.", next = "BACK" },
       },
     },
@@ -50,7 +50,7 @@ P:NPC {
         { id = "x7_regular_e", when = { profession = "Engineering" }, text = "Engineers, mostly, like you, who buy the goblin junk for the parts inside. And there is a Bloodhoof grandmother who buys every musical thing, drums and flutes and once a goblin's whistle, and gives them all away to the calves." },
       },
       choices = {
-        { text = "The grandmother sounds like a treasure.", next = "x7_regular2" },
+        { text = "The grandmother sounds like a treasure.", next = "BACK", reply = "She is. She says a calf with a whistle is a calf who can be found when it wanders, which is wiser than anything I have ever said at the block." },
         { text = "What does the apothecary do with the glass?", next = "x7_regular2" },
         { text = "Let me ask something else.", next = "BACK" },
       },

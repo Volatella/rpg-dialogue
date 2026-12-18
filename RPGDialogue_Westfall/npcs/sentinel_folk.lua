@@ -42,8 +42,8 @@ P:NPC {
         { id = "dd_murkeye_a", text = "I thought so, and I'll not make a fuss, since you look like you'd rather I didn't. That old fish drowned two men off the Longshore this spring, and their widows still come in here to sit by the window." },
       },
       choices = {
-        { text = "Tell the widows it's done. They deserve to hear it.", next = "dd_murkeye_2", fx = { align = { light = 1 } } },
-        { text = "It was a job. Grayson asked and I did it.", next = "dd_murkeye_2", fx = { align = { light = -1 } } },
+        { text = "Tell the widows it's done, and that the fishermen can go back out.", next = "dd_murkeye_2", fx = { align = { light = 1 } } },
+        { text = "It was a job. At least the fishermen can go back out.", next = "dd_murkeye_2", fx = { align = { light = -1 } } },
         { text = "Did the fishermen go back out after that?", next = "dd_murkeye_2" },
       },
     },
@@ -97,7 +97,7 @@ P:NPC {
       choices = {
         { text = "Then I'll sweep it properly, by hand.", next = "BACK", reply = "By hand, love, that's the only way it ever works. There's a spare broom by the door.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let it blow. Fighting dust is wasted effort.", next = "BACK", reply = "Wasted effort, aye, but it's my wasted effort, and I'll keep at it. The guests like a clean floor.", fx = { align = { order = -1 } } },
-        { text = "How long have you kept the inn?", next = "tending" },
+        { text = "Does anyone here need tending, Heather?", next = "tending" },
       },
     },
     xlock = {
@@ -708,8 +708,8 @@ P:NPC {
         { id = "dd_riell_t_a", text = "You have, and the Defias have noticed too, because their scouts move in threes now instead of pairs. That means they're scared, and scared men make mistakes, which is when the militia gets them." },
       },
       choices = {
-        { text = "Then I'll keep them scared. Westfall deserves better.", next = "dd_riell_t2", fx = { align = { light = 1 } } },
-        { text = "Scared men also get desperate. Mind your militia.", next = "dd_riell_t2", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep them scared, wherever their scouts come from.", next = "dd_riell_t2", fx = { align = { light = 1 } } },
+        { text = "Scared men get desperate. Find where they come from, and mind your militia.", next = "dd_riell_t2", fx = { align = { order = 1 } } },
         { text = "Where do their scouts come from?", next = "dd_riell_t2" },
       },
     },

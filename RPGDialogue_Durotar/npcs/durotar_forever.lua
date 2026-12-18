@@ -42,7 +42,7 @@ P:NPC {
       lines = { { id = "w2sc_default", text = "Nothing gets wasted at the Den if I can help it. The bones go to the cook for the recruits' broth, the tusks go to a troll in Sen'jin who carves charms from them, and the fat gets rendered for lamp oil and boot grease." } },
       choices = {
         { text = "Who taught you to waste nothing?", next = "w2scraps2" },
-        { text = "Seems a lot of trouble for a boar.", next = "w2scraps2" },
+        { text = "Why go to so much trouble over one boar?", next = "w2scraps2" },
         { text = "Let me ask you about something else, Kagil.", next = "BACK" },
       },
     },
@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "kg_racks_l", text = "Full, and every one of them has to be turned twice a day or it cracks in this heat. Durotar's sun will cure a hide faster than any tanning pit, but it will ruin one just as quickly if you forget it." } },
       choices = {
         { text = "Who takes the hides once they're dry?", next = "kg_racks2" },
-        { text = "So the sun does half your work.", next = "kg_racks2" },
+        { text = "So the sun does half your work.", next = "BACK", reply = "Half the work and none of the blame, the way the sun likes it. I still have to turn them." },
         { text = "I have another question for you, Kagil.", next = "BACK" },
       },
     },
@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "kg_gornek_l", text = "Gornek doesn't care what I do so long as the recruits come back from the boars with all their fingers. He's watched a lot of young ones pass through the Den, and he says the ones who learn a trade tend to live longer than the ones who only learn to shout." } },
       choices = {
         { text = "Do many recruits lose fingers, then?", next = "kg_gornek2" },
-        { text = "He sounds like a hard master.", next = "kg_gornek2" },
+        { text = "He sounds like a hard master.", next = "BACK", reply = "He is, because the valley is. The recruits who listen to him live long enough to curse him." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -208,7 +208,7 @@ P:NPC {
       lines = { { id = "w2fd_default", text = "A lump of copper the size of my fist, pure as a coin, shaped like a wolf's head if you squint. I found it in the first week the Den was built, and I've kept it on the shelf behind my bench ever since." } },
       choices = {
         { text = "You never sold it?", next = "w2find2" },
-        { text = "A wolf's head? You must squint hard.", next = "w2find2" },
+        { text = "A wolf's head? You must squint hard.", next = "BACK", reply = "Squint all you like, recruit. I saw the wolf the day I dug it out, and I still see it." },
         { text = "Let's speak of something else, Norzsh.", next = "BACK" },
       },
     },
@@ -368,7 +368,7 @@ P:NPC {
       lines = { { id = "th_everyone_l", text = "Most of them, because every recruit who steps off Kaltunk's list ends up asking me something sooner or later. Gornek sends the lost ones to me, and I send them on to the trainers, and some of them even come back to thank me." } },
       choices = {
         { text = "Who in the valley should I meet first?", next = "th_everyone2" },
-        { text = "That sounds like a busy life.", next = "th_everyone2" },
+        { text = "That sounds like a busy life.", next = "BACK", reply = "Busy enough, and I wouldn't trade it. A recruit who asks is a recruit who doesn't wander into the coven cave." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -390,7 +390,7 @@ P:NPC {
       lines = { { id = "th_second_l", text = "Cooking, fishing and first aid, and you can learn all three without giving up anything. Every recruit should learn to bind a wound, because the Den can only patch so many of you before the supplies run out." } },
       choices = {
         { text = "Who teaches first aid around here?", next = "th_second2" },
-        { text = "Fishing seems a waste in a desert.", next = "th_second2" },
+        { text = "Who teaches first aid? And isn't fishing a waste in a desert?", next = "th_second2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1121,7 +1121,7 @@ P:NPC {
       lines = { { id = "sk_boars_l", text = "They don't, because Morok'ra is too weak to frighten anything yet, and they know it. The farmers keep the sows penned away from him all the same, because a beast that's starved once never forgets the taste of hunger." } },
       choices = {
         { text = "What do you feed him, then?", next = "sk_boars2" },
-        { text = "The farmers put up with you well enough.", next = "sk_boars2" },
+        { text = "The farmers put up with you well enough.", next = "BACK", reply = "They do, because I keep watch over their pens at night, and a watchman is worth his keep." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

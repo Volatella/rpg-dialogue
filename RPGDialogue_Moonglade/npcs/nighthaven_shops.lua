@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "What did he want it for?", next = "w_strange2" },
-        { text = "A sword that couldn't cut.", next = "w_strange2" },
+        { text = "A sword that couldn't cut.", next = "BACK", reply = "A sword that couldn't cut, for a child who wanted to carry his mother's memory without carrying her war." },
       },
     },
     w_strange2 = {
@@ -736,7 +736,7 @@ P:NPC {
       },
       choices = {
         { text = "Who gathers it, then?", next = "w_dye2" },
-        { text = "That sounds hard to get.", next = "w_dye2" },
+        { text = "That sounds hard to get.", next = "BACK", reply = "It is, but a young tauren druid climbs up for it and won't take payment. I dye her a scarf every year instead." },
       },
     },
     w_dye2 = {

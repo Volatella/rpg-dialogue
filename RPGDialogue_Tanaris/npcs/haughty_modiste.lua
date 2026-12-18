@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "Then what do you wear?", next = "x8_wear2" },
-        { text = "Selling what you'd never wear. That's very honest of you.", next = "x8_wear2" },
+        { text = "Selling what you'd never wear. That's very honest of you.", next = "BACK", reply = "Honest, sweetie? I prefer to call it discerning." },
         { text = "I'll keep my hat to myself. Something else.", next = "BACK" },
       },
     },

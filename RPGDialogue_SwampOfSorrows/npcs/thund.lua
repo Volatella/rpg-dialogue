@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "w8_mul_a", text = "The grass, friend, high as my shoulder in the summer, and the sound of the wind going through it like a herd that never stops. My mother sang to the kodo in the evenings, and I can still hear the tune if the swamp is quiet enough." } },
       choices = {
         { text = "Will you sing it for me?", next = "w8_mul2" },
-        { text = "This swamp must feel far from home.", next = "w8_mul2" },
+        { text = "This swamp must feel far from home.", next = "BACK", reply = "Far as the sky, friend. But when the swamp is quiet I can still hear my mother's tune, and that brings Mulgore a little closer." },
         { text = "The grass still grows high in Mulgore, Thund.", next = "w8_mul2", when = { race = "Tauren" } },
         { text = "Let's speak of something else, Corporal.", next = "BACK" },
       },

@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "cs_default", text = "Vargus, who needs flux and coal and glares at me when I haven't any, and the druids, who need thread for their robes and never remember their sizes. And the soldiers from both camps, who come in looking for salt and leave with whatever I've got, because there's nowhere else." } },
       choices = {
         { text = "Both camps buy from you?", next = "customers2" },
-        { text = "A monopoly in the desert. Most traders would envy you.", next = "customers2" },
+        { text = "A monopoly in the desert. Most traders would envy you.", next = "BACK", reply = "Envy me the sand in my boots, then, and the hum, and the prices." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "lv_default", text = "Hot, and sandy, and terribly quiet at night except for the hum from the hives, which you stop hearing after a month and start hearing again whenever you can't sleep. Calandrath keeps the inn, and her tea is the only thing that's ever made it bearable." } },
       choices = {
         { text = "The hum from the hives?", next = "living2" },
-        { text = "A good inn makes any place bearable.", next = "living2" },
+        { text = "A good inn makes any place bearable.", next = "BACK", reply = "It does, and Calandrath's tea makes even the hum bearable, most nights." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

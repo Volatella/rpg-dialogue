@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a bug do in a warm inn?", next = "hu_vizzie_2" },
-        { text = "Surely they're not all that bad.", next = "hu_vizzie_2" },
+        { text = "Surely they're not all that bad.", next = "BACK", reply = "Not all of them, sugar, just the ones who leave the door open." },
         { text = "Can we turn to something else, Vizzie?", next = "BACK" },
       },
     },

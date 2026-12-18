@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "w8_bb_a", text = "HAH! Brikk Keencraft hammers well enough for a goblin, Galvan will give him that, but he sells every blade the minute it's cool enough to hold. Steel needs time to settle, and in Booty Bay nobody has time for anything but money!" } },
       choices = {
         { text = "How long should steel settle, then?", next = "w8_bb2" },
-        { text = "A goblin must sell to eat, Galvan.", next = "w8_bb2" },
+        { text = "A goblin must sell to eat, Galvan.", next = "BACK", reply = "Galvan eats too, friend, but steel sold before it settles comes back cracked, with a customer attached. Patience is the cheaper meal." },
         { text = "I've trained with Brikk. He taught me fair.", next = "w8_bb2", when = { profession = "Blacksmithing" } },
         { text = "I had something else on my mind, Galvan.", next = "BACK" },
       },

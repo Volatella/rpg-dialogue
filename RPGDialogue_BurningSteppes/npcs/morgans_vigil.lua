@@ -631,7 +631,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the humans here treat you well?", next = "hu_view2" },
-        { text = "That's a sad thing to admit, Helendis.", next = "hu_view2" },
+        { text = "That's a sad thing to admit, Helendis.", next = "BACK", reply = "It is, and I mean to do better. I have begun learning their names again, one at a time." },
         { text = "Can we turn to something else, Helendis?", next = "BACK" },
       },
     },

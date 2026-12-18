@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "w8_nt_a", text = "Only near the walls, and only with a grunt beside me holding a torch and a spear. Some leaves only open after dark, but so do the eyes of the shadowmaw panthers, and they do not care that I am only kneeling." } },
       choices = {
         { text = "Which leaves open only at night?", next = "w8_nt2" },
-        { text = "You could ask a hunter to guard you.", next = "w8_nt2" },
+        { text = "You could ask a hunter to guard you.", next = "BACK", reply = "Kragg sends me his students as guards sometimes, and they learn more about stillness kneeling beside me than they ever learn from him." },
         { text = "I'm a druid. The night jungle doesn't frighten me.", next = "w8_nt2", when = { class = "DRUID" } },
         { text = "Let's speak of something else, Angrun.", next = "BACK" },
       },
@@ -238,7 +238,7 @@ P:NPC {
     x7_bay = {
       lines = { { id = "x7_bay_l", text = "Once, and never again. A goblin bought a dozen jerkins, haggled me down to the bone, and I saw them in a Booty Bay window the next week priced at three times what I asked." } },
       choices = {
-        { text = "That's just goblin trade.", next = "x7_bay2" },
+        { text = "That's just goblin trade.", next = "BACK", reply = "So the goblins tell me, while they count my coin. I keep my leather on this side of the jungle now." },
         { text = "Did you go and complain?", next = "x7_bay2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -254,7 +254,7 @@ P:NPC {
       lines = { { id = "w8_who_a", text = "The Darkspear and the shaman, because they want to move and to feel the wind, and the grunts who come back from the Mosh'Ogg mound with their mail torn open. A ripped mail shirt and a leather one beneath it is better than a ripped mail shirt alone." } },
       choices = {
         { text = "Do the trolls in camp ever complain about your work?", next = "w8_who2" },
-        { text = "So even warriors come back to you in the end.", next = "w8_who2" },
+        { text = "So even warriors come back to you in the end.", next = "BACK", reply = "They do, once the Mosh'Ogg have taught them what mail alone is worth. They grumble about the smell of the fat, and then they buy anyway." },
         { text = "I'm a shaman. Leather suits the spirits better.", next = "w8_who2", when = { class = "SHAMAN" } },
         { text = "Can we turn to something else, Hragran?", next = "BACK" },
       },
@@ -400,7 +400,7 @@ P:NPC {
       lines = { { id = "x7_fruit_l", text = "The yellow ones with thick skins, if a monkey has already bitten one; monkeys know. The red ones that grow by the river will turn your belly inside out for two days, and every new grunt eats one anyway." } },
       choices = {
         { text = "Why do they eat them, if they're warned?", next = "x7_fruit2" },
-        { text = "Monkeys as tasters. Clever.", next = "x7_fruit2" },
+        { text = "Monkeys as tasters. Clever.", next = "BACK", reply = "Cleverer than the new grunts, I will say that. A monkey never eats the red ones twice." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -417,7 +417,7 @@ P:NPC {
         { id = "x7_dead_s", when = { race = "Scourge" }, text = "You would know better than me why your people buy water and salt and never bread. I asked one once, and she said she only wanted to remember what it felt like to buy bread, and then she paid and gave it back." },
       },
       choices = {
-        { text = "That's a sad sort of custom.", next = "x7_dead2" },
+        { text = "That's a sad sort of custom.", next = "BACK", reply = "It is, and I have never sold bread to anyone who looked at it the way she did. I gave it to the next scout going south, and he came back, so perhaps it was lucky bread." },
         { text = "What did you do with the bread?", next = "x7_dead2" },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -433,7 +433,7 @@ P:NPC {
       lines = { { id = "w8_sc_a", text = "Bread, salt and a waterskin each, and a little extra for the scout who goes as far as the Booty Bay road. The ones who go south to the Mosh'Ogg mound take nothing heavy, because a scout who has to run cannot carry dinner." } },
       choices = {
         { text = "Do they all come back?", next = "w8_sc2" },
-        { text = "You worry about them like a mother.", next = "w8_sc2" },
+        { text = "You worry about them like a mother.", next = "BACK", reply = "Mudduk laughs at me for it, but he saves them a bowl too, and we both pretend not to notice." },
         { text = "Can we turn to something else, Nargatt?", next = "BACK" },
       },
     },
@@ -941,7 +941,7 @@ P:NPC {
       lines = { { id = "d6_ring_a", text = "It does speak, if you know how to hear it. Good plate rings long and clean under the hammer, and plate with a crack inside it rings dead and short, like a warrior who has been hit too many times and will not say so." } },
       choices = {
         { text = "What do you do with the dead ones?", next = "d6_ring2" },
-        { text = "So that is why you tap them twice.", next = "d6_ring2" },
+        { text = "So that is why you tap them twice.", next = "BACK", reply = "Twice, yes, because one strike can lie and two rarely do. The dead ones go back to Orgrimmar to be melted down." },
         { text = "I have another question for you, Krakk.", next = "BACK" },
       },
     },
@@ -1100,7 +1100,7 @@ P:NPC {
       lines = { { id = "w8_own_a", text = "Nothing, because I wear the jerkin I made in the first month after the camps were broken. It is ugly and it has been mended a hundred times, and it is the best thing I ever made, because I made it free." } },
       choices = {
         { text = "May I see it?", next = "w8_own2" },
-        { text = "A new one would serve you better.", next = "w8_own2" },
+        { text = "A new one would serve you better.", next = "BACK", reply = "A new one would fit better, but it would teach nothing. Every bad seam on this one is a lesson, and I teach from it still." },
         { text = "I made my first armor after the camps too.", next = "w8_own2", when = { race = "Orc" } },
         { text = "Let me take this another way, Brawn.", next = "BACK" },
       },
@@ -1137,7 +1137,7 @@ P:NPC {
     d6_skins = {
       lines = { { id = "d6_skins_a", text = "They peel the heads for trophies and sell the rest to the goblins at Booty Bay, and the goblins sell it back to us at three times the price. I have bought tiger hide that a human shot, and I have hated every stitch I put through it." } },
       choices = {
-        { text = "Good hide is good hide, whoever shot it.", next = "d6_skins2" },
+        { text = "Good hide is good hide, whoever shot it.", next = "BACK", reply = "To a goblin, maybe. To me, every stitch through it is a stitch in a human's trophy, and my hands know the difference." },
         { text = "Couldn't you hunt the tigers yourself?", next = "d6_skins2" },
         { text = "Let me ask you about something else, Brawn.", next = "BACK" },
       },
@@ -1279,7 +1279,7 @@ P:NPC {
       lines = { { id = "w8_cau_a", text = "Downstairs it's all rope sellers and the odd tailor, pal, and they hate me, because every time something goes pop up here the dust comes down on their stock. I've got an arrangement where I pay for the dust, which I call rent and they call blackmail." } },
       choices = {
         { text = "Has anything ever come through the floor?", next = "w8_cau2" },
-        { text = "Maybe you should move somewhere with fewer neighbours.", next = "w8_cau2" },
+        { text = "Maybe you should move somewhere with fewer neighbours.", next = "BACK", reply = "And leave the best view of the bay? I'll keep my neighbours, friend, and a bucket under the bench for whatever comes through the floor." },
         { text = "I'm an alchemist too. What's your worst explosion?", next = "w8_cau2", when = { profession = "Alchemy" } },
         { text = "Let's speak of something else, Jaxin.", next = "BACK" },
       },
@@ -1457,8 +1457,8 @@ P:NPC {
     w8_turn = {
       lines = { { id = "w8_turn_a", text = "Many, and I'll do it again. A gnome came last season with a breastplate so pretty it belonged on a wall, and when I struck it with my hammer it cracked across the middle, so I sent him home to learn the difference." } },
       choices = {
-        { text = "That's harsh for one mistake.", next = "w8_turn2", fx = { align = { order = -1 } } },
-        { text = "Good. Armor that cracks gets people killed.", next = "w8_turn2", fx = { align = { order = 1 } } },
+        { text = "That's harsh for one mistake.", next = "w8_turn2", reply = "Harsh, maybe, but a gnome learns more from a cracked breastplate than from a kind word, and this one did learn.", fx = { align = { order = -1 } } },
+        { text = "Good. Armor that cracks gets people killed.", next = "w8_turn2", reply = "That's the whole of it, and to his credit, the gnome took the lesson to heart.", fx = { align = { order = 1 } } },
         { text = "Did he come back?", next = "w8_turn2" },
         { text = "Let me ask you about something else, McGavan.", next = "BACK" },
       },
@@ -1807,7 +1807,7 @@ P:NPC {
       lines = { { id = "w8_pay_a", text = "In a manner of speaking, friend, they pay me by not throwing me overboard, which I consider very generous wages. Now and then a captain tosses me a coin after a good raid, and I keep every one of them in my boot for the day I run." } },
       choices = {
         { text = "How many coins have you saved?", next = "w8_pay2" },
-        { text = "That's not wages, that's slavery.", next = "w8_pay2" },
+        { text = "That's not wages, that's slavery.", next = "BACK", reply = "Don't say that word near the deck, please, they don't like it. They call it wages, and I call it wages, and I keep saving every coin I can." },
         { text = "I had something else on my mind, Crosby.", next = "BACK" },
       },
     },
@@ -1982,7 +1982,7 @@ P:NPC {
       lines = { { id = "w8_nes_a", text = "Oh, regularly, and they're my best customers for shot and powder, though they keep asking me to make their rifles quieter, which defeats the whole charm of a rifle! Old Hemet himself came up once and talked about panthers for two hours, and I took notes." } },
       choices = {
         { text = "What did you learn about panthers?", next = "w8_nes2" },
-        { text = "A quieter rifle sounds useful to me.", next = "w8_nes2" },
+        { text = "A quieter rifle sounds useful to me.", next = "BACK", reply = "Useful to you, maybe, but every quiet rifle I've built has either exploded or refused to fire. Panthers were the easier study." },
         { text = "I could build a silencer for their rifles.", next = "w8_nes2", when = { profession = "Engineering" } },
         { text = "I'd like to talk about something else, Knaz.", next = "BACK" },
       },
@@ -2020,7 +2020,7 @@ P:NPC {
       lines = { { id = "d6_lift_a", text = "A rope, a pulley and a counterweight of my own design, which works eighty-seven percent of the time! Gnaz sends crates up from Booty Bay with whoever's going this way, and the thirteen percent of crates that fall are mostly tinned fish, which bounces." } },
       choices = {
         { text = "Who buys from you way out here?", next = "d6_lift2" },
-        { text = "Eighty-seven percent isn't a number I'd trust.", next = "d6_lift2" },
+        { text = "Eighty-seven percent isn't a number I'd trust.", next = "BACK", reply = "Then don't trust it, friend, trust the other thirteen percent, because that's the part that gets you up the hill in a hurry!" },
         { text = "I'd like to talk about something else, Knaz.", next = "BACK" },
       },
     },
@@ -2162,7 +2162,7 @@ P:NPC {
       lines = { { id = "w8_feed_a", text = "Sergeant Yohwa, without a doubt, because she eats standing up, finishes before the bowl's cool, and tells me exactly what was wrong with it. Then she comes back for seconds, which is the only compliment I've had out of her in three years." } },
       choices = {
         { text = "That sounds like respect, in its way.", next = "w8_feed2" },
-        { text = "Maybe the stew really is that bad.", next = "w8_feed2" },
+        { text = "Maybe the stew really is that bad.", next = "BACK", reply = "Bad? The stew's the only thing in this camp that's never deserted, friend. The lads grumble, and then they hold out their bowls." },
         { text = "I cook too. Any tricks for jungle meat?", next = "w8_feed2", when = { profession = "Cooking" } },
         { text = "I have another question for you, Corporal.", next = "BACK" },
       },
@@ -2182,7 +2182,7 @@ P:NPC {
       lines = { { id = "d6_kurzen_a", text = "We came south with him to fight the trolls, and somewhere in the jungle he stopped being the man who'd led us. He started talking of an empire of his own, and the men who stayed with him started looking at us like strangers, so we walked out with Lieutenant Doren and made this camp." } },
       choices = {
         { text = "Can Kurzen's men still be saved?", next = "d6_kurzen2" },
-        { text = "You did right to walk away.", next = "d6_kurzen2" },
+        { text = "You did right to walk away.", next = "BACK", reply = "I tell myself so most nights. Some of the men over the hill shared my fire for years, though, and I'd like to believe they can be brought back." },
         { text = "Can we turn to something else, Corporal?", next = "BACK" },
       },
     },

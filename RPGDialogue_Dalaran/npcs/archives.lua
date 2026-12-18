@@ -467,7 +467,7 @@ P:NPC {
       lines = { { id = "w8_tr_a", text = "A door, as it happens, or the lintel of one, carried up from the ruins under the old city in three pieces. It says 'enter and be welcome', and below that, in a smaller and later hand, 'unless you are Harlan', and I have been laughing about it for a week." } },
       choices = {
         { text = "Who was Harlan?", next = "w8_tr2" },
-        { text = "A ghost who laughs. That's a surprise.", next = "w8_tr2" },
+        { text = "A ghost who laughs. That's a surprise.", next = "BACK", reply = "Is it? We have outlived most of what made us solemn, mortal, so we laugh rather often." },
         { text = "I'm a mage. Can you show me the script?", next = "w8_tr2", when = { class = "MAGE" } },
         { text = "Let's speak of something else, Ranath.", next = "BACK" },
       },

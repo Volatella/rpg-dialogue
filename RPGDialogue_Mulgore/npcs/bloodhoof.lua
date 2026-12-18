@@ -180,10 +180,16 @@ P:NPC {
           text = "I know them mostly from the braves' stories, and those stories are about Northwatch soldiers raiding the Gold Road. My father fought beside humans at Hyjal, though, so I try to remember that the stories only tell me about the worst of them." },
       },
       choices = {
-        { text = "Do you think the peace with Theramore will hold?", next = "hu_baine_2" },
+        { text = "Do you think the peace with Theramore will hold?", next = "sa_peace" },
         { text = "What would you do about Northwatch?", next = "hu_baine_2" },
         { text = "Let me ask you about something else, Baine.", next = "BACK" },
       },
+    },
+    sa_peace = {
+      lines = {
+        { id = "sa_peace_a", text = "I hope so. Proudmoore has kept her word to Thrall so far, and my father says a treaty holds only as long as the people at its edges want it to, which is the hard part." },
+      },
+      choices = { { text = "Let's hope they do.", next = "BACK" } },
     },
     hu_baine_2 = {
       big = true,

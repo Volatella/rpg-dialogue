@@ -46,7 +46,7 @@ P:NPC {
       },
       choices = {
         { text = "Have the League tried to wake him?", next = "x6_guardian2" },
-        { text = "Wise to leave him sleeping.", next = "x6_guardian2" },
+        { text = "Wise to leave him sleeping.", next = "BACK", reply = "Wise, yes, and nobody has ever accused the League of wisdom. They've tried everything short of knocking." },
       },
     },
     x6_guardian2 = {
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "w8_eat_a", text = "Whatever I carry in from Kargath or the dwarven camp at the dig, and dried fruit, and a great deal of tea. The League's cooks leave a pot out by the entrance some nights, and I pretend it's for the troggs and take it anyway." } },
       choices = {
         { text = "Do the League know you take it?", next = "w8_eat2" },
-        { text = "You could just ask them for a meal.", next = "w8_eat2" },
+        { text = "You could just ask them for a meal.", next = "BACK", reply = "If I asked, they'd want conversation with it, and I've come a long way to avoid conversation." },
         { text = "I had something else on my mind, Annora.", next = "BACK" },
       },
     },

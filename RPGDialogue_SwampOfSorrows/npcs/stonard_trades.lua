@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "Are wind riders hard to handle?", next = "x8_wind2" },
-        { text = "So you and Breyk share the beasts between you.", next = "x8_wind2" },
+        { text = "So you and Breyk share the beasts between you.", next = "BACK", reply = "Share is a kind word for it. Breyk keeps them and I mend their feet, and the beasts decide for themselves which of us they'll bite." },
         { text = "I'll leave the wind riders to Breyk. Something else.", next = "BACK" },
       },
     },
@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "What if it won't let me near the wound?", next = "x8_hurt2" },
-        { text = "Beasts first, then yourself. That's sound.", next = "x8_hurt2" },
+        { text = "Beasts first, then yourself. That's sound.", next = "BACK", reply = "It is, though the beast won't always thank you for it. If it won't let you near the wound, sit with it and say nothing until it does." },
       },
     },
     x8_hurt2 = {
@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "w8_trbl_a", text = "A wolf from the Frostwolf lands, brought down by a hunter who went south into the Blasted Lands and hasn't come back for it. He hates the wet, he hates the frogs, and he howls every night at a moon he can't see through the mist." } },
       choices = {
         { text = "Will the hunter come back?", next = "w8_trbl2" },
-        { text = "Poor beast.", next = "w8_trbl2" },
+        { text = "Poor beast.", next = "BACK", reply = "Poor beast indeed. I feed him as though his hunter will come back, because a beast knows when you've given up on its master." },
         { text = "I'm a hunter. Would he come with me?", next = "w8_trbl2", when = { class = "HUNTER" } },
         { text = "I had something else on my mind, Hekkru.", next = "BACK" },
       },
@@ -474,7 +474,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they fear in the pass?", next = "ban_car2" },
-        { text = "I've driven that road myself.", next = "ban_car2", when = { faction = "Horde", minLevel = 35 } },
+        { text = "I've driven that road myself.", next = "BACK", reply = "Then you've felt the silence in that pass, which is worse than any ambush. Every driver has a story about it, and none of them will tell it twice.", when = { faction = "Horde", minLevel = 35 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

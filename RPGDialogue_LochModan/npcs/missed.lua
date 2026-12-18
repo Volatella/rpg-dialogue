@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "Daryl the Bold? Has he tamed anything?", next = "x6_lodge2" },
-        { text = "Marek sounds like a good master.", next = "x6_lodge2" },
+        { text = "Marek sounds like a good master.", next = "BACK", reply = "The best on the Loch, an' the beasts think so too." },
       },
     },
     x6_lodge2 = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "What is it a hunter has that others don't?", next = "x6_anyone2" },
-        { text = "Then beasts have better judgement than most.", next = "x6_anyone2" },
+        { text = "Then beasts have better judgement than most.", next = "BACK", reply = "Better than most dwarves I know, an' I've met a few." },
       },
     },
     x6_anyone2 = {
@@ -732,7 +732,7 @@ P:NPC {
       },
       choices = {
         { text = "What would you like to do?", next = "db_like" },
-        { text = "I'm a dwarf. We find our trade eventually.", next = "db_like", when = { race = "Dwarf" } },
+        { text = "I'm a dwarf. We find our trade eventually.", next = "BACK", reply = "Aye, an' I hope mine finds me before Vrok does.", when = { race = "Dwarf" } },
       },
     },
     db_like = {

@@ -282,8 +282,8 @@ P:NPC {
       big = true,
       lines = { { id = "da_default", text = "He said it was very special and I had to be careful, and I wasn't careful. Mama says I should tell him the truth, but Shawn says I could just not say anything and maybe he won't notice." } },
       choices = {
-        { text = "Tell him the truth. He'll forgive you.", next = "da_more", fx = { align = { honor = 1 } } },
-        { text = "Don't say anything. We'll find it first.", next = "da_more", fx = { align = { honor = -1 } } },
+        { text = "Tell him the truth. It's only a necklace; he'll forgive you.", next = "da_more", fx = { align = { honor = 1 } } },
+        { text = "Don't say anything. It's only a necklace, and we'll find it first.", next = "da_more", fx = { align = { honor = -1 } } },
         { text = "What makes it special?", next = "da_more" },
       },
     },
@@ -412,8 +412,8 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "Somebody's got to keep the fish honest. The lake doesn't care about orcs or gnolls or broken bridges, and it's quiet out there. The marshal says every man should be on the wall." } },
       choices = {
-        { text = "The marshal's right. Lakeshire needs every man.", next = "wh_more", fx = { align = { order = 1 } } },
-        { text = "A man's time is his own. Fish on.", next = "wh_more", fx = { align = { order = -1 } } },
+        { text = "The marshal's right. Lakeshire needs every man, with murlocs this close.", next = "wh_more", fx = { align = { order = 1 } } },
+        { text = "A man's time is his own. Fish on, murlocs or not.", next = "wh_more", fx = { align = { order = -1 } } },
         { text = "Do the murlocs bother you?", next = "wh_more" },
       },
     },

@@ -185,7 +185,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Northwatch really take your cargo?", next = "hu_gazlowe_2" },
-        { text = "Do humans trust a goblin port at all?", next = "hu_gazlowe_2" },
+        { text = "Does Theramore do anything about Northwatch?", next = "hu_gazlowe_2" },
         { text = "I had something else on my mind, Gazlowe.", next = "BACK" },
       },
     },

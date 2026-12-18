@@ -35,7 +35,7 @@ P:NPC {
       },
       choices = {
         { text = "Your hands shake?", next = "x8_axe2" },
-        { text = "An axe sharpened by grief cuts true.", next = "x8_axe2" },
+        { text = "An axe sharpened by grief cuts true.", next = "BACK", reply = "It cuts, and while it moves I am a warrior. When it rests, I am only a man whose mate is in a spider's den." },
         { text = "Keep the edge keen. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Can't the druids drive the goblins out?", next = "x8_talon2" },
-        { text = "Watching from above must be its own kind of torment.", next = "x8_talon2" },
+        { text = "Watching from above must be its own kind of torment.", next = "BACK", reply = "It is, and the druids send what they see to the council, and the council counsels patience while the trees go down." },
       },
     },
     x8_talon2 = {

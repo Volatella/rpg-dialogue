@@ -46,7 +46,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the satyrs ever attack?", next = "x8_prowl2" },
-        { text = "You grieve for an enemy. That's a rare thing.", next = "x8_prowl2" },
+        { text = "You grieve for an enemy. That's a rare thing.", next = "BACK", reply = "They were not always enemies, young one. The Earth Mother asks us to remember what a thing was, not only what it became." },
       },
     },
     x8_prowl2 = {
@@ -282,7 +282,7 @@ P:NPC {
       lines = { { id = "bf_default", text = "It was the northern reach of Ashenvale, and no one thought to call it anything else. The great trees stood shoulder to shoulder from the mountains to the sea, and the moonwells along its paths shone so brightly that travellers needed no torch at night." } },
       choices = {
         { text = "Were there towns here?", next = "before2" },
-        { text = "It's hard to picture, looking at it now.", next = "before2" },
+        { text = "It's hard to picture, looking at it now.", next = "BACK", reply = "It is, child, and I have stopped trying to picture it. I remember it instead, which hurts less." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -322,7 +322,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you see her, at the festival?", next = "w_love2" },
-        { text = "I'm sorry.", next = "w_love2" },
+        { text = "I'm sorry.", next = "BACK", reply = "Thank you, child. It was a long time ago, though it never feels so at the festival." },
       },
     },
     w_love2 = {
@@ -464,7 +464,7 @@ P:NPC {
       },
       choices = {
         { text = "What word did he get most wrong?", next = "w_trey2" },
-        { text = "He sounds like a good friend.", next = "w_trey2" },
+        { text = "He sounds like a good friend.", next = "BACK", reply = "He was the best one I had. I just never told him so, because he'd never have let me forget it." },
       },
     },
     w_trey2 = {

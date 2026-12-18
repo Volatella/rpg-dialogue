@@ -1899,7 +1899,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you like the work?", next = "d2_brill2" },
-        { text = "Dillinger sounds like a charmer.", next = "d2_brill2" },
+        { text = "Dillinger sounds like a charmer.", next = "BACK", reply = "He's a charmer the way a grave is a bed, friend. I like the walking with him, though, because it's quiet and nobody's looking at me." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1918,7 +1918,7 @@ P:NPC {
       },
       choices = {
         { text = "What were the Crusade doing there?", next = "d2_vale2" },
-        { text = "I'd not go in without a torch.", next = "d2_vale2" },
+        { text = "I'd not go in without a torch.", next = "BACK", reply = "Wise, though a torch near those webs brings everything with eight legs to look at you." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

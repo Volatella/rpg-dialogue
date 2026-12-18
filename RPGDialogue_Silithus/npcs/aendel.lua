@@ -59,7 +59,7 @@ P:NPC {
       lines = { { id = "w9_beetle_d", text = "They have been my only company for most of the years since Southwind fell. They eat the old leather in the corners, which I resented at first, and now I find I rather like hearing them work while I do." } },
       choices = {
         { text = "Don't they damage your work?", next = "w9_beetle2" },
-        { text = "You could ask the druids to clear them out.", next = "w9_beetle2" },
+        { text = "You could ask the druids to clear them out.", next = "BACK", reply = "The druids have offered, but the dead should not be choosy about their neighbours." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -96,7 +96,7 @@ P:NPC {
     chitin = {
       lines = { { id = "c_default", text = "I have had a long time to watch the silithid, and much of their deadliness is in their shells: light and very strong. Worked properly, it sits on leather like a second hide, and the creatures would hate to know it." } },
       choices = {
-        { text = "Wearing the enemy's shell seems wrong.", next = "chitin_stance" },
+        { text = "It seems wrong to wear their shells. How do you work it?", next = "chitin_stance" },
         { text = "How do you work it?", next = "chitin_stance" },
       },
     },
@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "hd_default", text = "Far, and not far at all. When I lived, there was no Hold, only the sands and our watchtowers. Now the druids have built walls where the Sentinels once stood, and I find I am glad of them. They watch the Scarab Wall as we did, and with less hope of being left in peace." } },
       choices = {
         { text = "What lies behind the Scarab Wall?", next = "hold2" },
-        { text = "The Circle seems determined to stay.", next = "hold2" },
+        { text = "The Circle seems determined to stay.", next = "BACK", reply = "They are, and I think they know something they have not told the rest of us." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

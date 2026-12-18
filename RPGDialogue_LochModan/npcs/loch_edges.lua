@@ -77,7 +77,7 @@ P:NPC {
         { id = "wd_bait_1", text = "Worms from the mud by the dam, an' I'll no' say more than that. The trout in the loch are fussy beasts, an' they'll turn their noses up at anythin' that's no' wriggled its last within the hour." },
       },
       choices = {
-        { text = "Fresh worms for fussy trout. Got it.", next = "wd_trout" },
+        { text = "Fresh worms for fussy trout. Got it.", next = "BACK", reply = "Aye, an' dinnae let them dry out, or the trout'll laugh at ye." },
         { text = "I fish. What else works?", next = "wd_trout", when = { profession = "Fishing" } },
         { text = "Worms from the dam. I'll dig some.", next = "BACK" },
       },
@@ -326,7 +326,7 @@ P:NPC {
         { id = "kd_fish_1", text = "When I've the time, which is never, so I fish on the day after the market, an' I catch more than Warg on those days, which he blames on luck. The trick is patience, an' I've got that for fish if no' for people." },
       },
       choices = {
-        { text = "Patience for fish and not people. Fair.", next = "kd_people" },
+        { text = "Patience for fish and not people. Fair.", next = "BACK", reply = "Fair, an' honest. Fish dinnae haggle." },
         { text = "I'm a fisher. Where should I cast?", next = "kd_people", when = { profession = "Fishing" } },
       },
     },
@@ -498,6 +498,12 @@ P:NPC {
         { text = "I'll take the long way.", next = "BACK", fx = { trait = { patient = 1 } } },
       },
     },
+    sa_thorius = {
+      lines = {
+        { id = "sa_thorius_a", text = "He'll read my proof, grumble that I lost a good axe, an' hand ye the key tae this gate. Thorius is a stickler, but once a deed's done he keeps his word." },
+      },
+      choices = { { text = "Then I'll go and see him.", next = "BACK" } },
+    },
     route_key = {
       lines = {
         { id = "rk_default", text = "There's a key, aye, an' Curator Thorius keeps it in Ironforge, an' he doesnae hand it out tae anyone who asks. Do somethin' worth tellin' him about first, an' then we'll see." },
@@ -576,7 +582,7 @@ P:NPC {
       choices = {
         { text = "Keep the axe head. You earned it first.", next = "BACK", reply = "I will, then, an' I'll hang it over this gate for the sergeant tae see. Thank ye, truly.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I did the killing. The horn's my trophy.", next = "BACK", reply = "Yer trophy, aye, an' ye earned it fair. I'll only ask ye tae tell folk where the axe head came from.", fx = { align = { honor = -1 } } },
-        { text = "What will Thorius do?", next = "route_key" },
+        { text = "What will Thorius do?", next = "sa_thorius" },
       },
     },
 

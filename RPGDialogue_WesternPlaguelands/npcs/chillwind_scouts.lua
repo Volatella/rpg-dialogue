@@ -231,7 +231,7 @@ P:NPC {
       lines = { { id = "ait_1", text = "Ha! Ye've a sharp eye. I'm no' a soldier, I'm a dealer in fine things, bows an' blades an' the odd clockwork toy, an' I go where the rumours of good craft take me." } },
       choices = {
         { text = "Does Valorfist mind a trader in his camp?", next = "ai_trade2" },
-        { text = "Dealers usually stay where it's safe.", next = "ai_trade2" },
+        { text = "Dealers usually stay where it's safe.", next = "BACK", reply = "Safe doesnae sell much, friend. The best trade's where the Scarlets drop their goods, so here I am, keepin' out o' Valorfist's sight." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -284,7 +284,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to it?", next = "w9_finest2" },
-        { text = "You sound more trader than soldier.", next = "w9_finest2" },
+        { text = "You sound more trader than soldier.", next = "BACK", reply = "Both, an' I was a better trader than I ever was a soldier. Fine things never stay where ye leave 'em, which is why I'm after these Scarlet ones." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

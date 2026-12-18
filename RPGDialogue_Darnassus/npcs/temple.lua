@@ -1741,7 +1741,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Highguard pray too?", next = "w_moon2" },
-        { text = "It must be beautiful.", next = "w_moon2" },
+        { text = "It must be beautiful.", next = "BACK", reply = "It is the most beautiful hour in Darnassus, and I have only ever seen it from the door. That is the price of the watch." },
       },
     },
     w_moon2 = {

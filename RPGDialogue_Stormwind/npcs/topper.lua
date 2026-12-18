@@ -296,8 +296,8 @@ P:NPC {
       big = true,
       lines = { { id = "fl_default", key = true, text = "I write to her every Winter Veil, friend, a good long letter, and I keep them all in my coat, because I've never once had anything good to put in one. Six letters, and each one says I'm doing very well in the city." } },
       choices = {
-        { text = "Send them anyway. She'd rather have the truth than nothing.", next = "f_letter_read", fx = { affinity = 2, align = { honor = 1 }, letter = "topper_true_letter" } },
-        { text = "Keep them. Some things are kinder left unsaid.", next = "f_letter_read", fx = { align = { honor = -1 } } },
+        { text = "Send them, Topper; she'd rather have the truth. Read me one.", next = "f_letter_read", fx = { affinity = 2, align = { honor = 1 }, letter = "topper_true_letter" } },
+        { text = "Keep them, then; some things are kinder unsaid. Read me one.", next = "f_letter_read", fx = { align = { honor = -1 } } },
         { text = "Would you read me one?", next = "f_letter_read" },
       },
     },
@@ -598,8 +598,16 @@ P:NPC {
     s_llane = {
       lines = { { id = "sl_default", text = "At the Goldshire harvest fair, friend, the summer before the orcs. King Llane rode through on a white horse and stopped at my father's stall and bought a turnip, and he said, 'That's a fine turnip, young man,' and I've not been so proud of anything since." } },
       choices = {
-        { text = "Is that true?", next = "s_llane2" },
+        { text = "Is that true?", next = "sa_true" },
         { text = "What was he like?", next = "s_llane2" },
+      },
+    },
+    sa_true = {
+      lines = {
+        { id = "sa_true_1", text = "Every word, friend, and the turnip's the truest part of it. I've told it so often that the horse gets whiter every year, but the turnip never changes." },
+      },
+      choices = {
+        { text = "Then I'll believe the turnip.", next = "BACK" },
       },
     },
     s_llane2 = {
@@ -738,7 +746,7 @@ P:NPC {
         { id = "do_canal", when = { origin = "human_canal_pickpocket" }, text = "You'd know, friend, you were one of them. They still steal my hat on Mondays and bring it back on Tuesdays with something in it, and I've decided that's a kind of rent." },
       },
       choices = {
-        { text = "They sound like good children.", next = "d_orphans2" },
+        { text = "They sound like good children.", next = "BACK", reply = "The best in the city, friend, and the worst behaved. I'd not trade a single one of them." },
         { text = "A live frog?", next = "d_orphans2" },
       },
     },
@@ -834,7 +842,7 @@ P:NPC {
       },
       choices = {
         { text = "It's never too late to go home, Topper.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
-        { text = "What gate?", next = "farm" },
+        { text = "The gate on your farm? What happened there?", next = "farm" },
       },
     },
     n_stockade = {
@@ -867,7 +875,7 @@ P:NPC {
     n_redridge2 = {
       lines = { { id = "nr2_default", text = "Thank you, friend, really, thank you. If you're ever through Lakeshire and you see a grey-haired woman beating a rug as if it owes her money, that's my Elsie, and you can tell her the city's been kind to me." } },
       choices = {
-        { text = "And has it been kind to you?", next = "farm" },
+        { text = "And what really happened to your farm?", next = "farm" },
         { text = "I'll look for her.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
       },
     },
@@ -922,7 +930,7 @@ P:NPC {
     asks_lost = {
       lines = { { id = "asl_default", text = "Aren't we all, friend? I lost forty acres and a wife and a good hat, and I'm still looking for all three in the bottom of my cup. I hope yours is easier to find than mine." } },
       choices = {
-        { text = "A wife? You've never mentioned a wife.", next = "s_murloc_elsie" },
+        { text = "A wife? You've never mentioned a wife.", next = "BACK", reply = "I did, friend, and I'd rather not say more. That story costs more than a copper." },
         { text = "I hope so too, Topper.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -969,7 +977,7 @@ P:NPC {
       choices = {
         { text = "I'll ask. They should answer for it.", next = "BACK", reply = "You'd do that for me? Then you're a rarer sort of noble than I've met, friend, and I'll believe it when I see the rent man blush.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "My family kept its bargains. The land's still theirs.", next = "BACK", reply = "I'm sure they kept every bargain they wrote, friend. It's only that they wrote all the bargains.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "What was the seal like?", next = "f_wager_lord" },
+        { text = "Which lord did the rent man answer to?", next = "f_wager_lord" },
       },
     },
     o_mason = {
@@ -1050,7 +1058,7 @@ P:NPC {
       lines = { { id = "kg_default", text = "I like them, friend, more than I thought I would, because they lost more than any of us and they're still tinkering. One built me a stove that blew up, and I think of him every time I'm cold, which is fondly, mostly." } },
       choices = {
         { text = "That's very like us. Something else.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Tell me about this stove.", next = "d_gnomes" },
+        { text = "Tell me about this stove.", next = "BACK", reply = "It was a pot and a lamp, friend, and it kept me warm a week before it went off like a cannon. Best week of the winter." },
       },
     },
     k_nelf = {
@@ -1149,8 +1157,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not much frightens me anymore, friend, after losing the farm and sleeping out here through a Stormwind winter. I'll say this for your {pet}, it gives off more warmth than my blanket, so if you're stopping a while, I'd not mind it standing a touch closer." },
       },
       choices = {
-        { text = "Here's a coin for you, Topper, and nothing for my little friend.", next = "xlock2", fx = { align = { light = 1 } } },
-        { text = "My little friend needs feeding more than you do, Topper.", next = "xlock2", fx = { align = { light = -1 } } },
+        { text = "Here's a coin, Topper. Never take a bargain from my little friend.", next = "xlock2", fx = { align = { light = 1 } } },
+        { text = "My little friend eats first. Don't make it any bargains, Topper.", next = "xlock2", fx = { align = { light = -1 } } },
         { text = "Has anyone like me ever offered you a bargain, Topper?", next = "xlock2" },
       },
     },
@@ -1228,7 +1236,7 @@ P:NPC {
       choices = {
         { text = "A farm's beasts deserve protecting from the foxes.", next = "xhunt2", fx = { align = { order = 1 } } },
         { text = "The fox is only doing what it was made to do.", next = "xhunt2", fx = { align = { order = -1 } } },
-        { text = "Your wife? Tell me about her.", next = "s_murloc_elsie" },
+        { text = "Your wife? Tell me about her.", next = "BACK", reply = "Another time, friend. That story costs more than a copper, and I'm not ready to pay it." },
         { text = "Were you ever a good shot yourself?", next = "xhunt2" },
       },
     },

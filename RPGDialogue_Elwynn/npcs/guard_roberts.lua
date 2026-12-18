@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "d6_lake_a", text = "Murlocs, on the east shore, more of them every month and louder with it. You can hear them at night if the wind's right, gurgling at each other like a kettle with opinions, and the fishermen won't set nets past the middle anymore." } },
       choices = {
         { text = "What do the murlocs want?", next = "d6_lake2" },
-        { text = "A kettle with opinions. That's apt.", next = "d6_lake2" },
+        { text = "A kettle with opinions. That's apt.", next = "BACK", reply = "Apt and loud. Jason Mathers on the pier will tell you all about them, at length, if you buy a fish first." },
         { text = "Let's leave the murlocs.", next = "BACK" },
       },
     },

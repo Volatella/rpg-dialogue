@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "What did he want for it?", next = "w9_gift2" },
-        { text = "The Horde was desperate.", next = "w9_gift2" },
+        { text = "The Horde was desperate.", next = "BACK", reply = "Desperate enough to deal with a dragon, which is as desperate as anyone gets." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

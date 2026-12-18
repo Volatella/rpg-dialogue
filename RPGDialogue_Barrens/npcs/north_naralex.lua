@@ -138,7 +138,7 @@ P:NPC {
       lines = { { id = "oa_default", text = "They have. The Lushwater, the Stagnant Oasis and the Forgotten Pools all drink from the same water that runs under these caverns, and when Naralex's dream turned, it reached up through the ground to them. Tonga Runetotem at the Crossroads has been studying the plants that grow there." } },
       choices = {
         { text = "Can the oases be saved, if the caverns can't?", next = "oases2" },
-        { text = "So the whole Barrens drinks from his nightmare.", next = "oases2" },
+        { text = "So the whole Barrens drinks from his nightmare.", next = "BACK", reply = "Every beast and every herd. Wake Naralex and the water might run clean; leave him, and the green keeps creeping." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

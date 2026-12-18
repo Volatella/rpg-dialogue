@@ -657,7 +657,7 @@ P:NPC {
       lines = { { id = "w9_pir_d", text = "They do not see me, which is the same thing as peace. I watch their ships come and go along the coast, and I hear them sing badly in the night, and sometimes their dead come to rest in the water near my den." } },
       choices = {
         { text = "What do you do with their dead?", next = "w9_pir2" },
-        { text = "They'd kill you if they saw you.", next = "w9_pir2" },
+        { text = "They'd kill you if they saw you.", next = "BACK", reply = "They would, land-dweller, so I make sure they never do." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1049,7 +1049,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever speak with you?", next = "x8_drag2" },
-        { text = "Dragons who guard time. That's beyond me.", next = "x8_drag2" },
+        { text = "Dragons who guard time. That's beyond me.", next = "BACK", reply = "It is beyond us all, child, and perhaps that is the point." },
         { text = "Leave them their caverns. Something else, Elder.", next = "BACK" },
       },
     },
@@ -1227,7 +1227,7 @@ P:NPC {
       },
       choices = {
         { text = "What did it tell you?", next = "x8_watch2" },
-        { text = "A titan record that won't talk. Frustrating.", next = "x8_watch2" },
+        { text = "A titan record that won't talk. Frustrating.", next = "BACK", reply = "Frustratin' doesnae cover it. It talks plenty, just never about what I ask." },
         { text = "Leave it tae its silence. Something else.", next = "BACK" },
       },
     },
@@ -1245,7 +1245,7 @@ P:NPC {
       },
       choices = {
         { text = "Lizard?", next = "x8_food2" },
-        { text = "A boot told a sad story. Very precise.", next = "x8_food2" },
+        { text = "A boot told a sad story. Very precise.", next = "BACK", reply = "Precise is the League's way, an' the boot deserved a proper record." },
       },
     },
     x8_food2 = {
@@ -1319,7 +1319,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you found anything in the glyphs?", next = "w9_book2" },
-        { text = "You could just be drawing sand.", next = "w9_book2" },
+        { text = "You could just be drawing sand.", next = "BACK", reply = "Sand doesnae carve itself intae glyphs, friend, though it does its best tae hide them." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1445,7 +1445,7 @@ P:NPC {
       lines = { { id = "w9_dept_d", text = "Oh, pal, you don't want the whole directory. There's Collections, which is me with less charm, Acquisitions, which is pirates with paperwork, and Insurance, which takes your money for a disaster and then explains why your disaster doesn't count." } },
       choices = {
         { text = "And which department is worst?", next = "w9_dept2" },
-        { text = "It all sounds like the same racket.", next = "w9_dept2" },
+        { text = "It all sounds like the same racket.", next = "BACK", reply = "Same racket, different letterhead, pal. That's how the Cartel stays honest." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1579,7 +1579,7 @@ P:NPC {
       lines = { { id = "w9_inv_d", text = "Sharp eyes. It belongs to the water seller, who left it on the counter of the inn last week, and it says he owes the Cartel more than he'll ever admit to his customers. I keep it because it's useful, and because it makes a better fan than anything I'd pay for." } },
       choices = {
         { text = "What will you do with it?", next = "w9_inv2" },
-        { text = "That's blackmail, Quinn.", next = "w9_inv2" },
+        { text = "That's blackmail, Quinn.", next = "BACK", reply = "Blackmail's such an ugly word, honey. I call it leverage." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

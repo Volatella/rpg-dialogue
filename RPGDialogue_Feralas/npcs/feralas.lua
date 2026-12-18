@@ -56,9 +56,15 @@ P:NPC {
       },
       choices = {
         { text = "Have you spoken to Proudmoore about it?", next = "hu_view2" },
-        { text = "Respect and resentment, both at once, General?", next = "hu_view2" },
+        { text = "Respect and resentment, both at once, General?", next = "sa_both" },
         { text = "I had something else on my mind, General.", next = "BACK" },
       },
+    },
+    sa_both = {
+      lines = {
+        { id = "sa_both_a", text = "Both, and I see no contradiction in it. A sentinel can honour a brave soldier and still bar the road to her settlers, and I have done each of those in the same week." },
+      },
+      choices = { { text = "I understand, General.", next = "BACK" } },
     },
     hu_view2 = {
       big = true,

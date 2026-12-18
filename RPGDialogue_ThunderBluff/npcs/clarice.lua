@@ -36,7 +36,7 @@ P:NPC {
     x7_pools = {
       lines = { { id = "x7_pools_l", text = "There are, and I visit them about as often as I visited my in-laws. Apothecary Zamah keeps asking whether I'd like to be useful, and Birgitte Cranston keeps offering to open a portal home, as if I had one." } },
       choices = {
-        { text = "They might only be trying to be kind.", next = "x7_pools2" },
+        { text = "They might only be trying to be kind.", next = "BACK", reply = "Kindness is how the Royal Apothecary Society began too, right before it handed me a vial. This life I'd like to spend being useless to everyone, thank you." },
         { text = "Is being useful so terrible?", next = "x7_pools2" },
         { text = "Never mind the Pools.", next = "BACK" },
       },

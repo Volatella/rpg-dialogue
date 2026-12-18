@@ -495,7 +495,7 @@ P:NPC {
       lines = { { id = "w8_hab_a", text = "Watching their own blade instead of their enemy's shoulders, because they think a sword is the interesting part. The shoulders tell you everything, and the sword only tells you what you should have seen a heartbeat earlier." } },
       choices = {
         { text = "How do you break them of it?", next = "w8_hab2" },
-        { text = "That sounds like an old soldier's lesson.", next = "w8_hab2" },
+        { text = "That sounds like an old soldier's lesson.", next = "BACK", reply = "It is, and I learned it the hard way so they won't have to." },
         { text = "I'm a warrior. I watch the hips, not the shoulders.", next = "w8_hab2", when = { class = "WARRIOR" } },
         { text = "Let me take this another way, Blademaster.", next = "BACK" },
       },
@@ -688,7 +688,7 @@ P:NPC {
       lines = { { id = "w8_trk_a", text = "The vuldren, because they don't leave tracks; they glide, and the wind takes their scent away the moment they lift. You track a vuldren by watching what the smaller birds do, and that takes patience most young hunters haven't got." } },
       choices = {
         { text = "What do the smaller birds do?", next = "w8_trk2" },
-        { text = "Patience is the hunter's real weapon.", next = "w8_trk2" },
+        { text = "Patience is the hunter's real weapon.", next = "BACK", reply = "It is, and the isle rewards it more than any bow." },
         { text = "I had something else on my mind, Tai'ree.", next = "BACK" },
       },
     },
@@ -869,7 +869,7 @@ P:NPC {
     w8_buy = {
       lines = { { id = "w8_buy_a", text = "The rangers, the Peacekeepers, and young ones leaving for the mainland who want a piece of home at their hip. I've started carving a small feather into the pommel of every blade that goes below the clouds, so they don't forget where it came from." } },
       choices = {
-        { text = "That's a fine tradition.", next = "w8_buy2" },
+        { text = "That's a fine tradition.", next = "BACK", reply = "It's a small thing, but not one of them has ever asked me to leave the feather off." },
         { text = "Do the refugees buy from you?", next = "w8_buy2" },
         { text = "I smith. Your balance is unlike anything below.", next = "w8_buy2", when = { profession = "Blacksmithing" } },
         { text = "I had something else on my mind, Destin.", next = "BACK" },
@@ -918,7 +918,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever work together?", next = "des_fev2" },
-        { text = "I'd rather have two swords than a shield.", next = "des_fev2", when = { class = { "ROGUE", "WARRIOR" } } },
+        { text = "I'd rather have two swords than a shield.", next = "BACK", reply = "Then don't say it near Fevrath, or you'll hear about it till dusk.", when = { class = { "ROGUE", "WARRIOR" } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1347,7 +1347,7 @@ P:NPC {
       lines = { { id = "w8_brv_a", text = "I walked all the way to the edge of the isle by the elder tree and looked over, right over, where the land stops and there's only clouds! Meeri held the back of my cloak the whole time, but I did the looking." } },
       choices = {
         { text = "What did you see?", next = "w8_brv2" },
-        { text = "That's not brave, that's foolish.", next = "w8_brv2" },
+        { text = "That's not brave, that's foolish.", next = "BACK", reply = "That's what my mum would say, so please don't tell her." },
         { text = "Let's speak of something else, Haal.", next = "BACK" },
       },
     },

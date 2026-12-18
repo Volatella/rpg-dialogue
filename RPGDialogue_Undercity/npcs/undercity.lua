@@ -2057,9 +2057,13 @@ P:NPC {
       },
       choices = {
         { text = "Do you hate them for it?", next = "hu_norman_2" },
-        { text = "Would you go back, if you could?", next = "hu_norman_2" },
+        { text = "Would you go back, if you could?", next = "sa_back" },
         { text = "Let me take this another way, Norman.", next = "BACK" },
       },
+    },
+    sa_back = {
+      lines = { { id = "sa_back_d", text = "Back to the inn, and bread I could still taste? Every night, friend. But that inn is rubble over our heads now, so I set the bread out anyway and pretend for an hour." } },
+      choices = { { text = "I'm sorry, Norman. Something else.", next = "BACK" } },
     },
     hu_norman_2 = {
       big = true,

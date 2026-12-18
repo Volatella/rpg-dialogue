@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "hys_default", text = "No. Hrrm, no. The forest we died for is dying now, poisoned by demons who came back after we were gone. Some say the dead should leave the living to their own wars, but I could not leave while the Legion's filth still crawled through my roots." } },
       choices = {
         { text = "The dead have done enough. You've earned your rest.", next = "hyjal_end", fx = { align = { order = 1 } } },
-        { text = "A guardian guards. You were right to stay.", next = "hyjal_end", fx = { align = { order = -1 } } },
+        { text = "A guardian guards until the work is done. You were right to stay.", next = "hyjal_end", fx = { align = { order = -1 } } },
         { text = "Will you ever rest?", next = "hyjal_end" },
       },
     },
@@ -388,7 +388,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you mind his talking?", next = "x8_bro2" },
-        { text = "Three brothers and one bow. That's fitting.", next = "x8_bro2" },
+        { text = "Three brothers and one bow. That's fitting.", next = "BACK", reply = "Hrm. It is, small one. One bow, and it takes all three of us to make it." },
         { text = "Your brothers can wait. I've another question.", next = "BACK" },
       },
     },
@@ -407,7 +407,7 @@ P:NPC {
       },
       choices = {
         { text = "Were the stompers your kin?", next = "x8_iron2" },
-        { text = "A wood that eats its own guardians. Grim.", next = "x8_iron2" },
+        { text = "A wood that eats its own guardians. Grim.", next = "BACK", reply = "Hrm. Grim, yes. They were guardians once, and I would have them remembered as that." },
       },
     },
     x8_iron2 = {
@@ -497,7 +497,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you hear in all that time?", next = "w_before2" },
-        { text = "Four thousand years in one place.", next = "w_before2" },
+        { text = "Four thousand years in one place.", next = "BACK", reply = "Hrm. It is not so long, small one, when the place is a good one." },
       },
     },
     w_before2 = {

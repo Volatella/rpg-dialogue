@@ -322,8 +322,8 @@ P:NPC {
     burn = {
       lines = { { id = "b_default", text = "It is. Magic is a current, and it runs through everything; I wrote a book on the flows of it, which three people have read. Draw on it without discipline and it draws on you, and I've buried students who didn't believe me." } },
       choices = {
-        { text = "Then magic should be tightly controlled.", next = "burn_control", fx = { align = { order = 1 } } },
-        { text = "Anyone should be free to learn it.", next = "burn_control", fx = { align = { order = -1 } } },
+        { text = "Students like yours are why magic should be tightly controlled.", next = "burn_control", fx = { align = { order = 1 } } },
+        { text = "Whatever happened to them, anyone should be free to learn it.", next = "burn_control", fx = { align = { order = -1 } } },
         { text = "What happened to them?", next = "burn_control" },
       },
     },
@@ -652,8 +652,8 @@ P:NPC {
       big = true,
       lines = { { id = "s_default", text = "Quel'Thalas burned when the Scourge came north, and the forests I knew are grey now. I was here, teaching, and I chose to keep teaching; there are those who say I should have gone home, and perhaps they're right." } },
       choices = {
-        { text = "Your work here matters.", next = "stay_more", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Your people needed you more.", next = "stay_more", fx = { align = { honor = -1 } } },
+        { text = "Your work here matters, whatever's left back there.", next = "stay_more", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Your people needed you more, with so little left there.", next = "stay_more", fx = { align = { honor = -1 } } },
         { text = "What's left there now?", next = "stay_more" },
       },
     },
@@ -1164,7 +1164,7 @@ P:NPC {
       },
       choices = {
         { text = "Has a demon ever got loose in the canals?", next = "dirty_canal" },
-        { text = "Tell me about the Wishock business.", next = "wishock" },
+        { text = "And what do you want with Wishock?", next = "wishock" },
         { text = "Never mind.", next = "BACK" },
       },
     },
@@ -1776,7 +1776,7 @@ P:NPC {
         { text = "I want a dreadsteed, Spackle. Tell me where to find one.", next = "dreadsteed", when = { class = "WARLOCK", minLevel = 50 } },
         { text = "Which grimoire will make my demon hit hardest?", next = "first", when = { class = "WARLOCK" } },
         { text = "My imp refuses to learn from your books.", next = "impbook", when = { class = "WARLOCK", pet = { family = "Imp" } } },
-        { text = "That notebook in your apron looks well used.", next = "catalog", when = { class = "WARLOCK", minLevel = 20 } },
+        { text = "How many demons are in that well-used notebook of yours?", next = "catalog", when = { class = "WARLOCK", minLevel = 20 } },
         { text = "I studied Gnomeregan's forbidden shelves too.", next = "shelves", when = { race = "Gnome", class = "WARLOCK" } },
         { text = "The other trainers must have opinions about you.", next = "others" },
         { text = "Do you get many thieves down here?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },

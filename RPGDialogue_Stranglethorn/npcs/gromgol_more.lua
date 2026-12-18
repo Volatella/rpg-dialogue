@@ -223,7 +223,7 @@ P:NPC {
       lines = { { id = "w8_wet_a", text = "Oil for the wings, smoke for the ticks, and dry meat, never jungle meat, because something in the raptor flesh here sours their stomachs. Durik thinks I fuss over them, and he is right, but a sick wind rider does not land gently." } },
       choices = {
         { text = "Do you sing to them, as Durik says?", next = "w8_wet2" },
-        { text = "They're just beasts, surely.", next = "w8_wet2" },
+        { text = "They're just beasts, surely.", next = "BACK", reply = "Beasts, yes, and so are the grunts, but a beast that trusts its handler lands gently. I sing to them, and they settle when I do." },
         { text = "I'd like to talk about something else, Thysta.", next = "BACK" },
       },
     },

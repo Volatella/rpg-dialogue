@@ -97,11 +97,15 @@ P:NPC {
       },
       choices = {
         { text = "Will you bring one home?", next = "w9_tribe2" },
-        { text = "They laugh at you?", next = "w9_tribe2" },
+        { text = "They laugh at you?", next = "sa_laugh" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
+    sa_laugh = {
+      lines = { { id = "sa_laugh_d", text = "Dey laugh because dey love me, mon, and because a troll chasin' ravasaurs across de sea be very funny from far away. I laugh too, when de ravasaurs not be chasin' me back." } },
+      choices = { { text = "Fair enough, Mor'vek. Something else.", next = "BACK" } },
+    },
     w9_tribe2 = {
       lines = { { id = "w9_tribe2_d", text = "Not dis year, mon, and maybe not ever, because a ravasaur don't leave its crater any more dan a loa leave its shrine. But I might bring home what I learned, and dat be worth more dan a beast dat would bite de whole village." } },
       choices = {
@@ -143,7 +147,7 @@ P:NPC {
       lines = { { id = "wy_default", text = "De Darkspear ride raptors, mon, and a ravasaur be a raptor's bigger, meaner cousin. Imagine a troll ridin' one into battle; de Alliance never seen nothin' like it. I want to be de troll who figured it out, and I be patient enough to try." } },
       choices = {
         { text = "And if it never works?", next = "why2" },
-        { text = "A ravasaur cavalry would be a terrible sight.", next = "why2" },
+        { text = "A ravasaur cavalry would be a terrible sight.", next = "BACK", reply = "Terrible for de Alliance, mon, an' glorious for de Darkspear." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -155,7 +159,7 @@ P:NPC {
       lines = { { id = "rf_default", text = "Dey think I be mad, mon, and they sell me bandages at twice the price because of it. The scientists like me better, because I tell them where the ravasaurs nest, and they write it in their books and argue about it all night." } },
       choices = {
         { text = "Do you trust the scientists with what you know?", next = "refuge2" },
-        { text = "Twice the price for bandages. That's the goblin way.", next = "refuge2" },
+        { text = "Twice the price for bandages. That's the goblin way.", next = "BACK", reply = "It be, mon, an' I pay it, 'cause de ravasaurs bite harder." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

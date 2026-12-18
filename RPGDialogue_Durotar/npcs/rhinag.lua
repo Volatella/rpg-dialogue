@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "w2af_default", text = "Dey never be done, mon, dat be de first thing he taught me. But one day I want my own hut in de Cleft, next to his, wit' my own jars an' my own careless student to shout at." } },
       choices = {
         { text = "Will you be as hard as he is?", next = "w2after2" },
-        { text = "You'll need to stop getting stung first.", next = "w2after2" },
+        { text = "You'll need to stop getting stung first.", next = "BACK", reply = "Dat be fair, mon, an' I be workin' on it." },
         { text = "Let's speak of something else, Rhinag.", next = "BACK" },
       },
     },
@@ -52,7 +52,7 @@ P:NPC {
       lines = { { id = "rh_rituals_l", text = "Boars, then scorpids, then things that think back at you, mon, and every one with a ritual before and after. He say a troll who wants the old knowledge must prove he can hunt, and not just fight." } },
       choices = {
         { text = "What does the ritual ask of you?", next = "rh_rituals2" },
-        { text = "It sounds like a long road.", next = "rh_rituals2" },
+        { text = "It sounds like a long road.", next = "BACK", reply = "Long, mon, an' every step of it be a lesson." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

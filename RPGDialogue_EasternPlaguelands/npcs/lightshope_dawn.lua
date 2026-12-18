@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "mbl_1", text = "Aye, if ye can read numbers the way some folk read tea leaves. Holy water up, linen down, an' two more names crossed off the duty roll every week, an' that's the war at Light's Hope in a single page." } },
       choices = {
         { text = "Whose names are crossed off?", next = "mb_ledger2" },
-        { text = "Two a week is better than it could be.", next = "mb_ledger2" },
+        { text = "Two a week is better than it could be.", next = "BACK", reply = "Better, aye, unless it's yer own name the clerk crosses off." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

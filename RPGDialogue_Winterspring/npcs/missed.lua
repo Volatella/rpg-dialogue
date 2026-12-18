@@ -32,7 +32,7 @@ P:NPC {
       },
       choices = {
         { text = "Is he ever going home?", next = "x8_jack2" },
-        { text = "A man playing cards for his boots. Everlook's finest.", next = "x8_jack2" },
+        { text = "A man playing cards for his boots. Everlook's finest.", next = "BACK", reply = "Everlook's finest, hon, and he'll tell you so himself." },
         { text = "Leave Jack to his cards. Something else, Gogo.", next = "BACK" },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trade with them?", next = "x8_timber2" },
-        { text = "Polite furbolgs counting coins. Everlook has it all.", next = "x8_timber2" },
+        { text = "Polite furbolgs counting coins. Everlook has it all.", next = "BACK", reply = "It does, hon, and the furbolgs are the best-mannered of the lot." },
         { text = "I'll see them myself. Something else, Jack.", next = "BACK" },
       },
     },
@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the mothers ever lose cubs on a hunt?", next = "x8_hunt2" },
-        { text = "Watching a cub learn to hunt. That sounds worth the cold.", next = "x8_hunt2" },
+        { text = "Watching a cub learn to hunt. That sounds worth the cold.", next = "BACK", reply = "It is, and it gives back far more than the cold takes." },
         { text = "Leave the sabers to their hunting. Something else.", next = "BACK" },
       },
     },
@@ -375,7 +375,7 @@ P:NPC {
       },
       choices = {
         { text = "And the Forsaken?", next = "x8_neigh2" },
-        { text = "A tauren who respects the sabers. That's rare.", next = "x8_neigh2" },
+        { text = "A tauren who respects the sabers. That's rare.", next = "BACK", reply = "Rare, and welcome. The sabers know it too." },
       },
     },
     x8_neigh2 = {
@@ -412,7 +412,7 @@ P:NPC {
       lines = { { id = "w9_tell_d", text = "By the rings on the tail, mostly, for no two frostsabers carry the same, and by the way they walk. An old female puts her feet where the snow is hardest, while a young male bounds as if the whole world were there to admire him." } },
       choices = {
         { text = "Do you name them?", next = "w9_tell2" },
-        { text = "Young males sound like young soldiers.", next = "w9_tell2" },
+        { text = "Young males sound like young soldiers.", next = "BACK", reply = "They are, and they learn the same way, by falling through thin ice." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -525,7 +525,7 @@ P:NPC {
       },
       choices = {
         { text = "Rilan digs roots for you?", next = "x8_warm2" },
-        { text = "A tauren fishing through ice. I'd like to see that.", next = "x8_warm2" },
+        { text = "A tauren fishing through ice. I'd like to see that.", next = "BACK", reply = "Come at dawn, little one, and bring patience, for the fish are slow up here." },
         { text = "Stay warm, Sar. Let me ask something else.", next = "BACK" },
       },
     },
@@ -582,7 +582,7 @@ P:NPC {
       lines = { { id = "w9_train_d", text = "Chal Fairwind thinks I am harmless, which is true, and Rivern Frostwind thinks I am a spy, which is not. A tauren who watches the sabers so closely must be planning something, he says, and I tell him I plan only to sit very still." } },
       choices = {
         { text = "Rivern thinks you're a spy?", next = "w9_train2" },
-        { text = "Chal seems more sensible.", next = "w9_train2" },
+        { text = "Chal seems more sensible.", next = "BACK", reply = "Chal is kind, and Rivern is careful. Both are sensible, in their way." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -687,7 +687,7 @@ P:NPC {
       },
       choices = {
         { text = "Have they ever attacked you?", next = "x8_saber2" },
-        { text = "Honesty is rare. Even in a cat.", next = "x8_saber2" },
+        { text = "Honesty is rare. Even in a cat.", next = "BACK", reply = "Rarer in kings than in cats, in my experience." },
         { text = "Leave the cats to Chal. Something else, Rilan.", next = "BACK" },
       },
     },
@@ -845,7 +845,7 @@ P:NPC {
       },
       choices = {
         { text = "What does a secret buy?", next = "x8_pay2" },
-        { text = "An imp who takes cheese. You're not very demonic.", next = "x8_pay2" },
+        { text = "An imp who takes cheese. You're not very demonic.", next = "BACK", reply = "I'm demonic enough, friend. I'm just hungry as well." },
         { text = "Keep your prices. I'll ask something else.", next = "BACK" },
       },
     },
@@ -863,7 +863,7 @@ P:NPC {
       },
       choices = {
         { text = "You don't miss the sun at all?", next = "x8_light2" },
-        { text = "An imp who's afraid of birds. That's a new one.", next = "x8_light2" },
+        { text = "An imp who's afraid of birds. That's a new one.", next = "BACK", reply = "Not afraid, friend. Offended. There's a difference." },
       },
     },
     x8_light2 = {

@@ -1717,9 +1717,9 @@ P:NPC {
     d6_help = {
       lines = { { id = "d6_help_a", text = "The innkeeper, who lends me this table, and Sprite Jumpsprocket, who sells me powder and asks too many questions. The farmers help most of all, though they don't know it, because they bring me jars of water from wells I'd never find alone." } },
       choices = {
-        { text = "The druids could cleanse this land.", next = "d6_help2", when = { class = "DRUID" } },
+        { text = "The druids could cleanse this land. Do the farmers trust you?", next = "d6_help2", when = { class = "DRUID" } },
         { text = "Do the farmers trust you?", next = "d6_help2" },
-        { text = "A gnome with too many questions sounds right.", next = "d6_help2" },
+        { text = "A gnome with too many questions sounds right.", next = "BACK", reply = "Too many by half, and every one of them useful, which is the annoying part." },
       },
     },
     d6_help2 = {

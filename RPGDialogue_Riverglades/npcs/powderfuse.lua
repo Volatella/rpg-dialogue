@@ -850,7 +850,7 @@ P:NPC {
     xwarrior = {
       lines = { { id = "xwa_default", text = "Twenty years on the wall'll do that to your grip. Don't go thinking that makes us friends, though; I've got enough friends up at that keep who keep asking when I'm coming back." } },
       choices = {
-        { text = "When are you going back?", next = "keep" },
+        { text = "Why not go back up to the keep, then?", next = "keep" },
         { text = "Drink, then. I'll leave you be.", next = "BACK", fx = { affinity = 1 } },
       },
     },

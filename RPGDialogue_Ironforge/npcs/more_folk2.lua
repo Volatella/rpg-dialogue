@@ -205,7 +205,7 @@ P:NPC {
       },
       choices = {
         { text = "Couldn't the gnomes build a machine to do this?", next = "q4_file2" },
-        { text = "Hundreds of blows for one tool.", next = "q4_file2" },
+        { text = "Hundreds of blows for one tool.", next = "BACK", reply = "Hundreds, an' I'd no' have a machine do it, for then I'd no' know the teeth. Beldin breaks everythin' else I make, but he's never once broken a file." },
       },
     },
     q4_file2 = {
@@ -992,7 +992,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anything ever gone missing?", next = "q4_solm2" },
-        { text = "His students and yours fight side by side.", next = "q4_solm2" },
+        { text = "His students and yours fight side by side.", next = "BACK", reply = "Aye, an' his scouts count the troggs before my paladins walk in. I thanked him for it once, an' he looked so surprised I've never done it again." },
       },
     },
     q4_solm2 = {
@@ -1156,7 +1156,7 @@ P:NPC {
       },
       choices = {
         { text = "Couldn't you write it down for me?", next = "q4_cavern2" },
-        { text = "So Anvilmar is the first step.", next = "q4_cavern2" },
+        { text = "So Anvilmar is the first step.", next = "BACK", reply = "The first step, aye, an' the quietest. When ye go down tae the Cavern, tell Ormyr ye stood an hour in Anvilmar's shadows, an' he'll know what ye mean." },
       },
     },
     q4_cavern2 = {
@@ -1775,7 +1775,7 @@ P:NPC {
       },
       choices = {
         { text = "Which ones do you worry about?", next = "q4_night2" },
-        { text = "I'd be jumping at every one.", next = "q4_night2" },
+        { text = "I'd be jumping at every one.", next = "BACK", reply = "Ye'd learn. A wolf scratches quick an' goes away, but a trogg scratches slow, like it's thinkin', an' that's the one ye light the lamp for." },
       },
     },
     q4_night2 = {
@@ -1793,7 +1793,7 @@ P:NPC {
       },
       choices = {
         { text = "Will the Thunderbrews come after her?", next = "q4_marleth2" },
-        { text = "You sound proud of her.", next = "q4_marleth2" },
+        { text = "You sound proud of her.", next = "BACK", reply = "Proud? Aye, though I'll no' say it near Ragnar. They'll shout at each other till Winter Veil, an' then they'll be drinkin' each other's ale." },
       },
     },
     q4_marleth2 = {
@@ -4915,7 +4915,7 @@ P:NPC {
       },
       choices = {
         { text = "Was he all right?", next = "q4_drill2" },
-        { text = "So you'd not use one again.", next = "q4_drill2" },
+        { text = "So you'd not use one again.", next = "BACK", reply = "I would, an' I sell the bits for them, but I keep a rope by the counter now. The gnome was right as rain, mind, an' found a tin seam on the way down." },
       },
     },
     q4_drill2 = {
@@ -6413,7 +6413,7 @@ P:NPC {
         { id = "q4_trays_l", text = "Wi' trays o' soil from the hills an' gnomish lamps hung low, for the gnomes worked out a light that a seedling believes is the sun. It's no' the same, mind, an' the peacebloom grows pale an' sulky, but it grows, an' that's more than anybody said it would." },
       },
       choices = {
-        { text = "Pale and sulky, but alive.", next = "q4_trays2" },
+        { text = "Pale and sulky, but alive.", next = "BACK", reply = "Alive an' clever, for they learned better after a season an' started leanin' toward the door. They know where the real sky is, even under a mountain." },
         { text = "The gnomes fooled the plants?", next = "q4_trays2" },
       },
     },

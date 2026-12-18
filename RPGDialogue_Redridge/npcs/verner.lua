@@ -88,7 +88,7 @@ P:NPC {
       choices = {
         { text = "Then ore it is. A proper forge needs proper stock.", next = "BACK", reply = "Now you're talking a smith's language. Ore from the hills above Lakeshire, if the gnolls haven't dug it all up.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll melt down whatever I find, then.", next = "BACK", reply = "Melt whatever you like, but don't come complaining when the steel's as brittle as burnt bread. Bring it to me and I'll do it right.", fx = { align = { order = -1 } } },
-        { text = "What do you need most?", next = "iron" },
+        { text = "Where's all your iron gone, then?", next = "iron" },
       },
     },
     xlock = {
@@ -267,7 +267,7 @@ P:NPC {
     warrior = {
       lines = { { id = "wa_default", text = "So does every guard in Lakeshire, and they've had all my iron for it. Bring me a few bars from the hills and I'll put an edge on whatever you're swinging, because a warrior with a dull blade is just a man holding a bar." } },
       choices = {
-        { text = "Where's the nearest ore?", next = "iron" },
+        { text = "Does the Guard really take all of it?", next = "iron" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "ml_default", text = "Malyfous Darkhammer, a Dark Iron dwarf who left his people and came up here to sell da best armor and da best materials in de north. He work for any who pay, mon, and he take orders from de Argent folk in de Plaguelands dat would make a smaller smith cry." } },
       choices = {
         { text = "A Dark Iron who left Thaurissan's people?", next = "malyfous2" },
-        { text = "Then Everlook's forge does real work.", next = "malyfous2" },
+        { text = "Then Everlook's forge does real work.", next = "BACK", reply = "De best in de north, mon, an' Kilram's axes be half of it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -467,7 +467,7 @@ P:NPC {
       lines = { { id = "bf_default", text = "Somebody's daughter in a town that doesn't exist any more, with a forge-master father who wouldn't let her touch the hammer because it wasn't proper. I picked it up the week after I woke, darling, and I've not put it down since. I like to think it annoys him, wherever he is." } },
       choices = {
         { text = "Do you remember the town?", next = "before2" },
-        { text = "Death gave you the hammer, then.", next = "before2" },
+        { text = "Death gave you the hammer, then.", next = "BACK", reply = "Death, darling, and a father who couldn't stop me any more." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

@@ -437,8 +437,8 @@ P:NPC {
       big = true,
       lines = { { id = "eg_default", text = "I've asked myself that a hundred times. The children need me and my mother needs my wages, and there's always a reason that's better than mine. Still, I keep Father's sword oiled, and I tell myself that means something." } },
       choices = {
-        { text = "Your family needs you. That's a duty worth keeping.", next = "elsewhere_ask", fx = { align = { order = 1 } } },
-        { text = "Life's short, Imelda. Go before the chance is gone.", next = "elsewhere_ask", fx = { align = { order = -1 } } },
+        { text = "Your family needs you, though I'd like to hear where you'd go.", next = "elsewhere_ask", fx = { align = { order = 1 } } },
+        { text = "Life's short, Imelda. Go, and tell me where you'd start.", next = "elsewhere_ask", fx = { align = { order = -1 } } },
         { text = "Where would you go first?", next = "elsewhere_ask" },
       },
     },

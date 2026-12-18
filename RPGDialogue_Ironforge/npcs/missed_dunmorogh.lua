@@ -697,7 +697,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever compete with them?", next = "q4_rifles2" },
-        { text = "Six at once is hard to argue with.", next = "q4_rifles2" },
+        { text = "Six at once is hard to argue with.", next = "BACK", reply = "That's what I keep tellin' the riflemen. We raced once, mortar against rifle, an' the captain made us stop before we ran out o' dummies." },
       },
     },
     q4_rifles2 = {
@@ -836,7 +836,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trust Loslor's powder?", next = "q4_powder2" },
-        { text = "Measuring twice sounds wise, with Angus aiming.", next = "q4_powder2" },
+        { text = "Measuring twice sounds wise, with Angus aiming.", next = "BACK", reply = "Wise an' necessary. I'd trust Loslor's powder wi' my life, an' I do every time I load her; it's Angus I measure twice for." },
       },
     },
     q4_powder2 = {
@@ -990,7 +990,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did you leave?", next = "q4_pasture2" },
-        { text = "Rams sound like better friends than gunners.", next = "q4_pasture2" },
+        { text = "Rams sound like better friends than gunners.", next = "BACK", reply = "Quieter, anyway, an' they've never aimed a shell at me. When I go on leave I go an' sit wi' them, an' it's the best sleep I get all year." },
       },
     },
     q4_pasture2 = {
@@ -1148,7 +1148,7 @@ P:NPC {
       },
       choices = {
         { text = "Every evening? Even when you haven't fired?", next = "q4_clean2" },
-        { text = "Wheeler doesn't seem so careful.", next = "q4_clean2" },
+        { text = "Wheeler doesn't seem so careful.", next = "BACK", reply = "He isnae. He cleans his once a week an' laughs at me, an' his has misfired twice this winter, which I've mentioned tae him only nine or ten times." },
       },
     },
     q4_clean2 = {
@@ -1304,7 +1304,7 @@ P:NPC {
         { id = "q4_show_l", text = "Showin' off? Me? Ha! Well, aye, for Middlecamp, mostly, for there's nae finer sight in Dun Morogh than his face when I hit the dummy before he's finished breathin' out. An' the ravens, they watch, an' I like tae think they're impressed." },
       },
       choices = {
-        { text = "The ravens look unimpressed to me.", next = "q4_show2" },
+        { text = "The ravens look unimpressed to me.", next = "BACK", reply = "Ravens are hard tae impress, same as Middlecamp. He just nods when he hits, like it's expected, an' I'd give a month's pay tae see him cheer once." },
         { text = "Does Middlecamp ever show off back?", next = "q4_show2" },
       },
     },

@@ -42,7 +42,7 @@ P:NPC {
       lines = { { id = "x7_found_l", text = "He found me. I woke in a pit outside Brill with no idea what I was, and three nights later a cart came up the road with my husband on the box, as grey as I was and grinning like a fool." } },
       choices = {
         { text = "How did he know where to look?", next = "x7_found2" },
-        { text = "That's a rare thing, among the Forsaken.", next = "x7_found2" },
+        { text = "That's a rare thing, among the Forsaken.", next = "BACK", reply = "Rarer than a warm hand, and we hold on to it." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -272,9 +272,15 @@ P:NPC {
       },
       choices = {
         { text = "You don't care for the bats?", next = "d2_beasts2" },
-        { text = "A crab the size of a cart?", next = "d2_beasts2" },
+        { text = "A crab the size of a cart?", next = "sa_crab" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
+    },
+    sa_crab = {
+      lines = {
+        { id = "sa_crab_a", text = "Near enough, and it ate a bale of hay before anyone noticed, then pinched the farrier on its way out. I gave it the far stall and a bucket of fish, and we have kept an understanding ever since." },
+      },
+      choices = { { text = "Better you than me.", next = "BACK" } },
     },
     d2_beasts2 = {
       lines = {
@@ -282,7 +288,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the wolves let you near?", next = "d2_beasts3" },
-        { text = "You miss the horses.", next = "d2_beasts3" },
+        { text = "You miss the horses.", next = "BACK", reply = "Every day, and the wolves know it, and forgive me for it." },
       },
     },
     d2_beasts3 = {
@@ -466,7 +472,7 @@ P:NPC {
       },
       choices = {
         { text = "Krusk grieves?", next = "d2_orcs2" },
-        { text = "You don't seem to mind the waiting.", next = "d2_orcs2" },
+        { text = "You don't seem to mind the waiting.", next = "BACK", reply = "Waiting is most of a smith's work. The stone does not hurry, and neither do I." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -485,7 +491,7 @@ P:NPC {
       },
       choices = {
         { text = "Who holds Azurelode now?", next = "d2_steel2" },
-        { text = "Your secret is safe.", next = "d2_steel2" },
+        { text = "Your secret is safe.", next = "BACK", reply = "Good. A smith who praises human iron has few friends in Orgrimmar." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -664,7 +670,7 @@ P:NPC {
       },
       choices = {
         { text = "You've never flown?", next = "d2_routes2" },
-        { text = "The birds do the hard part, then.", next = "d2_routes2" },
+        { text = "The birds do the hard part, then.", next = "BACK", reply = "They do, and they'd tell you so if they could. I only feed them and fret." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -683,7 +689,7 @@ P:NPC {
       },
       choices = {
         { text = "What else do they need?", next = "d2_care2" },
-        { text = "Lucky birds.", next = "d2_care2" },
+        { text = "Lucky birds.", next = "BACK", reply = "Spoiled birds, the militia would say, and the militia wouldn't be wrong." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -693,7 +699,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you sing?", next = "d2_care3" },
-        { text = "That's rather sweet.", next = "d2_care3" },
+        { text = "That's rather sweet.", next = "BACK", reply = "Sweet is a kind word for it. My singing frightens the bats off, at least." },
       },
     },
     d2_care3 = {
@@ -711,7 +717,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you get along with them?", next = "d2_wild2" },
-        { text = "Sounds like a hard inspection.", next = "d2_wild2" },
+        { text = "Sounds like a hard inspection.", next = "BACK", reply = "It is, the first time, but they're fair, and they know a happy bird when they see one." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -892,7 +898,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he catch the thief?", next = "d2_thief3" },
-        { text = "You saved the horse. That counts.", next = "d2_thief3" },
+        { text = "You saved the horse. That counts.", next = "BACK", reply = "That's what the Magistrate said, and I'm trying very hard to believe him." },
       },
     },
     d2_thief3 = {
@@ -1049,7 +1055,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the Marshal drink?", next = "d2_regulars2" },
-        { text = "Sounds like a friendly crowd.", next = "d2_regulars2" },
+        { text = "Sounds like a friendly crowd.", next = "BACK", reply = "Friendly enough, love, so long as nobody mentions the Mill after dark." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1078,7 +1084,7 @@ P:NPC {
       },
       choices = {
         { text = "And what did they find?", next = "d2_stories3" },
-        { text = "You're a better scout than most.", next = "d2_stories3" },
+        { text = "You're a better scout than most.", next = "BACK", reply = "Scouts walk, love. I only listen, and pour, and listen some more." },
       },
     },
     d2_stories3 = {

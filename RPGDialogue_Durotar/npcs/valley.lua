@@ -679,7 +679,7 @@ P:NPC {
       lines = { { id = "w2wt_default", text = "Since the Den was built, and the Blade moved in a month after, as if they'd been waiting for neighbours. I sleep in the day, in pieces, and I've learned the cultists' habits better than I know my own." } },
       choices = {
         { text = "What have you learned about them?", next = "w2watch2" },
-        { text = "Sleeping in pieces sounds dreadful.", next = "w2watch2" },
+        { text = "Sleeping in pieces sounds dreadful.", next = "BACK", reply = "It is, but a watchman who sleeps whole might not wake up at all." },
         { text = "I'd like to talk about something else, Zureetha.", next = "BACK" },
       },
     },
@@ -1323,7 +1323,7 @@ P:NPC {
         { id = "x4_scrub_1", text = "Half of what they carry, and the peons find it when they clear the brush, and I buy it back from the peons for a copper and sell it to the next recruit for ten. The scorpids don't seem to mind either way." },
       },
       choices = {
-        { text = "That's a tidy profit.", next = "x4_scrub2" },
+        { text = "That's a tidy profit.", next = "BACK", reply = "Tidy enough, and nobody's complained yet, not even the scorpids." },
         { text = "Selling the same axe twice?", next = "x4_scrub2" },
         { text = "I'll hold on to mine. Something else.", next = "BACK" },
       },

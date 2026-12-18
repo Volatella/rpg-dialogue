@@ -386,7 +386,7 @@ P:NPC {
       choices = {
         { text = "I'll hunt them as I'd hunt any sick beast.", next = "BACK", reply = "Then hunt them as a sick beast is hunted, with mercy and a clean kill. That is all I ask.", fx = { align = { light = -1 } } },
         { text = "I'll spare any I can. They didn't choose this.", next = "BACK", reply = "Thank you, truly. You are more than a hunter to me.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "What should I look for?", next = "moss" },
+        { text = "What's turning them rabid?", next = "moss" },
       },
     },
     xmage = {

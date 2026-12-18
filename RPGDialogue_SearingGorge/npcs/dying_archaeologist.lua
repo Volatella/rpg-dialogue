@@ -36,7 +36,7 @@ P:NPC {
       },
       choices = {
         { text = "Will Thorius blame himself?", next = "q4_thorius2" },
-        { text = "Sounds like Thorius was right to worry.", next = "q4_thorius2" },
+        { text = "Sounds like Thorius was right to worry.", next = "BACK", reply = "Aye, he was, an' I'll no' be the one tae tell him so." },
         { text = "Let him rest a while. Ask ye another thing?", next = "BACK" },
       },
     },
@@ -105,11 +105,19 @@ P:NPC {
       lines = { { id = "w9_stones_d", text = "Tablets from before the War of the Three Hammers, carved by dwarves who knew the mountain before it caught fire. Dorius believed they'd tell us how the Dark Irons and the rest of us came to be split, an' I believed Dorius, which is how I ended up here." } },
       choices = {
         { text = "Did you find any?", next = "w9_stones2" },
-        { text = "Was it worth it?", next = "w9_stones2" },
+        { text = "Was it worth it?", next = "sa_worth" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
 
+    sa_worth = {
+      lines = {
+        { id = "sa_worth_1", text = "Dorius thought so, an' I followed Dorius intae this gorge, so I've nae right tae say otherwise now. Ask me again when I'm no' bleedin' in the dirt." },
+      },
+      choices = {
+        { text = "Rest now. I'll not press you.", next = "BACK" },
+      },
+    },
     w9_stones2 = {
       lines = { { id = "w9_stones2_d", text = "A corner of one, the size of my hand, with three words on it I couldnae read. The Hammer took it off me the day they took the rest, an' I'd give my last breath tae know what those three words said." } },
       choices = {

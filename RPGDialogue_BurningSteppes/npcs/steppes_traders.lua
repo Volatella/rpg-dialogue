@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does your coal come from, then?", next = "x8_coal2" },
-        { text = "Soft swords and hot cheese. Quite a summer.", next = "x8_coal2" },
+        { text = "Soft swords and hot cheese. Quite a summer.", next = "BACK", reply = "Every summer's like that up here. The heat gets into everything, steel and cheese alike." },
         { text = "I'll leave the vents alone. Something else, Felder.", next = "BACK" },
       },
     },
@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "w9_best_d", text = "Marshal Maxwell, if you ask him, and Oralius, if you ask anyone else. Oralius goes through more shields than the rest of the Vigil put together, because he walks straight at an ogre and expects the ogre to be the one who steps aside." } },
       choices = {
         { text = "Does the ogre usually step aside?", next = "w9_best2" },
-        { text = "You don't sound impressed.", next = "w9_best2" },
+        { text = "You don't sound impressed.", next = "BACK", reply = "Impressed and annoyed, both. He breaks my shields faster than I can mend them." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight with a shield. Any advice?", next = "fs_shield", when = { class = { "WARRIOR", "PALADIN" } } },
-        { text = "The Firegut ogres sound dangerous.", next = "fs_shield" },
+        { text = "The Firegut ogres sound dangerous.", next = "BACK", reply = "They are, and they hit like falling rock. Oralius has taken more ogre clubs than any man in the Vigil." },
       },
     },
     fs_shield = {
@@ -340,7 +340,7 @@ P:NPC {
       },
       choices = {
         { text = "The scouts watch the Spire?", next = "gu_spire" },
-        { text = "I'm an orc. Your bread tastes like home.", next = "gu_spire", when = { race = "Orc" } },
+        { text = "I'm an orc. Your bread tastes like home.", next = "BACK", reply = "Then it is doing its work, brother. Bread is the one thing the Blackrock cannot spoil.", when = { race = "Orc" } },
       },
     },
     gu_spire = {

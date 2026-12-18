@@ -567,7 +567,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be brought back?", next = "mas_lost2" },
-        { text = "I've had to fight them in the marsh.", next = "mas_lost2", when = { minLevel = 35 } },
+        { text = "I've had to fight them in the marsh.", next = "BACK", reply = "Then you have struck at what were once our own. Magtoor still leaves food for them at the edge of the camp, and some mornings it is gone.", when = { minLevel = 35 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

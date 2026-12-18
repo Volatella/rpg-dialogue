@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "And General Kirika?", next = "w9_trust2" },
-        { text = "You hardly seem to mind.", next = "w9_trust2" },
+        { text = "You hardly seem to mind.", next = "BACK", reply = "I've been called worse by better, and the shamans aren't wrong." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -397,7 +397,7 @@ P:NPC {
       lines = { { id = "w9_rec_d", text = "Water, first, because they drink it all by noon and spend the afternoon seeing things. Then they take their helms off for the breeze, and a silithid flier finds out how soft a human skull is, and I write another letter." } },
       choices = {
         { text = "How do you stop them?", next = "w9_rec2" },
-        { text = "They'll learn, like you did.", next = "w9_rec2" },
+        { text = "They'll learn, like you did.", next = "BACK", reply = "Some do. The rest I write letters about, which is why I shout." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -521,11 +521,19 @@ P:NPC {
       lines = { { id = "w9_storm_d", text = "I lie down on my notes, mostly, and pray to the Light that the stakes hold. The last storm pulled up half my baseline and buried the rest, and I spent four days re-measuring the Colossus's left foot, which I'm fairly sure moved." } },
       choices = {
         { text = "The foot moved?", next = "w9_storm2" },
-        { text = "Four days for one foot?", next = "w9_storm2" },
+        { text = "Four days for one foot?", next = "sa_fourdays" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
+    sa_fourdays = {
+      lines = {
+        { id = "sa_fourdays_1", text = "Four days, and I'd spend four more, because the Colossus doesn't forgive a sloppy baseline. A foot that size has a great many places to measure, and I measured every one of them twice." },
+      },
+      choices = {
+        { text = "I'll leave you to your stakes.", next = "BACK" },
+      },
+    },
     w9_storm2 = {
       lines = { { id = "w9_storm2_d", text = "Two inches, by my count, or else my first measurement was wrong, and I'm very careful never to be wrong. Nestor says it's the sand shifting beneath it, and Eazel says it's me shifting, and I've written down both opinions under \"inconclusive.\"" } },
       choices = {
@@ -632,7 +640,7 @@ P:NPC {
       },
       choices = {
         { text = "So the hives and the colossi are connected?", next = "x8_three2" },
-        { text = "Three humming giants over three hives. That's unsettling.", next = "x8_three2" },
+        { text = "Three humming giants over three hives. That's unsettling.", next = "BACK", reply = "Unsettling, yes, and wonderful! I've never been so frightened of a graph." },
         { text = "Leave the colossi humming. Something else, Nestor.", next = "BACK" },
       },
     },
@@ -650,7 +658,7 @@ P:NPC {
       },
       choices = {
         { text = "Could I help with anything?", next = "x8_need2" },
-        { text = "Latrine duty sounds safer, honestly.", next = "x8_need2" },
+        { text = "Latrine duty sounds safer, honestly.", next = "BACK", reply = "Safer, and duller, and he's welcome to it. Science needs braver noses." },
       },
     },
     x8_need2 = {
@@ -685,7 +693,7 @@ P:NPC {
       lines = { { id = "w9_soph_d", text = "Only by four percent, which in colossus terms is practically agreement! She measures with ropes and rods, which is lovely and traditional, and I measure with resonance, which is accurate, and somewhere between us is the truth, probably nearer my end." } },
       choices = {
         { text = "And what does Eazel measure with?", next = "w9_soph2" },
-        { text = "Ropes don't explode.", next = "w9_soph2" },
+        { text = "Ropes don't explode.", next = "BACK", reply = "Neither do my gauges, mostly. Sophia exaggerates the one incident." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -806,11 +814,19 @@ P:NPC {
       },
       choices = {
         { text = "What does it sound like?", next = "w9_tools2" },
-        { text = "You still use tools from Shadowforge?", next = "w9_tools2" },
+        { text = "You still use tools from Shadowforge?", next = "sa_shadowforge" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
+    sa_shadowforge = {
+      lines = {
+        { id = "sa_shadowforge_1", text = "Aye, an' I'll use them till they break. I left Shadowforge an' its masters behind, but a good chisel's a good chisel, an' it never swore an oath tae anybody." },
+      },
+      choices = {
+        { text = "Fair enough.", next = "BACK" },
+      },
+    },
     w9_tools2 = {
       lines = { { id = "w9_tools2_d", text = "Like a bell that's been rung once, a long time ago, and never stopped. I'll not lie to ye, it puts the fear in me some nights, because stone's meant to be quiet, and this is the only stone I've ever met that sounds like it's waitin'." } },
       choices = {
@@ -935,7 +951,7 @@ P:NPC {
       lines = { { id = "w9_relic_d", text = "Some are cracked past mending, and some carry a hatred in them that no blessing will wash out. Those I bury far from the Hold, wrapped in hide and marked with the Earth Mother's sign, so that the sand may take them slowly." } },
       choices = {
         { text = "Couldn't they be destroyed?", next = "w9_relic2" },
-        { text = "Someone might dig them up.", next = "w9_relic2" },
+        { text = "Someone might dig them up.", next = "BACK", reply = "Let them try. The desert keeps what it is given, and it does not give back easily." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1307,11 +1323,19 @@ P:NPC {
       lines = { { id = "w9_watch_d", text = "Count the stars, curse the cold, and listen to the hive, because at night ye can hear it humming under yer boots like a forge bellows. The silithid come up in the dark more often than the light, so a dwarf on night watch learns to listen with his feet." } },
       choices = {
         { text = "What does the hum tell you?", next = "w9_watch2" },
-        { text = "Cold? In this desert?", next = "w9_watch2" },
+        { text = "Cold? In this desert?", next = "sa_cold" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
+    sa_cold = {
+      lines = {
+        { id = "sa_cold_1", text = "Aye, cold as a Dun Morogh well once the sun's down. The sand gives up its heat like a miser gives up coin, all at once an' then nothin' till mornin'." },
+      },
+      choices = {
+        { text = "I'll bring a blanket, then.", next = "BACK" },
+      },
+    },
     w9_watch2 = {
       lines = { { id = "w9_watch2_d", text = "When it gets louder, they're comin', and when it stops all at once, they're already here. Captain Blackanvil laughed at me the first week I said so, and now he posts me at the north stake every night and doesnae laugh at all." } },
       choices = {
@@ -1804,11 +1828,19 @@ P:NPC {
       },
       choices = {
         { text = "Does it help, here?", next = "w9_carry2" },
-        { text = "May I see the soil?", next = "w9_carry2" },
+        { text = "May I see the soil?", next = "sa_soil" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
 
+    sa_soil = {
+      lines = {
+        { id = "sa_soil_1", text = "You may, if you keep your hand flat and do not let the wind take any. It is only dirt to you, I know, but it still smells of rain, and nothing here does." },
+      },
+      choices = {
+        { text = "Thank you for showing me.", next = "BACK" },
+      },
+    },
     w9_carry2 = {
       lines = { { id = "w9_carry2_d", text = "It reminds me why I came, which is enough. If the qiraji wake fully, they will spread until no plains are left anywhere, and this pouch will be the last of Mulgore some of us ever touch." } },
       choices = {
@@ -1917,7 +1949,7 @@ P:NPC {
       },
       choices = {
         { text = "What kept the dragons away so long?", next = "x8_drag2" },
-        { text = "Dragons and druids together. That must have been a sight.", next = "x8_drag2" },
+        { text = "Dragons and druids together. That must have been a sight.", next = "BACK", reply = "It was, and I have never seen its like since, nor wished to need it again." },
         { text = "That's enough of the war for now. Something else, Elder.", next = "BACK" },
       },
     },
@@ -1935,7 +1967,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm sorry. Did you know him?", next = "x8_lost2" },
-        { text = "A father watching his son die. That's a terrible wound.", next = "x8_lost2" },
+        { text = "A father watching his son die. That's a terrible wound.", next = "BACK", reply = "It is, and I think it never closed. Some wounds outlive the war that made them." },
       },
     },
     x8_lost2 = {
@@ -1969,7 +2001,7 @@ P:NPC {
       lines = { { id = "w9_young_d", text = "Young, and very earnest, and quicker to argue than we were, which may be no bad thing. When I stood here, the druids were Cenarius's own students, and they did not ask the soldiers' leave for anything." } },
       choices = {
         { text = "Were they better, in your day?", next = "w9_young2" },
-        { text = "Earnest is good, surely.", next = "w9_young2" },
+        { text = "Earnest is good, surely.", next = "BACK", reply = "It is, more often than the old ones like to admit." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2232,7 +2264,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the Legion and the Brigade fight each other?", next = "x8_legion2" },
-        { text = "An orc who always asks for more is a fighting orc.", next = "x8_legion2" },
+        { text = "An orc who always asks for more is a fighting orc.", next = "BACK", reply = "Just so. An orc who asks for nothing is either dead or idle." },
         { text = "Krug can manage. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -2287,11 +2319,19 @@ P:NPC {
       },
       choices = {
         { text = "What do you think of the camps now?", next = "w9_scars2" },
-        { text = "And what do you remember of the war?", next = "w9_scars2" },
+        { text = "And what do you remember of the war?", next = "sa_war" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
+    sa_war = {
+      lines = {
+        { id = "sa_war_1", text = "That the Horde was hungry, and that the warlocks fed it a fire it could not hold. I followed Doomhammer and I am not ashamed of it, but I do not mourn that war the way some old grunts do." },
+      },
+      choices = {
+        { text = "Then I'll not ask you to mourn it.", next = "BACK" },
+      },
+    },
     w9_scars2 = {
       lines = { { id = "w9_scars2_d", text = "I remember that the Warchief broke the camps, and that I swore I would never wear a chain again for any master. That is why I will fight these qiraji to the last orc, because they would make slaves of every living thing, and I have already been a slave once." } },
       choices = {
@@ -2515,8 +2555,8 @@ P:NPC {
         { id = "x8_capt_1", text = "Hard as Dun Morogh granite an' twice as stubborn, which is exactly what ye want in a captain this far from home. He inspects every rifle every mornin', an' if he finds sand in yer lock he makes ye clean the whole squad's guns, so nobody finds sand in their lock twice." },
       },
       choices = {
-        { text = "Do the soldiers like her?", next = "x8_capt2" },
-        { text = "Cleaning the whole squad's guns. That's a lesson that sticks.", next = "x8_capt2" },
+        { text = "Do the soldiers like him?", next = "x8_capt2" },
+        { text = "Cleaning the whole squad's guns. That's a lesson that sticks.", next = "BACK", reply = "It sticks, aye, an' so does the grease under yer nails for a week." },
         { text = "I'll stay clear of her inspections. Something else.", next = "BACK" },
       },
     },

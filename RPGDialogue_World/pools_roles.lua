@@ -250,7 +250,7 @@ P:Pool {
       },
       choices = {
         { text = "Did you ever learn what became of the hunter?", next = "unclaimed_end" },
-        { text = "Maybe it went looking for them.", next = "unclaimed_end", fx = { trait = { kind = 1 } } },
+        { text = "Did anyone find out? Maybe it went looking for them.", next = "unclaimed_end", fx = { trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "What would you ask me, then?", next = "w_tease2" },
-        { text = "Golothas sounds like he's fond of you.", next = "w_tease2" },
+        { text = "Golothas sounds like he's fond of you.", next = "BACK", reply = "Fond is a strong word for Golothas. He tolerates me in neat columns, and I have decided to call that affection." },
       },
     },
     w_tease2 = {
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "A cat as your judge?", next = "w_test2" },
-        { text = "That's a hard standard.", next = "w_test2" },
+        { text = "That's a hard standard.", next = "BACK", reply = "It is meant to be. A Sentinel who is heard in the dark is a Sentinel who does not come home." },
       },
     },
     w_test2 = {

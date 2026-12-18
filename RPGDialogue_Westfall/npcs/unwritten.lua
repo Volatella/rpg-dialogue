@@ -192,7 +192,7 @@ P:NPC {
       lines = { { id = "d6_kit_a", text = "A spear, a waterskin and a loaf of bread I never eat, in case I find someone at the farm who needs it more. The spear's been used twice, and the bread's been given away a dozen times, which tells you what this road's really like." } },
       choices = {
         { text = "Who did you give the bread to?", next = "d6_kit2" },
-        { text = "I could scout the farm ahead of you.", next = "d6_kit2", when = { class = "ROGUE" } },
+        { text = "I could scout the farm ahead of you.", next = "BACK", reply = "Kind of you, but this road's mine to walk. Keep your eyes open for anyone who needs bread.", when = { class = "ROGUE" } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -488,7 +488,7 @@ P:NPC {
       lines = { { id = "d6_carp_a", text = "Proud, quarrelsome and very good, the lot of us, and we argued about joints the way other folk argue about kings. Our old master could set a door so true it closed with a breath, and he'd tell you so every time you walked past it." } },
       choices = {
         { text = "What became of them?", next = "d6_carp2" },
-        { text = "You miss the arguing more than the work.", next = "d6_carp2" },
+        { text = "You miss the arguing more than the work.", next = "BACK", reply = "Both, if I'm honest, but the arguing more. Nobody out here cares how a joint is cut." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -502,7 +502,7 @@ P:NPC {
     d6_build = {
       lines = { { id = "d6_build_a", text = "A cradle, if you want the truth, for my sister's baby, who was born on this hill and sleeps in a crate. After that, a roof for the inn that doesn't leak, and after that I'd sleep for a week." } },
       choices = {
-        { text = "A gnome could build you a lumber alarm.", next = "d6_build2", when = { race = "Gnome" } },
+        { text = "A gnome could build you a lumber alarm.", next = "BACK", reply = "It would need lumber too, which is the one thing I can't spare. Thank you, though, truly.", when = { race = "Gnome" } },
         { text = "Couldn't you build the cradle now?", next = "d6_build2" },
         { text = "A cradle's a good first thing.", next = "d6_build2" },
       },
@@ -645,9 +645,9 @@ P:NPC {
     d6_sky = {
       lines = { { id = "d6_sky_a", text = "Stars like grass seed scattered over a black field, child, and the moon, Mu'sha, rising over the plains. I counted the nights by her face, and I told my tribe when the herds would move and when the rains would come." } },
       choices = {
-        { text = "The Earth Mother's eyes watch over us still.", next = "d6_sky2", when = { race = "Tauren" } },
+        { text = "The Earth Mother's eyes watch us. How do the stars speak to you?", next = "d6_sky2", when = { race = "Tauren" } },
         { text = "How did the stars tell you that?", next = "d6_sky2" },
-        { text = "A star-watcher for her tribe. A fine calling.", next = "d6_sky2" },
+        { text = "A star-watcher for her tribe. A fine calling.", next = "BACK", reply = "A quiet one, little one, and a lonely one, but the stars have never lied to me." },
       },
     },
     d6_sky2 = {

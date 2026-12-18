@@ -96,7 +96,7 @@ P:NPC {
       choices = {
         { text = "Name your price. Information is information.", next = "BACK", reply = "Glad someone in this inn has sense. Sit down and keep your voice low, and we'll discuss what you can afford.", fx = { align = { honor = -1 } } },
         { text = "I'll not trade favours with the Defias.", next = "BACK", reply = "Blind, then, mage, and you'll come back singed like they do. That's your choice, not mine.", fx = { align = { honor = 1 } } },
-        { text = "What favour do you want?", next = "favor" },
+        { text = "What favour do you want?", next = "sa_favour" },
       },
     },
     xlock = {
@@ -219,6 +219,14 @@ P:NPC {
       },
     },
 
+    sa_favour = {
+      lines = {
+        { id = "sa_favour_1", text = "Coin, mostly, or a quiet word in the right ear when the Guard come asking after me. Nothing that'll cost you sleep, mage, unless you sleep very lightly." },
+      },
+      choices = {
+        { text = "I'll think about it.", next = "BACK" },
+      },
+    },
     favor = {
       lines = {
         { id = "f_default", text = "The kind that kept me breathing, and he's never let me forget it, or let me thank him properly. He thinks I'm rude, and I am." },

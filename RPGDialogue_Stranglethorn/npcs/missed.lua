@@ -49,7 +49,7 @@ P:NPC {
       lines = { { id = "x7_ratchet_l", text = "A goblin with a smokehouse on the edge of town and very good locks. He pays me in coin and never haggles, which tells you he's selling them on for a lot more than I'm getting." } },
       choices = {
         { text = "Who do you think he sells to?", next = "x7_ratchet2" },
-        { text = "You could cut him out and sell direct.", next = "x7_ratchet2" },
+        { text = "You could cut him out and sell direct.", next = "BACK", reply = "I'll cut him out one day, pal, the year my contract runs out. He'll know it's coming, and he'll respect me for it." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },

@@ -161,7 +161,7 @@ P:NPC {
       },
       choices = {
         { text = "Who faints on the Temple steps?", next = "w_satchel2" },
-        { text = "That's a heavy satchel to walk with.", next = "w_satchel2" },
+        { text = "That's a heavy satchel to walk with.", next = "BACK", reply = "Heavier at dawn than at dusk, which is how I know the day went well. Every candle sold is one less to carry." },
       },
     },
     w_satchel2 = {
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you tell a druid's print from a beast's?", next = "w_tracks2" },
-        { text = "I'll try walking on my toes.", next = "w_tracks2" },
+        { text = "I'll try walking on my toes.", next = "BACK", reply = "Please do not. Outlanders on their toes look like herons, and the Sentinels laugh themselves sick." },
       },
     },
     w_tracks2 = {
@@ -513,7 +513,7 @@ P:NPC {
       },
       choices = {
         { text = "You've never thought to speak to her?", next = "w_others2" },
-        { text = "That's an odd sort of friendship.", next = "w_others2" },
+        { text = "That's an odd sort of friendship.", next = "BACK", reply = "Odd, perhaps, but it has lasted longer than most friendships in this city. A nod each evening asks nothing and never fails." },
       },
     },
     w_others2 = {
@@ -689,7 +689,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you know that, then?", next = "w_hard2" },
-        { text = "You admire it a little too much.", next = "w_hard2" },
+        { text = "You admire it a little too much.", next = "BACK", reply = "Admiring is free, and I am careful to keep it that way. Golothas sleeps soundly, and I intend that he should go on doing so." },
       },
     },
     w_hard2 = {
@@ -865,7 +865,7 @@ P:NPC {
       },
       choices = {
         { text = "Which do you think?", next = "w_eater2" },
-        { text = "She sounds like a good customer.", next = "w_eater2" },
+        { text = "She sounds like a good customer.", next = "BACK", reply = "The best, and the hungriest. I bake an extra tray on the nights she trains." },
       },
     },
     w_eater2 = {
@@ -1009,7 +1009,7 @@ P:NPC {
       },
       choices = {
         { text = "How did he get so far?", next = "w_round2" },
-        { text = "Your cat has a good nose.", next = "w_round2" },
+        { text = "Your cat has a good nose.", next = "BACK", reply = "The best on the watch, and she knows it. She expects a fish for every intruder, and she has earned more than one." },
       },
     },
     w_round2 = {
@@ -1155,7 +1155,7 @@ P:NPC {
       },
       choices = {
         { text = "What has she got against the portal?", next = "w_beyond2" },
-        { text = "Even sabers have their fears.", next = "w_beyond2" },
+        { text = "Even sabers have their fears.", next = "BACK", reply = "Even sabers, and mine more than most. She will face a bear without blinking and sulk for a week over a portal." },
       },
     },
     w_beyond2 = {
@@ -1334,7 +1334,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to your uncle?", next = "w_first2" },
-        { text = "That sounds reckless.", next = "w_first2" },
+        { text = "That sounds reckless.", next = "BACK", reply = "Reckless, yes, and I have thought it through a hundred times. Someone in this family has to see the world." },
       },
     },
     w_first2 = {
@@ -1675,7 +1675,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss the front?", next = "w_post2" },
-        { text = "A Temple door is no small charge.", next = "w_post2" },
+        { text = "A Temple door is no small charge.", next = "BACK", reply = "No, and I keep it as I kept the line. The High Priestess does not hand out small charges." },
       },
     },
     w_post2 = {
@@ -1836,7 +1836,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you look for on that walk?", next = "w_leave2" },
-        { text = "A whole day for one ring?", next = "w_leave2" },
+        { text = "A whole day for one ring?", next = "sa_day" },
       },
     },
     w_leave2 = {
@@ -1848,6 +1848,10 @@ P:NPC {
         { text = "I'll listen for you.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "Let me take this another way, protector.", next = "BACK" },
       },
+    },
+    sa_day = {
+      lines = { { id = "sa_day_d", text = "Hroom. A day is a very short thing, little one, when you have stood as long as I have. The druids think me slow, and they hurry ahead, and I let them. A tree in a hurry is only firewood that has not been told yet." } },
+      choices = { { text = "I'll walk slower around you, then.", next = "BACK" } },
     },
   },
   topics = {

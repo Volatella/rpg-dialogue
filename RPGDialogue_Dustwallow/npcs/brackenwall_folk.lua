@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "Ogres, every night, because ogres are always hungry, and orcs from the Horde who come to watch the Theramore humans. And the wyvern master, who eats very slowly and says Logok's stew is the best thing in the whole swamp, which Logok knows already." } },
       choices = {
         { text = "Do the ogres and orcs ever fight in here?", next = "guests2" },
-        { text = "Every inn needs a guest who praises the stew.", next = "guests2" },
+        { text = "Every inn needs a guest who praises the stew.", next = "BACK", reply = "Logok thinks so too! The wyvern master eats very slowly, so Logok knows he means it, and Logok gives him the biggest bowl." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

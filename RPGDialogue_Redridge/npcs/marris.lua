@@ -331,7 +331,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go alone. I'm quieter that way.", next = "BACK", fx = { trait = { brave = 1 } } },
-        { text = "What should I look for?", next = "bad" },
+        { text = "What else is out there besides the orcs?", next = "bad" },
       },
     },
   },

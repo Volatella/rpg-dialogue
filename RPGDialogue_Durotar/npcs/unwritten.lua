@@ -31,7 +31,7 @@ P:NPC {
       },
       choices = {
         { text = "Which three stories?", next = "x4_inn2" },
-        { text = "You don't sound fond of it.", next = "x4_inn2" },
+        { text = "You don't sound fond of it.", next = "BACK", reply = "I'm fond of the inn. I'm just tired of the same three stories." },
         { text = "I'll find out for myself. Something else.", next = "BACK" },
       },
     },
@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "w2od_default", text = "Forty pairs of boots, all for the left foot, sent down from Orgrimmar for the garrison. I counted them twice, wrote it down, sent them back, and the next wagon brought forty more, all for the right." } },
       choices = {
         { text = "So it worked out in the end?", next = "w2odd2" },
-        { text = "Someone in Orgrimmar has a sense of humour.", next = "w2odd2" },
+        { text = "Someone in Orgrimmar has a sense of humour.", next = "BACK", reply = "Someone in Orgrimmar can't count, which is worse than a joke." },
         { text = "Let's speak of something else, Yelnagi.", next = "BACK" },
       },
     },
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "Have the Kul Tirans ever landed here?", next = "x4_watch2" },
-        { text = "The sea is no enemy you can spear.", next = "x4_watch2" },
+        { text = "The sea is no enemy you can spear.", next = "BACK", reply = "No, mon, so I watch it instead, an' I spear what it brings." },
         { text = "I'll keep an eye on the tide too. Something else.", next = "BACK" },
       },
     },
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "What does carving Bwonsamdi on it do?", next = "x4_spear2" },
-        { text = "A spear with a story. That's rare.", next = "x4_spear2" },
+        { text = "A spear with a story. That's rare.", next = "BACK", reply = "Not for a Darkspear, mon. Every spear in Sen'jin has a story." },
         { text = "I'll leave you to your watch. Something else.", next = "BACK" },
       },
     },
@@ -237,7 +237,7 @@ P:NPC {
       lines = { { id = "w2ow_default", text = "Sleep, mon, wit' de sound of de surf, an' den I mend my spear an' teach my little nephew to throw at coconuts. He be bad at it, an' he laughs every time he misses, so I don't mind." } },
       choices = {
         { text = "Will he be a watcher too?", next = "w2offwatch2" },
-        { text = "Teaching children spears seems early.", next = "w2offwatch2" },
+        { text = "Teaching children spears seems early.", next = "BACK", reply = "Not on de isles, mon. Dere de children learn de spear before dey learn to swim." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -360,7 +360,7 @@ P:NPC {
       lines = { { id = "w2rl_default", text = "No fightin' with food, pal. Rule forty-two, sub-clause B. Some dwarf in Booty Bay threw a pie at an orc once, and the riot cost the Cartel more in pastry than it did in broken furniture." } },
       choices = {
         { text = "Do people actually follow it?", next = "w2rule2" },
-        { text = "A pie riot. I'd pay to see that.", next = "w2rule2" },
+        { text = "A pie riot. I'd pay to see that.", next = "BACK", reply = "You'd pay for the pies too, pal. That's what rule forty-two is for." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -536,7 +536,7 @@ P:NPC {
       lines = { { id = "de_sleep_l", text = "I don't, which is why the Deathguard put me on the night watch and keep me there. The living guards of the Horde grow tired and careless at dawn, but I am exactly as careless at dawn as I was at dusk, which is to say not at all." } },
       choices = {
         { text = "What do you think about through the long nights?", next = "de_sleep2" },
-        { text = "That sounds like a lonely kind of duty.", next = "de_sleep2" },
+        { text = "That sounds like a lonely kind of duty.", next = "BACK", reply = "Lonely suits the dead well enough. The bats keep me company." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -643,7 +643,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the tauren still do that?", next = "w2youth2" },
-        { text = "It must have been beautiful.", next = "w2youth2" },
+        { text = "It must have been beautiful.", next = "BACK", reply = "It was, child, and some nights I still see it when I close my eyes." },
         { text = "Let me take this another way, elder.", next = "BACK" },
       },
     },
@@ -671,7 +671,7 @@ P:NPC {
       lines = { { id = "er_elders_l", text = "Across all of Kalimdor and the eastern kingdoms too, in the great cities and the small villages alike. Those who honour every elder gather the coins of the ancestors and carry them to Moonglade, where the festival is greatest of all." } },
       choices = {
         { text = "What happens at Moonglade?", next = "er_elders2" },
-        { text = "That sounds like a long pilgrimage.", next = "er_elders2" },
+        { text = "That sounds like a long pilgrimage.", next = "BACK", reply = "It is, child, and the walking is half the honour." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -970,7 +970,7 @@ P:NPC {
       lines = { { id = "hw_hall_l", text = "Quiet like a drum before de dance, mon. When de war in de fields be hot, dis hall fills with warriors comparin' scars, and de banners on de walls look down on dem all." } },
       choices = {
         { text = "Whose banners hang here?", next = "hw_hall2" },
-        { text = "It feels more like a shrine than a hall.", next = "hw_hall2" },
+        { text = "It feels more like a shrine than a hall.", next = "BACK", reply = "A shrine to scars, mon, an' de warriors be its priests." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -985,7 +985,7 @@ P:NPC {
       lines = { { id = "hw_others_l", text = "Officers of de Horde, mon, orcs and tauren and Forsaken, and every one of dem a veteran of more fights dan you've had breakfasts. Dey each keep a piece of what de Warchief gives for honour, and I keep mine." } },
       choices = {
         { text = "Do you ever fight in the fields yourself?", next = "hw_others2" },
-        { text = "You don't sound fond of the other officers.", next = "hw_others2" },
+        { text = "You don't sound fond of the other officers.", next = "BACK", reply = "Fond enough, mon. We just argue over who bled de most." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1097,7 +1097,7 @@ P:NPC {
       lines = { { id = "w2rn_default", text = "Dried boar, a little cactus apple, and whatever the inn throws out at the back door, which I eat without breaking stride. A scout who stops for a meal has given the road an hour it'll never give back." } },
       choices = {
         { text = "Do you ever sit down?", next = "w2rations2" },
-        { text = "Eating scraps seems beneath you.", next = "w2rations2" },
+        { text = "Eating scraps seems beneath you.", next = "BACK", reply = "Nothing is beneath a scout who wants to keep moving." },
         { text = "I had something else on my mind, Manslayer.", next = "BACK" },
       },
     },
@@ -1124,7 +1124,7 @@ P:NPC {
       lines = { { id = "sm_report_l", text = "To the Warchief's officers in Grommash Hold, and sometimes to the Warchief himself when the news is bad enough. Thrall reads every scout's report, which is more than any warchief before him ever bothered to do." } },
       choices = {
         { text = "What do you tell him?", next = "sm_report2" },
-        { text = "A leader who listens to scouts is a rare thing.", next = "sm_report2" },
+        { text = "A leader who listens to scouts is a rare thing.", next = "BACK", reply = "Rare, and worth guarding. That's half of why I run." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1239,7 +1239,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the dead ever speak to him?", next = "x4_thrall2" },
-        { text = "Not all the living are proud of him.", next = "x4_thrall2" },
+        { text = "Not all the living are proud of him.", next = "BACK", reply = "Then they have forgotten the camps, child, and the dead have not." },
         { text = "I'll honour him in my own way. Something else.", next = "BACK" },
       },
     },
@@ -1258,7 +1258,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you eat, in life?", next = "x4_offer2" },
-        { text = "A strange gift for a ghost.", next = "x4_offer2" },
+        { text = "A strange gift for a ghost.", next = "BACK", reply = "Strange, perhaps, but it is the living who need the gift, child." },
         { text = "I'll leave you something, then. Something else.", next = "BACK" },
       },
     },
@@ -1279,7 +1279,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss Draenor?", next = "w2memory2" },
-        { text = "Rain is rare in Durotar.", next = "w2memory2" },
+        { text = "Rain is rare in Durotar.", next = "BACK", reply = "Rare, and all the more precious for it, child." },
         { text = "I have another question for you, ancestor.", next = "BACK" },
       },
     },

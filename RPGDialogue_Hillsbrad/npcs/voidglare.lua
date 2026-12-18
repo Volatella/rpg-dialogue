@@ -239,7 +239,7 @@ P:NPC {
       },
       choices = {
         { text = "What were they told to do?", next = "d2_where2" },
-        { text = "Abandoned servants. That sounds familiar.", next = "d2_where2" },
+        { text = "Abandoned servants. That sounds familiar.", next = "BACK", reply = "It does, doesn't it? I try not to dwell on the likeness too long." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
       },
       choices = {
         { text = "Clean, or empty?", next = "d2_where3" },
-        { text = "Voidglare has a way with words.", next = "d2_where3" },
+        { text = "Voidglare has a way with words.", next = "BACK", reply = "He has, and I write most of them down, whether I agree with them or not." },
       },
     },
     d2_where3 = {
@@ -286,7 +286,7 @@ P:NPC {
       },
       choices = {
         { text = "What do your reports say?", next = "d2_mill2" },
-        { text = "Darthalia's no fool.", next = "d2_mill2" },
+        { text = "Darthalia's no fool.", next = "BACK", reply = "No, she isn't, which is why my reports are so very good." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

@@ -33,7 +33,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you do when you catch one?", next = "x4_thief2" },
-        { text = "Stale bread as bait. That's clever.", next = "x4_thief2" },
+        { text = "Stale bread as bait. That's clever.", next = "BACK", reply = "Clever, and cheap, which is better. A thief never notices the crust is three days old." },
         { text = "I'll keep my purse close. Something else.", next = "BACK" },
       },
     },
@@ -53,7 +53,7 @@ P:NPC {
       },
       choices = {
         { text = "Where would you send me next, then?", next = "x4_pack2" },
-        { text = "You notice too much.", next = "x4_pack2" },
+        { text = "You notice too much.", next = "BACK", reply = "A merchant who notices nothing does not stay a merchant for long." },
         { text = "I'll trust you on the waterskin.", next = "BACK" },
       },
     },
@@ -74,7 +74,7 @@ P:NPC {
       },
       choices = {
         { text = "The centaur raid the caravans that often?", next = "w2stock2" },
-        { text = "Bake it yourself, then.", next = "w2stock2" },
+        { text = "Bake it yourself, then.", next = "BACK", reply = "I would, if the flour came through. It rides the same caravans the centaur raid." },
         { text = "Can we turn to something else, Asoran?", next = "BACK" },
       },
     },
@@ -261,7 +261,7 @@ P:NPC {
       lines = { { id = "mg_source_l", text = "From all over, which is why the prices go up and down like the tide at Ratchet. The ankhs come from the shaman of the Valley of Wisdom, the powders from the Undercity, and the feathers from the plains of Mulgore, where the tauren gather them." } },
       choices = {
         { text = "The Forsaken make your powders?", next = "mg_source2" },
-        { text = "So the whole Horde stocks your shelves.", next = "mg_source2" },
+        { text = "So the whole Horde stocks your shelves.", next = "BACK", reply = "Every corner of it, and each corner wants paying in its own way." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -382,7 +382,7 @@ P:NPC {
       lines = { { id = "bs_hunt_l", text = "I did, when I was younger and my knees worked. Now the hunters bring me what they kill in Durotar and the Barrens, and I pay them fair, and I keep the best of it for the glaze." } },
       choices = {
         { text = "Do you miss the hunting?", next = "bs_hunt2" },
-        { text = "Your knees seem fine to me.", next = "bs_hunt2" },
+        { text = "Your knees seem fine to me.", next = "BACK", reply = "On flat stone, perhaps. Put them on a hunting trail and they will tell you otherwise." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -599,7 +599,7 @@ P:NPC {
       lines = { { id = "w2v_default", text = "A goblin glassblower in Ratchet makes them from the sand of the coast, and they come up by wagon packed in straw. I pay her well, because a vial that cracks on the road costs me nothing, but one that cracks in an alchemist's hand costs a customer his fingers." } },
       choices = {
         { text = "How many survive the journey?", next = "w2vial2" },
-        { text = "You could blow the glass yourself.", next = "w2vial2" },
+        { text = "You could blow the glass yourself.", next = "BACK", reply = "And burn down the Drag doing it? I'll leave the furnace to those who know it." },
         { text = "Let me ask you about something else, Kor'geld.", next = "BACK" },
       },
     },
@@ -614,7 +614,7 @@ P:NPC {
       lines = { { id = "kg_shelves_l", text = "The Drag has no room to spread sideways, so I spread up. The vials go on the top because the students can't reach them, and the students are why I keep losing vials." } },
       choices = {
         { text = "How do you reach them yourself?", next = "kg_shelves2" },
-        { text = "A clever way to keep the stock safe.", next = "kg_shelves2" },
+        { text = "A clever way to keep the stock safe.", next = "BACK", reply = "Safe from thieves and children, and from me too, most days." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -777,7 +777,7 @@ P:NPC {
       lines = { { id = "w2d_default", text = "Fiery weapon! Godan put it on a warrior's axe last month, and the edge glowed like a forge coal when she swung it. I have read the formula nine times, but he says I am not to try it until my hands stop shaking when I hold an essence." } },
       choices = {
         { text = "Do your hands still shake?", next = "w2dream2" },
-        { text = "Godan's right to make you wait.", next = "w2dream2" },
+        { text = "Godan's right to make you wait.", next = "BACK", reply = "I know he is, though it does not make the waiting any shorter." },
         { text = "I had something else on my mind, Jhag.", next = "BACK" },
       },
     },
@@ -792,7 +792,7 @@ P:NPC {
       lines = { { id = "jh_kithas_l", text = "She does, because every rune I botch means a rod she has to sell again. Kithas pretends to mind, but I think she likes it, since she makes her coin twice off my mistakes." } },
       choices = {
         { text = "Do you botch many runes?", next = "jh_kithas2" },
-        { text = "A shopkeeper who profits from failure.", next = "jh_kithas2" },
+        { text = "A shopkeeper who profits from failure.", next = "BACK", reply = "Kithas would call it a fair trade. I call it an expensive lesson." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -806,7 +806,7 @@ P:NPC {
     jh_first = {
       lines = { { id = "jh_first_l", text = "Their own patience, before anything else. A student sees the dust come out of a broken bracer and wants to put it into a new one straight away, and then the rune slips and the dust is gone." } },
       choices = {
-        { text = "So the craft punishes haste.", next = "jh_first2" },
+        { text = "So the craft punishes haste.", next = "BACK", reply = "Very much, and usually by burning whatever you were hasty with." },
         { text = "And after their patience?", next = "jh_first2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -920,7 +920,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he ever lose his temper?", next = "x4_godan2" },
-        { text = "He sounds like you with your scale.", next = "x4_godan2" },
+        { text = "He sounds like you with your scale.", next = "BACK", reply = "Perhaps he does, though I would never say so where he could hear." },
         { text = "Patience is wasted on me. Another thing.", next = "BACK" },
       },
     },

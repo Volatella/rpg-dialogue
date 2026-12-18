@@ -55,7 +55,7 @@ P:NPC {
       lines = { { id = "w9_lost_d", text = "One, my second season here, a young rider named Grey-Wing who flew for Gadgetzan an hour before the wind turned. The storm came off the Scarab Wall like a stampede, and we found the saddle two days later, and nothing else." } },
       choices = {
         { text = "What do you do differently now?", next = "w9_lost2" },
-        { text = "That wasn't your fault, Runk.", next = "w9_lost2" },
+        { text = "That wasn't your fault, Runk.", next = "BACK", reply = "Perhaps not, but the sky was mine to read, and I read it wrong." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -102,7 +102,7 @@ P:NPC {
       lines = { { id = "rt_default", text = "Gadgetzan, for supplies and for wounded who need goblin healers, and Mojache in Feralas, for the tauren who come down to fight with the Circle. Un'Goro Crater when someone wishes to go and be eaten by a larger beast." } },
       choices = {
         { text = "Do the riders fly over the Scarab Wall?", next = "routes2" },
-        { text = "Gadgetzan's healers are goblins? That's a risk.", next = "routes2" },
+        { text = "Gadgetzan's healers are goblins? That's a risk.", next = "BACK", reply = "They charge a great deal, and they keep you alive. Most of the wounded take that bargain." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -202,7 +202,7 @@ P:NPC {
       },
       choices = {
         { text = "Is Thistle all right now?", next = "w9_twi2" },
-        { text = "The Circle should drive them out.", next = "w9_twi2" },
+        { text = "The Circle should drive them out.", next = "BACK", reply = "Perhaps, but the Circle says it is watching them, and watching is all I have seen." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
       lines = { { id = "fm_default", text = "Over the Feralas forests and out across the water to the island, and the birds love it, because the air turns wet and green halfway there. I go along now and then to stretch my own wings, so to speak, and Shandris's Sentinels are always glad of news from the desert." } },
       choices = {
         { text = "What news do you bring them?", next = "feathermoon2" },
-        { text = "A little green would do anyone good out here.", next = "feathermoon2" },
+        { text = "A little green would do anyone good out here.", next = "BACK", reply = "It does me good, and the birds better. They come back from Feathermoon singing." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -268,7 +268,7 @@ P:NPC {
       lines = { { id = "bv_default", text = "Oh, that's easy, it's the little brown one with the torn ear, Silverwind I call her, though she's not silver at all. She carried a wounded Sentinel out of Hive'Ashi with a stinger in her flank and never once dropped lower than the treetops, if Silithus had any trees." } },
       choices = {
         { text = "Is she healed now?", next = "bravest2" },
-        { text = "She sounds braver than most soldiers.", next = "bravest2" },
+        { text = "She sounds braver than most soldiers.", next = "BACK", reply = "Braver than me, certainly, and she knows it." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

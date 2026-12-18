@@ -32,7 +32,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is the tall doctor?", next = "d2_doctors2" },
-        { text = "That sounds like praise.", next = "d2_doctors2" },
+        { text = "He sounds important. Who is he?", next = "d2_doctors2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens to them?", next = "d2_see2" },
-        { text = "That's a grim view.", next = "d2_see2" },
+        { text = "That's a grim view. Where do the quiet ones go?", next = "d2_see2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -388,7 +388,7 @@ P:NPC {
     yangela = {
       lines = { { id = "yangela_x", text = "Angela trains real warriors and tells me to pick up a blade or hush. She doesn't understand that some of us are born to see a fight, not fight it. Every great general watched from a hill, didn't they?" } },
       choices = {
-        { text = "Angela's right. Pick up a blade.", next = "ymalach" },
+        { text = "Angela's right, you should fight. Has Malach never offered?", next = "ymalach" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

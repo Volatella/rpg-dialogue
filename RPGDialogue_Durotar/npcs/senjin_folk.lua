@@ -237,7 +237,7 @@ P:NPC {
       lines = { { id = "w2fr_default", text = "A white tiger, mon, from de small islands off de coast, de only one I ever saw. I watched her for three days before I took her, an' I made sure she be old an' slow, not a mother wit' cubs." } },
       choices = {
         { text = "Where is the fur now?", next = "w2fur2" },
-        { text = "Three days watching seems a long hunt.", next = "w2fur2" },
+        { text = "Three days watching seems a long hunt.", next = "BACK", reply = "Long, mon, but a hide like dat be worth every day of watchin'." },
         { text = "Let's speak of something else, Vel'rin.", next = "BACK" },
       },
     },

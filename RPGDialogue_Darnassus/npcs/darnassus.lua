@@ -1739,7 +1739,7 @@ P:NPC {
       },
       choices = {
         { text = "You mean Medivh and the Dark Portal?", next = "hu_view2" },
-        { text = "That's a heavy charge to lay on a whole people.", next = "hu_view2" },
+        { text = "That's a heavy charge to lay on a whole people.", next = "BACK", reply = "Heavy, yes, and I do not lay it lightly. But Ashenvale still bleeds for wars that began across the sea." },
         { text = "Can we turn to something else, Mathrengyl?", next = "BACK" },
       },
     },

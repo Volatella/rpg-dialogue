@@ -2,6 +2,11 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.127.0 (2026-12-17): Answers That Fit
+
+- About 110 questions that shared one answer with a different question now get an answer that fits: 64 are reworded and about 55 get a short answer of their own (Baine on whether the peace with Theramore will hold, Norman on going back to his inn, Tinkerwiz on charging for eyebrows).
+- About 1,600 plain remarks that used to get the answer meant for a neighbouring question now get a reply of their own (Hiett: "Cold water's a good teacher." now gets a line about his archery), and about 120 are reworded so the answer follows. Some stances also get a lead-in reply before the NPC's answer.
+
 ## 0.126.0 (2026-12-17): Every Tongue Its Own
 
 - Fewer people hide behind someone else's opinion: about 1,300 lines that answered you with "So-and-so says the same", "I tell myself so", "I think you..." or "You'll..." now say it in their own words. Names stay where the person is the joke (a wife, a rival, a grandfather).

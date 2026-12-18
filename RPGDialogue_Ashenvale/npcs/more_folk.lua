@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the overseer like?", next = "w_after2" },
-        { text = "You've earned more than a kind word.", next = "w_after2" },
+        { text = "You've earned more than a kind word.", next = "BACK", reply = "Maybe, but a kind word's more than the overseer gives. I'll take it." },
       },
     },
     w_after2 = {
@@ -266,7 +266,7 @@ P:NPC {
       lines = { { id = "dy_default", text = "I cook for Ruul's return and give the meal away when he does not come, mostly to the grunts on the wall, who eat anything. Senani Thunderheart lets me help with the wounded, since I have gentle hands, and the orcs are always coming back wounded from this forest." } },
       choices = {
         { text = "Who wounds them, mostly?", next = "days2" },
-        { text = "Gentle hands are rare in a war camp.", next = "days2" },
+        { text = "Gentle hands are rare in a war camp.", next = "BACK", reply = "Rare, and needed. The wounded come in every day, and I have only two hands." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -295,7 +295,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss Mulgore?", next = "w_cook2" },
-        { text = "He's lucky to have a sister who cooks.", next = "w_cook2" },
+        { text = "He's lucky to have a sister who cooks.", next = "BACK", reply = "He says so, between mouthfuls. I cook so that I do not think about the trees closing in." },
       },
     },
     w_cook2 = {
@@ -471,7 +471,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the mended helms tell you?", next = "w_sells2" },
-        { text = "Three to one. That's telling.", next = "w_sells2" },
+        { text = "Three to one. That's telling.", next = "BACK", reply = "It is. The dents tell me the arrows come steeper than last season, so the Sentinels have climbed higher." },
       },
     },
     w_sells2 = {
@@ -619,7 +619,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Farsong know?", next = "w_who2" },
-        { text = "That sounds like smuggling.", next = "w_who2" },
+        { text = "That sounds like smuggling.", next = "BACK", reply = "Smuggling is a harsh word for bandages. Farsong asks where they come from, and I say Darnassus." },
       },
     },
     w_who2 = {
@@ -779,7 +779,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the flag make it?", next = "w_brave2" },
-        { text = "I'm sorry.", next = "w_brave2" },
+        { text = "I'm sorry.", next = "BACK", reply = "So am I. I tell her story to every fighter, so that she is not forgotten for the sake of two steps." },
       },
     },
     w_brave2 = {
@@ -955,7 +955,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not sell him the lot?", next = "w_refuse2" },
-        { text = "He was hiding something.", next = "w_refuse2" },
+        { text = "He was hiding something.", next = "BACK", reply = "Perhaps, but strangers often are. I only knew that he wanted far more than any one tailor needs." },
       },
     },
     w_refuse2 = {
@@ -1129,7 +1129,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it help?", next = "w_bad2" },
-        { text = "Honey cakes for the wounded.", next = "w_bad2" },
+        { text = "Honey cakes for the wounded.", next = "BACK", reply = "Honey cakes, and bread, and anything warm. A Sentinel once told me my ovens smell like home." },
       },
     },
     w_bad2 = {
@@ -1325,7 +1325,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you try to stop her?", next = "w_velinde2" },
-        { text = "Some people seek the hardest road.", next = "w_velinde2" },
+        { text = "Some people seek the hardest road.", next = "BACK", reply = "Velinde did. She laughed when I warned her, and said that was the point." },
       },
     },
     w_velinde2 = {
@@ -1493,7 +1493,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you know Maestra?", next = "w_long2" },
-        { text = "That's a long watch.", next = "w_long2" },
+        { text = "That's a long watch.", next = "BACK", reply = "Long, but Maestra taught me that a post is not the building. It is the person standing at it." },
       },
     },
     w_long2 = {
@@ -1641,7 +1641,7 @@ P:NPC {
       lines = { { id = "pu_default", text = "A hard one, and a good one, though not easy to be around. He doesn't sleep much, he prays more than he eats, and he can smell a warlock's leavings in a room an hour after they've gone. I've never seen him afraid, which frightens me a little." } },
       choices = {
         { text = "What drives a man like that?", next = "purifier2" },
-        { text = "Every crusade needs one man who never doubts.", next = "purifier2" },
+        { text = "Every crusade needs one man who never doubts.", next = "BACK", reply = "Maybe so, and he's ours. The Dark Strand fear him, and that's good enough for me." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1653,7 +1653,7 @@ P:NPC {
       lines = { { id = "ew_default", text = "Every morning. The trees there were tall enough, I thought, until I came here, and the stables in Goldshire smelled of hay and nothing worse. Here even the morning dew smells of moss and old magic, and I've never got used to it." } },
       choices = {
         { text = "Will you go back, when this is over?", next = "elwynn2" },
-        { text = "Goldshire's a fine place to be from.", next = "elwynn2" },
+        { text = "Goldshire's a fine place to be from.", next = "BACK", reply = "It is, and my mother still writes from there, about bread prices and the Defias on the Westfall road." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1868,7 +1868,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you deliver them?", next = "w_worst2" },
-        { text = "Live crocolisks? On purpose?", next = "w_worst2" },
+        { text = "Did the fella still pay you?", next = "w_worst2" },
       },
     },
     w_worst2 = {
@@ -2059,7 +2059,7 @@ P:NPC {
       },
       choices = {
         { text = "Does she still carry it?", next = "w_fine2" },
-        { text = "A whole season for one quiver?", next = "w_fine2" },
+        { text = "Has the quiver held up all these years?", next = "w_fine2" },
       },
     },
     w_fine2 = {
@@ -2207,7 +2207,7 @@ P:NPC {
       lines = { { id = "ws_default", text = "I try not to think of them, and I fail every day. You can hear the axes from the eastern bridge on a still morning, and the smoke from their mills comes over on the wind. The Sentinels go out to answer it, and some of them come back to me for new armor." } },
       choices = {
         { text = "And the ones who don't come back?", next = "warsong2" },
-        { text = "The orcs say Grom earned this forest.", next = "warsong2" },
+        { text = "The orcs say Grom earned this forest.", next = "BACK", reply = "Earned it by killing Cenarius? Then he paid with blood that was not his to spend." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2219,7 +2219,7 @@ P:NPC {
       lines = { { id = "tw_default", text = "That's well put, and it's true. We're an island on the lake with a bridge at each end, and everything we need comes across one bridge or the other. The Horde is to the east, the furbolgs to the north and the satyrs everywhere, so we listen hard and sleep light." } },
       choices = {
         { text = "Who keeps the town together?", next = "town2" },
-        { text = "It must be lonely, an island in a war.", next = "town2" },
+        { text = "It must be lonely, an island in a war.", next = "BACK", reply = "Less than you'd think. Raene and Kimlya keep us together, a soldier and an innkeeper." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2432,7 +2432,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you believe him?", next = "w_answer2" },
-        { text = "That's a strange comparison.", next = "w_answer2" },
+        { text = "That's a strange comparison.", next = "BACK", reply = "Strange, perhaps, but he believed it, and that is all I ask of an answer." },
       },
     },
     w_answer2 = {
@@ -2627,7 +2627,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you suspect someone?", next = "w_boss2" },
-        { text = "Night cutting is clever.", next = "w_boss2" },
+        { text = "Night cutting is clever.", next = "BACK", reply = "Too clever. Whoever planned it has studied how kaldorei hunt, and that troubles me." },
       },
     },
     w_boss2 = {
@@ -2775,7 +2775,7 @@ P:NPC {
       lines = { { id = "te_default", text = "Bruiseweed root, a little briarthorn, and something I won't name because I don't want the Sentinels brewing it themselves and getting it wrong. It tastes like old bark and regret, and it'll keep a tired watcher sharp until sunrise." } },
       choices = {
         { text = "What happens if it's brewed wrong?", next = "tea2" },
-        { text = "Old bark and regret. You should sell it on that.", next = "tea2" },
+        { text = "Old bark and regret. You should sell it on that.", next = "BACK", reply = "Cylania says the same, and she laughs every time. It sells well enough without the regret." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2804,7 +2804,7 @@ P:NPC {
       },
       choices = {
         { text = "The lake did that?", next = "w_worst2" },
-        { text = "That's alarming.", next = "w_worst2" },
+        { text = "That's alarming.", next = "BACK", reply = "It is. That's why I boil it twice now, and keep a grey patch of grass by the door to remind me." },
       },
     },
     w_worst2 = {
@@ -2955,7 +2955,7 @@ P:NPC {
       lines = { { id = "cp_default", text = "Marukai keeps watch on the naga and counts heads, and she's never once lost count. Je'neu Sancrea is a shaman of the Earthen Ring, and he goes into the deep places on the coast to learn what the naga are digging for. Both of them are trolls, and both of them are good at their work." } },
       choices = {
         { text = "What do you think the naga want?", next = "camp2" },
-        { text = "An orc praising trolls. That's rare.", next = "camp2" },
+        { text = "An orc praising trolls. That's rare.", next = "BACK", reply = "Rare, maybe, but the Darkspear know the sea. Out here that's worth more than pride." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2967,7 +2967,7 @@ P:NPC {
       lines = { { id = "od_default", text = "If he's lucky, he goes back to the cliffs of Thunder Ridge in Durotar and teaches the young ones to fly. If he's not, he flies one too many hauls over elf country. I try to send mine back before that, but Zoram'gar never has enough riders." } },
       choices = {
         { text = "The big male with the cough. Will you send him back?", next = "old2" },
-        { text = "You care for them like warriors.", next = "old2" },
+        { text = "You care for them like warriors.", next = "BACK", reply = "They are warriors. Every one of them flies hauls that would kill a grunt on foot." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2984,7 +2984,7 @@ P:NPC {
       },
       choices = {
         { text = "What will you do when he can't fly?", next = "w_fav2" },
-        { text = "A good beast is worth honouring.", next = "w_fav2" },
+        { text = "A good beast is worth honouring.", next = "BACK", reply = "That one is. When he can't fly, I'll ride him home to Thunder Ridge myself." },
       },
     },
     w_fav2 = {
@@ -3180,7 +3180,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss the Isles?", next = "w_best2" },
-        { text = "Your father sounds wise.", next = "w_best2" },
+        { text = "Your father sounds wise.", next = "BACK", reply = "He was, mon. I think of him every time de line go tight." },
       },
     },
     w_best2 = {
@@ -3371,7 +3371,7 @@ P:NPC {
       },
       choices = {
         { text = "Was she always right?", next = "w_teach2" },
-        { text = "Silence runs in your family.", next = "w_teach2" },
+        { text = "Silence runs in your family.", next = "BACK", reply = "It do, mon. My mother say de fish hear every word, so she never say any." },
       },
     },
     w_teach2 = {
@@ -3560,7 +3560,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he come back for it?", next = "w_odd2" },
-        { text = "A tauren in Astranaar?", next = "w_odd2" },
+        { text = "A tauren in Astranaar?", next = "sa_tauren" },
       },
     },
     w_odd2 = {
@@ -3572,6 +3572,10 @@ P:NPC {
         { text = "Your secret's safe.", next = "BACK", fx = { trait = { discreet = 1 } } },
         { text = "Let's speak of something else, Lardan.", next = "BACK" },
       },
+    },
+    sa_tauren = {
+      lines = { { id = "sa_tauren_d", text = "Not in the town itself, no. My stall stands on the road outside the gate, past where the lamps reach, and he came over the hills from the Horde camp in the dark. For something so large, he walked more quietly than any Sentinel I know." } },
+      choices = { { text = "A quiet visitor, then.", next = "BACK" } },
     },
   },
 
@@ -3944,7 +3948,7 @@ P:NPC {
       },
       choices = {
         { text = "Do your students say the words?", next = "w_learn2" },
-        { text = "A year of thanks.", next = "w_learn2" },
+        { text = "A year of thanks.", next = "BACK", reply = "A year of thanks, for every kill. The forest gives, and we must say so." },
       },
     },
     w_learn2 = {
@@ -4644,7 +4648,7 @@ P:NPC {
       },
       choices = {
         { text = "He brought a mate?", next = "w_stag2" },
-        { text = "You didn't go after him?", next = "w_stag2" },
+        { text = "Did the doe stay with you?", next = "w_stag2" },
       },
     },
     w_stag2 = {
@@ -4833,7 +4837,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss it?", next = "w_before2" },
-        { text = "Dried venison every night.", next = "w_before2" },
+        { text = "Dried venison every night.", next = "BACK", reply = "Every night, for two years. I was the best fish cook on the lake, and now I chew leather." },
       },
     },
     w_before2 = {

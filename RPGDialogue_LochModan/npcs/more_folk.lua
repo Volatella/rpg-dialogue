@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "Did anyone act on what you saw?", next = "x6_air2" },
-        { text = "A map that moves. You must miss it.", next = "x6_air2" },
+        { text = "A map that moves. You must miss it.", next = "BACK", reply = "Every day I'm on the ground, aye. A dwarf gets used tae the sky." },
       },
     },
     x6_air2 = {
@@ -411,7 +411,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you see the troggs from up here?", next = "x6_view2" },
-        { text = "You sound like a poet, not an engineer.", next = "x6_view2" },
+        { text = "You sound like a poet, not an engineer.", next = "BACK", reply = "An engineer who cannae see beauty in a dam should build ditches instead." },
       },
     },
     x6_view2 = {
@@ -561,7 +561,7 @@ P:NPC {
         { id = "x6_pay_l0", text = "Most do, an' the ones who dinnae, I chalk on the inside o' my basket lid, so they see their own name every time they buy. Droken's been on the lid since midsummer an' pays a week behind regular, so I've stopped mindin' an' started countin' it as savin's." },
       },
       choices = {
-        { text = "Chalk on the lid. That's gentle shaming.", next = "x6_pay2" },
+        { text = "Chalk on the lid. That's gentle shaming.", next = "BACK", reply = "Gentle works, an' it keeps the bread movin'." },
         { text = "And if someone never pays at all?", next = "x6_pay2" },
       },
     },
@@ -580,7 +580,7 @@ P:NPC {
       },
       choices = {
         { text = "They'd throw bread at their baker?", next = "x6_fog2" },
-        { text = "Straw and oilcloth. Simple, and clever.", next = "x6_fog2" },
+        { text = "Straw and oilcloth. Simple, and clever.", next = "BACK", reply = "Simple's what lasts on the road. A clever thing breaks the first wet week." },
       },
     },
     x6_fog2 = {
@@ -790,7 +790,7 @@ P:NPC {
       },
       choices = {
         { text = "A bear stole your oats?", next = "xg_oats" },
-        { text = "I'm a hunter. I'll deal with your bear.", next = "xg_oats", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. I'll deal with your bear.", next = "BACK", reply = "Bless ye. Mind Irene's porch, for she'll shoot at anythin' that moves near it.", when = { class = "HUNTER" } },
         { text = "Troggs pushing bears. That's a chain of trouble.", next = "BACK" },
       },
     },

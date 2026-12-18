@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "Where'd you learn to make one?", next = "x8_candle2" },
-        { text = "Demon-cooking candles. Of course you'd sell those.", next = "x8_candle2" },
+        { text = "Demon-cooking candles. Of course you'd sell those.", next = "BACK", reply = "Sure I would, pal, and they sell like hotcakes. Warlocks love a candle that smells of brimstone." },
         { text = "No candles for me today. Something else, Gorzeeki.", next = "BACK" },
       },
     },
@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens if the ink smudges?", next = "x8_steed2" },
-        { text = "A demon horse with bad manners. Sounds expensive.", next = "x8_steed2" },
+        { text = "A demon horse with bad manners. Sounds expensive.", next = "BACK", reply = "Expensive's the word, pal. Good ink costs, and cheap ink gets you eaten." },
       },
     },
     x8_steed2 = {
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "w9_altar_d", text = "Old ogre ground, pal, where the Horde's warlocks used to call down storms on the Alliance back in the bad old days. Master Mor'zul likes it because the stone still hums with all that old magic, and I like it because the beetles up here are huge." } },
       choices = {
         { text = "Do the ogres still come here?", next = "w9_altar2" },
-        { text = "Old Horde warlocks?", next = "w9_altar2" },
+        { text = "Is it safe up here?", next = "w9_altar2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

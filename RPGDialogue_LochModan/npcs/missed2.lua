@@ -31,7 +31,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the gnomes argue about?", next = "x6_who2" },
-        { text = "Miners without work make for a sour room.", next = "x6_who2" },
+        { text = "Miners without work make for a sour room.", next = "BACK", reply = "Sour an' thirsty, which is good for my till an' bad for my tables." },
       },
     },
     x6_who2 = {
@@ -213,7 +213,7 @@ P:NPC {
       },
       choices = {
         { text = "What changed it?", next = "x6_quiet2" },
-        { text = "A goat in the garden sounds like a fine sort of trouble.", next = "x6_quiet2" },
+        { text = "A goat in the garden sounds like a fine sort of trouble.", next = "BACK", reply = "It was, an' I'd give a good deal tae have it back." },
       },
     },
     x6_quiet2 = {
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Skyhammer let you near him?", next = "x6_bird2" },
-        { text = "A gryphon that won't retire. Like Cragg.", next = "x6_bird2", fx = { trait = { witty = 1 } } },
+        { text = "A gryphon that won't retire, like Cragg. Does he let you near?", next = "x6_bird2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_bird2 = {
@@ -512,7 +512,7 @@ P:NPC {
         { id = "x6_glass_l0", text = "A gnome's glass from Tinker Town, bought off a refugee who needed the silver more than he needed the glass. It's got a crack in the far lens that I've learned tae look past, an' it shows me the ridge crest clearer than any dwarf's eye." },
       },
       choices = {
-        { text = "A cracked lens on a nervous watch. Fitting.", next = "x6_glass2" },
+        { text = "A cracked lens on a nervous watch. Fitting.", next = "BACK", reply = "Fittin' enough, an' it still sees farther than my own eyes do." },
         { text = "What have you seen through it lately?", next = "x6_glass2" },
       },
     },
@@ -689,7 +689,7 @@ P:NPC {
       },
       choices = {
         { text = "Restful? Bludd's snoring?", next = "x6_sleep2" },
-        { text = "A night guard's day must be very long.", next = "x6_sleep2" },
+        { text = "A night guard's day must be very long.", next = "BACK", reply = "Long, an' loud, but I've slept in worse places." },
       },
     },
     x6_sleep2 = {
@@ -855,7 +855,7 @@ P:NPC {
       },
       choices = {
         { text = "And the least honest?", next = "x6_honest2" },
-        { text = "A true scale's worth more than a smile.", next = "x6_honest2" },
+        { text = "A true scale's worth more than a smile.", next = "BACK", reply = "Aye, an' Drac would say the same, if he said anythin' at all." },
       },
     },
     x6_honest2 = {
@@ -1381,7 +1381,7 @@ P:NPC {
       },
       choices = {
         { text = "I fish too. What's biting in the loch?", next = "x6_fishing2", when = { profession = "Fishing" } },
-        { text = "Patience over cleverness. You'd say that about anything.", next = "x6_fishing2" },
+        { text = "Patience over cleverness. You'd say that about anything.", next = "BACK", reply = "I would, an' I'd be right about most o' it." },
       },
     },
     x6_fishing2 = {
@@ -1532,7 +1532,7 @@ P:NPC {
       },
       choices = {
         { text = "Is anyone clearing the mine?", next = "x6_kobolds2" },
-        { text = "Daft and candle-mad. Not much of a threat.", next = "x6_kobolds2" },
+        { text = "Daft and candle-mad. Not much of a threat.", next = "BACK", reply = "No' one at a time, but they breed like mice, an' the mine's deep." },
       },
     },
     x6_kobolds2 = {
@@ -1724,7 +1724,7 @@ P:NPC {
         { id = "x6_trust_l0", text = "Vrok, for his powder's honest even if he isnae quiet. Cragg, for he's held this town through two wars. Kadrell, mostly. The rest I trust as far as I can see them, which on a dark night isnae far." },
       },
       choices = {
-        { text = "Not even Roghan? He seems gentle.", next = "x6_trust2" },
+        { text = "Not even Roghan? He seems gentle.", next = "BACK", reply = "Roghan's gentle, an' gentle folk trust everybody, which is the danger." },
         { text = "Short list. Is there room on it for me?", next = "x6_trust2" },
       },
     },
@@ -1879,7 +1879,7 @@ P:NPC {
       },
       choices = {
         { text = "So the dig and the valley were made by the same hands?", next = "x6_read2" },
-        { text = "You've got oil on page three already.", next = "x6_read2", fx = { trait = { witty = 1 } } },
+        { text = "You've oil on page three. Did the same hands make both?", next = "x6_read2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_read2 = {
@@ -2283,7 +2283,7 @@ P:NPC {
       },
       choices = {
         { text = "Is that why you're on the short patrol?", next = "ms_why" },
-        { text = "I've fought troggs too. They're tough.", next = "ms_why", when = { minLevel = 12 } },
+        { text = "I've fought troggs too. They're tough.", next = "BACK", reply = "Then ye'll know what a trogg club does tae a knee.", when = { minLevel = 12 } },
       },
     },
     ms_why = {
@@ -2369,7 +2369,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever come down onto the road by day?", next = "x6_spiders2" },
-        { text = "A rifle as a web broom. Clever, if horrible.", next = "x6_spiders2" },
+        { text = "A rifle as a web broom. Clever, if horrible.", next = "BACK", reply = "Horrible's the word, an' I've stopped lookin' at what comes off the barrel." },
       },
     },
     x6_spiders2 = {

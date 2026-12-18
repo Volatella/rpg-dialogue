@@ -32,7 +32,7 @@ P:NPC {
       lines = { { id = "x7_isle_l", text = "Look dere, mon: de smoke over Zul'Gurub. We see it from here, and de sea is at our back. Should de Soulflayer rise before we are ready, de boats will take us home. De jungle would not." } },
       choices = {
         { text = "So you're ready to flee?", next = "x7_isle2" },
-        { text = "A wise place for a watcher.", next = "x7_isle2" },
+        { text = "A wise place for a watcher.", next = "BACK", reply = "Wise, and humble, mon. From de water we see de whole coast, and de boats are ready if de city wakes too soon." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "x7_kin_l", text = "Falthir, who reads de old relics with his fingers, and Maywiki, who keeps de hexes and de charms. And de warriors, who say little and sharpen much, as warriors do." } },
       choices = {
         { text = "Do you all agree about Hakkar?", next = "x7_kin2" },
-        { text = "Falthir lost his eyes to an idol, he says.", next = "x7_kin2" },
+        { text = "Falthir lost his eyes to an idol, he says.", next = "BACK", reply = "He did, mon, and I looked into de bones and dey gave me sight. Neither of us knows which is de better bargain." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "w8_bone_a", text = "Dey do not speak, mon, dey fall, and the way they fall is the whole of de tellin'. Raptor bones for the jungle, shark bones for the sea, and one old finger bone from a Gurubashi priest dat always points the same way, toward the city." } },
       choices = {
         { text = "Where did you get a Gurubashi priest's finger?", next = "w8_bone2" },
-        { text = "Bones fall where they fall. That's chance.", next = "w8_bone2" },
+        { text = "Bones fall where they fall. That's chance.", next = "BACK", reply = "Chance is a word for what you cannot see yet, friend, and I have spent a long life seein' it a little sooner dan most." },
         { text = "The spirits speak to me as well, elder.", next = "w8_bone2", when = { class = "SHAMAN" } },
         { text = "Can we turn to something else, Al'tabim?", next = "BACK" },
       },
@@ -193,7 +193,7 @@ P:NPC {
       lines = { { id = "x7_seer_l", text = "He sees, and I touch, friend, and we have argued about it for forty years. He tells me de Soulflayer rises, and I tell him de relics in my hands grow warmer every month, and den we both go quiet, because we have said de same ting." } },
       choices = {
         { text = "The relics grow warmer?", next = "x7_seer2" },
-        { text = "So you agree, in the end.", next = "x7_seer2" },
+        { text = "So you agree, in the end.", next = "BACK", reply = "We agree on what is comin', friend, and we will argue about everything else until it comes." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -361,8 +361,8 @@ P:NPC {
       lines = { { id = "w8_pay_a", text = "Charms for the shoulders, mon, and enchantments for the head and legs, de old Zandalar work dat nobody else in this world can make. But I do not hand them out for one dead bat, so do not ask me today." } },
       choices = {
         { text = "What does it take, then?", next = "w8_pay2" },
-        { text = "I'd fight Hakkar without any reward.", next = "w8_pay2", fx = { align = { order = -1 } } },
-        { text = "A fair trade. Blood for gold, and no pretending.", next = "w8_pay2", fx = { align = { order = 1 } } },
+        { text = "I'd fight Hakkar without any reward.", next = "w8_pay2", reply = "Den you are a rare one, mon, and de tribe still rewards de rare ones, but only when de reward is earned.", fx = { align = { order = -1 } } },
+        { text = "A fair trade. Blood for gold, and no pretending.", next = "w8_pay2", reply = "Good, an honest bargain, mon, and de tribe pays honest. But de gold must be earned.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else, Rin'wosho?", next = "BACK" },
       },
     },
@@ -512,7 +512,7 @@ P:NPC {
       lines = { { id = "w8_law_a", text = "De first time, I take deir weapon and dey get it back when dey leave. De second time, dey leave without it, and de sharks between here and de mainland are very fond of swimmers." } },
       choices = {
         { text = "Have Horde and Alliance ever fought here?", next = "w8_law2" },
-        { text = "Hard rules for allies.", next = "w8_law2" },
+        { text = "Hard rules for allies.", next = "BACK", reply = "Hard, yes, but simple, and simple rules keep de peace on a small beach. Even an orc and a dwarf learned to wait deir turn." },
         { text = "Then I'll keep my weapon sheathed.", next = "BACK" },
       },
     },
@@ -528,7 +528,7 @@ P:NPC {
       lines = { { id = "d6_night_a", text = "Fires in de city across de water, and on bad nights, drums. De drums have been louder dis season dan any season before, and de headshrinkers say it means de Soulflayer is nearly awake." } },
       choices = {
         { text = "What happens if he wakes fully?", next = "d6_night2" },
-        { text = "Drums can be a trick to frighten you.", next = "d6_night2" },
+        { text = "Drums can be a trick to frighten you.", next = "BACK", reply = "A trick? Dese are not Kurzen's drums, friend. De Hakkari beat dem for deir god, and he is wakin'." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -662,7 +662,7 @@ P:NPC {
       lines = { { id = "w8_belt_a", text = "Heh, dis one was a Hakkari priest of de bat, and dis one a spy who swam over with poison in his teeth. Dis little one I am still askin' questions, because he does not want to tell me where his master sleeps." } },
       choices = {
         { text = "Does he ever answer?", next = "w8_belt2" },
-        { text = "I'd rather not hear the questions.", next = "w8_belt2" },
+        { text = "I'd rather not hear the questions.", next = "BACK", reply = "Den cover your ears, stranger, because he only answers in whispers, at night, when de fire is low." },
         { text = "A priest of the Light would call this an abomination.", next = "w8_belt2", when = { class = "PRIEST" } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -700,7 +700,7 @@ P:NPC {
       lines = { { id = "d6_exz_a", text = "Exzhal speaks for de king, and he makes sure we never forget it, not even while he eats. But he collects de priests' heads, and I shrink dem, so we have a fine working friendship and very little else." } },
       choices = {
         { text = "And Vinchaxa?", next = "d6_exz2" },
-        { text = "You don't sound fond of him.", next = "d6_exz2" },
+        { text = "You don't sound fond of him.", next = "BACK", reply = "Fond is a big word on dis beach, mon. Exzhal and I are useful to each other, and dat is enough for de Zandalar." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -816,8 +816,8 @@ P:NPC {
       lines = { { id = "w8_fix_a", text = "Fix a fight? Kid, I'm wounded, deeply wounded, and also yes, they try every week. A bookmaker paid me once to drop the chest on the north side of the pit where his fella was waitin', and I took the coin and dropped it on the south side." } },
       choices = {
         { text = "Wasn't he angry?", next = "w8_fix2" },
-        { text = "Taking his coin and cheating him is still crooked.", next = "w8_fix2", fx = { align = { order = 1 } } },
-        { text = "Good. A bookmaker who cheats deserves cheating back.", next = "w8_fix2", fx = { align = { order = -1 } } },
+        { text = "Taking his coin and cheating him is still crooked.", next = "w8_fix2", reply = "Maybe it was, kid, and I'll not pretend otherwise.", fx = { align = { order = 1 } } },
+        { text = "Good. A bookmaker who cheats deserves cheating back.", next = "w8_fix2", reply = "That's how I saw it, kid, and I'd do it again.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -851,7 +851,7 @@ P:NPC {
       lines = { { id = "d6_worst_a", text = "Eleven of 'em in the pit at once, Horde and Alliance and a gnome nobody could explain, and they fought for half an hour over the box. By the end the gnome was the only one standin', on account of he'd been hidin' under the chest the whole time." } },
       choices = {
         { text = "Did the gnome keep the loot?", next = "d6_worst2" },
-        { text = "That's a story you've told before.", next = "d6_worst2" },
+        { text = "That's a story you've told before.", next = "BACK", reply = "Every chance I get, chum, because a good story brings more folk to the walls than any chest I've ever dropped." },
         { text = "I had something else on my mind, Short John.", next = "BACK" },
       },
     },
@@ -965,7 +965,7 @@ P:NPC {
       lines = { { id = "w8_bs_a", text = "Crossed 'em, fought 'em and once drank with 'em, matey, though not all on the same night. The Bloodsail weren't always the mad dogs they are now; they used to take a ship's cargo and leave the crew alive to sail home poorer." } },
       choices = {
         { text = "What changed them?", next = "w8_bs2" },
-        { text = "You drank with pirates? I'm not surprised.", next = "w8_bs2" },
+        { text = "You drank with pirates? I'm not surprised.", next = "BACK", reply = "Aye, matey, back when a Bloodsail captain would share a bottle before he searched your hold. Those days are long gone." },
         { text = "Kul Tiras would hang every one of them.", next = "w8_bs2", when = { race = "Human" } },
         { text = "I have another question for you, MacKinley.", next = "BACK" },
       },
@@ -1003,7 +1003,7 @@ P:NPC {
       lines = { { id = "d6_debts_a", text = "Half the Salty Sailor and a fair share of the docks, but most of them pay when they're asked twice. It's only Shaky who's made a career of runnin', and I respect the effort, even if I won't forgive the sum." } },
       choices = {
         { text = "How do you keep track of it all?", next = "d6_debts2" },
-        { text = "You must not be well loved in this town.", next = "d6_debts2" },
+        { text = "You must not be well loved in this town.", next = "BACK", reply = "Loved? Matey, nobody loves the man who remembers their debts, but they all come back when they need another loan." },
         { text = "I'd like to talk about something else, Sea Wolf.", next = "BACK" },
       },
     },
@@ -1301,7 +1301,7 @@ P:NPC {
       lines = { { id = "d6_elders_a", text = "Winterhoof sits upon a goblin rooftop in Booty Bay, laughing at the harbour, and I am told he finds it very comfortable. We are not alike, he and I, but the moon calls us both home at the same hour, and that is a kind of kinship." } },
       choices = {
         { text = "What do you seek from those who visit you?", next = "d6_elders2" },
-        { text = "A tauren on a roof. I'd like to see that.", next = "d6_elders2" },
+        { text = "A tauren on a roof. I'd like to see that.", next = "BACK", reply = "I would like you to see it too, child, for he laughs more as a spirit than he ever did with hooves on the ground. Visit him, and remember us both." },
         { text = "I had something else on my mind, Elder.", next = "BACK" },
       },
     },
@@ -1451,7 +1451,7 @@ P:NPC {
       lines = { { id = "w8_gob_a", text = "One of them does, a small one who comes up to sweep the roof and talks to me while he works. He asked me once whether a spirit pays rent, and when I said no, he looked very sad for a long time." } },
       choices = {
         { text = "What else does he talk about?", next = "w8_gob2" },
-        { text = "A goblin would charge the sky for rain.", next = "w8_gob2" },
+        { text = "A goblin would charge the sky for rain.", next = "BACK", reply = "Most would, little one, but this one has never tried to sell me anything, which is restful. I think he is the only goblin in Booty Bay who hasn't." },
         { text = "My people would never sit on a goblin's roof.", next = "w8_gob2", when = { race = "Tauren" } },
         { text = "Can we turn to something else, Elder?", next = "BACK" },
       },
@@ -1676,7 +1676,7 @@ P:NPC {
       lines = { { id = "w8_paint_a", text = "Marks of de beast, so de spirit knows whose skin it was, mon, and marks of de hunter, so it knows who to thank. Red from de jungle berries, black from de fire, and white from de bones Se'Jib grinds himself." } },
       choices = {
         { text = "Does the paint make the armor stronger?", next = "w8_paint2" },
-        { text = "It sounds like superstition to me.", next = "w8_paint2" },
+        { text = "It sounds like superstition to me.", next = "BACK", reply = "Call it what you like, friend. A hunter who knows de spirit is watchin' walks quieter and kills cleaner, and dat be all de magic Se'Jib needs." },
         { text = "My grandmother painted her hides that way on the Echo Isles.", next = "w8_paint2", when = { race = "Troll" } },
         { text = "Let me take this another way, Se'Jib.", next = "BACK" },
       },
@@ -2117,7 +2117,7 @@ P:NPC {
       lines = { { id = "w8_tok_a", text = "Little treasures, friend, a pet in a cage, a trinket that sparkles, the sort of thing a hero buys after a long fight to remind them they're more than a sword. The faire hands out the tokens, and Landro turns them into memories." } },
       choices = {
         { text = "How do you get the faire to work with you?", next = "w8_tok2" },
-        { text = "Overpriced trinkets for tired heroes.", next = "w8_tok2" },
+        { text = "Overpriced trinkets for tired heroes.", next = "BACK", reply = "Overpriced, friend? Every trinket on this shelf came off a Darkmoon wagon, and the faire never sells cheap, so neither do I." },
         { text = "A rogue appreciates a trinket that fits in a pocket.", next = "w8_tok2", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Landro?", next = "BACK" },
       },
@@ -2271,7 +2271,7 @@ P:NPC {
       lines = { { id = "w8_wt_a", text = "The noises, friend, because this jungle never goes quiet, and after a few hours every monkey sounds like a Kurzen scout. The worst nights are when it does go quiet, because something big has come down to the river." } },
       choices = {
         { text = "How do you tell a scout from a monkey?", next = "w8_wt2" },
-        { text = "You sound like you need more sleep.", next = "w8_wt2" },
+        { text = "You sound like you need more sleep.", next = "BACK", reply = "Sleep's for the ones who went off with the colonel, friend. Corporal Sethman says I'm jumpy, and jumpy men are still alive in this camp." },
         { text = "I stood night watches in the Second War too.", next = "w8_wt2", when = { race = "Dwarf" } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -2566,7 +2566,7 @@ P:NPC {
       lines = { { id = "w8_sea_a", text = "In long canoes, many nights on open water, with de priests singin' to keep de sea calm. Two canoes did not reach Yojamba, and we do not speak of what took dem." } },
       choices = {
         { text = "Do you know what took them?", next = "w8_sea2" },
-        { text = "I'm sorry for the ones you lost.", next = "w8_sea2" },
+        { text = "I'm sorry for the ones you lost.", next = "BACK", reply = "Thank you, friend. Molthor says dey paid de first price of dis war, and every blade you bring de Hand honours what dey gave." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

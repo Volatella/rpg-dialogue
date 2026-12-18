@@ -44,7 +44,7 @@ P:NPC {
     mb_tosamina = {
       lines = { { id = "mb_tosamina_l", text = "She is, and she is younger than I am, which helps more than she knows. Tosamina chases them over the rooftops while I chase them through their lessons, and between us we lose one child a week for an hour, which is a good record." } },
       choices = {
-        { text = "Only for an hour, thankfully.", next = "mb_tosamina2" },
+        { text = "Only for an hour, thankfully.", next = "BACK", reply = "An hour is long enough to fray an old matron's nerves, I promise you." },
         { text = "Where do they usually end up?", next = "mb_tosamina2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -197,7 +197,7 @@ P:NPC {
       lines = { { id = "w2th_default", text = "Once! I climbed on a crate outside Grommash Hold and he walked right past, and he's bigger than the door, nearly. He looked at me and nodded, like I was a grunt, and I didn't wash that side of my face for a week." } },
       choices = {
         { text = "Did he say anything to you?", next = "w2thrall2" },
-        { text = "You should wash your face, little one.", next = "w2thrall2" },
+        { text = "You should wash your face, little one.", next = "BACK", reply = "Matron says that too, but the dirt keeps the sun off my nose." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -360,7 +360,7 @@ P:NPC {
       },
       choices = {
         { text = "What have they taught you?", next = "x4_troll2" },
-        { text = "Perhaps it is a curse, to them.", next = "x4_troll2" },
+        { text = "Perhaps it is a curse, to them.", next = "BACK", reply = "Perhaps, but they share it as freely as any blessing I have known." },
         { text = "I'll leave you to your ledger. Something else.", next = "BACK" },
       },
     },
@@ -378,7 +378,7 @@ P:NPC {
       lines = { { id = "w2fr_default", text = "In packed salt, in sealed jars, out of the sun, as one would keep any specimen of value. The orcs laughed at the jars until a crate left in the open rotted to brown slime in two days, and now they carry the jars for me." } },
       choices = {
         { text = "Do you lose many shipments?", next = "w2fresh2" },
-        { text = "Salt for flowers? Unusual.", next = "w2fresh2" },
+        { text = "Salt for flowers? Unusual.", next = "BACK", reply = "Unusual, but it keeps them fresh all the way to Tirisfal." },
         { text = "Let me take this another way, Apothecary.", next = "BACK" },
       },
     },
@@ -533,7 +533,7 @@ P:NPC {
       lines = { { id = "w2ml_default", text = "Boiled kodo, on my first week with the pot, before anyone told me that kodo wants a day of smoke and not an hour of water. The grunts ate it, because grunts eat anything, and they chewed it for the rest of the march." } },
       choices = {
         { text = "Did they forgive you?", next = "w2meal2" },
-        { text = "I've eaten worse in the field.", next = "w2meal2" },
+        { text = "I've eaten worse in the field.", next = "BACK", reply = "Not like that, you haven't. They still bring it up at the Valley of Honor fires." },
         { text = "Let me take this another way, Bloodguard.", next = "BACK" },
       },
     },
@@ -653,7 +653,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you land it in the end?", next = "w2fish2" },
-        { text = "I think the elders made it larger.", next = "w2fish2" },
+        { text = "I think the elders made it larger.", next = "BACK", reply = "Perhaps they did. A great fish grows a little every time it is told." },
         { text = "Let me ask you about something else, Chief.", next = "BACK" },
       },
     },
@@ -1023,7 +1023,7 @@ P:NPC {
       lines = { { id = "w2fw_default", text = "The little white ones that grow on the mesa tops above Bloodhoof, too small and too bitter to be any use to an alchemist. Nobody gathers them, and so they cover the stone every spring like a fall of snow." } },
       choices = {
         { text = "What do you love about a flower that's no use?", next = "w2flower2" },
-        { text = "I'd like to see that.", next = "w2flower2" },
+        { text = "I'd like to see that.", next = "BACK", reply = "Then go to Mulgore in the spring, friend. The mesa tops look as if it has snowed." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1147,7 +1147,7 @@ P:NPC {
       lines = { { id = "w2gn_default", text = "With a needle, nightly, as any lady's maid would have done for me once. It is Lordaeron silk, the last of my wardrobe, and the Durotar dust is a war I fight every evening and lose every morning." } },
       choices = {
         { text = "Wouldn't something more practical serve you better?", next = "w2gown2" },
-        { text = "You mend it yourself? I'm surprised.", next = "w2gown2" },
+        { text = "You mend it yourself? I'm surprised.", next = "BACK", reply = "Who else would I trust with it? No one else remembers what it was." },
         { text = "Can we turn to something else, my lady?", next = "BACK" },
       },
     },
@@ -1271,7 +1271,7 @@ P:NPC {
       lines = { { id = "w2vn_default", text = "Silver, in the Alterac foothills, a seam as wide as my hand running straight down into the dark. The lord took every ounce of it and gave each of us an extra loaf that week, and I thought that was generous, then." } },
       choices = {
         { text = "And now?", next = "w2vein2" },
-        { text = "A loaf for a fortune. That stings.", next = "w2vein2" },
+        { text = "A loaf for a fortune. That stings.", next = "BACK", reply = "It stung, once. These days I only remember that the bread was stale." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1519,7 +1519,7 @@ P:NPC {
       lines = { { id = "w2cv_default", text = "I carve little kodo from the soft stone the peons throw away, and I give them to the orphans who come through the valley. Matron Battlewail says I am spoiling them, but she keeps one on her own windowsill." } },
       choices = {
         { text = "May I see one?", next = "w2carve2" },
-        { text = "A guard should keep her hands free.", next = "w2carve2" },
+        { text = "A guard should keep her hands free.", next = "BACK", reply = "They are free when it matters. The carving waits in my belt until the watch is quiet." },
         { text = "Can we turn to something else, Stoneguard?", next = "BACK" },
       },
     },
@@ -1640,7 +1640,7 @@ P:NPC {
       lines = { { id = "w2cn_default", text = "Orcs don't count, {g:lad|lass}, they heap. Ask a grunt how much copper's in the crate an' he'll say 'a lot', an' ask a troll an' he'll say 'enough', an' the tauren just look at ye kindly an' say the Earth Mother provides." } },
       choices = {
         { text = "So how do you get a number?", next = "w2count2" },
-        { text = "Maybe 'a lot' is good enough.", next = "w2count2" },
+        { text = "Maybe 'a lot' is good enough.", next = "BACK", reply = "Not for Ironforge, it isn't. They want a number, an' they'll get one." },
         { text = "Can we turn to something else, Commander?", next = "BACK" },
       },
     },
@@ -2152,7 +2152,7 @@ P:NPC {
       lines = { { id = "w2tr_default", text = "De one dat works too fast, mon. A slow poison you can steer, but a fast one be a wild raptor in a bottle, an' I seen it splash back on de rogue who threw it more times dan I like to remember." } },
       choices = {
         { text = "So you avoid fast poisons altogether?", next = "w2trust2" },
-        { text = "A fast poison ends a fight quickly.", next = "w2trust2" },
+        { text = "A fast poison ends a fight quickly.", next = "BACK", reply = "Quick for dem, mon, an' sometimes quick for you too, if de fumes find your breath." },
         { text = "Let me ask you about something else, Zando'zan.", next = "BACK" },
       },
     },
@@ -2764,7 +2764,7 @@ P:NPC {
       lines = { { id = "w2tt_default", text = "Sugar, flour, a little cinnamon from the goblins, and the recipe from my old bakery in Brill, my dear. I cannot taste them anymore, so I make them by memory and watch the faces of those who eat them." } },
       choices = {
         { text = "How do you know they're good?", next = "w2treats2" },
-        { text = "Treats from the dead feel risky.", next = "w2treats2" },
+        { text = "Treats from the dead feel risky.", next = "BACK", reply = "Only to your waistline, dear. Everything in my basket is fresher than I am." },
         { text = "Let's speak of something else, Rachelle.", next = "BACK" },
       },
     },
@@ -2899,7 +2899,7 @@ P:NPC {
       lines = { { id = "w2sl_default", text = "Ogre Weepers, pal! Black toffee so hard you suck on it for an hour, and so sweet it makes your eyes water. The grunts on the gate buy 'em by the bag for the long watch, and the dentists in Ratchet send me thank-you notes." } },
       choices = {
         { text = "Do ogres really weep at them?", next = "w2seller2" },
-        { text = "Toffee that hard sounds dangerous.", next = "w2seller2" },
+        { text = "Toffee that hard sounds dangerous.", next = "BACK", reply = "Only to your teeth, pal, and on trolls those grow back." },
         { text = "I have another question for you, Alowicious.", next = "BACK" },
       },
     },
@@ -3039,7 +3039,7 @@ P:NPC {
       lines = { { id = "w2cl_default", text = "Blue, pal, every time! Red's easy, gold's easy, green just needs a little copper, but blue burns out before it gets high enough to see. I've been chasin' a proper blue rocket since before I lost my first eyebrow." } },
       choices = {
         { text = "Have you ever got close?", next = "w2colour2" },
-        { text = "Nobody would notice a missing blue.", next = "w2colour2" },
+        { text = "Nobody would notice a missing blue.", next = "BACK", reply = "I would, pal. A firework without that blue is just a loud orange." },
         { text = "Let me ask you about something else, Kizzak.", next = "BACK" },
       },
     },
@@ -3176,7 +3176,7 @@ P:NPC {
       lines = { { id = "w2lg_default", text = "One for an old far seer, half a year in the making, from a single length of Mulgore ash. He wanted the spirits of all four elements carved along it, and he wanted each one to look as though it disagreed with the others." } },
       choices = {
         { text = "Did you manage it?", next = "w2long2" },
-        { text = "Half a year for one staff seems slow.", next = "w2long2" },
+        { text = "Half a year for one staff seems slow.", next = "BACK", reply = "Slow, but the spirits do not hurry for a carver, and neither should he." },
         { text = "Can we turn to something else, Ukra'nor?", next = "BACK" },
       },
     },
@@ -3573,7 +3573,7 @@ P:NPC {
       lines = { { id = "w2od_default", text = "A kodo skull, pal, with a map scratched on the inside of it, sold to me by a tauren who swore it showed the way to the Kolkar treasure. I sold it to a Forsaken collector, he sold it back to me, and I've now sold it four times." } },
       choices = {
         { text = "Did anyone ever follow the map?", next = "w2odd2" },
-        { text = "Selling the same skull four times is a swindle.", next = "w2odd2" },
+        { text = "Selling the same skull four times is a swindle.", next = "BACK", reply = "A swindle's when the skull is fake, pal. Mine's real every single time." },
         { text = "Let's speak of something else, Kozish.", next = "BACK" },
       },
     },
@@ -3956,7 +3956,7 @@ P:NPC {
       lines = { { id = "w2ax_default", text = "Quilboar-Ender! Or Centaur-Splitter. Or maybe Grom, because Gorehowl is already taken, and Goma says you shouldn't name an axe after a living orc in case he wants it back." } },
       choices = {
         { text = "Does an axe really need a name?", next = "w2axe2" },
-        { text = "Name it after your father.", next = "w2axe2" },
+        { text = "Name it after your father.", next = "BACK", reply = "My father! Yes, then it gets told with his story and mine together." },
         { text = "I'd like to talk about something else, Zazo.", next = "BACK" },
       },
     },
@@ -4109,7 +4109,7 @@ P:NPC {
       lines = { { id = "ed_orcs_l", text = "Most do, child, for they are busy with the living, as they should be. But every festival one or two stop and ask who I was, and those are the ones I came back for." } },
       choices = {
         { text = "What do you tell them?", next = "ed_orcs2" },
-        { text = "I stopped, at least.", next = "ed_orcs2" },
+        { text = "I stopped, at least.", next = "BACK", reply = "You did, child, and that is more than most. Stopping is how listening begins." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -4124,7 +4124,7 @@ P:NPC {
       lines = { { id = "ed_young_l", text = "The young bulls and cows of my clan, who had never seen a winter on the open plains. I taught them to find water under snow and to keep the kodo moving when the wind wanted them to stop." } },
       choices = {
         { text = "What happened if the kodo stopped?", next = "ed_young2" },
-        { text = "That sounds like hard teaching.", next = "ed_young2" },
+        { text = "That sounds like hard teaching.", next = "BACK", reply = "Hard, but the plains were harder, and they did not forgive a slow learner." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -4278,7 +4278,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone wakes it on purpose? Who would do that?", next = "x4_omen2" },
-        { text = "So the festival has teeth.", next = "x4_omen2" },
+        { text = "So the festival has teeth.", next = "BACK", reply = "It does, friend, though only for those who go looking for them." },
         { text = "I'll keep my fireworks dry. Something else.", next = "BACK" },
       },
     },
@@ -4297,7 +4297,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the bankers mind your shouting?", next = "x4_bank2" },
-        { text = "People do forget the dead easily.", next = "x4_bank2" },
+        { text = "People do forget the dead easily.", next = "BACK", reply = "They do, and so I shout. The elders deserve to be remembered loudly." },
         { text = "I'm thinking about gold, I admit. Something else.", next = "BACK" },
       },
     },
@@ -4464,7 +4464,7 @@ P:NPC {
       lines = { { id = "w2ct_default", text = "Gladly. When the young Warchief first stood in this canyon, he did not name the city for himself, as a human king would. He named it for his old master, Orgrim Doomhammer, who died freeing him, so that every orc who says the city's name says a dead friend's name too." } },
       choices = {
         { text = "Is that tale true?", next = "w2city2" },
-        { text = "A grim thing, naming a city for the dead.", next = "w2city2" },
+        { text = "A grim thing, naming a city for the dead.", next = "BACK", reply = "Grim, perhaps, but I am dead myself, and I find it a comfort." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -4703,7 +4703,7 @@ P:NPC {
       lines = { { id = "w2fd_default", text = "Raw meat for the wolves, grain and hay for the kodo, and the raptors eat whatever they can catch, which some days includes the stable boys. I keep the raptors' pen furthest from the door, and I don't turn my back on it." } },
       choices = {
         { text = "Have they ever caught a stable boy?", next = "w2feed2" },
-        { text = "A raptor knows only hunger.", next = "w2feed2" },
+        { text = "A raptor knows only hunger.", next = "BACK", reply = "Hunger, and the hand that feeds it, so long as that hand stays in front." },
         { text = "Let me ask you about something else, Raider.", next = "BACK" },
       },
     },
@@ -4967,7 +4967,7 @@ P:NPC {
       },
       choices = {
         { text = "Even the shopkeepers fought?", next = "x4_raid2" },
-        { text = "Bold of them to try.", next = "x4_raid2" },
+        { text = "Bold of them to try.", next = "BACK", reply = "Bold, and foolish. Even the shopkeepers came out swinging that day." },
         { text = "I'll keep watch for the next ones. Next.", next = "BACK" },
       },
     },
@@ -5004,7 +5004,7 @@ P:NPC {
       lines = { { id = "w2og_default", text = "Wandered in from the Barrens with a caravan, drank three barrels of grog at the inn and tried to marry the bank. Took six of us to talk him out of it, and he cried the whole way to the gate." } },
       choices = {
         { text = "Marry the bank?", next = "w2ogre2" },
-        { text = "Six grunts against one ogre is fair odds.", next = "w2ogre2" },
+        { text = "Six grunts against one ogre is fair odds.", next = "BACK", reply = "Fair for the ogre, maybe. He was mostly busy proposing to the bank." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

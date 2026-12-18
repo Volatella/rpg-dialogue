@@ -1323,7 +1323,7 @@ P:NPC {
       lines = { { id = "d6_smith_a", text = "Ironforge forges for weight and Stormwind forges for show, and that's nae as unkind as it sounds. A human knight wants to be seen on the field and a dwarf wants to walk off it, and the best armour in this hall does both." } },
       choices = {
         { text = "Which matters more, in the end?", next = "d6_smith2" },
-        { text = "Spoken like a dwarf.", next = "d6_smith2" },
+        { text = "Spoken like a dwarf.", next = "BACK", reply = "Aye, an' I'll take that as the compliment it is. Dwarven armour is meant tae bring ye home." },
         { text = "Let's turn to something else.", next = "BACK" },
       },
     },
@@ -1482,7 +1482,7 @@ P:NPC {
       lines = { { id = "d6_odd_a", text = "A knight-captain wanted a sword that was also a spyglass, for seeing the enemy and then stabbing him with the same object. I drew up three designs, and every one of them was a worse sword and a worse spyglass, which I put in my report with a diagram." } },
       choices = {
         { text = "Did he buy one anyway?", next = "d6_odd2" },
-        { text = "Some ideas are better left on paper.", next = "d6_odd2" },
+        { text = "Some ideas are better left on paper.", next = "BACK", reply = "That was my conclusion too, with a diagram to prove it. The diagram is rather handsome." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -1660,7 +1660,7 @@ P:NPC {
       lines = { { id = "d6_pot_a", text = "Tea! Proper tea, from a shop in the Trade District that gets it off the Menethil boats, and I brew it stronger than the officers like. A cup of it after the battlegrounds does more for a knight's nerves than any medal I could pin on him." } },
       choices = {
         { text = "Do the officers actually drink it?", next = "d6_pot2" },
-        { text = "A gnome with a tea habit. I like it.", next = "d6_pot2" },
+        { text = "A gnome with a tea habit. I like it.", next = "BACK", reply = "A habit is only a ritual that admits it. I brew it at four exactly, and the hall runs better for it." },
         { text = "Let's change the subject.", next = "BACK" },
       },
     },
@@ -1836,7 +1836,7 @@ P:NPC {
     d6_miss = {
       lines = { { id = "d6_miss_a", text = "Every hour, though I have learned to stand still with it. I miss the sound of the leaves above Astranaar at night, and here the only sound at night is the bells, and the bells are very sure of themselves." } },
       choices = {
-        { text = "Ishnu-alah, Sergeant Major. The forest remembers you.", next = "d6_miss2", when = { race = "NightElf" } },
+        { text = "Ishnu-alah, Sergeant Major. Will you go back to the forest?", next = "d6_miss2", when = { race = "NightElf" } },
         { text = "Will you go back when your service ends?", next = "d6_miss2" },
         { text = "I'll not press you on it.", next = "BACK" },
       },
@@ -1854,7 +1854,7 @@ P:NPC {
     d6_humans = {
       lines = { { id = "d6_humans_a", text = "That they are brave and very loud, and that they forget quickly, which may be how they stay brave. Your footmen will march into a battle that killed their fathers, singing, and my sisters do not understand how." } },
       choices = {
-        { text = "Short lives make for bold soldiers.", next = "d6_humans2" },
+        { text = "Short lives make for bold soldiers.", next = "BACK", reply = "Bold, and quick to forgive themselves. My sisters find it strange, and I find it a little enviable." },
         { text = "Do you understand it?", next = "d6_humans2" },
         { text = "Let's leave it there.", next = "BACK" },
       },
@@ -2183,7 +2183,7 @@ P:NPC {
       lines = { { id = "d6_hammon_a", text = "Everything I know about standing, which turns out to be most of the job. He taught me never to lock my knees, never to look bored when a general passes, and never to look interested when a noble does, and I've only failed at the last one twice." } },
       choices = {
         { text = "What happened the two times?", next = "d6_hammon2" },
-        { text = "He sounds a fine teacher.", next = "d6_hammon2" },
+        { text = "He sounds a fine teacher.", next = "BACK", reply = "The best I ever had, though he'd hate to hear me say it. He's only had to correct me twice." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -2197,9 +2197,9 @@ P:NPC {
     d6_alterac = {
       lines = { { id = "d6_alterac_a", text = "That it's colder than anywhere they've ever been, and that the Stormpike dwarves and the Frostwolf orcs have been fighting over it so long that the snow itself seems to take sides. One knight told me he lost two toes and won a mine, and he said it like it was a fair trade." } },
       choices = {
-        { text = "I'm from Dun Morogh. Ask me about snow.", next = "d6_alterac2", when = { race = "Dwarf" } },
+        { text = "I'm from Dun Morogh. Two toes for a mine sounds fair to me.", next = "d6_alterac2", when = { race = "Dwarf" } },
         { text = "Two toes for a mine. Was it a fair trade?", next = "d6_alterac2" },
-        { text = "War stories are rarely as grand as they sound.", next = "d6_alterac2" },
+        { text = "War stories are rarely as grand as they sound.", next = "BACK", reply = "Grand or not, I write them all down. Somebody ought to remember the toes as well as the mine." },
       },
     },
     d6_alterac2 = {
@@ -2912,7 +2912,7 @@ P:NPC {
       choices = {
         { text = "Got anything from Thunderbrew?", next = "d6_house2", when = { race = "Dwarf" } },
         { text = "They always come back to the cheap stuff?", next = "d6_house2" },
-        { text = "I'll take your word on the ale.", next = "d6_house2" },
+        { text = "I'll take your word on the ale.", next = "BACK", reply = "Wise, friend. Pig's Revenge is an ale best respected from a distance." },
       },
     },
     d6_house2 = {
@@ -3131,7 +3131,7 @@ P:NPC {
       },
       choices = {
         { text = "Who wins?", next = "wins" },
-        { text = "Leather has its uses, Aldric.", next = "wins" },
+        { text = "Leather has its uses, Aldric.", next = "BACK", reply = "Don't let Harlan hear you say so, or I'll never hear the end of it." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -4911,7 +4911,7 @@ P:NPC {
       lines = { { id = "d6_shaw_a", text = "He thinks it's adequate, which from Master Shaw is a parade. He's never once told me what a vial was used for, and I've never once asked, and that silence is the most honest arrangement I've had with any man." } },
       choices = {
         { text = "Doesn't the not knowing trouble you?", next = "d6_shaw2" },
-        { text = "I'm one of his. I won't ask either.", next = "d6_shaw2", when = { class = "ROGUE" } },
+        { text = "I'm one of his. Doesn't the not knowing trouble you?", next = "d6_shaw2", when = { class = "ROGUE" } },
         { text = "Let's leave Master Shaw be.", next = "BACK" },
       },
     },
@@ -5659,9 +5659,9 @@ P:NPC {
     d6_quarter = {
       lines = { { id = "d6_quarter_a", text = "Loud, bright and occasionally on fire, dear, though never our shop, touch wood. A student turned my cat into a sheep last spring for a dare, and it came back as a cat after an hour, but it's never once forgiven me." } },
       choices = {
-        { text = "My kin treat you well, I hope.", next = "d6_quarter2", when = { race = "NightElf" } },
+        { text = "My kin treat you well, I hope.", next = "BACK", reply = "Better than the mages treat my cat, dear. Your people are the politest customers I have.", when = { race = "NightElf" } },
         { text = "Your cat blames you?", next = "d6_quarter2" },
-        { text = "Mages ought to be fined for that.", next = "d6_quarter2" },
+        { text = "Mages ought to be fined for that.", next = "BACK", reply = "Fined, and made to apologise to the cat, which is much harder. His tutor did try." },
       },
     },
     d6_quarter2 = {
@@ -5678,7 +5678,7 @@ P:NPC {
       lines = { { id = "d6_buyers_a", text = "The Cathedral, for healing draughts by the crate, and the barracks, for the same, and the mages, for things I don't ask about. The priests always pay on time and the mages always pay in full, and the barracks pay eventually, after a great deal of paperwork." } },
       choices = {
         { text = "Which of them is the worst to deal with?", next = "d6_buyers2" },
-        { text = "You keep good books, I take it.", next = "d6_buyers2" },
+        { text = "You keep good books, I take it.", next = "BACK", reply = "Good enough that the barracks quartermaster dreads me. Every copper has its own line." },
         { text = "Let's move on.", next = "BACK" },
       },
     },

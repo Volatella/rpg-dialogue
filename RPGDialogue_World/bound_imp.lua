@@ -428,7 +428,7 @@ P:Pool {
       },
       choices = {
         { text = "Tell me about the soul shards.", next = "shards" },
-        { text = "What would happen if the chain broke?", next = "betray" },
+        { text = "If the chain broke, would you betray me?", next = "betray" },
         { text = "Does it chafe, imp?", next = "binding_chafe" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

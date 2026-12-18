@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "tw_default", text = "Highest perch in the post, and I like it that way. From the top I can see the dust of a centaur raid an hour before it reaches the gate, and the strongbox sits under my bunk so nobody gets to it without stepping on me. Nobody but a raptor, it seems." } },
       choices = {
         { text = "You sleep on the guards' pay?", next = "tower2" },
-        { text = "A raptor got past you. That must sting.", next = "tower2" },
+        { text = "A raptor got past you. That must sting.", next = "BACK", reply = "It stings worse than the bite would have, {class}. I was on watch, and I still never saw it coming." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -137,7 +137,7 @@ P:NPC {
       lines = { { id = "gr3_default", text = "Nests and bones and more raptors than any sane hunter would count, south of Ratchet along the coast. Sunscale, Takk's kin, the big ones with the bright hides. The goblins won't go near it, and the goblins will go near anything for coin." } },
       choices = {
         { text = "Takk? Who's that?", next = "grounds2" },
-        { text = "Raptors with a lair full of silver. I'd go.", next = "grounds2" },
+        { text = "Raptors with a lair full of silver. I'd go.", next = "BACK", reply = "Then go carefully, {class}. Those raptors like to come down on you from the high rocks." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

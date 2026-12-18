@@ -463,7 +463,7 @@ P:NPC {
       },
       choices = {
         { text = "Where is she now?", next = "w_best2" },
-        { text = "Clever girl.", next = "w_best2" },
+        { text = "Clever girl.", next = "BACK", reply = "The cleverest I ever taught, and she knew it long before I did." },
       },
     },
     w_best2 = {
@@ -821,7 +821,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss the Temple?", next = "w_teach2" },
-        { text = "The children are lucky.", next = "w_teach2" },
+        { text = "The children are lucky.", next = "BACK", reply = "I think I am the lucky one. Children ask the questions their elders have stopped asking." },
       },
     },
     w_teach2 = {

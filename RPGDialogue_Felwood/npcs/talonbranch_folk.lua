@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "She was a cub when I found her by a dead moonwell in Ashenvale, too weak to stand. She's been at my side since, and she has never once drunk from a Felwood stream, because I taught her to smell the sickness before she tasted it." } },
       choices = {
         { text = "She's beautiful.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
-        { text = "Can you teach that to my pet?", next = "beasts" },
+        { text = "What does the sickness do to beasts that drink?", next = "beasts" },
         { text = "How did the moonwell die?", next = "cat_well" },
       },
     },

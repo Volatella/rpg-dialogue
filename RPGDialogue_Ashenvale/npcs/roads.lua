@@ -405,7 +405,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not sell it?", next = "w_old2" },
-        { text = "Three years for one bow.", next = "w_old2" },
+        { text = "Three years for one bow.", next = "BACK", reply = "Three years, and the oak gave every one of them. It isn't mine to sell." },
       },
     },
     w_old2 = {

@@ -39,7 +39,7 @@ P:NPC {
         { id = "q4_guards_l", text = "Every one, and their shifts, and which of them hums when he thinks no one is listening. The Royal Guard change at the bell, and the young ones on the late watch have started bringing me a cup of something hot, which I suspect is against regulations." },
       },
       choices = {
-        { text = "They've adopted you.", next = "q4_guards2" },
+        { text = "They've adopted you.", next = "BACK", reply = "I suppose they have, and they tell me less than they think and more than they should. I keep it to myself, which is why the cups keep coming." },
         { text = "What do the guards tell you?", next = "q4_guards2" },
         { text = "Kind of them. I'll ask you something else.", next = "BACK" },
       },
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "And the one at the end, with the horns?", next = "q4_skulls2" },
-        { text = "That's grim, even for this cavern.", next = "q4_skulls2" },
+        { text = "That's grim, even for this cavern.", next = "BACK", reply = "Grim's my trade, friend. There's one at the end I'll no' name, an' the candles burn a wee bit lower when I take it down tae dust it." },
         { text = "I'll take your word on the skulls. Next question.", next = "BACK" },
       },
     },
@@ -1042,7 +1042,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss it?", next = "q4_still2" },
-        { text = "They'd probably appreciate the advice anyway.", next = "q4_still2" },
+        { text = "They'd probably appreciate the advice anyway.", next = "BACK", reply = "Maybe, if they could hear it over the engines. I miss it every day, an' that's the truth under all the stories." },
       },
     },
     q4_still2 = {
@@ -1197,7 +1197,7 @@ P:NPC {
       },
       choices = {
         { text = "Have they ever fired them since the war?", next = "q4_gates2" },
-        { text = "I did look up, actually. They're impressive.", next = "q4_gates2" },
+        { text = "I did look up, actually. They're impressive.", next = "BACK", reply = "Then ye've a better eye than most attackers. Once a year we fire them wi' nae shot, just tae shake the snow off the mountain an' remind the troggs." },
         { text = "I'll look next time. Ask you something else?", next = "BACK" },
       },
     },
@@ -1216,7 +1216,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you regret not using the wool?", next = "q4_ears2" },
-        { text = "That's a high price for a trade.", next = "q4_ears2" },
+        { text = "That's a high price for a trade.", next = "BACK", reply = "It is, an' I pay it every time my grandchildren whisper. I tell every young gunner tae use the wool, an' they look at me like I've gone soft." },
       },
     },
     q4_ears2 = {

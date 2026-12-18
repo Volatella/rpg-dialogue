@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "eso_1", text = "Oilfist runs Thorium Point, an' he runs it like a forge, hot an' loud an' everybody sweatin'. He made the rules: no blades drawn in camp, no slaves kept, an' no sellin' a Brotherhood seam tae anyone but the Brotherhood, which is the one that pinches me." } },
       choices = {
         { text = "You've tried selling a seam elsewhere?", next = "es_oil2" },
-        { text = "Those sound like good rules to me.", next = "es_oil2" },
+        { text = "Those sound like good rules to me.", next = "BACK", reply = "Good rules, aye, until one o' them stands between me an' a fortune." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -149,7 +149,7 @@ P:NPC {
       lines = { { id = "w9_sell_d", text = "Tae Lokhtos, in the Depths, for the Brotherhood's coffers, an' tae Graw Cornerstone, the Ironforge fella here, when Lokhtos isnae lookin'. Graw pays in silver an' complaints, an' Lokhtos pays in thorium an' threats, so I like Graw better." } },
       choices = {
         { text = "Doesn't Lokhtos mind?", next = "w9_sell2" },
-        { text = "Sounds risky.", next = "w9_sell2" },
+        { text = "Sounds risky.", next = "BACK", reply = "Risky's just profitable wi' a worried face, friend." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

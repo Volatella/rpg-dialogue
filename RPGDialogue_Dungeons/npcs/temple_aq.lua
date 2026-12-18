@@ -300,7 +300,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be beaten for good?", next = "x6_qiraji2" },
-        { text = "Twin emperors. That sounds like a quarrel waiting to happen.", next = "x6_qiraji2" },
+        { text = "Twin emperors. That sounds like a quarrel waiting to happen.", next = "BACK", reply = "You would think so, mortal, but the thing beneath them keeps their quarrels small. They squabble, and still they move as one when it counts." },
       },
     },
     x6_qiraji2 = {
@@ -472,7 +472,7 @@ P:NPC {
       lines = { { id = "w8_sky_a", text = "Not Grim Batol, little one, for that place is a cage to my flight. I miss the open sky over the Wetlands' lakes before the orcs came, and the smell of rain, which never falls in this place." } },
       choices = {
         { text = "Will the red flight ever be free of the orcs?", next = "w8_sky2" },
-        { text = "This dry place must weigh on you.", next = "w8_sky2" },
+        { text = "This dry place must weigh on you.", next = "BACK", reply = "It does, for a red dragon was made for rain and open sky. When the temple's darkness is broken, I will fly north and feel rain on my wings again." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

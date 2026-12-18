@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Bilgewhizzle know what you keep in here?", next = "w9_loose2" },
-        { text = "A bucket won't hold the dead, Mux.", next = "w9_loose2" },
+        { text = "A bucket won't hold the dead, Mux.", next = "BACK", reply = "It's a very good bucket, pal, and so far nothin's complained." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "For now?", next = "x8_point2" },
-        { text = "A camp between two enemies. That's bold.", next = "x8_point2" },
+        { text = "A camp between two enemies. That's bold.", next = "BACK", reply = "Bold, or broke, and the Brotherhood's a bit of both." },
         { text = "Keep your camp. I'll ask ya something else.", next = "BACK" },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
       },
       choices = {
         { text = "How long is longer than feels right?", next = "x8_thor2" },
-        { text = "Patience in a forge. Not what I expected from you.", next = "x8_thor2" },
+        { text = "Patience in a forge. Not what I expected from you.", next = "BACK", reply = "Thorium don't care what ya expect, pal. It cools when it wants." },
       },
     },
     x8_thor2 = {
@@ -463,7 +463,7 @@ P:NPC {
       },
       choices = {
         { text = "Where does a smith get coal out here?", next = "w9_heat2" },
-        { text = "Gadgetzan has its own smiths, I hear.", next = "w9_heat2" },
+        { text = "Gadgetzan has its own smiths, I hear.", next = "BACK", reply = "Aye, the Goodsteel brothers, an' they sweat the same as me." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -752,7 +752,7 @@ P:NPC {
       lines = { { id = "w9_nixx_d", text = "Oh, constantly, but very politely, at least on my side! He says my transporter's a toy, and I say his dimensional ripper sends people to Everlook with their shoes on backwards, which has actually happened twice, and then we both go back to work." } },
       choices = {
         { text = "Which one actually works better?", next = "w9_nixx2" },
-        { text = "His ripper sounds more exciting.", next = "w9_nixx2" },
+        { text = "His ripper sounds more exciting.", next = "BACK", reply = "Exciting, sure, if you like arriving in Everlook with your shoes on backwards!" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1131,12 +1131,20 @@ P:NPC {
     w9_odd = {
       lines = { { id = "w9_odd_d", text = "A mummified hand from Zul'Farrak, pal, still wearing three rings, and the fella who brought it insisted it went in its own box. I counted the fingers twice, the rings three times, and I've been counting my own fingers ever since." } },
       choices = {
-        { text = "Is it still in the vault?", next = "w9_odd2" },
+        { text = "Is it still in the vault?", next = "sa_vault" },
         { text = "You don't ask what people bring in?", next = "w9_odd2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
+    sa_vault = {
+      lines = {
+        { id = "sa_vault_1", text = "Box four hundred and twelve, pal, and it's still wearing all three rings, because I check. Some nights I'd swear the lid has moved, so I've started keeping a brick on it." },
+      },
+      choices = {
+        { text = "Keep the brick on it.", next = "BACK" },
+      },
+    },
     w9_odd2 = {
       lines = { { id = "w9_odd2_d", text = "The Bank asks no questions, valued customer, because questions create liability, and liability creates paperwork. What I do ask is that nothing in the vault is alive, on fire or ticking, and after the hand I added \"moving\" to the list." } },
       choices = {
@@ -1261,7 +1269,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you thought about baiting it?", next = "x8_pile2" },
-        { text = "Something under the dock. That's a fisherman's nightmare.", next = "x8_pile2" },
+        { text = "Something under the dock. That's a fisherman's nightmare.", next = "BACK", reply = "Nightmare or dinner, pal, depends who's bigger." },
         { text = "Leave it be, then. I'll ask something else.", next = "BACK" },
       },
     },
@@ -1280,7 +1288,7 @@ P:NPC {
       },
       choices = {
         { text = "And when they don't come?", next = "x8_boat2" },
-        { text = "A chair over the sea. That's a philosophy.", next = "x8_boat2" },
+        { text = "A chair over the sea. That's a philosophy.", next = "BACK", reply = "It's the only philosophy that pays, buddy." },
       },
     },
     x8_boat2 = {
@@ -1463,7 +1471,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the Modiste's ledger look like?", next = "x8_work2" },
-        { text = "Keeping books and watching for your brother. Clever.", next = "x8_work2" },
+        { text = "Keeping books and watching for your brother. Clever.", next = "BACK", reply = "Clever's the family trade, pal. Ribbly just used his for running." },
         { text = "Keep your ledgers. Let me ask something else.", next = "BACK" },
       },
     },

@@ -28,7 +28,7 @@ P:NPC {
       },
       choices = {
         { text = "What is it like, flying that far?", next = "x8_fly2" },
-        { text = "A road through the sky is a fine thing to keep.", next = "x8_fly2" },
+        { text = "A road through the sky is a fine thing to keep.", next = "BACK", reply = "It is, and I keep it gladly. Every rider who lands safely is a thanks to the Earth Mother." },
         { text = "I'll keep my feet on the ground today. Something else.", next = "BACK" },
       },
     },
@@ -46,7 +46,7 @@ P:NPC {
       },
       choices = {
         { text = "And if the Timbermaw don't trust you?", next = "x8_foot2" },
-        { text = "Making friends to reach a holy place seems fitting.", next = "x8_foot2" },
+        { text = "Making friends to reach a holy place seems fitting.", next = "BACK", reply = "It is, and the Timbermaw remember a kindness as long as they remember a wrong." },
       },
     },
     x8_foot2 = {
@@ -142,7 +142,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she still here?", next = "w_friend2" },
-        { text = "A song for a song.", next = "w_friend2" },
+        { text = "A song for a song.", next = "BACK", reply = "A song for a song, and a friend at the end of it. That is a good trade, I think." },
       },
     },
     w_friend2 = {
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Have the furbolgs ever let through someone they shouldn't?", next = "x8_tun2" },
-        { text = "The furbolgs must be good friends to the Circle.", next = "x8_tun2" },
+        { text = "The furbolgs must be good friends to the Circle.", next = "BACK", reply = "Good friends and better watchmen. They hate the Legion's taint more than we do, I think." },
         { text = "I'll keep my blade sheathed. Something else.", next = "BACK" },
       },
     },
@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they really need guarding?", next = "x8_barrow2" },
-        { text = "Sleeping that long sounds like a kind of death.", next = "x8_barrow2" },
+        { text = "Sleeping that long sounds like a kind of death.", next = "BACK", reply = "It is not death, though it can look like it. A sleeper's body is as helpless as a newborn fawn, and so we guard them." },
       },
     },
     x8_barrow2 = {
@@ -293,7 +293,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that trouble you?", next = "w_hard2" },
-        { text = "You do what you can here.", next = "w_hard2" },
+        { text = "You do what you can here.", next = "BACK", reply = "We do. Here they learn they can stand side by side without dying of it, and some of them remember." },
       },
     },
     w_hard2 = {
@@ -370,7 +370,7 @@ P:NPC {
       lines = { { id = "lore2_default", text = "We do not forget, but we can lose our way, which is worse. An ancient who stands too long in bitter ground drinks the bitterness up through his roots, and in time he remembers only his anger." } },
       choices = {
         { text = "Can such an ancient be brought back?", next = "lore3" },
-        { text = "That sounds like a warning, not a story.", next = "lore3" },
+        { text = "That sounds like a warning, not a story.", next = "BACK", reply = "It is both, little one. Ancients tell no stories that are not also warnings." },
       },
     },
     lore3 = {

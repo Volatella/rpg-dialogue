@@ -54,7 +54,7 @@ P:NPC {
       lines = { { id = "sh_hand_l", text = "Both of them, and they're the best two I've ever had. Ormok teaches the knife and Gest teaches the waiting, and between them they make a rogue I can send anywhere without worrying what comes back." } },
       choices = {
         { text = "And what do you teach, then?", next = "sh_hand2" },
-        { text = "You trust them more than you let on.", next = "sh_hand2" },
+        { text = "You trust them more than you let on.", next = "BACK", reply = "Trust is a strong word, friend. I know them, and that is far more useful." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

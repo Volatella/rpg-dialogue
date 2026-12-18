@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "Lovelier than a healthy flower elsewhere?", next = "x8_flow2" },
-        { text = "So the sickness can be drawn out. That gives me hope.", next = "x8_flow2" },
+        { text = "So the sickness can be drawn out. That gives me hope.", next = "BACK", reply = "It should. A flower that comes back is a small thing, but small things are how a forest starts again." },
         { text = "I'll look closer at the flowers later. Something else.", next = "BACK" },
       },
     },
@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "Can any of them be saved?", next = "x8_dead2" },
-        { text = "The corruption took them whole, then.", next = "x8_dead2" },
+        { text = "The corruption took them whole, then.", next = "BACK", reply = "Whole, or near enough. I have not seen a Deadwood come back from it, and I have watched for years." },
         { text = "I'll steer clear of the drums. Something else.", next = "BACK" },
       },
     },
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Did it work?", next = "w_bow2" },
-        { text = "A gardener with a bow.", next = "w_bow2" },
+        { text = "A gardener with a bow.", next = "BACK", reply = "A gardener with a bow, yes, and Ivy says I still hold it like a spade when I am tired." },
       },
     },
     w_bow2 = {
@@ -535,7 +535,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the wolf recover?", next = "w_hard2" },
-        { text = "The dwarf sounds devoted.", next = "w_hard2" },
+        { text = "The dwarf sounds devoted.", next = "BACK", reply = "He was, and the wolf knew it. I have rarely seen a hunter and his beast so bound to each other." },
       },
     },
     w_hard2 = {

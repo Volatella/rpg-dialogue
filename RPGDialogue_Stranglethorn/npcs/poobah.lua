@@ -51,7 +51,7 @@ P:NPC {
         { id = "x7_free_t", when = { race = "Tauren" }, text = "Bathe, in water no gorilla has sat in, and eat something that is not a banana. Then home to Mulgore, cousin, where I shall tell this story at every fire until the elders beg me to stop." },
       },
       choices = {
-        { text = "It's a story worth telling.", next = "x7_free2" },
+        { text = "It's a story worth telling.", next = "BACK", reply = "It is, and I shall tell it with the gorillas a good deal larger than they were. A princess is allowed a little embroidery." },
         { text = "Will you miss anything about the island?", next = "x7_free2" },
         { text = "Let me ask something else.", next = "BACK" },
       },

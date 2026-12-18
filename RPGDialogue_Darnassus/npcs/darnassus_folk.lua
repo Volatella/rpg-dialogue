@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "What would make him bow to her?", next = "w_back2" },
-        { text = "Laughter's a strange kind of test.", next = "w_back2" },
+        { text = "Laughter's a strange kind of test.", next = "BACK", reply = "The Islander laughs at everyone who comes to him. It is the ones who keep rising while he laughs that he bows to." },
       },
     },
     w_back2 = {
@@ -552,7 +552,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the druids' cats eat here too?", next = "w_feed2" },
-        { text = "Jaeana must love your custom.", next = "w_feed2" },
+        { text = "Jaeana must love your custom.", next = "BACK", reply = "She does, and she charges me accordingly. A saber's appetite is a fisherman's fortune." },
       },
     },
     w_feed2 = {
@@ -906,7 +906,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you know who she was?", next = "w_oldest2" },
-        { text = "You've never been tempted to look?", next = "w_oldest2" },
+        { text = "Is the priestess still alive?", next = "w_oldest2" },
       },
     },
     w_oldest2 = {
@@ -1093,7 +1093,7 @@ P:NPC {
       },
       choices = {
         { text = "Could you?", next = "w_best2" },
-        { text = "Eleven times is a good record.", next = "w_best2" },
+        { text = "Eleven times is a good record.", next = "BACK", reply = "It is the best praise a bowyer can hear, and I have never had better. I still read that note more often than I should." },
       },
     },
     w_best2 = {

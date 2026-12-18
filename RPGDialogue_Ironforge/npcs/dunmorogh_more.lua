@@ -61,7 +61,7 @@ P:NPC {
       },
       choices = {
         { text = "Older than the mountains? What did he mean?", next = "q4_after2" },
-        { text = "I'd have run too.", next = "q4_after2" },
+        { text = "I'd have run too.", next = "BACK", reply = "Ye'd no' be the first. It wasnae the troggs that put the wind up him, mind; it was somethin' he read in the old carvin's down at Uldaman." },
         { text = "Never mind the troggs' tastes. Something else.", next = "BACK" },
       },
     },

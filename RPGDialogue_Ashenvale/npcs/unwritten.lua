@@ -126,7 +126,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he ever sell his work?", next = "w_harlown2" },
-        { text = "A saddle for no saber. Odd.", next = "w_harlown2" },
+        { text = "A saddle for no saber. Odd.", next = "BACK", reply = "Harlown makes what he wants to make. Perhaps the saber is still coming." },
       },
     },
     w_harlown2 = {
@@ -585,7 +585,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the cat?", next = "w_worst2" },
-        { text = "Exploding eggnog?", next = "w_worst2" },
+        { text = "Did the Sentinel ever forgive you?", next = "w_worst2" },
       },
     },
     w_worst2 = {
@@ -1000,7 +1000,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you thought about another trade?", next = "w_between2" },
-        { text = "Kylanna sounds like a good friend.", next = "w_between2" },
+        { text = "Kylanna sounds like a good friend.", next = "BACK", reply = "She is. She keeps me in tea and courage, and both run low on this road." },
       },
     },
     w_between2 = {
@@ -1188,7 +1188,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the river listen?", next = "w_song2" },
-        { text = "That's a long time to sing one song.", next = "w_song2" },
+        { text = "That's a long time to sing one song.", next = "BACK", reply = "Long, but it has never flooded Astranaar, not once. Perhaps that is the song." },
       },
     },
     w_song2 = {
@@ -1352,7 +1352,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you grieve for them?", next = "w_dies2" },
-        { text = "A season is a long vigil.", next = "w_dies2" },
+        { text = "A season is a long vigil.", next = "BACK", reply = "Not to a Keeper. A season is a breath, and I grieve each tree for every moment of it." },
       },
     },
     w_dies2 = {
@@ -1469,7 +1469,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever take things seriously?", next = "w_dryads2" },
-        { text = "That sounds like a good post.", next = "w_dryads2" },
+        { text = "That sounds like a good post.", next = "BACK", reply = "It is, mostly. The dryads laugh at everything, and their laughter is a kind of shield." },
       },
     },
     w_dryads2 = {
@@ -1764,7 +1764,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you want to?", next = "w_brill2" },
-        { text = "That's a grim thought.", next = "w_brill2" },
+        { text = "That's a grim thought.", next = "BACK", reply = "Grim? It's only habit. In unlife, the habits outlast their reasons." },
       },
     },
     w_brill2 = {
@@ -1917,7 +1917,7 @@ P:NPC {
       },
       choices = {
         { text = "No thought of home?", next = "w_after2" },
-        { text = "Loud over long. A warrior's choice.", next = "w_after2" },
+        { text = "Loud over long. A warrior's choice.", next = "BACK", reply = "A warrior's and an orc's. A short loud life beats a long quiet one under these trees." },
       },
     },
     w_after2 = {
@@ -2060,7 +2060,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you keep going?", next = "w_fast2" },
-        { text = "That's a hard run.", next = "w_fast2" },
+        { text = "That's a hard run.", next = "BACK", reply = "It is, but the names on the next list would be harder. That keeps me running." },
       },
     },
     w_fast2 = {
@@ -2203,7 +2203,7 @@ P:NPC {
       },
       choices = {
         { text = "Which do you think it was?", next = "w_close2" },
-        { text = "Lucky.", next = "w_close2" },
+        { text = "Lucky.", next = "BACK", reply = "Lucky, or she was tired of killing. I haven't shot at a white cat since." },
       },
     },
     w_close2 = {

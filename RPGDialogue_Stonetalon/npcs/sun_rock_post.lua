@@ -166,7 +166,7 @@ P:NPC {
       lines = { { id = "kw_default", text = "She does, and she overcharges for them slightly, and I let her, because she has to carry them up from Thunder Bluff and I do not. She thinks I dislike her. I dislike everyone a little, and her rather less than most." } },
       choices = {
         { text = "Have you ever told her that?", next = "kulwia2" },
-        { text = "That's almost a compliment, for you.", next = "kulwia2" },
+        { text = "That's almost a compliment, for you.", next = "BACK", reply = "Almost, and you will not repeat it. A trainer who is liked gets visitors, and visitors bring questions that are not about enchanting." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
       lines = { { id = "sd_default", text = "Some go to Orgrimmar, to the enchanters in the Drag, once they've outgrown what a ledge can teach. Some go to war and enchant their friends' weapons in tents. And one or two stay on the mountain and mend cloaks for the braves, which is the least glorious and most useful of the three." } },
       choices = {
         { text = "Which do you hope for?", next = "students2" },
-        { text = "Useful matters more than glorious.", next = "students2" },
+        { text = "Useful matters more than glorious.", next = "BACK", reply = "It does. I hope only that they bind carefully, and I have trained thirty students on this ledge without one reaching for more." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

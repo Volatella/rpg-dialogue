@@ -353,7 +353,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help keep it that way.", next = "BACK", reply = "Good, and I'll sleep easier knowing someone understands. Keep it that way.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power that strong deserves study, not just a wall.", next = "BACK", reply = "Study it from a long way off, if you must. Nethergarde's mages would have something to say about that.", fx = { align = { light = -1 } } },
-        { text = "What's so important about the keep?", next = "why" },
+        { text = "Couldn't Nethergarde get supplies some other way?", next = "why" },
       },
     },
     xapriest = {
@@ -511,7 +511,7 @@ P:NPC {
     mage = {
       lines = { { id = "ma_default", text = "You'd know better than me, since you're one of them, more or less. They watch the Dark Portal day and night, and from what the drivers tell me, they burn through reagents like a forge burns coal." } },
       choices = {
-        { text = "Then the crate matters. I'll see it there.", next = "crate_mages", fx = { affinity = 1 } },
+        { text = "I'll see the crate there. What do the mages want it for?", next = "crate_mages", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

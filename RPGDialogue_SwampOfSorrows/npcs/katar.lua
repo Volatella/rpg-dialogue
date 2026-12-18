@@ -72,7 +72,7 @@ P:NPC {
     w8_rest = {
       lines = { { id = "w8_rest_a", text = "I sleep with my back to the hill and my face to the water, and I wake when the tide turns, every time. Rest is for those who trust the sea, and I have never trusted it." } },
       choices = {
-        { text = "That sounds exhausting.", next = "w8_rest2" },
+        { text = "That sounds exhausting.", next = "BACK", reply = "It is, but the sea is patient, so I must be more patient. Tok'Kar watches the waves over his stew pot while I sleep, though you will not tell him I said so." },
         { text = "Who watches when you sleep?", next = "w8_rest2" },
         { text = "Can we turn to something else, Katar?", next = "BACK" },
       },

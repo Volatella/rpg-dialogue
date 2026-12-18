@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "Does she share what she knows?", next = "x8_mar2" },
-        { text = "A commander who reads by one candle. That's grim.", next = "x8_mar2" },
+        { text = "A commander who reads by one candle. That's grim.", next = "BACK", reply = "Grim, and necessary. Someone must read the reports the others would rather not." },
         { text = "I'll leave her to her maps. Something else, Windcaller.", next = "BACK" },
       },
     },
@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "Can the Hold stand against that?", next = "x8_gate2" },
-        { text = "Then the ledgers had better be ready.", next = "x8_gate2" },
+        { text = "Then the ledgers had better be ready.", next = "BACK", reply = "They will be, if I have to count every arrow myself." },
       },
     },
     x8_gate2 = {
@@ -216,7 +216,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't that dangerous for you?", next = "x8_sides2" },
-        { text = "Neutral steel is still steel.", next = "x8_sides2" },
+        { text = "Neutral steel is still steel.", next = "BACK", reply = "And neutral coin still spends, friend, which is rather the point." },
         { text = "Keep your trade secrets. I'll ask something else.", next = "BACK" },
       },
     },
@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes Venoxis's venom better?", next = "x8_scorp2" },
-        { text = "A disappointed poisoner. That's a frightening thing.", next = "x8_scorp2" },
+        { text = "A disappointed poisoner. That's a frightening thing.", next = "BACK", reply = "Only to troll priests, friend, and I mean to keep it that way." },
       },
     },
     x8_scorp2 = {
@@ -279,7 +279,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone here try to stab you?", next = "w9_cheer2" },
-        { text = "A smile hides a lot.", next = "w9_cheer2" },
+        { text = "A smile hides a lot.", next = "BACK", reply = "It does, friend, and mine hides very little, which is its great charm." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

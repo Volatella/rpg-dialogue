@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "Why only to a hundred?", next = "w_strength2" },
-        { text = "That's a hard discipline.", next = "w_strength2" },
+        { text = "That's a hard discipline.", next = "BACK", reply = "It's the only one I have left in here, and it has kept me whole so far." },
       },
     },
     w_strength2 = {

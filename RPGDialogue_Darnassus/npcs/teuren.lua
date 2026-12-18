@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "What made her want it cut?", next = "w_hard2" },
-        { text = "Four thousand years is a long time to grow.", next = "w_hard2" },
+        { text = "Four thousand years is a long time to grow.", next = "BACK", reply = "It is, and she wore it like a cloak of years. Cutting it felt like closing a chapter for her." },
       },
     },
     w_hard2 = {

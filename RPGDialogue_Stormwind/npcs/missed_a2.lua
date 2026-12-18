@@ -216,7 +216,7 @@ P:NPC {
       lines = { { id = "d6_catch_a", text = "Fish, mostly little ones, and a boot, and once Brandon caught a whole sword, except it was only the handle part. Roman says the fish taste like the canal, and my mum says not to eat them at all, so we throw them back and pretend we're giving them a second chance." } },
       choices = {
         { text = "A sword handle? Whose was it?", next = "d6_catch2" },
-        { text = "Your mum's right about the canal fish.", next = "d6_catch2" },
+        { text = "Your mum's right about the canal fish.", next = "BACK", reply = "She's always right, which is the annoying thing about her. We still throw them back, though." },
         { text = "Tell me something else.", next = "BACK" },
       },
     },

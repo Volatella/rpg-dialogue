@@ -2105,7 +2105,7 @@ P:NPC {
           text = "Ask yourself, corpse, since you were one. Your people caged the orcs, and the orcs came here, and here your people followed, and now their stone city squats in the Dustwallow while your own kin up north would burn you on sight." },
       },
       choices = {
-        { text = "You blame the humans for the orcs, then?", next = "hu_magatha_2" },
+        { text = "Then why does Cairne put up with Theramore?", next = "hu_magatha_2" },
         { text = "What is Theramore to the Grimtotem?", next = "hu_magatha_2" },
         { text = "I had something else on my mind, Elder Crone.", next = "BACK" },
       },

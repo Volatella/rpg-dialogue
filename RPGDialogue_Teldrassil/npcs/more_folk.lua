@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "Whose line is still empty?", next = "w_list2" },
-        { text = "That's more merciful than I expected.", next = "w_list2" },
+        { text = "That's more merciful than I expected.", next = "BACK", reply = "Mercy is cheaper than war, and it grows back. Most of the names on this list have already mended what they broke." },
       },
     },
     w_list2 = {
@@ -326,7 +326,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone read your letters?", next = "w_done2" },
-        { text = "You've earned a rest by the fire.", next = "w_done2" },
+        { text = "You've earned a rest by the fire.", next = "BACK", reply = "I have, and my knees agree with you very loudly." },
       },
     },
     w_done2 = {
@@ -1024,7 +1024,7 @@ P:NPC {
       },
       choices = {
         { text = "What is it becoming?", next = "w_back2" },
-        { text = "You read a blade like a book.", next = "w_back2" },
+        { text = "You read a blade like a book.", next = "BACK", reply = "Better than a book, for a blade cannot lie about what it struck." },
       },
     },
     w_back2 = {
@@ -1202,7 +1202,15 @@ P:NPC {
       },
       choices = {
         { text = "Why twice?", next = "w_best2" },
-        { text = "A Sentinel with a sweet tooth?", next = "w_best2" },
+        { text = "A Sentinel with a sweet tooth?", next = "sa_sweet" },
+      },
+    },
+    sa_sweet = {
+      lines = {
+        { id = "sa_sweet_1", text = "Only for pears, and only from my stall, though she would sooner face a furbolg than say so. I save her the ripest one under the counter every evening." },
+      },
+      choices = {
+        { text = "I won't tell her you said so.", next = "BACK" },
       },
     },
     w_best2 = {
@@ -1266,7 +1274,7 @@ P:NPC {
         { id = "x5_ask_default", text = "Your eyes, and your patience, and a little of your courage, young one. The grells are only the first sign, and I need someone to walk to the furbolg barrow at Ban'ethil and tell me whether the moss is there too." },
       },
       choices = {
-        { text = "I'll go. The forest needs a protector.", next = "x5_ask2" },
+        { text = "I'll go. The forest needs a protector.", next = "BACK", reply = "Thank you, little one. Go softly, and come back to tell me what you see." },
         { text = "Couldn't you go yourself?", next = "x5_ask2" },
       },
     },
@@ -1396,7 +1404,7 @@ P:NPC {
       },
       choices = {
         { text = "He fell? How?", next = "w_father2" },
-        { text = "I'm sorry for your loss.", next = "w_father2" },
+        { text = "I'm sorry for your loss.", next = "BACK", reply = "Thank you. The wind will come back to the trunk one day, I think, though perhaps not in my season." },
       },
     },
     w_father2 = {
@@ -1772,7 +1780,7 @@ P:NPC {
       },
       choices = {
         { text = "Then why does she need you?", next = "w_amara2" },
-        { text = "A fierce priestess.", next = "w_amara2" },
+        { text = "A fierce priestess.", next = "BACK", reply = "Fierce when she must be, and gentle the moment it is over. I have never seen her lose her temper, only her patience." },
       },
     },
     w_amara2 = {
@@ -1963,7 +1971,7 @@ P:NPC {
       },
       choices = {
         { text = "Know what?", next = "w_back2" },
-        { text = "You care for them like a mother.", next = "w_back2" },
+        { text = "You care for them like a mother.", next = "BACK", reply = "Like an aunt, perhaps, the kind who mends things and asks no thanks. Their mothers are in Darnassus." },
       },
     },
     w_back2 = {
@@ -2154,7 +2162,15 @@ P:NPC {
       },
       choices = {
         { text = "Did she live?", next = "w_worst2" },
-        { text = "On the inn table?", next = "w_worst2" },
+        { text = "On the inn table?", next = "sa_table" },
+      },
+    },
+    sa_table = {
+      lines = {
+        { id = "sa_table_1", text = "On the inn table, with the supper plates swept onto the floor, because it was the only flat thing long enough to hold her. Keldamyr still will not serve stew at that end of it." },
+      },
+      choices = {
+        { text = "I'll sit at the other end.", next = "BACK" },
       },
     },
     w_worst2 = {
@@ -2352,7 +2368,7 @@ P:NPC {
       },
       choices = {
         { text = "The salt? How?", next = "w_pack2" },
-        { text = "That's a very particular pack.", next = "w_pack2" },
+        { text = "That's a very particular pack.", next = "BACK", reply = "Particular, and proven. A pack you trust is lighter than one you wonder about." },
       },
     },
     w_pack2 = {
@@ -2546,7 +2562,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's sitting up at night?", next = "w_short2" },
-        { text = "You see a great deal from a counter.", next = "w_short2" },
+        { text = "You see a great deal from a counter.", next = "BACK", reply = "Everything passes a counter sooner or later. I only keep count." },
       },
     },
     w_short2 = {
@@ -2738,7 +2754,7 @@ P:NPC {
       },
       choices = {
         { text = "Only once a year?", next = "w_old2" },
-        { text = "It sounds terrible.", next = "w_old2" },
+        { text = "It sounds terrible.", next = "BACK", reply = "It is terrible, and that is the whole point of it." },
       },
     },
     w_old2 = {
@@ -2930,7 +2946,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you have any of her work?", next = "w_mother2" },
-        { text = "Your family's work is in good hands.", next = "w_mother2" },
+        { text = "Your family's work is in good hands.", next = "BACK", reply = "I hope so. I measure every blade I make against hers, and most of them fall short." },
       },
     },
     w_mother2 = {
@@ -3122,7 +3138,7 @@ P:NPC {
       },
       choices = {
         { text = "And was it?", next = "w_hurt2" },
-        { text = "They're lucky to have you.", next = "w_hurt2" },
+        { text = "They're lucky to have you.", next = "BACK", reply = "I am lucky to have them. Bread is easy; coming home is the hard part." },
       },
     },
     w_hurt2 = {
@@ -3318,7 +3334,7 @@ P:NPC {
       },
       choices = {
         { text = "Why walk away from it?", next = "w_sound2" },
-        { text = "I'd like to hear that ring.", next = "w_sound2" },
+        { text = "I'd like to hear that ring.", next = "BACK", reply = "No, you would not, and I hope you never do. Some songs are better left unheard." },
       },
     },
     w_sound2 = {
@@ -3512,7 +3528,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes a good glove?", next = "w_piece2" },
-        { text = "Gloves seem a small thing.", next = "w_piece2" },
+        { text = "Gloves seem a small thing.", next = "BACK", reply = "Small, until one slips. I have seen what a bad glove costs, and I will not sell one." },
       },
     },
     w_piece2 = {
@@ -3681,7 +3697,7 @@ P:NPC {
       },
       choices = {
         { text = "Has Laurna ever refused one?", next = "w_hard2" },
-        { text = "That's a delicate balance.", next = "w_hard2" },
+        { text = "That's a delicate balance.", next = "BACK", reply = "It is, and I miss it as often as I strike it. Laurna sees every miss." },
       },
     },
     w_hard2 = {
@@ -3870,7 +3886,7 @@ P:NPC {
       },
       choices = {
         { text = "Did that work?", next = "w_teach2" },
-        { text = "That sounds harsh.", next = "w_teach2" },
+        { text = "That sounds harsh.", next = "BACK", reply = "Harsh, and right. I have never once made a shirt that rusts at the rivets." },
       },
     },
     w_teach2 = {
@@ -4060,7 +4076,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she right?", next = "w_shoot2" },
-        { text = "That's a strange insult.", next = "w_shoot2" },
+        { text = "That's a strange insult.", next = "BACK", reply = "It is a bowyer's insult, which means it is half a compliment. I have chosen to hear the second half." },
       },
     },
     w_shoot2 = {
@@ -4120,7 +4136,7 @@ P:NPC {
         { id = "x5_ask_default", text = "Let me see. Water, yes, but only half a skin. Bandages, none. A candle, no. You'll be lucky to reach Dolanaar without a scraped knee and a dark road." },
       },
       choices = {
-        { text = "I'll manage without them.", next = "x5_ask2" },
+        { text = "I'll manage without them.", next = "BACK", reply = "Many have said so on this road, and many came back limping. Take a candle, at least." },
         { text = "What should I add?", next = "x5_ask2" },
       },
     },
@@ -4441,7 +4457,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you told the Conservator?", next = "w_cave2" },
-        { text = "Spiders don't count arrows.", next = "w_cave2" },
+        { text = "Spiders don't count arrows.", next = "BACK", reply = "This one did. I moved three arrows to the other side of the quiver, and it watched them go." },
       },
     },
     w_cave2 = {
@@ -4606,7 +4622,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of him?", next = "w_why2" },
-        { text = "One kindness, and a new calling.", next = "w_why2" },
+        { text = "One kindness, and a new calling.", next = "BACK", reply = "One kindness is all a calling needs. The rest is only doing it again." },
       },
     },
     w_why2 = {
@@ -4800,7 +4816,7 @@ P:NPC {
       },
       choices = {
         { text = "Who kept you company?", next = "w_death2" },
-        { text = "That's a gentle duty.", next = "w_death2" },
+        { text = "That's a gentle duty.", next = "BACK", reply = "Gentle, and never finished. There is always another wisp waking somewhere." },
       },
     },
     w_death2 = {

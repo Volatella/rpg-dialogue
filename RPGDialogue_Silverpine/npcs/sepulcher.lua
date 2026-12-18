@@ -121,8 +121,16 @@ P:NPC {
       },
       choices = {
         { text = "Which of them worries you most?", next = "hu_hadrec_2" },
-        { text = "Is there any human you'd trust?", next = "hu_hadrec_2" },
+        { text = "Is there any human you'd trust?", next = "sa_trust" },
         { text = "Can we turn to something else, High Executor?", next = "BACK" },
+      },
+    },
+    sa_trust = {
+      lines = {
+        { id = "sa_trust_1", text = "I trust the living to act like the living, which is to say badly and in their own interest. That's as near to trust as one of the Forsaken can afford." },
+      },
+      choices = {
+        { text = "A grim sort of honesty.", next = "BACK" },
       },
     },
     hu_hadrec_2 = {
@@ -704,8 +712,16 @@ P:NPC {
       },
       choices = {
         { text = "Would you go back to them if they asked?", next = "hu_dalar_2" },
-        { text = "Do you blame them for your death?", next = "hu_dalar_2" },
+        { text = "Do you blame them for your death?", next = "sa_blame" },
         { text = "Let me ask you about something else, Dalar.", next = "BACK" },
+      },
+    },
+    sa_blame = {
+      lines = {
+        { id = "sa_blame_1", text = "I blame Kel'Thuzad, and the plague, and myself for standing in that courtyard. The council only failed to listen, which is a smaller crime, though not by much." },
+      },
+      choices = {
+        { text = "That's fairer than most would be.", next = "BACK" },
       },
     },
     hu_dalar_2 = {

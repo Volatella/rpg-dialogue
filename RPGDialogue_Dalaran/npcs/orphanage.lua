@@ -853,7 +853,7 @@ P:NPC {
       lines = { { id = "w8_buy_a", text = "The apprentices from the Citadel, who eat like sparrows all day and then come in starving after their lessons, and the masons, who eat like bears. An archmage buys a cherry pie every week and pretends it's for her students, and I pretend to believe her." } },
       choices = {
         { text = "Which archmage?", next = "w8_buy2" },
-        { text = "Everyone needs a cherry pie now and then.", next = "w8_buy2" },
+        { text = "Everyone needs a cherry pie now and then.", next = "BACK", reply = "That's what I tell her, friend, and she buys two the next week." },
         { text = "Let me ask you about something else, Cody.", next = "BACK" },
       },
     },
@@ -1141,7 +1141,7 @@ P:NPC {
       lines = { { id = "ra_wy_l", text = "At the end of every day, a mason can see what he's done. They're putting the city back together, stone by stone. Brock wants to be an archmage and fix things with magic, but I'd rather fix them with my hands, where I can see it." } },
       choices = {
         { text = "Where have you watched them work?", next = "ra_why2" },
-        { text = "Honest work, that.", next = "ra_why2" },
+        { text = "Honest work, that.", next = "BACK", reply = "It is, and you can see it after, which is the best part." },
         { text = "Can we turn to something else, Randal?", next = "BACK" },
       },
     },

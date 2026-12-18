@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Did Stormwind help when Gnomeregan fell?", next = "hu_view2" },
-        { text = "Surely not every human treats you like a child.", next = "hu_view2" },
+        { text = "Surely not every human treats you like a child.", next = "BACK", reply = "Not every one, no, but enough. They'll take a gnome's invention gladly and a gnome's opinion never, and not one of them went down into the radiation with us." },
         { text = "Let's speak of something else, Tinkmaster.", next = "BACK" },
       },
     },
@@ -835,7 +835,7 @@ P:NPC {
       },
       choices = {
         { text = "Do human smiths ever learn from you?", next = "hu_view2" },
-        { text = "Maybe they just don't trust gadgets.", next = "hu_view2" },
+        { text = "Maybe they just don't trust gadgets.", next = "BACK", reply = "Perhaps, but one journeyman from Goldshire trusted them enough to fill a notebook with my quench ratios, and then he never wrote back." },
         { text = "I had something else on my mind, Klockmort.", next = "BACK" },
       },
     },
@@ -1055,8 +1055,8 @@ P:NPC {
         { id = "xsc_default", text = "Artificials, extrapolators, anything with a gear in it that isn't glowing! But I'll only buy what the troggs had, and not what some poor family left on a workbench, because the High Tinker says that's the difference between salvage and theft." },
       },
       choices = {
-        { text = "Parts don't belong to anyone once the city falls.", next = "xorig_scav2", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "I leave the workbenches alone. Some of them were friends'.", next = "xorig_scav2", fx = { align = { honor = 1 } } },
+        { text = "Parts don't belong to anyone once the city falls, and you can't tell anyway.", next = "xorig_scav2", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "I leave friends' workbenches alone, but you can't tell whose parts are whose.", next = "xorig_scav2", fx = { align = { honor = 1 } } },
         { text = "How would you even tell the difference?", next = "xorig_scav2" },
       },
     },

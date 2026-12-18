@@ -258,7 +258,7 @@ P:NPC {
       lines = { { id = "w8_off_a", text = "Mend the Bulwark's straps, sharpen what needs sharpening, and sit on the hall steps watching the sky for skycutters coming in late. I'm told that counts as a hobby, though it feels a lot like worrying." } },
       choices = {
         { text = "Who are you waiting for?", next = "w8_off2" },
-        { text = "You never really stop working.", next = "w8_off2" },
+        { text = "You never really stop working.", next = "BACK", reply = "Not while any of my students are still below the clouds, no." },
         { text = "I have another question for you, Seena.", next = "BACK" },
       },
     },
@@ -323,7 +323,7 @@ P:NPC {
         { id = "b2_default", text = "A sword is for you. A shield is for whoever's standing behind you, the one thing a warrior carries for someone else's sake, and every Skybreaker who's held that one stood in front of somebody." },
       },
       choices = {
-        { text = "And you mean to teach that?", next = "front" },
+        { text = "So what do you look for in a warrior?", next = "front" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1404,7 +1404,7 @@ P:NPC {
       lines = { { id = "w8_stu_a", text = "A girl from Thendal who comes in every other day and trains with Seena and then sneaks off to watch Eltheen, because she can't decide what kind of fighter she wants to be. She'll be better than both of them, if she doesn't decide too soon." } },
       choices = {
         { text = "Have you told her that?", next = "w8_stu2" },
-        { text = "Indecision gets fighters killed.", next = "w8_stu2" },
+        { text = "Indecision gets fighters killed.", next = "BACK", reply = "It does, and she'll learn that on the drill floor, not from me." },
         { text = "I have another question for you, Belarysa.", next = "BACK" },
       },
     },

@@ -249,8 +249,8 @@ P:NPC {
       big = true,
       lines = { { id = "p_default", text = "I teach them that a priest who only heals in the Cathedral has learned only the easy part of the craft. The rest is out where the wounded can't walk to us: Darkshire, the Wetlands, the roads between. Go where you're least comfortable, and you'll find the Light was there first." } },
       choices = {
-        { text = "I'll go where I'm needed.", next = "priest_where", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
-        { text = "My skills are wasted on backwater villages.", next = "priest_where", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "I'll go where I'm needed, even where the Light isn't.", next = "priest_where", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
+        { text = "My skills are wasted on backwater villages. The Light isn't even there.", next = "priest_where", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "And when the Light isn't there?", next = "priest_where" },
       },
     },
@@ -1260,7 +1260,7 @@ P:NPC {
     week = {
       lines = { { id = "wk_default", text = "Every spring the Alliance gives something back to these innocents: an adventurer takes an orphan under their wing for a few days and shows them the world. Some of my children talk about it for the rest of the year." } },
       choices = {
-        { text = "I'd like to do that.", next = "week_how", fx = { affinity = 2, trait = { kind = 1 } } },
+        { text = "I'd like to do that, if it isn't too dangerous for them.", next = "week_how", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Isn't it dangerous for them?", next = "week_how" },
       },
     },

@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "w9_buy_d", text = "Vizzklick, in Gadgetzan, who pays well and asks nothing, and a handful of tailors in Stormwind and Undercity who think it's spun by ghosts. I let them believe it, because mystery adds a third to the price." } },
       choices = {
         { text = "Doesn't Vizzklick ask where it comes from?", next = "w9_buy2" },
-        { text = "That's dishonest.", next = "w9_buy2" },
+        { text = "That's dishonest.", next = "BACK", reply = "It's selling, friend. Every merchant from here to Gadgetzan tells a better story than I do." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

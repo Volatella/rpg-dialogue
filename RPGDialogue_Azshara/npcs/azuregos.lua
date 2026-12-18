@@ -164,7 +164,7 @@ P:NPC {
     attackers_win = {
       lines = { { id = "aw_default", text = "Usually, though not always, and the losses are humiliating rather than permanent. They come in whole war bands now, which I find frankly insulting to everyone involved." } },
       choices = {
-        { text = "A whole war band? That seems excessive.", next = "attackers_stance" },
+        { text = "A whole war band? Why not leave Azshara to them?", next = "attackers_stance" },
         { text = "Have you ever thought of leaving Azshara?", next = "attackers_stance" },
       },
     },

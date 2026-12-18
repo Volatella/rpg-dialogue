@@ -66,7 +66,7 @@ P:NPC {
       },
       choices = {
         { text = "Did they pay for it?", next = "w9_worst2" },
-        { text = "Two heads, two necklines. Clever.", next = "w9_worst2" },
+        { text = "Two heads, two necklines. Clever.", next = "BACK", reply = "Clever an' exhaustin', pal. Each head wanted fittin' separately." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -166,7 +166,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do the stones hum?", next = "x8_halls2" },
-        { text = "Ogres living in an elf palace. Strange home.", next = "x8_halls2" },
+        { text = "Ogres living in an elf palace. Strange home.", next = "BACK", reply = "Strange for elves, maybe. For Gordok, a big house is a big house." },
         { text = "Show me later. I've another question.", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the captains complain about?", next = "x8_capt2" },
-        { text = "The loud ones never lead for long.", next = "x8_capt2" },
+        { text = "The loud ones never lead for long.", next = "BACK", reply = "Mizzle thinks so too, but Mizzle only nods, because nodding is safer." },
       },
     },
     x8_capt2 = {

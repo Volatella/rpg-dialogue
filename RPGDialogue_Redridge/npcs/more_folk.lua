@@ -863,7 +863,7 @@ P:NPC {
       choices = {
         { text = "Do the priests here keep the town's spirits up?", next = "d6_help2", when = { class = "PRIEST" } },
         { text = "Do you think it'll ever come?", next = "d6_help2" },
-        { text = "Stormwind has a lot of towns to answer.", next = "d6_help2" },
+        { text = "Stormwind has a lot of towns to answer.", next = "BACK", reply = "It has, and every one of them thinks its letter ought to be answered first. Lakeshire's no different." },
       },
     },
     d6_help2 = {
@@ -880,7 +880,7 @@ P:NPC {
       lines = { { id = "d6_night_a", text = "Murlocs, poaching the fishermen's lines along the south shore, and you can hear them splashing if the wind drops. Further off, on the ridges, there are gnoll fires, and I count them every night the way some men count sheep." } },
       choices = {
         { text = "How many fires, lately?", next = "d6_night2" },
-        { text = "Counting gnoll fires can't help you sleep.", next = "d6_night2" },
+        { text = "Counting gnoll fires can't help you sleep.", next = "BACK", reply = "It doesn't, but not knowing would keep me up longer. A man sleeps better knowing the count." },
         { text = "Let's leave the night be.", next = "BACK" },
       },
     },
@@ -1039,7 +1039,7 @@ P:NPC {
       choices = {
         { text = "I need flux. Have you any left?", next = "d6_runout2", when = { profession = "Blacksmithing" } },
         { text = "What do folk do when the thread's gone?", next = "d6_runout2" },
-        { text = "Patience should come by gryphon too.", next = "d6_runout2" },
+        { text = "Patience should come by gryphon too.", next = "BACK", reply = "If it did, I'd sell it by the pound and retire to Goldshire." },
       },
     },
     d6_runout2 = {
@@ -1232,7 +1232,7 @@ P:NPC {
       lines = { { id = "d6_mend_a", text = "A guard's cloak with an orc arrow still through it, which he wouldn't let me pull out because it was his luck. I sewed round it, and he wears it to this day with the fletching sticking out of his shoulder like a feather in a cap." } },
       choices = {
         { text = "Did his luck hold?", next = "d6_mend2" },
-        { text = "Soldiers keep strange charms.", next = "d6_mend2" },
+        { text = "Soldiers keep strange charms.", next = "BACK", reply = "They do, and I've sewn most of them into something at one time or another." },
         { text = "On to other things.", next = "BACK" },
       },
     },
@@ -1391,7 +1391,7 @@ P:NPC {
       choices = {
         { text = "Got anything with real heat in it?", next = "d6_best2", when = { race = "Dwarf" } },
         { text = "Does Sherman ever admit you're right?", next = "d6_best2" },
-        { text = "That sounds worth the wait.", next = "d6_best2" },
+        { text = "That sounds worth the wait.", next = "BACK", reply = "It is, dear, and it's on tonight if you've the patience to sit for it." },
       },
     },
     d6_best2 = {
@@ -1408,7 +1408,7 @@ P:NPC {
       lines = { { id = "d6_spice_a", text = "Pepper and cinnamon, which come from the south by ship and then by gryphon, and cost more per ounce than silver by the time they reach my table. Salt's easy, since there's a lick in the hills, but the gnolls have started sitting on it." } },
       choices = {
         { text = "Gnolls sitting on the salt lick?", next = "d6_spice2" },
-        { text = "Spice worth more than silver. Remarkable.", next = "d6_spice2" },
+        { text = "Spice worth more than silver. Remarkable.", next = "BACK", reply = "Remarkable is one word for it, dear. Sherman has a few others, mostly when the bill comes." },
         { text = "Let's talk about other things.", next = "BACK" },
       },
     },
@@ -1567,7 +1567,7 @@ P:NPC {
       choices = {
         { text = "My beast's hide is darker than any dye.", next = "d6_dye2", when = { class = "HUNTER" } },
         { text = "Who buys black leather, anyway?", next = "d6_dye2" },
-        { text = "A month's a long time to wait for colour.", next = "d6_dye2" },
+        { text = "A month's a long time to wait for colour.", next = "BACK", reply = "It is, and that's why the black ones sell, because nobody else can be bothered to wait." },
       },
     },
     d6_dye2 = {
@@ -1584,7 +1584,7 @@ P:NPC {
       lines = { { id = "d6_war_a", text = "Good for business and bad for everything else, which I don't like saying. Every soldier needs boots and straps and a scabbard, and every one who comes back from the Blackrock needs them again, and I'd trade the whole season's coin for a quiet year." } },
       choices = {
         { text = "Does Wilma feel the same?", next = "d6_war2" },
-        { text = "It's honest work, whatever the reason.", next = "d6_war2" },
+        { text = "It's honest work, whatever the reason.", next = "BACK", reply = "It is, and I keep telling myself so, but I'd still take the quiet year." },
         { text = "On to another subject.", next = "BACK" },
       },
     },

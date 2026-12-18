@@ -102,7 +102,7 @@ P:NPC {
       },
       choices = {
         { text = "And in an open fight?", next = "d2_guns2" },
-        { text = "Quiet kills, quiet folk. Makes sense.", next = "d2_guns2" },
+        { text = "Quiet kills, quiet folk. Makes sense.", next = "BACK", reply = "It does, until the fight turns open. Then I'd want a goblin rifle, if I lived long enough to reload it." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "Break it how?", next = "d2_buyers2" },
-        { text = "Orcs aren't gentle with anything.", next = "d2_buyers2" },
+        { text = "Orcs aren't gentle with anything.", next = "BACK", reply = "Not with bows, at least. They draw past the point I tell them to stop, every one of them, so now I make their staves thicker than any sensible bow ought to be." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

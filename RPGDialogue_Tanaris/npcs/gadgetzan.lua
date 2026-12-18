@@ -199,8 +199,16 @@ P:NPC {
       },
       choices = {
         { text = "Is there really a levy on your goods?", next = "hu_marin_2" },
-        { text = "Do humans buy anything else from you?", next = "hu_marin_2" },
+        { text = "Do humans buy anything else from you?", next = "sa_buy" },
         { text = "I have another question for you, Marin.", next = "BACK" },
+      },
+    },
+    sa_buy = {
+      lines = {
+        { id = "sa_buy_1", text = "Rum, silk, rockets, the usual, pal, and one Stormwind lord buys a crate of elixirs every spring for what he calls a garden party. I don't ask what goes on at that party, and he doesn't ask what goes in the elixir." },
+      },
+      choices = {
+        { text = "Fair trade, then.", next = "BACK" },
       },
     },
     hu_marin_2 = {

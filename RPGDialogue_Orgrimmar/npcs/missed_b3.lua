@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "Isn't the river dangerous?", next = "w2river2" },
-        { text = "I'd rather fish somewhere quiet, like this pond.", next = "w2river2" },
+        { text = "I'd rather fish somewhere quiet, like this pond.", next = "BACK", reply = "Quiet is fine for minnows. The big ones live where the danger is." },
         { text = "I have another question for you, Shankys.", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "To the roach?", next = "x4_warr2" },
-        { text = "That seems a fair lesson.", next = "x4_warr2" },
+        { text = "That seems a fair lesson.", next = "BACK", reply = "I thought so. Some say I shamed him too much for a jest, but nobody kicks them now." },
         { text = "I'll keep my boots to myself. Something else.", next = "BACK" },
       },
     },
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he catch it?", next = "x4_trouble2" },
-        { text = "The bank must have loved that.", next = "x4_trouble2" },
+        { text = "The bank must have loved that.", next = "BACK", reply = "The goblins at the bank still will not let me through the door." },
         { text = "I'll keep an eye out for scorpids. Something else.", next = "BACK" },
       },
     },
@@ -368,7 +368,7 @@ P:NPC {
       },
       choices = {
         { text = "Would Tharl ever allow it?", next = "x4_dream2" },
-        { text = "A wind serpent would eat your roaches.", next = "x4_dream2" },
+        { text = "A wind serpent would eat your roaches.", next = "BACK", reply = "Not if I trained it well, though Tharl does not believe that either." },
         { text = "A fine dream. Something else.", next = "BACK" },
       },
     },
@@ -514,7 +514,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they take no for an answer?", next = "w2venom2" },
-        { text = "Venom fetches a good price, though.", next = "w2venom2" },
+        { text = "Venom fetches a good price, though.", next = "BACK", reply = "It does, mon, but my snakes not for milkin' by strangers." },
         { text = "Let me take this another way, Xan'tish.", next = "BACK" },
       },
     },
@@ -526,7 +526,7 @@ P:NPC {
       lines = { { id = "xt_orcs_l", text = "Some do, mon, de old ones especially, who remember snakes in de human camps. Dey tell me de guards used to throw adders into de pens for fun, so I don't blame dem for jumpin'." } },
       choices = {
         { text = "Do you try to change their minds?", next = "xt_orcs2" },
-        { text = "That's a grim memory to carry.", next = "xt_orcs2" },
+        { text = "That's a grim memory to carry.", next = "BACK", reply = "It be grim, mon, but I carry it lighter now dan I used to." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -541,7 +541,7 @@ P:NPC {
       lines = { { id = "xt_where_l", text = "De black ones hide under de rocks of Durotar, near de coast where it stays cooler. De crimson ones I got from much further south, in de Barrens near de oases, and dey bite harder dan dey look." } },
       choices = {
         { text = "Have you been bitten often?", next = "xt_where2" },
-        { text = "The Barrens are a long way to go for a snake.", next = "xt_where2" },
+        { text = "The Barrens are a long way to go for a snake.", next = "BACK", reply = "Long way, mon, but de best snakes never live close to home." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -642,7 +642,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you trust his reports?", next = "x4_tharr2" },
-        { text = "He seems the friendlier of you.", next = "x4_tharr2" },
+        { text = "He seems the friendlier of you.", next = "BACK", reply = "He is, and he is welcome to it. One of us must be suspicious." },
         { text = "I'll leave your rounds to you. Something else.", next = "BACK" },
       },
     },
@@ -802,7 +802,7 @@ P:NPC {
       },
       choices = {
         { text = "Who uses them besides cutpurses?", next = "x4_back2" },
-        { text = "You'd make a good thief yourself, scout.", next = "x4_back2" },
+        { text = "You'd make a good thief yourself, scout.", next = "BACK", reply = "A good scout and a good thief learn the same lessons. Only one of us sleeps well." },
         { text = "I'll stick to the main streets. Something else.", next = "BACK" },
       },
     },
@@ -961,7 +961,7 @@ P:NPC {
       lines = { { id = "w2br_default", text = "The Crossroads stands, and it will stand as long as there are grunts to hold it! The centaur raid the roads from the south, the quilboar of the Razorfen grow bolder every season, and the Venture Company tears at the hills as though they owned them." } },
       choices = {
         { text = "Which of those is the worst threat?", next = "w2barrens2" },
-        { text = "That sounds like too many enemies for one plain.", next = "w2barrens2" },
+        { text = "That sounds like too many enemies for one plain.", next = "BACK", reply = "Then the Horde needs more warriors on it, and you look like one." },
         { text = "Let me take this another way, Warcaller.", next = "BACK" },
       },
     },

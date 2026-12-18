@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "And the three who stay?", next = "d2_students2" },
-        { text = "Eleven is more than I'd expect.", next = "d2_students2" },
+        { text = "Eleven is more than I'd expect.", next = "BACK", reply = "More than I expected too. The Light is stubborn, and so are the dead." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

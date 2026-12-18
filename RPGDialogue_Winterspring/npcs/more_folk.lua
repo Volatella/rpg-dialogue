@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "rn_default", text = "Officially, the Cartel, through the folks it's put in charge, and unofficially whoever's got the most coal come midwinter. We got an inn, a forge, a bank and a whole lotta bruisers, and every adventurer north of the Plaguelands comes through our gate sooner or later." } },
       choices = {
         { text = "Who comes through most?", next = "runs2" },
-        { text = "Coal as currency. That's very goblin of you.", next = "runs2" },
+        { text = "Coal as currency. That's very goblin of you.", next = "BACK", reply = "Everything's currency if you hold it long enough, pal." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the armour fit?", next = "x8_big2" },
-        { text = "Charging for three breastplates. That's very goblin of you.", next = "x8_big2" },
+        { text = "Charging for three breastplates. That's very goblin of you.", next = "BACK", reply = "I'm a very goblin goblin, pal, and he paid without blinking." },
         { text = "Fine work. Ask ya something else, Nixxrak.", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you hammer those out?", next = "w9_yeti2" },
-        { text = "Maybe I'll just dodge.", next = "w9_yeti2" },
+        { text = "Maybe I'll just dodge.", next = "BACK", reply = "You? Dodge? I'll believe it when I see a warrior's chest without claw marks." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -375,9 +375,13 @@ P:NPC {
       },
       choices = {
         { text = "Does selling frostsaber get you in trouble?", next = "x8_fur2" },
-        { text = "Chimaera that smells like a thunderstorm?", next = "x8_fur2" },
+        { text = "Chimaera that smells like a thunderstorm?", next = "sa_chim" },
         { text = "Keep your furs. Something else, Blixxrak.", next = "BACK" },
       },
+    },
+    sa_chim = {
+      lines = { { id = "sa_chim_d", text = "Like the air before lightning, pal, sharp and a little bit dangerous. The hides crackle when you brush 'em the wrong way, too, and I've stopped asking why, because the answer's probably expensive." } },
+      choices = { { text = "Fair enough. Something else, Blixxrak.", next = "BACK" } },
     },
     x8_fur2 = {
       lines = {
@@ -393,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Is that why you sell light armour?", next = "x8_cold2" },
-        { text = "A goblin in silk in Winterspring. I'd pay to see that.", next = "x8_cold2" },
+        { text = "A goblin in silk in Winterspring. I'd pay to see that.", next = "BACK", reply = "Nobody paid, pal, which was the worst part. Vizzie laughed for free." },
       },
     },
     x8_cold2 = {
@@ -434,7 +438,7 @@ P:NPC {
       lines = { { id = "w9_timber_d", text = "Oh, pal, the Timbermaw are my favorite customers, because they pay in honey and they never haggle! The trouble is the sizes, 'cause nothing I stock fits a furbolg, so mostly they buy scarves and wear 'em as belts." } },
       choices = {
         { text = "Scarves as belts?", next = "w9_timber2" },
-        { text = "You should stock bigger sizes.", next = "w9_timber2" },
+        { text = "You should stock bigger sizes.", next = "BACK", reply = "Tell that to my suppliers, pal. Nobody in Gadgetzan cuts cloth for a furbolg." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -562,7 +566,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the other ten percent?", next = "x8_build2" },
-        { text = "A heated coat. That'd sell in this town.", next = "x8_build2" },
+        { text = "A heated coat. That'd sell in this town.", next = "BACK", reply = "It'd sell like hot cakes, friend, and right now it burns like 'em too." },
       },
     },
     x8_build2 = {
@@ -580,7 +584,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it extortion if he's right?", next = "x8_bruis2" },
-        { text = "Paying a guard to watch your dynamite. Sensible.", next = "x8_bruis2" },
+        { text = "Paying a guard to watch your dynamite. Sensible.", next = "BACK", reply = "Sensible and cheap, pal, which is my favourite kind of sensible." },
       },
     },
     x8_bruis2 = {
@@ -749,7 +753,7 @@ P:NPC {
       },
       choices = {
         { text = "Different versions of what sorrow?", next = "x8_star2" },
-        { text = "Old grudges keep well in the cold.", next = "x8_star2" },
+        { text = "Old grudges keep well in the cold.", next = "BACK", reply = "They do, and ours have had ten thousand years to set." },
         { text = "Leave old sorrows be. I'll ask something else.", next = "BACK" },
       },
     },
@@ -767,7 +771,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you thought of going south again?", next = "x8_home2" },
-        { text = "An honest scale is a fine sort of home.", next = "x8_home2" },
+        { text = "An honest scale is a fine sort of home.", next = "BACK", reply = "It is the only one I have left, and I keep it well." },
       },
     },
     x8_home2 = {
@@ -807,7 +811,7 @@ P:NPC {
       lines = { { id = "w9_tidy_d", text = "It is the one discipline I brought with me from the south, and I find it steadies me. Every ingot squared, every sack of coal tied the same way, and when the goblins see it, they assume I am hiding something behind all that order." } },
       choices = {
         { text = "Are you hiding something?", next = "w9_tidy2" },
-        { text = "The goblins seem unsettled by it.", next = "w9_tidy2" },
+        { text = "The goblins seem unsettled by it.", next = "BACK", reply = "They think tidiness is a sign of a scheme, and I let them." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -933,7 +937,7 @@ P:NPC {
       },
       choices = {
         { text = "What does she say about the Winterfall?", next = "x8_don2" },
-        { text = "A dwarf at the hot springs. She must be warm, at least.", next = "x8_don2" },
+        { text = "A dwarf at the hot springs. She must be warm, at least.", next = "BACK", reply = "Warmer than I am, and busier too." },
         { text = "I'll go see her. Something else, Syurana.", next = "BACK" },
       },
     },
@@ -952,7 +956,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you fix the colour?", next = "x8_dye2" },
-        { text = "Lichen blue for Sentinel cloaks. That's lovely.", next = "x8_dye2" },
+        { text = "Lichen blue for Sentinel cloaks. That's lovely.", next = "BACK", reply = "It is, while it lasts. Nothing keeps its colour long up here." },
       },
     },
     x8_dye2 = {

@@ -345,6 +345,12 @@ P:NPC {
       lines = { { id = "gl_default", text = "Learn? Ha! A gryphon picks ye, or it doesnae. Talonaxe'll let ye ride with the flights, an' that's as close as most outsiders get, so be grateful for it." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
+    sa_revantusk = {
+      lines = {
+        { id = "sa_revantusk_a", text = "They keep tae their beach an' fight the Vilebranch harder than we do, an' a troll killin' Vilebranch is a troll I'll no' waste a stormhammer on. I'll no' call 'em friends, mind, for they fly the Horde's colours." },
+      },
+      choices = { { text = "Fair enough.", next = "BACK" } },
+    },
     trolls = {
       lines = {
         { id = "t_default", text = "Witherbark in the west, Vilebranch up in Jintha'Alor, Revantusk on the coast. Three tribes, all hatin' each other, all hatin' us more. It's very nearly cosy." },
@@ -423,7 +429,7 @@ P:NPC {
       choices = {
         { text = "A troll's a troll. They'll all fall in the end.", next = "BACK", reply = "That's the spirit! Off ye go, an' mind the spears; the Vilebranch throw them uphill better than ye'd think.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll leave the Revantusk to you, then.", next = "BACK", reply = "Aye, the Revantusk can wait. They keep tae their beach an' fight the Vilebranch for us, an' I'll no' complain about free help.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Why not the Revantusk?", next = "trolls" },
+        { text = "Why not the Revantusk?", next = "sa_revantusk" },
       },
     },
     xdruid = {
@@ -610,7 +616,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the humans ever honour the gryphons?", next = "hu_view2" },
-        { text = "You've a long memory for birds, Gryphon Master.", next = "hu_view2" },
+        { text = "You've a long memory for birds, Gryphon Master.", next = "BACK", reply = "Longer than the humans had. They thanked the Wildhammer for our 'mounts', as if a gryphon were a pony wi' wings, an' I've no' forgiven it." },
         { text = "Let me ask you about something else, Gryphon Master.", next = "BACK" },
       },
     },

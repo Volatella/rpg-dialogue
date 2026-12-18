@@ -258,7 +258,7 @@ P:NPC {
           text = "The Scythe of Elune, if I read his thoughts aright, and if he has it, Redridge will feel it first and Stormwind second." },
       },
       choices = {
-        { text = "How do you read his thoughts?", next = "eye" },
+        { text = "How do you watch him from here?", next = "eye" },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "morganth", "blackrock" } } },
       },
     },

@@ -1172,7 +1172,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you believe the dwarves' claims?", next = "w_book2" },
-        { text = "A trade of turtles for titans.", next = "w_book2" },
+        { text = "A trade of turtles for titans.", next = "BACK", reply = "A good trade, I think, though the scholar may disagree. My turtles are at least real." },
       },
     },
     w_book2 = {

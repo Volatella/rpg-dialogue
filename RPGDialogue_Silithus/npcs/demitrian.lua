@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "What did it cost you?", next = "w9_voice2" },
-        { text = "A voice in a storm could be anything.", next = "w9_voice2" },
+        { text = "A voice in a storm could be anything.", next = "BACK", reply = "It could, to someone who was not there. I was there, mortal." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

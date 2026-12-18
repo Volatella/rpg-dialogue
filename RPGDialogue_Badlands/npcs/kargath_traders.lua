@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you apologise to a kodo?", next = "w9_feed2" },
-        { text = "Do they ever go hungry?", next = "w9_feed2" },
+        { text = "Who taught you to talk a kodo round?", next = "w9_feed2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -134,7 +134,7 @@ P:NPC {
       },
       choices = {
         { text = "Raptors bite more than wolves?", next = "gt_raptor" },
-        { text = "I'm a troll. Raptors are our pride.", next = "gt_raptor", when = { race = "Troll" } },
+        { text = "I'm a troll. Raptors are our pride.", next = "BACK", reply = "And rightly so, but a raptor only tolerates its rider. A wolf will die for you.", when = { race = "Troll" } },
       },
     },
     gt_raptor = {
@@ -375,7 +375,7 @@ P:NPC {
       lines = { { id = "w9_size_d", text = "Can't help it, and I'm usually right. One look tells me who'll be back next week for a new blade, and who'll be a name the scouts mention once and never again, and I sell to both the same, but I don't let myself get fond of the second kind." } },
       choices = {
         { text = "Which kind am I?", next = "w9_size2" },
-        { text = "That's a cold way to run a stall.", next = "w9_size2" },
+        { text = "That's a cold way to run a stall.", next = "BACK", reply = "Cold keeps you sane in Kargath. I've sold the same boots to three grunts, and only the third lived to wear them out." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

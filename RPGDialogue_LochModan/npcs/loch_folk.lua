@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's the worst for fighting?", next = "lh_fight" },
-        { text = "I'm a hunter. My pet behaves itself.", next = "lh_fight", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. My pet behaves itself.", next = "BACK", reply = "They all say that, an' then I find their beast's eaten a saddle.", when = { class = "HUNTER" } },
       },
     },
     lh_fight = {

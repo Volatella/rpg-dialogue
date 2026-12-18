@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.50.0 (2026-12-17): Answers That Fit
+- Plain remarks now get a reply of their own instead of a neighbouring question's answer.
+
 ## 1.49.0 (2026-12-17): Every Tongue Its Own
 - Lines that leaned on someone else's opinion rewritten in each NPC's own words.
 

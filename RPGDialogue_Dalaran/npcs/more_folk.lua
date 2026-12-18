@@ -234,7 +234,7 @@ P:NPC {
       lines = { { id = "w8_hard_a", text = "The Stonehearth Bunker, the night the Frostwolves came three times before dawn, an' we held it every time wi' fewer hands. I lost a good corporal on the second charge, an' I still hear him shoutin' for more powder." } },
       choices = {
         { text = "What was his name?", next = "w8_hard2" },
-        { text = "You held, Sergeant. That's what counts.", next = "w8_hard2" },
+        { text = "You held, Sergeant. That's what counts.", next = "BACK", reply = "Aye, we held, an' I'd trade the bunker back for my corporal any night o' the week." },
         { text = "I've held that bunker myself.", next = "w8_hard2", when = { race = "Dwarf" } },
         { text = "Let me ask you about something else, Sergeant.", next = "BACK" },
       },
@@ -411,7 +411,7 @@ P:NPC {
       lines = { { id = "w8_name_a", text = "In my first season, holding the Iceblood tower alone after the others fell. A dwarf came up the stair with an axe, and I fought him with my teeth when my blade broke, and the wolf riders gave me the name at the fire that night." } },
       choices = {
         { text = "With your teeth? Truly?", next = "w8_name2" },
-        { text = "A name earned in blood is a proud one.", next = "w8_name2" },
+        { text = "A name earned in blood is a proud one.", next = "BACK", reply = "The proudest kind, and the only kind the Frostwolves give." },
         { text = "Lok'tar. My clan gives names the same way.", next = "w8_name2", when = { race = "Orc" } },
         { text = "I had something else on my mind, Corporal.", next = "BACK" },
       },
@@ -620,7 +620,7 @@ P:NPC {
       lines = { { id = "w8_cold_a", text = "Badly, friend. I wear three Stormpike cloaks over my own and still wake with frost in my hair, and the dwarves laugh and tell me a kaldorei was never meant for honest weather." } },
       choices = {
         { text = "Could you use a fire spell?", next = "w8_cold2" },
-        { text = "The dwarves are right, aren't they?", next = "w8_cold2" },
+        { text = "How do you keep warm, then?", next = "w8_cold2" },
         { text = "I'm a night elf too. The cold bites us hard.", next = "w8_cold2", when = { race = "NightElf" } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -789,7 +789,7 @@ P:NPC {
       },
       choices = {
         { text = "And the orcs trust your sums?", next = "jek_led3" },
-        { text = "I'd hate to be in the second column.", next = "jek_led3" },
+        { text = "I'd hate to be in the second column.", next = "BACK", reply = "Most would, and they work very hard to leave it, which is the point of the column." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -945,7 +945,7 @@ P:NPC {
       lines = { { id = "w8_worst_a", text = "A dwarf stepped on the pad holdin' a mug of ale, pal, and the machine turned the mug into a Little Helper too, and it ran off. We found it two streets away, singin', and nobody's been able to explain the singin'." } },
       choices = {
         { text = "Did the dwarf get his ale back?", next = "w8_worst2" },
-        { text = "That's not 'perfectly safe'.", next = "w8_worst2" },
+        { text = "That's not 'perfectly safe'.", next = "BACK", reply = "Perfectly safe for people, pal. Nobody said nothin' about mugs." },
         { text = "I'm an engineer. That's a field-boundary fault.", next = "w8_worst2", when = { profession = "Engineering" } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

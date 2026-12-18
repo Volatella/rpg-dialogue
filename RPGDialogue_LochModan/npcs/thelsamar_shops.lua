@@ -90,7 +90,7 @@ P:NPC {
       choices = {
         { text = "I'll keep my distance and my respect.", next = "BACK", reply = "Wise, very wise, an' the birds will thank ye for it. Ye'll keep all yer fingers that way.", fx = { align = { honor = 1 } } },
         { text = "Anything can be snuck up on, given patience.", next = "BACK", reply = "Patience, aye, but no' wi' a gryphon. Try it an' ye'll learn what their beaks are for.", fx = { align = { honor = -1 } } },
-        { text = "Is the road dangerous these days?", next = "danger" },
+        { text = "Is flying dangerous these days?", next = "danger" },
       },
     },
     xmage = {

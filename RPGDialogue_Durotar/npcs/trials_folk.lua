@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "Can a land learn patience?", next = "x4_land2" },
-        { text = "It suits the orcs, then.", next = "x4_land2" },
+        { text = "It suits the orcs, then.", next = "BACK", reply = "It suits dem fine, mon, an' it be teachin' dem patience too." },
         { text = "I'll listen to it when I can. Something else.", next = "BACK" },
       },
     },
@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "What did Zalazane do to the spirits there?", next = "x4_isles2" },
-        { text = "One day the Darkspear will go home.", next = "x4_isles2" },
+        { text = "One day the Darkspear will go home.", next = "BACK", reply = "One day, mon, an' de spirits will be glad to see us." },
         { text = "I'll leave you to your memories.", next = "BACK" },
       },
     },
@@ -78,7 +78,7 @@ P:NPC {
       },
       choices = {
         { text = "What else does it notice?", next = "w2read2" },
-        { text = "That sounds like guesswork.", next = "w2read2" },
+        { text = "That sounds like guesswork.", next = "BACK", reply = "Guess, den, mon, but you still walk heavy on dat left foot." },
         { text = "I have another question for you, Canaga.", next = "BACK" },
       },
     },

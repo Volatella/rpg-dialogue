@@ -173,7 +173,7 @@ P:NPC {
       },
       choices = {
         { text = "And after a year?", next = "w_unsold2" },
-        { text = "That's generous of the house.", next = "w_unsold2" },
+        { text = "That's generous of the house.", next = "BACK", reply = "The house can afford a little generosity. A fee taken from someone who could not sell is a poor sort of profit." },
       },
     },
     w_unsold2 = {
@@ -439,7 +439,7 @@ P:NPC {
       },
       choices = {
         { text = "And the humans?", next = "cz_humans" },
-        { text = "I'm a dwarf. We argue because we care.", next = "cz_humans", when = { race = "Dwarf" } },
+        { text = "I'm a dwarf. We argue because we care. And the humans?", next = "cz_humans", when = { race = "Dwarf" } },
       },
     },
     cz_humans = {
@@ -535,7 +535,7 @@ P:NPC {
       },
       choices = {
         { text = "Couldn't you bid on it yourself?", next = "w_bid2" },
-        { text = "You'd never use a sea chart.", next = "w_bid2" },
+        { text = "You'd never use a sea chart.", next = "BACK", reply = "Never, and that has nothing to do with wanting one. I should simply like to know it was mine to unroll." },
       },
     },
     w_bid2 = {
@@ -724,7 +724,7 @@ P:NPC {
       },
       choices = {
         { text = "What was it like, fighting with an orc?", next = "w_hyjal2" },
-        { text = "I didn't expect you to speak of Hyjal.", next = "w_hyjal2" },
+        { text = "I didn't expect you to speak of Hyjal.", next = "BACK", reply = "Few in this city do, and fewer still who stood there. It is not a battle I speak of lightly." },
       },
     },
     w_hyjal2 = {
@@ -787,7 +787,7 @@ P:NPC {
       },
       choices = {
         { text = "How do I fix it?", next = "x5_ask2" },
-        { text = "It cuts. That's all I need.", next = "x5_ask2" },
+        { text = "It cuts. That's all I need.", next = "BACK", reply = "It cuts today. Leave it leaning and it will cut crooked on the day it matters." },
       },
     },
     x5_ask2 = {
@@ -915,7 +915,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you resent her for it?", next = "w_once2" },
-        { text = "You still sound like you're arguing.", next = "w_once2" },
+        { text = "You still sound like you're arguing.", next = "BACK", reply = "I am, a little, and I always will be. Now I argue about steel, which bleeds nobody." },
       },
     },
     w_once2 = {
@@ -1020,7 +1020,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you bless your blades?", next = "ki_bless" },
-        { text = "I'm a paladin. A blessing helps.", next = "ki_bless", when = { class = "PALADIN" } },
+        { text = "I'm a paladin. Do you bless your blades?", next = "ki_bless", when = { class = "PALADIN" } },
       },
     },
     ki_bless = {
@@ -1200,7 +1200,7 @@ P:NPC {
       },
       choices = {
         { text = "What have you learned from them?", next = "tu_learn" },
-        { text = "I'm a night elf. I've seen the glaive at work.", next = "tu_learn", when = { race = "NightElf" } },
+        { text = "I'm a night elf. What have you learned from the Sentinels?", next = "tu_learn", when = { race = "NightElf" } },
       },
     },
     tu_learn = {
@@ -1281,7 +1281,7 @@ P:NPC {
       },
       choices = {
         { text = "And if I miss anyway?", next = "w_trick2" },
-        { text = "That's simpler than I expected.", next = "w_trick2" },
+        { text = "That's simpler than I expected.", next = "BACK", reply = "Simple is not the same as easy. Try it twenty times before you call it simple." },
       },
     },
     w_trick2 = {
@@ -1470,7 +1470,7 @@ P:NPC {
       },
       choices = {
         { text = "And did it serve?", next = "w_used2" },
-        { text = "A strange way to come to your trade.", next = "w_used2" },
+        { text = "A strange way to come to your trade.", next = "BACK", reply = "Strange, but honest. I learned what an axe was for before I ever learned to sell one." },
       },
     },
     w_used2 = {
@@ -1575,7 +1575,7 @@ P:NPC {
       },
       choices = {
         { text = "Holy ground matters to you too?", next = "my_holy" },
-        { text = "I'm a priest. The Temple's way is wise.", next = "my_holy", when = { class = "PRIEST" } },
+        { text = "I'm a priest. Does holy ground matter to you too?", next = "my_holy", when = { class = "PRIEST" } },
       },
     },
     my_holy = {
@@ -1653,7 +1653,7 @@ P:NPC {
       },
       choices = {
         { text = "Did she bring them through?", next = "w_saw2" },
-        { text = "Ameth'Aran is a sad place.", next = "w_saw2" },
+        { text = "Ameth'Aran is a sad place.", next = "BACK", reply = "Sad, and sadder now that its dead walk. The Sisters still go there, and some of them carry my maces." },
       },
     },
     w_saw2 = {
@@ -1848,7 +1848,7 @@ P:NPC {
       },
       choices = {
         { text = "What have you learned of him?", next = "w_now2" },
-        { text = "Three weeks for one letter seems slow.", next = "w_now2" },
+        { text = "Three weeks for one letter seems slow.", next = "BACK", reply = "Slow, but every question gives me something to carve. I would rather be slow than wrong about him." },
       },
     },
     w_now2 = {
@@ -2038,7 +2038,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you believe that?", next = "w_teach2" },
-        { text = "She sounds like a wise woman.", next = "w_teach2" },
+        { text = "She sounds like a wise woman.", next = "BACK", reply = "Wise, and stubborn, and right more often than I liked. I think of her every time I finish a shield." },
       },
     },
     w_teach2 = {
@@ -2228,7 +2228,7 @@ P:NPC {
       },
       choices = {
         { text = "Amends for what?", next = "w_sell2" },
-        { text = "You couldn't help what you had to give.", next = "w_sell2" },
+        { text = "You couldn't help what you had to give.", next = "BACK", reply = "So everyone tells me, and on most days I believe it. On the others, I measure twice." },
       },
     },
     w_sell2 = {
@@ -2516,7 +2516,7 @@ P:NPC {
       },
       choices = {
         { text = "A'moora is one of your customers?", next = "an_amoora" },
-        { text = "I'm a priest. I'd like such a robe.", next = "an_amoora", when = { class = "PRIEST" } },
+        { text = "I'm a priest. Is A'moora one of your customers?", next = "an_amoora", when = { class = "PRIEST" } },
       },
     },
     an_amoora = {
@@ -2595,7 +2595,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you measure?", next = "w_teach2" },
-        { text = "That's a long line of tailors.", next = "w_teach2" },
+        { text = "That's a long line of tailors.", next = "BACK", reply = "Long, and I am the least of them. My grandmother never needed a measure, and I still use two." },
       },
     },
     w_teach2 = {
@@ -2699,7 +2699,7 @@ P:NPC {
       },
       choices = {
         { text = "The furbolgs have gone wrong?", next = "yl_furbolg" },
-        { text = "I'm a druid. I'd not carry an owl in a bag.", next = "yl_furbolg", when = { class = "DRUID" } },
+        { text = "I'm a druid. Have the furbolgs truly gone wrong?", next = "yl_furbolg", when = { class = "DRUID" } },
       },
     },
     yl_furbolg = {
@@ -2778,7 +2778,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the story behind that stone?", next = "w_pack2" },
-        { text = "I would have guessed more straps.", next = "w_pack2" },
+        { text = "I would have guessed more straps.", next = "BACK", reply = "One is enough, if it is a good one. A pack that is all straps is a pack that is all worry." },
       },
     },
     w_pack2 = {
@@ -2978,7 +2978,7 @@ P:NPC {
       },
       choices = {
         { text = "Had the tree been measured?", next = "w_strange2" },
-        { text = "Gnomes are like that, I hear.", next = "w_strange2" },
+        { text = "Gnomes are like that, I hear.", next = "BACK", reply = "So I am learning. He was the most interesting customer I have had in a century, and the shortest." },
       },
     },
     w_strange2 = {
@@ -3178,7 +3178,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever talk anyway?", next = "w_bad2" },
-        { text = "That's a kindness.", next = "w_bad2" },
+        { text = "That's a kindness.", next = "BACK", reply = "It is a small one, and small is what they need. A large kindness would only be one more thing to carry." },
       },
     },
     w_bad2 = {
@@ -3370,7 +3370,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you seen that happen?", next = "w_danger2" },
-        { text = "That's an odd thing to fear.", next = "w_danger2" },
+        { text = "That's an odd thing to fear.", next = "BACK", reply = "Odd until you have seen it. The poisons everyone fears are the ones nobody misuses." },
       },
     },
     w_danger2 = {
@@ -3554,7 +3554,7 @@ P:NPC {
       },
       choices = {
         { text = "You keep a seed you'll never plant?", next = "w_self2" },
-        { text = "That seed must be very old.", next = "w_self2" },
+        { text = "That seed must be very old.", next = "BACK", reply = "Older than this tree, and older than any city we have grown. I hold it very carefully." },
       },
     },
     w_self2 = {
@@ -3746,7 +3746,7 @@ P:NPC {
       },
       choices = {
         { text = "Did they find someone else?", next = "w_worst2" },
-        { text = "That's harsh for a tabard maker.", next = "w_worst2" },
+        { text = "That's harsh for a tabard maker.", next = "BACK", reply = "Perhaps, but a tabard tells the world what you are sworn to. I will not stitch a lie onto anyone's chest." },
       },
     },
     w_worst2 = {

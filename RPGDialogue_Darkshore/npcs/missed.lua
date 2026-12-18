@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the children still swim?", next = "w_before2" },
-        { text = "It sounds like a lovely town.", next = "w_before2" },
+        { text = "It sounds like a lovely town.", next = "BACK", reply = "It was, and in daylight it still is. Only the lamps have changed, and the reason we light them." },
       },
     },
     w_before2 = {
@@ -314,7 +314,7 @@ P:NPC {
       },
       choices = {
         { text = "You wove the fires in too?", next = "w_weave2" },
-        { text = "It must be very long by now.", next = "w_weave2" },
+        { text = "It must be very long by now.", next = "BACK", reply = "Long enough to wrap the Ancient twice, and I have no intention of stopping." },
       },
     },
     w_weave2 = {

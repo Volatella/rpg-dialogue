@@ -40,7 +40,7 @@ P:NPC {
       lines = { { id = "d6_oldest_a", text = "A book of hymns from before the First War, with the binding half burned, because someone carried it out of the old Stormwind when the orcs came. Brother Paxton won't let anyone open it but himself, and he only opens it on holy days." } },
       choices = {
         { text = "Who carried it out of the fire?", next = "d6_oldest2" },
-        { text = "A book that survived a war deserves that care.", next = "d6_oldest2" },
+        { text = "A book that survived a war deserves that care.", next = "BACK", reply = "It does, and nobody even knows who carried it out. There's one name inside the cover, and I like to think it was someone who walked out of the fire holding it and kept going." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -56,8 +56,14 @@ P:NPC {
       choices = {
         { text = "Do the priests here teach you as well?", next = "d6_life2", when = { class = "PRIEST" } },
         { text = "Do you ever want to be a recruit yourself?", next = "d6_life2" },
-        { text = "It sounds like a busy little world.", next = "d6_life2" },
+        { text = "It sounds like a busy little world.", next = "sa_busy" },
       },
+    },
+    sa_busy = {
+      lines = {
+        { id = "sa_busy_a", text = "It is, and I like it that way, because the library is the only room in the Abbey where nobody shouts. Somebody always needs a book or a message or a name, and I'm usually the one who knows where to find it." },
+      },
+      choices = { { text = "I'm sure they'd be lost without you.", next = "BACK" } },
     },
     d6_life2 = {
       lines = {

@@ -1391,7 +1391,7 @@ P:NPC {
       choices = {
         { text = "I'll fight them for Dun Modr, not for revenge.", next = "BACK", reply = "For Dun Modr, aye, an' that's the better reason. I went up there for revenge maself, an' look where it left me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll make them pay for what they did to you.", next = "BACK", reply = "Would ye? Ye're kind tae say it, but I'd rather ye made them pay for the lads that didnae come home.", fx = { align = { light = -1 } } },
-        { text = "Who's still holding out against them?", next = "longbraid" },
+        { text = "Who led you at Dun Modr?", next = "longbraid" },
       },
     },
     xapala = {
@@ -2293,7 +2293,7 @@ P:NPC {
       choices = {
         { text = "I'll go, and carry your message faithfully.", next = "BACK", reply = "Faithfully, aye, that's all I need. Tell Whelgar I'm well an' fed, an' that I'll be along when the road's clear.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll go. Whatever I find on the way is mine.", next = "BACK", reply = "Whatever ye find? Then I'll thank ye tae find nothin' that belongs tae the League. Off ye go, an' mind the raptors.", fx = { align = { honor = -1 } } },
-        { text = "How long have you been stuck here?", next = "stuck" },
+        { text = "What keeps you stuck here in Menethil?", next = "stuck" },
       },
     },
     druid_q = {

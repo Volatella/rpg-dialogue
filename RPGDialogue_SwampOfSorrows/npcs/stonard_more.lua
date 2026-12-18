@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "w8_fav_a", text = "An old female with a torn ear called Grey-Wing, who's flown the Kargath route more times than I've eaten supper. She coughs the worst of all of them in the mornings, and she's the first to lift her head when a passenger needs flying." } },
       choices = {
         { text = "How did she tear her ear?", next = "w8_fav2" },
-        { text = "She sounds like a fine beast.", next = "w8_fav2" },
+        { text = "She sounds like a fine beast.", next = "BACK", reply = "She is, and she's earned her cough. A black drake came at her over the Burning Steppes once, and she stung it and brought her rider home." },
         { text = "I'm a hunter. Let me look at her cough.", next = "w8_fav2", when = { class = "HUNTER" } },
         { text = "I'd like to talk about something else, Breyk.", next = "BACK" },
       },

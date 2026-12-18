@@ -29,7 +29,7 @@ P:NPC {
       lines = { { id = "nsc_1", text = "The Kirin Tor mages in the tower, on paper, and Watch Commander Netherwane on the wall, which is where it counts. The mages decide what we guard, and the commander decides how many of us die doing it." } },
       choices = {
         { text = "Do the mages and the commander agree?", next = "ns_cmd2" },
-        { text = "Sounds like the mages get the easier half.", next = "ns_cmd2" },
+        { text = "Sounds like the mages get the easier half.", next = "BACK", reply = "The safer half, aye, though they'd call it the wiser one. Nobody's asked the men on the wall." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "w9_portal_d", text = "Once, on a patrol to the Tainted Scar, and close enough to feel it humming in my teeth. It's taller than the Cathedral in Stormwind, black stone carved with things I don't want to remember, and the air around it smells like a struck flint." } },
       choices = {
         { text = "Did anything come through?", next = "w9_portal2" },
-        { text = "Why patrol so close?", next = "w9_portal2" },
+        { text = "Does it still frighten you?", next = "w9_portal2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
       },
       choices = {
         { text = "Can't you take the armory back?", next = "x8_dread2" },
-        { text = "Ogres in an armory. That's an expensive mistake.", next = "x8_dread2" },
+        { text = "Ogres in an armory. That's an expensive mistake.", next = "BACK", reply = "Expensive, and Stormwind won't pay to fix it. So we escort the wagons and grit our teeth." },
         { text = "Leave the ogres. I'd ask about something else.", next = "BACK" },
       },
     },
@@ -365,7 +365,7 @@ P:NPC {
       lines = { { id = "ncb_1", text = "They take what the hunters bring in from the beasts and render it down into draughts that make a soldier stronger, or quicker, or harder to kill. I treat the men who drink them, and I've learned to tell by their eyes which draught they took." } },
       choices = {
         { text = "Do the draughts do harm?", next = "nc_blood2" },
-        { text = "I'm a warlock. The fel here doesn't frighten me.", next = "nc_blood2", when = { class = "WARLOCK" } },
+        { text = "I'm a warlock. Do these draughts do any harm?", next = "nc_blood2", when = { class = "WARLOCK" } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -381,7 +381,7 @@ P:NPC {
       lines = { { id = "ncs_1", text = "Is it so plain? The infirmary keeps its own hours, child, and the Dreadmaul like to raid at dusk, so my nights begin when everyone else's end. I sleep in the chapel between patients, when the Light allows it." } },
       choices = {
         { text = "Who helps you in the infirmary?", next = "nc_sleep2" },
-        { text = "The garrison's lucky to have you.", next = "nc_sleep2" },
+        { text = "The garrison's lucky to have you.", next = "BACK", reply = "The garrison is lucky to have each other. I only set the bones." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -416,7 +416,7 @@ P:NPC {
       lines = { { id = "w9_book_d", text = "Prayers, of course, and between the pages, the names of every soldier I've lost here, written small so they'll all fit. Some nights I read the prayers, and some nights I only read the names, and I think the Light hears both." } },
       choices = {
         { text = "How many names are there?", next = "w9_book2" },
-        { text = "That's a heavy book.", next = "w9_book2" },
+        { text = "That's a heavy book.", next = "BACK", reply = "Heavy, and I carry it gladly. Someone has to remember them." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -529,7 +529,7 @@ P:NPC {
       lines = { { id = "nfc_1", text = "Have to, or the Dreadmaul take the lot. They come down from their hold to the north and wait in the rocks by the road, and an ogre can tip a full cart with one hand and eat the mule with the other." } },
       choices = {
         { text = "Where do the carts go?", next = "nf_carts2" },
-        { text = "Ogres who steal ore must want it for something.", next = "nf_carts2" },
+        { text = "Ogres who steal ore must want it for something.", next = "BACK", reply = "Clubs, mostly, beaten out badly. I've had my own iron swung at my head." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -680,7 +680,7 @@ P:NPC {
       },
       choices = {
         { text = "What creatures should I watch for?", next = "x8_waste2" },
-        { text = "Ash-bristled boars sound like good bacon to me.", next = "x8_waste2" },
+        { text = "Ash-bristled boars sound like good bacon to me.", next = "BACK", reply = "Ha! Try it once and you'll taste ash for a week, friend. The cook's given up on them." },
       },
     },
     x8_waste2 = {
@@ -879,7 +879,7 @@ P:NPC {
       lines = { { id = "w9_noise_d", text = "Oh! Yes, that's the governor, it whistles when the dust gets into the bearings, which is roughly always. I've rebuilt it four times, and each time it whistles a slightly different note, so by now it can nearly play a tune." } },
       choices = {
         { text = "What tune?", next = "w9_noise2" },
-        { text = "Is it about to explode?", next = "w9_noise2" },
+        { text = "Do the miners mind the whistling?", next = "w9_noise2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

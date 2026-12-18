@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "Optimism. How deep in it are they?", next = "x6_buyers2" },
-        { text = "Credit in a city full of troggs. Bold.", next = "x6_buyers2" },
+        { text = "Credit in a city full of troggs. Bold.", next = "BACK", reply = "Bold is good for business! They owe me four hundred and twelve gold and a cinnamon bun, and I fully expect to collect the bun." },
       },
     },
     x6_buyers2 = {
@@ -448,7 +448,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the Technician ever rest?", next = "x6_stubborn2" },
-        { text = "Knots first, wrapping second. Inventive medicine.", next = "x6_stubborn2" },
+        { text = "Knots first, wrapping second. Inventive medicine.", next = "BACK", reply = "Inventive is what happens when the bandages run short, friend. The knots hold, and the wrapping keeps the patient from looking at the knots." },
       },
     },
     x6_stubborn2 = {
@@ -490,7 +490,7 @@ P:NPC {
       lines = { { id = "w8_safe_a", text = "A lead apron, a mask with three filters and a strict rule about washing my hands every hour, which my patients find very tedious. I've a little glow in my fingertips anyway, and I've decided to call it a useful reading light." } },
       choices = {
         { text = "Does it hurt?", next = "w8_safe2" },
-        { text = "You should go up to Ironforge and rest.", next = "w8_safe2" },
+        { text = "You should go up to Ironforge and rest.", next = "BACK", reply = "I'll go up to Ironforge when the holdouts stop needing stitches, and they show no sign of stopping." },
         { text = "I'm a priest. Let me look at your hands.", next = "w8_safe2", when = { class = "PRIEST" } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -600,7 +600,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you tested any of them?", next = "x6_cables2" },
-        { text = "Spite seems very trogg-like.", next = "x6_cables2" },
+        { text = "Spite seems very trogg-like.", next = "BACK", reply = "Spite was my first hypothesis too! But they ignore a cable that powers nothing at all, which means they know, and that worries me more than anything down here." },
       },
     },
     x6_cables2 = {

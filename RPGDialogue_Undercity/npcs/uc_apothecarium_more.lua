@@ -76,7 +76,7 @@ P:NPC {
       },
       choices = {
         { text = "Could it spread?", next = "d2_azshara2" },
-        { text = "You're excited about a sickness.", next = "d2_azshara2" },
+        { text = "You're excited about a sickness.", next = "BACK", reply = "Of course I am! Nothing is so instructive as a disease nobody has named yet." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -295,7 +295,7 @@ P:NPC {
       lines = { { id = "jr_default", text = "So it is! That one came from the sewers under this very city, and it has learned where the lid is. They aren't clever, exactly, but they remember what has fed them, and I find that rather touching." } },
       choices = {
         { text = "What do you feed it?", next = "jar2" },
-        { text = "I'd keep a heavier lid on it.", next = "jar2" },
+        { text = "I'd keep a heavier lid on it.", next = "BACK", reply = "There's a brick on it at night now, for reasons I'd rather not discuss." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -359,7 +359,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you visit Bloch?", next = "d2_peers2" },
-        { text = "A lonely trade, then.", next = "d2_peers2" },
+        { text = "A lonely trade, then.", next = "BACK", reply = "Lonely enough, but Bloch's shop is never far, and his books make good company." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -378,7 +378,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you write for them?", next = "d2_lies2" },
-        { text = "History is written by the guilty, then.", next = "d2_lies2" },
+        { text = "History is written by the guilty, then.", next = "BACK", reply = "By whoever pays the scribe, and the guilty always pay best." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

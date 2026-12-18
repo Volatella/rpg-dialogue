@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the Witherbark ask of her?", next = "q4_shadra2" },
-        { text = "I saw the webs on the stairs. They looked fresh.", next = "q4_shadra2" },
+        { text = "I saw the webs on the stairs. They looked fresh.", next = "BACK", reply = "They are fresh, for the Witherbark feed her more than poison now. Priests from Zul'Gurub whisper that Shadra should bow to the Soulflayer, and a loa who bows to Hakkar is eaten by him." },
         { text = "Spiders I can do without. Let me ask another thing.", next = "BACK" },
       },
     },

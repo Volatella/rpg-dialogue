@@ -65,7 +65,7 @@ P:NPC {
     smile = {
       lines = { { id = "s_default", text = "Somebody has to, and my brother won't. A camp with no laughter in it is a camp waiting to be buried. I grieve the twelve we lost in the ruins as much as he does; I just do it with my mouth turned the other way." } },
       choices = {
-        { text = "That takes its own kind of strength.", next = "smile_stance" },
+        { text = "That takes its own kind of strength.", next = "BACK", reply = "Maybe it does. Don't tell Ag'tor, or he'll want me to use it for something useful." },
         { text = "Doesn't it feel like pretending?", next = "smile_stance" },
       },
     },
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever tell him?", next = "w_boys2" },
-        { text = "A good brother.", next = "w_boys2" },
+        { text = "A good brother.", next = "BACK", reply = "The best I've got, and the only one. Don't tell him I said so." },
       },
     },
     w_boys2 = {

@@ -738,7 +738,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the goblins sell here?", next = "x8_win2" },
-        { text = "Frost on the eyebrows suggests they don't stay long.", next = "x8_win2" },
+        { text = "Frost on the eyebrows suggests they don't stay long.", next = "BACK", reply = "They don't, mostly. They come down from Winterspring cold and cross, and go back up warm and crosser." },
         { text = "Enough of the snows. Let me ask another thing.", next = "BACK" },
       },
     },
@@ -879,7 +879,7 @@ P:NPC {
       },
       choices = {
         { text = "That simple?", next = "w_fight2" },
-        { text = "Clever.", next = "w_fight2" },
+        { text = "Clever.", next = "BACK", reply = "Simple, more than clever. People rarely fight over bread; they fight over who was disrespected." },
       },
     },
     w_fight2 = {

@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you know anyone down there?", next = "q4_tinker2" },
-        { text = "A spare chair is better than a workbench.", next = "q4_tinker2" },
+        { text = "A spare chair is better than a workbench.", next = "BACK", reply = "It is, and I feel guilty about every night I sleep in it. Grund says I'm only frightened of going down there, and Grund is usually right." },
         { text = "Grund's chair it is. Something else, then.", next = "BACK" },
       },
     },
@@ -240,7 +240,7 @@ P:NPC {
       },
       choices = {
         { text = "What percentage is Thunder Ale, then?", next = "q4_dwarves2" },
-        { text = "You've gone a bit dwarvish yourself.", next = "q4_dwarves2" },
+        { text = "You've gone a bit dwarvish yourself.", next = "BACK", reply = "Grund says so too, usually right after I've asked him what percentage his ale is. I'll know I'm truly dwarvish when I stop wanting the number." },
         { text = "Glad they're treating you well. Another thing?", next = "BACK" },
       },
     },

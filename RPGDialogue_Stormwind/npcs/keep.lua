@@ -503,8 +503,8 @@ P:NPC {
       lines = { { id = "t_default", text = "A traitor's, yes, which makes it all the more interesting! The Perenoldes sold Alterac to the orcs, and their kingdom fell for it. The tiara is all that's left of them that anyone would want to look at.",
         fx = { learn = { "alterac" } } } },
       choices = {
-        { text = "It should stay buried with them.", next = "tiara_shame", fx = { align = { honor = 1 } } },
-        { text = "History's no use locked in a crate. Put it on display.", next = "tiara_shame", fx = { align = { honor = -1 } } },
+        { text = "It should stay buried with them, however fine it looks.", next = "tiara_shame", fx = { align = { honor = 1 } } },
+        { text = "History's no use locked in a crate. Let people see it shine.", next = "tiara_shame", fx = { align = { honor = -1 } } },
         { text = "What does it look like?", next = "tiara_shame" },
       },
     },
@@ -725,8 +725,8 @@ P:NPC {
       big = true,
       lines = { { id = "c_default", text = "Warlocks, {g:sir|madam}, in the cellar of the Slaughtered Lamb, not a hundred paces from the Wizard's Sanctum! They summon things down there, and teach others to, and the magi upstairs pretend not to notice. It's a disgrace." } },
       choices = {
-        { text = "Then they should be driven out.", next = "coven_more", fx = { align = { light = 1 } } },
-        { text = "They harm no one, so leave them be.", next = "coven_more", fx = { align = { light = -1 } } },
+        { text = "Then they should be driven out, whatever they summon.", next = "coven_more", fx = { align = { light = 1 } } },
+        { text = "Whatever they summon, they harm no one. Leave them be.", next = "coven_more", fx = { align = { light = -1 } } },
         { text = "What do they summon?", next = "coven_more" },
       },
     },

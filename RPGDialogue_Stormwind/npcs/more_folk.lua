@@ -413,7 +413,7 @@ P:NPC {
     cellar = {
       lines = { { id = "c_default", text = "Discretion. The things that happen to Shaw's people can't be explained to a priest in the Cathedral, and shouldn't be written in a healer's ledger. I ask no questions about where they've been, and they ask none about my methods." } },
       choices = {
-        { text = "What are your methods?", next = "green" },
+        { text = "What's that green draught you give them?", next = "green" },
         { text = "Let's speak of something else, Doc.", next = "BACK" },
       },
     },
@@ -519,7 +519,7 @@ P:NPC {
       lines = { { id = "d6_sort_a", text = "Volunteers from the Cathedral, mostly, and a pair of old seamstresses from the canals who'll work for tea. They sort by weave and weight, and they burn anything with lice in it, which is more of it than you'd like to know." } },
       choices = {
         { text = "Burn it? Isn't that a waste?", next = "d6_sort2" },
-        { text = "Two old seamstresses doing the crown's work.", next = "d6_sort2" },
+        { text = "Two old seamstresses doing the crown's work.", next = "BACK", reply = "Doing it better than the crown's clerks, too. I'd trade any three clerks for either one of them." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -821,7 +821,7 @@ P:NPC {
       lines = { { id = "d6_milton_a", text = "Exact, which is the kindest word I have for it. Milton can tell you the shelf of any book in the Keep without looking, and he can also tell you who last breathed on it, which is less useful but very hard to argue with." } },
       choices = {
         { text = "Do you two ever disagree?", next = "d6_milton2" },
-        { text = "He sounds a little terrifying.", next = "d6_milton2" },
+        { text = "He sounds a little terrifying.", next = "BACK", reply = "Only to people who fold down the corners of pages. To everyone else he's merely very precise." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -888,7 +888,7 @@ P:NPC {
       lines = { { id = "rd_default", text = "Everyone who uses it leaves something behind and takes something they shouldn't, and the chairs are in a dreadful state. I've asked for help in setting it right, and so far the only one who's answered is you." } },
       choices = {
         { text = "I'll set it right for you.", next = "BACK", reply = "Thank you, truly. Start with the tables; you'll see what I mean.", fx = { affinity = 1 } },
-        { text = "Who leaves things behind?", next = "thieves" },
+        { text = "Who takes things they shouldn't?", next = "thieves" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

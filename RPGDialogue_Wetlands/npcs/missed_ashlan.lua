@@ -31,7 +31,7 @@ P:NPC {
         { id = "x6_longbraid_l0", text = "Grim, as the name says, an' the name's earned. He's no' laughed since the Span went down, an' he sleeps in his armour, but he knows every dwarf in this camp by name an' how many bairns they've got at home." },
       },
       choices = {
-        { text = "A grim leader for a grim post.", next = "x6_longbraid2" },
+        { text = "A grim leader for a grim post.", next = "BACK", reply = "Grim, aye, but he's earned it. He blames himself for the Span more than any of us do." },
         { text = "Does he blame himself for the Span?", next = "x6_longbraid2" },
       },
     },
@@ -50,7 +50,7 @@ P:NPC {
       },
       choices = {
         { text = "Better than yours? You admit it?", next = "x6_darkiron2" },
-        { text = "Then use their guns against them.", next = "x6_darkiron2" },
+        { text = "Then use their guns against them.", next = "BACK", reply = "Already done, {g:lad|lass}. I fitted one wi' a proper lock an' gave it tae Roggo." },
       },
     },
     x6_darkiron2 = {
@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "w8_shot_a", text = "Roggo Harlbarrow, an' he'll no' thank me for sayin' it. He's got eyes like a hawk an' a temper tae match, an' he hasnae missed a Dark Iron on that wall since the Span fell." } },
       choices = {
         { text = "And the second best?", next = "w8_shot2" },
-        { text = "A good shot needs a good gunsmith.", next = "w8_shot2" },
+        { text = "A good shot needs a good gunsmith.", next = "BACK", reply = "Aye, an' a good gunsmith needs a shot who doesnae drop his rifle in the mud." },
         { text = "I'm a hunter. I could give Roggo a contest.", next = "w8_shot2", when = { class = "HUNTER" } },
         { text = "I had something else on my mind, Ashlan.", next = "BACK" },
       },

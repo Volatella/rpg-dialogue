@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: The Barrens |cff8a8a8a1.48.0|r
+## Title: RPG Dialogue: The Barrens |cff8a8a8a1.49.0|r
 ## Notes: The Crossroads: Thork and Sergra holding the road, a grieving orc watching the horizon, and the oases going bad.
 ## Author: RPG Dialogue
-## Version: 1.48.0
+## Version: 1.49.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.barrens

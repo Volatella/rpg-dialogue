@@ -1989,7 +1989,7 @@ P:NPC {
       lines = { { id = "x7_storm_l", text = "With good stakes driven deep into the rock and twice as much rope as I think I need. When the spring storms come up out of the south, the whole High Rise sounds like a drum, and every tent-keeper is out in the rain pulling lines." } },
       choices = {
         { text = "Have you ever lost one?", next = "x7_storm2" },
-        { text = "It sounds like a hard way to live.", next = "x7_storm2" },
+        { text = "It sounds like a hard way to live.", next = "BACK", reply = "Hard, but honest, and the rope never lies to you. I lost a whole stock once to a goblin's iron stakes, and the fish of Mulgore had very fine torches that spring." },
         { text = "Let us talk of something else.", next = "BACK" },
       },
     },
@@ -2369,7 +2369,7 @@ P:NPC {
       lines = { { id = "x7_dead_l", text = "Strange enough that I was wrong about it at first. The Forsaken do not bleed as we do, but their flesh still tears and it does not mend on its own, so a binding has to hold it together far longer than any living wound." } },
       choices = {
         { text = "How did you learn the difference?", next = "x7_dead2" },
-        { text = "Doesn't it seem a waste, spending linen on the dead?", next = "x7_dead2" },
+        { text = "Who was the first Forsaken you bandaged?", next = "x7_dead2" },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -8359,7 +8359,7 @@ P:NPC {
       lines = { { id = "x7_shears_l", text = "Karn Stonehoof made them, and he made me wait a whole season for them. He said a blade that cuts hair is harder to make than one that cuts hide, because hair forgives nothing, and he is right, as he usually is." } },
       choices = {
         { text = "And what do you use on tusks?", next = "x7_shears2" },
-        { text = "Karn doesn't seem the type to make shears.", next = "x7_shears2" },
+        { text = "Karn doesn't seem the type to make shears.", next = "BACK", reply = "He isn't, which is why I waited a whole season for them. He says hair forgives nothing, and he is right, as he usually is." },
         { text = "Let me ask you about something else, Edine.", next = "BACK" },
       },
     },

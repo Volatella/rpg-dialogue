@@ -108,8 +108,8 @@ P:NPC {
       big = true,
       lines = { { id = "sw_default", text = "The naga patrol the water around the wreck, and the last sailor who tried came back in pieces. The captain says we wait for help, and I follow orders. But some nights I think we should all go down together and drag them out, naga or no naga." } },
       choices = {
-        { text = "Follow your captain. A rash rescue loses everyone.", next = "swim_end", fx = { align = { order = 1 } } },
-        { text = "Orders be damned. Your crew is drowning.", next = "swim_end", fx = { align = { order = -1 } } },
+        { text = "Follow your captain. A rash rescue loses everyone, so let me scout first.", next = "swim_end", fx = { align = { order = 1 } } },
+        { text = "Orders be damned. Your crew is drowning, and I'll go myself.", next = "swim_end", fx = { align = { order = -1 } } },
         { text = "Could I help?", next = "swim_end" },
       },
     },
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Was she right?", next = "w_sail2" },
-        { text = "Twelve years at sea.", next = "w_sail2" },
+        { text = "Twelve years at sea.", next = "BACK", reply = "Twelve years, and I'd sign on for twelve more, once the crew's off that wreck." },
       },
     },
     w_sail2 = {
@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Is she in the way of the ward?", next = "x8_cat2" },
-        { text = "A cat in the middle of a ward. Of course she is.", next = "x8_cat2" },
+        { text = "A cat in the middle of a ward. Isn't she in the way?", next = "x8_cat2" },
         { text = "Give Biscuit my regards. Something else, Roland.", next = "BACK" },
       },
     },

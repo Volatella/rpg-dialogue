@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "ot_default", text = "Krolg has heard of the Timbermaw, far to the north in the mountains, who keep their hearts clean behind their hold. They do not trust the tall folk, and they do not trust furbolgs from other tribes, but they have not breathed the sickness." } },
       choices = {
         { text = "Could you go to them?", next = "others2" },
-        { text = "Then the furbolgs aren't lost, not all of them.", next = "others2" },
+        { text = "Then the furbolgs aren't lost, not all of them.", next = "BACK", reply = "Not all. The Timbermaw in the north still remember the old songs, Krolg hears." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you sing it for me?", next = "w_song2" },
-        { text = "I'm sorry you sing alone.", next = "w_song2" },
+        { text = "I'm sorry you sing alone.", next = "BACK", reply = "Krolg is sorry too. But the sick ones listen, even when they do not sing back." },
       },
     },
     w_song2 = {
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "bf_default", text = "Green all the way down to the roots, and loud with birds. Illiyana and I would race the deer from the shrine to the lake and back, and the Sentinels would pretend not to see us. The satyrs were only a story then, something old and far away." } },
       choices = {
         { text = "When did they come back?", next = "before2" },
-        { text = "It sounds like a beautiful place.", next = "before2" },
+        { text = "It sounds like a beautiful place.", next = "BACK", reply = "It was, kind one. Remember the forest as it was, so that someone does." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you cheat at that?", next = "w_place2" },
-        { text = "It sounds lovely.", next = "w_place2" },
+        { text = "It sounds lovely.", next = "BACK", reply = "It was. Take her there, if you can, when this is over, and tell her to pick the brightest ribbon for me." },
       },
     },
     w_place2 = {

@@ -1164,7 +1164,7 @@ P:NPC {
     void_fight = {
       lines = { { id = "vf_default", text = "The spell opens the door and the choker holds it, but the thing that comes through will test you first, every time. If you win, it serves; if you lose, the crypt keeps you, and I lose another student." } },
       choices = {
-        { text = "And if I win?", next = "void_what" },
+        { text = "And what is it, exactly, that comes through?", next = "void_what" },
         { text = "I'll win.", next = "BACK", reply = "Say it again when you're standing in the circle, because that's the only place it counts.", fx = { trait = { brave = 1 } } },
       },
     },

@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "Their king sold out the Alliance?", next = "d2_synd2" },
-        { text = "Thieves who think they're nobles.", next = "d2_synd2" },
+        { text = "Thieves who think they're nobles.", next = "BACK", reply = "Nobles who became thieves, which is worse. They remember what they lost." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "And Durnholde is part of that?", next = "d2_synd3" },
-        { text = "A grudge passed from father to son.", next = "d2_synd3" },
+        { text = "A grudge passed from father to son.", next = "BACK", reply = "It is, and a grudge grows heavier every year it's carried." },
       },
     },
     d2_synd3 = {
@@ -241,7 +241,7 @@ P:NPC {
       lines = { { id = "x7_cells_l", text = "A human farmer who sings to himself all night, the same song about a girl from Southshore, and a Forsaken who does not speak at all. The guards beat the farmer for singing and leave the dead one alone, because they are afraid of him." } },
       choices = {
         { text = "A human prisoner? Why?", next = "x7_cells2" },
-        { text = "The Forsaken might be useful to you.", next = "x7_cells2" },
+        { text = "The Forsaken might be useful to you.", next = "BACK", reply = "Perhaps, if he ever speaks. He has not said a word to anyone in here." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -298,7 +298,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the girl?", next = "d2_thrall2" },
-        { text = "Strange to be caged where he was.", next = "d2_thrall2" },
+        { text = "Strange to be caged where he was.", next = "BACK", reply = "Strange, and a comfort. If he walked out of here, so can I." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -403,9 +403,15 @@ P:NPC {
       },
       choices = {
         { text = "The Syndicate hires ogres?", next = "d2_visit2" },
-        { text = "He complains about money a lot?", next = "d2_visit2" },
+        { text = "He complains about money a lot?", next = "sa_money" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
+    },
+    sa_money = {
+      lines = {
+        { id = "sa_money_a", text = "About money, about the weather, about the ogres eating his horses. Aliden counts every coin twice and trusts none of them, and he counts me the same way, though he thinks I don't notice." },
+      },
+      choices = { { text = "He sounds like poor company.", next = "BACK" } },
     },
     d2_visit2 = {
       lines = {
@@ -422,7 +428,7 @@ P:NPC {
       },
       choices = {
         { text = "How many went out this week?", next = "d2_window2" },
-        { text = "That's a clever thing to keep track of.", next = "d2_window2" },
+        { text = "That's a clever thing to keep track of.", next = "BACK", reply = "It is the only thing I have to keep, so I keep it well." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -602,7 +608,7 @@ P:NPC {
       },
       choices = {
         { text = "Is your mother still there?", next = "d2_home2" },
-        { text = "You sound homesick.", next = "d2_home2" },
+        { text = "You sound homesick.", next = "BACK", reply = "Homesick for a place that would hang me now. That's a fool's sickness." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -719,7 +725,7 @@ P:NPC {
       lines = { { id = "x7_lake_l", text = "Right on it, which keeps the prisoners honest; nobody swims Lordamere in a hurry and lives. The water is cold enough to stop a heart, and there are things in it from Dalaran's fall that I would rather not catalogue." } },
       choices = {
         { text = "Things from Dalaran's fall?", next = "x7_lake2" },
-        { text = "So the lake is your wall.", next = "x7_lake2" },
+        { text = "So the lake is your wall.", next = "BACK", reply = "The best wall in Hillsbrad, and I never have to pay it." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -875,7 +881,7 @@ P:NPC {
       lines = { { id = "x7_stock_l", text = "Rope and pulley, pal, and a cousin with strong arms and no sense of smell. He hauls the crates up the back of the wall every new moon, and I pay him in a share of the margin, which is a very small share of a very healthy margin." } },
       choices = {
         { text = "And the ogres never notice the crates?", next = "x7_stock2" },
-        { text = "Your cousin must love you.", next = "x7_stock2" },
+        { text = "Your cousin must love you.", next = "BACK", reply = "He loves the margin, which is near enough to love in my family." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },

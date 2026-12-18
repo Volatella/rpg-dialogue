@@ -38,7 +38,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they say, when they hear you?", next = "x6_nobles2" },
-        { text = "A whole day waiting? That's an insult to Darkshire.", next = "x6_nobles2" },
+        { text = "A whole day waiting? That's an insult to Darkshire.", next = "BACK", reply = "It is, and I swallow it every time, for Darkshire's sake. They tell me the realm is stretched, which is true, and none of which buries our dead." },
       },
     },
     x6_nobles2 = {
@@ -212,7 +212,7 @@ P:NPC {
         { id = "x6_deadly_l0", text = "Mostly by being told by somebody who learned it the hard way, which in my family was my uncle, who lived but never quite tasted anything again. The safe ones bruise brown and smell of earth, and the deadly ones bruise blue and smell of almost nothing, which is what makes them so dangerous." },
       },
       choices = {
-        { text = "Bruise brown and smell of earth. I'll remember.", next = "x6_deadly2" },
+        { text = "Bruise brown and smell of earth. I'll remember.", next = "BACK", reply = "See that you do, friend. My uncle didn't, and he never tasted anything again." },
         { text = "And your uncle never tasted anything again?", next = "x6_deadly2" },
       },
     },
@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever asked her?", next = "x6_strange2" },
-        { text = "A fortune teller burning mushrooms. That's no surprise.", next = "x6_strange2" },
+        { text = "A fortune teller burning mushrooms. That's no surprise.", next = "BACK", reply = "No, I suppose not, in Duskwood. Whatever she does with them, the smoke smells like a wet forest after rain, which here is not much of a change." },
       },
     },
     x6_strange2 = {
@@ -561,7 +561,7 @@ P:NPC {
       },
       choices = {
         { text = "Is he right?", next = "x6_sword2" },
-        { text = "Hartin sounds like a hard teacher.", next = "x6_sword2" },
+        { text = "Hartin sounds like a hard teacher.", next = "BACK", reply = "Hard, aye, and right, which is the worst part. Yesterday I knocked his blade aside for the first time, and he grinned." },
       },
     },
     x6_sword2 = {
@@ -1419,7 +1419,7 @@ P:NPC {
       },
       choices = {
         { text = "Do many go south from here?", next = "x6_south2" },
-        { text = "Things with teeth that aren't dead. A fine change.", next = "x6_south2", fx = { trait = { witty = 1 } } },
+        { text = "Things with teeth that aren't dead. A fine change.", next = "x6_south2", reply = "Aye, a living tooth is a mercy round here, to my mind, and the folk who go south know it.", fx = { trait = { witty = 1 } } },
       },
     },
     x6_south2 = {
@@ -2285,7 +2285,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you tell the Commander?", next = "fra_pale2" },
-        { text = "I'm sure there's an innocent reason.", next = "fra_pale2" },
+        { text = "I'm sure there's an innocent reason.", next = "BACK", reply = "I hoped so too, until the Commander's watchers found his bedroll on the road west with no sign of the man." },
         { text = "Let me take this another way, Fraizer.", next = "BACK" },
       },
     },
@@ -2312,7 +2312,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it leftovers?", next = "fra_smi2" },
-        { text = "I've heard he once fought in the war.", next = "fra_smi2" },
+        { text = "I've heard he once fought in the war.", next = "BACK", reply = "He was a soldier of some sort, you can tell from how he stands, but he only talks about it after his third ale." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2646,7 +2646,7 @@ P:NPC {
       },
       choices = {
         { text = "They bring the pelts to you?", next = "ave_car2" },
-        { text = "I'd like to meet them.", next = "ave_car2" },
+        { text = "I'd like to meet them.", next = "BACK", reply = "They live out near the edge of the woods and come in for strings once a week, so you'll catch them if you wait about." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2979,7 +2979,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you ever looked?", next = "bli_wall2" },
-        { text = "I'll go and look for you.", next = "bli_wall2", when = { class = { "WARRIOR", "PALADIN", "ROGUE" } } },
+        { text = "I'll go and look for you.", next = "BACK", reply = "Be my guest, pal. Last time I looked there was a fella in a rotten tabard staring at the wall, so bring something sharp.", when = { class = { "WARRIOR", "PALADIN", "ROGUE" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3651,7 +3651,7 @@ P:NPC {
       },
       choices = {
         { text = "Was at home? Isn't he here now?", next = "ha_absent" },
-        { text = "A great man who hides in a tower sounds like trouble.", next = "ha_absent" },
+        { text = "A great man who hides in a tower sounds like trouble.", next = "BACK", reply = "He does not hide, he is away, which is a different thing entirely. One does not stop laying the table simply because nobody has come down to dinner." },
         { text = "Never mind your Master.", next = "BACK" },
       },
     },
@@ -3697,7 +3697,7 @@ P:NPC {
       },
       choices = {
         { text = "Things in the house wander?", next = "ha_wander" },
-        { text = "It sounds like a lonely post.", next = "ha_wander" },
+        { text = "It sounds like a lonely post.", next = "BACK", reply = "Lonely is not the word I would use, for the house is never quite empty. I'll say no more on the doorstep, though." },
         { text = "Let's leave the housework there.", next = "BACK" },
       },
     },
@@ -3759,7 +3759,7 @@ P:NPC {
       },
       choices = {
         { text = "How long have you served here?", next = "ha_years" },
-        { text = "That's a grim sort of employment.", next = "ha_years" },
+        { text = "That's a grim sort of employment.", next = "BACK", reply = "Grim, perhaps, but the silver is always paid on time, which is more than most households manage." },
         { text = "I'd like to talk about something else, Hastings.", next = "BACK" },
       },
     },

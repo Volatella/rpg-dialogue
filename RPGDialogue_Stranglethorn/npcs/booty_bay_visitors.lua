@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the Atal'ai?", next = "atalai" },
-        { text = "He must have found a way to return.", next = "hakkar_return" },
+        { text = "How could he ever have found a way back?", next = "hakkar_return" },
         { text = "Enough of blood gods for now.", next = "BACK" },
       },
     },

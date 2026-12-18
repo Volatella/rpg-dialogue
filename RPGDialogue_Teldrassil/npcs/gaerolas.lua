@@ -182,7 +182,7 @@ P:NPC {
       },
       choices = {
         { text = "Why sing, if they can't hear?", next = "w_duty2" },
-        { text = "That's a lonely duty.", next = "w_duty2" },
+        { text = "That's a lonely duty.", next = "BACK", reply = "Lonely, yes, but not empty. They are good company, for people who never answer." },
       },
     },
     w_duty2 = {

@@ -48,7 +48,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do your sisters disagree?", next = "hu_view2" },
-        { text = "That sounds like admiration and pity in one breath.", next = "hu_view2" },
+        { text = "That sounds like admiration and pity in one breath.", next = "BACK", reply = "It is both, and I have stopped trying to separate them. Something that brave and that brief deserves both." },
         { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
     },
@@ -675,8 +675,8 @@ P:NPC {
           text = "Start with the grells and wolves at the glade's edge, soldier's stance or not, and I'd guess Auberdine taught you that stance. The glade will feel small after a coast watch, but its lessons are older than any watch." },
       },
       choices = {
-        { text = "I'll go straight for the strongest thing out there.", next = "warrior_tn2", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "I'll take it in order, as you say.", next = "warrior_tn2", fx = { align = { order = 1 } } },
+        { text = "I'll go straight for the strongest thing, then find Elanaria.", next = "warrior_tn2", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "I'll take it in order, as you say, then find Elanaria.", next = "warrior_tn2", fx = { align = { order = 1 } } },
         { text = "Who is Elanaria?", next = "warrior_tn2" },
       },
     },

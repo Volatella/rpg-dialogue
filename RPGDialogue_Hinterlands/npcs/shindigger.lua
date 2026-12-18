@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he blame you for the fall?", next = "q4_brohann2" },
-        { text = "Paying a drunk in advance does sound like a mistake.", next = "q4_brohann2" },
+        { text = "Paying a drunk in advance does sound like a mistake.", next = "BACK", reply = "It was, an' he thanked me for it after, hic! Said I'd found his temple faster than any surveyor in the League, just by fallin' on it." },
         { text = "Ha. Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -62,7 +62,7 @@ P:NPC {
       },
       choices = {
         { text = "What stories do they tell?", next = "tha_hunt2" },
-        { text = "I'm a hunter. The marsh is no holiday.", next = "tha_hunt2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. The marsh is no holiday.", next = "BACK", reply = "No holiday, but better than standing here with a rusty axe. Bring me back a story worth telling, {class}, and I will believe at least half of it.", when = { class = "HUNTER" } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -170,7 +170,7 @@ P:NPC {
       },
       choices = {
         { text = "What has he said that he didn't mean to?", next = "x8_speak2" },
-        { text = "One word a day. That's very like you, Zuul.", next = "x8_speak2" },
+        { text = "One word a day. That's very like you, Zuul.", next = "BACK", reply = "One word is enough, for he fills the rest. He has told me his family lives in Darkshire and that he counts the days, so I watch the west road closer now." },
         { text = "Keep your word a day. I'll ask about something else.", next = "BACK" },
       },
     },
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "Does the prisoner fear the questioning?", next = "x8_quest2" },
-        { text = "A guard who chooses not to know. That's discipline.", next = "x8_quest2" },
+        { text = "A guard who chooses not to know. That's discipline.", next = "BACK", reply = "Discipline, or wisdom. The prisoner fears the questions less than he should, and I do not let my face tell him either way." },
       },
     },
     x8_quest2 = {

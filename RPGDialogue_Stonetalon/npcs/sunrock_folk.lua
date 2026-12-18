@@ -371,7 +371,7 @@ P:NPC {
       lines = { { id = "bs_default", text = "A great spider of the Webwinder Path, older and bigger than the rest, that nests in the hollows south of here. She bit Maggran years ago and he nearly lost the arm, and the young hunters dare each other to go and find her." } },
       choices = {
         { text = "Has anyone killed her?", next = "besseleth2" },
-        { text = "A spider worth fearing, then.", next = "besseleth2" },
+        { text = "A spider worth fearing, then.", next = "BACK", reply = "Worth fearing, aye, and nobody's killed her yet. If you go down the Webwinder, carry antivenom and keep your beast close." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

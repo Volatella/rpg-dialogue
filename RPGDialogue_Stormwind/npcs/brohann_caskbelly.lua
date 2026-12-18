@@ -320,7 +320,7 @@ P:NPC {
       },
       choices = {
         { text = "Riders know the risk, Brohann. It wasn't your fault.", next = "pilot_blame", fx = { affinity = 1 } },
-        { text = "Aerie Peak remembers. You should go and make it right.", next = "pilot_blame" },
+        { text = "Aerie Peak remembers. You should go and make it right.", next = "BACK", reply = "I mean tae, when I've the courage. Aerie Peak has a long memory, an' I'd rather face it wi' news than wi' excuses." },
       },
     },
     xgnome = {

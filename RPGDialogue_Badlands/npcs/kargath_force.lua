@@ -286,7 +286,7 @@ P:NPC {
       lines = { { id = "w9_count_d", text = "Everyone. Every patrol, every caravan, every grunt who walks out toward the mountain, and I count them again when they walk back. The gap between the two numbers is the most important thing I know, and I tell it to the Warlord every evening." } },
       choices = {
         { text = "What's the gap been lately?", next = "w9_count2" },
-        { text = "That's a grim kind of tally.", next = "w9_count2" },
+        { text = "That's a grim kind of tally.", next = "BACK", reply = "Grim, but somebody has to keep it. Every mark is someone who didn't come back up the path." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -750,7 +750,7 @@ P:NPC {
       lines = { { id = "w9_sit_d", text = "At night, when the next grunt takes the shield. Then I eat, and I sleep, and I dream about the ridge, so I suppose I never really get off it." } },
       choices = {
         { text = "What do you dream about?", next = "w9_sit2" },
-        { text = "You need a proper rest.", next = "w9_sit2" },
+        { text = "You need a proper rest.", next = "BACK", reply = "I sleep when I must. But I dream of the ridge, so it isn't much of a rest." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

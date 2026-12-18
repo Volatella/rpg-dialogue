@@ -292,7 +292,7 @@ P:NPC {
       choices = {
         { text = "Careful aim, Deputy. You'll be well clear.", next = "BACK", reply = "Thank you, that's all I ask. I'll stand well back and enjoy it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Gnolls don't wait for warnings, and neither will I.", next = "BACK", reply = "Then I'll stand very far back, if it's all the same to you. Warn the gnolls for me.", fx = { align = { order = -1 } } },
-        { text = "Why do you need the numbers?", next = "need" },
+        { text = "What do you need from me, Deputy?", next = "need" },
       },
     },
     xapriest = {

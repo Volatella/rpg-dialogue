@@ -247,7 +247,7 @@ P:NPC {
       },
       choices = {
         { text = "Imps, here?", next = "x4_hold2" },
-        { text = "Small posts survive by being overlooked.", next = "x4_hold2" },
+        { text = "Small posts survive by being overlooked.", next = "BACK", reply = "That's the hope, but something keeps looking at us anyway. We find burnt grass where the imps land." },
         { text = "I'll keep my eyes open. Something else.", next = "BACK" },
       },
     },
@@ -266,7 +266,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you blame each other?", next = "x4_thun2" },
-        { text = "Two old orcs with the same shadow.", next = "x4_thun2" },
+        { text = "Two old orcs with the same shadow.", next = "BACK", reply = "The same shadow, and the same debt to pay. We carry it better together than apart." },
         { text = "I'll leave you two your quiet. Something else.", next = "BACK" },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you regret it?", next = "x4_eyes2" },
-        { text = "You see more without them, I think.", next = "x4_eyes2" },
+        { text = "You see more without them, I think.", next = "BACK", reply = "Maybe I do. My ears don't lie to me the way my eyes did when the fire was green and beautiful." },
         { text = "I'm sorry, Thun'grim. Something else.", next = "BACK" },
       },
     },
@@ -448,7 +448,7 @@ P:NPC {
       },
       choices = {
         { text = "Is he hard on his students?", next = "x4_uzzek2" },
-        { text = "Standing still is an odd lesson.", next = "x4_uzzek2" },
+        { text = "Standing still is an odd lesson.", next = "BACK", reply = "Odd, but Uzzek swears by it. A warrior who can't stand still can't strike true." },
         { text = "I'll go and see him. Something else.", next = "BACK" },
       },
     },

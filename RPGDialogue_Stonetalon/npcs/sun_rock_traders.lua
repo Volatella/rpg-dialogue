@@ -360,7 +360,7 @@ P:NPC {
       lines = { { id = "vn_default", text = "It does. They cut the old trees at Windshear Crag faster than any forest could grow them back, and the wood I would have bought for rods goes into their mills instead. The traders from Thunder Bluff must come by Talondeep Path now, because the goblins watch the other roads." } },
       choices = {
         { text = "Does Sun Rock fight them?", next = "venture2" },
-        { text = "The goblins only see coin in a tree.", next = "venture2" },
+        { text = "The goblins only see coin in a tree.", next = "BACK", reply = "They do, and the mountain pays for it. Maggran sends braves when he can, and the night elves at the Peak fight them too, in their own way." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -504,7 +504,7 @@ P:NPC {
       lines = { { id = "hw_default", text = "Walked, mostly. I cooked for a warband in the Barrens until my knees went, and the warchief's people said Sun Rock needed someone who could feed braves on what the mountain gives. Nobody said the mountain gives mostly goat." } },
       choices = {
         { text = "Do you miss the warband?", next = "how2" },
-        { text = "A camp can't fight hungry.", next = "how2" },
+        { text = "A camp can't fight hungry.", next = "BACK", reply = "No, it can't, and that's my war now. The braves come back with goats and tales about harpies, and I keep the pots full." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -523,7 +523,7 @@ P:NPC {
       lines = { { id = "lk_default", text = "Pretty, cold and full of fish that bite back. The quail nest in the reeds by the shore, and the Venture Company has started dumping something from their mills into the streams that run toward it. The fish taste of oil now, and I won't sell them." } },
       choices = {
         { text = "Has anyone told Maggran about the streams?", next = "lake2" },
-        { text = "Oil in the water poisons everything downstream.", next = "lake2" },
+        { text = "Oil in the water poisons everything downstream.", next = "BACK", reply = "It does, and I told Maggran the day I tasted it. He went very quiet, which with Maggran means he's angry." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -669,8 +669,16 @@ P:NPC {
       lines = { { id = "hp_default", text = "They don't fly straight, for one, and they scream just before they dive, which makes a young archer flinch. The Bloodfury hold the Charred Vale and the cliffs to the south, and they're cleverer than they look, which isn't saying much." } },
       choices = {
         { text = "How do you teach someone not to flinch?", next = "harpies2" },
-        { text = "Clever enough to wait for the scream?", next = "harpies2" },
+        { text = "Clever enough to wait for the scream?", next = "sa_scream" },
         { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    sa_scream = {
+      lines = {
+        { id = "sa_scream_1", text = "Clever enough to scream and not dive, and then to dive without screaming. They learn from every brave they kill, so I make sure my braves learn faster." },
+      },
+      choices = {
+        { text = "I'll watch for the quiet ones.", next = "BACK" },
       },
     },
     harpies2 = {
@@ -688,7 +696,7 @@ P:NPC {
       lines = { { id = "sm_default", text = "Would you haul an anvil up a mountain? No smith worth his anvil would, and the tauren here never needed one. Iron comes up from Thunder Bluff when there's room on the kodo, and I make do with leather and wood and a lot of cursing." } },
       choices = {
         { text = "So you mend armour by cursing at it?", next = "smith2" },
-        { text = "A bowyer who mends armour is a rare thing.", next = "smith2" },
+        { text = "A bowyer who mends armour is a rare thing.", next = "BACK", reply = "Rare and rough, and the rivets do most of it. I once sewed a grunt's split chest plate back together with kodo leather and wire, and he's still alive." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

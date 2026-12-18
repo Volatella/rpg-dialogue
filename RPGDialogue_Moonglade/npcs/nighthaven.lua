@@ -2446,7 +2446,7 @@ P:NPC {
       lines = { { id = "ht_default", text = "Nothing at all, little one, for the Keeper would be very cross, and his wardens are no fun when they are cross. I hunt shadows on the water and moths at dusk and the attention of druids, which is the hardest prey of all, for they are always looking at their books." } },
       choices = {
         { text = "Do you ever catch them?", next = "hunt2" },
-        { text = "So you hunt for the joy of it.", next = "hunt2" },
+        { text = "So you hunt for the joy of it.", next = "BACK", reply = "The spirit's tail flicks. For joy, little claw, and for the druids' faces when they drop their books." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2458,7 +2458,7 @@ P:NPC {
       lines = { { id = "mn_default", text = "The great cat turns its head toward Lake Elune'ara, where the moon lies white on the water. The night elves say she watches over them, little one, and the cat says she watches over everything that hunts in the dark, which is almost everything, if you wait long enough." } },
       choices = {
         { text = "Does she watch over you too?", next = "moon2" },
-        { text = "(Watch the moon on the water in silence.)", next = "moon2" },
+        { text = "(Watch the moon on the water in silence.)", next = "BACK", reply = "The spirit settles beside you and watches too. The moon is the best hunter of all, little claw, for every night the whole world comes to her." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

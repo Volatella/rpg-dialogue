@@ -41,7 +41,7 @@ P:NPC {
       },
       choices = {
         { text = "Can they be sent back?", next = "x8_vale2" },
-        { text = "Fire that won't leave. That's a wound that keeps burning.", next = "x8_vale2" },
+        { text = "Fire that won't leave. That's a wound that keeps burning.", next = "BACK", reply = "It is, and I am not strong enough to close it. I make offerings at the edge of the Vale, and the earth spirits hold the line, a little." },
         { text = "I'll go to the Vale myself. Something else, Seereth.", next = "BACK" },
       },
     },
@@ -59,7 +59,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the Grimtotem have against outsiders?", next = "x8_grim2" },
-        { text = "A stone is an answer of sorts.", next = "x8_grim2" },
+        { text = "A stone is an answer of sorts.", next = "BACK", reply = "It is the Grimtotem's favourite answer. Pride and old grudges, I think, which the tauren of Thunder Bluff know better than I do." },
       },
     },
     x8_grim2 = {

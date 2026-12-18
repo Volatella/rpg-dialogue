@@ -42,7 +42,7 @@ P:NPC {
       },
       choices = {
         { text = "And what kind of recruit am I?", next = "q4_recruits2" },
-        { text = "The gnomes have the right idea.", next = "q4_recruits2" },
+        { text = "The gnomes have the right idea.", next = "BACK", reply = "Aye, they do, an' they still drink it. Sten says the ones who rush off wi'out a hot cup are the ones he has tae send search parties for." },
         { text = "I'll leave the recruits to Sten. Something else.", next = "BACK" },
       },
     },
@@ -62,7 +62,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the cheating part?", next = "q4_hot2" },
-        { text = "I did wonder why you were always out of breath.", next = "q4_hot2" },
+        { text = "I did wonder why you were always out of breath.", next = "BACK", reply = "Now ye know. I brew it hotter than it ought tae be, too, so it's merely scaldin' by the time it gets where it's goin'." },
         { text = "Wool and running. Fair. Another question, Nori.", next = "BACK" },
       },
     },

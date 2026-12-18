@@ -153,8 +153,8 @@ P:NPC {
         { id = "xom_default", text = "Then he was smarter than me, or luckier, or both. The masons who came west first really did believe we'd get what the nobles owed us, but what they built out here isn't a guild anymore, it's a gang with a grudge, and I'd sooner your father never saw it." },
       },
       choices = {
-        { text = "He was angry enough to understand them.", next = "xorig_mason2", fx = { align = { order = -1 } } },
-        { text = "Anger's no excuse for what the Brotherhood does now.", next = "xorig_mason2", fx = { align = { order = 1 } } },
+        { text = "He was angry enough to understand them. You must know some.", next = "xorig_mason2", fx = { align = { order = -1 } } },
+        { text = "Anger's no excuse for the Brotherhood. You must have known some.", next = "xorig_mason2", fx = { align = { order = 1 } } },
         { text = "Did you know any of the old masons?", next = "xorig_mason2" },
       },
     },

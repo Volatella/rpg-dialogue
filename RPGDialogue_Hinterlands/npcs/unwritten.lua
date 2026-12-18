@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "Who's Fraggar Thundermantle?", next = "ws_fraggar" },
-        { text = "I'm a dwarf. I'd like to see the Peak.", next = "ws_fraggar", when = { race = "Dwarf" } },
+        { text = "I'm a dwarf. I'd like to see the Peak.", next = "BACK", reply = "Then ye'll be welcome, cousin. When ye get there, look for Fraggar Thundermantle, who sends folk tae thin the trolls an' pays in coin or in respect.", when = { race = "Dwarf" } },
       },
     },
     ws_fraggar = {
@@ -297,7 +297,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Katoom want with all those shells?", next = "q4_shore2" },
-        { text = "A turtle that laughs at spears. I'd like to see that.", next = "q4_shore2" },
+        { text = "A turtle that laughs at spears. I'd like to see that.", next = "BACK", reply = "Ya, mon, everybody do, but nobody see her twice. When Katoom finally bring her in, de first beat on dat shell be mine." },
         { text = "I'll keep clear of the surf. Something else.", next = "BACK" },
       },
     },

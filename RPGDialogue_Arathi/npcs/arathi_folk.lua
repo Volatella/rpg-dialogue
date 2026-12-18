@@ -531,7 +531,7 @@ P:NPC {
       },
       choices = {
         { text = "And the other half?", next = "gv_half" },
-        { text = "I'm a healer. Crush wounds are hard to mend.", next = "gv_half", when = { class = { "PRIEST", "SHAMAN", "DRUID" } } },
+        { text = "I'm a healer too. What becomes of the other half?", next = "gv_half", when = { class = { "PRIEST", "SHAMAN", "DRUID" } } },
       },
     },
     gv_half = {
@@ -954,7 +954,7 @@ P:NPC {
       },
       choices = {
         { text = "The doctor treats wolves too?", next = "th_doctor" },
-        { text = "I'm Forsaken. The wolves don't like me either.", next = "th_doctor", when = { race = "Scourge" } },
+        { text = "I'm Forsaken. Does the doctor treat wolves too?", next = "th_doctor", when = { race = "Scourge" } },
       },
     },
     th_doctor = {
@@ -1154,7 +1154,7 @@ P:NPC {
       },
       choices = {
         { text = "The Syndicate rob Horde caravans too?", next = "ke_syndicate" },
-        { text = "I'm Horde. I'll escort your caravans.", next = "ke_syndicate", when = { faction = "Horde" } },
+        { text = "I'm Horde. Do the Syndicate rob our caravans too?", next = "ke_syndicate", when = { faction = "Horde" } },
       },
     },
     ke_syndicate = {

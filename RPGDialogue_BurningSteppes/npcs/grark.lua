@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "And how would the Blackrock come?", next = "x8_gore2" },
-        { text = "A good warrior is worth more than a clever traitor.", next = "x8_gore2" },
+        { text = "A good warrior is worth more than a clever traitor.", next = "BACK", reply = "Tell that to the Warlord when the Blackrock come from underneath, whelp. Cleverness kills quieter than any axe." },
       },
     },
     x8_gore2 = {

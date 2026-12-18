@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "Every eleven minutes?", next = "x8_wind2" },
-        { text = "Cutting a mountain on a schedule. That's very goblin.", next = "x8_wind2" },
+        { text = "Cutting a mountain on a schedule. That's very goblin.", next = "BACK", reply = "Very goblin, and very punctual, give or take the shredders I've interrupted that week. I keep a tally on the inside of my hat." },
       },
     },
     x8_wind2 = {
@@ -389,7 +389,7 @@ P:NPC {
       lines = { { id = "el_default", text = "Smoke, mostly, and a forest learning how to breathe through it. On clear nights the moon lights the Charred Vale silver, and you can see where the new shoots have come up through the ash. Those are the nights I can believe the priestesses." } },
       choices = {
         { text = "And on the other nights?", next = "elune2" },
-        { text = "The new shoots are a good sign.", next = "elune2" },
+        { text = "The new shoots are a good sign.", next = "BACK", reply = "They are, and I thank Elune for each one. On the other nights, I sharpen my glaive and listen for shredders." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

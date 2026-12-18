@@ -28,7 +28,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think his wife is still out there?", next = "x6_comar2" },
-        { text = "That's a kindness, Einar, whatever you claim.", next = "x6_comar2" },
+        { text = "That's a kindness, Einar, whatever you claim.", next = "BACK", reply = "Kindness, stubbornness, it's all the same tae a dwarf. He needs someone tae sit wi', that's all." },
       },
     },
     x6_comar2 = {
@@ -71,7 +71,7 @@ P:NPC {
       lines = { { id = "w8_trap_a", text = "Along the river bends where the bank's been worn smooth, for that's where they slide in an' out. I set them at dusk an' check them at dawn, an' I've learned tae check from a long way back, for a croc in a trap isnae a happy croc." } },
       choices = {
         { text = "Have you ever been caught by one?", next = "w8_trap2" },
-        { text = "Traps seem cruel to the beast.", next = "w8_trap2" },
+        { text = "Traps seem cruel to the beast.", next = "BACK", reply = "Crueler than an arrow, maybe, but kinder than starvin'. An' I check them every dawn." },
         { text = "I'm a hunter. I'd rather track them than trap them.", next = "w8_trap2", when = { class = "HUNTER" } },
         { text = "Let me take this another way, Einar.", next = "BACK" },
       },
@@ -204,7 +204,7 @@ P:NPC {
       lines = { { id = "w8_chess_a", text = "Driftwood from the lake, an' I made the kings tae look like Magni an' the queens like my mother, which is why the queens are the angrier pieces. The pawns are all Rharen, every one, an' he's never noticed." } },
       choices = {
         { text = "Does anyone ever play with you?", next = "w8_chess2" },
-        { text = "Rharen as the pawns? That's cruel.", next = "w8_chess2" },
+        { text = "Rharen as the pawns? That's cruel.", next = "BACK", reply = "Cruel, aye, but he's got the face for it. Don't tell him I said so." },
         { text = "I had something else on my mind, Grugelm.", next = "BACK" },
       },
     },
@@ -468,7 +468,7 @@ P:NPC {
       lines = { { id = "w8_job_a", text = "Scraping the hull at low tide, friend, standing up to my waist in Menethil mud with a crowbar and the barnacles fighting back. The captain says a clean hull sails faster, and I say it's the slowest job in the world." } },
       choices = {
         { text = "Who gets stuck with it?", next = "w8_job2" },
-        { text = "A clean ship's a proud ship.", next = "w8_job2" },
+        { text = "A clean ship's a proud ship.", next = "BACK", reply = "Aye, and a scrubbed deck is a sore back. Someone has to do the scraping." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -607,7 +607,7 @@ P:NPC {
       lines = { { id = "w8_seen_a", text = "The sea, which came and went and came again, and the mountains, which rose and settled. Then small ones with fire and iron, and more small ones after them, each certain they were the first to stand here." } },
       choices = {
         { text = "Were we the first, in any way?", next = "w8_seen2" },
-        { text = "That's a humbling thought.", next = "w8_seen2" },
+        { text = "That's a humbling thought.", next = "BACK", reply = "Humility suits the young, small one. The stones have seen many peoples come and go." },
         { text = "My people came from the stone, the League believes.", next = "w8_seen2", when = { race = "Dwarf" } },
         { text = "Let me ask you about something else, Aman.", next = "BACK" },
       },

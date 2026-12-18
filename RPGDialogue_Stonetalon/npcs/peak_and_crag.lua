@@ -150,7 +150,7 @@ P:NPC {
       lines = { { id = "kp_default", text = "Old, and kind, and much harder to move than the mountain he keeps. Keeper Albagorm is an ancient, and he speaks slowly, and the druids hang on every word. I asked him once what he thought of the goblins, and he answered me three days later." } },
       choices = {
         { text = "What did he say?", next = "keeper2" },
-        { text = "An ancient has all the time in the world.", next = "keeper2" },
+        { text = "An ancient has all the time in the world.", next = "BACK", reply = "He has, and he told me goblins are a fire in summer grass, gone before the roots notice. I'm not a root, though, and I'd like them gone sooner." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -600,7 +600,7 @@ P:NPC {
       },
       choices = {
         { text = "Is he right to be so careful?", next = "x8_kord2" },
-        { text = "Being looked at every day must be tiring.", next = "x8_kord2" },
+        { text = "Being looked at every day must be tiring.", next = "BACK", reply = "A little, but I would rather be looked at than lose the seeds. A careful gate is a small price." },
         { text = "Leave him his gate. Let me ask something else.", next = "BACK" },
       },
     },
@@ -841,7 +841,7 @@ P:NPC {
       lines = { { id = "kr_default", text = "I serve beneath him, as all of us at the Peak do. Keeper Albagorm watches over the mountain as a whole, and I watch over the small things that fall through the cracks of his watching. He says both are needed, and I hope he means it." } },
       choices = {
         { text = "Does he tell you what to do?", next = "keeper2" },
-        { text = "Small things matter as much as mountains.", next = "keeper2" },
+        { text = "Small things matter as much as mountains.", next = "BACK", reply = "The keeper thinks so too. He listens to my whole list of creatures, and he is quiet a long time over the ones I couldn't save." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -897,7 +897,7 @@ P:NPC {
       },
       choices = {
         { text = "Can the lake heal?", next = "x8_lake2" },
-        { text = "A poisoned lake is a slow wound.", next = "x8_lake2" },
+        { text = "A poisoned lake is a slow wound.", next = "BACK", reply = "Slow to make and slower to heal, though water forgets faster than trees do. Until then, I sing to the fish and the reeds." },
         { text = "I'll leave the lake in your care. Something else.", next = "BACK" },
       },
     },

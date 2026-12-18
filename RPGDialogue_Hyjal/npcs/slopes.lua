@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "w2s_default", text = "More times than I can count, and once badly. A bramble on the north path wrapped my arm to the elbow, and the sap burned green for a week; Zet'gan's camp packed it with some troll poultice that smelled worse than the wound did, and it worked." } },
       choices = {
         { text = "How do you cut them without getting caught?", next = "w2scar2" },
-        { text = "I'd have let it burn and kept cutting.", next = "w2scar2" },
+        { text = "I'd have let it burn and kept cutting.", next = "BACK", reply = "Then you'd have lost a hand to the next bramble. A poisoned stem darkens at the joint the breath before it lashes, so watch for it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -148,7 +148,7 @@ P:NPC {
     years = {
       lines = { { id = "yr_default", text = "Longer than I like to count, and longer than any of the thorns I've cut down. When I started, you couldn't see the ground for brambles from here to the ridge, and now there are three clean hollows where the deer graze. Three, in all that time." } },
       choices = {
-        { text = "Three is better than none.", next = "years2" },
+        { text = "Three is better than none.", next = "BACK", reply = "It is, and on the bad days I go and stand in the first hollow I cleared, where the saplings are taller than I am now." },
         { text = "Does it ever feel hopeless?", next = "years2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you think you'll truly make it back?", next = "w2home2" },
-        { text = "I'd go with you. This cold is miserable.", next = "w2home2" },
+        { text = "I'd go with you. This cold is miserable.", next = "BACK", reply = "Den come along, mon, an' bring a joke. A troll can live a long time on a good joke an' a warm promise." },
         { text = "Can we turn to something else, Zet'gan?", next = "BACK" },
       },
     },
@@ -315,7 +315,7 @@ P:NPC {
       lines = { { id = "fl_default", text = "Two old trolls who can't swing an axe no more, mon, an' a young one who talks too much. Dey sit by da fire all day wit' feathers an' glue an' sing da old island songs while dey work, an' da arrows come out straighter for it, or so dey tell me." } },
       choices = {
         { text = "Do the songs really help?", next = "fletch2" },
-        { text = "Old warriors still serving. That's a good camp.", next = "fletch2" },
+        { text = "Old warriors still serving. That's a good camp.", next = "BACK", reply = "Good enough, mon. Da old ones teach da songs while da young ones learn da arrows, so nothin' gets lost up here." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -327,7 +327,7 @@ P:NPC {
       lines = { { id = "cm_default", text = "Orders, mon, an' bad luck. We was sent to watch the demons on the mountain and report back, an' den the demons decided to watch us back. Every time we try to go, the mountain find a new way to keep us, like it be lonely." } },
       choices = {
         { text = "Who sent you?", next = "came2" },
-        { text = "The mountain doesn't seem to want anyone to leave.", next = "came2" },
+        { text = "The mountain doesn't seem to want anyone to leave.", next = "BACK", reply = "Thylaen say da mountain be hurtin' an' don't want ta be left alone wit' its hurt. Maybe dat be why we keep comin' back." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -379,7 +379,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever speak with you?", next = "x4_kaldorei2" },
-        { text = "They're right to be wary of magic here.", next = "x4_kaldorei2" },
+        { text = "They're right to be wary of magic here.", next = "BACK", reply = "Perhaps they are. An old Sentinel told me the Well's power ruined her people and mine, and I have not found an answer for her." },
         { text = "I'll leave the old grudges where they lie.", next = "BACK" },
       },
     },
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone even read them?", next = "x4_notes2" },
-        { text = "The Kirin Tor have their own troubles.", next = "x4_notes2" },
+        { text = "The Kirin Tor have their own troubles.", next = "BACK", reply = "They do, and my notes are not among them. Still, someone ought to write down what this mountain remembers, whether anyone reads it or not." },
         { text = "I'll let you get back to writing. Something else.", next = "BACK" },
       },
     },
@@ -420,7 +420,7 @@ P:NPC {
       },
       choices = {
         { text = "Which one hums the loudest?", next = "w2stone2" },
-        { text = "They look like ordinary rocks to me.", next = "w2stone2" },
+        { text = "They look like ordinary rocks to me.", next = "BACK", reply = "Hold the grey one at the end, then, chipped from below Nordrassil. It does not hum so much as grieve, if a stone can do such a thing." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

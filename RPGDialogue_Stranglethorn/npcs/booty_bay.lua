@@ -3574,7 +3574,7 @@ P:NPC {
         { id = "cw_default", text = "You've found the camp? Good, now get me paper: letters, orders, anything with ink on it, because those scum write down everything, including who they mean to stab. If it's got a red seal, I want it twice." },
       },
       choices = {
-        { text = "How do you know the plan's on paper?", next = "proof" },
+        { text = "How do you know they're planning something big?", next = "proof" },
         { text = "Who else should I watch for, Crazz?", next = "c_spies" },
         { text = "I'll bring you paper.", next = "BACK", fx = { affinity = 1 } },
       },

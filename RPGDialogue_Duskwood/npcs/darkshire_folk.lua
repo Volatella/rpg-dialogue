@@ -726,7 +726,7 @@ P:NPC {
       },
       choices = {
         { text = "The fog.", next = "history_fog" },
-        { text = "The fires.", next = "oldest_hamlet" },
+        { text = "The fires. Was it still Grand Hamlet then?", next = "oldest_hamlet" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

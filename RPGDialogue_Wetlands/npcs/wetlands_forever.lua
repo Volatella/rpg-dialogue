@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "w8_brew_a", text = "Tonics, mostly, for the sailors' coughs and the dwarves' knees, and one green draught that she swears will grow hair, which I've never seen anyone brave enough to drink. The tall grass down here was meant to make it stronger, which is why I came, and why I'll never listen to a dig crew again." } },
       choices = {
         { text = "Was any of it worth the trouble?", next = "w8_brew2" },
-        { text = "I'd drink a hair tonic.", next = "w8_brew2" },
+        { text = "I'd drink a hair tonic.", next = "BACK", reply = "Then you'd be in good company. Half the sailors in Menethil have asked me for one." },
         { text = "I'm an alchemist. Strange grass makes strange potions.", next = "w8_brew2", when = { profession = "Alchemy" } },
         { text = "I have another question for you, Ardin.", next = "BACK" },
       },

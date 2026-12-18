@@ -160,7 +160,7 @@ P:NPC {
       lines = { { id = "dv_default", text = "Lerian, who'd been driving the Ashenvale road since before I came, and a young one named Aeradyn on his second run. The Deadwood took them both near Jadefire Run, and the cart came in on its own a day later, with the horse half mad from what it had seen." } },
       choices = {
         { text = "Who drives the road now?", next = "drivers2" },
-        { text = "The road ought to have an escort.", next = "drivers2" },
+        { text = "Who rides with the carts now? The road ought to have an escort.", next = "drivers2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -189,7 +189,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to her?", next = "w_clean2" },
-        { text = "Nightberries. I'd like to taste one.", next = "w_clean2" },
+        { text = "Nightberries. I'd like to taste one.", next = "BACK", reply = "So would I, friend, but not until the druids say they're clean. I've seen what they did to the last one who tried." },
       },
     },
     w_clean2 = {
@@ -380,7 +380,7 @@ P:NPC {
       lines = { { id = "fg_default", text = "Darnassus, mostly, by way of Auberdine and the long road through Ashenvale. A smith in Astranaar sends me what Darnassus won't, and I finish it here, though there's no forge worth the name in the glade. I grind and oil and pray, mostly." } },
       choices = {
         { text = "Do dwarven blades fare better in the damp?", next = "forge2" },
-        { text = "Grinding and praying. That's honest work.", next = "forge2" },
+        { text = "Grinding and praying. That's honest work.", next = "BACK", reply = "It's honest, and it's slow, and in this damp the praying does about as much as the grinding." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "And the beeswax holds?", next = "w_clean2" },
-        { text = "Three times a day is a lot of work.", next = "w_clean2" },
+        { text = "Three times a day is a lot of work.", next = "BACK", reply = "It is, but a blade I sell in Felwood has to outlast the forest, and the forest never rests." },
       },
     },
     w_clean2 = {

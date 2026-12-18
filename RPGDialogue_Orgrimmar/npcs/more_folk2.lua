@@ -52,7 +52,7 @@ P:NPC {
       lines = { { id = "so_watch_l", text = "I do. Karus counts the coin and Koma talks to the customer, so somebody has to look at the customer's hands. A lie shows in the fingers before it shows in the face." } },
       choices = {
         { text = "What do my hands say?", next = "so_watch2" },
-        { text = "You learned that at Hyjal, I'd guess.", next = "so_watch2" },
+        { text = "You learned that at Hyjal, I'd guess.", next = "BACK", reply = "Not at Hyjal. I learned it in the camps, watching the guards decide which of us would eat." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -209,7 +209,7 @@ P:NPC {
       lines = { { id = "w2bd_default", text = "Once, friend, and never again! A great Mulgore war drum came up, painted all over with thunderbirds, and I bid on it from my own platform while I was calling it. I won, and Grimful wrote me up for it in the ledger in red ink." } },
       choices = {
         { text = "Was the drum worth it?", next = "w2bid2" },
-        { text = "Bidding on your own lot seems a little crooked.", next = "w2bid2" },
+        { text = "Bidding on your own lot seems a little crooked.", next = "BACK", reply = "Crooked? It was honest bidding, and I simply bid the most!" },
         { text = "I'd like to talk about something else, Wabang.", next = "BACK" },
       },
     },
@@ -236,7 +236,7 @@ P:NPC {
       lines = { { id = "wb_strange_l", text = "A saddle, for a raptor, with a gnome's name stitched inside it. The orc who listed it swore he'd won it fair in the Barrens, and Grimful wrote it down as found goods, which is Grimful's way of not asking." } },
       choices = {
         { text = "Who bought it?", next = "wb_strange2" },
-        { text = "Found goods. That's a polite word for it.", next = "wb_strange2" },
+        { text = "Found goods. That's a polite word for it.", next = "BACK", reply = "It's the word the auction house uses, and I'm paid to use it." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -387,7 +387,7 @@ P:NPC {
       lines = { { id = "gf_old_l", text = "Forever, or as near as the shelves allow. Every sale since the house opened is written in the back room, and when two orcs come to blows over a bargain made three seasons ago, I fetch the book and the quarrel ends." } },
       choices = {
         { text = "Does it always end the quarrel?", next = "gf_old2" },
-        { text = "That's a lot of paper for an orc city.", next = "gf_old2" },
+        { text = "That's a lot of paper for an orc city.", next = "BACK", reply = "It is, and every sheet of it has ended a quarrel." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -402,7 +402,7 @@ P:NPC {
       lines = { { id = "gf_thathung_l", text = "A sergeant, still, though he's not held a spear in years. He explains the rules as if he's drilling a squad, and the young ones stand up straighter when he does it, which saves me repeating myself." } },
       choices = {
         { text = "Do the three of you get along?", next = "gf_thathung2" },
-        { text = "A sergeant makes a good teacher.", next = "gf_thathung2" },
+        { text = "A sergeant makes a good teacher.", next = "BACK", reply = "A loud one, at least, and Thathung was never wrong twice." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -555,7 +555,7 @@ P:NPC {
     vh_need = {
       lines = { { id = "vh_need_l", text = "Wool, mon, for de winter nights on de coast, which be colder dan de orcs believe. De young ones sleep on de sand in de raptor pens to keep de beasts calm, and dey need blankets more dan anything." } },
       choices = {
-        { text = "Then I'll bring wool when I find it.", next = "vh_need2" },
+        { text = "Then I'll bring wool when I find it.", next = "BACK", reply = "Bless you, mon. De young ones' bedrolls be thin as leaves." },
         { text = "You actually sleep with the raptors?", next = "vh_need2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -711,7 +711,7 @@ P:NPC {
       lines = { { id = "w2fx_default", text = "By the smell, first, because bad flux smells of nothing at all. Good flux bites at the back of your nose, and if it doesn't, somebody has cut it with chalk to stretch the sacks." } },
       choices = {
         { text = "Has anyone ever tried to sell you chalk?", next = "w2flux2" },
-        { text = "I'd never have thought to smell it.", next = "w2flux2" },
+        { text = "I'd never have thought to smell it.", next = "BACK", reply = "Nobody does, until a seam parts. My father taught me before I could lift a hammer." },
         { text = "Can we turn to something else, Sumi?", next = "BACK" },
       },
     },
@@ -741,7 +741,7 @@ P:NPC {
       lines = { { id = "su_best_l", text = "Borgosh, who buys the best of everything and pays without blinking. Kelgruk buys the most, because he forges more plain axes in a week than Borgosh does in a season." } },
       choices = {
         { text = "And the worst customers?", next = "su_best2" },
-        { text = "Borgosh must spend a fortune.", next = "su_best2" },
+        { text = "Borgosh must spend a fortune.", next = "BACK", reply = "He does, and every copper of it comes back to him in good steel." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -900,7 +900,7 @@ P:NPC {
       lines = { { id = "sv_box_l", text = "Five locks, pal, and one of 'em's a decoy that squirts dye on ya. Every goblin in Orgrimmar knows I keep the shop's coin in there, so I figure the dye's an investment in identifyin' my competitors." } },
       choices = {
         { text = "Has anyone ever been dyed?", next = "sv_box2" },
-        { text = "That's very goblin of you.", next = "sv_box2" },
+        { text = "That's very goblin of you.", next = "BACK", reply = "Thank you, pal. I'll take that as the compliment it is." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -915,7 +915,7 @@ P:NPC {
       lines = { { id = "sv_nogg_l", text = "Nogg owns it, pal, and ownin' is a full-time job when you got Roxxik inventin' things and Thund breakin' 'em. He signs the papers, he deals with the orc officials, and he makes sure the Cartel gets its cut on time." } },
       choices = {
         { text = "The Cartel takes a cut, even here?", next = "sv_nogg2" },
-        { text = "So he keeps the peace with the orcs.", next = "sv_nogg2" },
+        { text = "So he keeps the peace with the orcs.", next = "BACK", reply = "He keeps the peace and takes a cut of it, like any good goblin." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1060,7 +1060,7 @@ P:NPC {
       lines = { { id = "w2so_default", text = "The scouts, Stronghand and Tharr, who both swear they never say a word! They each come in for thread twice a week, and each one tells me what the other one missed on his round, and then they ask me not to repeat it." } },
       choices = {
         { text = "And do you repeat it?", next = "w2source2" },
-        { text = "Scouts gossiping? I don't believe it.", next = "w2source2" },
+        { text = "Scouts gossiping? I don't believe it.", next = "BACK", reply = "Believe it, friend. A scout with a full cup talks more than a fishwife." },
         { text = "I have another question for you, Borya.", next = "BACK" },
       },
     },
@@ -1072,7 +1072,7 @@ P:NPC {
       lines = { { id = "br_cart_l", text = "Oh, it tipped over coming down through the gate, a whole cart of blue from the coast! The street ran blue for a day, and three grunts on watch went the color of the sea to their knees." } },
       choices = {
         { text = "Did the dye wash out?", next = "br_cart2" },
-        { text = "I'd have paid to see that.", next = "br_cart2" },
+        { text = "I'd have paid to see that.", next = "BACK", reply = "You'd not have needed to. Half the city saw it for free." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1247,7 +1247,7 @@ P:NPC {
       lines = { { id = "xe_hot_l", text = "A little red pepper from de coast below Sen'jin, mon, so hot dat de trolls who dry it wear gloves. I sell one pinch to a customer, never more, and I make dem promise not to touch deir eyes." } },
       choices = {
         { text = "Has anyone broken that promise?", next = "xe_hot2" },
-        { text = "I'd like to try a pinch.", next = "xe_hot2" },
+        { text = "I'd like to try a pinch.", next = "BACK", reply = "Den you keep a cup of milk close by, mon, before you do." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1410,7 +1410,7 @@ P:NPC {
       lines = { { id = "w2rt_default", text = "It goes back to the smith who made it, with a cord tied round every ring I found wanting. Some of them laugh at the cords. The ones who stop laughing are the ones whose work I buy the following season." } },
       choices = {
         { text = "Do any of the smiths resent you for it?", next = "w2return2" },
-        { text = "A cord on every bad ring is very exact.", next = "w2return2" },
+        { text = "A cord on every bad ring is very exact.", next = "BACK", reply = "It must be. One bad ring is all a spear needs." },
         { text = "Let me take this another way, Sana.", next = "BACK" },
       },
     },
@@ -1440,7 +1440,7 @@ P:NPC {
       lines = { { id = "sa_smith_l", text = "The smiths of the Valley of Honor, for the most part, and I go and choose every piece myself. Okothos's students send me their best rings and Kelgruk sends me his plainest, and I sell both for what they are." } },
       choices = {
         { text = "And you check every one?", next = "sa_smith2" },
-        { text = "The smiths must dread your visits.", next = "sa_smith2" },
+        { text = "The smiths must dread your visits.", next = "BACK", reply = "The students do, and the good smiths thank me afterward." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1760,7 +1760,7 @@ P:NPC {
       lines = { { id = "w2fl_default", text = "Once, in this shop. A young warlock fired a wand he'd bought elsewhere and it split down the middle with a sound like a whip, and the bolt went into the ceiling instead of the target. There's still a scorch mark above the door." } },
       choices = {
         { text = "What made it split?", next = "w2fail2" },
-        { text = "I'll look up on my way out.", next = "w2fail2" },
+        { text = "I'll look up on my way out.", next = "BACK", reply = "Do. It's still there, and it's the best warning I could hang in this shop." },
         { text = "I had something else on my mind, Katis.", next = "BACK" },
       },
     },
@@ -1775,7 +1775,7 @@ P:NPC {
       lines = { { id = "kt_muragus_l", text = "He does, and I'm grateful for it. Muragus can talk a warlock into a staff he doesn't need, and I'd be lost without him on the busy days, though I wish he'd lower his voice now and then." } },
       choices = {
         { text = "Do you two share the shop's earnings?", next = "kt_muragus2" },
-        { text = "He's your voice, then.", next = "kt_muragus2" },
+        { text = "He's your voice, then.", next = "BACK", reply = "My voice and my hands, some days. I'd not trade him for any goblin." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2282,7 +2282,7 @@ P:NPC {
       lines = { { id = "ho_scales_l", text = "To the grain, and they cost me a season's profit, from a goblin in Ratchet who swore they'd never be off. They haven't been, which is more than I can say for any goblin I've ever bought anything else from." } },
       choices = {
         { text = "Can a single grain really matter that much?", next = "ho_scales2" },
-        { text = "So one goblin kept his word.", next = "ho_scales2" },
+        { text = "So one goblin kept his word.", next = "BACK", reply = "One, and I've the scales to prove it. I'd not wager on a second." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2455,7 +2455,7 @@ P:NPC {
       lines = { { id = "sm_trakgen_l", text = "He does, and he always will, and I've given up trying to change him. So I keep the accounts for both halves of the store, quietly, and I make sure his kindness never costs more than my side can cover." } },
       choices = {
         { text = "Does he know you do that?", next = "sm_trakgen2" },
-        { text = "So you're his safety net.", next = "sm_trakgen2" },
+        { text = "So you're his safety net.", next = "BACK", reply = "His net, his ledger and his memory, and he'd never say thank you for any of it." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2609,7 +2609,7 @@ P:NPC {
       lines = { { id = "w2wy_default", text = "A Forsaken, of all people, who walked here from the zeppelin tower in the noon sun because he'd never been told how hot Durotar was. He came in grey and swaying, and I sat him down and gave him water before I remembered he might not need it." } },
       choices = {
         { text = "Did he drink it?", next = "w2weary2" },
-        { text = "A kind mistake.", next = "w2weary2" },
+        { text = "A kind mistake.", next = "BACK", reply = "Kind, maybe, but I'd make it again." },
         { text = "I have another question for you, Trak'gen.", next = "BACK" },
       },
     },
@@ -2639,7 +2639,7 @@ P:NPC {
       lines = { { id = "tg_vets_l", text = "The same things the young ones do, only they buy them without being told. A veteran asks for flint, rope and a waterskin before he asks for anything else, and he always buys one more torch than he needs." } },
       choices = {
         { text = "An extra torch? Who taught them that?", next = "tg_vets2" },
-        { text = "So experience makes a careful shopper.", next = "tg_vets2" },
+        { text = "So experience makes a careful shopper.", next = "BACK", reply = "It does, and a dead one makes no purchases at all." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

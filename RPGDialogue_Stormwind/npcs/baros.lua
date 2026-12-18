@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "What's stopping the elves from selling?", next = "bx_nelf_2" },
-        { text = "Elwynn has forests enough, surely.", next = "bx_nelf_2" },
+        { text = "Elwynn has forests enough, surely.", next = "BACK", reply = "Elwynn oak's fine for a farmhouse, not for a cathedral spire. And the Crown won't let me strip the forest bare besides." },
       },
     },
     bx_nelf_2 = {

@@ -77,7 +77,7 @@ P:NPC {
       },
       choices = {
         { text = "Does she ever go up there?", next = "d2_ruin2" },
-        { text = "A wise choice, I'd say.", next = "d2_ruin2" },
+        { text = "A wise choice, I'd say.", next = "BACK", reply = "Wise, and cold. She keeps the throne room as a reminder, not a seat." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

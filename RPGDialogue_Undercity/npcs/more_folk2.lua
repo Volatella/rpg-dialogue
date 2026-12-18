@@ -157,7 +157,7 @@ P:NPC {
       lines = { { id = "work_1", text = "The Royal Apothecary Society asks, and I supply. Master Faranell sets the questions upstairs, and a good many of his answers begin in a flask on this bench, though you will not find my name on them." } },
       choices = {
         { text = "Does that trouble you?", next = "work2" },
-        { text = "Somebody ought to put your name on them.", next = "work2" },
+        { text = "Somebody ought to put your name on them.", next = "BACK", reply = "Names are for the living. The work is enough for me now." },
         { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
@@ -222,7 +222,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you brew it again?", next = "d2_finest2" },
-        { text = "That sounds dangerous.", next = "d2_finest2" },
+        { text = "That sounds dangerous.", next = "BACK", reply = "Dangerous is where the interesting work lives. Safe brewing never taught anyone a thing." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you do it?", next = "d2_felben2" },
-        { text = "You enjoy that part.", next = "d2_felben2" },
+        { text = "You enjoy that part.", next = "BACK", reply = "Enormously, and I make no apology for it. Somebody ought to enjoy teaching." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -387,7 +387,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever wonder?", next = "d2_apoth2" },
-        { text = "That sounds wise.", next = "d2_apoth2" },
+        { text = "That sounds wise.", next = "BACK", reply = "I hope so. Wisdom and caution look very alike from the outside." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -406,7 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "Someone sighed?", next = "d2_hard2" },
-        { text = "That would unsettle me.", next = "d2_hard2" },
+        { text = "That would unsettle me.", next = "BACK", reply = "It did unsettle me, and I'll not pretend otherwise." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -551,7 +551,7 @@ P:NPC {
       },
       choices = {
         { text = "She never thanks anyone?", next = "d2_wearers2" },
-        { text = "A robe for the temple's mistress.", next = "d2_wearers2" },
+        { text = "A robe for the temple's mistress.", next = "BACK", reply = "For the mistress herself, and I counted every stitch of it twice." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -570,7 +570,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the wearer?", next = "d2_pupils2" },
-        { text = "Then fear is a good teacher.", next = "d2_pupils2" },
+        { text = "Then fear is a good teacher.", next = "BACK", reply = "The best I know, and the only one my pupils never argue with." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -716,7 +716,7 @@ P:NPC {
       },
       choices = {
         { text = "Did it work?", next = "d2_hard2" },
-        { text = "That's a story.", next = "d2_hard2" },
+        { text = "That's a story.", next = "BACK", reply = "It is, and he tells it better than I do, with more arms to wave about." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -784,7 +784,7 @@ P:NPC {
     work = {
       lines = { { id = "work_1", text = "Working clothes. Coats for the deathguards that won't catch on their own ribs, aprons for the apothecaries that can take a splash, gloves by the hundred. Nobody admires an apron, but this city would stop in a week without them." } },
       choices = {
-        { text = "And shrouds? Victor mentioned shrouds.", next = "work2", when = { heardLine = "uc_vward.h_default" } },
+        { text = "Victor mentioned shrouds. Do the dead wear out clothes quickly?", next = "work2", when = { heardLine = "uc_vward.h_default" } },
         { text = "Do the dead wear out their clothes quickly?", next = "work2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -879,7 +879,7 @@ P:NPC {
       },
       choices = {
         { text = "Do any come back to see you?", next = "d2_students2" },
-        { text = "Guillaume's a hard teacher, I hear.", next = "d2_students2" },
+        { text = "Guillaume's a hard teacher, I hear.", next = "BACK", reply = "Hard, and fair with it. The ones he sends me have already learned to listen." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -898,7 +898,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens to the ruined bars?", next = "d2_copper2" },
-        { text = "Samuel's very exact.", next = "d2_copper2" },
+        { text = "Samuel's very exact.", next = "BACK", reply = "He is, and that's the right fault to have at an anvil." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1123,7 +1123,7 @@ P:NPC {
       lines = { { id = "oil_1", text = "Does it show? Gillian Moore says my jerkins arrive smelling like a lamp. The thing is, I can't feel when the leather's had enough, not with these hands, so I give it a bit more to be safe, and then a bit more after that." } },
       choices = {
         { text = "How did you judge it when you were alive?", next = "oil2" },
-        { text = "Dead fingers must make it hard.", next = "oil2" },
+        { text = "Dead fingers must make it hard. How did you judge it before?", next = "oil2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1861,7 +1861,7 @@ P:NPC {
     azshara2 = {
       lines = { { id = "azshara2_1", text = "By nightfall. First a cold in my belly, then a heat, and by morning my hands shook too much to hold my spear. The others carried me to the road. I remember the pools shining behind us in the dark, though there was no moon to shine on them." } },
       choices = {
-        { text = "Light with no moon. That's an ill sign.", next = "azshara3" },
+        { text = "Light with no moon. What do you make of it?", next = "azshara3" },
         { text = "What do you think was in the water?", next = "azshara3" },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
@@ -2292,7 +2292,7 @@ P:NPC {
       },
       choices = {
         { text = "You carried them out yourself?", next = "d2_check2" },
-        { text = "The last honest weights. Grand claim.", next = "d2_check2" },
+        { text = "The last honest weights. Grand claim.", next = "BACK", reply = "Grand and true, and I'll set them against any scale in this city." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2457,7 +2457,7 @@ P:NPC {
       },
       choices = {
         { text = "And to you, what's it worth?", next = "d2_valuable2" },
-        { text = "You'd sooner keep it than sell it.", next = "d2_valuable2" },
+        { text = "You'd sooner keep it than sell it.", next = "BACK", reply = "I would, and the Society may sulk about it as long as they like." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2621,7 +2621,7 @@ P:NPC {
       },
       choices = {
         { text = "What does she do with so much?", next = "d2_dear2" },
-        { text = "You're shrewd about her.", next = "d2_dear2" },
+        { text = "You're shrewd about her.", next = "BACK", reply = "I have to be, love. She's my best customer and my worst at once." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2690,7 +2690,7 @@ P:NPC {
       lines = { { id = "tailors_1", text = "I know what they buy, and that's as good. Victor Ward takes ten spools of cheap white a week, since his beginners waste nine. Rhiannon buys grey wool by the stone. And Josephine Lister buys black silk thread and pays without a word, as if I'd handed her a relic." } },
       choices = {
         { text = "And which of them is the best?", next = "tailors2" },
-        { text = "Lister sounds a difficult customer.", next = "tailors2" },
+        { text = "Lister sounds a difficult customer.", next = "BACK", reply = "Difficult, and worth every minute of it, love. I'd not swap her for an easy one." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2787,7 +2787,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the eel?", next = "d2_big2" },
-        { text = "Beginner's luck.", next = "d2_big2" },
+        { text = "Beginner's luck.", next = "BACK", reply = "Luck and patience, love, and she has more of the second than anyone I know." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2806,7 +2806,7 @@ P:NPC {
       },
       choices = {
         { text = "What looked back at you?", next = "d2_herself2" },
-        { text = "Sensible.", next = "d2_herself2" },
+        { text = "Sensible.", next = "BACK", reply = "I thought so too, love, and my legs agreed before I'd finished thinking." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2952,7 +2952,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the deathstalkers trust you?", next = "d2_customers2" },
-        { text = "Carkad's people must pay well.", next = "d2_customers2" },
+        { text = "Carkad's people must pay well.", next = "BACK", reply = "Well and promptly, which is rarer. A deathstalker never leaves a debt behind him." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2971,7 +2971,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you listen, too?", next = "d2_quarter2" },
-        { text = "A strange sort of peace.", next = "d2_quarter2" },
+        { text = "A strange sort of peace.", next = "BACK", reply = "It is, and it holds because everyone here carries a knife and knows it." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -3116,7 +3116,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever beaten you?", next = "d2_wager2" },
-        { text = "Just a copper? You're cautious.", next = "d2_wager2" },
+        { text = "Just a copper? You're cautious.", next = "BACK", reply = "Cautious keeps my copper in my pocket. A stranger's arm is a mystery until it throws." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3135,9 +3135,13 @@ P:NPC {
       },
       choices = {
         { text = "Is that a problem?", next = "d2_supply2" },
-        { text = "You trust a goblin for knives?", next = "d2_supply2" },
+        { text = "You trust a goblin for knives?", next = "sa_goblin" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
+    },
+    sa_goblin = {
+      lines = { { id = "sa_goblin_d", text = "I trust him to send knives, which is all I ask of him. Every one is good steel, and if he cheats me on the price, he has never once cheated me on the edge." } },
+      choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     d2_supply2 = {
       lines = {
@@ -3282,7 +3286,7 @@ P:NPC {
       },
       choices = {
         { text = "Can't anyone get it down?", next = "d2_worst2" },
-        { text = "A lovesick clockwork bat.", next = "d2_worst2" },
+        { text = "A lovesick clockwork bat.", next = "BACK", reply = "Lovesick and stubborn, which is Graham's work all over." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3301,7 +3305,7 @@ P:NPC {
       },
       choices = {
         { text = "What does he think of Graham?", next = "d2_lloyd2" },
-        { text = "Dull is good, with explosives.", next = "d2_lloyd2" },
+        { text = "Dull is good, with explosives.", next = "BACK", reply = "Dull is very good with explosives, and I wish Graham would learn it." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

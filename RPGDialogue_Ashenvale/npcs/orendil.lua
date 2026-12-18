@@ -39,7 +39,7 @@ P:NPC {
         { id = "x5_ask_default", text = "Forgive me, I was hoping you'd been near Bathran's Haunt, because I need a few strands of the hair-like moss that grows on the stones there. Have you passed that way?" },
       },
       choices = {
-        { text = "I've seen the ruins. The Forsaken were digging there.", next = "x5_ask2" },
+        { text = "I've seen the ruins. The Forsaken were digging there.", next = "BACK", reply = "Then you know the way already. If the Forsaken are digging there, something in those ruins matters to them." },
         { text = "Not yet. Where exactly is it?", next = "x5_ask2" },
       },
     },
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "And the other half?", next = "w_teach2" },
-        { text = "That's wise.", next = "w_teach2" },
+        { text = "That's wise.", next = "BACK", reply = "Wise, perhaps, but wisdom is only half of healing. The other half is luck, and it has been thin." },
       },
     },
     w_teach2 = {

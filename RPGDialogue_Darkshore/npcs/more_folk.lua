@@ -308,7 +308,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the captains say?", next = "w_wait2" },
-        { text = "I'm sorry. I hope he comes home.", next = "w_wait2" },
+        { text = "I'm sorry. I hope he comes home.", next = "BACK", reply = "So do I, every time a sail comes round the point. Thank you for saying it." },
       },
     },
     w_wait2 = {
@@ -656,7 +656,7 @@ P:NPC {
       },
       choices = {
         { text = "Can you still get the kelp?", next = "w_fav2" },
-        { text = "That's a very particular blue.", next = "w_fav2" },
+        { text = "That's a very particular blue.", next = "BACK", reply = "Particular, and stubborn, like the woman who makes it. I will not sell a blue that is only nearly right." },
       },
     },
     w_fav2 = {
@@ -838,7 +838,7 @@ P:NPC {
       },
       choices = {
         { text = "She doesn't thank the beasts?", next = "w_best2" },
-        { text = "High praise from you.", next = "w_best2" },
+        { text = "High praise from you.", next = "BACK", reply = "I don't give it often, so she had to earn it. She earned it in a week." },
       },
     },
     w_best2 = {
@@ -1231,7 +1231,7 @@ P:NPC {
       },
       choices = {
         { text = "You'll come back here?", next = "w_after2" },
-        { text = "You should rest longer than a day.", next = "w_after2" },
+        { text = "You should rest longer than a day.", next = "BACK", reply = "A day is all the ford can spare me. I will rest properly when the crossing is ours again." },
       },
     },
     w_after2 = {
@@ -1426,7 +1426,7 @@ P:NPC {
       },
       choices = {
         { text = "Your sister warned you?", next = "w_tell2" },
-        { text = "Being wrong isn't so bad, if you live.", next = "w_tell2" },
+        { text = "Being wrong isn't so bad, if you live.", next = "BACK", reply = "No, and that is the part I mean to enjoy. My sister will have the last word, and I will have my life." },
       },
     },
     w_tell2 = {
@@ -1620,7 +1620,7 @@ P:NPC {
       },
       choices = {
         { text = "Will you ever go back?", next = "w_miss2" },
-        { text = "Harlon listens to you sleep?", next = "w_miss2" },
+        { text = "Have you grown fond of Darkshore, at least?", next = "w_miss2" },
       },
     },
     w_miss2 = {
@@ -1994,7 +1994,7 @@ P:NPC {
       },
       choices = {
         { text = "And how did you end up here?", next = "w_family2" },
-        { text = "A good motto for a merchant.", next = "w_family2" },
+        { text = "A good motto for a merchant.", next = "BACK", reply = "Aye, it's kept me fed an' honest, which is more than most mottos manage." },
       },
     },
     w_family2 = {
@@ -2186,7 +2186,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the elves make good miners?", next = "w_kurdram2" },
-        { text = "You sound proud of him.", next = "w_kurdram2" },
+        { text = "You sound proud of him.", next = "BACK", reply = "Proud as a ram, though I'll deny it if ye tell him. He's the best miner I know." },
       },
     },
     w_kurdram2 = {
@@ -2291,7 +2291,7 @@ P:NPC {
       },
       choices = {
         { text = "The Blackwood furbolgs are dangerous now?", next = "vd_furbolg" },
-        { text = "I'm a tailor. I'd mend the sleeves myself.", next = "vd_furbolg", when = { profession = "Tailoring" } },
+        { text = "I'm a tailor. Are the Blackwood furbolgs dangerous now?", next = "vd_furbolg", when = { profession = "Tailoring" } },
       },
     },
     vd_furbolg = {
@@ -2371,7 +2371,7 @@ P:NPC {
       },
       choices = {
         { text = "What changed, that you'd start now?", next = "w_stop2" },
-        { text = "Ameth'Aran must have been lovely.", next = "w_stop2" },
+        { text = "Ameth'Aran must have been lovely.", next = "BACK", reply = "It was, by every account my mother gave. She wove its colours into everything, and I have forgotten half of them." },
       },
     },
     w_stop2 = {
@@ -2545,7 +2545,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he come back for it?", next = "w_strange2" },
-        { text = "Brave tortoise.", next = "w_strange2" },
+        { text = "Brave tortoise.", next = "BACK", reply = "Brave, and greedy, and entirely unrepentant. The sabers still give him a wide berth." },
       },
     },
     w_strange2 = {

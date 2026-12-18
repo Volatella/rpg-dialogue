@@ -172,7 +172,7 @@ P:NPC {
       },
       choices = {
         { text = "Can I see the book?", next = "w_mine2" },
-        { text = "That's a gentle craft.", next = "w_mine2" },
+        { text = "That's a gentle craft.", next = "BACK", reply = "Gentle, and slow, which suits me. A pressed flower keeps its lesson for years." },
       },
     },
     w_mine2 = {
@@ -510,7 +510,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you take it?", next = "w_best2" },
-        { text = "An hour is a long time to stare.", next = "w_best2" },
+        { text = "An hour is a long time to stare.", next = "BACK", reply = "Not for something that took a thousand years to grow. I thought an hour was the least I owed it." },
       },
     },
     w_best2 = {

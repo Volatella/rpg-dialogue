@@ -163,7 +163,7 @@ P:NPC {
       },
       choices = {
         { text = "Why the healers?", next = "w_choose2" },
-        { text = "That's a strange test.", next = "w_choose2" },
+        { text = "That's a strange test.", next = "BACK", reply = "Strange, but it has never failed me. How someone listens tells me how they will fight." },
       },
     },
     w_choose2 = {
@@ -515,7 +515,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you mean to go back to farming?", next = "w_before2" },
-        { text = "That's a hard road from a farm.", next = "w_before2" },
+        { text = "That's a hard road from a farm.", next = "BACK", reply = "Hard, aye, but I walked it with my neighbours, and most of them are still beside me. That makes any road shorter." },
       },
     },
     w_before2 = {
@@ -691,7 +691,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you do with them?", next = "w_find2" },
-        { text = "You must have quite a collection.", next = "w_find2" },
+        { text = "You must have quite a collection.", next = "BACK", reply = "I would, if I kept them. But a lost glove belongs to someone who is missing it, and I would rather it went home." },
       },
     },
     w_find2 = {
@@ -870,7 +870,7 @@ P:NPC {
       },
       choices = {
         { text = "Has the count ever come up short?", next = "w_count2" },
-        { text = "Stones and ledgers both. Thorough.", next = "w_count2" },
+        { text = "Stones and ledgers both. Thorough.", next = "BACK", reply = "Thorough is cheaper than sorry. A quartermaster who loses count loses soldiers." },
       },
     },
     w_count2 = {
@@ -1058,7 +1058,7 @@ P:NPC {
       },
       choices = {
         { text = "What does she ask about?", next = "w_priest2" },
-        { text = "Courtesy is a start.", next = "w_priest2" },
+        { text = "Courtesy is a start.", next = "BACK", reply = "It was, and it grew into something better. Courtesy is how strangers begin to stop being strangers." },
       },
     },
     w_priest2 = {
@@ -1374,7 +1374,7 @@ P:NPC {
       },
       choices = {
         { text = "Is the walk safe, alone?", next = "w_after2" },
-        { text = "That sounds like a peaceful road.", next = "w_after2" },
+        { text = "That sounds like a peaceful road.", next = "BACK", reply = "Peaceful, if you walk as slowly as I do. The wind has never once asked me to speak." },
       },
     },
     w_after2 = {
@@ -1541,7 +1541,7 @@ P:NPC {
       },
       choices = {
         { text = "Could anyone still know it?", next = "w_forget2" },
-        { text = "Even an ancient forgets.", next = "w_forget2" },
+        { text = "Even an ancient forgets.", next = "BACK", reply = "Hmmm. Even an ancient, little one, and an ancient forgets slowly, so that he feels each word go." },
       },
     },
     w_forget2 = {
@@ -1704,7 +1704,7 @@ P:NPC {
       },
       choices = {
         { text = "How do you stay sharp?", next = "w_peace2" },
-        { text = "That's a grim way to see peace.", next = "w_peace2" },
+        { text = "That's a grim way to see peace.", next = "BACK", reply = "Grim, perhaps, but peace is only the quiet between alarms. I would rather be ready than surprised." },
       },
     },
     w_peace2 = {
@@ -1868,7 +1868,7 @@ P:NPC {
       },
       choices = {
         { text = "You dropped it in the lake?", next = "w_lantern2" },
-        { text = "Remulos must trust you.", next = "w_lantern2" },
+        { text = "Remulos must trust you.", next = "BACK", reply = "He trusts the lantern more than me, I think. It has never once failed, which is more than I can say for my hands." },
       },
     },
     w_lantern2 = {
@@ -2038,7 +2038,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever find out?", next = "w_buy2" },
-        { text = "Lanterns are a safer choice.", next = "w_buy2" },
+        { text = "Lanterns are a safer choice.", next = "BACK", reply = "Safer, and duller. The kaldorei buy lanterns by the dozen and rockets one at a time." },
       },
     },
     w_buy2 = {

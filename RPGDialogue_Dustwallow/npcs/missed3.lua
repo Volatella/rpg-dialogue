@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "x7_axe_l", text = "Under the counter, wrapped in oilcloth so the swamp cannot rust it. I carried it through the Second War, and through the camps it was taken from me, and a human guard gave it back the day Thrall set us free." } },
       choices = {
         { text = "A human gave it back?", next = "x7_axe2" },
-        { text = "Then why sell thread, with an axe like that?", next = "x7_axe2" },
+        { text = "Do you know who he was?", next = "x7_axe2" },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -402,7 +402,7 @@ P:NPC {
       lines = { { id = "x7_ogres_l", text = "Ogres walk everywhere and look at nothing, so every trail near Brackenwall is trampled flat by midday. I start before dawn, when only the swamp has been awake, and I am usually finished before the first ogre is." } },
       choices = {
         { text = "Do the ogres ever help?", next = "x7_ogres2" },
-        { text = "So you hunt while they sleep.", next = "x7_ogres2" },
+        { text = "So you hunt while they sleep.", next = "BACK", reply = "While they sleep and before they trample. One followed me once and shouted the name of every beast whose print he saw, and he was right every time." },
         { text = "Never mind the ogres.", next = "BACK" },
       },
     },

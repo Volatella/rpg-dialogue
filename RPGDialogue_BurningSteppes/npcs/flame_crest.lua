@@ -904,7 +904,7 @@ P:NPC {
     study_eggs = {
       lines = { { id = "se_default", text = "A frozen egg stays an egg, and an egg can be studied, and carried, and kept, and shipped. Frozen eggs are harmless, you see, and it's the warm ones you need to worry about, because they hatch, and then they bill you." } },
       choices = {
-        { text = "And what does your patron want with them?", next = "patron" },
+        { text = "And who are you sending them to?", next = "patron" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

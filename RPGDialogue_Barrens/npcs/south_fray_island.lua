@@ -333,7 +333,7 @@ P:NPC {
       lines = { { id = "cw_default", text = "Sailors off the Ratchet boats, grunts on leave, Northwatch soldiers out of uniform who think I don't recognise 'em, and a few rich folks from Booty Bay who like their blood with a view of the sea. They all bet, pal, and they all lose, eventually." } },
       choices = {
         { text = "Horde and Alliance at the same ringside?", next = "crowd2" },
-        { text = "Northwatch soldiers betting on blood sport. Interesting.", next = "crowd2" },
+        { text = "Northwatch soldiers betting on blood sport. Interesting.", next = "BACK", reply = "Interestin's one word for it, pal. Soldiers bet like they fight: loud, and usually on the wrong side." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

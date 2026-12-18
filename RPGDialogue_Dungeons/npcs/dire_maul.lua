@@ -227,7 +227,7 @@ P:NPC {
       },
       choices = {
         { text = "Can the satyrs reach into your dreams?", next = "x6_dream2" },
-        { text = "A season to a thought. I envy that patience.", next = "x6_dream2" },
+        { text = "A season to a thought. I envy that patience.", next = "BACK", reply = "Hmm. Patience is easy for wood, little one, and hard for you. Do not envy it too much, or you will grow roots." },
       },
     },
     x6_dream2 = {
@@ -268,7 +268,7 @@ P:NPC {
       lines = { { id = "w8_see_a", text = "Hmm. Stone, where there was garden, and satyr dung, where there were flowers. A little sky, through the broken roof, and sometimes a bird, and the bird is the best part of the day." } },
       choices = {
         { text = "What kind of bird?", next = "w8_see2" },
-        { text = "That's a sad view, old one.", next = "w8_see2" },
+        { text = "That's a sad view, old one.", next = "BACK", reply = "Sad, perhaps, but the bird does not think so. It nests in my shoulder, and it does not mind that I am slow. Hmm." },
         { text = "Let me take this another way, Ironbark.", next = "BACK" },
       },
     },
@@ -396,7 +396,7 @@ P:NPC {
       },
       choices = {
         { text = "And you were one of the moths?", next = "x6_azshara2" },
-        { text = "Beauty like that sounds dangerous.", next = "x6_azshara2" },
+        { text = "Beauty like that sounds dangerous.", next = "BACK", reply = "It was, stranger, and we flew to it like moths all the same. I charted stars for her, and I still cannot say whether I was proud or ashamed." },
       },
     },
     x6_azshara2 = {
@@ -414,7 +414,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there anything left of them?", next = "x6_immol2" },
-        { text = "That's a cruel way to keep a city alive.", next = "x6_immol2" },
+        { text = "That's a cruel way to keep a city alive.", next = "BACK", reply = "It is, and the prince calls it necessity. When the demon dies, I hope what is left of them will be free to leave." },
       },
     },
     x6_immol2 = {
@@ -557,7 +557,7 @@ P:NPC {
       lines = { { id = "w8_dmg_a", text = "A history of the Highborne magisters, eleven volumes, used as a doorstop until the spine gave way and then as tinder until there was nothing left. I recovered the index, which now describes a library that no longer exists." } },
       choices = {
         { text = "Can the volumes be rewritten?", next = "w8_dmg2" },
-        { text = "Ogres don't know any better.", next = "w8_dmg2" },
+        { text = "Ogres don't know any better.", next = "BACK", reply = "Ignorance is not an excuse, outsider; it is merely an explanation, and a poor one. The books burn all the same." },
         { text = "A rogue might steal back what ogres took.", next = "w8_dmg2", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Lorekeeper?", next = "BACK" },
       },
@@ -696,7 +696,7 @@ P:NPC {
         { id = "x6_teach_l2", when = { class = "DRUID" }, text = "Very well, and you will forgive a Highborne for teaching a druid. The Dream, our oldest texts say, keeps whatever is brought into it, so bring nothing into it you would not want kept forever." },
       },
       choices = {
-        { text = "That's sound advice. Thank you.", next = "x6_teach2" },
+        { text = "That's sound advice. Thank you.", next = "BACK", reply = "Take it every morning, outsider, especially on the mornings when nothing is wrong. That is when the practice matters most." },
         { text = "Every morning, even about nothing?", next = "x6_teach2" },
       },
     },
@@ -826,7 +826,7 @@ P:NPC {
       },
       choices = {
         { text = "Which song do you understand?", next = "x6_outsiders2" },
-        { text = "Eleven times? You must be starved for new books.", next = "x6_outsiders2" },
+        { text = "Eleven times? You must be starved for new books.", next = "BACK", reply = "Starved is the word, outsider, for the Shen'dralar do not share their shelves. I would read a dwarf's laundry list eleven times, if one were offered." },
       },
     },
     x6_outsiders2 = {
@@ -860,7 +860,7 @@ P:NPC {
       lines = { { id = "w8_cat_a", text = "A shelf of hunting journals, written by a Highborne lord who kept a pet bear and wrote about it with more feeling than he ever wrote about his wife. It is the most charming thing in this library, and it is filed under zoology, which is wrong." } },
       choices = {
         { text = "Where should it be filed?", next = "w8_cat2" },
-        { text = "A Highborne with a pet bear?", next = "w8_cat2" },
+        { text = "A Highborne with a pet bear?", next = "sa_bear" },
         { text = "I'm a hunter. I'd like to read about that bear.", next = "w8_cat2", when = { class = "HUNTER" } },
         { text = "Let me take this another way, Lorekeeper.", next = "BACK" },
       },
@@ -874,6 +874,10 @@ P:NPC {
         { text = "A shelf for friendship. I like that.", next = "BACK" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
+    },
+    sa_bear = {
+      lines = { { id = "sa_bear_d", text = "A great brown bear from the hills beyond the city walls, which he raised from a cub and which slept at the foot of his bed. The other lords thought it vulgar. He wrote that the bear was the only guest at his table who never once asked him for anything." } },
+      choices = { { text = "I think I'd have liked him.", next = "BACK" } },
     },
 
     hello = {
@@ -1012,7 +1016,7 @@ P:NPC {
       lines = { { id = "w8_tab_a", text = "Moonberry wine from the vineyards of Eldre'Thalas, which no longer exist, and honeyed bread baked in arcane ovens that no longer burn. I serve the survivors dried fruit and water, and they eat it as if it were a feast, which is worse." } },
       choices = {
         { text = "Why is that worse?", next = "w8_tab2" },
-        { text = "Survival is its own feast.", next = "w8_tab2" },
+        { text = "Survival is its own feast.", next = "BACK", reply = "For them, perhaps, but a people that forgets its feasts will soon forget its songs. One bottle of the old wine still waits in the cellar." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1280,7 +1284,7 @@ P:NPC {
         { id = "x6_shendralar_l0", text = "Polite, ancient and very hungry for books, and I'd not turn my back on any of them in a dark corridor. They let me read because I bring them news of the world outside, and I let them think I don't notice when the lorekeepers copy my notes." },
       },
       choices = {
-        { text = "You trade with them, then.", next = "x6_shendralar2" },
+        { text = "You trade with them, then.", next = "BACK", reply = "I trade, and they tolerate me, which is not the same as trust. Mykos laughs at the right moments, and I like him best of them." },
         { text = "Do you trust any of them?", next = "x6_shendralar2" },
       },
     },
@@ -1441,7 +1445,7 @@ P:NPC {
       },
       choices = {
         { text = "An ogre honouring the ancestors?", next = "x6_visitors2" },
-        { text = "You've had strange company.", next = "x6_visitors2" },
+        { text = "You've had strange company.", next = "BACK", reply = "Strange, and some of it kinder than you would think. An ogre once left a bone on my step, and I have kept it." },
       },
     },
     x6_visitors2 = {
@@ -1469,7 +1473,7 @@ P:NPC {
       lines = { { id = "w8_mist_a", text = "The shapes of the Highborne walking their old avenues, child, which only the dead can see, and they walk without knowing they are gone. They do not see me either, and I think that is a mercy for both of us." } },
       choices = {
         { text = "Can they be laid to rest?", next = "w8_mist2" },
-        { text = "That sounds like a haunting.", next = "w8_mist2" },
+        { text = "That sounds like a haunting.", next = "BACK", reply = "It is a haunting, and a sad one. Until the demon in the pylons is gone, I honour them as ancestors, foolish ones." },
         { text = "Let me take this another way, Elder.", next = "BACK" },
       },
     },

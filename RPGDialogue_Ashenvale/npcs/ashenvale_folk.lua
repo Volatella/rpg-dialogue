@@ -475,7 +475,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "Me, the trees, and the wisps that come out at night, which are better company than most Sentinels. The shrine belongs to Aessina, the Mother of Wisps, who's said to have woken this whole forest a long time ago. I just keep the satyrs from spitting in it." } },
       choices = {
         { text = "Do the wisps talk to you?", next = "shrine2" },
-        { text = "Aessina woke the whole forest? That's quite a tale.", next = "shrine2" },
+        { text = "Aessina woke the whole forest? That's quite a tale.", next = "BACK", reply = "It is, and the wisps remember it better than any of us. They were there." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -487,7 +487,7 @@ P:NPC {
       lines = { { id = "ra_default", text = "Does she? She sends me her best hunters when the satyrs get bold, and she never asks me to leave the shrine for Astranaar, which is the nicest thing anyone can do for a dryad. She understands about staying where you belong." } },
       choices = {
         { text = "Do you ever go into Astranaar?", next = "raene2" },
-        { text = "She's carrying a lot, keeping that town safe.", next = "raene2" },
+        { text = "She's carrying a lot, keeping that town safe.", next = "BACK", reply = "She is. She carries too much and laughs anyway, which is how you know she's carrying it well." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -661,7 +661,7 @@ P:NPC {
       },
       choices = {
         { text = "You never found it again?", next = "w_found2" },
-        { text = "An hour of beauty.", next = "w_found2" },
+        { text = "An hour of beauty.", next = "BACK", reply = "An hour, and then the leaves closed over it again. I've been looking for it ever since." },
       },
     },
     w_found2 = {
@@ -812,7 +812,7 @@ P:NPC {
       },
       choices = {
         { text = "She came back alone?", next = "w_own2" },
-        { text = "That's a sad story.", next = "w_own2" },
+        { text = "That's a sad story.", next = "BACK", reply = "Sad, and then a little less sad. She came back alone one stormy night, and she has stayed." },
       },
     },
     w_own2 = {

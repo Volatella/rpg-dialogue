@@ -466,7 +466,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you want to go back?", next = "x7_home2" },
-        { text = "Someone should tell them.", next = "x7_home2" },
+        { text = "Someone should tell them.", next = "BACK", reply = "Sethman tells them every week, and the Crown writes back about the cost of the expedition. I've stopped hoping for anything better." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -481,7 +481,7 @@ P:NPC {
       lines = { { id = "w8_bb_a", text = "Medicine, first and always, and arrows second, and the goblins know it, so they charge us like we're buying gold. I send a man down the road once a month with whatever Stormwind silver we've got left, and he comes back lighter and grumpier." } },
       choices = {
         { text = "Couldn't you trade with Nesingwary's camp instead?", next = "w8_bb2" },
-        { text = "The goblins are bleeding you dry.", next = "w8_bb2" },
+        { text = "The goblins are bleeding you dry.", next = "BACK", reply = "Dry as a Badlands creek, friend, but they're the only ones with a ship. We trade with Hemet's men a little, for powder and the odd pelt." },
         { text = "I'm a priest. I could spare some bandages and prayers.", next = "w8_bb2", when = { class = "PRIEST" } },
         { text = "Let me ask you about something else, Corporal.", next = "BACK" },
       },

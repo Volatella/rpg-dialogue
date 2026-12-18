@@ -2008,7 +2008,7 @@ P:NPC {
       lines = { { id = "x7_supply_l", text = "Badly. Everything comes up the pass on mule-back from Southshore, and the snow closes it for days at a time. We eat what the dwarves brought in last autumn, which is mostly salt pork and a cheese that could stop an arrow." } },
       choices = {
         { text = "Does the snow keep the Horde out too?", next = "x7_supply2" },
-        { text = "Dwarven cheese? You poor man.", next = "x7_supply2" },
+        { text = "Dwarven cheese? You poor man.", next = "BACK", reply = "Pity me if you like, but it's kept us alive two winters running." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -2026,7 +2026,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you tell him?", next = "x7_wolf2" },
-        { text = "A strange question from an enemy.", next = "x7_wolf2" },
+        { text = "A strange question from an enemy.", next = "BACK", reply = "Strange enough that I've thought about it every winter since." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },

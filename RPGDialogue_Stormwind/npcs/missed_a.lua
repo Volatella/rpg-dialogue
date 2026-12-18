@@ -679,7 +679,7 @@ P:NPC {
       lines = { { id = "d6_cath_a", text = "It's the tallest thing I've ever been inside, and the windows make colours on the floor that move when the clouds do. A priest let us stand in the middle and be quiet for a whole minute, and Geoff lasted almost all of it." } },
       choices = {
         { text = "What did you think about in the quiet?", next = "d6_cath2" },
-        { text = "Geoff lasting a minute is a miracle.", next = "d6_cath2" },
+        { text = "Geoff lasting a minute is a miracle.", next = "BACK", reply = "It was! He went all red in the face, but he did it, and Miss Danna said that counted." },
         { text = "Ask me something now.", next = "BACK" },
       },
     },
@@ -693,7 +693,7 @@ P:NPC {
     d6_friend = {
       lines = { { id = "d6_friend_a", text = "Pat, because she asks almost as many questions as me, so nobody thinks I'm strange. Geoff's all right too, but he wants to be a knight, and I've told him a ranger would beat a knight because she'd shoot him before he got close." } },
       choices = {
-        { text = "I'm a hunter. I use a bow too.", next = "d6_friend2", when = { class = "HUNTER" } },
+        { text = "I'm a hunter, and I use a bow too. What did Geoff say?", next = "d6_friend2", when = { class = "HUNTER" } },
         { text = "What did Geoff say to that?", next = "d6_friend2" },
         { text = "A ranger would win, I think.", next = "d6_friend2" },
       },

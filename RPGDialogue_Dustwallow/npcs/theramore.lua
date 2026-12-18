@@ -176,7 +176,7 @@ P:NPC {
       },
       choices = {
         { text = "And they fought beside orcs once they got here?", next = "hu_jai_2" },
-        { text = "Some say you abandoned Lordaeron, my lady.", next = "hu_jai_2" },
+        { text = "Some say you abandoned Lordaeron, my lady.", next = "BACK", reply = "Some do. I'd rather be called a deserter by the living than mourned by the dead, and the people who came with me are alive." },
       },
     },
     hu_jai_2 = {

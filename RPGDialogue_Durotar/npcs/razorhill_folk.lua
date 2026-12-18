@@ -198,7 +198,7 @@ P:NPC {
       lines = { { id = "w2od_default", text = "A goblin caravan out of Ratchet pulled by a single kodo wearing a straw hat. The goblin said it kept the sun off the beast's head, and the kodo looked so pleased with itself that I've never had the heart to argue." } },
       choices = {
         { text = "Did the hat work?", next = "w2odd2" },
-        { text = "Goblins will try anything for a sale.", next = "w2odd2" },
+        { text = "Goblins will try anything for a sale.", next = "BACK", reply = "They will, and this time it worked, which annoys everyone." },
         { text = "Let me ask you about something else, Takrin.", next = "BACK" },
       },
     },
@@ -356,7 +356,7 @@ P:NPC {
       lines = { { id = "w2lf_default", text = "Sometimes, mon, an' I never know if dey died or just forgot. I keep de beasts a year an' a day, de old way, an' den dey go to de young hunters in Sen'jin who need a friend an' can't tame one yet." } },
       choices = {
         { text = "Does a beast ever wait longer?", next = "w2left2" },
-        { text = "A year is generous for a stable.", next = "w2left2" },
+        { text = "A year is generous for a stable.", next = "BACK", reply = "It be de old way, mon, an' de beasts deserve dat much." },
         { text = "Let me take this another way, Shoja'my.", next = "BACK" },
       },
     },
@@ -371,7 +371,7 @@ P:NPC {
       lines = { { id = "sj_wolves_l", text = "Dey be calmer because I sing to dem, mon, and de orcs in de barracks only shout. A wolf don't care what de words be, only de tone, and a shouted wolf be a nervous wolf." } },
       choices = {
         { text = "You sing to the wolves?", next = "sj_wolves2" },
-        { text = "The orcs have kept wolves for generations.", next = "sj_wolves2" },
+        { text = "The orcs have kept wolves for generations.", next = "BACK", reply = "Dey have, mon, an' dey still never learned to sing to dem." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -386,7 +386,7 @@ P:NPC {
       lines = { { id = "sj_torka_l", text = "De bones and de fat, yes, and some days de whole leg of a boar if de grunts don't finish dinner. Cook Torka be a good orc, but he cooks like he be feedin' an army, because he be feedin' an army." } },
       choices = {
         { text = "Does he ever complain about the beasts?", next = "sj_torka2" },
-        { text = "A garrison kitchen must waste a lot.", next = "sj_torka2" },
+        { text = "A garrison kitchen must waste a lot.", next = "BACK", reply = "Not wit' me here, mon. Every bone he throws out, my beasts be waitin' for it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

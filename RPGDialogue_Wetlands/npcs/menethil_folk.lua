@@ -262,7 +262,7 @@ P:NPC {
       lines = { { id = "w8_wst_a", text = "A guard with a crocolisk's tooth broken off in his calf, still in there, an inch and a half long, and he'd walked from the marsh on it! I extracted it with a pair of pliers I'd adjusted for the angle, and he kept the tooth on a string, which was a much better outcome than he deserved." } },
       choices = {
         { text = "Pliers? That sounds painful.", next = "w8_wst2" },
-        { text = "He's lucky you were here.", next = "w8_wst2" },
+        { text = "He's lucky you were here.", next = "BACK", reply = "He is, though he didn't say so at the time. He said a great many other things instead." },
         { text = "I'm a gnome too. What did you adjust on the pliers?", next = "w8_wst2", when = { race = "Gnome" } },
         { text = "Let me ask you about something else, Fremal.", next = "BACK" },
       },
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't it feel lonely, living so long among short lives?", next = "x6_hurry2" },
-        { text = "Forty seasons and still patient with the dwarves. Impressive.", next = "x6_hurry2", fx = { trait = { witty = 1 } } },
+        { text = "Forty seasons among dwarves. Don't you ever get lonely?", next = "x6_hurry2", fx = { trait = { witty = 1 } } },
       },
     },
     x6_hurry2 = {
@@ -517,7 +517,7 @@ P:NPC {
       },
       choices = {
         { text = "And now you do?", next = "tm_now" },
-        { text = "He told me you're the stricter of the two.", next = "tm_now", reply = "He would say so, and he would be right." },
+        { text = "He told me you're the stricter of the two.", next = "BACK", reply = "He would say so, and he would be right." },
       },
     },
     tm_now = {
@@ -544,7 +544,7 @@ P:NPC {
       },
       choices = {
         { text = "The murlocs strip the reeds?", next = "tm_murlocs" },
-        { text = "I'm a druid. I feel how worn the land is.", next = "tm_murlocs", when = { class = "DRUID" } },
+        { text = "I'm a druid. I feel how worn the land is.", next = "BACK", reply = "Then you know how slowly it mends. The murlocs strip the reeds along the Bluegill shore faster than they return.", when = { class = "DRUID" } },
         { text = "Restraint is easier to ask than give.", next = "BACK" },
       },
     },
@@ -646,7 +646,7 @@ P:NPC {
       },
       choices = {
         { text = "You've never caught him, or never tried?", next = "x6_help2" },
-        { text = "Gimlok, causing trouble again.", next = "x6_help2" },
+        { text = "Gimlok, causing trouble again.", next = "BACK", reply = "Always, the wee menace. The ponies like him, though, so I cannae stay cross for long." },
       },
     },
     x6_help2 = {
@@ -661,7 +661,7 @@ P:NPC {
     w8_lost = {
       lines = { { id = "w8_lost_a", text = "One, an' I'll no' forget it, a hunter's cat that slipped its stall in a storm an' went for the water. We found it by the dock in the mornin', drowned, an' I've had iron latches on every stall since." } },
       choices = {
-        { text = "That wasn't your fault.", next = "w8_lost2" },
+        { text = "That wasn't your fault.", next = "BACK", reply = "Maybe no', but it was my stable, so it was my fault. That's why I'm fierce about mud." },
         { text = "What did the hunter say?", next = "w8_lost2" },
         { text = "Let's speak of something else, Bethaine.", next = "BACK" },
       },
@@ -1016,7 +1016,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. Can you fix the strap?", next = "x6_buckles2" },
-        { text = "My gear has held well enough so far.", next = "x6_buckles2", fx = { trait = { proud = 1 } } },
+        { text = "My gear's held so far, but can you fix this strap?", next = "x6_buckles2", fx = { trait = { proud = 1 } } },
       },
     },
     x6_buckles2 = {
@@ -1049,7 +1049,7 @@ P:NPC {
       lines = { { id = "w8_mtn_a", text = "New straps, every time, for the Wetlands eats leather faster than it eats steel. Thar an' his lads come down from Dun Algaz wi' their buckles hangin' by a thread, an' I tell them off like a grandmother an' they take it like grandsons." } },
       choices = {
         { text = "Do they listen to you?", next = "w8_mtn2" },
-        { text = "A strap's a small thing to fuss over.", next = "w8_mtn2" },
+        { text = "A strap's a small thing to fuss over.", next = "BACK", reply = "A small thing till yer breastplate falls off in front o' a Dragonmaw axe. Then it's the only thing in the world." },
         { text = "I'm a warrior. My straps take a beating too.", next = "w8_mtn2", when = { class = "WARRIOR" } },
         { text = "Let's speak of something else, Brahnmar.", next = "BACK" },
       },
@@ -1104,7 +1104,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the two of you fight it with?", next = "bm_fight" },
-        { text = "I'm a dwarf. I'd stand with you.", next = "bm_fight", when = { race = "Dwarf" } },
+        { text = "I'm a dwarf. I'd stand with you.", next = "BACK", reply = "Then grab a rag an' some oil, for that's how this war's fought. Rust doesnae fear an axe.", when = { race = "Dwarf" } },
       },
     },
     bm_fight = {

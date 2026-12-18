@@ -29,7 +29,7 @@ P:NPC {
         { id = "x8_draco_1", text = "Black dragonkin, more's the pity, an' their whelps an' their nesting caves, so we camp close enough tae watch an' far enough tae run. The League wants tae know what the black flight's breeding out here, an' somebody has tae count the eggs an' live tae report it." },
       },
       choices = {
-        { text = "Counting dragon eggs sounds like a fine way to die.", next = "x8_draco2" },
+        { text = "Counting dragon eggs sounds like a fine way to die.", next = "BACK", reply = "Aye, it might be, but somebody has tae count them. There's more every season." },
         { text = "What have you learned so far?", next = "x8_draco2" },
         { text = "Leave the dragons be. Ask ye something else.", next = "BACK" },
       },
@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light can't do it alone?", next = "x8_burn2" },
-        { text = "Salve and prayer together. That's honest work.", next = "x8_burn2" },
+        { text = "Salve and prayer together. That's honest work.", next = "BACK", reply = "Honest an' tiring. My old teacher used tae say the Light helps them that wash their hands." },
       },
     },
     x8_burn2 = {
@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "w9_eve_d", text = "Sing, mostly, an' badly, an' drink the one mug o' ale the expedition allows, which they make last longer than ye'd believe. Then they tell stories about the Dark Irons an' the dragons, each one worse than the last, till somebody's too frightened to sleep an' comes to me." } },
       choices = {
         { text = "What do you tell them?", next = "w9_eve2" },
-        { text = "Only one mug of ale?", next = "w9_eve2" },
+        { text = "Do they ever manage to sleep?", next = "w9_eve2" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it grieve you, looking at it?", next = "x8_crest2" },
-        { text = "The Horde watches its lost brothers. That's fitting.", next = "x8_crest2" },
+        { text = "The Horde watches its lost brothers. That's fitting.", next = "BACK", reply = "It is, {class}. Someone must remember what the Blackrock were before the fire took them." },
         { text = "I'll look for myself later. Let me ask another thing.", next = "BACK" },
       },
     },
@@ -264,7 +264,7 @@ P:NPC {
       lines = { { id = "w9_staff_d", text = "Only this staff, {class}, which has a notch cut for every road I walked in life, and there are a great many notches. My grandson carved the first one for me when I left Mulgore, and I carved the rest myself, slowly, as tauren do everything." } },
       choices = {
         { text = "Which notch is your favourite?", next = "w9_staff2" },
-        { text = "That's a great many roads.", next = "w9_staff2" },
+        { text = "That's a great many roads.", next = "BACK", reply = "A great many, and every one taught me something. My legs remember them all, even when I do not." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

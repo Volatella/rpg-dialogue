@@ -357,7 +357,7 @@ P:NPC {
       },
       choices = {
         { text = "Who reads it in the north?", next = "w_letters2" },
-        { text = "You sound like a scribe more than a soldier.", next = "w_letters2" },
+        { text = "You sound like a scribe more than a soldier.", next = "BACK", reply = "A soldier who cannot write leaves nothing behind but a name on a stone. I would rather leave a record." },
       },
     },
     w_letters2 = {
@@ -648,7 +648,7 @@ P:NPC {
       },
       choices = {
         { text = "And on a feast night, what's in the pot?", next = "w_own2" },
-        { text = "A cook who never eats. That's a sad tale.", next = "w_own2" },
+        { text = "A cook who never eats. That's a sad tale.", next = "BACK", reply = "Sad only on the nights the pot comes back empty, and those are rare. The students eat, and I am fed by watching them." },
       },
     },
     w_own2 = {
@@ -1146,7 +1146,7 @@ P:NPC {
       },
       choices = {
         { text = "She pushes them out? Why?", next = "w_nest2" },
-        { text = "That's a dangerous climb for an egg.", next = "w_nest2" },
+        { text = "That's a dangerous climb for an egg.", next = "BACK", reply = "Dangerous for me, not for the egg. I carry a basket lined with moss, and I have only fallen once." },
       },
     },
     w_nest2 = {
@@ -1452,7 +1452,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes it come out wrong?", next = "w_green2" },
-        { text = "It looks perfect to me.", next = "w_green2" },
+        { text = "It looks perfect to me.", next = "BACK", reply = "You are kind, and you are not an alchemist. Ainethil would see the flaw from across the terrace." },
       },
     },
     w_green2 = {
@@ -1470,7 +1470,7 @@ P:NPC {
       },
       choices = {
         { text = "How did that go?", next = "w_older2" },
-        { text = "Age doesn't make anyone a better alchemist.", next = "w_older2" },
+        { text = "Age doesn't make anyone a better alchemist.", next = "BACK", reply = "No, and she would be the first to say so. A cauldron does not care who stood at the Well of Eternity." },
       },
     },
     w_older2 = {
@@ -1674,7 +1674,7 @@ P:NPC {
       },
       choices = {
         { text = "What business has the Temple counting it?", next = "w_dust2" },
-        { text = "Counting dust sounds like an insult.", next = "w_dust2" },
+        { text = "Counting dust sounds like an insult.", next = "BACK", reply = "Only to someone with something to hide. I have never minded being counted." },
       },
     },
     w_dust2 = {
@@ -1829,7 +1829,7 @@ P:NPC {
       },
       choices = {
         { text = "Will she know the difference?", next = "w_now2" },
-        { text = "Three times seems like a lot of work.", next = "w_now2" },
+        { text = "Three times seems like a lot of work.", next = "BACK", reply = "Three times is nothing. I would unpick it thirty times if it kept her hood off the branches." },
       },
     },
     w_now2 = {
@@ -1847,7 +1847,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't that embarrass you?", next = "w_elynna2" },
-        { text = "Honesty like that is rare.", next = "w_elynna2" },
+        { text = "Honesty like that is rare.", next = "BACK", reply = "Rare and precious, and now and then unbearable. I would not trade her for a hundred flatterers." },
       },
     },
     w_elynna2 = {
@@ -2052,7 +2052,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever keep any yourself?", next = "w_after2" },
-        { text = "A strap is a humble end for a beast.", next = "w_after2" },
+        { text = "A strap is a humble end for a beast.", next = "BACK", reply = "Humble, but not wasted. A beast that ends as a strap is still carried, and that is more than most are given." },
       },
     },
     w_after2 = {
@@ -2208,7 +2208,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss being a Sentinel?", next = "w_glaive2" },
-        { text = "Some battles are better left.", next = "w_glaive2" },
+        { text = "Some battles are better left.", next = "BACK", reply = "Some are, and I have left mine. The lake asks nothing of me but patience, and I am glad to give it." },
       },
     },
     w_glaive2 = {
@@ -2227,7 +2227,7 @@ P:NPC {
       },
       choices = {
         { text = "Has anyone ever landed him?", next = "w_hard2" },
-        { text = "I'd like to try my luck with him.", next = "w_hard2" },
+        { text = "I'd like to try my luck with him.", next = "BACK", reply = "Then bring strong line and a patient heart. He has humbled better anglers than either of us." },
       },
     },
     w_hard2 = {
@@ -2432,7 +2432,7 @@ P:NPC {
       },
       choices = {
         { text = "And if they come back from the Sentinels?", next = "w_pick2" },
-        { text = "That's not what I expected you to say.", next = "w_pick2" },
+        { text = "That's not what I expected you to say.", next = "BACK", reply = "Nobody expects it, which is why it works. The ones who come for daggers rarely last a season." },
       },
     },
     w_pick2 = {
@@ -2585,7 +2585,7 @@ P:NPC {
       },
       choices = {
         { text = "How does it test purity?", next = "w_rare2" },
-        { text = "Eleven times is persistent.", next = "w_rare2" },
+        { text = "Eleven times is persistent.", next = "BACK", reply = "Ainethil is nothing if not persistent, and I am nothing if not stubborn. We are well matched." },
       },
     },
     w_rare2 = {
@@ -2603,7 +2603,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that sting, even now?", next = "w_appr2" },
-        { text = "It sounds like you found your calling anyway.", next = "w_appr2" },
+        { text = "It sounds like you found your calling anyway.", next = "BACK", reply = "I found a counter and a shelf, which suit me better than any cauldron did. Knowing where things are is a calling of its own." },
       },
     },
     w_appr2 = {
@@ -2759,7 +2759,7 @@ P:NPC {
       },
       choices = {
         { text = "How do the Temple's records treat them?", next = "w_out2" },
-        { text = "That's a very gnomish thing to do.", next = "w_out2" },
+        { text = "That's a very gnomish thing to do.", next = "BACK", reply = "So I am told, and I recorded it without comment. The rods, I suspect, appreciated the courtesy." },
       },
     },
     w_out2 = {
@@ -2778,7 +2778,7 @@ P:NPC {
       },
       choices = {
         { text = "A warning of what?", next = "w_came2" },
-        { text = "Opinions and records rarely stay apart.", next = "w_came2" },
+        { text = "Opinions and records rarely stay apart.", next = "BACK", reply = "Rarely, which is why I keep them in different rooms. The book stays here, and the opinions go home with me." },
       },
     },
     w_came2 = {
@@ -3110,7 +3110,7 @@ P:NPC {
       },
       choices = {
         { text = "Doesn't it ever make you ill?", next = "w_eat2" },
-        { text = "That's a strange kind of talent.", next = "w_eat2" },
+        { text = "That's a strange kind of talent.", next = "BACK", reply = "Strange, and quite useless anywhere but this terrace. Still, the students fear my judgement, and that keeps the char down." },
       },
     },
     w_eat2 = {
@@ -3129,7 +3129,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you mind that?", next = "w_trade2" },
-        { text = "Our food is better with salt.", next = "w_trade2" },
+        { text = "Our food is better with salt.", next = "BACK", reply = "So everyone from across the sea tells me. I sell it to you gladly, and I leave it off my own plate." },
       },
     },
     w_trade2 = {
@@ -3283,7 +3283,7 @@ P:NPC {
       },
       choices = {
         { text = "And if I like shouting?", next = "w_me2" },
-        { text = "That's surprisingly kind of you.", next = "w_me2" },
+        { text = "That's surprisingly kind of you.", next = "BACK", reply = "Kindness is only honesty that took its time. Now go and find something green." },
       },
     },
     w_me2 = {
@@ -3301,7 +3301,7 @@ P:NPC {
       },
       choices = {
         { text = "What should a young tailor buy instead?", next = "w_buys2" },
-        { text = "The Sentinels must be hard on their clothes.", next = "w_buys2" },
+        { text = "The Sentinels must be hard on their clothes.", next = "BACK", reply = "Hard on everything. A Sentinel tears a sleeve the way other people blink." },
       },
     },
     w_buys2 = {
@@ -3454,7 +3454,7 @@ P:NPC {
       },
       choices = {
         { text = "What's holding it up?", next = "w_salt2" },
-        { text = "Damp salt must make the tanners unhappy.", next = "w_salt2" },
+        { text = "Damp salt must make the tanners unhappy.", next = "BACK", reply = "Unhappy is a gentle word for it. Damp salt spoils a hide, and a spoiled hide is a season wasted." },
       },
     },
     w_salt2 = {
@@ -3472,7 +3472,7 @@ P:NPC {
       },
       choices = {
         { text = "You keep a list of borrowed tools?", next = "w_borrow2" },
-        { text = "Darianna seems to have many friends.", next = "w_borrow2" },
+        { text = "Darianna seems to have many friends.", next = "BACK", reply = "Many friends, and a great many of their tools. Generosity on this terrace mostly flows in her direction." },
       },
     },
     w_borrow2 = {
@@ -3663,7 +3663,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to your bench?", next = "w_ast2" },
-        { text = "It sounds like you were happier there.", next = "w_ast2" },
+        { text = "It sounds like you were happier there.", next = "BACK", reply = "Happier, and younger, which may be the same thing. But a bench is a bench, and the work is still good." },
       },
     },
     w_ast2 = {
@@ -3817,7 +3817,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still have it?", next = "w_first2" },
-        { text = "Telonis must have been harsh about it.", next = "w_first2" },
+        { text = "Telonis must have been harsh about it.", next = "BACK", reply = "He was, and he was right. I wore it anyway to spite him, and I think he respected that." },
       },
     },
     w_first2 = {
@@ -3835,7 +3835,7 @@ P:NPC {
       },
       choices = {
         { text = "Is he right that you're too soft?", next = "w_tel2" },
-        { text = "You two sound like old friends.", next = "w_tel2" },
+        { text = "You two sound like old friends.", next = "BACK", reply = "Old friends and older rivals, which is the best kind. We have argued over the same students for three hundred years." },
       },
     },
     w_tel2 = {
@@ -4036,7 +4036,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever learn the pleat?", next = "w_strange2" },
-        { text = "You might have asked more gently.", next = "w_strange2" },
+        { text = "You might have asked more gently.", next = "BACK", reply = "I asked as gently as I know how, which I am told is not very gently. He has not come back to the terrace since." },
       },
     },
     w_strange2 = {
@@ -4189,7 +4189,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to her?", next = "w_stud2" },
-        { text = "You sound almost proud.", next = "w_stud2" },
+        { text = "You sound almost proud.", next = "BACK", reply = "Almost is the correct word, and I shall keep it there. Pride spoils a measure as quickly as damp." },
       },
     },
     w_stud2 = {
@@ -4207,7 +4207,7 @@ P:NPC {
       },
       choices = {
         { text = "Who do you agree with?", next = "w_self2" },
-        { text = "Even your sleep is measured.", next = "w_self2" },
+        { text = "Even your sleep is measured.", next = "BACK", reply = "Everything is measured, or it is guesswork, and guesswork has no place at this bench or in my bed." },
       },
     },
     w_self2 = {
@@ -4378,7 +4378,7 @@ P:NPC {
       },
       choices = {
         { text = "And if they say yes twice?", next = "w_unmake2" },
-        { text = "That must weigh on you.", next = "w_unmake2" },
+        { text = "That must weigh on you.", next = "BACK", reply = "It does, every time, and I think it should. The day it stops weighing on me, I will put down the rod." },
       },
     },
     w_unmake2 = {
@@ -4533,7 +4533,7 @@ P:NPC {
       },
       choices = {
         { text = "Does she know about the box?", next = "w_short2" },
-        { text = "That's generous of you.", next = "w_short2" },
+        { text = "That's generous of you.", next = "BACK", reply = "Generous, or simply tired of being woken at the worst hour. Either way, the box stays full." },
       },
     },
     w_short2 = {
@@ -4551,7 +4551,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the ledger remember?", next = "w_self2" },
-        { text = "A merchant who doesn't hoard is rare.", next = "w_self2" },
+        { text = "A merchant who doesn't hoard is rare.", next = "BACK", reply = "Rare, and poorer for it, but I sleep well. A thing is only worth keeping if you cannot replace it." },
       },
     },
     w_self2 = {
@@ -4706,7 +4706,7 @@ P:NPC {
       },
       choices = {
         { text = "What does Denalan grow at the lake?", next = "w_pot2" },
-        { text = "You talk about it like a friend.", next = "w_pot2" },
+        { text = "You talk about it like a friend.", next = "BACK", reply = "It is one, of a sort. It has never once complained, which is more than I can say for my customers." },
       },
     },
     w_pot2 = {
@@ -4724,7 +4724,7 @@ P:NPC {
       },
       choices = {
         { text = "How should they know the difference?", next = "w_bad2" },
-        { text = "Mistakes are how beginners learn.", next = "w_bad2" },
+        { text = "Mistakes are how beginners learn.", next = "BACK", reply = "They are, but the earthroot pays for the lesson. I would rather they learned it from me than from the plant." },
       },
     },
     w_bad2 = {

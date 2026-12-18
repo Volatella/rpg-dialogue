@@ -32,7 +32,7 @@ P:NPC {
       lines = { { id = "w2e_default", text = "The Warsong bring back Sentinel jerkins now and then, cut off the dead, and sell them to me for the hide. I hate to say it, but the stitching is finer than anything in this city, every seam doubled and waxed and not one of them gaping." } },
       choices = {
         { text = "Do you sell them on?", next = "w2elf2" },
-        { text = "Stripping the dead seems a poor trade.", next = "w2elf2" },
+        { text = "Stripping the dead seems a poor trade.", next = "BACK", reply = "Poor for the dead, perhaps. They have no more use for good stitching." },
         { text = "I have another question for you, Morgum.", next = "BACK" },
       },
     },
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "Did he ever come back?", next = "x4_hard2" },
-        { text = "You must have been proud of it.", next = "x4_hard2" },
+        { text = "You must have been proud of it.", next = "BACK", reply = "Proud enough that I still remember every stitch of it." },
         { text = "Tall customers, tall bills. Something else.", next = "BACK" },
       },
     },
@@ -177,7 +177,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you never tried weaving your own?", next = "x4_cloth2" },
-        { text = "Forsaken linen. That's a strange thought.", next = "x4_cloth2" },
+        { text = "Forsaken linen. That's a strange thought.", next = "BACK", reply = "Strange, but it is good linen, and it never asks what I do with it." },
         { text = "I'll leave the weaving to the weavers. Next.", next = "BACK" },
       },
     },
@@ -198,7 +198,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you dye the cloth yourself?", next = "w2dye2" },
-        { text = "I'd never have guessed robes came in so many colours.", next = "w2dye2" },
+        { text = "I'd never have guessed robes came in so many colours.", next = "BACK", reply = "Each one costs me a week of blue hands, so I hope you appreciate them." },
         { text = "I'd like to talk about something else, Ollanus.", next = "BACK" },
       },
     },
@@ -353,7 +353,7 @@ P:NPC {
       lines = { { id = "w2m_default", text = "The axes come from Kelgruk and Borgosh in the Valley of Honor, the spears from Darkspear smiths in Sen'jin, and the daggers from whoever is hungry enough to sell me a box of them cheap. I put my own edge on every one before it goes on the rack." } },
       choices = {
         { text = "So you charge more for what they made?", next = "w2maker2" },
-        { text = "Your own edge? Show me.", next = "w2maker2" },
+        { text = "Your own edge? Show me.", next = "BACK", reply = "Run your thumb along that axe there, carefully. Then tell me it isn't worth the copper." },
         { text = "Let me take this another way, Urtharo.", next = "BACK" },
       },
     },
@@ -594,7 +594,7 @@ P:NPC {
       },
       choices = {
         { text = "Has he ever caught you at a mistake?", next = "x4_korg2" },
-        { text = "He sounds like a good neighbour.", next = "x4_korg2" },
+        { text = "He sounds like a good neighbour.", next = "BACK", reply = "The best on the street, even if he laughs at me more than I'd like." },
         { text = "I'll not trouble him with my questions. Next.", next = "BACK" },
       },
     },
@@ -630,7 +630,7 @@ P:NPC {
       lines = { { id = "w2a_default", text = "I try the recipes he will not let me try, of course! Last time I made an elixir of giant growth, or something close to it, and the rat that drank it is still living under the bench and is now the size of a small boar." } },
       choices = {
         { text = "Does Yelmak know about the rat?", next = "w2away2" },
-        { text = "You should be more careful.", next = "w2away2" },
+        { text = "You should be more careful.", next = "BACK", reply = "I know, I know. Please don't tell Yelmak what happened." },
         { text = "Can we turn to something else, Whuut?", next = "BACK" },
       },
     },
@@ -760,7 +760,7 @@ P:NPC {
       lines = { { id = "za_jandi_l", text = "Patient, mon, more patient dan me, and she can name every herb in Kalimdor by de smell of its root. She teaches de picking and I sell de pickers deir tools, and we argue every evening about which one of us does de harder work." } },
       choices = {
         { text = "And who wins the argument?", next = "za_jandi2" },
-        { text = "Picking sounds like the harder work.", next = "za_jandi2" },
+        { text = "Picking sounds like the harder work.", next = "BACK", reply = "Dat be what I tell Jandi, mon, every single day." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -775,7 +775,7 @@ P:NPC {
       lines = { { id = "za_buy_l", text = "De alchemists of de Drag, mostly, who send dere students with long lists and short purses. Yelmak buys more dan anybody, and he pays in potions as often as coin, which I don't mind." } },
       choices = {
         { text = "Potions instead of coin?", next = "za_buy2" },
-        { text = "Yelmak must brew a great deal.", next = "za_buy2" },
+        { text = "Yelmak must brew a great deal.", next = "BACK", reply = "More dan he can drink, mon, an' less dan de pickers need." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -882,7 +882,7 @@ P:NPC {
       lines = { { id = "w2w_default", text = "Me, every time, and Tamaro says it is a draw, which is how he loses without having to say so. We have been keeping count since the boat out of Lordaeron, and by my tally I am ahead by four hundred and some." } },
       choices = {
         { text = "And by Tamaro's tally?", next = "w2win2" },
-        { text = "Four hundred wins seems a lot of shouting.", next = "w2win2" },
+        { text = "Four hundred wins seems a lot of shouting.", next = "BACK", reply = "It was, and every win was worth the sore throat." },
         { text = "I had something else on my mind, Sarlek.", next = "BACK" },
       },
     },
@@ -1205,7 +1205,7 @@ P:NPC {
       },
       choices = {
         { text = "What do they want to see most?", next = "x4_week2" },
-        { text = "That must frighten you, letting them go.", next = "x4_week2" },
+        { text = "That must frighten you, letting them go.", next = "BACK", reply = "It does, every time. But a child kept behind walls grows up afraid of everything." },
         { text = "I'll leave that to braver souls. Something else.", next = "BACK" },
       },
     },
@@ -1223,7 +1223,7 @@ P:NPC {
       lines = { { id = "w2p_default", text = "Warchief and humans, mostly, where one child is Thrall breaking out of Durnholde and the rest are the guards. The trouble is that nobody ever wants to be a human, so I end up playing the whole garrison myself and losing every time." } },
       choices = {
         { text = "Do you ever let yourself win?", next = "w2play2" },
-        { text = "That sounds like hard work.", next = "w2play2" },
+        { text = "That sounds like hard work.", next = "BACK", reply = "It is, and my knees complain of it. The little ones never notice, which is the point." },
         { text = "I had something else on my mind, Tosamina.", next = "BACK" },
       },
     },

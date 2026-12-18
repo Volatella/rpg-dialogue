@@ -370,7 +370,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone stop her?", next = "d2_errands2" },
-        { text = "You use her like a footman.", next = "d2_errands2" },
+        { text = "You use her like a footman.", next = "BACK", reply = "A footman would ask questions, and she never does. That's worth more to me than wages." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "And could it?", next = "d2_society2" },
-        { text = "That's an ugly question.", next = "d2_society2" },
+        { text = "That's an ugly question.", next = "BACK", reply = "Ugly questions are the only honest ones left in this city, I find." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

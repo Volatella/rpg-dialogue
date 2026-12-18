@@ -1608,7 +1608,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever feel cold?", next = "d2_sleep2" },
-        { text = "That's no way to rest.", next = "d2_sleep2" },
+        { text = "That's no way to rest.", next = "BACK", reply = "It is the way I am given. I do not mind it, mostly." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

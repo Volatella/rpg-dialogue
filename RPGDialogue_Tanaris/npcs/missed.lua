@@ -208,7 +208,7 @@ P:NPC {
       },
       choices = {
         { text = "She lets you sit on her?", next = "x8_turt2" },
-        { text = "Measuring turtles on holiday. Of course you are.", next = "x8_turt2" },
+        { text = "Measuring turtles on holiday. Of course you are.", next = "BACK", reply = "Of course I am! A holiday without measurements is just sitting about." },
         { text = "Leave the turtles in peace. Something else, Winkey.", next = "BACK" },
       },
     },
