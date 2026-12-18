@@ -516,7 +516,7 @@ P:NPC {
     { id = "n_skinner", cat = "skinner", when = { profession = "Skinning" },
       text = "You've the smell of the skinning knife about you, and I mean that kindly. Most folk who cut hides can't tell a pristine pelt from a ruined one, and my sister would say you look like you could." },
     { id = "n_hunter", cat = "hunter", when = { class = "HUNTER" },
-      text = "A hunter. If you ever go as far as Feralas, and you see a woman at Thalanaar arguing with the elves over hyena hides, that's my sister, and you can tell her to write more often." },
+      text = "If you ever go as far as Feralas, and you see a woman at Thalanaar arguing with the elves over hyena hides, that's my sister, and you can tell her to write more often." },
   },
 
   start = "hello",
@@ -534,7 +534,7 @@ P:NPC {
         { id = "h_later", when = { questLater = { Q_PELTS, days = 7 } },
           text = "Kristy's pelts are all sold, and I've written to tell her so, and I've told her to come home for a season. She won't, of course, but I've told her." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and you'll know a good hide when you see one. Kristy would like you; she likes anyone who doesn't flinch at the smell of a curing shed." },
+          text = "You'll know a good hide when you see one. Kristy would like you; she likes anyone who doesn't flinch at the smell of a curing shed." },
         { id = "h_pickpocket", when = { origin = "human_canal_pickpocket" },
           text = "I'll keep my purse on this side of the bench, if it's all the same to you. I grew up near the canals, too, and I know that walk." },
       },
@@ -924,7 +924,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune-adore. I saw your tracks on the east path this morning and hoped they meant you'd come by, and here you are." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've read your boot-prints all over my paths, and I'd thank you to keep to the gravel this time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your boots again, I see. I've read their prints all over my paths, and I'd thank you to keep to the gravel this time." },
     { id = "g_default", text = "Walk if you want to talk. I don't stand still well." },
     { id = "g_mounted", when = { mounted = true }, text = "Off the beast, please. It's tearing up my paths, and I read them every morning." },
     { id = "g_nelf", when = { race = "NightElf" }, text = "Elune-adore. You walk like Teldrassil still, and that's a comfort here." },
@@ -949,7 +949,7 @@ P:NPC {
         { id = "h_nelf", when = { race = "NightElf" },
           text = "Ishnu-alah, and walk with me a while. The humans think I'm mad for going round and round, but you'll understand that a tracker without a forest has to track something." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and you came in from the west gate, past the canals, with your beast a pace ahead of you. Don't look surprised; it's all in the mud by the bridge." },
+          text = "You came in from the west gate, past the canals, with your beast a pace ahead of you. Don't look surprised; it's all in the mud by the bridge." },
         { id = "h_druid", when = { class = "DRUID" },
           text = "There's a cat's pawprint by the oaks that turns into a pair of boots halfway down the path, which I'd guess was you. Sheldras's students never think to change back somewhere softer." },
         { id = "h_rogue", when = { class = "ROGUE" },

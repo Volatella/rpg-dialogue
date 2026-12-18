@@ -1621,7 +1621,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy your strings and leave, and don't come back if the damp gets them." },
     { id = "g_hi", text = "Bows, arrows and dry strings, which in this town is the hard part. Come in out of the wet." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Tell me you unstrung it at night, and I'll believe you if you say it quickly." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, and headed into the marsh, I expect. You'll want spare strings, and then one more than that." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "You've a bow, and you're headed into the marsh, I expect. You'll want spare strings, and then one more than that." },
   },
   notice = {
     { id = "n_elf", cat = "race", when = { race = "NightElf" },
@@ -1939,7 +1939,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Take your reagents, and do mind the stoppers this time." },
     { id = "g_hi", text = "Good day to you. Reagents for every school, all of them dry, which I promise you is an achievement here." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. I hope the last lot served, and that you kept them stoppered as I asked." },
-    { id = "g_mage", when = { class = "MAGE" }, text = "A mage, and bound for Theramore or Darnassus, I'd guess. Do stock up, for there's nothing between here and the far shore." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "You're a mage, and bound for Theramore or Darnassus, I'd guess. Do stock up, for there's nothing between here and the far shore." },
   },
   notice = {
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
@@ -2102,10 +2102,10 @@ P:NPC {
     third = "{name} met Bart Tidewater, captain of the Maiden's Virtue, the navy ship docked at Menethil Harbor.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it. You're always welcome on the Maiden's Virtue's dock, friend." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, friend, and I'm glad to see you. You're always welcome on the Maiden's Virtue's dock." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep clear of my lines, and keep clear of my crew." },
     { id = "g_hi", text = "Welcome to the Maiden's Virtue's dock. Keep clear of the lines, and if it's Theramore you want, the Lady Mehley will have you there soon enough." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You're making the Theramore crossing more often than I have lately, and I'm the one paid to sail." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from Theramore again? You're making the crossing more often than I have lately, and I'm the one paid to sail." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Out on the docks at night? Mind your footing on the planks, for they're slick, and nobody fishes out hats." },
   },
   notice = {
@@ -2412,7 +2412,7 @@ P:NPC {
     third = "{name} met Don Pompa, a dockworker in Menethil Harbor who directs travellers to the Auberdine ship.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Still this pier, and still glad to see a traveller who listens the first time." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the pier, which is still this pier, and I'm still glad to see a traveller who listens the first time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. This pier, the same as always, and don't ask me again." },
     { id = "g_hi", text = "Auberdine boat, this pier. Theramore's the other one. Aye, I'm sure." },
     { id = "g_back", when = { metBefore = true }, text = "You again. It's still this pier, and it'll be this pier tomorrow as well." },
@@ -2872,10 +2872,10 @@ P:NPC {
     third = "{name} met Murphy West, who looks after the stores in the basement of Menethil Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. You're the only visitor who doesn't want a barrel moved, and I've grown fond of that." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite visitor. You're the only one who doesn't want a barrel moved, and I've grown fond of that." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'd hoped it was the sergeant, and that's saying something." },
     { id = "g_hi", text = "Oh. I thought you were the sergeant. Come in, then, and don't lean on the stack, it's not as steady as it looks." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You're the only visitor I get who doesn't want a barrel moved." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. You're the only visitor I get who doesn't want a barrel moved." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "It's the same down here, night or day. That's rather the point of the place." },
   },
   notice = {

@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Ashenvale |cff8a8a8a1.48.0|r
+## Title: RPG Dialogue: Ashenvale |cff8a8a8a1.49.0|r
 ## Notes: Astranaar and Splintertree Post: a forest at war, a sick child, a paladin far from home, and the hunt for three great beasts.
 ## Author: RPG Dialogue
-## Version: 1.48.0
+## Version: 1.49.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.ashenvale

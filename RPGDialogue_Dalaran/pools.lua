@@ -25,7 +25,7 @@ P:Pool {
     { id = "n_xenclave", cat = "origin", when = { all = { { origin = "skyborne_sky_enclave_student" }, { any = { { zone = "Dalaran" }, { subzone = { "Dalaran", "Violet Citadel", "Sky Enclave", "Path of Renewal", "Dalaran Charter", "Eclipse with Shears", "Magical Menagerie" } } } } } },
       text = "Sky Enclave student, aren't you? You've the look of someone with a report due. Mind the Citadel stacks, because the last of your lot who fell asleep in there took two days to find." },
     { id = "n_mage", cat = "class", when = { all = { { class = "MAGE" }, { any = { { zone = "Dalaran" }, { subzone = { "Dalaran", "Violet Citadel", "Sky Enclave", "Path of Renewal", "Dalaran Charter", "Eclipse with Shears", "Magical Menagerie" } } } } } },
-      text = "A mage. If you feel the street shiver under your boots, that's the ley lines settling, and the archmagi would rather you didn't try to help." },
+      text = "If you feel the street shiver under your boots, mage, that's the ley lines settling, and the archmagi would rather you didn't try to help." },
     { id = "n_warlock", cat = "class", when = { all = { { class = "WARLOCK" }, { any = { { zone = "Dalaran" }, { subzone = { "Dalaran", "Violet Citadel", "Sky Enclave", "Path of Renewal", "Dalaran Charter", "Eclipse with Shears", "Magical Menagerie" } } } } } },
       text = "Keep your summoning circles out of my streets, warlock. This city has had more than enough of what comes through them." },
   },
@@ -93,7 +93,7 @@ P:Pool {
     { id = "l_after", when = { all = { { killed = { name = "Shade of the Archmage", min = 1 } }, { any = { { zone = "Dalaran" }, { subzone = { "Dalaran", "Violet Citadel", "Sky Enclave", "Path of Renewal", "Dalaran Charter", "Eclipse with Shears", "Magical Menagerie" } } } } } },
       text = "They say the trouble in the Citadel is finished, and the lamps have stopped flickering, so I'm inclined to believe them this once." },
     { id = "l_priest", when = { all = { { class = "PRIEST" }, { any = { { zone = "Dalaran" }, { subzone = { "Dalaran", "Violet Citadel", "Sky Enclave", "Path of Renewal", "Dalaran Charter", "Eclipse with Shears", "Magical Menagerie" } } } } } },
-      text = "A priest! Would you say a word for my brother? He was a magus, and he fell when the city did, and nobody here prays much." },
+      text = "Would you say a word for my brother, priest? He was a magus, and he fell when the city did, and nobody here prays much." },
   },
   choices = {
     { text = "The Kirin Tor know best. Trust their rebuilding.", next = "END", reply = "I hope you're right. They've rebuilt the walls, at least, and walls are a start.", fx = { align = { order = 1 } } },

@@ -287,7 +287,7 @@ P:NPC {
         { id = "h_mage", when = { class = "MAGE", ["not"] = { race = "Skyborne" } },
           text = "A mage from the mainland! Tell me everything, or no, tell me one thing at a time, slowly, so I can write it down." },
         { id = "h_priest", when = { class = "PRIEST" },
-          text = "A priest, and not one of Lorthuna's, by the look of you. You'll find we're a suspicious lot about robes and prayers up here, but I'm a scholar, so I'm suspicious of everything equally." },
+          text = "You're a priest, but not one of Lorthuna's, by the look of you. You'll find we're a suspicious lot about robes and prayers up here, but I'm a scholar, so I'm suspicious of everything equally." },
         { id = "h_dwarf", when = { race = "Dwarf" },
           text = "A dwarf! I'm told your people dig up old things and study them, which makes us colleagues of a sort. Do you have any notion how deep your ley lines run?" },
         { id = "h_hoorigin", when = { origin = "skyborne_high_order" },
@@ -491,7 +491,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. I heard you on the stair and was glad of it, which doesn't happen often." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I heard you coming two steps off, which tells me you've not been practising." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? I heard you coming two steps off, which tells me you've not been practising." },
     { id = "g_default", text = "You'd be surprised how many people walk straight past me. You didn't, which is a start." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "There you are. I heard you on the third step, which is two steps later than most." },
     { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "High Order robes in my corner? Mind the hem; shadows snag on bright cloth." },

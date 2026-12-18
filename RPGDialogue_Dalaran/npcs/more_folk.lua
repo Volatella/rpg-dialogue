@@ -787,7 +787,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and the ledger is glad of it. Your page is the only one in this book I enjoy reading." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a familiar name, and the ledger is glad of it. Your page is the only one in this book I enjoy reading." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your page in my ledger is not a flattering one. Buy what the clan allows, and close the flap on your way out." },
     { id = "g_default", text = "The Frostwolf stores are open to those the clan has reason to thank. State your business, and close the flap behind you." },
     { id = "g_back", when = { metBefore = true }, text = "You are back, and still breathing, if you are the breathing kind. Let us see whether the clan thinks better of you than last time." },
@@ -969,7 +969,7 @@ P:NPC {
   },
   notice = {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" }, text = "A gnome! Don't touch the coils, all right? Last gnome I let near it tried to improve it." },
-    { id = "n_mage", cat = "class", when = { class = "MAGE" }, text = "A mage, eh? Don't go telling the Kirin Tor about this thing. It's perfectly safe, and fully licensed." },
+    { id = "n_mage", cat = "class", when = { class = "MAGE" }, text = "Don't go telling the Kirin Tor about this thing, mage. It's perfectly safe, and fully licensed." },
   },
   start = "hello",
   nodes = {

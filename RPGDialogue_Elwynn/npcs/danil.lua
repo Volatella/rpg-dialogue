@@ -109,7 +109,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at my wagon. You'll want bread and water, I expect, because prayer feeds the soul but it's never once fed the stomach." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Brother Sammuel will have you on your knees by dawn, so buy your bread tonight, while you can still stand." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Sammuel's newest paladin! Brother Sammuel will have you on your knees by dawn, so buy your bread tonight, while you can still stand." },
         { id = "h_default", text = "Bread, water and a little thread, and that's the lot. The Abbey's stores are humble, but they're honest." },
         { id = "h_rich", when = { money = { min = 100000 } }, text = "Ten gold on you, at least; I can hear it from here. The Abbey roof leaks, you know." },
         { id = "h_roof", when = { metBefore = true }, text = "The roof leaked on the bread again. I told the Brothers, and they told me to pray, so I prayed, and it rained." },
@@ -126,7 +126,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior from the barracks, and you'll want rations, I expect. Llane Beshere works recruits hard, and hungry recruits drop their shields." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf at Northshire, and plainly a long way from home! The Abbey's bread is humble, but it's honest, and I'd say the same of the thread." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage of the Abbey! Khelden Bremen's students always buy the bread and forget the water, and then they come back thirsty." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and I'll wager a full purse with you. The Abbey's roof still leaks, you know. Perhaps your rain spirits could ask it to stop." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, I'll wager a full purse with you. The Abbey's roof still leaks, you know. Perhaps your rain spirits could ask it to stop." },
       },
       again = {
         { id = "h_again", text = "The wagon's open till the bread runs out." },

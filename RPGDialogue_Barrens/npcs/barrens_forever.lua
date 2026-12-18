@@ -22,7 +22,7 @@ P:NPC {
     third = "{name} met Gur'ak, a grim veteran of the Crossroads who wants Chol'aruk the Ravener dead.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still breathing. Good. The Crossroads needs fighters who come back, not ones who end up in a pig's larder." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, and still breathing. Good. The Crossroads needs fighters who come back, not ones who end up in a pig's larder." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. If you're not here to kill something, you're in the way, and I've no use for that today." },
     { id = "g_default", text = "Another one off the road. Can you fight, or are you just passing through?" },
     { id = "g_active", when = { questActive = QGA }, text = "Chol'aruk's still breathing, I can smell it from here. Go and fix that." },
@@ -32,7 +32,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, and you hold your weapon like you've been taught, not like a peon with a pick. Chol'aruk's cave is narrow, so you'll fit in there nicely." },
+      text = "You hold your weapon like you've been taught, not like a peon with a pick. Chol'aruk's cave is narrow, so you'll fit in there nicely." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "Tauren. The Razormane hate your kind more than they hate us, and that's saying something, so they'll come at you screaming." },
     { id = "n_trophy", cat = "trophy", when = { killed = { name = "Razormane", min = 30 } },
@@ -858,7 +858,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. You may come closer to the bench. I trust you to know which is which." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the bench. Some bottles are not medicine." },
     { id = "g_default", text = "Mind the bench. Some of these bottles are medicine, and some are very much not." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still breathing, I see. The Barrens hasn't finished with you yet." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the dust, and still breathing, I see. The Barrens hasn't finished with you yet." },
   },
   notice = {
     { id = "n_alch", cat = "craft", when = { profession = { "Alchemy", "Herbalism" } },
@@ -1019,7 +1019,7 @@ P:NPC {
     third = "{name} met Gor'mak, the orc blacksmith at the Durotar Supply and Logistics camp outside the Crossroads.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. Stand close; I'll show you a plan worth having." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, the one with sense. Good. Stand close; I'll show you a plan worth having." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand back from the sparks." },
     { id = "g_default", text = "Stand back from the sparks, unless you want a new scar to brag about." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Is that blade still holding its edge, or did you come to tell me it broke?" },
@@ -1028,7 +1028,7 @@ P:NPC {
     { id = "n_bs", cat = "craft", when = { profession = "Blacksmithing" },
       text = "Those are smith's hands. Good, then you'll understand why I don't give my plans to just anyone." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, and your armour's been hit hard and patched badly. Come back when you're ready to let a real smith look at it." },
+      text = "Your armour's been hit hard and patched badly. Come back when you're ready to let a real smith look at it." },
   },
   start = "hello",
   nodes = {
@@ -1365,7 +1365,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "{g:Brother|Sister} of the plains. You will understand why I don't let the orcs shout at my kodo." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, with a beast at your side. Then you know a creature works best for someone it trusts." },
+      text = "I see a beast at your side, so you know a creature works best for someone it trusts." },
   },
   start = "hello",
   nodes = {
@@ -1494,7 +1494,7 @@ P:NPC {
     { id = "n_lw", cat = "craft", when = { profession = { "Leatherworking", "Skinning" } },
       text = "You skin cleanly, I can tell by the hides on your pack. Not many outsiders bother to honour the beast that way." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You must forgive the racks, then; I take only what the hunters bring me, and I waste none of it." },
+      text = "You walk the Earth Mother's ways, so you must forgive the racks, then; I take only what the hunters bring me, and I waste none of it." },
   },
   start = "hello",
   nodes = {
@@ -1944,7 +1944,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, pal! Your mail's right on top, sorted and everything." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mail's in, mail's out. Sign here. Thanks." },
     { id = "g_default", text = "Mail's in, mail's out, sign here, no, there, the other there, thanks, pal." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Got somethin' to send, or are ya just makin' me nervous?" },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! Got somethin' to send, or are ya just makin' me nervous?" },
   },
   start = "hello",
   nodes = {
@@ -2163,7 +2163,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Fizzlefuse, opportunist engineer, and the opportunity right now is the Barrens, buddy, because every grunt on this road needs bullets and every tinkerer needs parts. I set up next to the supply camp so the Crossroads crowd could find me, and the margins have been beautiful." },
-        { id = "h_hunter", when = { class = "HUNTER" }, text = "A hunter! Oh, I've been waiting for you, pal, because I've got thorium shells and searing arrows, and nobody out here sells 'em cheaper, or at least nobody I've met yet." },
+        { id = "h_hunter", when = { class = "HUNTER" }, text = "Hey, a hunter! I've been waiting for you, pal, because I've got thorium shells and searing arrows, and nobody out here sells 'em cheaper, or at least nobody I've met yet." },
       },
       again = {
         { id = "h_again", text = "Talk's free, friend, but my stock ain't." },

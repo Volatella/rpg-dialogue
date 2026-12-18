@@ -242,8 +242,8 @@ P:NPC {
           text = "Ah, my friend, come in, come in! The council is delighted to see you, and so, unofficially and without minutes, am I." },
         { id = "h_cold", when = { disposition = { max = 34 } },
           text = "The council has no appointments today, and I have even fewer for you. What is it?" },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, and welcome, for I have asked Stormwind for a hundred of you and received a polite letter instead. One will do very nicely to be going on with." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've asked Stormwind for soldiers more times than I can count. Will your spirits answer where they won't?" },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Welcome, warrior, for I have asked Stormwind for a hundred of you and received a polite letter instead. One will do very nicely to be going on with." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, I've asked Stormwind for soldiers more times than I can count. Will your spirits answer where they won't?" },
       },
       again = {
         { id = "h_again", text = "The council can wait, as the council always waits." },

@@ -334,7 +334,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to keep watch with me. The loch is better company when there's someone to share it with." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand wherever you like, so long as it isn't between me and the water." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come to watch me fish again? Stand wherever you like, so long as it isn't between me and the water." },
     { id = "g_default", text = "Good day. You'll forgive me if I keep one eye on the loch while we talk, for I'd hate to miss it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you. Nothing's surfaced since we spoke, if you were wondering." },
   },

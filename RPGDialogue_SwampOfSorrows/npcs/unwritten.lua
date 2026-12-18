@@ -196,7 +196,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Then you know that a swamp hunts you back, and that the water tells you nothing until it is too late." },
+      text = "You hunt as I do. Then you know that a swamp hunts you back, and that the water tells you nothing until it is too late." },
   },
   start = "hello",
   nodes = {
@@ -550,10 +550,10 @@ P:NPC {
     third = "{name} spoke with one of the explorers of Stonard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Come and tell me what's past the edge of the map, because I've been stuck here staring at it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Come and tell me what's past the edge of the map, because I've been stuck here staring at it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'd sooner walk into the Sunken Temple alone than walk a mile of this swamp beside you." },
     { id = "g_default", text = "Back from the edge of the map, are you, or headed toward it? Either way, I envy you the dry roads." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Did you find anything worth the walk this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the wilds! Did you find anything worth the walk this time?" },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
@@ -835,7 +835,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found your way back, and you're welcome at our fire any night you like. I'll still take some of the credit." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you came to say and leave us to our work, because the swamp won't map itself." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back from the mire. Say what you came to say and leave us to our work, because the swamp won't map itself." },
     { id = "g_default", text = "Lost already? Most folk are, the first time they leave the road in this swamp." },
     { id = "g_back", when = { metBefore = true }, text = "You found your way back. I'll take some of the credit for that." },
   },

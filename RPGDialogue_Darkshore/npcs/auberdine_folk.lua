@@ -34,7 +34,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "You've the look of a Bronzebeard about you. Were you ever at the academy in Ironforge, by any chance?" },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, good. Golems don't leave tracks you'd want to follow, but at least you'd hear them coming." },
+      text = "Good, you've a hunter's ears. Golems don't leave tracks you'd want to follow, but at least you'd hear them coming." },
   },
 
   start = "hello",
@@ -252,7 +252,7 @@ P:NPC {
     { id = "n_lock", cat = "fel", when = { class = "WARLOCK" },
       text = "You carry the smell of the Nether on you, stranger. I would study you as well, if I thought you'd stand still for it." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Then you know how easily the arcane gets into the blood, and how hard it is to get out again." },
+      text = "You're a mage, so you know how easily the arcane gets into the blood, and how hard it is to get out again." },
   },
 
   start = "hello",
@@ -451,7 +451,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Raene will like you, because she's never trusted anyone who couldn't read a trail." },
+      text = "You carry a bow, I see. Raene will like you, because she's never trusted anyone who couldn't read a trail." },
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "You're a long way from Stormwind, human. Did the boat from Menethil treat you kindly?" },
   },

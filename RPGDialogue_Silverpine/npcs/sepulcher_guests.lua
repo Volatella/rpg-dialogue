@@ -254,7 +254,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Astor Hadren, messenger, at your service, though not at your expense. I carry the post between the Sepulcher and Brill, and I'm very good at it, because I never read a word of what I carry." },
         { id = "h_rogue_q", when = { class = "ROGUE", questActive = TODO_QUEST("The Deathstalkers") },
-          text = "A rogue, and you've a look about you like someone sent you with a purpose. I'd remind you the Deathguard stand just outside, and they're very fond of me." },
+          text = "You've a rogue's way of standing. I'd remind you the Deathguard stand just outside, and they're very fond of me." },
         { id = "h_after", when = { questDone = TODO_QUEST("The Deathstalkers") },
           text = "I'm still the messenger, whatever you've heard, and I'm still walking the same road. Somebody borrowed my good name for a little while, but I've got it back and given it a wash." },
         { id = "h_orc", when = { race = { "Orc", "Troll", "Tauren" } },

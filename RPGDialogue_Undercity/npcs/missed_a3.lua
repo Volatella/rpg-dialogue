@@ -110,7 +110,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Eldin Partridge, recruit. Sergeant Houser is making soldiers of Alyssa, Travist and me, and he has told me that I'd be the best of the three if I would only stop thinking about it." },
-        { id = "yh_mage", when = { class = "MAGE" }, text = "A mage. You'll understand, I hope, that a sword stroke has its theory too, though Sergeant Houser denies it with real feeling." },
+        { id = "yh_mage", when = { class = "MAGE" }, text = "Mage, you'll understand, I hope, that a sword stroke has its theory too, though Sergeant Houser denies it with real feeling." },
       },
       again = {
         { id = "h_again", text = "Was there more? He's still busy with Travist, and by the sound of it, so is the dummy." },
@@ -336,7 +336,7 @@ P:NPC {
     { id = "g_default", text = "Ah, a new audience. You've arrived in time to see Theresa run an errand, which she does without a word of complaint." },
     { id = "g_back", when = { metBefore = true }, text = "You return, and so does she, every time I send her. I never tire of the demonstration." },
     { id = "g_human", when = { race = "Human" }, text = "A living human, here of your own will, or so you suppose. Do come closer, for Theresa so seldom sees her own kind." },
-    { id = "g_priest", when = { class = "PRIEST" }, text = "A priest. You'll know a mind control when you see one, and you will also know how quickly yours wears off." },
+    { id = "g_priest", when = { class = "PRIEST" }, text = "Shadow or Light, priest, you'll know a mind control when you see one, and you will also know how quickly yours wears off." },
   },
   notice = {
     { id = "n_human", cat = "race", when = { race = "Human" },
@@ -587,7 +587,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Gothard Winslow. I tracked game and lost travellers in the Silverpine woods for thirty years, and there's nothing down here to track but people, so I keep my hand in with those." },
-        { id = "yh_hunter", when = { class = "HUNTER" }, text = "A hunter. You walk heel first, like a city man. Roll it toward the toe, or every beast in the wood will hear you coming." },
+        { id = "yh_hunter", when = { class = "HUNTER" }, text = "You walk heel first, like a city man. Roll it toward the toe, or every beast in the wood will hear you coming." },
       },
       again = {
         { id = "h_again", text = "Something more? The floor's not going anywhere, and neither am I." },
@@ -651,7 +651,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Eleven, twelve. Stand where you like today; you've earned the spot behind my left shoulder, and you know it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're standing in my line of fire. I'd move, if I were you, and I wouldn't dawdle about it." },
     { id = "g_default", text = "Stand behind me and to the left, and don't speak until after the shot. Now then, what is it?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I've put another two hundred through the target since, and I can still find the first hole." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the butts? I've put another two hundred through the target since, and I can still find the first hole." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "You shoot, I see. Stand there and watch the next three, and tell me honestly whether I'm pulling to the right." },
   },
   notice = {
@@ -778,7 +778,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my left-hand walker. Fall in, then, and tell me who's been bothering you lately." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Walk on someone else's left today. My right hand's in a mood, and it remembers you." },
     { id = "g_default", text = "Walk on my left if you're going to walk with me, because the right hand likes its room." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You've a nerve, coming up on me from behind a second time, and I rather like it." },
+    { id = "g_back", when = { metBefore = true }, text = "Creeping up on me again, are you? You've a nerve, coming up from behind a second time, and I rather like it." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "You're one of Carkad's, or you'd like to be. Keep your hands out of your sleeves while we talk, and we'll get along." },
   },
   notice = {
@@ -868,7 +868,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Hepzibah Sedgewick. I walk from the Rogues' Quarter to the Trade Quarter and back again, and people who owe certain other people money tend to remember it when they see me coming." },
-        { id = "yh_rogue", when = { class = "ROGUE" }, text = "A rogue. You'll know the difference between a reminder and a warning, then. I deliver both." },
+        { id = "yh_rogue", when = { class = "ROGUE" }, text = "Light-fingered, are we? You'll know the difference between a reminder and a warning, then. I deliver both." },
       },
       again = {
         { id = "h_again", text = "Keep walking while you ask, and keep on my left." },

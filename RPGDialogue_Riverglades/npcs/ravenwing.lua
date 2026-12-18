@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and your story still holds. That's rarer than you'd think, so sit, and we'll speak plainly." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and your story still holds. That's rarer than you'd think, so sit, and we'll speak plainly." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I've added a few more questions about you to my list, and I'll ask them all eventually." },
     { id = "g_cold", text = "You're new. Where have you come from, and who sent you?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your story hasn't changed since last time, which is either a good sign or a well-practised one." },
@@ -72,7 +72,7 @@ P:NPC {
         { id = "h_priest", when = { class = "PRIEST" },
           text = "A priest. The prisoners talk about a voice in the dark, and they talk about it the way you'd talk about the Light, and I'd value your opinion on what that means." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage. Ashe Amberhall, our own mage, studies the trinkets we take off the cultists while I study their faces, and between us we nearly understand them." },
+          text = "You wear a mage's robes. Ashe Amberhall, our own mage, studies the trinkets we take off the cultists while I study their faces, and between us we nearly understand them." },
       },
       again = {
         { id = "h_again", text = "Something else? Ask carefully; I'll remember how you asked." },

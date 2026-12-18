@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive, mon, thanks to you! Every boar I owe Kor'ghan, I count with a smile now, because you gave me de days to count dem." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I be fine, mon, so don't look at me like I owe you somethin', even if I do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Rhinag see you comin', mon. I be fine, so don't look at me like I owe you somethin', even if I do." },
     { id = "g_sweat", when = { ["not"] = { questDone = TODO_QUEST("Need for a Cure") } }, text = "Don't mind the sweat, mon. The poison makes it, not the weather, though the weather helps." },
     { id = "g_active", when = { questActive = TODO_QUEST("Need for a Cure") }, text = "Kor'ghan in Orgrimmar's Cleft of Shadow can make the antidote, mon. I be counting the minutes, so you count them too." },
     { id = "g_saved", when = { questDone = TODO_QUEST("Need for a Cure") }, text = "Still alive, mon, thanks to you. Kor'ghan say I owe him forty boars for being careless, and he be counting, mon, out loud, every morning." },

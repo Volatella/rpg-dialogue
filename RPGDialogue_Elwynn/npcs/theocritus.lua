@@ -24,7 +24,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "arcane", when = { class = "MAGE" },
-      text = "A mage, and your robes are dreadful. Never mind; Morley Eberlein, my clothier downstairs, could do something with you, as he does with everyone." },
+      text = "Your robes are dreadful, mage. Never mind; Morley Eberlein, my clothier downstairs, could do something with you, as he does with everyone." },
     { id = "n_warlock", cat = "fel", place = "before", when = { class = "WARLOCK" },
       text = "You reek of the Nether, and so did the renegade Morganth, before he went wrong. I will be watching you closely, and you will not enjoy it." },
     { id = "n_taint", cat = "fel", when = { taint = { min = 25 } },
@@ -169,11 +169,11 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_th_young", when = { class = "MAGE", maxLevel = 19 },
-          text = "A mage, and a very new one, by the way you're holding your breath. I don't teach, but I'll answer one sensible question if you can find one." },
+          text = "A new mage, and very new, by the way you're holding your breath. I don't teach, but I'll answer one sensible question if you can find one." },
         { id = "h_th_old", when = { class = "MAGE", minLevel = 50 },
           text = "Ah, a mage who has actually become something, which is rare enough that I'll put down my pen. Sit, if you can find a chair the gnomes haven't claimed." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. If you've come to warn me about the dangers of the arcane, I assure you I've written a book on them, and it's better than yours." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Your order has always been very good at hitting the things my colleagues failed to stop, so I suppose you're welcome." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Priest, if you've come to warn me about the dangers of the arcane, I assure you I've written a book on them, and it's better than yours." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Ah, a paladin. Your order has always been very good at hitting the things my colleagues failed to stop, so I suppose you're welcome." },
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Morganth") } }, text = "I am Theocritus, and this is my tower. The gnomes are my servants, and you're not to tip them because it confuses them. Now, what do you want, if not to help me with Morganth?" },
         { id = "h_low", when = { maxLevel = 17 },
           text = "You are very young and I am very busy, so come back when you've survived something interesting." },

@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Evening, friend. Good to see someone on this road I don't have to watch." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm watching you as close as I watch the woods, and that's close." },
     { id = "g_road", text = "Evening. Keep moving if you've nowhere to be; this road's no place to stand about." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Keep your voice down, would you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Shh, it's you. Keep your voice down, would you?" },
     { id = "g_docket", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "Be careful out there. I know Trias sent you, but that doesn't mean the woods care." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. I'd started to think the Defias had found you, so I'm glad they hadn't." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come a long way since you were poking about Addle's Stead for me. I hardly need to warn you about the woods now." },
@@ -31,7 +31,7 @@ P:NPC {
     { id = "n_rogue", cat = "stealth", when = { class = "ROGUE" },
       text = "You walk like someone who doesn't want to be heard. Good. Out here, that keeps you breathing." },
     { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR" },
-      text = "A warrior. If anything comes out of the trees, I'll be glad to have you here." },
+      text = "Stand with us, warrior. If anything comes out of the trees, I'll be glad to have you here." },
   },
 
   start = "hello",

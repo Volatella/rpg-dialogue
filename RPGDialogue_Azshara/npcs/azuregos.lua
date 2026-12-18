@@ -15,13 +15,13 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "You seek to harm me, {race}? Think carefully before you answer; I've heard every answer there is." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still without a sword in your hand. How refreshing, and how suspicious." },
+    { id = "g_back", when = { metBefore = true }, text = "The small one returns, and still without a sword in your hand. How refreshing, and how suspicious." },
     { id = "g_killed", when = { killed = { name = "Azuregos" } }, text = "Ah. You. I distinctly remember you, and I remember the rest of your little band, and I am not in a forgiving mood." },
   },
 
   notice = {
     { id = "n_mage", cat = "arcane", when = { class = "MAGE" },
-      text = "A mage. I can smell the arcane on you, little one, and it smells like somebody else's spellbook." },
+      text = "I can smell the arcane on you, little one, and it smells like somebody else's spellbook." },
     { id = "n_trophy", cat = "trophy", when = { killed = { name = "Spitelash", min = 40 } },
       text = "You've been killing naga on my shores. I won't thank you, but I won't eat you either, which is nearly the same thing." },
   },
@@ -59,7 +59,7 @@ P:NPC {
         { id = "h_nelf", when = { race = "NightElf" },
           text = "A night elf, walking among the ruins your ancestors made. I wonder if you know how lucky you are that they're ruins." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage, here, of all places. Every one of you thinks you've come to learn, and every one of you has really come to take something." },
+          text = "Another mage, here, of all places. Every one of you thinks you've come to learn, and every one of you has really come to take something." },
       },
       again = {
         { id = "h_again", text = "Still here? Very well, ask, and be quick about it." },

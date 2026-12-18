@@ -21,9 +21,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it, though I'm not sure I'd have said so once. Stand with me a while, if you like." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You've a habit of turning up in this square, and I've not yet decided whether I like it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm, it's you. You've a habit of turning up in this square, and I've not yet decided whether I like it." },
     { id = "g_default", text = "If you're collecting for the orphanage, I've already given this week. If you're not, I can't think what you want with me." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You've a habit of turning up in this square, haven't you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, are you? You've a habit of turning up in this square, haven't you?" },
     { id = "g_active", when = { questActive = TODO_QUEST("Delivering Closure") }, text = "You've a look on your face I've seen before, on men at doorsteps. Go on, then, say it." },
     { id = "g_done", when = { questDone = TODO_QUEST("Delivering Closure") }, text = "You came back. I didn't think you would, after the way I took the news." },
   },
@@ -32,7 +32,7 @@ P:NPC {
     { id = "n_horse", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" }, minLevel = 36 },
       text = "You've the look of someone who's ridden east lately. If you've been to that keep of theirs, don't tell me about it unless I ask." },
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest. I pray in there every morning, and I've stopped asking for anything in particular." },
+      text = "I pray in there every morning, and I've stopped asking for anything in particular." },
   },
 
   start = "hello",
@@ -1011,7 +1011,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! I've always envied your lot your libraries. Is it true the Kirin Tor kept books that read themselves?" },
+      text = "I've always envied your lot your libraries. Is it true the Kirin Tor kept books that read themselves?" },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "Your people keep the trees in this Park. I come here to read because it's the only place in the city that smells of anything but smoke." },
   },

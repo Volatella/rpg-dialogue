@@ -1214,11 +1214,11 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "At ease, friend. You stand straight enough without my telling you. What brings you back?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand straight when you speak to a brave, {class}. You have given me reason to be strict with you." },
     { id = "g_default", text = "Stand straight when you speak to a brave, {class}, and then tell me what you need." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and carrying yourself a little better than last time, I think." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, and you're carrying yourself a little better than last time, I think." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Krang Stonehoof teaches your craft in the lodge behind me, and he will tell you what I am about to, which is that your grip is too tight." },
+      text = "Krang Stonehoof teaches the warrior's craft in the lodge behind me, and he will tell you what I am about to, which is that your grip is too tight." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Your gear is in a poor state, and a fighter is judged by it. Mahnott Roughwound can mend it before it shames you in a fight." },
   },

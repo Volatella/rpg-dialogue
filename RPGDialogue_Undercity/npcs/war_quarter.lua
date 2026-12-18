@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to the candles, and I am glad of it. Sit, if you like; I've kept a little peace aside for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll hear you, as I hear everyone who comes to the candles, but I'll keep my peace for those who've earned it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the candles, I see. I'll hear you, as I hear everyone who comes to them, but I'll keep my peace for those who've earned it." },
     { id = "g_default", text = "Be at peace while you're here. It's in short supply in this city, so I keep a little of it by me." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back to the candles. Most people who do have something heavier on them than they let on." },
     { id = "g_sister", when = { class = "PRIEST", gender = "female", race = "Scourge" }, text = "Sister. Come in, and tell me whether the Light still finds you, out there in the dark." },
@@ -766,10 +766,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Good. Ask your question, and I'll give you the long answer this time." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, good, you're back. Ask your question, and I'll give you the long answer this time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Ask your question quickly; I've orcs waiting to be taught, and they're better company." },
     { id = "g_default", text = "You've a question, or you'd not be standing there. Ask it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Sit down; my legs aren't what they were, and they were never much." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, are you? Sit down; my legs aren't what they were, and they were never much." },
     { id = "g_fowler", when = { timeOfDay = { "dusk", "night" } }, text = "Keep your voice down, if you would. Baltus Fowler's been bellowing since dusk, and I'd like one quiet corner in this quarter." },
   },
 
@@ -962,7 +962,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! You came back! Come here, my friend, and let's see if you've learned to duck yet." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll not punch you today, since I'm not sure I could stop at one." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for a bout? I'll not punch you today, since I'm not sure I could stop at one." },
     { id = "g_default", text = "Ha! Another one! Come here and let's see if you can take a punch, since I stopped feeling mine the day I died." },
     { id = "g_back", when = { metBefore = true }, text = "There you are! I was telling the lads about you just yesterday, though I may have exaggerated." },
     { id = "g_battered", when = { durability = { max = 0.3 } }, text = "Ha! Look at the state of you, mate! Somebody hit you properly, and I want to hear every word of it." },

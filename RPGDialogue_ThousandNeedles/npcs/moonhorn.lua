@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, traveller! It does a soldier good to see a friend come up the lift instead of trouble." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay away from the edge, and say what you want; I've a lift to watch." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful there, friend. Stay away from the edge, and say what you want; I've a lift to watch." },
     { id = "o_grim_lost", when = { opinion = { grimtotem = "lost" } }, text = "Word at Freewind is you've no time for the Grimtotem at all. Good, because the looks they've been giving us at the lift lately aren't friendly ones." },
     { id = "g_lift", text = "You came up the lift? Good, then you've seen the drop. Stay away from the edge, traveller; the Earth Mother made the canyon deep for a reason." },
     { id = "g_active", when = { questActive = TODO_QUEST("Message to Freewind Post") }, text = "Freewind Post, to the southeast. Give the message to Cliffwatcher Longhorn, and no one else." },

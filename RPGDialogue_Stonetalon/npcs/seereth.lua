@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've returned, and the spirits are calmer around you, as I am. Sit, friend, and let me rest my ears a while." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The spirits are screaming as always, and I've no patience for you on top of it, so say what you need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? The spirits are screaming as always, and I've no patience for you on top of it, so say what you need." },
     { id = "g_hello", text = "Listen, do you hear them? No, I suppose you don't, and I envy you, for I have not slept a whole night since I left Orgrimmar." },
     { id = "g_loggers", when = { questActive = TODO_QUEST("Goblin Invaders") }, text = "The loggers are at Windshear Crag, beyond the Greatwood Vale, so show them the language they understand, the one the Horde speaks with steel." },
     { id = "g_shred", when = { questActive = TODO_QUEST("Shredding Machines") }, text = "Find the machines marked XT:4 and XT:9, the ones I saw in my vision, and stop them." },
@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! Then listen with me a moment, and tell me I am not imagining the scream under the wind." },
+      text = "You hear the spirits! Then listen with me a moment, and tell me I am not imagining the scream under the wind." },
     { id = "n_lumber", cat = "craft", when = { profession = "Engineering" },
       text = "You smell of oil and gears, like the goblins' machines. I know you're Horde, but don't be hurt if I flinch." },
   },

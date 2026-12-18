@@ -57,7 +57,7 @@ P:NPC {
         { id = "h_aku", tags = { "news" }, when = { questActive = TODO_QUEST("The Essence of Aku'Mai") },
           text = "The sapphires grow on the cave walls near the entrance of the Deeps, and da naga be cutting them out. Bring me twenty before they get any more, mon, and we see why dey want them so bad." },
         { id = "h_sham", when = { class = "SHAMAN" },
-          text = "A shaman! Den you already hear what I hear, da water talking too fast and too frightened. Da Ring could use you, if you ever want to walk dat road." },
+          text = "Ah, you be walkin' wit' da spirits too! Den you already hear what I hear, da water talking too fast and too frightened. Da Ring could use you, if you ever want to walk dat road." },
       },
       again = {
         { id = "h_again", text = "Da sea, she be patient, so I be patient too." },
@@ -255,11 +255,11 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Go and talk with Je'neu when you done here, mon, because he been listening to dat water for weeks and he don't like what it say." },
+      text = "Spirit-talker like you, go and talk with Je'neu when you done here, because he been listening to dat water for weeks and he don't like what it say." },
     { id = "n_orc", cat = "class", when = { race = "Orc" },
       text = "An orc, come all dis way to da wet end of da forest. Karang be glad of you, mon, he been short of his own kind since da last boat." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Naga be slippery in da water, so you shoot dem on da sand and save yourself da swim." },
+      text = "You got a bow, good. Naga be slippery in da water, so you shoot dem on da sand and save yourself da swim." },
   },
 
   start = "hello",
@@ -812,7 +812,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'd wager you've brought me something useful. Good; you're one of the few out here who earns their keep." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've no saw blade and no rope, then you've no reason to be standing here talking to me." },
     { id = "g_hello", text = "If you're not carrying a saw blade, you'd better be carrying a good reason to talk to me." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Tell me you found my rope." },
+    { id = "g_back", when = { metBefore = true }, text = "Back so soon? Tell me you found my rope." },
     { id = "g_done", when = { questDone = TODO_QUEST("Warsong Supplies") },
       text = "Blades, rope, oil and axes, all accounted for. The lumber camp can work again, and I can sleep." },
     { id = "g_alli", when = { faction = "Alliance" }, text = "An Alliance face in Splintertree? Either you're lost or you're brave, and I've no time for either." },
@@ -1172,7 +1172,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. My riders like you. Where to?" },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "{name}! Good. My riders like you. Where to?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Need to get out? Pay and get on. Don't waste my time." },
     { id = "g_hello", text = "Need to get out, or need to get somewhere? Either way, my riders are ready." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the ground, I see. Where to this time?" },

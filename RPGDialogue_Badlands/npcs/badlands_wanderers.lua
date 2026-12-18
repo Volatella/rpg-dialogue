@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm genuinely glad. You're the only visitor who's never once made Lotwil's experiments worse, and I've kept count." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Please stand well back from the cart; I've enough trouble keeping its contents apart without you near it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Please stand well back from the cart; I've enough trouble keeping its contents apart without you near it." },
     { id = "g_default", text = "Oh, a visitor. Please don't touch the cart; it's holding three things that don't like each other, and only one of them is Servo." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and with all your fingers, which is a good sign in this camp. What can I do for you?" },
     { id = "g_away", when = { away = 14 }, text = "It's been {away}, and in that time Lotwil has started four experiments and finished none. I've been counting." },
@@ -29,7 +29,7 @@ P:NPC {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "Another gnome! Please tell me you're sensible, because I'm outnumbered by enthusiasm out here." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Lotwil will want to ask you about elemental binding, and I'd be grateful if you said it was very dangerous, even if it isn't." },
+      text = "Oh dear, a mage. Lotwil will want to ask you about elemental binding, and I'd be grateful if you said it was very dangerous, even if it isn't." },
   },
 
   start = "hello",
@@ -216,17 +216,17 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad. I've few enough visitors out here, and yours is the face I'm happiest to remember." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm busy, and I'm worried, and I'd rather not explain either to you, so be brief." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and I'm glad. I've few enough visitors out here, and yours is the face I'm happiest to remember." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back, then. I'm busy, and I'm worried, and I'd rather not explain either to you, so be brief." },
     { id = "g_default", text = "You've found my camp, which means either you're lost or you're looking for something. I'd like to know which before we go further." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and welcome. I've had few enough visitors that I'm starting to remember all of them." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back to my fire. I've had few enough visitors that I'm starting to remember all of them." },
     { id = "g_away", when = { away = 14 }, text = "It's been {away}. The ground has trembled twice since you left, which I mention not to alarm you but because no one else here would care." },
     { id = "g_sign", when = { questActive = TODO_QUEST("Tremors of the Earth") }, text = "Any word of the Sign of the Earth? The ogres who took it don't stay in one place long, but Camp Boff is where I'd begin." },
   },
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. I won't ask whose tower trained you, and I'd thank you not to ask who sent me, though I suspect you could guess." },
+      text = "Mage-trained, by the look of those hands. I won't ask whose tower trained you, and I'd thank you not to ask who sent me, though I suspect you could guess." },
     { id = "n_elf", cat = "race", when = { race = "NightElf" },
       text = "Kaldorei. Our peoples parted a very long time ago, and I'll not pretend it was on happy terms, but I'm glad of the company." },
     { id = "n_human", cat = "race", when = { race = "Human" },

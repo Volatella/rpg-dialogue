@@ -403,7 +403,7 @@ P:NPC {
     { id = "n_rogue", cat = "stealth", when = { stealthed = true },
       text = "Whoa, whoa, where'd you come from? Do that again and I'll put you on the payroll, because Ziz could use a dozen like you." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! Don't do anything glowy down here, pal, because the ore does funny things when there's magic about, and I'd like to keep my eyebrows." },
+      text = "Whoa, spellcaster! Don't do anything glowy down here, pal, because the ore does funny things when there's magic about, and I'd like to keep my eyebrows." },
   },
 
   start = "hello",
@@ -887,7 +887,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "You walk the forest again, friend. It whispers your name gently, and I welcome you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You walk the old forest, mortal. It remembers your steps, and it does not trust them." },
     { id = "g_default", text = "You walk the old forest of Mirkfallon, mortal. Do you come to tend it, or to cut it?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You have not cut anything yet, so you may speak." },
+    { id = "g_back", when = { metBefore = true }, text = "The axe-free one returns. You have not cut anything yet, so you may speak." },
   },
   start = "hello",
   nodes = {

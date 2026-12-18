@@ -234,10 +234,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and this time I greet you properly. I am glad you came back, for I have few friends in this dead forest." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you want of me, and then let me return to my prayers; I have little to offer you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace to you, and this time I greet you properly. I am glad you came back, for I have few friends in this dead forest." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still you come. Say what you want of me, and then let me return to my prayers; I have little to offer you." },
     { id = "g_default", text = "You have come a long way to stand in a dead forest. Say what you want of me, and then let me return to my prayers." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Forgive me, I am out of the habit of visitors, and I greeted you poorly the first time." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Forgive me, I am out of the habit of visitors, and I greeted you poorly the first time." },
     { id = "g_writings", when = { questActive = TODO_QUEST("Fragments of the Past") }, text = "It is only in the pages of the sacred writings that I shall be able to tell whether I can help you. Have you been to the temple?" },
     { id = "g_crystal", when = { questActive = TODO_QUEST("Tormented By the Past") }, text = "The crystal is whole. Take it to Lake Kel'Theril, and find a spirit there who understands what was done." },
   },

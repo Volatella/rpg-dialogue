@@ -401,7 +401,7 @@ P:Pool {
   id = "mag_trainer_hunter", role = "trainer", subtitle = "hunter trainer",
   notice = {
     { id = "n_mg_class", cat = "class", when = { class = "MAGE" },
-      text = "A mage. The beasts don't like the smell of the arcane on you, so stand downwind of the cages, if you'd be so kind." },
+      text = "The beasts don't like the smell of the arcane on you, so stand downwind of the cages, if you'd be so kind." },
     { id = "n_mg_conjured", cat = "carry", when = { carrying = CONJ_FOOD },
       text = "Conjured bread, is it? Don't feed it to my beasts; I tried it once, and the wolf looked at me as though I'd betrayed it." },
   },

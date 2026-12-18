@@ -168,9 +168,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, hero! I've run the rises twice today just to find you, and I've the freshest news in all of Kalimdor." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've news for everyone, hero, so listen if you like, but don't expect me to slow down for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for the news, hero? I've news for everyone, so listen if you like, but don't expect me to slow down for you." },
     { id = "g_hi", text = "Hear ye, hero, hear ye! I've fresh news from both continents and further besides, and it's yours for the listening!" },
-    { id = "g_back", when = { metBefore = true }, text = "You again! I've run the rises twice since we last spoke, and there's fresh news, I promise." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! I've run the rises twice since we last spoke, and there's fresh news, I promise." },
   },
 
   notice = {
@@ -339,15 +339,15 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, Private, and you came back with dirt on your boots! That's the closest thing to a compliment you'll get from me." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, Private. Don't stand there admiring my dirt, because it still won't pile itself, and you're no help to it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Private! You came back with dirt on your boots! That's the closest thing to a compliment you'll get from me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on my dig, Private? Don't stand there admiring my dirt, because it still won't pile itself, and you're no help to it." },
     { id = "g_hi", text = "You there, Private! Don't just stand there admiring my dirt, it won't pile itself." },
     { id = "g_soil", when = { questActive = TODO_QUEST("Un'Goro Soil") }, text = "Twenty samples, Private, not nineteen, not twenty-one, and dirt from Un'Goro, not dirt from my own rise." },
   },
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, so you're one of Hamuul's, and you'll want to tell me how to pile soil properly. Don't." },
+      text = "You're one of Hamuul's druids, and you'll want to tell me how to pile soil properly. Don't." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Your gear's in tatters, Private. Did somebody's dirt fight back?" },
   },

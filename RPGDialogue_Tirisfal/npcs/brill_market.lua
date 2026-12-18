@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and before the light goes, for once. Come and see the thread; even you won't find fault with this batch." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Browse quickly, buy what you need, and don't tell me your stitching's improved, because I've seen it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Browsing again? Do it quickly, buy what you need, and don't tell me your stitching's improved, because I've seen it." },
     { id = "g_default", text = "Buying or browsing? If it's browsing, browse quickly, because the light's going and I can't see the thread." },
     { id = "g_craft", when = { profession = { "Tailoring", "Leatherworking", "Blacksmithing" } }, text = "A crafter. Good, you'll know what things cost and you won't faint at my prices." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and prices went up in the meantime. Don't look at me like that, because I don't set the cart fares." },
@@ -314,7 +314,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and quietly too. The beasts lift their heads when you come in, and that's a welcome they don't give many." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, if you please. The beasts are resting, and they settle better when you aren't standing over them." },
     { id = "g_default", text = "Quietly. The beasts are resting, and so am I, in a manner of speaking." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Bring your companion in out of the wet, then; they don't like this fog any more than you do." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Hunter, bring your companion in out of the wet, then; they don't like this fog any more than you do." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "That's {pet}, is it? Good animal, by the look of it. Better than most I get." },
   },
   notice = {

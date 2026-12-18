@@ -353,12 +353,12 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, {class}, and I'm glad of it; there's few enough who'll bother with a lame old smith out here by the peak." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look over the steel if you must, but I've nothing to say to you beyond the price of it." },
     { id = "g_default", text = "Hail, {class}. I'd stand to greet you properly, but this cursed leg has other ideas today." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior, and with a sword arm that looks as if it's been used. I may have steel worth your coin, and I may have work for you as well." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The leg is no better, since I can see you looking at it." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Now there's a sword arm that looks as if it's been used. I may have steel worth your coin, and I may have work for you as well." },
+    { id = "g_back", when = { metBefore = true }, text = "Come to stare again? The leg is no better, since I can see you looking at it." },
   },
   notice = {
     { id = "n_hunter", cat = "soldier", when = { class = "HUNTER" },
-      text = "A hunter, and one who knows a snare from a deadfall, I'd wager. My traps are strewn all over the valley below, so mind you don't step in them." },
+      text = "You've the look of one who knows a snare from a deadfall, I'd wager. My traps are strewn all over the valley below, so mind you don't step in them." },
   },
   start = "hello",
   nodes = {
@@ -506,7 +506,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Wipe your feet. This is a bunker." },
     { id = "g_default", text = "Wipe your feet, {class}. This is a bunker, I know, but somebody has to sweep it, and that somebody is me." },
     { id = "g_counter", when = { questActive = TODO_QUEST("Counterattack!") }, text = "Keep counting, {class}, you're only halfway there. The Kolkar got plenty more where those came from." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Regthar's in a mood, so nothing has changed since you left." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, you be here, mon. Regthar's in a mood, so nothing has changed since you left." },
   },
   notice = {
     { id = "n_troll", cat = "soldier", when = { race = "Troll" },
@@ -829,7 +829,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Whoa, whoa, easy, pal. Keep your voice down." },
     { id = "g_default", text = "Whoa, whoa, easy, pal, I'm one of the good ones now, or good-adjacent anyway. Keep your voice down and we'll both live to see a payday." },
     { id = "g_escape", when = { questDone = TODO_QUEST("The Escape") }, text = "There's my escort! Listen, that was the best protection I never paid for, and I mean that as the highest compliment a goblin's got." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, good, good. You see anybody in Venture Company colors behind you on the way here?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, it's you, good, good. You see anybody in Venture Company colors behind you on the way here?" },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },

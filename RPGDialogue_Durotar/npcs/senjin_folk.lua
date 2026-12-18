@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, I know dat shape, and it be a welcome one! Come closer, mon, so old Vornal can see what kind of trouble you been in." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My eyes be old, but dey still see what I need to see, and dey not be pleased by it, mon." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, dis face come back. My eyes be old, but dey still see what I need to see, and dey not be pleased by it, mon." },
     { id = "g_default", text = "Come closer, so old Vornal can see what the tide wash in today. Closer, mon, my eyes be older than the rest of me." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, I know that shape. You be the one who keep comin' back, which be more than most of the young ones manage." },
     { id = "g_solvent", when = { questActive = TODO_QUEST("A Solvent Spirit") }, text = "I still need the makrura eyes and the crawler mucus, mon. They be on the beaches, not in my hut, so why you be standin' here?" },
@@ -217,7 +217,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! Come sit by de racks; you bring good furs and good company, and I be glad of both." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Bring me furs or bring me nothin', mon, because I be busy and de flies be hungry." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at Vel'rin's table? Bring me furs or bring me nothin', mon, because I be busy and de flies be hungry." },
     { id = "g_default", text = "Mind the drying racks, mon. The hides be wet and the flies be hungry." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, mon. You bring me furs, or you bring me questions?" },
     { id = "g_prey", when = { questActive = TODO_QUEST("Practical Prey") }, text = "The tigers be on the islands south of here, mon. Bring me four good furs, not shredded ones." },
@@ -228,7 +228,7 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = { "Skinning", "Leatherworking" } },
       text = "You got a skinner's thumbs, mon, all nicks and calluses. Good, you know a hide be work and not just loot." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, with a beast at heel. You know already that the land give only so much before it stop givin'." },
+      text = "You know already, hunter, that the land give only so much before it stop givin'." },
   },
 
   start = "hello",
@@ -387,7 +387,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it be you! De spirits say somebody good come to de forge today, and for once dey not be lyin', mon." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. De anvil remember your face, mon, and it not be glad to see it. Say what you need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Dis face again. De anvil remember it, mon, and it not be glad to see it. Say what you need." },
     { id = "g_default", text = "The spirits say somebody come to the forge today. They do not say who, so I be glad it be you." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. The anvil remember your face, even if I pretend I do not." },
     { id = "g_hooves", when = { questActive = TODO_QUEST("Satyr Hooves") }, text = "The hooves, warrior, the swollen ones from northeastern Ashenvale. Dem satyrs not give them up easy, so don't be askin' nicely." },

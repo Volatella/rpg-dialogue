@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Up the stairs again, and no worse for wear! Sit down, sit, and don't mind the stack by the window, since you've earned a seat." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the stairs and mind the stack, and say what you need, because I've counting to do and little patience left." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Up the stairs again, are you? Mind the stack, and say what you need, because I've counting to do and little patience left." },
     { id = "g_default", text = "Mind the stairs, they creak. If you've come about armor, Soran's below, and if you've come about anything else, I'm listening." },
     { id = "g_back", when = { metBefore = true }, text = "Back up the stairs again? Good. Sit if you like, but don't touch the stack by the window, it's counted." },
     { id = "g_active", when = { questActive = TODO_QUEST("Meal Appeal") }, text = "Borstan's Firepit is down on the Drag, and it smells like it, so you can't miss it. Tell him the lunch is for Migi." },

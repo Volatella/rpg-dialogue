@@ -18,11 +18,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you've remembered what I told you, which already puts you ahead of the rest. Come in." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My attentive visitor returns, and you've remembered what I told you, which already puts you ahead of the rest. Come in." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Before you speak, you're wrong, and I'd rather not hear the details today." },
     { id = "g_1", text = "Do not lean on that bench, because everything on it is either mine, volatile, or both." },
     { id = "g_2", when = { profession = "Alchemy" }, text = "An alchemist, by the stains on your fingers. Stand where I can see your hands and we shall find out how badly you were taught." },
-    { id = "g_3", when = { metBefore = true }, text = "You again. I had begun a distillation that wants nine minutes of silence, so you may have eight of them." },
+    { id = "g_3", when = { metBefore = true }, text = "Back at an awkward moment, I'm afraid. I had begun a distillation that wants nine minutes of silence, so you may have eight of them." },
   },
 
   notice = {
@@ -211,7 +211,7 @@ P:NPC {
     { id = "n_1", cat = "profession", when = { profession = "Alchemy" },
       text = "You hold a vial by the neck, like someone who expects it to go off. Hold it by the body and trust it a little, and it will reward you nine times in ten." },
     { id = "n_2", cat = "class", when = { class = "WARLOCK" },
-      text = "A warlock. Your kind are my best customers for anything that burns, and you never once ask what is in it." },
+      text = "Ah, a warlock. Your kind are my best customers for anything that burns, and you never once ask what is in it." },
   },
 
   start = "hello",
@@ -376,7 +376,7 @@ P:NPC {
     { id = "n_1", cat = "profession", when = { profession = "Enchanting" },
       text = "Your fingertips have that faint shine. It never quite washes off, I'm afraid, and Mistress Crowe says we ought to be proud of it." },
     { id = "n_2", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You'll take to this faster than most, I expect, and then you'll be bored of me within the week and want Mistress Crowe." },
+      text = "Arcane-minded, are you? You'll take to this faster than most, I expect, and then you'll be bored of me within the week and want Mistress Crowe." },
   },
 
   start = "hello",
@@ -530,7 +530,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. The thread has been dark and willing today. Come and feel the shadoweave before it settles." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your plain cloth far from my table; it spoils the darkness in the weave." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my table? Keep your plain cloth far from it; it spoils the darkness in the weave." },
     { id = "g_1", text = "Lower your voice, if you please. The cloth is listening, and it takes after whatever it hears." },
     { id = "g_2", when = { profession = "Tailoring" }, text = "A tailor. Show me the inside of your cuff. I can learn more from a seam nobody was meant to see than from any fine front." },
     { id = "g_3", when = { class = "PRIEST" }, text = "One who walks in the Shadow, and knows it by name. You may come closer than the others." },
@@ -2106,7 +2106,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Come in, you're one of the few who doesn't tread on my grave moss." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind my window boxes, and mind your manners, and I might sell you something." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my stall? Mind my window boxes, and mind your manners, and I might sell you something." },
     { id = "g_1", text = "Good day. Don't touch the hanging bunches, because they're drying and they sulk if they're handled." },
     { id = "g_2", when = { profession = "Herbalism" }, text = "An herbalist. You've green under your nails, which is the only honest reference there is in this trade." },
     { id = "g_3", when = { metBefore = true }, text = "You're back. Martha said you would be. She's insufferable when she's right." },
@@ -2436,9 +2436,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. I've a book in that I'd sell to you and nobody else, though I'll still charge you for it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Every book here has a price, and yours has just gone up." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Browsing again? Every book here has a price, and yours has just gone up." },
     { id = "g_1", text = "You may look, and you may buy, but you may not read standing up, because this is a shop and no library." },
-    { id = "g_2", when = { class = "MAGE" }, text = "A mage. Your sort always asks to borrow. The answer is no, and I say it now to spare us both the conversation." },
+    { id = "g_2", when = { class = "MAGE" }, text = "Let me guess, mage. Your sort always asks to borrow. The answer is no, and I say it now to spare us both the conversation." },
     { id = "g_3", when = { metBefore = true }, text = "You're back. Did you finish the last one, or are you one of those who buys for the spine?" },
   },
 
@@ -2599,7 +2599,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Come in, I've just heard what Bowen is stitching, and it's going terribly." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}! Come in, I've just heard what Bowen is stitching, and it's going terribly." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Thread's there. The price is the price, and no gossip for you today." },
     { id = "g_1", text = "Hello, love. Thread's on the left, dye's on the right, and the gossip's free with either." },
     { id = "g_2", when = { profession = "Tailoring" }, text = "A tailor! Lovely. Whose student are you, then? No, don't say, I'll have it from your thread in a minute." },
@@ -3094,7 +3094,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Care to throw against me? I'll give you two throws' head start, since I like you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for a game? I'll give you two throws' head start, since I like you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Stand clear of the target board. I don't miss, but I'm in the mood to." },
     { id = "g_1", text = "Step up, step up, and stand to one side of the board, friend, because I miss about once a year and I'm overdue." },
     { id = "g_2", when = { class = { "ROGUE", "WARRIOR" } }, text = "Now there's an arm that's thrown something in anger. Knives or axes? No, let me guess from the shoulder." },
@@ -3103,7 +3103,7 @@ P:NPC {
 
   notice = {
     { id = "n_1", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You'll tell me a bow's better, and I'll tell you a knife doesn't need stringing, and we'll neither of us shift." },
+      text = "Bow on your back, I see. You'll tell me a bow's better, and I'll tell you a knife doesn't need stringing, and we'll neither of us shift." },
     { id = "n_2", cat = "race", when = { race = "Troll" },
       text = "A troll! Your people throw an axe better than anyone living or dead, and I'd give a week's takings to learn that wrist of yours." },
   },

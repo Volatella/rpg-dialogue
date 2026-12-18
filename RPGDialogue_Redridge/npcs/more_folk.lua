@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Stay out of the taproom brawls tonight, because I'll be watching you." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Inn's still open, {class}, and the taproom's rowdy. Go in by the front, since the back step's where they fall down." },
     { id = "g_default", text = "Keep it civil near the inn, {class}. I've enough trouble with the locals without adding travellers to it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Well, you've not started a brawl yet, so you're ahead of most." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in town. Well, you've not started a brawl yet, so you're ahead of most." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Late to be wandering. The inn's still open, if that's where you're headed, and the gnolls are still out, if it isn't." },
   },
   notice = {
@@ -351,7 +351,7 @@ P:NPC {
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Late to be crossing, {class}. Walk where I can see you, and we'll both be easier." },
     { id = "g_x2", when = { questActive = TODO_QUEST("Messenger to Westfall") }, text = "You've the Magistrate's letter on you. Then I'll not keep you standing here." },
     { id = "g_default", text = "State your business in Lakeshire, {class}, or move along. I'll take either." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Your business must be good, to keep you crossing this bridge." },
+    { id = "g_back", when = { metBefore = true }, text = "Twice now. Your business must be good, to keep you crossing this bridge." },
   },
   notice = {
     { id = "n_x1", cat = "travel", when = { class = "ROGUE" },
@@ -678,7 +678,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. That's the best thing that's happened on this bridge all week, which isn't saying much." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you need; I've a stone to set and no wish to talk." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Say what you need; I've a stone to set and no wish to talk." },
     { id = "g_x1", when = { questDone = TODO_QUEST("The Lost Tools") }, text = "You're the one who brought Oslow's tools up out of the lake. That's a week's work saved, and I don't say that about much." },
     { id = "g_x2", when = { questActive = TODO_QUEST("The Everstill Bridge") }, text = "Any sign of that iron? I ask because the sky's asked me twice already today." },
     { id = "g_default", text = "Rain's coming. You can smell it on the lake, if you know how." },
@@ -845,7 +845,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's that step I know. Welcome back, {class}; the planks by the middle post are behaving, for once." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "State your business and cross quickly. I knew your step before I turned, and I didn't like it." },
     { id = "g_default", text = "Good day, {class}. Mind the planks by the middle post, as they've worked loose again, and welcome to Lakeshire." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. I knew the step before I turned round." },
+    { id = "g_2", when = { metBefore = true }, text = "Thought it was you. I knew the step before I turned round." },
     { id = "g_3", when = { timeOfDay = "night" }, text = "Evening. Yes, I'm wearing the scarf, and if you've come from the supply shop you can tell her so." },
   },
   notice = {

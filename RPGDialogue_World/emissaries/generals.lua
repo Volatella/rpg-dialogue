@@ -25,7 +25,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, soldier, and still in one piece! Good; you're one of the few I'd pick for any front." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Which front have you been loafing on this week, soldier?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to report, soldier? Which front have you been loafing on this week?" },
     { id = "g_default", text = "Stand easy, soldier. If you've come from the front, I want to hear it, and if you haven't, I want to know why not." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, I see. Which front have you been bleeding on this week?" },
     { id = "g_marks", when = ANY_MARK, text = "Is that a mark of honor in your pack? Good, because a mark in a soldier's pack does the Alliance more good than a speech at a general's desk." },

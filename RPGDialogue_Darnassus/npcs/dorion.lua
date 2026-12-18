@@ -66,7 +66,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Dorion, and I teach hunters here at the Enclave, as I taught them in Ashenvale before the tree was planted. This is Shadow, who teaches them more than I do, so mind your manners around her and she'll mind hers around you." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. Then sit, and tell me what you've tracked and what's tracked you, and I'll tell you what you did wrong." },
+          text = "Sit, hunter, and tell me what you've tracked and what's tracked you, and I'll tell you what you did wrong." },
         { id = "h_druid", when = { class = "DRUID" },
           text = "A druid of the Enclave visiting the hunters? Shadow can tell, you know. She sniffs at druids as if she's not sure which one of you is the wolf." },
       },

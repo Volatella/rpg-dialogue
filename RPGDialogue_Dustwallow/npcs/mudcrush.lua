@@ -15,11 +15,11 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Fishy friend comes back! Mud is so happy, and Mud's belly is happy, and Mud will not eat you, not ever." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mud is still hungry, and Mud has not decided if you are friend or food." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Tiny thing back. Mud is still hungry, and Mud has not decided if you are friend or food." },
     { id = "g_default", text = "Mud big ogre, and Mud hungry, and you are walking food, so you better talk fast." },
     { id = "g_active", when = { questActive = TODO_QUEST("Hungry!") }, text = "Where is fishy? Mud's belly is making noises at you." },
     { id = "g_done", when = { questDone = TODO_QUEST("Hungry!") }, text = "Fishy friend! Mud not eat you today, or maybe ever, if you keep bringing fishy." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Mud remembers you, because you smell less like food than most." },
+    { id = "g_back", when = { metBefore = true }, text = "Ha! Mud remembers you, because you smell less like food than most." },
   },
 
   notice = {

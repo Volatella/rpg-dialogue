@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back! Yer usual, is it? I've no idea what that was, but I'll pour it wi' a smile anyway." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Here's yer ale an' there's the door, an' I'll no' be tellin' ye any stories tonight." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's yerself. Here's yer ale an' there's the door, an' I'll no' be tellin' ye any stories tonight." },
     { id = "g_default", text = "Step up, step up! Ale, cheese, a bit o' roast boar, an' the best stories in the Hinterlands for free wi' every mug." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back! Yer usual, is it? I'll pretend I remember what that was." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Late, an' the riders are in, so mind yer elbows. They swing their arms when they tell a story." },
@@ -446,7 +446,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. If ye've pelts tae sell, show Drakk first an' let him get excited, for the price is always better after." },
+      text = "Huntin', are ye? If ye've pelts tae sell, show Drakk first an' let him get excited, for the price is always better after." },
     { id = "n_lw", cat = "craft", when = { profession = "Leatherworking" },
       text = "A leatherworker, an' wi' good habits, by the look o' yer kit. Ye'll be after the heavy thread, then." },
   },
@@ -654,9 +654,9 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "That's a well-kept beast ye've got. {pet} looks me in the eye an' doesnae flinch, an' that tells me all I need about its keeper." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, is it? The beasts have all turned tae look at ye, every one. I'd give a good deal tae know what they think they're seein'." },
+      text = "Ye're a druid, is it? The beasts have all turned tae look at ye, every one. I'd give a good deal tae know what they think they're seein'." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Ye'll want a stall, then, an' maybe a word about keepin' yer beast clear o' the aviary." },
+      text = "Ach, a hunter wi' a beast! Ye'll want a stall, then, an' maybe a word about keepin' yer beast clear o' the aviary." },
   },
 
   start = "hello",

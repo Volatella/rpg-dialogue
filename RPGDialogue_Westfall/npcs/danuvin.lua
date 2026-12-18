@@ -196,7 +196,7 @@ P:NPC {
           text = "Galiaan's sack of bandanas came through my hands on the way to Gryan, and I counted yours twice to be sure. That's honest militia work, and you'll find the patrols treat you as one of their own now." },
 
         { id = "h_druidx", when = { class = "DRUID" },
-          text = "A druid, is it? I've heard your kind can turn into bears. If that's true, I'd like a few for the coast road." },
+          text = "I've heard you druids can turn into bears. If that's true, I'd like a few for the coast road." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "My father died when the Horde's warlocks burned Stormwind, so don't expect a welcome. Say your piece, and be quick about it." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've patrolled like you mean it, whatever walks at your heel. I'll grant you that much and no more." },
         { id = "h_default", text = "Captain Danuvin, of the People's Militia. I organize the farmers who were too stubborn to leave, and stubborn makes good soldiers." },
@@ -213,7 +213,7 @@ P:NPC {
         { id = "h_soldier", when = { class = { "WARRIOR", "PALADIN" } },
           text = "You've had real training, I can see, and good. Half my lot learned to fight last spring, from me, with hoes." },
         { id = "h_drill", when = { metBefore = true }, text = "I drilled the new ones till they dropped, let them sleep, then drilled them again. By harvest they'll be soldiers, or else very tired farmers with sore feet and no sense of humour left." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! My recruits pray the way they fight, loudly and without much skill, so you'd be a help to them." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "My recruits pray the way they fight, loudly and without much skill, so you'd be a help to them." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman on Sentinel Hill. My farmers will stare, so let them. If your lightning drops gnolls, I'll count their paws the same as anyone's." },
       },
       again = {

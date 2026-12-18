@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to Astranaar, friend. The naga are fewer and the Sentinels speak well of you, and I am glad to see you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Ashenvale has troubles enough without more, so state your business and keep to the paths." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, have you? Ashenvale has troubles enough without more, so state your business and keep to the paths." },
     { id = "g_hello", text = "Welcome to Astranaar. Ashenvale is still beautiful, but it is not the peaceful place it once was." },
     { id = "g_zoram", when = { questActive = TODO_QUEST("The Zoram Strand") }, text = "The naga on the Zoram Strand grow bolder every week. Thin them, and bring me proof." },
     { id = "g_venom", when = { questActive = TODO_QUEST("Pridewings of Stonetalon") }, text = "The pridewings nest around Mirkfallon Lake in Stonetalon. Every venom sac you take is one less for an orc's blade." },
@@ -78,7 +78,7 @@ P:NPC {
         { id = "h_kayneth_before", when = { questBefore = TODO_QUEST("Kayneth Stillwind"), minLevel = 25 },
           text = "The druid Kayneth Stillwind has asked me for a report of all that's happening on our coast and in our forests. He fears a corruption is moving through Ashenvale, and he may be right." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. Then you'll understand that my work is mostly watching and waiting, and very little of it is shooting." },
+          text = "You carry a bow, so you'll understand that my work is mostly watching and waiting, and very little of it is shooting." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "You are a long way from your lines, and this is not a town that welcomes the Horde. State your business quickly, and then go." },
       },

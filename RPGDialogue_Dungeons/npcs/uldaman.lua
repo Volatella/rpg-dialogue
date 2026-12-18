@@ -13,7 +13,7 @@ P:NPC {
   notices = { "craft" },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found your way through the scorpids again. I'll admit I've started looking forward to your visits, which surprises me more than you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The scorpids have better manners than you, and I'd rather be talking to them." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back down my cave, are you? The scorpids have better manners than you, and I'd rather be talking to them." },
     { id = "g_default", text = "So you got past my scorpids. That's more than most manage, and I suppose it earns you a moment of my time." },
   },
   notice = {

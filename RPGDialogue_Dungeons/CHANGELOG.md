@@ -1,5 +1,8 @@
 # RPG Dialogue: Dungeons changelog
 
+## 1.16.0 (2026-12-18): Many Mouths
+- Class lines open in each NPC's own voice instead of 'A <class>.'
+
 ## 1.15.0 (2026-12-18): Loose Threads
 - Gated questions get their own answer instead of hijacking the plain one.
 

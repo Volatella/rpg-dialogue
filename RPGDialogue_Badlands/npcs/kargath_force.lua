@@ -263,7 +263,7 @@ P:NPC {
         { id = "h_pack_done", when = { questDone = TODO_QUEST("The Pack Mistress") },
           text = "You came back from Halycon's den with all your limbs and her mate's blood on you. I've known hunters who'd give a year of their lives for that kill." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and a careful one, I'd guess, if you've walked this far. Let me know when you're ready for the mountain's beasts; they're worth the trouble." },
+          text = "A careful hunter, I'd guess, if you've walked this far. Let me know when you're ready for the mountain's beasts; they're worth the trouble." },
       },
       again = {
         { id = "h_again", text = "Keep it low; sound carries strangely off these rocks." },
@@ -437,7 +437,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, it be my friend again! Come, sit wit' Razal'blade, mon, and tell me what the spirits threw at you dis time." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. De spirits keep sendin' you back to me, and I be thinkin' it's to test my patience." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look who de wind blow in, mon. De spirits keep sendin' you back to me, and I be thinkin' it's to test my patience." },
     { id = "g_default", text = "Ey, mon, you come lookin' for Razal'blade, or you just lost like the rest of us out here?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Kargath grows on you, mon, like a rash." },
   },
@@ -663,7 +663,7 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Let me see your shield arm; if it's not sore, you're not using it right." },
+      text = "So you fight up close. Let me see your shield arm; if it's not sore, you're not using it right." },
     { id = "n_small", cat = "race", when = { race = { "Troll", "Scourge" } },
       text = "You're thin. That's fine; you can stand behind me, and there's plenty of room back there." },
   },
@@ -868,7 +868,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Goretooth still won't let me go up the mountain, but when he does, I'm going with you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I don't need you to tell me I'm too young for the mountain, so don't start." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? I don't need you to tell me I'm too young for the mountain, so don't start." },
     { id = "g_default", text = "Another one come to look at the mountain? Look all you like; I'm the one who's going in it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Did you go up the mountain yet? I'll go with you, if Warlord Goretooth ever lets me." },
   },
@@ -879,7 +879,7 @@ P:NPC {
     { id = "n_young", cat = "level", when = { maxLevel = 34 },
       text = "You look about as green as I am, and they still let you walk the Badlands alone. I'll be telling Gargal about that." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
-      text = "A rogue! Show me how you hold your knife. No, really, I want to know." },
+      text = "Wait, you're a rogue, right? Show me how you hold your knife. No, really, I want to know." },
     { id = "n_vet", cat = "level", when = { minLevel = 55 },
       text = "You've been in the mountain already, haven't you? I can see it on your armour, all the scorch marks." },
   },
@@ -957,7 +957,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Amakkar, initiate, though not for long, if I get my chance. Every orc in Kargath has been inside that mountain but me, and I'm sick of hearing about it." },
         { id = "h_rogue", when = { class = "ROGUE" },
-          text = "A rogue! Teach me something, anything, so I can show Gargal I'm more than a mouth." },
+          text = "Oh, please, rogue! Teach me something, anything, so I can show Gargal I'm more than a mouth." },
       },
       again = {
         { id = "h_again", text = "Make it quick; Gargal says I talk too much, and he's watching." },

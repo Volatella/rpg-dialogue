@@ -24,7 +24,7 @@ P:NPC {
   },
   notice = {
     { id = "n_x1", cat = "craft", when = { class = "SHAMAN" },
-      text = "A shaman. Then the plants speak to you before I can, and I will only tell you their names." },
+      text = "The plants speak to a shaman before they speak to me, and I will only tell you their names." },
     { id = "n_x2", cat = "craft", when = { race = "Tauren" },
       text = "Your people have picked herbs since before mine had axes. I would hear what the plains taught you, if you have time." },
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
@@ -210,7 +210,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your gear is still dry, I see. You listen, and I like customers who listen." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy before the rot gets in, and before I lose my patience with you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hurry, then. Buy before the rot gets in, and before I lose my patience with you." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Come under the awning, out of the wet. Night rain is the worst here, because nothing dries until noon." },
     { id = "g_default", text = "Cloth and leather, dry as I can keep it. Buy it before the jungle eats it." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Did the jungle rot your last jerkin already? It does that." },
@@ -395,7 +395,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for water and bread, and I am glad, grunt. A traveller who comes back to my stall is one the jungle did not keep." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Take your water and go, and do not tell me it tastes of the river." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Thirsty again? Take your water and go, and do not tell me it tastes of the river." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "You travel at night? Then take water and bread now. Nothing I sell is worse than being lost and hungry in the dark." },
     { id = "g_default", text = "Food that keeps and water that won't make you sick. In this jungle, that is a rare thing, grunt." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Of course you are. The jungle makes everyone hungry." },
@@ -1310,7 +1310,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My favourite student, eyebrows and all! Come round the bench, pal; the green one's calmed down, and I think it likes you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Lessons by the hour, breakages by the item, and with you I'm keepin' a very close count." },
     { id = "g_default", text = "Don't touch that, or that either! Sorry, pal, it's a reflex. Jaxin Chong, alchemy, lessons by the hour and breakages by the item." },
-    { id = "g_2", when = { metBefore = true }, text = "You again! Good, good, you've still got both eyebrows, so something I said stuck." },
+    { id = "g_2", when = { metBefore = true }, text = "Back at the cauldron! Good, good, you've still got both eyebrows, so something I said stuck." },
     { id = "g_3", when = { profession = "Alchemy" }, text = "A practitioner, finally! Come round this side of the bench, friend, and mind the green one, it's in a mood." },
   },
   notice = {
@@ -2254,7 +2254,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Sit down, there's a bowl for you, and I made it with something other than boiled raptor for once." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. There's stew if you want it, but I've no time to chat, because the lads are hungry and the pot's still broken." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the fire? There's stew if you want it, but I've no time to chat, because the lads are hungry and the pot's still broken." },
     { id = "g_default", text = "Welcome to the Rebel Camp. If you're hungry, there's stew, and if you've eaten army stew before, you'll know not to ask what's in it." },
     { id = "g_2", when = { metBefore = true }, text = "Back again? There's a bowl for you, if you can face it." },
     { id = "g_3", when = { questActive = TODO_QUEST("Krazek's Cookery") }, text = "Any luck with Krazek? The lads have had boiled raptor three nights running, and the grumbling's getting organised." },

@@ -678,7 +678,7 @@ P:Views { topic = "mages", views = {
   { id = "craft", when = { class = "MAGE" }, text = "It's a craft like any other. What matters is what you do with it.", fx = { opinion = { mages = "craft" }, trait = { honest = 1 } }, replies = {
     { id = "a", text = "You've done some good with it, I'd guess, and I'll take you at your word. A smith's hammer kills too, if you swing it wrong.", fx = { affinity = 1 } },
     { id = "b", text = "A craft that turns a man into a sheep isn't like any craft I know, {class}. The cobbler down my street has never once done that." },
-    { id = "c", when = { disposition = { max = 34 } }, text = "That's what every mage says, {class}, right up until the curtains catch." },
+    { id = "c", when = { disposition = { max = 34 } }, text = "That's what every mage says, right up until the curtains catch." },
   } },
   { id = "serve", text = "Magic should feed the hungry and mend things, not gather dust in towers.", fx = { opinion = { mages = "serve" }, trait = { kind = 1 } }, replies = {
     { id = "a", text = "If more of them thought like you, I'd think better of them. A conjured loaf never hurt anybody who was starving.", fx = { affinity = 1 } },
@@ -855,7 +855,7 @@ P:Views { topic = "quel_dorei", views = {
 P:Views { topic = "shendralar", views = {
   { id = "w2_scholars", text = "Scholars who outlived their city deserve to be heard, not hunted.", fx = { opinion = { shendralar = "respect" }, trait = { curious = 1 }, align = { light = 1 } }, replies = {
     { id = "a", text = "Heard, aye, but heard carefully. What they kept alive in Eldre'Thalas they kept alive with something that's still screaming in the dark under it." },
-    { id = "b", when = { class = "MAGE" }, text = "Spoken like a mage. Mind the libraries of Dire Maul don't read you while you're reading them, {class}." },
+    { id = "b", when = { class = "MAGE" }, text = "Spoken like a mage. Mind the libraries of Dire Maul don't read you while you're reading them." },
   } },
   { id = "w2_parasites", text = "They fed a demon to keep their magic. They earned their ruin.", fx = { opinion = { shendralar = "condemn" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
     { id = "a", when = { race = "NightElf" }, text = "Spoken like a Sentinel. Shandris would agree with every word, and Scholar Runethorn would ask you to read one book before you judge.", fx = { affinity = 1 } },

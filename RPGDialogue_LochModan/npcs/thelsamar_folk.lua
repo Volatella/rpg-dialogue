@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.25 } },
       text = "Look at the state o' ye! Yer armour's in ribbons an' I'll wager the skin underneath isnae much better, so sit still an' let me look." },
     { id = "n_priest", cat = "priest", when = { class = "PRIEST" },
-      text = "A priest, eh? Ye'll mend a wound faster than me wi' a prayer, but I'll wager my poultice smells more honest." },
+      text = "Ye're a priest, eh? Ye'll mend a wound faster than me wi' a prayer, but I'll wager my poultice smells more honest." },
     { id = "n_kit", cat = "kit", when = { class = { "WARRIOR", "ROGUE" }, minLevel = 30 },
       text = "Ye've the scars o' someone who's been past the Badlands gate, I'd say. I can tell a gorge cut from a trogg bite at ten paces." },
   },
@@ -440,7 +440,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' that edge ye carry still looks good. I'll admit I'm a wee bit proud o' that." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Hand me the blade, an' save yer breath." },
     { id = "g_default", text = "Let me see yer weapon. No, dinnae tell me about it, just hand it over." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still carryin' that edge? I've seen worse, but no' this week." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at my anvil, are ye? Still carryin' that edge? I've seen worse, but no' this week." },
   },
 
   notice = {
@@ -449,7 +449,7 @@ P:NPC {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "Ye've let yer gear go tae ruin, an' I'll no' pretend I didnae notice. Morhan'll mend it, for he's the one wi' the anvil lit these days." },
     { id = "n_paladin", cat = "paladin", when = { class = "PALADIN" },
-      text = "A paladin, wi' a hammer on yer belt. I taught a human lad tae forge hammers once, an' he went off tae Ironforge an' made a name for himself." },
+      text = "Ye've a paladin's hammer on yer belt. I taught a human lad tae forge hammers once, an' he went off tae Ironforge an' made a name for himself." },
   },
 
   start = "hello",
@@ -514,7 +514,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I'm Bailor Stonehand. I was weaponsmith in Thelsamar before Morhan had his beard, an' I've let him have the forge now my shoulders have gone. I still know a good blade when one walks past, an' I still say so." },
         { id = "h_warrior", when = { class = "WARRIOR" },
-          text = "A warrior. Let me guess: ye've hacked troggs wi' that edge an' never once stopped tae hone it. I can see the nicks from here." },
+          text = "Warrior, let me guess: ye've hacked troggs wi' that edge an' never once stopped tae hone it. I can see the nicks from here." },
       },
       again = {
         { id = "h_again2", text = "I've nae forge tae mind, so ye may as well keep me company." },

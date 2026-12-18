@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Theramore needs people it can trust, and you've proven you're one of them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a garrison to run, so I'll thank you to state your business and be on your way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my gate? I've a garrison to run, so I'll thank you to state your business and be on your way." },
     { id = "g_hello", text = "State your business. I've a garrison to run and a marsh full of trouble to keep out of it." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "You're still looking into Hendel, I take it. I'd like to know what you find, all of it." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Missing Diplomat") }, text = "I've read the report about Hendel three times now. It reads worse every time." },
@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin. The Lady's guard could use a few more of your kind, if you ever tire of wandering." },
+      text = "The Lady's guard could use a few more paladins, if you ever tire of wandering." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
       text = "You carry yourself like a soldier. Whose army trained you, and why aren't you still in it?" },
     { id = "n_b1", cat = "race", when = { race = "Dwarf" },
@@ -216,7 +216,7 @@ P:NPC {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "Another gnome, out here in the swamp! Were you in Gnomeregan when it happened? No, don't answer, not yet, I'll get maudlin." },
     { id = "n_b1", cat = "class", when = { class = "MAGE" },
-      text = "A mage! Archmage Tervosh says engines are what people build when they can't cast, and I say spells are what people cast when they can't build." },
+      text = "Oh, you're a mage? Archmage Tervosh says engines are what people build when they can't cast, and I say spells are what people cast when they can't build." },
   },
 
   start = "hello",
@@ -384,7 +384,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, there ye are! Guns, powder, an' good advice, free today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Guns an' powder. Advice costs extra." },
     { id = "g_hello", text = "Guns, powder, an' a bit o' good advice. Two o' those cost money." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Let's see that rifle, {g:lad|lass}. Aye, it's been dragged through the marsh, I can smell it." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Let's see that rifle, {g:lad|lass}. Aye, it's been dragged through the marsh, I can smell it." },
   },
 
   notice = {

@@ -97,7 +97,7 @@ P:NPC {
         { id = "h_shaman", when = { class = "SHAMAN" },
           text = "A young shaman, standin' on my rock. You grow strong and your spirit endure like the earth, so maybe it be time you stand before the earth itself." },
         { id = "h_warrior", when = { class = "WARRIOR" },
-          text = "A warrior, with feet planted like a stubborn tree. The earth like that, mon, even if your sergeant tell you to move." },
+          text = "You plant your feet like a stubborn tree, warrior. The earth like that, mon, even if your sergeant tell you to move." },
       },
       again = {
         { id = "h_again", text = "De ground be in no hurry, mon, and neither be I." },

@@ -26,7 +26,7 @@ P:NPC {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "Is that a gun on yer back? Let's see it. No, I'll no' fire it, I only want tae smell the oil." },
     { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR" },
-      text = "A warrior! Get in close an' I'll shoot over yer shoulder, for that's the finest partnership in all o' Khaz Modan." },
+      text = "Fighter! Get in close an' I'll shoot over yer shoulder, for that's the finest partnership in all o' Khaz Modan." },
   },
 
   start = "hello",
@@ -203,7 +203,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, an' quieter than ever. I didnae hear ye at all, which I'll count a compliment." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there ye are, an' quieter than ever. I didnae hear ye at all, which I'll count a compliment." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Move along quietly, an' we'll get along fine." },
     { id = "g_default", text = "Stop there an' let me look at ye. Aye, ye'll do. Move along, but quietly." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I'd have heard ye comin', but ye've learned tae walk softer." },

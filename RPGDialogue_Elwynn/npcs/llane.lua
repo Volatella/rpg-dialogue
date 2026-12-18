@@ -130,9 +130,9 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "A warlock in my yard, and don't think I can't tell. Keep that creature off my training dummies, because they're hard enough to replace as it is." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock in my yard, and you know I can tell. I've seen what your kind calls up, so keep it off my dummies and away from my recruits." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. You've never let that creature near my recruits, and that counts for something here, even if it's not much." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, and you stand like someone who's never been knocked down by anything but weather. We'll see about that." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and your stance is wrong, spirits or not, so you'll be knocked down in my yard like everyone else. Then you'll get back up, and that's the whole lesson." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back in my yard. You've never let that creature near my recruits, and that counts for something here, even if it's not much." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Druid, you stand like someone who's never been knocked down by anything but weather. We'll see about that." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, your stance is wrong, spirits or not, so you'll be knocked down in my yard like everyone else. Then you'll get back up, and that's the whole lesson." },
       },
       again = {
         { id = "h_again", text = "Anything else, recruit? Ask while you stretch; you'll want the breath later." },

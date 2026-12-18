@@ -179,7 +179,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Watch your feet, friend, but you always do. Come, look at what's crawling today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch your feet, {class}. Some of what lives here bites, and some of it I'd let bite you." },
     { id = "g_default", text = "Watch your feet, {class}. Some of what lives around this pond is small, and all of it is under my protection." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You trod on nothing last time, so you may come closer." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, the careful one. You trod on nothing last time, so you may come closer." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
@@ -628,7 +628,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Walk with me, friend. I'll tell you what I've seen, since you listen well." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Walk with me if you want to talk. I'll keep it short. I've got work to do." },
     { id = "g_default", text = "Walk with me if you want to talk, {class}. A scout who stands still is only a guard." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Keep pace, then, and say what you came to say." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on my patrol, are you? Keep pace, then, and say what you came to say." },
   },
   notice = {
     { id = "n_rogue", cat = "stealth", when = { class = "ROGUE" },
@@ -946,7 +946,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! {name}! You are back within the walls, and Orgrimmar is louder for it! The Horde's fronts have missed you, warrior." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Horde needs strong arms, {class}, and lately yours have been nowhere I could see them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you show your face again. The Horde needs strong arms, {class}, and lately yours have been nowhere I could see them." },
     { id = "g_default", text = "You there, {class}! The Horde has need of strong arms, and I see two of them standing idle in front of me!" },
     { id = "g_back", when = { metBefore = true }, text = "Ha, {name}! You are back within the walls, so either the work is done or you have come for more of it!" },
     { id = "g_young", when = { maxLevel = 19 }, text = "Hail, young one! Grow strong in Durotar and the Barrens first, and then come and find me, because I will have a place to send you." },

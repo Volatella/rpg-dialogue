@@ -15,11 +15,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I find I'm glad of it. You've the look of one who's earned a seat at my fire, so take it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Sit, {name}, sit; I find I'm glad of the company. You've the look of one who's earned a seat at my fire, so take it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What do you want? There is nothing here worth the walk, and I've no patience left for those who waste my day." },
     { id = "g_prej1", when = { prejudiced = true }, text = "A Forsaken. I spent years behind a human fence in this valley, and some of the faces walking around the Undercity now used to stand on the other side of it." },
     { id = "g_prej2", when = { prejudiced = true }, text = "You smell of cellars, dead one. Say what you came to say, and don't come any closer than that post." },
-    { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You again, dead one. I've stopped looking for a guard's face under yours, which is something, and you can thank your own patience for it." },
+    { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "The dead one returns. I've stopped looking for a guard's face under yours, which is something, and you can thank your own patience for it." },
     { id = "g_default", text = "What do you want? There is nothing here worth the walk, unless you came for the flies." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Guile of the Raptor") }, metBefore = true }, text = "You again. Still hoping to find something in me worth saving?" },
     { id = "g_better", when = { questDone = TODO_QUEST("Guile of the Raptor") }, text = "Ah, you. Sit, if you like. I find I can stand company again, some days." },
@@ -163,11 +163,11 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_shamancl", when = { class = "SHAMAN" },
-          text = "A shaman. Thrall stood in this very camp the night Doomhammer fell, already speaking with the spirits, and I was here to see it, though they have never once answered me." },
+          text = "So the spirits sent me a shaman. Thrall stood in this very camp the night Doomhammer fell, already speaking with the spirits, and I was here to see it, though they have never once answered me." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } },
-          text = "A priest. Tor'gan sends healers and shamans and baubles, and none of them mend what was broken in this camp, so pray if you must, but not for me." },
+          text = "Another healer. Tor'gan sends healers and shamans and baubles, and none of them mend what was broken in this camp, so pray if you must, but not for me." },
         { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } },
-          text = "A mage. Doomhammer had little use for spell-throwers, and neither did the guards who kept us here, so I don't know what to make of you, and I'm too tired to try." },
+          text = "You stink of spellwork, mage. Doomhammer had little use for spell-throwers, and neither did the guards who kept us here, so I don't know what to make of you, and I'm too tired to try." },
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Guile of the Raptor") } }, key = true,
           text = "I am Gor'mul. I was chained in this very camp, and I saw the Warchief come for us in his black armor with his hammer raised, and I saw a coward on a horse put a lance through his back. Tor'gan the shaman keeps telling me to hope, so tell me what use hope is after a thing like that." },
         { id = "h_amulet", when = { questActive = TODO_QUEST("Raising Spirits") },
@@ -331,7 +331,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman, mon! The elements walk with you, I can feel it from here, and they be glad to find another of us in this hard place." },
+      text = "Ah, one of the totem, mon! The elements walk with you, I can feel it from here, and they be glad to find another of us in this hard place." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear blood, like mine. The Witherbark down the hill be no cousins of ours, so don't you go feelin' sorry for them." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
@@ -404,9 +404,9 @@ P:NPC {
           text = "You carry somethin' the spirits don't like, {class}, and they be whisperin' about it in my ear like gossips. Sit down, and let them have a good look." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" },
           text = "Mage fire be hot and quick, {class}, and Tor'gan's fire be slow and patient. Both burn, mon, they just burn different things." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior, mon. The spirits like a warrior who know why he fight, and they don't much like one who only know how." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Listen, warrior mon. The spirits like a warrior who know why he fight, and they don't much like one who only know how." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "You walk so soft the spirits almost miss you, {class}, and that be a rare thing. Come sit, and don't worry, Tor'gan don't tell nobody what the spirits whisper about a quiet one." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, come to Hammerfall! You speak to the Light or the loa or the shadow, and Tor'gan speak to the spirits, but we both be in the business of mendin' what's broken." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Tor'gan be glad a priest come to Hammerfall! You speak to the Light or the loa or the shadow, and Tor'gan speak to the spirits, but we both be in the business of mendin' what's broken." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken, mon. The spirits whisper about your kind, and they can't decide whether you be a wonder or a wound, so maybe you tell me which." },
       },
       again = {
@@ -587,7 +587,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" },
-          text = "A druid, on the very day the bones turned up a bear's tooth. I do not believe in chance, tauren, and I would not advise you to either." },
+          text = "You come wearing the wild, druid, on the very day the bones turned up a bear's tooth. I do not believe in chance, tauren, and I would not advise you to either." },
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("The Real Threat") } }, key = true,
           text = "I am Korin, wife of Drum Fel. He leads Hammerfall and I read the auguries for it, as the old clan seers did before the demon blood, and lately the auguries say things I cannot tell him, of an ogre called Or'Kalar and a trap laid for my husband." },
         { id = "h_threat", tags = { "news" }, when = { questActive = TODO_QUEST("The Real Threat") },
@@ -601,10 +601,10 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" },
           text = "The bones went black when you walked in, {class}, and they only do that for death or demons. I hope for your sake it is demons." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" },
-          text = "A mage reads the world in lines and numbers, {class}, and I read it in smoke and bone. I wonder sometimes which of us sees further." },
+          text = "A mage reads the world in lines and numbers, and I read it in smoke and bone. I wonder sometimes which of us sees further." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "Keep your voice down, {class}. The auguries speak of a knife in the dark, and I would sooner it were yours than the Witherbark's." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter. The stones spoke of tracks in the ruins of Stromgarde last night, and I wonder now if they meant yours." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Listen, hunter. The stones spoke of tracks in the ruins of Stromgarde last night, and I wonder now if they meant yours." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. The auguries never spoke of you, which troubles me more than anything they did say, because I thought I had seen every shape the future could take." },
         { id = "h_dd_syndicate", when = { killed = { name = "Syndicate", min = 30 } },
           text = "The bones speak of a great many Syndicate deaths, and they speak your name beside them. Whatever those humans were calling up at Northfold, they have fewer hands to call with now." },
@@ -809,9 +809,9 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_shamancl", when = { class = "SHAMAN" },
-          text = "A shaman. Then you'll know what I mean when I say the Highland winds have opinions, and today they're not in a forgiving mood." },
+          text = "You talk to the spirits, so you'll know what I mean when I say the Highland winds have opinions, and today they're not in a forgiving mood." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } },
-          text = "A priest. My riders never used to pray before a flight over the Highlands, but some of them have started, and I've stopped laughing at them." },
+          text = "Here's something for a priest's ears. My riders never used to pray before a flight over the Highlands, but some of them have started, and I've stopped laughing at them." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } },
           text = "Wind riders hate the smell of demons, warlock, so send yours back where it came from before you mount, or you'll be flying sideways the whole way to Tarren Mill." },
         { id = "h_default", key = true,
@@ -819,10 +819,10 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Night flights over the Highlands are cold but quiet. The Witherbark can't aim what they can't see." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" },
-          text = "A mage who flies, {class}? Good, for your teleports don't reach the Hinterlands, and my wind riders do." },
+          text = "A mage who flies? Good, for your teleports don't reach the Hinterlands, and my wind riders do." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "Sneak up on a wind rider and you'll lose a hand, {class}. They smell fear and mischief equally well, and you've a whiff of both." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. Climb on with your armour if you must, but the winds off Thoradin's Wall don't care how brave you are, and they've tipped heavier riders than you." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Climb on, warrior, with your armour if you must, but the winds off Thoradin's Wall don't care how brave you are, and they've tipped heavier riders than you." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A tauren druid. You could fly yourself if you wanted, I've heard, but I'll take your coin all the same." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. The wind riders shy away from most of your people, but they let you near, and I've learned to trust their noses more than my own eyes." },
         { id = "h_dd_falling", when = { deathCause = "falling" },

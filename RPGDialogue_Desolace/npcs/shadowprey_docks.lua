@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "Darkspear blood. Den you know de sea gives and de sea takes, and you know a troll don't forget who took from him." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Ask de water spirits where me crew be, will you? Dey don't answer me, and I stopped askin'." },
+      text = "You talk to da spirits, so ask de water ones where me crew be, will you? Dey don't answer me, and I stopped askin'." },
     { id = "n_naga", cat = "deeds", when = { killed = { name = "Slitherblade", min = 19 } },
       text = "You smell of naga blood, mon, and I never smelled nothin' sweeter." },
   },
@@ -419,7 +419,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Flying again, friend? The wind is good for you today. It usually is." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Flying? Pay. The wind does not care for you today, and nor do I." },
     { id = "g_default", text = "Flying, {class}? The sea wind is good for it today." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The riders are rested; they'll take you wherever you're bound." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The riders are rested; they'll take you wherever you're bound." },
     { id = "g_away", when = { away = 14 }, text = "{away} since you last flew from here. The riders have kept the sky warm for you." },
   },
 

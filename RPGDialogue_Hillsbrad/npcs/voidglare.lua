@@ -16,10 +16,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You have legs and a brain, which puts you ahead of most of my assistants. Come in." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my errand-runner, and welcome. You have legs and a brain, which puts you ahead of most of my assistants. Come in." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Yes? Be brief, for I am in the middle of something considerably more interesting than you, as I always am when you call." },
     { id = "g_default", text = "Yes? Be brief, for I am in the middle of something considerably more interesting than you." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good; I have errands, and you have legs." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, I see. Good; I have errands, and you have legs." },
     { id = "g_away", when = { away = 14 }, text = "Back after {away}, and Dalaran has not crumbled in your absence, much to my disappointment. What have you brought me?" },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have become rather more capable. I suppose I should take some credit for that." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The Mill speaks well of you, which is unusual for the Mill. Don't let it go to your head; heads are hard to replace here." },
@@ -29,9 +29,9 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "arcane", when = { class = "MAGE", faction = "Horde" },
-      text = "A mage. You'll understand, then, what it is to know there's a library behind a wall and not be allowed to read it." },
+      text = "You'll understand, as a mage, what it is to know there's a library behind a wall and not be allowed to read it." },
     { id = "n_lock", cat = "class", when = { class = "WARLOCK", faction = "Horde" },
-      text = "A warlock. The Kirin Tor would have burned you once, and now they've had a demon flatten their city. Irony is wasted on wizards." },
+      text = "The Kirin Tor would have burned a warlock once, and now they've had a demon flatten their city. Irony is wasted on wizards." },
   },
 
   start = "hello",
@@ -226,7 +226,7 @@ P:NPC {
 
   notice = {
     { id = "n_arcane", cat = "arcane", when = { class = "MAGE", faction = "Horde" },
-      text = "A mage. If you've ever bound an elemental yourself, I have a great many questions and the Magus has even more." },
+      text = "If you've ever bound an elemental yourself, mage, I have a great many questions and the Magus has even more." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "The elementals had their way with you, I see. Earth hits hard, and it doesn't apologise." },
   },

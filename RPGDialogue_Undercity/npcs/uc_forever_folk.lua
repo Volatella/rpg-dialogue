@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you again, and the canal's in a good mood today. It gave me a ring this morning, and I think it was for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the edge, the canal's in a foul temper today, and so am I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back by the water? Mind the edge, the canal's in a foul temper today, and so am I." },
     { id = "g_default", text = "Mind the edge, the water's thicker than it looks, and it doesn't give back what it takes, not to anyone but me." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you again. I found a spoon this morning, a good silver one, so the canal's in a generous mood." },
   },
@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_living", cat = "race", when = { race = { "Orc", "Tauren", "Troll" } },
       text = "Don't put your hands in the water, living one. It doesn't bother me, because there's nothing left in me for it to spoil, but you'd come out greener than you went in." },
     { id = "n_rogue", cat = "rogue", when = { class = "ROGUE" },
-      text = "A rogue. If you've dropped anything into my canal on purpose, I've probably found it, and I don't ask questions about knives." },
+      text = "Rogue, eh? If you've dropped anything into my canal on purpose, I've probably found it, and I don't ask questions about knives." },
     { id = "n_fisher", cat = "profession", when = { profession = "Fishing" },
       text = "That's a fishing pole on your back. Don't cast it here, please, because the only thing that bites in this water is the water." },
   },
@@ -181,7 +181,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come and watch me seal these, if you like; you're better company than the carters, and they're not bad company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand clear of the staves and speak while I work, because I've casks to seal and no time to stop." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my bench? Stand clear of the staves and speak while I work, because I've casks to seal and no time to stop." },
     { id = "g_default", text = "Stand clear of the staves, if you please, they're green and they spring when you least want them to." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I've three casks to seal before the carts go up to Brill, so talk while I work." },
   },
@@ -325,10 +325,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Walk with me, friend; the ring goes faster when you're beside me, and I've lost count of how many times I've said so." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Walk if you want to talk, but I'll not slow down for you, and I'd prefer you didn't keep up." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My walking companion returns! Walk with me, friend; the ring goes faster when you're beside me, and I've lost count of how many times I've said so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still following me about? Walk if you want to talk, but I'll not slow down for you, and I'd prefer you didn't keep up." },
     { id = "g_default", text = "Walk with me if you want to talk, because I don't stop, not for long." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. That's twice round the ring for me since I last saw you, or two hundred times, I lose count." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, hello. That's twice round the ring for me since I last saw you, or two hundred times, I lose count." },
   },
 
   notice = {
@@ -478,7 +478,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back! I've a new pattern for a wool reagent bag, and I'd like your thoughts before Victor sees it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to ask after my brother, I'd rather you bought something and went." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the counter? If you've come to ask after my brother, I'd rather you bought something and went." },
     { id = "g_default", text = "Patterns for reagent bags, linen and wool, and every one tested by my own hand before I'd sell it." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another pattern, or have you come to tell me the last one worked? I do like hearing that." },
   },
@@ -634,7 +634,7 @@ P:NPC {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
       text = "A fellow mage. Come and stand with me, so Rakkamar's outnumbered for once." },
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
-      text = "A warlock. Rakkamar will be pleased, and I'll hear about it for a week. Do me a kindness and tell him one thing that went badly for you, just for balance." },
+      text = "Oh, another warlock. Rakkamar will be pleased, and I'll hear about it for a week. Do me a kindness and tell him one thing that went badly for you, just for balance." },
   },
 
   start = "hello",
@@ -775,16 +775,16 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. I find I do not mind your company, which is more than I can say for anyone else in this hall. Speak." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. I find I do not mind your company, which is more than I can say for anyone else in this hall. Speak." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak, then, and make it brief. My patience is no better than my memory, and both are poor." },
     { id = "g_default", text = "If Faith sent you over to ask me my old name, the answer is the same as it was yesterday." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Speak, then, and make it worth the interruption." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to interrupt me? Speak, then, and make it worth the interruption." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "You have the smell of the circle on you. Stand here a moment, then, since you may actually have something to say." },
   },
 
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
-      text = "A warlock. Good, someone in this quarter who understands that power comes from somewhere, and that the somewhere is rarely pleasant." },
+      text = "A warlock? Good, someone in this quarter who understands that power comes from somewhere, and that the somewhere is rarely pleasant." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN", race = "Scourge" },
       text = "One of the Light-burned. I don't understand your kind, and I don't intend to, but the Dark Lady allows you, so I'll keep my opinions behind my teeth." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
@@ -935,9 +935,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you! Walk with me; I've a delivery to make, but I always like the company when it's yours." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a delivery to make, and I'd rather make it alone, so be brief if you must speak." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to slow me down? I've a delivery to make, and I'd rather make it alone, so be brief if you must speak." },
     { id = "g_default", text = "Excuse me, I've a delivery for the Royal Quarter, so walk with me if you need something." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I'm on the same errand as last time, and the time before, so talk while I walk." },
+    { id = "g_back", when = { metBefore = true }, text = "Same errand, same road. I'm on it again, like last time and the time before, so talk while I walk." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "You've an apothecary's stains on your fingers. Then you'll know better than to ask what I'm carrying." },
   },
 
@@ -947,7 +947,7 @@ P:NPC {
     { id = "n_living", cat = "race", when = { race = { "Orc", "Tauren", "Troll" } },
       text = "The apothecaries are always glad to see the living, you know. I'd be a little careful about how glad, if I were you." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Father Lankester sends sealed notes up the same stair, now and then, and they're the only ones that don't make my hands feel odd." },
+      text = "You're a priest. Father Lankester sends sealed notes up the same stair, now and then, and they're the only ones that don't make my hands feel odd." },
   },
 
   start = "hello",
@@ -1246,7 +1246,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. I don't mind you, actually, which is unusual. You've never once doubted my greatness, and I've noticed." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't step in the chalk, and don't think I've forgotten your face, because it's on the list." },
     { id = "g_default", text = "Don't step in the chalk. If you scuff that circle I'll have to draw it again, and I'll remember your face while I do it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The imps have been fed, the circles drawn, and I'm still not a master, in case you were wondering." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to check on my progress? The imps have been fed, the circles drawn, and I'm still not a master, in case you were wondering." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Oh, wonderful, another one who's already been given a demon. Mind the chalk, and try not to look so pleased with yourself." },
   },
 
@@ -1398,10 +1398,10 @@ P:NPC {
     third = "{name} met Captain Truman in the Ruins of Lordaeron, who still waits at his post for Grand Marshal Garithos.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, soldier, and standing straight! Any word from the Grand Marshal? I knew I could count on you to bring it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Any word of the Grand Marshal? No? Then stop wasting my time, because there is still a war to be won." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Soldier, you're back, and standing straight! Any word from the Grand Marshal? I knew I could count on you to bring it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Report, soldier. Any word of the Grand Marshal? No? Then stop wasting my time, because there is still a war to be won." },
     { id = "g_default", text = "What do you want? Can't you see there is a war to be won?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Any word of the Grand Marshal, or have you only come to waste my time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back at last, soldier. Any word of the Grand Marshal, or have you only come to waste my time?" },
     { id = "g_human", when = { race = "Human" }, text = "A soldier of Lordaeron, or near enough! Stand straight, {g:man|woman}, the Grand Marshal could return at any moment." },
   },
   notice = {
@@ -1545,10 +1545,10 @@ P:NPC {
     third = "{name} spoke with Deelio, a Forsaken who walks the Magic Quarter of the Undercity.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and keeping pace better than ever. Come on, there's another lap before the bank." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the run, and keeping pace better than ever. Come on, there's another lap before the bank." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Walk on the other side of the ring today; I don't stop, but I can certainly speed up." },
     { id = "g_default", text = "Walk with me if you want to talk, because I don't stop." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I've been round twice since we last spoke, if you're counting." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey there. I've been round twice since we last spoke, if you're counting." },
   },
   start = "hello",
   nodes = {

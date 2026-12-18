@@ -46,9 +46,9 @@ P:NPC {
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("A New Threat"), days = 3 } },
           text = "That's done the trick fer now, an' by Magni's beard, I'm grateful. But if it's like this all over Dun Morogh, we've trouble ahead of us." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin, eh? The Light's welcome in Coldridge, though I'd settle fer a strong arm under it." },
+          text = "Ye've brought the Light wi' ye, have ye? The Light's welcome in Coldridge, though I'd settle fer a strong arm under it." },
         { id = "h_warrior", when = { class = "WARRIOR" },
-          text = "A warrior, an' just the sort I need. Pick up an axe, lift it high, an' bring it down on a trogg." },
+          text = "Ye've a fighter's arms, an' that's the sort I need. Pick up an axe, lift it high, an' bring it down on a trogg." },
       },
       again = {
         { id = "h_again", text = "Say yer piece quick, for they could come back any night." },

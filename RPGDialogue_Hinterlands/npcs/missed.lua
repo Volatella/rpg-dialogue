@@ -150,7 +150,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are again! Come in, an' tell me ye ate what I sold ye this time, because I'll know if ye didnae." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy yer supplies an' be on yer way east, an' don't come complainin' tae me if ye run short." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Short on supplies already, are ye? Buy what ye need an' be on yer way east, an' don't come complainin' tae me if ye run short." },
     { id = "g_default", text = "Welcome tae Aerie Peak! Ye'll be wantin' supplies before ye go east, an' ye'll take more than ye think ye need, because I'll see tae it." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are again! Did ye eat what I sold ye, or did ye carry it about like a keepsake?" },
   },

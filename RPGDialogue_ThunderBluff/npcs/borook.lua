@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well, well. You came all de way up again, mon. What you want this time?" },
     { id = "g_default", text = "Well, well. You come all de way up this rock to fight for the Horde on the Darkspear Islands, mon, or just to look at a troll?" },
     { id = "g_low", when = { maxLevel = 29 }, text = "Sorry, {class}, but you not ready for de islands yet. Go and get a few more fights behind you, then climb back up here, mon." },
-    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "You again. Good, mon, de islands need you more than Borook needs the company, but he'll take both." },
+    { id = "g_back", when = { metBefore = true, minLevel = 30 }, text = "Ah, it be you. Good, mon, de islands need you more than Borook needs the company, but he'll take both." },
     { id = "g_tb", when = { reputation = { faction = "Darkspear Trolls", min = "honored" } }, text = "Vol'jin's people speak well of you, mon. Then come and fight for the place we came from." },
   },
 

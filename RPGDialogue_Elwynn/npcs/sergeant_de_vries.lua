@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! Come in, come in; I've a cask open for someone the lads actually like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Have your drink and go; morale's better when you're not standing in it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the bar? Have your drink and go; morale's better when you're not standing in it." },
     { id = "g_cask", text = "Come in, come in! Something to wet your throat? Morale's my job, and thirst is the enemy of morale." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I knew you'd miss the place; nobody leaves Westbrook for good." },
     { id = "g_apple", when = { questActive = TODO_QUEST("An Apple Treat") }, text = "You're fetching those apples for the lads' treat, then? Don't let me keep you from it." },

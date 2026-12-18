@@ -59,7 +59,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" },
           text = "A dwarf, and from under the mountain by the look of you, so you know the stone isn't silent, whatever the priests say. Sit down, and I'll tell you what I heard it say to me." },
         { id = "h_lock", when = { class = "WARLOCK" },
-          text = "A warlock, and I've met your kind in the cult, where they'd bargain with anything that answered. Keep your little friend back from me and we'll get along." },
+          text = "Warlock, I've met your kind in the cult, where they'd bargain with anything that answered. Keep your little friend back from me and we'll get along." },
       },
       again = {
         { id = "h_again", text = "Quickly, {g:lad|lass}, before the stone starts humming again!" },

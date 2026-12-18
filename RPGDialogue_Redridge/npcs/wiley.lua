@@ -134,7 +134,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_druidx", when = { class = "DRUID" },
-          text = "A druid. Don't turn into anything in my presence; I've seen enough strange things this year." },
+          text = "Don't turn into anything in my presence; I've seen enough strange things this year." },
         { id = "h_default", text = "They call me Wiley the Black, some of them, and some call me worse. I sit in this corner and I know things, and I don't tell them to just anybody, only to Gryan Stoutmantle, because I owe him a favor." },
         { id = "h_defias", key = true, tags = { "news" }, when = { questActive = TODO_QUEST("The Defias Brotherhood") },
           text = "Gryan did me a favor once, the kind you don't repay with coin. So I pay him in what I know about the Brotherhood, and you'd best listen close." },
@@ -144,13 +144,13 @@ P:NPC {
           text = "Clever mouth. I like a clever mouth, but Gryan doesn't; Gryan likes manners, and that's why he needs me." },
         { id = "h_price", when = { metBefore = true }, text = "You're back, good. I've heard three new things since yesterday, and one of them's even true; guess which." },
         { id = "h_cold", when = { disposition = { max = 34 } },
-          text = "You again. I don't sell to people I don't like, and you've been working hard to make the list." },
+          text = "You're in my light again. I don't sell to people I don't like, and you've been working hard to make the list." },
         { id = "h_canal", when = { origin = "human_canal_pickpocket" },
           text = "Canal rat, aren't you. I can tell by the way you came in, with your back to the wall and one eye on the purses, and I'll thank you to keep your hands where I can see them." },
-        { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior. You walked in like you were looking for something to hit, so I'll save you the trouble: it's not me." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter. That beast of yours is in my light as well, and it's bigger than you, so I'll let it stay." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. If you're here to save me, you're standing in my light, and I'm not for saving." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You walked in like the law, and that's twice as bad as walking in like a warrior." },
+        { id = "h_warcl", when = { class = "WARRIOR" }, text = "You walked in like you were looking for something to hit, so I'll save you the trouble: it's not me." },
+        { id = "h_huntcl", when = { class = "HUNTER" }, text = "That beast of yours is in my light as well, and it's bigger than you, so I'll let it stay." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "If you're here to save me, you're standing in my light, and I'm not for saving." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You walked in like the law, and that's twice as bad as walking in like a warrior." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're in my light, shaman. I'll share what I know only if you deserve it." },
       },
       again = {

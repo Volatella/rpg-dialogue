@@ -337,9 +337,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, good day to you. You've always shown proper manners at this door, and I've marked it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You may pass, since the door is open to all, but I've marked your manners and found them wanting." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day, though I use the phrase loosely. You may pass, since the door is open to all, but I've marked your manners and found them wanting." },
     { id = "g_default", text = "Good day to you. You may approach, provided you remember your manners while you do it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and you greeted me properly this time, which I shall count as progress." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, and you greeted me properly this time, which I shall count as progress." },
   },
   notice = {
     { id = "n_soldier", cat = "soldier", when = { class = { "WARRIOR", "PALADIN" } },

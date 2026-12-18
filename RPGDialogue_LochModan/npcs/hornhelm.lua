@@ -86,9 +86,9 @@ P:NPC {
         { id = "h_gnome", when = { race = "Gnome" },
           text = "A gnome! The League could use a clever head at the dig, for Ironband's machines break about as often as his temper does." },
         { id = "h_mage", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage. Don't touch the powder kegs, if ye please; I've had one apprentice too many who thought a wee spark would help." },
+          text = "Mage, mind yerself. Don't touch the powder kegs, if ye please; I've had one apprentice too many who thought a wee spark would help." },
         { id = "h_rogue", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue, eh? Then ye'll know how powder walks off a cart wi' nobody seein' it go, an' I'd like tae hear yer opinion." },
+          text = "Quick fingers, eh? Then ye'll know how powder walks off a cart wi' nobody seein' it go, an' I'd like tae hear yer opinion." },
       },
       again = {
         { id = "h_again", text = "I've a letter tae Ironforge half written, but it'll keep. What's yer next question?" },

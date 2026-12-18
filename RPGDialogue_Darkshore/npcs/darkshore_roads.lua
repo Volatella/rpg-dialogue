@@ -29,7 +29,7 @@ P:NPC {
 
   notice = {
     { id = "n_pala", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin! Then you're one of Delgren's sort, and I could weep for the help. Light be with you, as he taught me to say." },
+      text = "Light be praised, you're one of Delgren's sort, and I could weep for the help. Light be with you, as he taught me to say." },
     { id = "n_stealth", cat = "stealth", when = { stealthed = true },
       text = "I didn't hear you come, and I've been listening for days. The cultists won't hear you either, which is the best news I've had all week." },
   },
@@ -246,7 +246,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the ruins, and still in one piece! I'm glad, {class}; you've more nerve than I had, and I'll admit it freely." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're headed for the ruins, go, and if not, keep to the road; I've a watch to keep." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on my stretch of road. If you're headed for the ruins, go, and if not, keep to the road; I've a watch to keep." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Fall of Ameth'Aran") } }, text = "Hold a moment on the road, {class}. You're headed toward Ameth'Aran, and I'd like a word before you go." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Fall of Ameth'Aran") }, metBefore = true }, text = "Back from the ruins, or still working up the nerve? I'll not judge either way." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") },
@@ -275,7 +275,7 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") },
           text = "A city that wanted more magic than the world could give it, and was given more than it could hold. I'll be thinking on that through a long watch, I suspect." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage, walking toward Ameth'Aran. I hope you're going there to learn what not to do, {class}, because the ruins teach that lesson very well." },
+          text = "So a mage walks toward Ameth'Aran. I hope you're going there to learn what not to do, because the ruins teach that lesson very well." },
         { id = "h_human", when = { race = "Human" },
           text = "A human on the Ameth'Aran road. Your people have lost two kingdoms to fire in the last thirty years, so forgive me if I walk beside you to the ruins and not behind." },
         { id = "h_dwarf", when = { race = "Dwarf" },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! I look at Sarkoth's claw every morning and think of you, and dat always make de wound ache a little less." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Mind de blood on de mat, and don't take too long, because I got little patience left for talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on Hana'zua's mat, mon? Mind de blood on it, and don't take too long, because I got little patience left for talk." },
     { id = "g_mat", text = "Mind the blood on the mat, mon. Most of it be mine, and I'd like to keep the rest." },
     { id = "g_active", when = { questActive = TODO_QUEST("Sarkoth") }, text = "The plateau be south of here, and Sarkoth be the big one with the cracked claw. You can't miss him, mon." },
     { id = "g_done", when = { questDone = TODO_QUEST("Sarkoth") }, text = "Sarkoth's claw hang by my mat now, and I look at it every time the wound ache." },
@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, eh? Then you know better than I did that you watch the tail, not the claw." },
+      text = "You watch the tail, hunter, not the claw, and you'll know that better than I did." },
     { id = "n_weary", cat = "weary", when = { resSick = true },
       text = "You look like the spirit healer just sent you back, mon. Sit by me, then, and we be two fools together." },
   },

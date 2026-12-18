@@ -181,7 +181,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again. Good. The riders trust you, fog or no fog. Where to?" },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Back at the roost. Good. The riders trust you, fog or no fog. Where to?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Fog's thick. Pay, and don't fall off." },
     { id = "g_hello", text = "Fog's thick today, but the riders know the way. Where to?" },
     { id = "g_back", when = { metBefore = true }, text = "Still alive? Good. The marsh hasn't got you yet." },

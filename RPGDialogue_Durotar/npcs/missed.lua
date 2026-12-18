@@ -24,7 +24,7 @@ P:NPC {
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { class = "HUNTER" },
-      text = "A hunter! Please keep your beast clear of my basket, because the little ones in it frighten easily, and one of them bites back." },
+      text = "Please keep your beast clear of my basket, hunter, because the little ones in it frighten easily, and one of them bites back." },
   },
   start = "hello",
   nodes = {
@@ -168,7 +168,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep walking, and don't stare." },
     { id = "g_default", text = "Keep walking, {class}, and don't stare. I've had worse than this and so has the other side." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "A priest, and not before time. I won't ask for it twice, but I wouldn't turn away your help either." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I'm still standing, in case you came to check." },
+    { id = "g_back", when = { metBefore = true }, text = "Lok'tar. I'm still standing, in case you came to check." },
   },
   notice = {
     { id = "n_healer", cat = "class", when = { class = { "SHAMAN", "DRUID" } },

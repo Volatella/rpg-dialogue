@@ -18,10 +18,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still alive. Good; you're the only one who came looking for a prisoner instead of loot, and I remember that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down, and keep your business short, because I've a grudge to nurse and no time for yours." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive, I see, and back for more. Good; you're the only one who came looking for a prisoner instead of loot, and I remember that." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hsst, you. Keep your voice down, and keep your business short, because I've a grudge to nurse and no time for yours." },
     { id = "g_cell", text = "Keep your voice down. The dogs upstairs have better ears than manners, and I've only just stopped listening to them." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Either you like this keep, or you've a grudge against it as long as mine." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in Shadowfang? Either you like this keep, or you've a grudge against it as long as mine." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Deathstalkers in Shadowfang") }, text = "Hadrec sent you, didn't he? I can tell, because you came looking for a prisoner instead of for loot." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the keep hasn't changed one stone. The worgen don't redecorate." },
   },
@@ -41,7 +41,7 @@ P:NPC {
         { id = "h_quest", when = { questActive = TODO_QUEST("Deathstalkers in Shadowfang") },
           text = "High Executor Hadrec sent two of us into this keep, and you've found the one who could still answer. I'm sorry to say the other is out in the courtyard, and he won't be answering anyone." },
         { id = "h_rogue", when = { class = "ROGUE" },
-          text = "A rogue, good. I can open the courtyard door for you, but there are things past it that a careful blade will handle better than a loud one." },
+          text = "You're a rogue, good. I can open the courtyard door for you, but there are things past it that a careful blade will handle better than a loud one." },
         { id = "h_cleared", when = { cleared = "Shadowfang Keep" },
           text = "You've been to the top of this keep before, I can tell, because you don't look at the stairs the way the new ones do. Arugal keeps coming back, it seems, so we keep going up." },
         { id = "h_tauren", when = { race = "Tauren" },
@@ -250,7 +250,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! You can't know how good it is to see the proper robes, even dusty ones, after a month of claws and howling." },
+      text = "Mage robes, at last! You can't know how good it is to see the proper robes, even dusty ones, after a month of claws and howling." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome, all this way from the mountains? I had several gnomish colleagues in Dalaran, and they were always the first to the library and the last to leave it." },
   },
@@ -261,7 +261,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Sorcerer Ashcrombe, of Dalaran, and you've no idea how pleased I am to say so to somebody. The worgen brute Rethilgore kept me in here, and if he's dead, I can open the courtyard door for you with very little fuss." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage, and come to rescue me, which my old masters would find very funny indeed. I'm Ashcrombe, of Dalaran, and I can open the courtyard door with a word, if you'll give me a moment to remember it." },
+          text = "You're a mage, and come to rescue me, which my old masters would find very funny indeed. I'm Ashcrombe, of Dalaran, and I can open the courtyard door with a word, if you'll give me a moment to remember it." },
         { id = "h_paladin", when = { class = { "PALADIN", "PRIEST" } },
           text = "A servant of the Light, here, in this house of all houses! I'm Ashcrombe, of Dalaran, and I'll open the courtyard door for you, but please keep that Light close, because you're going to need it upstairs." },
         { id = "h_hammer", when = { questActive = TODO_QUEST("The Test of Righteousness") },

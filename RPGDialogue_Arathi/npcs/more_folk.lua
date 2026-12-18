@@ -230,10 +230,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Wonderful, wonderful, I've recalibrated the goggles three times since you left, and I've been longing to show you the results." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, you're back! Wonderful, wonderful, I've recalibrated the goggles three times since you left, and I've been longing to show you the results." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the wires, please, and please don't touch the coil, which is only very nearly stable, as you know." },
     { id = "g_default", text = "Ah, hello! Mind the wires, please; that coil is very nearly stable." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Good, good, I've recalibrated twice since you left, so everything should only explode a little." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, my favourite test subject! Good, good, I've recalibrated twice since you left, so everything should only explode a little." },
     { id = "g_goggles", when = { questActive = TODO_QUEST("Sunken Treasure") }, text = "How are the goggles working? Adjustments can be made if necessary, and I'll need them back when you're done." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "A fellow gnome! Oh, you've no idea how nice it is to talk to someone who knows what a flux regulator is." },
   },
@@ -1251,7 +1251,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren at my fire. Your people know the worth of a clean kill, and I will not serve you kodo, so do not look at me like that." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Bring your kills to a butcher before the sun spoils them, because half the meat in these hills is wasted by warriors who skin like children." },
+      text = "Listen, hunter. Bring your kills to a butcher before the sun spoils them, because half the meat in these hills is wasted by warriors who skin like children." },
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
       text = "You carry a cook's knife. Hold it like a weapon and it will serve you like one." },
     { id = "n_hunger", cat = "hunger", when = { durability = { max = 0.25 } },
@@ -1457,12 +1457,12 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. I saved the good cuts, the ones with fat on them. For you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hungry one back. I saved the good cuts, the ones with fat on them. For you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy meat, or go. I have no words for you today." },
     { id = "g_default", text = "Meat. You want some, or not?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Still hungry? Good. Buy." },
     { id = "g_forsaken", when = { race = "Scourge" }, text = "The dead buy meat too, I have learned. I do not ask what for." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Good, then you know what a clean kill is worth, and you will not argue about the price." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "You hunt. Good, then you know what a clean kill is worth, and you will not argue about the price." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Late for buying meat, but the block is still wet, so choose." },
   },
 
@@ -1633,9 +1633,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite salvager! Sit down, pal, the logs are dry and the books are balanced, and that's all on your account." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Watch the ledger, pal, and watch your boots, because the last time you were here, it cost me a fresh bottle of ink." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's the ink-spiller. Watch the ledger, pal, and watch your boots, because the last time you were here, it cost me a fresh bottle of ink." },
     { id = "g_default", text = "Whoa, whoa, watch the ledger, pal, the ink's still wet and it's the only dry thing I own." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Good, good, I was just adding up what this whole mess has cost us, and I could use the distraction." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, {name}! Good, good, I was just adding up what this whole mess has cost us, and I could use the distraction." },
     { id = "g_active", when = { questActive = TODO_QUEST("Deep Sea Salvage") }, text = "Got my charts and logs yet, friend? Every tide they sit down there is a tide somebody else could find them." },
     { id = "g_done", when = { questDone = TODO_QUEST("Deep Sea Salvage") }, text = "There's my favourite salvager! The logs are drying nicely, and I've stopped dreaming about the plank." },
   },
@@ -2051,7 +2051,7 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "That's a skinning knife worn thin with honing. You'll have found the raptors up here, then, and their hides are worth the trouble." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. If you take a beast up here, take the hide off it too, because I hate to see the buzzards get good leather." },
+      text = "You've a hunter's eye, so hear me. If you take a beast up here, take the hide off it too, because I hate to see the buzzards get good leather." },
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "That's a fine animal, and I mean that as a man who admires them alive as well. {pet} needn't look at my racks like that." },
   },
@@ -2700,7 +2700,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look, do not touch, and do not insult my bows by haggling." },
     { id = "g_default", text = "Bows and arrows. Every one is strung by my hand and shot by my hand before it is sold." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Has the string held? Show me." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Good. Let me see how you hold a bow before I sell you one." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Hunter, eh? Let me see how you hold a bow before I sell you one." },
   },
 
   notice = {

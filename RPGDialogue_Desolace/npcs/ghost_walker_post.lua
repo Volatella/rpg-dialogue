@@ -472,7 +472,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. The braves speak well of you. I have the good thread saved, and I'll give you the clan price." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Trade goods. Prices are on the tags. I'll buy clean hides. That is all." },
     { id = "g_default", text = "Trade goods, {class}. Thread, vials, salt and dye, and I buy hides if they're clean." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good; you paid without haggling last time, and I remember that." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, the one who pays fair. Good; you paid without haggling last time, and I remember that." },
   },
 
   notice = {

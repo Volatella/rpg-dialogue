@@ -22,7 +22,7 @@ P:NPC {
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, and far from any grove. Then you and I are the only two in this mountain who miss the sound of leaves." },
+      text = "You are a druid, and far from any grove. Then you and I are the only two in this mountain who miss the sound of leaves." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "One of the mountain's own children. Your people have been courteous to me, {g:master|mistress} dwarf, in their loud fashion." },
   },

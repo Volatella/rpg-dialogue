@@ -114,7 +114,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Sit by the door, if you would, because Farley gets nervous when the cellar folk come up for supper." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, sit by the door, if you would, because Farley gets nervous when the cellar folk come up for supper." },
         { id = "h_default", text = "I'm Melika. Farley talks to the guests and I feed them, so what do you need?" },
         { id = "h_rest", tags = { "news" }, when = { questRecent = { TODO_QUEST("Rest and Relaxation"), days = 1 } },
           text = "Falkhaan sent you down the road? He sends all the tired ones here. Farley gets the thanks and I get the dishes." },
@@ -135,11 +135,11 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Mind the bench, rogue, because I polish it every morning and I can tell when someone's been crouching behind it." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage. Zaldimar's upstairs, if you're after him, and he'll want his supper sent up, so take it with you if you're going." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You'll want a hot meal and a bath, I expect, and I'll give you the meal; the bath you'll find yourself." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. If that animal's coming in, it eats in the yard; I won't have it under the tables begging." },
+          text = "Mage, are you? Zaldimar's upstairs, if you're after him, and he'll want his supper sent up, so take it with you if you're going." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Long road, warrior? You'll want a hot meal and a bath, I expect, and I'll give you the meal; the bath you'll find yourself." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "That your beast, hunter? If that animal's coming in, it eats in the yard; I won't have it under the tables begging." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've come up from the cellar, by the chill on you. Your sort eat at odd hours, so I'll keep a bowl back, but don't bring anything to my table that doesn't eat stew." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. You look like you've walked a long way. Sit down; I'll find you a quiet table." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, you look like you've walked a long way. Sit down; I'll find you a quiet table." },
       },
       again = {
         { id = "h_again", text = "Quick, the stew won't stir itself." },

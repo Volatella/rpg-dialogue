@@ -18,9 +18,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend, and my armor held, by the look of you. Good; I like it when my work comes home in one piece." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak up over the anvils and say what you need, because I've no time to stand about." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Among the anvils again? Speak up over them and say what you need, because I've no time to stand about." },
     { id = "g_hi", text = "Speak up, friend; the anvils don't stop for visitors, not even for the Earth Mother herself." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Did my armor hold, or have you come to complain?" },
+    { id = "g_back", when = { metBefore = true }, text = "On your feet still, I see. Did my armor hold, or have you come to complain?" },
     { id = "g_shield", when = { questActive = TODO_QUEST("The Black Shield") }, text = "Krog sent you up from Brackenwall with a shield? Let me see it, then, and hold it to the light." },
     { id = "g_shield_done", when = { questDone = TODO_QUEST("The Black Shield") }, text = "Has Krog found out who burned that inn in Dustwallow yet? I still think about that shield, which is more than I do about most I make." },
   },
@@ -40,7 +40,7 @@ P:NPC {
         { id = "h_shield", when = { questActive = TODO_QUEST("The Black Shield") },
           text = "Let me see that. Yes, this is a shield that I made, the rivets give it away. As for who carried it, I make so many shields and so much armor that I can't keep track of where any one of them goes." },
         { id = "h_war", when = { class = "WARRIOR" },
-          text = "A warrior, good, you'll know what a shield is worth. I'm Mosarn, and I've made more of them than I could count, though I could tell you about every one that ever came back broken." },
+          text = "You'll know, warrior, what a shield is worth. I'm Mosarn, and I've made more of them than I could count, though I could tell you about every one that ever came back broken." },
       },
       again = {
         { id = "h_again", text = "I have a quench going, and hot iron is less patient than a kodo. Speak." },
@@ -1275,7 +1275,7 @@ P:NPC {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "You're one of the Cenarion folk, aren't you? I can always tell; you look at the ground the way I do." },
     { id = "n_herbal", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! Do the spirits ever tell you where the herbs are? I've always wanted to ask one." },
+      text = "Shaman, do the spirits ever tell you where the herbs are? I've always wanted to ask one." },
   },
   start = "hello",
   nodes = {

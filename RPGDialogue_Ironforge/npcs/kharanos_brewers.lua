@@ -268,7 +268,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you. I'll grant ye're the only one who comes down here wi' a kind word, so ye can stay a while, but dinnae touch the barrels." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Ye've no' got a mug, an' ye're no' family, so tell me quick why I shouldnae throw ye back up the stair." },
     { id = "g_default", text = "Hmph. Who let ye down here? This cellar's family only, an' I don't recall ye bein' family." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Ye've not got a mug on ye, have ye? No? Then what good are ye?" },
+    { id = "g_back", when = { metBefore = true }, text = "Down the stair again, are ye? Ye've not got a mug on ye, have ye? No? Then what good are ye?" },
   },
 
   notice = {
@@ -691,7 +691,7 @@ P:NPC {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome! Were you in the city when it happened? No, don't tell me, everybody was somewhere, and everybody has a story, and I can't hear them all and still work." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Razzle says we shouldn't need a priest for science, but I say a little extra help never hurt a cure, so you're welcome here." },
+      text = "You're a priest, then. Razzle says we shouldn't need a priest for science, but I say a little extra help never hurt a cure, so you're welcome here." },
   },
 
   start = "hello",
@@ -913,7 +913,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Shelby Stoneflint, stable master o' Kharanos. I keep hunters' beasts warm an' fed while their masters go off an' get themselves bitten, an' I've never yet lost a beast to the cold." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, an' with a beast at yer heel. Leave it with me whenever ye need, for the snow's hard on paws an' I've a warm stall an' a bucket o' boar scraps." },
+          text = "Ye've a beast at yer heel, so ye'll be a hunter. Leave it with me whenever ye need, for the snow's hard on paws an' I've a warm stall an' a bucket o' boar scraps." },
       },
       again = {
         { id = "h_again", text = "Anythin' else? The ram wants his supper." },

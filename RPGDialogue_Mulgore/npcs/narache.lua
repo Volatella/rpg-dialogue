@@ -423,7 +423,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and ready to hunt, I hope! The Earth Mother sends good prey to good hunters, and I'd share mine with you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to hunt, hunt, and if you've come to talk, I've little enough time for it today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on the hunting grounds? If you've come to hunt, hunt, and if you've come to talk, I've little enough time for it today." },
     { id = "g_hunt", text = "You've come to hunt? Good, because Mulgore is full of things that need hunting, and the Earth Mother feeds those who work for it." },
     { id = "g_back", when = { metBefore = true }, text = "Ready for more? The hunt doesn't rest, and neither should we." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and the hunt carried on without you, so you've a lot of catching up to do. Are you ready?" },
@@ -433,7 +433,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid! There's a note waiting for you from your trainer. The wild has been asking for you." },
+      text = "There's a note waiting for you from your trainer, druid. The wild has been asking for you." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "A hunter? Then you already know the first lesson: be patient, and then don't be." },
     { id = "n_lock_armor", cat = "lock_armor", when = { class = "WARLOCK", aura = { 687, 696, 706, 1086, 11733, 11734, 11735 } },
@@ -516,11 +516,11 @@ P:NPC {
           text = "The quilboar breed battleboars in a pen to the south. Thin them, and the next raid on this camp comes on foot." },
         { id = "h_note", when = { questActive = TODO_QUEST("Verdant Note") },
           text = "Your trainer wants you, so go; the Hawkwind will still be here." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! Good, because the hunt goes better when the wind is on our side, and you can ask it nicely." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Good, a shaman, because the hunt goes better when the wind is on our side, and you can ask it nicely." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. You'll be facing the Rite of Strength, then, because every brave of Narache must prove themselves before they go down to Bloodhoof." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! Narache's hunts come home with plenty of scratches, so stay close, because I'd rather lead a hunt with a healer than without one." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Narache's hunts come home with plenty of scratches, priest, so stay close, because I'd rather lead a hunt with a healer than without one." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue! You'd make a fine scout for my hunts, if you can keep up." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage! Can you light a fire without flint? My hunters would trade a lot for that." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "Can you light a fire without flint, mage? My hunters would trade a lot for that." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "My father would want me to send you away; he's been staring at your shadow since you came in. I'd rather see what you can do." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Battleboar", min = 20 } }, text = "You've been thinning out the battleboars, and the hunters say the plains around the camp are safer for it. I'll make a hunter of you yet, whatever you call yourself." },
         { id = "h_narache", when = { origin = "tauren_narache_hunter" }, text = "Ha, the mesa hunter's calf! Your mother let me carry her spears once when I was small, and I dropped them all in the creek, so I've been trying to outhunt her ever since." },

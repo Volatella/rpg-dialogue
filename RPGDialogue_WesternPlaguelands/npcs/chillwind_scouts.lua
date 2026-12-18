@@ -15,10 +15,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Your face is one of the few I'm glad to see twice in Chillwind, and I mean that." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back alive, and welcome. Your face is one of the few I'm glad to see twice in Chillwind, and I mean that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep your voice down, and keep your distance. I remember faces, and yours is one I'd rather not see again." },
     { id = "g_default", text = "Keep your voice down and your back to the camp, if you would. I'd rather the whole of Chillwind didn't know my business." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good; I remember faces, and yours is one of the few I don't mind seeing twice." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Good; I remember faces, and yours is one of the few I don't mind seeing twice." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Eastern Plagues") }, text = "Marris Stead, in the Eastern Plaguelands, west of the road. Bring me what's left of my people, and watch the treeline." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from your own lines, and I'm not the one you want to be seen talking to. Make it quick." },
   },
@@ -196,7 +196,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, wi' a bow that's seen use. Ye'll want tae hear what I'm after, then." },
+      text = "That bow o' yours has seen use, hunter. Ye'll want tae hear what I'm after, then." },
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
       text = "An engineer! If ye ever see a Scarlet gun that looks too good for them, I'd like tae hear about it." },
   },

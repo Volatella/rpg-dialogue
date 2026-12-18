@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, traveller, and welcome. Lord Barov's peace holds, so pass freely, and good day to you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt. I remember you, traveller, and I'll be watching you closely while you're in Caer Darrow." },
     { id = "g_default", text = "Halt, in the name of Lord Barov! State your business in Caer Darrow, traveller." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, traveller. Strange, I can't remember the last time anyone came twice." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, traveller? Strange, I can't remember the last time anyone came twice." },
   },
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
@@ -178,7 +178,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend! Stand by me awhile; she's quiet today, and I'd like the company while I watch the water." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand well clear of my gun, and I mean well clear, because I don't trust you near the powder." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my battery? Stand well clear of my gun, and I mean well clear, because I don't trust you near the powder." },
     { id = "g_default", text = "Stand clear of the gun, friend! She's loaded and she's touchy, and so am I." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Stand clear, same as before, and keep your torch away from the powder." },
   },
@@ -314,13 +314,13 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, traveller! My steed tossed her head when she saw you, and she's a good judge of folk." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand aside from the road, traveller, because I'll not slow for you twice." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Make way! Stand aside from the road, traveller, because I'll not slow for you twice." },
     { id = "g_default", text = "Whoa, steady there! You came up so quiet, traveller, I nearly rode you down." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, traveller! Have you come to ride with me, or just to stare?" },
+    { id = "g_back", when = { metBefore = true }, text = "Well met again, traveller! Have you come to ride with me, or just to stare?" },
   },
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin! I always dreamed of riding with the Silver Hand, and Lord Barov said one day I might." },
+      text = "I always dreamed of riding with the Silver Hand, paladin, and Lord Barov said one day I might." },
   },
   start = "hello",
   nodes = {
@@ -946,12 +946,12 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite spectator. Brother Malach's students are bleeding nicely today, so do come closer and enjoy it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I keep the somethings the students hit, and I've been wondering whether you'd do as one." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my favourite volunteer. I keep the somethings the students hit, and I've been wondering whether you'd do as one." },
     { id = "g_default", text = "Come to watch the sparring, have you? Brother Malach's students need something to hit, and I keep the somethings." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. You do enjoy a show, don't you?" },
   },
   notice = {
-    { id = "n_warrior", cat = "class", when = { class = "WARRIOR" }, text = "A warrior. I could bring you out something with teeth, if you've a mind to practise." },
+    { id = "n_warrior", cat = "class", when = { class = "WARRIOR" }, text = "I could bring you out something with teeth, warrior, if you've a mind to practise." },
   },
   start = "hello",
   nodes = {

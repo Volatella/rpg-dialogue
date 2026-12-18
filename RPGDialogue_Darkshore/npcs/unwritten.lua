@@ -675,7 +675,7 @@ P:NPC {
     { id = "g_default", text = "Ishnu-alah. Welcome to Auberdine. Mind the docks; the boards are slick after rain." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The shore has been quiet, which only makes me more careful." },
     { id = "yg_0", when = { race = "Human" }, text = "Ishnu-alah, human. The Menethil boat brings your kind more often lately. Mind the slick boards." },
-    { id = "yg_1", when = { class = "HUNTER" }, text = "A hunter. Keep your beast off the pier, please; the fishermen have complained twice this week." },
+    { id = "yg_1", when = { class = "HUNTER" }, text = "Hunter, a request. Keep your beast off the pier, please; the fishermen have complained twice this week." },
   },
   start = "hello",
   nodes = {

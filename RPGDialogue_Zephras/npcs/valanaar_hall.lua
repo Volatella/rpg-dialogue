@@ -237,7 +237,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a warrior I'm glad to see! Feet apart and chin down, and come tell me what you've learned out there." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand properly when you walk into my hall, and say what you want." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shoulders back. Stand properly when you walk into my hall, and say what you want." },
     { id = "g_default", text = "Feet apart, chin down. That's how you walk into my hall." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "There's a warrior. Come to learn something, or come to show off?" },
     { id = "g_bulwark", tags = { "news" }, when = { questActive = TODO_QUEST("The Skybreaker Bulwark") }, text = "You know what I asked of you. Don't make me ask twice." },
@@ -624,7 +624,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, and I'm glad of it. Sit, if you like; I'm still not getting up, but I'll talk all you want." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm in no shape for company, so say what you need and let a wounded man rest." },
     { id = "g_default", text = "<Alvarion winces as he turns his head toward you, bandages showing under his shirt.>" },
-    { id = "g_again", when = { metBefore = true }, text = "You again, and no, I'm not getting up." },
+    { id = "g_again", when = { metBefore = true }, text = "Afternoon, and no, I'm not getting up." },
     { id = "g_news", tags = { "news" }, when = { questActive = TODO_QUEST("Deliver the News") }, text = "You've come from the orchard? From Aamelia? Tell me, quickly." },
   },
 
@@ -772,7 +772,7 @@ P:NPC {
     },
     xpriest = {
       lines = {
-        { id = "xp_default", text = "A priest. The only priests I ever knew wore grey and served Lorthuna, so you'll understand why I flinched. But you've a kind face, and Melasa says I'll take any help I can get, so go on, pray if you like; it can't hurt more than the bandits did." },
+        { id = "xp_default", text = "You serve the Light, then? The only priests I ever knew wore grey and served Lorthuna, so you'll understand why I flinched. But you've a kind face, and Melasa says I'll take any help I can get, so go on, pray if you like; it can't hurt more than the bandits did." },
       },
       choices = {
         { text = "(Pray over his wounds.)", next = "BACK", fx = { affinity = 3, trait = { pious = 1 } } },
@@ -805,7 +805,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back, and walking on your own. Sit, and let's see what you've learned since." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll teach you, since nobody should bleed for want of knowing, but I'll not chat." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Cut yourself again? I'll teach you, since nobody should bleed for want of knowing, but I'll not chat." },
     { id = "g_default", text = "Gale's greetings. Are you hurt, or here to learn?" },
     { id = "g_hurt", when = { durability = { max = 0.20 } }, text = "Winds above, you look like you've rolled down a hill. Sit." },
   },
@@ -996,7 +996,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my diligent student returns. I have prepared today's lesson with you particularly in mind." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I am bound by duty to instruct you, though not, I think, to enjoy it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, it is you once more. I am bound by duty to instruct you, though not, I think, to enjoy it." },
     { id = "g_default", text = "Winds' tidings. If you have come to learn, you have come to the right hall." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Ah, a student. Good, the High Order can never have too many." },
   },
@@ -1142,7 +1142,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back with all your fingers. That tells me you listened about the pick." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll show you where to swing, and then you can show yourself the door." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for another lesson. I'll show you where to swing, and then you can show yourself the door." },
     { id = "g_default", text = "Gale's greetings. You'll want a pick, I expect, and a lesson in where not to swing it." },
   },
 
@@ -1672,7 +1672,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Wipe your feet and come in; I've a hide curing that I think would suit you very well." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Wipe your feet, buy what you need, and leave the hides alone." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the floor! Wipe your feet, buy what you need, and leave the hides alone." },
     { id = "g_default", text = "Gale's greetings. Wipe your feet; the hides are drying." },
   },
 
@@ -1680,7 +1680,7 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = { "Skinning" } },
       text = "You skin, I see. Then you know a ragged cut ruins a hide, so please tell me you've stopped making them." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. If you bring me clean hides, we'll get along very well." },
+      text = "You hunt? If you bring me clean hides, we'll get along very well." },
   },
 
   start = "hello",

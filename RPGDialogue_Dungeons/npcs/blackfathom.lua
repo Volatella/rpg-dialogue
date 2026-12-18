@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_elf", cat = "race", when = { race = "NightElf" },
       text = "One of the Kaldorei, here in the halls our people raised to Elune. It grieves me that you must see them like this." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Then you can feel it too, the cold that sits under the old prayers to Elune." },
+      text = "You're a priest, so you can feel it too, the cold that sits under the old prayers to Elune." },
   },
 
   start = "hello",

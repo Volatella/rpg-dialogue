@@ -372,7 +372,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Speak, friend. Krog's trail can wait a moment for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Speak quickly. Mud does not hold a print for long." },
     { id = "g_default", text = "Speak quickly, {class}. Krog has given me a trail, and mud does not hold a print for long." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I have not left yet, but I will not be here much longer." },
+    { id = "g_back", when = { metBefore = true }, text = "You return. I have not left yet, but I will not be here much longer." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
@@ -552,7 +552,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. All right. You're one of the few I trust. Come closer." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "That's close enough! Who sent you? Speak quickly." },
     { id = "g_default", text = "That's close enough, {class}! Tell me who sent you, and tell me quickly, because I've had a bad month and I'm not in a trusting mood." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Nobody followed you this time either, I hope, or we'll both regret it." },
+    { id = "g_back", when = { metBefore = true }, text = "Quick, get off the path. Nobody followed you this time either, I hope, or we'll both regret it." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde! Easy, now, easy. I've no love for Theramore either these days, so there's no call for either of us to do anything hasty." },
   },
   notice = {

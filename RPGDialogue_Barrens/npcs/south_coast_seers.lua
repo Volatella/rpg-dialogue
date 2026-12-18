@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "You're battered, {class}, and salt water will sting those cuts. Wash them anyway, because it heals as well as it hurts." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, and you smell of the moonwells. Greta Mosshoof is an old friend of mine, if you've walked in Felwood." },
+      text = "You smell of the moonwells, druid. Greta Mosshoof is an old friend of mine, if you've walked in Felwood." },
   },
 
   start = "hello",
@@ -164,7 +164,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Quiet, {class}, and come stand by me. The water is calm today, and I'd sooner share it with you than anyone else on this coast." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep still and keep quiet; the beasts in this water can tell a careless hunter from a mile off." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Keep still and keep quiet; the beasts in this water can tell a careless hunter from a mile off." },
     { id = "g_hi", text = "Quiet, {class}. Look at the water, there, past the rocks, and tell me what you see." },
     { id = "g_jorn", when = { questActive = TODO_QUEST("Mahren Skyseer") }, text = "My brother sent you, did he? Then you've earned Jorn's respect, and you have mine as well." },
   },

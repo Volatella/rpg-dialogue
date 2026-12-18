@@ -333,7 +333,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Blood of my blood, you have come back to the tables! Sit and eat, {class}, because I kept the best of the roast for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The tables are open to all during the festival, so eat if you must, but do not expect much talk from me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the festival tables? They are open to all, so eat if you must, but do not expect much talk from me." },
     { id = "g_default", text = "Throm-ka, {class}. It is the time of the Harvest Festival, so sit and eat before you tell me your business." },
     { id = "g_orc", when = { race = "Orc" }, text = "Blood of my blood, come and eat. Our people went hungry for so many years that a full table is a kind of victory, and it should be shared." },
     { id = "g_back", when = { metBefore = true }, text = "You've returned to the tables, and you're welcome at them. The feast lasts as long as the festival does." },

@@ -42,7 +42,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Umbranse, and some call me the Spiritspeaker, which is a grand name for a man who listens carefully. The dead are everywhere in Winterspring, Highborne mostly, from the old days, and if you know how to ask, they will talk until dawn." },
         { id = "h_priest", when = { class = "PRIEST" },
-          text = "A priest! Your sort usually wants the dead sent onward, and I usually want them to stay a little longer and talk. I hope we can be friends regardless." },
+          text = "Priests usually want the dead sent onward, and I usually want them to stay a little longer and talk. I hope we can be friends regardless." },
       },
       again = {
         { id = "h_again", text = "Something more you'd like to know? I've tea, if you're cold." },
@@ -365,7 +365,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My dear friend, you've returned! Splendid, splendid, the road is never quite so pleasant without your company, I assure you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. Good morning, I suppose, though I confess my smile grows a little tired when I see your face." },
     { id = "g_default", text = "Good morning, good morning! Splendid weather for it, whatever it is you are out here doing." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! I do so enjoy a familiar face on a lonely road, and yours is very familiar now." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, my friend from the road! I do so enjoy a familiar face on a lonely road, and yours is very familiar now." },
     { id = "g_hunter_stave", when = { class = "HUNTER", questActive = TODO_QUEST("Stave of the Ancients") }, text = "Ah, a hunter, and alone, too. How very brave, and how very convenient." },
   },
 

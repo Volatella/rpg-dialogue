@@ -335,7 +335,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I heard you on the first step, which tells me you weren't trying to be quiet, and I'm not sure that's a compliment." },
     { id = "g_default", text = "You're standing in my light, and there isn't much of it down here to begin with. Were you after the shopkeeper, or did you just want to look at a gnome?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "I didn't hear you until the third step, which is better than most. Come in, then, and keep your hands where I can admire them." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I'd say I'm surprised, but I saw you coming down the tunnel." },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? I'd say I'm surprised, but I saw you coming down the tunnel." },
   },
   notice = {
     { id = "n_stealth", cat = "stealth", when = { class = "ROGUE", maxLevel = 15 },
@@ -411,7 +411,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something else? I'm in no hurry, as you can see." },
         { id = "h_again2", text = "I'm only counting the spins." },
-        { id = "h_again_x0", when = { class = "ROGUE" }, text = "You again. I heard you on the second step this time. You're getting better." },
+        { id = "h_again_x0", when = { class = "ROGUE" }, text = "Ah, there you are. I heard you on the second step this time. You're getting better." },
       },
       choices = {
         { text = "You handle that knife well.", next = "knife" },
@@ -503,7 +503,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "pet", when = { class = "HUNTER" },
-      text = "A hunter! Before ye ask, no, ye cannae tame him, an' he'd be offended if ye tried." },
+      text = "Ye've a hunter's eye on him! Before ye ask, no, ye cannae tame him, an' he'd be offended if ye tried." },
     { id = "n_human", cat = "class", when = { race = "Human" },
       text = "Ye're from the coast, are ye? Then ye'll have met his big cousins on some beach, an' I'll thank ye no' tae hold it against him." },
   },

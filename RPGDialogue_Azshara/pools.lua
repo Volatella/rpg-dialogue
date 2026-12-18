@@ -24,7 +24,7 @@ P:Pool {
   },
   lines = {
     { id = "yl_orc", when = { race = "Orc" }, text = "An orc, at Talrendis Point. Loh'atu's peace holds you, but do not cut so much as a twig here. These trees remember Ashenvale." },
-    { id = "yl_druid", when = { class = "DRUID" }, text = "A druid. The Cenarion Circle sends too few of you to this coast. The land here is sick with old magic, and it remembers being whole." },
+    { id = "yl_druid", when = { class = "DRUID" }, text = "Elune be thanked, a druid. The Cenarion Circle sends too few of you to this coast. The land here is sick with old magic, and it remembers being whole." },
     { id = "l_default", text = "This coast was Zin-Azshari once, before the Well's destruction drowned it. We guard what's left so that nothing worse than the Highborne's ghosts walks out of it." },
     { id = "l_satyr", text = "The Haldarr satyr were our kin once, and that is the reason we never stop hunting them, so don't ask us to pity them." },
   },

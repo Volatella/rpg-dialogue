@@ -28,7 +28,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. I see it in how you stand, half turned toward the trees, and I stood that way once." },
+      text = "You are a hunter; I see it in how you stand, half turned toward the trees, and I stood that way once." },
     { id = "n_harpy", cat = "trophy", when = { killed = { name = "Northspring", min = 15 } },
       text = "There are harpy feathers on your boots, black ones. Sit, and tell me how many." },
   },

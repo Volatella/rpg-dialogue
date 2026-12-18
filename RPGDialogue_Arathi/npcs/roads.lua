@@ -13,10 +13,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it. Keep low, but come and sit; Kinelory's been pacing, and I'd rather talk to you than watch her." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Down, down, keep your head below the ridge. I'm glad you've come; sit, for Kinelory's been pacing, and I'd rather talk to you than watch her." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep low, please. The orcs at Go'Shek don't look up often, and I'd rather they didn't look up because of you." },
     { id = "g_watch", text = "Keep low, please. The orcs at Go'Shek don't look up often, but when they do, they look up here." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, good. Kinelory, my partner, has been pacing, and I'd like someone else to talk to." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, good. Kinelory, my partner, has been pacing, and I'd like someone else to talk to." },
   },
 
   notice = {
@@ -151,21 +151,21 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, of all the things to come up this ridge! Keep your voice down, {class}, and if the wind tells you anything about that farm down there, tell me first." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, keep low! If the Forsaken really are brewing plague down at Go'Shek Farm, we'll want someone who knows the Light when it's all over, so please don't get yourself spotted." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, of all the things to come up this ridge! Keep your voice down, and if the wind tells you anything about that farm down there, tell me first." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Keep low, priest! If the Forsaken really are brewing plague down at Go'Shek Farm, we'll want someone who knows the Light when it's all over, so please don't get yourself spotted." },
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid! Could you not slip into Go'Shek Farm as a cat and see what the Forsaken are hiding? Kinelory would sleep easier, and so would I." },
+          text = "Druid, could you not slip into Go'Shek Farm as a cat and see what the Forsaken are hiding? Kinelory would sleep easier, and so would I." },
         { id = "h_default", key = true,
           text = "Quae, and that nervous one by the tree is Kinelory. We work for Phin Odelic in Southshore, and we've been watching Go'Shek Farm longer than either of us likes." },
         { id = "h_phin", tags = { "news" }, when = { questActive = TODO_QUEST("Hints of a New Plague?") },
           text = "Phin sent you? Light bless that worried man. Tell him we're alive, and tell him he was right, because the Forsaken are sending something to that farm." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage, {class}? Then maybe you can read the courier's papers, for I can't make out half of it, and the half I can, I don't like." },
+          text = "Are you truly a {class}? Then maybe you can read the courier's papers, for I can't make out half of it, and the half I can, I don't like." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You've a quiet way of standing, {class}, and Phin would like the look of you. Sit down, and keep your head below the ridge." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, keep low, please, because armour flashes in the sun and the orcs at Go'Shek notice anything that flashes." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, good. Your eyes are probably better than mine, so tell me what you see moving down at Go'Shek Farm, and keep your voice down." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Keep that hammer low and that shine lower, {class}, because the orcs down at Go'Shek Farm would spot holy light from the other side of the Highlands." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Keep low, please, warrior, because armour flashes in the sun and the orcs at Go'Shek notice anything that flashes." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, good. Your eyes are probably better than mine, so tell me what you see moving down at Go'Shek Farm, and keep your voice down." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Keep that hammer low and that shine lower, {class}, because the orcs down at Go'Shek Farm would spot holy light from the other side of the Highlands." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Keep low, and keep whatever trails you lower, friend, because the last thing Kinelory needs is to turn round and see something with horns behind her." },
       },
       choices = {
@@ -341,7 +341,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Oh, and a dwarven one, that's, well, that's wonderful, {class}, and if you could ask the wind to slow that Forsaken courier down, I'd be terribly grateful." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Oh, a dwarven shaman, that's, well, that's wonderful, and if you could ask the wind to slow that Forsaken courier down, I'd be terribly grateful." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Oh, a priest, that's, well, that's a comfort, because if I'm going after that Forsaken courier I'd rather someone said a prayer over me first, just in case it goes the way Quae thinks it will." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Oh, thank the Light, because I've been working up my courage to go after that courier for days, and I'd find it all much easier with someone in plate walking beside me." },
         { id = "h_default", key = true,
@@ -354,7 +354,7 @@ P:NPC {
           text = "Oh, you're quiet, {class}, quieter than me by a mile, and I've been practising all week so the courier won't hear me coming." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Oh, a hunter, that's, well, that's very good, because you can shoot the courier's guards from a distance, and then I won't have to see them coming." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Oh, a druid! I'm terribly sorry, I'm a bit nervous, but you seem like the sort of person who could find a Forsaken courier without being seen." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Oh, that's, well, that's very good, {class}, because Phin studied at Dalaran and he always said a mage is worth a whole patrol, though I suspect he meant himself." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Oh, you do magic! That's, well, that's very good, {class}, because Phin studied at Dalaran and he always said a mage is worth a whole patrol, though I suspect he meant himself." },
       },
       choices = {
         { text = "I'll take the loud part. Stealth was never my way.", next = "warrior", when = { class = "WARRIOR" } },
@@ -547,18 +547,18 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid, by my notes! Do your kind take an interest in kobolds, I wonder, or only in creatures that don't steal candles?" },
+          text = "Druidic markings, by my notes! Do your kind take an interest in kobolds, I wonder, or only in creatures that don't steal candles?" },
         { id = "h_default", key = true,
           text = "Professor Phizzlethorpe, scholar, engineer, late of Gnomeregan and, at present, hostage to circumstance. I came to Drywhisker Gorge for my research, with a colleague waiting for me at the coast, and the kobolds came for my candles." },
         { id = "h_escort", tags = { "news" }, when = { questActive = TODO_QUEST("Sunken Treasure") },
           text = "Lead on, then, and keep the kobolds off my coattails! My work waits for me down at the coast, and so does a very dull goblin." },
-        { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior, splendid! The kobolds respect nothing but the sharp end of things, and you appear to have several sharp ends about your person." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter! Perhaps you can tell me whether kobolds count as wildlife, then, because I've been keeping notes, and I'm undecided." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, by my notes! I'm told your sort can make a whole cave glow, {class}, which would be terribly useful, since the kobolds took every candle I owned." },
+        { id = "h_warcl", when = { class = "WARRIOR" }, text = "All that steel, splendid! The kobolds respect nothing but the sharp end of things, and you appear to have several sharp ends about your person." },
+        { id = "h_huntcl", when = { class = "HUNTER" }, text = "You track beasts? Perhaps you can tell me whether kobolds count as wildlife, then, because I've been keeping notes, and I'm undecided." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, if my notes are correct! I'm told your sort can make a whole cave glow, which would be terribly useful, since the kobolds took every candle I owned." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Oh! You startled me, {class}, and I'm already quite startled enough today. Unless you're a kobold in a very good disguise, in which case, well done, and please give back my candles." },
-        { id = "h_priestcl", when = { class = "PRIEST" }, text = "A priest! I was half hoping someone would come along to read my last rites, {class}, though I'd much rather you read the road to the coast instead." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! I've read that your kind can speak with the very stones, {class}, so perhaps you could ask the gorge why it lets kobolds live in it, for I've been wondering." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage, splendid, a fellow scholar! Do forgive the state of me, {class}, for the kobolds have had me living on cave water and indignation for a week." },
+        { id = "h_priestcl", when = { class = "PRIEST" }, text = "Holy vestments! I was half hoping someone would come along to read my last rites, {class}, though I'd much rather you read the road to the coast instead." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Are those totems? I've read that your kind can speak with the very stones, {class}, so perhaps you could ask the gorge why it lets kobolds live in it, for I've been wondering." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "Arcane, by the smell of you, a fellow scholar! Do forgive the state of me, {class}, for the kobolds have had me living on cave water and indignation for a week." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Good heavens, is that a demon? I've read about them, of course, friend, but reading is so much less alarming than seeing one blink at you." },
       },
       choices = {

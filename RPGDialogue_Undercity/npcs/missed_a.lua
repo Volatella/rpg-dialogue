@@ -176,9 +176,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, it's you! Watch this one; I've been saving my best stroke for someone worth showing off to." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand well clear of my sword arm today, and I mean well clear." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the dummies? Stand well clear of my sword arm today, and I mean well clear." },
     { id = "g_default", text = "Talk if you must, but stand clear of my sword arm, because the sergeant won't excuse a missed stroke on your account." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and I'm still at the same dummy. It has not yet surrendered." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again. I'm still at the same dummy, and it has not yet surrendered." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "You carry steel as if you've used it. Watch my guard a moment, and tell me whether Houser is right about my elbow." },
   },
   notice = {
@@ -496,7 +496,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Walk with me as far as the canal; you're one of the few who keeps pace without chattering." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I haven't time, and I've less inclination. State it once and quickly." },
     { id = "g_default", text = "Walk with me if you wish to talk, because the Society does not pay me to stand still." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Keep pace this time, and mind the satchel." },
+    { id = "g_back", when = { metBefore = true }, text = "Back to walk with me? Keep pace this time, and mind the satchel." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "You've stains on your cuffs that I recognise. Walk with me, then, and tell me what you've been ruining lately." },
   },
   notice = {
@@ -650,7 +650,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My best customer returns! Peacebloom's down a silver, and I told nobody before telling you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Prices for you are what the board says, friend, and not a copper under it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the board, friend? Prices for you are what it says, and not a copper under." },
     { id = "g_default", text = "Good day. Copper ore is up and linen is down, in case you were wondering, and you ought to be." },
     { id = "g_back", when = { metBefore = true }, text = "Back to watch the prices, or to move them? Either way, I've news since you were last here." },
     { id = "g_gather", when = { profession = "Herbalism" }, text = "An herbalist, I'd wager, by the satchel. Whatever you've picked, the Apothecarium wants it more than you do, so list it." },

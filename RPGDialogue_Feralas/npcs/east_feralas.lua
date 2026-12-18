@@ -255,7 +255,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the Grimtotem are still wailing over the last time. Good; get down here beside me." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep low and keep quiet, because I'm watching the camp, not you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Down, mon, down. Keep low and keep quiet, because I'm watching the camp, not you." },
     { id = "g_hello", text = "Down, and quiet. The Grimtotem have ears, and some of them have good ones." },
     { id = "g_active", when = { questActive = TODO_QUEST("Doling Justice") }, text = "The Grimtotem raiders, naturalists and shamans are still down there, so neither of us is finished." },
     { id = "g_done", when = { questDone = TODO_QUEST("Doling Justice") }, text = "They felt that, all through the camp. I heard them wailing from up here." },
@@ -263,11 +263,11 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, with a beast at your side that isn't in a cage. That's the right way round." },
+      text = "You keep a beast at your side that isn't in a cage. That's the right way round." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren up here! Don't look so surprised; I know you're not one of them, or you'd be dead." },
     { id = "n_b1", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Then you will feel it as we do when you see those cages, and I won't need to explain why we stayed." },
+      text = "You're of the Circle, druid, so you will feel it as we do when you see those cages, and I won't need to explain why we stayed." },
   },
 
   start = "hello",

@@ -18,15 +18,15 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you didn't step in the dirt! At last, someone who understands what I'm building here." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and you didn't step in the dirt! At last, someone who understands what I'm building here." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the dirt, please. You stepped in it last time, and it took me all evening to sort that pile again." },
     { id = "g_dirt", text = "Mind where you step, please. That pile is sorted, and so is that one." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! At last, someone who listens. Don't step in the dirt." },
+    { id = "g_back", when = { metBefore = true }, text = "{name}! At last, someone who listens. Don't step in the dirt." },
   },
 
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest! Perhaps you'll understand, since you've a calling yourself. My calling is greater than this shovel, though the shovel hasn't heard yet." },
+      text = "Perhaps a priest will understand, having a calling yourself. My calling is greater than this shovel, though the shovel hasn't heard yet." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "One of the Circle's own. Tell the Arch Druid I'm still out here, would you? He forgets, and I suspect it's on purpose." },
     { id = "n_dirty", cat = "kit", when = { durability = { max = 0.3 } },
@@ -130,8 +130,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Now there's a calling, though I've always thought I'd make a fine priest myself, if the Temple ever stopped looking at me like that." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! I've always said the Circle should have knights of its own, and here you are, proving me right." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Now there's a calling, priest, though I've always thought I'd make a fine priest myself, if the Temple ever stopped looking at me like that." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "I've always said the Circle should have knights of its own, paladin, and here you are, proving me right." },
         { id = "h_default", key = true,
           text = "Jenal, at your service, though not for long, I hope. I'm a dreamer, you see, a visionary, and until the world sees it I help the Cenarion Circle by moving these piles of dirt about." },
         { id = "h_soil", tags = { "news" }, when = { questActive = TODO_QUEST("Un'Goro Soil") },
@@ -142,10 +142,10 @@ P:NPC {
           text = "Still here, yes, and still digging. A visionary keeps odd hours, and the dirt doesn't mind the dark." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Oh, a rogue! Have you come to dig too? No, of course you haven't, nobody does, but you're welcome to stand there and look thoughtful." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A real mage, here among the dirt piles! Could you make these move themselves? No, the druids would have my ears for it, forget I asked." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Mind the dirt, would you, because I've only just got that pile exactly where I want it." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Don't let your beast dig in my piles, because the last one undid three days of my work." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Mind the dirt with those heavy boots, warrior, because I've only just got that pile exactly where I want it." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Don't let your beast dig in my piles, hunter, because the last one undid three days of my work." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Oh, you've a smell about you like a snuffed candle. At last, someone else the druids look down on! Mind the dirt, though, because it's been arranged very carefully." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Please don't step in the dirt. I am a visionary, you know, held back by lesser minds for a good few centuries now, and I think your spirits would understand." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Please don't step in the dirt, shaman. I am a visionary, you know, held back by lesser minds for a good few centuries now, and I think your spirits would understand." },
       },
       again = {
         { id = "h_again", text = "I've got all night, and more dirt than any one elf should have to sort." },
@@ -385,8 +385,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You won't learn anything from me, but I'll grant that your trade and mine both work in the dark, after a fashion." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, in my shade. Your kind speak loudly of justice, and I'm always curious how much of it survives a dark alley." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You won't learn anything from me, priest, but I'll grant that your trade and mine both work in the dark, after a fashion." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Your kind speak loudly of justice, paladin, and I'm always curious how much of it survives a dark alley." },
         { id = "h_default", text = "I'm Syurna, and I train rogues. If you aren't one, I can't teach you anything, and I rarely talk for the pleasure of it, so choose your questions well." },
         { id = "h_rogue", when = { class = "ROGUE" },
           text = "We are darkness and shadow, rogue, and the forest needs both now more than ever. Ask what you came to ask." },
@@ -398,10 +398,10 @@ P:NPC {
           text = "Sethir's journal said what I feared: the sickness in Darkshore's forests is creeping into ours. You did well, but this is beyond a rogue's reach now." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "You aren't a rogue, so I can't teach you anything. You are a mage, though, and that makes you very easy to hear coming." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Something cold came into the Enclave with you. You're bolder than most of my students, and I don't mean that kindly." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. I don't teach your kind, and you make far too much noise in my alcove." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, which at least means you know how to keep still. Most who come down these steps clatter like a cart full of pans." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, in my alcove. You can't learn anything from me, but your Circle ought to be listening harder to what Teldrassil's forests are trying to tell it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I speak to rogues, not to spirit-callers, but the forests suffer all the same, so tell me whether your spirits feel it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "I don't teach warriors, and you make far too much noise in my alcove." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You know how to keep still, hunter, which is more than most. Most who come down these steps clatter like a cart full of pans." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You can't learn anything from me, druid, but your Circle ought to be listening harder to what Teldrassil's forests are trying to tell it." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I speak to rogues, not to spirit-callers, but the forests suffer all the same, so tell me whether your spirits feel it." },
       },
       again = {
         { id = "h_again", text = "Be brief, for the shadows under the tree don't wait on anyone." },
@@ -652,8 +652,8 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_hunt", tags = { "news" }, when = { killed = { name = { "Ursangous", "Shadumbra", "Sharptalon" } } }, text = "Word came up from Ashenvale that you brought down one of its great beasts, the old bear, the black saber or the hippogryph of the high cliffs. There is no finer proof of a hunter in Kalimdor, and I will say so to anyone who asks." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. Respect the balance, as I tell my hunters, and you'll find the beasts of Teldrassil kinder to a healer than to a hunter." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Your order judges good and evil, I'm told, but in the wild there is only the balance, and the balance does not take sides." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Respect the balance, priest, as I tell my hunters, and you'll find the beasts of Teldrassil kinder to a healer than to a hunter." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Your order judges good and evil, paladin, I'm told, but in the wild there is only the balance, and the balance does not take sides." },
         { id = "h_default", text = "I am Jocaste, and I train the hunters of Darnassus. Always respect the balance and live in awe of the nature around you, because that's the first lesson, and the last." },
         { id = "h_path", tags = { "news" }, when = { questActive = TODO_QUEST("The Hunter's Path") },
           text = "Yes, it's time. You're skilled enough to keep a beast at your side, so go to Dazalar in Dolanaar; he'll set you on the path to earning one." },
@@ -663,10 +663,10 @@ P:NPC {
           text = "You and your companion have grown since we last spoke. Remember the balance, and we shall speak again when you're ready for more." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You move like a hunter stalking, rogue, only without the respect. The forest still notices you, even if the guards don't." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "The beasts have been restless since you came in, and so am I. Whatever walks behind you is no part of the balance I teach." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You'll find no training here, but you may stand and listen if you keep still." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, a keeper of the balance as my hunters are. Yours is the gentler half of the work, though I've seen a druid in cat shape who would shame any hunter of mine." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. The Highborne's magic once tore this world apart, and I cannot greet you without remembering it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Balance is the oldest law of the wild, older than my people's memory, so tell me whether your spirits respect it or upset it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You'll find no training here, warrior, but you may stand and listen if you keep still." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You keep the balance as my hunters do, druid. Yours is the gentler half of the work, though I've seen a druid in cat shape who would shame any hunter of mine." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "The Highborne's magic once tore this world apart, mage, and I cannot greet you without remembering it." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Balance is the oldest law of the wild, shaman, older than my people's memory, so tell me whether your spirits respect it or upset it." },
       },
       again = {
         { id = "h_again", text = "I'll listen as the forest listens, without hurry." },
@@ -862,7 +862,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Cenarius bless you, friend, and this time I mean every word. Your hands have healed more than they've harmed, and I've noticed." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Cenarius bless you, I'll say, because I say it to everyone, but I'll not pretend the words come easily." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned to the Enclave, have you? Cenarius bless you, I'll say, because I say it to everyone, but I'll not pretend the words come easily." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "Cenarius bless you, I say to everyone, though the words stick today. The groves I heal were burned by the masters you bargain with." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "I've watched you come and go, and no grove has blackened behind you yet. Cenarius bless you, then, and I'll try to mean it." },
     { id = "g_cenarius", text = "The blessings of Cenarius be yours, {class}." },
@@ -1014,8 +1014,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. The young druids think healing is all growing vines over wounds, so I'm always glad when a priest comes by to remind them there's more than one way." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, in the Enclave. The young druids will stare at your armor, I'm afraid, because they think anything made of iron must be at war with the forest." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The young druids think healing is all growing vines over wounds, so I'm always glad when a priest comes by to remind them there's more than one way." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "The young druids will stare at your armor, paladin, I'm afraid, because they think anything made of iron must be at war with the forest." },
         { id = "h_default", text = "I am Denatharion, one of those who teach the young druids of the Enclave. Most of them come to me knowing how to grow a vine and leave knowing why they shouldn't always." },
         { id = "h_call", tags = { "news" }, when = { questActive = TODO_QUEST("Heeding the Call") },
           text = "Mathrengyl Bearwalker has asked for you by name, young druid. He's on the second floor of the Arch Druid's tree, and you'll find no wiser teacher in all of Teldrassil." },
@@ -1030,7 +1030,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Cenarius bless you, warrior. Even those who will never take a shape are welcome in the Enclave." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Cenarius bless you, hunter, and whatever walks beside you. You and my students share a love of the wild, though you show it differently." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Cenarius bless you, rogue, even if you walk too quietly for the young druids' comfort. They're used to hearing people coming before they see them." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Cenarius bless you, even though your path is different from ours; the Enclave argues about such things, but I have lived too long to bother." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Cenarius bless you, shaman, even though your path is different from ours; the Enclave argues about such things, but I have lived too long to bother." },
       },
       again = {
         { id = "h_again", text = "The Enclave is slow, and so are its answers, but they come." },

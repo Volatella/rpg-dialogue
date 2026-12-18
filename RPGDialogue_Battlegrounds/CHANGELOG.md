@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.14.0 (2026-12-18): Many Mouths
+- Class lines open in each NPC's own voice instead of 'A <class>.'
+
 ## 1.13.0 (2026-12-17): Answers That Fit
 - Plain remarks now get a reply of their own instead of a neighbouring question's answer.
 

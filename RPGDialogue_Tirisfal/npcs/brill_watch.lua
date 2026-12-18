@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my pumpkin thief! Johaan still smiles every time I mention you, and I mention you a great deal." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're not stealing pumpkins, you're no use to me, corpse, so either fetch some or keep walking." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back without pumpkins, corpse? If you're not stealing them, you're no use to me, so either fetch some or keep walking." },
     { id = "g_default", text = "Another one fresh up from Deathknell. Stand still a moment and let me see whether you'll do." },
     { id = "g_active", when = { questActive = TODO_QUEST("Fields of Grief") }, text = "I want pumpkins, corpse, not excuses. Solliden Farmstead is west of here, and the pumpkins won't walk over on their own." },
     { id = "g_done", when = { questDone = TODO_QUEST("Fields of Grief") }, text = "You're the pumpkin thief. Apothecary Johaan's still smiling about it, and I'd not thought his face could do that." },
@@ -222,7 +222,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back. I'm glad; the road's been quiet, and a friendly face makes it quieter in the good way." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down, because I'm listening to the road, and I'd rather listen to it than to you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet, you. Keep your voice down, because I'm listening to the road, and I'd rather listen to it than to you." },
     { id = "g_default", text = "Keep your voice down; I'm listening to the road. What is it?" },
     { id = "g_duties", when = { questActive = TODO_QUEST("Forsaken Duties") }, text = "Magistrate Sevren sent you for a report, did he? He'll have one, and it's not a cheerful one." },
     { id = "g_patrol", when = { questActive = TODO_QUEST("Rear Guard Patrol") }, text = "Balnir Farmstead is east of here, full of horrors and spirits both, and they don't stop coming because you've killed a few." },
@@ -406,7 +406,7 @@ P:NPC {
     third = "{name} spoke with a Scarlet Zealot kept prisoner in Brill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. You've shown me more mercy than my own brothers would, and I pray the Light finds you before the end does." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back. You've shown me more mercy than my own brothers would, and I pray the Light finds you before the end does." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay back, abomination! I'll pray for your destruction with every breath they leave me." },
     { id = "g_default", text = "Stay back, abomination! The Light sees you, even here, even now." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "You're living, and you walk with these things? Then you're worse than they are, because you chose it." },

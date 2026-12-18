@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back. Good; there are few I'd stand beside at a fire, and you're one of them now." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've no business with me, find someone else to stare at, because I'm not in the mood." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to stare, are you? If you've no business with me, find someone else, because I'm not in the mood." },
     { id = "g_default", text = "If you've no business with me, find someone else to stare at." },
     { id = "g_ror", when = { questActive = TODO_QUEST("A Husband's Last Battle") }, text = "Does Ror still breathe? Then why are you standing here?" },
     { id = "g_done", when = { questDone = TODO_QUEST("A Husband's Last Battle") }, text = "You kept your word to me. I don't forget that, and neither will my clan." },

@@ -60,7 +60,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Simone, just Simone, a simple jungle troll out enjoying the crater with her wolf. Look at the beauty all around you, friend, the steam and the ferns and the great lizards, and tell me life isn't sweet." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, with that lovely watchful look your kind always have. You're staring at my feet, darling; is something wrong with them?" },
+          text = "You've that lovely watchful look your kind always have. You're staring at my feet, darling; is something wrong with them?" },
         { id = "h_stave", tags = { "news" }, when = { class = "HUNTER", questActive = TODO_QUEST("Stave of the Ancients") },
           text = "Let's not pretend, you and I. You smell of Felwood and old bark, and that means you've come for my head, so shall we talk first, or would you rather go straight to the screaming?" },
         { id = "h_troll", when = { race = "Troll" },

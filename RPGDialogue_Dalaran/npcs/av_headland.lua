@@ -235,7 +235,7 @@ P:NPC {
 
   notice = {
     { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR", faction = "Horde" },
-      text = "A warrior. The Frostwolves were born fighting in this snow, and you look like you could learn to." },
+      text = "The Frostwolves were born fighting in this snow, warrior, and you look like you could learn to." },
     { id = "n_exalted", cat = "reputation", when = { reputation = { faction = "Frostwolf Clan", min = "exalted" } },
       text = "The clan sings of you by its fires. I did not think I would see such a hero at my post." },
   },

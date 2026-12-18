@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back aboard, friend. My crew still talks about you, and on a privateer's ship that's the highest compliment there is." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the ropes, and mind your manners; my crew remembers faces as well as I do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back aboard, I see. Mind the ropes, and mind your manners; my crew remembers faces as well as I do." },
     { id = "g_dock", text = "Mind the ropes, friend. My crew coils them as if their lives depend on it, and on a ship they do." },
     { id = "g_guns", when = { questActive = TODO_QUEST("The Guns of Northwatch") }, text = "Northwatch Hold lies south along the coast. Thin out their marines, and they'll think twice before firing on a privateer again." },
     { id = "g_firebough", when = { questDone = TODO_QUEST("Free From the Hold") }, text = "Gilthares, my deckhand, is still telling the story of his rescue, and it improves every night. You come out of it very well." },

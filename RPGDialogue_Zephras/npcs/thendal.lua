@@ -63,7 +63,7 @@ P:NPC {
         { id = "h_mage", when = { race = "Skyborne", class = "MAGE" }, text = "Dorii Brightwhisper of the High Order has had her eye on you, child. She keeps to the ground floor of the great tree, among her books." },
         { id = "h_shaman", when = { race = "Skyborne", class = "SHAMAN" }, text = "Windshaper Boro is waiting near the village center. He'll tell you the spirits have gone quiet, and then he'll ask you to listen anyway." },
         { id = "h_druid", when = { race = "Skyborne", class = "DRUID" }, text = "Xyton Silverwind is on the ground floor of the great tree, and there are few enough druids among us that he'll be glad of you." },
-        { id = "h_apriest", when = { class = "PRIEST", ["not"] = { race = "Skyborne" } }, text = "A priest. I'm slow to warm to the robe, I'm afraid, because the only priests this isle has known are the Al'Aketh's, and they've made the word an ugly one." },
+        { id = "h_apriest", when = { class = "PRIEST", ["not"] = { race = "Skyborne" } }, text = "Forgive me, priest. I'm slow to warm to the robe, I'm afraid, because the only priests this isle has known are the Al'Aketh's, and they've made the word an ugly one." },
         { id = "h_pala", when = { class = "PALADIN" }, text = "You wear your faith like armor, guest. We've nothing like you on Zephras, and I'll admit I'm curious what holds it up." },
         { id = "h_lock", when = { class = "WARLOCK" }, text = "There's a smell of the Nether about you, guest. Our ancestors fled a prince who meddled with such things, and the grove remembers it even if you don't." },
         { id = "h_oshaman", when = { class = "SHAMAN", ["not"] = { race = "Skyborne" } }, text = "A shaman from below the clouds! Windshaper Boro will want to talk your ears off, because the spirits stopped speaking to us years ago and you may still hear them." },
@@ -369,7 +369,7 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID", ["not"] = { race = "Skyborne" } },
           text = "A druid from the mainland, and of the Cenarion Circle, I'd guess. Our own are few and keep their own counsel, so you may find them friendlier to the beasts than to you." },
         { id = "h_hunter", when = { class = "HUNTER", ["not"] = { race = "Skyborne" } },
-          text = "A hunter, with a beast at your heel. The Rangers of Thendal Grove will want to see how your mainland animal takes to our wind, and so, frankly, do I." },
+          text = "You come with a beast at your heel, hunter. The Rangers of Thendal Grove will want to see how your mainland animal takes to our wind, and so, frankly, do I." },
         { id = "h_peace", when = { origin = "skyborne_peacekeeper" },
           text = "A Peacekeeper, come to the grove to be weighed like a child at the coming of age. You kept the peace on this isle when there was precious little of it, and I wonder whether you know yet whose peace you mean to keep below the clouds." },
       },
@@ -810,16 +810,16 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Greetings, and welcome back! The pylon's steady, and so's my mood, now that you've come up the path." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pardon me if I keep my eyes on the pylon; I find it more agreeable company." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, it's you. Pardon me if I keep my eyes on the pylon; I find it more agreeable company." },
     { id = "g_watch", text = "Greetings, and pardon me for keeping my eyes on the pylon while we talk." },
-    { id = "g_again", when = { metBefore = true }, text = "You again. The pylon hasn't moved, I'm pleased to say." },
+    { id = "g_again", when = { metBefore = true }, text = "Good day once more. The pylon hasn't moved, I'm pleased to say." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the pylon hasn't moved in all that time, I'm pleased to say, and I mean to keep it that way, so I'll go on watching it while we talk." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "I'm told you said something that lifted someone's spirits in the grove, and I'm grateful for small gifts like that, even when they're given to somebody else." },
   },
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, with eyes trained like mine. You'll understand, then, that watching is work, whatever Myriaal says about it." },
+      text = "Your eyes are trained like mine, hunter. You'll understand, then, that watching is work, whatever Myriaal says about it." },
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your companion keeps glancing at the edge of the isle. Animals sense the wind's trouble before we do, so I'd trust {pet}'s nose more than mine." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },

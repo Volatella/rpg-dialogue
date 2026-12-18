@@ -21,7 +21,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and your beast was glad to smell you coming, and so am I. Come in; the raptors have stopped hissing at your step." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, and your beast was glad to smell you coming, and so am I. Come in; the raptors have stopped hissing at your step." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Your beast is fed and rested. It is a better creature than you, so take it and go." },
     { id = "g_default", text = "Mind the stakes and keep your hands where the raptors can see them, because they bite what surprises them." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Your beast remembers me, even if you have forgotten my name, so come in." },
@@ -179,7 +179,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Durik, stable master of Grom'gol. I keep beasts fed, rested and out of the jaws of what lives in this jungle, and that last part is most of the work." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, good. Leave your beast with me if you need to, and I will feed it raptor flank and keep the flies out of its eyes until you come back for it." },
+          text = "Good, you've a beast with you. Leave your beast with me if you need to, and I will feed it raptor flank and keep the flies out of its eyes until you come back for it." },
         { id = "h_hunter_pet", when = { class = "HUNTER", pet = { type = "Beast" } },
           text = "That beast of yours has been running too long in this heat, hunter, and I can see it in the way {pet} holds its tongue. Let it rest a night here and it will thank you for it." },
         { id = "h_troll", when = { race = "Troll" },
@@ -483,7 +483,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still carrying my steel with pride. Come, {class}, look over the new edges; I want a fighter's eye on them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy what you need, and keep your hands off my edges." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for steel? Buy what you need, and keep your hands off my edges." },
     { id = "g_default", text = "Blades, axes and maces, and each will hold an edge through a troll's skull. Look, but do not touch the edges." },
     { id = "g_back", when = { metBefore = true }, text = "Back, and still in one piece, so the steel I sold you did its work." },
   },
@@ -855,10 +855,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and with nothing rotted in your pack, I see. You keep your goods the way an orc should, and I respect that." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and with nothing rotted in your pack, I see. You keep your goods the way an orc should, and I respect that." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Tell me the crate, pay, and go, because I have rot to fight and no time for you." },
     { id = "g_default", text = "Thread, flux, vials and salt, and none of it is free. Tell me what you need and I will tell you which crate." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. What did you run out of this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? What did you run out of this time?" },
   },
 
   notice = {

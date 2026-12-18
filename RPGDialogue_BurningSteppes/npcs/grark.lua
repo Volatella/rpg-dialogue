@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Strange, but I find I don't mind your face as much as the others, errand-runner." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "The errand-runner crawls back. Strange, but I find I don't mind your face as much as the others." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Every time you come, I think about the guards, and how fast they'd come if I called." },
     { id = "g_default", text = "Another of Lexlort's errand-runners, come all this way into a Blackrock fortress. Brave, or very stupid, and I've lost money betting on the first one before." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive? The Blackrock must be getting soft, and they were the last orcs with any blood left in them." },
@@ -25,7 +25,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc, still wearing the Warchief's collar and calling it freedom. You'll understand one day, if you live." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman, begging rocks and wind for favours. The Blackrock never begged for anything, and look at their fortress." },
+      text = "So the shaman comes begging rocks and wind for favours. The Blackrock never begged for anything, and look at their fortress." },
   },
 
   start = "hello",

@@ -534,7 +534,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, outsider, and you've made yourself useful at the front. I am glad of it, more than I'd say aloud." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Make yourself useful or make yourself scarce, outsider, because I have pigs to kill." },
     { id = "g_default", text = "This is the front, outsider. Make yourself useful or make yourself scarce." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good; the pigs have not stopped, so I have not stopped needing hands." },
+    { id = "g_back", when = { metBefore = true }, text = "Ready for more pig-work? Good; the pigs have not stopped, so I have not stopped needing hands." },
     { id = "g_hated", when = { reputation = { faction = "Magram Clan Centaur", max = "hostile" } }, text = "Half my warriors want your hide for a saddle blanket, outsider. The quilboar want it more, so for now you are useful to me." },
     { id = "g_bristle", when = { killed = { name = "Bristleback", min = 25 } }, text = "You smell of quilboar, outsider, which means you have been busy. Good." },
     { id = "g_away", when = { away = 14 }, text = "You have been gone {away}, outsider, and the pigs did not stop while you were away, so make yourself useful again." },

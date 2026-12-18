@@ -120,7 +120,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A healer, eh? Keep your linen handy, because the wolves on the ridge don't bite clean." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, up here with the wolves. They'll smell you coming in all that plate, so don't expect them to sit still for a sermon." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Up here with the wolves, paladin? They'll smell you coming in all that plate, so don't expect them to sit still for a sermon." },
         { id = "h_default", key = true, text = "Wolves are pushing over the ridge, hungry ones, and they take whatever they can carry." },
         { id = "h_willem", when = { questRecent = { TODO_QUEST("Eagan Peltskinner"), days = 1 } },
           text = "Deputy Willem sent you? Then he thinks you can hold a knife, and we'll soon see if he's right." },
@@ -140,10 +140,10 @@ P:NPC {
           text = "You walk light, like a hunter who's learned not to step on twigs. Good; the wolves on the ridge hear everything else." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "Keep whatever that is on a short leash, because the wolves smell it and it puts them in a temper." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, by the look of those shoulders. The wolves won't care how hard you swing, so keep your back to a tree." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Warrior, by the look of those shoulders. The wolves won't care how hard you swing, so keep your back to a tree." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter in Northshire. Good; the wolves pushing over the ridge need thinning by someone who knows the job." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. Burn those wolves if you must, but leave me the pelts, for a scorched pelt's worth nothing in Goldshire." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, stepping on my snare line. Step where I step, and ask your spirits to keep the wolves off my traps while you're at it." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Careful with fire, mage. Burn those wolves if you must, but leave me the pelts, for a scorched pelt's worth nothing in Goldshire." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Careful, shaman, you're stepping on my snare line. Step where I step, and ask your spirits to keep the wolves off my traps while you're at it." },
       },
       again = {
         { id = "h_again", text = "Something else? Be quick about it; the traps don't check themselves." },

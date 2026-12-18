@@ -805,7 +805,7 @@ P:NPC {
     },
     sh_grown = {
       lines = {
-        { id = "shg_default", narr = "She spins in a little circle, scattering petals from her hands.", text = "A druid! A flower druid, if that's a thing, and if it isn't I'll be the first. I'll know the name of every bloom in Feralas, and I'll grow them all over the ruins so the ogres sneeze." },
+        { id = "shg_default", narr = "She spins in a little circle, scattering petals from her hands.", text = "You're a druid? I'm going to be one too! A flower druid, if that's a thing, and if it isn't I'll be the first. I'll know the name of every bloom in Feralas, and I'll grow them all over the ruins so the ogres sneeze." },
       },
       choices = {
         { text = "Is a flower druid really a thing?", next = "sh_gr_thing" },

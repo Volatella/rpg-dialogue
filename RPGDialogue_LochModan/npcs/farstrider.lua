@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "That's a fine beast at yer heel, an' it's lookin' at my croc skins like it's hungry. Keep it back from the hides, if ye please." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER", faction = "Alliance" },
-      text = "A hunter, an' ye carry yer bow like ye mean it. Here at the lodge, that's the first thing we look at." },
+      text = "Ye carry yer bow like ye mean it. Here at the lodge, that's the first thing we look at." },
   },
 
   start = "hello",
@@ -137,9 +137,9 @@ P:NPC {
         { id = "h_sooty", tags = { "news" }, when = { questDone = TODO_QUEST("Vyrin's Revenge") },
           text = "So ye brought down Ol' Sooty! The whole lodge has been tryin' for that bear for a year, an' Daryl's no' said a word since ye walked in wi' the head." },
         { id = "h_hunter", when = { class = "HUNTER", faction = "Alliance" },
-          text = "A hunter! Then ye're among friends here, though friends who'll judge every arrow ye loose." },
+          text = "Another hunter! Then ye're among friends here, though friends who'll judge every arrow ye loose." },
         { id = "h_warrior", when = { class = "WARRIOR", faction = "Alliance" },
-          text = "A warrior. Ye'll do fine against a croc, for it's mostly wrestlin' once the jaws open." },
+          text = "Big arms, warrior. Ye'll do fine against a croc, for it's mostly wrestlin' once the jaws open." },
         { id = "h_druid", when = { class = "DRUID" },
           text = "A druid at a huntin' lodge. Don't look at the trophies too long, friend; every one o' them was taken fair." },
         { id = "h_nelf", when = { race = "NightElf" },
@@ -302,10 +302,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Daryl the Bold welcomes you back, friend, for you're the only one who's ever listened to my scar stories all the way through." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My loyal listener returns! Daryl the Bold welcomes you back, friend, for you're the only one who's ever listened to my scar stories all the way through." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Daryl the Bold is very busy being bold, so if you could keep it short, that would be appreciated." },
     { id = "g_default", text = "Daryl the Bold, at your service, within reason, for a hunter of my standing has a reputation to look after." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Come for another lesson from Daryl the Bold, have you?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ha! Come for another lesson from Daryl the Bold, have you?" },
     { id = "g_away", when = { away = 14 }, text = "Oh, it's you, back after {away}. I'd assumed the buzzards got you, and I'd already composed a very moving speech." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've... grown a bit more capable than I'd expected. Not that I didn't expect it, of course." },
     { id = "g_boast", when = { questActive = TODO_QUEST("A Hunter's Boast") }, text = "The clock's ticking on those buzzards! Not that I'm counting, though I am." },

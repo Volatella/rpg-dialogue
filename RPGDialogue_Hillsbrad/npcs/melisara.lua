@@ -26,7 +26,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST", faction = "Horde" },
-      text = "A priest. You serve the shadow, I hope, and not that sickly Light the living cling to." },
+      text = "You serve the shadow, priest, I hope, and not that sickly Light the living cling to." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "The Crushridge have marked you. Mend it, for I'll not send you back half-armoured and lose you to an ogre's club." },
   },

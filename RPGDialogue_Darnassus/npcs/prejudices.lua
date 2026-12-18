@@ -291,13 +291,13 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and your boots are clean. Come in, then, and mind the moss as you did before; you've learned something, at least." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay on the stones, keep off the moss, and keep your questions short; I've little patience left today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the visitor returns. Stay on the stones, keep off the moss, and keep your questions short; I've little patience left today." },
     { id = "g_default", text = "Mind the moss as you come in; it took longer to grow than you've been alive, most likely." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Your boots are cleaner this time, so you may come closer." },
     { id = "g_dwarf", when = { race = "Dwarf" }, priority = 5,
       text = "A dwarf. Wipe your boots, keep your pick on your belt, and don't look at my floor as if you're wondering what's under it." },
     { id = "g_dwarf_back", when = { race = "Dwarf", metBefore = true }, priority = 6,
-      text = "You again. Nothing in here has been dug up since your last visit, so I'll assume you behaved yourself." },
+      text = "Elune's light finds you here once more. Nothing in here has been dug up since your last visit, so I'll assume you behaved yourself." },
     { id = "g_soft", when = { npcFlagBefore = "firodren_soft" }, priority = 10,
       text = "Ah, it's you, the one who listens to hills. Come in, and mind the moss, though I suppose you always do." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the silverleaf by the door flowered twice while you were away. You missed it, which is your loss." },

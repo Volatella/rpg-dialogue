@@ -24,9 +24,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm glad of it. You've been kind to an old woman, and I've not had much kindness lately." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Have you any news, or have you only come to stare at a grieving old woman?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my door. Have you any news, or have you only come to stare at a grieving old woman?" },
     { id = "g_default", text = "What do you want, stranger?" },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorrel's Revenge") }, metBefore = true }, text = "You again. Have you any news, or have you only come to stare?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Vorrel's Revenge") }, metBefore = true }, text = "It's you. Have you any news, or have you only come to stare?" },
     { id = "g_done", when = { questDone = Q_VORREL }, text = "You brought me his ring. I wear it on a cord now, because my fingers aren't what they were." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "A living thing of the Alliance in Tarren Mill. Say your piece and go, before the Deathguard notice you." },
   },
@@ -342,7 +342,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Theodore Mont Claire, keeper of the stables, and once of a rather better stable near the old capital. The animals here don't care that I'm dead, which makes them better company than most." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and you've kept your beast well. I'll see it rested, and I'll not let the bats near it." },
+          text = "You've kept your beast well, hunter. I'll see it rested, and I'll not let the bats near it." },
       },
       again = {
         { id = "h_again", text = "Something further? The wolves are restless, so be brief." },
@@ -405,7 +405,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. The last blade held, I see. Come and test the new ones." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy your blade and go, because I've nothing else to say to you." },
     { id = "g_default", text = "You need a blade? I have blades." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Did the last one hold?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the anvil. Did the last one hold?" },
   },
 
   notice = {
@@ -527,7 +527,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Ott, and I sell weapons to the Horde's soldiers in this dead town. The Forsaken are good allies, but they buy daggers, and an orc likes to sell an axe now and then." },
         { id = "h_warrior", when = { class = "WARRIOR" },
-          text = "A warrior. Finally someone who'll buy an axe. Look at this one, and feel the weight." },
+          text = "Finally, a warrior who'll buy an axe. Look at this one, and feel the weight." },
       },
       again = {
         { id = "h_again", text = "Something more? Ask, then buy an axe." },
@@ -592,7 +592,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and in one piece, which the gryphons always appreciate. They've been fed and they're in a fine mood for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The birds will fly you, since that's what they're for, but I'd sooner you didn't stand about my roost." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need a gryphon again? The birds will fly you, since that's what they're for, but I'd sooner you didn't stand about my roost." },
     { id = "g_default", text = "Need a bird? They're fed, they're rested, and they're in a better mood than I am." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and in one piece. The gryphons will be pleased, they hate carrying the injured." },
   },

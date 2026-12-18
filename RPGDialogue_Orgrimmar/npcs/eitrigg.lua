@@ -92,7 +92,7 @@ P:NPC {
         { id = "h_orcwar", when = { race = "Orc", class = "WARRIOR" },
           text = "A young orc warrior in the Warchief's hall. When I was your age, I would have died for any chieftain who shouted loud enough, so learn from my mistakes and save yourself the trouble." },
         { id = "h_shaman", when = { class = "SHAMAN" },
-          text = "A shaman. When I left the old Horde, the warlocks ruled us and the spirits had turned their faces away, so seeing one of you in this hall still feels like a homecoming." },
+          text = "Look at that, a shaman. When I left the old Horde, the warlocks ruled us and the spirits had turned their faces away, so seeing one of you in this hall still feels like a homecoming." },
         { id = "h_undead", when = { race = "Scourge" },
           text = "You were human once, and I owe a human my life, so you may speak freely. Few of my kind will say that to you, and I know why, but I am too old to hate by habit." },
       },

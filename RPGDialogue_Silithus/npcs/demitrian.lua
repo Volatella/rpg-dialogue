@@ -25,7 +25,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "shaman", when = { class = "SHAMAN" },
-      text = "A shaman. You hear the wind as I do, do you not? Then you know it has been weeping for a very long time." },
+      text = "You hear the wind as I do, do you not? Then you know it has been weeping for a very long time." },
     { id = "n_bindings", cat = "bindings", when = { cleared = "Molten Core" },
       text = "You have walked in the Firelord's halls and come out alive. Then perhaps you are the one the wind has been promising me." },
   },

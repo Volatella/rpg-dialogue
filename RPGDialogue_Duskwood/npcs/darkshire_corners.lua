@@ -334,7 +334,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come round into the shadow, friend; a customer who knows how to be discreet is always welcome at my corner." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy what you came for and go, and do it without lingering in the lamplight on my account." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my shop? Buy what you came for and go, and do it without lingering in the lamplight on my account." },
     { id = "g_default", text = "Quietly, please. The Watch knows I'm here, but they prefer not to be reminded." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Vials, or something to put in them?" },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of the trade. Come around the corner where the lamplight doesn't reach." },
@@ -388,7 +388,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Malissa. I sell vials, leaded and crystal, and the reagents to fill them, and I don't ask what they're for. In Duskwood, a blade that bites twice is what gets you home before dark." },
         { id = "h_rogue", when = { class = "ROGUE" },
-          text = "A rogue, and a careful one by the look of you. Take what you need, and if anyone asks, you came back here to get out of the wind." },
+          text = "Careful steps, rogue; I like that. Take what you need, and if anyone asks, you came back here to get out of the wind." },
         { id = "h_priest", when = { class = { "PRIEST", "PALADIN" } },
           text = "A holy one, back here? Lost, I hope. If you're not, I'll trust you won't mention me to the commander." },
       },

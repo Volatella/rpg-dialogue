@@ -367,7 +367,7 @@ P:Pool {
   id = "dru_trainer_warrior", role = "trainer", subtitle = "warrior trainer",
   notice = {
     { id = "n_dr_class", cat = "class", when = { class = "DRUID" },
-      text = "A druid. I've seen your sort turn bear and hold a line better than half my recruits, so don't let anyone tell you it isn't real fighting." },
+      text = "I've seen druids turn bear and hold a line better than half my recruits, so don't let anyone tell you it isn't real fighting." },
     { id = "n_dr_bear", cat = "form", when = { form = "bear" },
       text = "Now that's a stance I can't teach! Stand in the yard like that a moment and let the recruits see what a proper pair of shoulders looks like." },
   },
@@ -379,7 +379,7 @@ P:Pool {
     { id = "n_dr_cat", cat = "form", when = { form = "cat" },
       text = "You're stalking about as a cat, druid, and you think nobody sees you. I see you, though I'll admit you're quieter than half my students." },
     { id = "n_dr_class", cat = "class", when = { class = "DRUID", ["not"] = { form = "cat" } },
-      text = "A druid, in here. I've lost two marks to a cat that turned into an elf at the worst possible moment, so you'll understand if I keep an eye on you." },
+      text = "A druid, in here? I've lost two marks to a cat that turned into an elf at the worst possible moment, so you'll understand if I keep an eye on you." },
   },
 }
 
@@ -407,7 +407,7 @@ P:Pool {
   id = "dru_trainer_shaman", role = "trainer", subtitle = "shaman trainer", faction = "Horde",
   notice = {
     { id = "n_dr_class", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You listen to the beasts and the moon and I listen to the elements, and in all my years I've never seen the spirits quarrel over it." },
+      text = "You listen to the beasts and the moon and I listen to the elements, and in all my years I've never seen the spirits quarrel over it." },
     { id = "n_dr_tauren", cat = "class", when = { class = "DRUID", race = "Tauren" },
       text = "A tauren druid in a shaman's lodge. Your people walked both paths before the Circle came to teach them, so don't forget the elements while you learn the moon." },
   },

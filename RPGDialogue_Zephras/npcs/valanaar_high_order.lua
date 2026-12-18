@@ -25,7 +25,7 @@ P:NPC {
     { id = "g_default", text = "Elaadrin Evengale, Supreme Magister of the High Order. You have my attention." },
     { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "Ah, one of ours. Come in, and tell me what you've learned." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You walk with the Windshapers' friends. Say your piece quickly." },
-    { id = "g_mage", when = { class = "MAGE" }, text = "A mage. Good; I've had enough of people who only want to talk about the weather." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "A mage? Good; I've had enough of people who only want to talk about the weather." },
   },
 
   notice = {
@@ -1148,7 +1148,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back on my pier. The skycutter's running to time, and I'm glad you'll be aboard." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The skycutter leaves when it leaves, and I'd thank you not to trouble my crew." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the gangplank. The skycutter leaves when it leaves, and I'd thank you not to trouble my crew." },
     { id = "g_default", text = "Eastern dock, for Dalaran. The next skycutter isn't far off." },
     { id = "g_horde", when = { faction = "Horde" }, text = "This is the Dalaran pier, friend. Yours is the western dock." },
   },

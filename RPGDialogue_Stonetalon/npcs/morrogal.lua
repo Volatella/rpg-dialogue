@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Put your hand on the rock here and listen, and tell me if you hear the deep hum too, because I've begun to doubt myself." },
+      text = "Shaman, put your hand on the rock here and listen, and tell me if you hear the deep hum too, because I've begun to doubt myself." },
     { id = "n_mine", cat = "craft", when = { profession = "Mining" },
       text = "You carry a miner's pick. Then you'll know that some veins should be left alone, and I fear the kobolds never learned it." },
   },

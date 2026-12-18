@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "If ye've business wi' the Senate, state it. If ye've business wi' the King, he's over there, an' he'll sign anythin'." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Well, the Senate's patience is long, even if mine isnae." },
+    { id = "g_back", when = { metBefore = true }, text = "Senate business again, is it? Well, the Senate's patience is long, even if mine isnae." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "Aye, what is it? Speak up; I cannae hear ye from all the way down there, an' I've no time tae bend." },
     { id = "g_gnome_soft", when = { race = "Gnome", heardLine = "barin_redstone.gv_default" },
       text = "Ah, it's you. Come up, then, an' mind the step; it's high for yer folk, an' nobody's thought tae fix it." },

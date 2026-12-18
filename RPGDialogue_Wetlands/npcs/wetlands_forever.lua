@@ -196,7 +196,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it! You're the one bit of good luck I've had since this whole disaster began, and I mean that." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank goodness, it's you! You're the one bit of good luck I've had since this whole disaster began, and I mean that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Still here, still alive, and still not inclined to chat, so tell me what you need and let me get on." },
     { id = "g_default", text = "You came just in time! We ran into some trouble, and then some problems, and then there were several accidents!" },
     { id = "g_back", when = { metBefore = true }, text = "Still here, still alive, and still not moving any faster. What do you need?" },
@@ -397,10 +397,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Good; you've kept quiet and kept low, which is more than the rest manage. The Dark Lady could use more like you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Out of the shadows, I see. Good; you've kept quiet and kept low, which is more than the rest manage. The Dark Lady could use more like you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind your voice, and mind your step, for I've no patience left for the careless, living or dead." },
     { id = "g_default", text = "Mind your voice, because the marsh carries it all the way to the Dragonmaw." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Speak quietly this time." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, you return. Speak quietly this time." },
     { id = "g_rumors", when = { questReady = TODO_QUEST("Dragonmaw Rumors") }, text = "These are the courageous few? Mind your voices, and come down off the skyline." },
     { id = "g_maw", when = { questActive = TODO_QUEST("Open the Maw") }, text = "We're here to get the important job done. If you can help, prove it." },
     { id = "g_after", when = { questDone = TODO_QUEST("Open the Maw") }, text = "And here's my grunt. You haven't talked about the mission, I trust." },

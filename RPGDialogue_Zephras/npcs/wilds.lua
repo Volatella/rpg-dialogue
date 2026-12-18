@@ -224,7 +224,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still no blade drawn! At this rate I'll have to start calling you a friend." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Keep your hands where I can see them, and don't touch the robes." },
     { id = "g_default", text = "Why are you looking at me like that? Expecting lightning?" },
-    { id = "g_again", when = { metBefore = true }, text = "You again, and no blade drawn. We're practically friends." },
+    { id = "g_again", when = { metBefore = true }, text = "Still no blade drawn, I see. We're practically friends." },
   },
 
   notice = {
@@ -233,7 +233,7 @@ P:NPC {
     { id = "n_peace", cat = "origin", when = { origin = "skyborne_peacekeeper" },
       text = "A Peacekeeper. Before you reach for anything, I've never hurt a soul; I only sew." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest, in robes, saying prayers. You'll get looks on this isle, friend, and I say that as a man in grey robes who also gets looks." },
+      text = "Robes and prayers, priest. You'll get looks on this isle, friend, and I say that as a man in grey robes who also gets looks." },
   },
 
   start = "hello",
@@ -600,7 +600,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, so you'll have a beast of your own. Keep it clear of the paddock, because my galestriders spook at anything that growls." },
+      text = "Hunter, so you'll have a beast of your own. Keep it clear of the paddock, because my galestriders spook at anything that growls." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "Winds above, I'll need my sturdiest galestrider for you, friend, and possibly two." },
   },
@@ -901,7 +901,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Oh! A visitor! Mind the tripwire, it's attached to a kettle, and the kettle is attached to something I'd rather not set off." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still in one piece! That puts you well ahead of my last three prototypes." },
+    { id = "g_back", when = { metBefore = true }, text = "Hah, still in one piece! That puts you well ahead of my last three prototypes." },
     { id = "g_found", when = { questActive = TODO_QUEST("The Strange Hermit") }, text = "Somebody sent you looking for me? How flattering, and how worrying, because I thought I'd hidden the camp rather well." },
   },
 

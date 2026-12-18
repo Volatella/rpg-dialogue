@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good. Lakeshire's glad to have you, and so am I." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Move along, unless you've business. Even then, move along." },
     { id = "g_inn", text = "Move along, unless you've business in Lakeshire. If you have, state it." },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("What Comes Around...") }, metBefore = true }, text = "You again. Have you been to the Stockade in Stormwind yet, to see about Targorr?" },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("What Comes Around...") }, metBefore = true }, text = "Back on my watch. Have you been to the Stockade in Stormwind yet, to see about Targorr?" },
     { id = "g_active", when = { questActive = TODO_QUEST("What Comes Around...") }, text = "Targorr still breathes, then. Every day he does is a day the wrong people are winning." },
     { id = "g_done", when = { questDone = TODO_QUEST("What Comes Around...") }, text = "I sleep better since Targorr's head came back to Lakeshire, and I don't care who knows it." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. The Blackrock weren't, and neither was I." },

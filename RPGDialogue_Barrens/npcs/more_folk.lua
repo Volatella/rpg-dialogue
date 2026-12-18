@@ -23,7 +23,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back from the gulch, and with blood still on your boots by the look of it. Good; the Warsong remember who keeps fighting." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you've marks of honor to trade, you've no business at these wagons, {class}." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Unless you've marks of honor to trade, you've no business at these wagons, {class}." },
     { id = "g_default", text = "Warsong supplies, for those who've fought for them. If you haven't been to the gulch yet, you've nothing to trade me." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the gulch? Show me what you've brought, then." },
     { id = "g_honored", when = { reputation = { faction = "Warsong Outriders", min = "honored" } }, text = "The Outriders know your name, and so do I. Come, the clan looks after its own." },
@@ -651,7 +651,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, {class}. You kept your hands off the lower shelves last time, which puts you ahead of nearly everyone who comes through that door." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand where you are and state your business, because I have decided how much of my evening you may have, and it is not much." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Return visits, how tiresome. Stand where you are and state your business, because I have decided how much of my evening you may have, and it is not much." },
     { id = "g_default", text = "You may come in, provided you touch nothing on the lower shelves. Some of it is fragile, and some of it is listening." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, one of ours. Leave your minion by the door, if you please, because mine dislikes competition and I dislike scorch marks." },
     { id = "g_gnome", when = { class = "WARLOCK", race = "Gnome" }, text = "A gnome who calls demons, and not a single scorch mark on you yet. Do sit, and tell me what Gnomeregan would have made of your choice of study." },
@@ -660,7 +660,7 @@ P:NPC {
   },
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, in my study. Do sit down. I assure you nothing here will leap at you, unless you begin reciting." },
+      text = "Do sit down, paladin. I assure you nothing here will leap at you, unless you begin reciting." },
     { id = "n_void", cat = "fel", when = { class = "WARLOCK", pet = { family = "Voidwalker" } },
       text = "Your voidwalker holds its shape well. You have been feeding it attention and not merely orders, which is rarer than it ought to be." },
   },
@@ -849,7 +849,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to Taurajo, warrior, and you carry yourself better than before. I am glad to see the lesson took root." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. Stand there, and show me that you have learned something since last we spoke, because I have yet to see it." },
     { id = "g_default", text = "Stand easy. You are among friends at Taurajo, and there are few enough places in the Barrens where that can be said." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior. You carry yourself as one who has won a few fights and has begun to wonder what the fighting is for. That is the right time to come to me." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "You carry yourself as one who has won a few fights and has begun to wonder what the fighting is for. That is the right time to come to me." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the camp. Sit by the fire, and tell me what the road has taught you." },
     { id = "g_active", when = { questActive = TODO_QUEST("Trial at the Field of Giants") }, text = "The Field of Giants lies south along the road, where the earth is torn open. I will know whether you have been there by more than the antennae." },
     { id = "g_ready", when = { questReady = TODO_QUEST("Trial at the Field of Giants") }, text = "You carry the antennae, and they are still twitching. Sit, and tell me what you saw before you tell me what you killed." },
@@ -1005,7 +1005,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back by the road again, and whole. Good; I'm glad to see a friendly face come up from the south." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned. Tell me what you saw on the road, if anything, and then let me get back to watching it." },
     { id = "g_default", text = "Hail, traveler. You came in by the road, so tell me, did you pass anyone on it?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and whole. The road has been kinder to you than to some." },
+    { id = "g_back", when = { metBefore = true }, text = "You return, and whole. The road has been kinder to you than to some." },
     { id = "g_active", when = { questActive = TODO_QUEST("Journey to the Crossroads") }, text = "You still carry my word for Thork? North on the road, and do not stop for the quilboar, however they call to you from the hills." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A late hour to be walking the Barrens. Come inside the firelight, and be welcome." },
   },
@@ -1178,7 +1178,7 @@ P:NPC {
     { id = "g_default", text = "Psst! Hey, down here, the hatch, the hatch! Keep walkin' like you ain't talkin' to me, pal, and listen." },
     { id = "g_key", when = { questActive = TODO_QUEST("Ignition") }, text = "Ya got the key yet? Supervisor Lugwizzle, up on the control platform, the fella with the hat. Hurry it up, pal, I'm sweatin' through the seat." },
     { id = "g_go", when = { questActive = TODO_QUEST("The Escape") }, text = "She's turnin' over! Stay close and hit anything that looks at us funny, and I mean anything, pal, I ain't picky." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, good, good. Nobody saw ya? Nobody ever thinks they were seen. Get closer." },
+    { id = "g_back", when = { metBefore = true }, text = "Psst, it's you, good, good. Nobody saw ya? Nobody ever thinks they were seen. Get closer." },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
@@ -1518,16 +1518,16 @@ P:NPC {
     third = "{name} met Duhng, the orc who cooks at Grub's and teaches cooking east of the Crossroads.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. Wash your hands, and I'll teach you a new recipe." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hungry for more? Good. Wash your hands, and I'll teach you a new recipe." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the pot. Learn or eat. Pick one." },
     { id = "g_default", text = "Mind the pot. If you're here to learn, wash your hands, and if you're here to eat, sit." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "You cook. Taste this and tell me what it's missing. Don't say salt; Tarban always says salt." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Burn anything since?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back. Burn anything since?" },
     { id = "g_away", when = { away = 14 }, text = "Been a while. The pot's the same pot. Grub's the same Grub." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Bleed it where it falls, and bring it in before noon. I'll not buy a carcass that's sat in the sun." },
+      text = "Bleed it where it falls, and bring it in before noon. I'll not buy a carcass that's sat in the sun." },
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
       text = "A fishing pole. If you get down to the coast at Ratchet, bring back anything that isn't oily. Grub won't eat it, but I will." },
   },
@@ -1834,7 +1834,7 @@ P:NPC {
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
       text = "Ya dig your own copper? Smart. I'd buy it off ya, but I'd have to mark it up before I sold it back, and we'd both feel silly." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, huh. Listen, no offence, but everything you do, I can do with a spring and a blasting cap, and mine don't need a nap after." },
+      text = "Spellslinger, huh? Listen, no offence, but everything you do, I can do with a spring and a blasting cap, and mine don't need a nap after." },
   },
   start = "hello",
   nodes = {
@@ -1994,7 +1994,7 @@ P:NPC {
     third = "{name} met Traugh, the orc blacksmith who teaches his trade at the Crossroads forge.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. Put it on the bench; I'll fix it first." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "More dents? Good. Put it on the bench; I'll fix it first." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Put it on the bench, or stand clear." },
     { id = "g_default", text = "Put it on the bench if it's broken, and stand clear if it isn't. I've a line of grunts waiting on that anvil." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith. Good, pick up those tongs and hold this while we talk. I can use the second pair of hands." },
@@ -2154,7 +2154,7 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "You carry a skinning knife, and it has been used with care; I can see that from the sheath. The beasts are grateful for a clean hand, and so am I." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Jorn Skyseer teaches your kind here, and what his students bring me is always well taken. I hope you have learned the same way." },
+      text = "Jorn Skyseer teaches hunters here, and what his students bring me is always well taken. I hope you have learned the same way." },
   },
   start = "hello",
   nodes = {
@@ -3031,7 +3031,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Greetings, friend. Every piece here remembers you kindly." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Greetings. Every piece was living. Remember that." },
     { id = "g_default", text = "Greetings, friend. Every piece on this rack was a living thing on these plains, and I can tell you the story of each, if you have the patience." },
-    { id = "g_druid", when = { class = "DRUID" }, text = "A druid. My kin in Thunder Bluff will be glad that another has heard the call. Come, I have leather that will not bind you when you change your shape." },
+    { id = "g_druid", when = { class = "DRUID" }, text = "My kin in Thunder Bluff will be glad, druid, that another has heard the call. Come, I have leather that will not bind you when you change your shape." },
     { id = "g_back", when = { metBefore = true }, text = "You return. The armor has served you, I hope, and you have honored the one who wore the hide first." },
     { id = "g_away", when = { away = 14 }, text = "The grass has grown and been grazed since I saw you last. Be welcome again." },
   },
@@ -3462,7 +3462,7 @@ P:NPC {
     { id = "n_green", cat = "hunger", when = { maxLevel = 14 },
       text = "You are young to be this far down the Gold Road. Eat before you go on, for the land south of here feeds on the unready." },
     { id = "n_hunter", cat = "craft", when = { class = "HUNTER" },
-      text = "A hunter. If you take more than you can carry, bring the rest to me. It will feed the camp, and your name will be spoken at the fire." },
+      text = "If you take more than you can carry, bring the rest to me. It will feed the camp, and your name will be spoken at the fire." },
   },
   start = "hello",
   nodes = {
@@ -4192,7 +4192,7 @@ P:NPC {
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, huh. Do me a favour, pal, and keep the fire stuff holstered while you're in here. I'm real attached to the ear I got left." },
+      text = "Do me a favour, pal, and keep the fire stuff holstered while you're in here. I'm real attached to the ear I got left." },
     { id = "n_miner", cat = "craft", when = { profession = "Mining" },
       text = "Ya mine! Listen, I buy stone. Coarse, heavy, solid, whatever ya got. Blasting powder don't grind itself, and my grinder's hungry." },
   },
@@ -4635,7 +4635,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good. Step over the chalk carefully, as you did before, and we can talk without spoiling anything." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay outside the chalk and say what you want; I've not forgotten how careless you were the last time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt at the chalk. Say what you want from there; I've not forgotten how careless you were the last time." },
     { id = "g_default", text = "Say what you want and stay outside the chalk. I'll not have a binding spoiled by a careless boot." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Another of the craft. Good. Then I need not explain why you should keep your voice down in this room." },
     { id = "g_active", when = { questActive = TODO_QUEST("Shard of an Infernal") }, text = "Have you the shard? It will still be warm, if it is a true one. Do not carry it against your skin." },
@@ -4645,7 +4645,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "One of my own people. You'll have been told that orcs like me are a danger to the Horde. I study so that I'll never be one, and I'll thank you to remember the difference." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Your spirits recoil from this room, I can see it in how you stand. Good, they should, and so should you." },
+      text = "Your spirits recoil from this room, I can see it in how you stand. Good, they should, and so should you." },
   },
   start = "hello",
   nodes = {
@@ -4800,7 +4800,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. I find, rather to my surprise, that I am pleased to see you, and that is not a thing I say to the living often." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand to the left, as before, and do try to be brief; my patience died with the rest of me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to pester the dead, I see. Stand to the left, as before, and do try to be brief; my patience died with the rest of me." },
     { id = "g_default", text = "A visitor. Do stand a little to the left, you are in my light, and I am told the living find the draught from the circle unpleasant." },
     { id = "g_mage", when = { class = { "MAGE", "PRIEST" } }, text = "Ah, you carry a great deal of magic about with you. How appetising you would be to the creatures I study. Do come in." },
     { id = "g_active", when = { questActive = TODO_QUEST("Shard of a Felhound") }, text = "You have not brought my shard yet, I see. No matter. I have a great deal of time, and you, presumably, have somewhat less." },
@@ -4976,7 +4976,7 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "A skinner. Then you are the one I most hoped to see. The deviate creatures below must be skinned within the hour, or the scale dulls, and I am too old to run from raptors with a knife in my hand." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. The disciples in the next chamber will wish to speak with you. Their master sleeps below, and what he dreams has changed every beast in those caves." },
+      text = "One of the Circle, I see. The disciples in the next chamber will wish to speak with you. Their master sleeps below, and what he dreams has changed every beast in those caves." },
   },
   start = "hello",
   nodes = {

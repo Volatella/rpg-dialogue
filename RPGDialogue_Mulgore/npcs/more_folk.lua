@@ -588,7 +588,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
       text = "There is forge soot under your nails. Good, because a customer who has swung a hammer does not argue about my prices." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Carry a shield until you've earned the right not to, and come to me when it needs straightening." },
+      text = "Carry a shield until you've earned the right not to, warrior, and come to me when it needs straightening." },
   },
   start = "hello",
   nodes = {
@@ -950,7 +950,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "You have the dust of Mulgore on your hooves. It is good to see one of our own come up to Gev'rek to meet the Windshapers." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. The Earthen Ring welcomes all who listen to the elements, whatever their tribe or race." },
+      text = "The Earthen Ring welcomes all shamans who listen to the elements, whatever their tribe or race." },
     { id = "n_skyborne", cat = "race", when = { race = "Skyborne" },
       text = "One of the Windshapers. Your people kept faith with the elements a long time, and far from home." },
   },
@@ -1492,7 +1492,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "You stopped where the old bull could smell you before you came on. Somebody taught you kodo manners, and I am glad of it." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Keep your companion well back from the calves, if you please, because the mothers do not ask questions first." },
+      text = "Keep your companion well back from the calves, hunter, if you please, because the mothers do not ask questions first." },
   },
   start = "hello",
   nodes = {
@@ -1664,7 +1664,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. Sit and take up the awl, friend. You've a good hand, and I'll show you more today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Sit and take up the awl, if you've come to learn. If you've come to talk, I've nothing to say." },
     { id = "g_hi", text = "If you have come to learn, sit down and pick up an awl. If you have come to talk, you may still pick up an awl." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Show me your last piece, and do not hide the bad seam under your thumb." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for more stitching, are you? Show me your last piece, and do not hide the bad seam under your thumb." },
     { id = "g_away", when = { away = 14 }, text = "{away} away from the bench. Your hands will have forgotten half of what I showed them." },
   },
   notice = {
@@ -1848,7 +1848,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Bring me what you kill before it has sat a day in the sun, and I will show you what it can become." },
+      text = "Bring me what you kill before it has sat a day in the sun, hunter, and I will show you what it can become." },
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
       text = "You stirred the pot away from yourself without being told. Someone has burned you before, and you learned from it." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
@@ -2557,7 +2557,7 @@ P:NPC {
     { id = "n_druid", cat = "class", when = { class = { "DRUID", "HUNTER", "SHAMAN" } },
       text = "Here is one who will wear leather and be glad of it. You will find the others in this tent have very little to sell you." },
     { id = "n_plate", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, who will be wanting Bronk's mail as soon as you can bear the weight. Wear my leather under it, or it will rub you raw." },
+      text = "You will be wanting Bronk's mail as soon as you can bear the weight, warrior. Wear my leather under it, or it will rub you raw." },
   },
   start = "hello",
   nodes = {
@@ -3116,7 +3116,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Welcome back, friend! Set your pack down and tell me everything. I've missed your stories." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome, traveller. Set your pack down, buy what you need, and pick it up again." },
     { id = "g_hi", text = "Welcome, traveller! Set your pack down and tell me which road you came in by, and I will tell you what it has worn out." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and glad I am to see it. Where have your hooves or boots taken you since?" },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, friend, and glad I am to see it. Where have your hooves or boots taken you since?" },
     { id = "g_away", when = { away = 14 }, text = "{away}! You will have been past Camp Taurajo at least, in that time. Come, tell me how the road stands." },
   },
   notice = {
@@ -3125,7 +3125,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = { "Orc", "Troll" } },
       text = "You have come the long way, from Durotar and across the Barrens. I would give a good deal to hear what the Crossroads looks like this season." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and nearly out of shot by the weight of that pouch. I keep both shot and arrows, since Kennah Hawkseye sells the guns and cannot be troubled with what goes in them." },
+      text = "You're nearly out of shot by the weight of that pouch, hunter. I keep both shot and arrows, since Kennah Hawkseye sells the guns and cannot be troubled with what goes in them." },
   },
   start = "hello",
   nodes = {

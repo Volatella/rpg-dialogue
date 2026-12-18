@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend, come in, come in! You be one of de few who listen when I talk about de silithid, mon, and dat mean a great deal to me." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind de scrolls, and if you come to laugh at me about de silithid, Nerog already did it better." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah, it's you. Mind de scrolls, and if you come to laugh at me about de silithid, Nerog already did it better." },
     { id = "g_hi", text = "Mind the scrolls, please, because Nerog, who owns this shop, has them sorted by a system only he understands. Did you need somethin' from me?" },
     { id = "g_report", when = { questActive = TODO_QUEST("Zukk'ash Report") }, text = "Is that a report from Camp Mojache under your arm? Hadoken say he send one, so give it here, quick, mon." },
   },
@@ -170,7 +170,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The one who carries the Omosh secrets! Orokk is so glad to see you, friend, and he has been saving a story for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Orokk is working, so stand back from the sparks and say what you want, quickly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Orokk sees you have come back. Orokk is working, so stand back from the sparks and say what you want, quickly." },
     { id = "g_hi", text = "Orokk is working, so stand back from the sparks, or stand close and learn something." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "A smith! Orokk can see it in your forearms. Come, come, let Orokk look at your hands." },
     { id = "g_dance", when = { questDone = TODO_QUEST("Joys of Omosh") }, text = "There is the one who carries the Omosh secrets! Orokk is happy every time he sees you." },

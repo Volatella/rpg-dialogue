@@ -901,7 +901,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, you. Ride beside me, friend; I'll answer what I can." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep to the side. Ask while I ride." },
     { id = "g_default", text = "Keep to the side of the walkway, {class}. If you have something to ask, ask it while I ride." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Be brief, for I have the rest of the round still to make." },
+    { id = "g_back", when = { metBefore = true }, text = "Stopping me on my round again? Be brief, for I have the rest of it still to make." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Elune-adore. The night watch is the true watch, so say what you need and let me keep it." },
   },
   notice = {

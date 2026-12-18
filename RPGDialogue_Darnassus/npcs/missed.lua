@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Your pack is welcome here, and so are you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Bid or sell. That is all." },
     { id = "g_default", text = "Ishnu-alah. You have the dust of a long road on you, and I would guess a pack worth emptying." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and welcome. Tell me where you have been since, if you have a moment for it." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, {name}. Tell me where you have been since, if you have a moment for it." },
   },
   notice = {
     { id = "n_human", cat = "race", when = { race = "Human" },

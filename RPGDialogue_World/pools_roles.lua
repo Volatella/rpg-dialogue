@@ -2935,7 +2935,7 @@ P:Pool {
     { id = "n_rhok", cat = "gear", when = { equipped = 18713 },
       text = "Rhok'delar on your back. Hastat doesn't hand his wood to just anyone, so you've nothing left to prove in this yard." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You'll be wanting to know why we tame what you can become, I expect; every druid who comes through here asks sooner or later." },
+      text = "A druid, then. You'll be wanting to know why we tame what you can become, I expect; every druid who comes through here asks sooner or later." },
     { id = "n_beastpet_bear", cat = "pet", when = { pet = { family = "Bear" }, class = "HUNTER" },
       text = "A bear at your side, and a big one. It'll stand in front of you through anything, so long as you never let it go hungry." },
     { id = "n_beastpet_serpent", cat = "pet", when = { pet = { family = "Wind Serpent" }, class = "HUNTER" },

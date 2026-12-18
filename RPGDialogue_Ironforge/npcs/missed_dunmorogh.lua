@@ -505,7 +505,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, is it? I've nae guns on this rack, mind, but ye'll want an axe fer when the beast gets closer than the bullet." },
+      text = "Ye've a hunter's look, is it? I've nae guns on this rack, mind, but ye'll want an axe fer when the beast gets closer than the bullet." },
   },
   start = "hello",
   nodes = {

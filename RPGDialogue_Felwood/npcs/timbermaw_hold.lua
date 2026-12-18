@@ -293,9 +293,9 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman, and you can feel what's in those totems from over there, can't you? Most outsiders only smell them." },
+      text = "You can feel what's in those totems from over there, can't you? Most outsiders only smell them." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Whatever god you pray to, you might say a word over the basket in the corner before you leave; I won't be offended." },
+      text = "Whatever god you pray to, you might say a word over the basket in the corner before you leave; I won't be offended." },
   },
 
   start = "hello",

@@ -176,10 +176,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Stand closer, if you like; you've earned that much, and I'll not cut you in half for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand there, as before, and not one step closer, or I'll make good on what I said." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "So, you've come back. Stand closer, if you like; you've earned that much, and I'll not cut you in half for it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back once more. Stand there, as before, and not one step closer, or I'll make good on what I said." },
     { id = "g_default", text = "Back off, or I'll cut you in half." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Stand there, then, but not closer." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, then. Stand there, but not closer." },
     { id = "g_corr", when = { questActive = TODO_QUEST("Corruption") }, text = "The Black Guard Swordsmith still stands in Stratholme. Until he falls, we have nothing to talk about." },
     { id = "g_done", when = { questDone = TODO_QUEST("Corruption") }, text = "You killed the Black Guard's smith. I don't thank people often, so remember this one." },
   },

@@ -23,7 +23,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID", race = "Skyborne" },
-      text = "A druid. There are few of you among us. The Cenarion Circle will want to know you; let them, but remember it was the elements that raised you." },
+      text = "There are few druids among us. The Cenarion Circle will want to know you; let them, but remember it was the elements that raised you." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "You've walked the elemental trials; I can see it in how you stand, and that is good." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
@@ -148,8 +148,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. The Windshapers know something about being strange in the Horde, so I will not stare. Much." },
         { id = "h_default", key = true,
           text = "I'm Ayessa Dawnsinger, and I lead the Windshapers. The Earthen Ring answered when we called, and the Horde gave us a place to stand." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde", ["not"] = { race = "Skyborne" } }, text = "A warrior. The Horde gave us a place to stand, and its warriors are the reason that place stays standing." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde", ["not"] = { race = "Skyborne" } }, text = "A hunter, with a beast that walks beside you. These plains hold creatures I'm still learning to name." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde", ["not"] = { race = "Skyborne" } }, text = "The Horde gave us a place to stand, warrior, and its warriors are the reason that place stays standing." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde", ["not"] = { race = "Skyborne" } }, text = "You have a beast that walks beside you, hunter. These plains hold creatures I'm still learning to name." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. The Windshapers pray to the winds and not to gods, but Mulgore has taught me that the Horde holds many faiths, and I would understand yours." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde", ["not"] = { race = "Skyborne" } }, text = "A mage, at Gev'rek. My people shape the wind, so we know a little of what it is to bend the world, and to be careful when we do." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde", ["not"] = { race = "Skyborne" } }, text = "I'll speak plainly, as I try to with everyone: the wind goes still around you, and my people notice." },
@@ -412,7 +412,7 @@ P:NPC {
     { id = "mu_n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "The elements stir when you pass, young shaman, and they are not afraid of you. That is the first thing the Earthen Ring looks for in anyone." },
     { id = "mu_n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, and the green is strong in you. I may have need of your Circle's wisdom before long, so keep your ears open in Moonglade." },
+      text = "The green is strong in you, druid. I may have need of your Circle's wisdom before long, so keep your ears open in Moonglade." },
     { id = "mu_n_tauren", cat = "race", when = { race = "Tauren" },
       text = "The ancestors at Gloomrise may be your own kin, so what is done to them is done to all the tribes. I will not ask you to stand aside." },
     { id = "mu_n_scourge", cat = "race", when = { race = "Scourge" },

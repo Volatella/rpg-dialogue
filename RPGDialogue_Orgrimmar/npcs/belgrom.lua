@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Thrall listens when I speak of those who have served the Horde well, and lately I have spoken of you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar, and welcome back. Thrall listens when I speak of those who have served the Horde well, and lately I have spoken of you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Make it quick, {class}. I have counsel to give and no time to waste on those who have given me reason to doubt them." },
     { id = "g_valley", text = "Make it quick, {class}. Thrall may want my counsel at any moment, and I don't keep the Warchief waiting." },
     { id = "g_betrayed", when = { questActive = TODO_QUEST("Betrayed") }, text = "Ag'tor is waiting for you at Valormok. Go, and don't come back with excuses." },

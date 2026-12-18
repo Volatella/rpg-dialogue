@@ -190,7 +190,7 @@ P:NPC {
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. You will want ankhs, and I keep them well stocked, because nobody asks for one twice in the same life." },
+      text = "You will want ankhs, shaman, and I keep them well stocked, because nobody asks for one twice in the same life." },
     { id = "n_warlock", cat = "fel", when = { class = "WARLOCK" },
       text = "I sell to your kind as to any other. I only ask that you open nothing in my shop that you bought in the Cleft." },
   },
@@ -365,14 +365,14 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha! My best customer, back by the fire! Sit down and smell that, {class}, because I've saved you the end piece, and the end piece is the best." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're buying, buy, and if you're not, stand out of the smoke so the hungry ones can find me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hungry again? If you're buying, buy, and if you're not, stand out of the smoke so the hungry ones can find me." },
     { id = "g_default", text = "Come closer, {class}, and smell that! You cannot fight on an empty belly, and you cannot have a full one anywhere better than here." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, the smoke pulled you back! It does that to everyone, sooner or later." },
     { id = "g_done", when = { questDone = TODO_QUEST("Favorite Food") }, text = "The lunch bringer! Thatog's boy was here at midday again with three friends, and they ate like a raiding party." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! You bring down the meat and I make it worth eating, so I count the two of us as partners in the same honest trade." },
+      text = "You bring down the meat, hunter, and I make it worth eating, so I count the two of us as partners in the same honest trade." },
     { id = "n_cook", cat = "hunger", when = { profession = "Cooking" },
       text = "You work a kitchen yourself, and I can tell by the way you looked at the fire before you looked at me. Do not ask what is in the glaze, because I will not tell you." },
   },
@@ -906,7 +906,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Rods, dusts and essences, and I'll weigh yours generously." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Rods, dusts and essences, {class}, weighed honestly. I'll weigh yours twice." },
     { id = "g_default", text = "Rods, dusts and essences, {class}, weighed honestly. Do not sneeze near the scale." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Tell me you have not come to return dust, because it does not go back in the jar." },
+    { id = "g_back", when = { metBefore = true }, text = "Hm, a returning customer. Tell me you have not come to return dust, because it does not go back in the jar." },
   },
   notice = {
     { id = "n_ench", cat = "profession", when = { profession = "Enchanting" },

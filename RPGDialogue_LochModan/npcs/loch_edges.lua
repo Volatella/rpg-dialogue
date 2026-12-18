@@ -26,7 +26,7 @@ P:NPC {
     { id = "n_fisher", cat = "craft", when = { profession = "Fishing" },
       text = "Ye've a fisher's squint, an' a line burn on yer thumb. Good; that means ye've had somethin' worth pullin'." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, an' ye'll think fishin' is huntin' wi' a string. It isnae, for here the patience is the whole o' it." },
+      text = "I'll wager a hunter thinks fishin' is huntin' wi' a string. It isnae, for here the patience is the whole o' it." },
   },
 
   start = "hello",
@@ -411,7 +411,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ach, it's you, an' I'm glad tae see ye, though the answer's still no about the gate. Sit a while, if ye like." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The answer's still no, an' it'll still be no tomorrow, so save yer breath an' yer boots." },
     { id = "g_default", text = "Before ye ask, the answer's no. I will NOT open that gate, so save yer breath for the walk round." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, an' I can see the question in yer face from here. It's still no." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at my post, an' I can see the question in yer face from here. It's still no." },
     { id = "g_away", when = { away = 14 }, text = "Ye've been gone {away}, an' ye've come back tae ask about the gate again, I suppose. My answer hasnae moved, an' neither have I." },
     { id = "g_horn", when = { questActive = TODO_QUEST("The Horn of the Beast") }, text = "Is that a horn ye're carryin'? Wait, let me see it, for there's somethin' stuck in it I'd know anywhere." },
     { id = "g_key", when = { questDone = TODO_QUEST("At Last!") }, text = "So Curator Thorius gave ye a key, did he? Then ye can open that gate yerself, an' I'll still no' do it for ye." },

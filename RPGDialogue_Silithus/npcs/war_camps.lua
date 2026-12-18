@@ -212,7 +212,7 @@ P:NPC {
     { id = "n_b1", cat = "class", when = { class = "WARRIOR" },
       text = "Now that's an arm that's swung something heavier than a quill. I could use a dozen like ye on the north picket." },
     { id = "n_b2", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, eh? Rifleman Torrig swears the big ones have a soft spot behind the head, so shoot there and tell me if he's lying." },
+      text = "Ye've a rifle or a bow, eh? Rifleman Torrig swears the big ones have a soft spot behind the head, so shoot there and tell me if he's lying." },
   },
 
   start = "hello",

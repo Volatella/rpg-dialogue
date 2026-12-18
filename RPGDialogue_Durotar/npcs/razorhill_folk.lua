@@ -19,10 +19,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and right on time! Stand by the fire, there's a plate here for you, and I won't even make you peel anything first." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either you're here to work or you're in the way, so pick one and be quick about it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and right on time! Stand by the fire, there's a plate here for you, and I won't even make you peel anything first." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my kitchen? Either you're here to work or you're in the way, so pick one and be quick about it." },
     { id = "g_default", text = "If you're here to eat, you're early, and if you're here to help, you're late. Either way, stand out of the smoke." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, I've got another job, and you've got legs." },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? Good, I've got another job, and you've got legs." },
     { id = "g_eggs", when = { questActive = TODO_QUEST("Break a Few Eggs") }, text = "Eggs! Taillasher eggs, from the Echo Isles! Breakfast doesn't wait for you to finish admiring the view." },
     { id = "g_pears", when = { questActive = TODO_QUEST("This Fruit Could Bite Back") }, text = "The prickly pears grow west of town, past the quilboar camps. Mind the spines, because the fruit fights back nearly as hard as the boars do." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I fed the whole garrison every day of it without your help. Not that anyone noticed." },
@@ -422,7 +422,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I be Shoja'my, and these be my stables, though the orcs think they be in charge of them. I keep the beasts that hunters cannot carry with them, and I feed them better than the grunts get fed." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter! Good, I like hunters, you be the only ones who ever come back for the beasts you leave. Who you want me to look after today?" },
+          text = "Good, I like hunters, you be the only ones who ever come back for the beasts you leave. Who you want me to look after today?" },
         { id = "h_orc", when = { race = "Orc" },
           text = "An orc who come to the stables and not the barracks. Either you be a hunter, or you be hidin' from Cook Torka's chores, and both be fine with me." },
       },

@@ -22,9 +22,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend! Sit down, sit down, for you're the one person in Menethil I'm actually happy to see come through that door." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've nothing in my pockets and nowhere to be, and my ribs still remember you, so let's keep this short." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, not you. I've nothing in my pockets and nowhere to be, and my ribs still remember you, so let's keep this short." },
     { id = "g_default", text = "Evening, friend. No, no, sit wherever you like, I was only resting my eyes near the door." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I've nothing in my pockets, I've nowhere to be, and I'm very much enjoying my drink, so let's keep it friendly." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh! It's you, friend. I've nothing in my pockets, I've nowhere to be, and I'm very much enjoying my drink, so let's keep it friendly." },
     { id = "g_after", when = { questDone = Q_DIPLOMAT }, text = "Ah, the one who leaned on me till I talked. My ribs still remember you fondly, if you were wondering." },
   },
 

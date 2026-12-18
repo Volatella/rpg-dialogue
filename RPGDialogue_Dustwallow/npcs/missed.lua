@@ -171,7 +171,7 @@ P:NPC {
     { id = "n_muddy", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Goodness, look at the state of you. The smith's just up the road, and you'll want to see him before you see anything else with teeth." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest! We've few enough on the island, and I'd take it kindly if you said a word for this house before you go." },
+      text = "Bless you for coming, priest. We've few enough on the island, and I'd take it kindly if you said a word for this house before you go." },
   },
   start = "hello",
   nodes = {
@@ -967,7 +967,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and one who looks after the string, I see. We'll get on well, for I've little patience with those who don't." },
+      text = "You look after your string, I see. We'll get on well, for I've little patience with those who don't." },
     { id = "n_pet", cat = "pet", when = { pet = { named = true } },
       text = "That's a fine animal at your heel. Keep {pet} out of the fletching, if you would, for feathers bring out the worst in them." },
   },
@@ -1145,7 +1145,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend! The pier's yours, and I'll make sure you get the best spot on the boat." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. This is the pier for Menethil. Get on or get off." },
     { id = "g_default", text = "Good day, {class}! This is the pier for Menethil Harbor, and if that's not where you're bound, you're standing in the wrong place." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Coming or going this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back on the docks! Coming or going this time?" },
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = { "Dwarf", "Gnome" } },

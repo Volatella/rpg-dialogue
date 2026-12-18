@@ -531,7 +531,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Gibbert's the name, weapons are the game, and in Un'Goro the game is staying alive, friend. Swords, axes, maces, a few staves, all hauled down the ramp from Gadgetzan at great personal expense, and that personal expense goes straight on the price tag." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter! I've got nothing that shoots, pal, but when a raptor gets inside your bow range you'll want somethin' sharp in the other hand, believe me." },
+          text = "I've got nothing that shoots, pal, but when a raptor gets inside your bow range you'll want somethin' sharp in the other hand, believe me." },
         { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You've died a few times down there, pal, I can see it on you, and that tells me you've been bringing the wrong weapon to the crater. Take a look at my stock before you go back down, because a bigger blade is cheaper than another walk from the spirit healer." },
       },
       again = {

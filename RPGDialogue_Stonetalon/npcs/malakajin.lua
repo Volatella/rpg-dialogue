@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, you. Lean as close as you like, friend. Even the green jar likes you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the jars, {class}. The green one bites, and I've no reason to stop it." },
     { id = "g_default", text = "Mind the jars, {class}, because the green one bites if you lean too close. You want something from Jeeda, or did you just climb the wrong stairs?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Jayka says you ask a lot of questions downstairs, which means you'll fit right in up here." },
+    { id = "g_back", when = { metBefore = true }, text = "Climbed up to see me again? Jayka says you ask a lot of questions downstairs, which means you'll fit right in up here." },
     { id = "g_jinzil", when = { questActive = TODO_QUEST("Jin'Zil's Forest Magic") }, text = "You're running an errand for Jin'Zil? Then tell him Jeeda of Sun Rock is still waiting for an answer to her letters, and mean it." },
   },
 
@@ -25,7 +25,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A Darkspear! Sit down, and tell me everything your witch doctors taught you, because I've been learning from books and guesswork up here." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. You ask the spirits politely and wait for an answer, and a witch doctor makes them a bargain instead, so we'll never quite agree, you and I." },
+      text = "You ask the spirits politely and wait for an answer, and a witch doctor makes them a bargain instead, so we'll never quite agree, you and I." },
   },
 
   start = "hello",
@@ -419,7 +419,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, mon, an' all in one piece! Dat be because you careful, an' Ken'zigla always like a careful one." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Don't touch de pots, an' don't touch nothin' else either, because I be watchin' your hands today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ken'zigla see you comin', mon. Don't touch de pots, an' don't touch nothin' else either, because I be watchin' your hands today." },
     { id = "g_hello", text = "Don't touch the pots, mon. Anything else you can touch, but not the pots." },
     { id = "g_active", when = { questActive = TODO_QUEST("Ken'zigla's Draught") }, text = "Give Dogran half the draught, mon, then wait a night before the other half, and don't you forget." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ken'zigla's Draught") }, text = "Word come back from Taurajo dat the grunt be walkin'. Good brew, mon, if I say so myself." },

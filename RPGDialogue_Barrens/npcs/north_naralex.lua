@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Then you understand what was lost down there better than most, and I'm sorry you have to see it." },
+      text = "Druid, you understand what was lost down there better than most, and I'm sorry you have to see it." },
     { id = "n_form", cat = "form", when = { form = { "bear", "cat" } },
       text = "Please take your own shape while we talk. The last thing I saw walking on four legs out of those caves had no mind left in it." },
   },
@@ -173,10 +173,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and I'm actually glad, which is a rare thing in this cave. Come see what the last batch of hides has taught me." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the hides and keep to the side of the wall; I'm busy, and I don't have time for a long talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Down here again? Mind the hides and keep to the side of the wall; I'm busy, and I don't have time for a long talk." },
     { id = "g_default", text = "Mind the hides drying by the wall, {class}. They stink, but they're the most useful things in this cave." },
     { id = "g_hides", when = { questActive = TODO_QUEST("Deviate Hides") }, text = "Any hides yet? I'd take them torn, scorched or bloody, as long as they came off something deviate." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, I've a new hide to show you, and nobody else here will look at it without flinching." },
+    { id = "g_back", when = { metBefore = true }, text = "Good timing; I've a new hide to show you, and nobody else here will look at it without flinching." },
     { id = "g_cleared", when = { cleared = "Wailing Caverns" }, text = "They say you went all the way down. Then you saw what I've only guessed at from skins, and I would give a great deal to hear it plainly." },
     { id = "g_away", when = { away = 14 }, text = "It's been some weeks. The beasts have changed again since you were here, and not for the better." },
   },
@@ -185,9 +185,9 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = { "Skinning", "Leatherworking" } },
       text = "A skinner, by your hands. Then you'll be gentler with the hides than most, and I'll thank you for it." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Keep your beast away from anything in the caverns, because I've seen what the nightmare does to an animal that eats there." },
+      text = "Keep your beast away from anything in the caverns, because I've seen what the nightmare does to an animal that eats there." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You'll have opinions about what we did here, and you're entitled to them. Come and look at the evidence before you give them." },
+      text = "You'll have opinions, druid, about what we did here, and you're entitled to them. Come and look at the evidence before you give them." },
   },
 
   start = "hello",
@@ -342,7 +342,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "Shu'halo, so far from Mulgore. The Earthmother walks with you here too, though she weeps a little in this place." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Then you can feel it too, the wrongness under the grass, like a fever in the ground." },
+      text = "You can feel it too, druid, the wrongness under the grass, like a fever in the ground." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "One who hears the elements. Then you will have noticed that the water under this hill does not answer as water should." },
   },

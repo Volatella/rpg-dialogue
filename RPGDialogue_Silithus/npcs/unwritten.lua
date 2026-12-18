@@ -2086,7 +2086,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, you come back, mon! De Horde needs strong hands like yours, and I be glad to see dem." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. I be busy with de war effort, so you make it quick or you go find somebody else." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, mon? I be busy with de war effort, so you make it quick or you go find somebody else." },
     { id = "g_default", text = "Ya come to help the Horde, mon? Good. There be plenty of work." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "Alliance. Go find your own sergeant; dis one be busy." },
   },
@@ -2708,7 +2708,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ho, there's a face I'm glad tae see! Stand up straight, {class}, an' let the duke shake yer hand, for ye've earned it twice over." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand up straight, for ye're in the presence o' a duke, an' dinnae expect me tae be glad o' it twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are ye? Stand up straight, for ye're in the presence o' a duke, an' dinnae expect me tae be glad o' it twice." },
     { id = "g_default", text = "Ho there, {class}! Stand up straight; ye're in the presence o' the Alliance's finest, an' I mean meself." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I like a face that doesnae run from a duke." },
   },

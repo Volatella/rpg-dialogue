@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There you are! Feet apart, yes, perfect. You've been practicing. Come, show me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Feet apart! No, wrong. Wrong again. What do you want?" },
     { id = "g_default", text = "Feet apart, {class}, you're standing like a man waiting for a carriage! There, that's better, now what do you want?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still leaning on your back foot. We'll mend that yet." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in my yard, and still leaning on your back foot. We'll mend that yet." },
   },
   notice = {
     { id = "n_warrior", cat = "soldier", when = { class = "WARRIOR" },
@@ -604,7 +604,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Hey, you! Watch me land this one. Red Team's got the strongest arm in the yard!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Make it quick. I'm up in a moment." },
     { id = "g_default", text = "Make it quick, {class}, I'm up again in a moment. Red Team doesn't keep the Blues waiting, we just knock them down." },
-    { id = "g_back", when = { metBefore = true }, text = "You again? Stay and watch this time, I'm in good form today." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for another look? Stay and watch this time, I'm in good form today." },
   },
   notice = {
     { id = "n_warrior", cat = "soldier", when = { class = "WARRIOR" },

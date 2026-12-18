@@ -14,10 +14,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, mortal, and I find I do not mind. Sit, if your kind can bear the heat." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the mortal returns, and I find I do not mind. Sit, if your kind can bear the heat." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I've eaten creatures for less insolence than yours. Be brief." },
     { id = "g_default", text = "Only a fool disturbs me in my own lair. Are you a fool, mortal, or merely lost?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again, still unburned and still impertinent. I'm almost impressed." },
+    { id = "g_back", when = { metBefore = true }, text = "Once more before me, still unburned and still impertinent? I'm almost impressed." },
   },
 
   notice = {
@@ -111,9 +111,9 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman. You beg favors from fire and stone, little one, and you think they answer out of friendship, which amuses me more than you can know." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "You beg favors from fire and stone, little shaman, and you think they answer out of friendship, which amuses me more than you can know." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A thief. I can smell gold on your fingers, little one, and none of it was given to you freely." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage. Your kind toy with sparks and call it mastery, while my flight was born in the deep fire of the world. Still, you interest me, and very little does." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "Your kind toy with sparks and call it mastery, mage, while my flight was born in the deep fire of the world. Still, you interest me, and very little does." },
         { id = "h_default", key = true,
           text = "I am Cyrus Therepentous, of the Flight, and I am deciding whether to devour you whole or let you live to be useful. Choose your next words with care." },
         { id = "h_proof", when = { questActive = TODO_QUEST("A Taste of Flame") },
@@ -121,10 +121,10 @@ P:NPC {
         { id = "h_fire", tags = { "news" }, when = { questRecent = { TODO_QUEST("A Taste of Flame"), days = 7 } },
           text = "The mountain's fire still burns in me, and it is sweeter than anything you could imagine. Take your prize and leave my sight before I remember that I am hungry." },
         { id = "h_warcl", when = { class = "WARRIOR" },
-          text = "A warrior. You stand as though steel could save you from me, little one, which is either courage or stupidity, and among your kind I have rarely seen the difference." },
+          text = "You stand as though steel could save you from me, little warrior, which is either courage or stupidity, and among your kind I have rarely seen the difference." },
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "A hunter. How charming that you think yourself the predator here." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. Your kind speaks of a great Dream and the green ones who keep it, mortal, and the Flight has opinions about those green ones, which you have not earned the right to hear." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "Your kind speaks of a great Dream and the green ones who keep it, druid, and the Flight has opinions about those green ones, which you have not earned the right to hear." },
       },
       again = {
         { id = "h_again", text = "You are still here, mortal, and still talking. Go on, then; amuse me." },

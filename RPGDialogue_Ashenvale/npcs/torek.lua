@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The raiders still talk about you, and I've stopped them laughing, so come and tell me what you've been hitting." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll say you're Horde, because Thrall says so, but I've not seen a scar on you yet that I'd trust." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Out of the trees again, are you? I'll say you're Horde, because Thrall says so, but I've not seen a scar on you yet that I'd trust." },
     { id = "g_pj_dead", when = { prejudiced = true }, text = "A Forsaken in my raiding camp. Thrall says you're Horde, so I'll say it too, but a warrior who can't bleed can't earn a scar, and I don't trust anyone who has nothing left to lose." },
     { id = "g_pj_over", when = { prejudiced = "overcome" }, text = "There you are! I've been telling the raiders you fight like an orc with a grudge, and they laughed, so I made them stop. I was wrong about the Forsaken, or at least about you." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Torek's Assault") } }, text = "Lok'tar, {class}, come here! I've got a fight that needs one more blade, and there's honor enough in it for both of us." },

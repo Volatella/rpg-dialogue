@@ -292,7 +292,7 @@ P:NPC {
     ygrown = {
       lines = {
         { id = "yregina_ygrown_d", text = "A priest at the chapel, maybe, or a healer at the keep. Somebody who knows how to fix people when they fall off towers. Jesse says that's boring. I say it's useful." },
-        { id = "yregina_ygrown_v0", when = { class = "PRIEST" }, text = "A priest, like you! Somebody who knows how to fix people when they fall off things. Jesse says it's boring. Do you think it's boring?" },
+        { id = "yregina_ygrown_v0", when = { class = "PRIEST" }, text = "You're a priest, like me! Somebody who knows how to fix people when they fall off things. Jesse says it's boring. Do you think it's boring?" },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -345,10 +345,10 @@ P:NPC {
     third = "{name} met Thomas Booker, a labourer at Menethil Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! I'd shake your hand, but mine's covered in muck, so we'll call it shaken and leave it there." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! I'd shake your hand, but mine's covered in muck, so we'll call it shaken and leave it there." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Mind your step, and mind my shovel, and we'll get along well enough." },
     { id = "g_default", text = "Morning! Mind where you step, because I've only just shovelled that and I'd hate to do it twice." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Come to lend a hand, or only to watch a man work?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the docks! Come to lend a hand, or only to watch a man work?" },
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -851,7 +851,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Then you'll want to hear what I've seen out in the marsh, because some of it would look very fine on a wall." },
+      text = "Do I see a bow? Then you'll want to hear what I've seen out in the marsh, because some of it would look very fine on a wall." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "You're not with the Explorers' League, are you? Because whatever they say, I never took anything from Whelgar's dig that wasn't already lying about." },
   },
@@ -992,7 +992,7 @@ P:NPC {
     { id = "g_default", text = "Ishnu-alah. You are not one of the sailors, so I will assume you have not come to tell me the boat is late again." },
     { id = "g_nelf", when = { race = "NightElf" }, priority = 5,
       text = "Ishnu-alah, {g:brother|sister}. It is good to see a face that will still be young when this harbor's grandchildren are old. Are you bound for home, or away from it?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The boat has still not come, so the tide and I are keeping each other company." },
+    { id = "g_back", when = { metBefore = true }, text = "Ishnu-alah, traveler. The boat has still not come, so the tide and I are keeping each other company." },
   },
   notice = {
     { id = "n_rc_human", cat = "race", when = { race = "Human" },

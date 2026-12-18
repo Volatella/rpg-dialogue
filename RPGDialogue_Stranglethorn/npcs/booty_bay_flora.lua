@@ -44,7 +44,7 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID" },
           text = "A druid in my little shop! I always feel as though I should apologise to you for the dried things on the beams, but they were picked with care, I promise you that." },
         { id = "h_shaman", when = { class = "SHAMAN" },
-          text = "A shaman, is it? I've had your kind up here before, and not one of them could leave the window, listening to something I couldn't hear, so you're welcome to do the same." },
+          text = "You've the look of a shaman. I've had your kind up here before, and not one of them could leave the window, listening to something I couldn't hear, so you're welcome to do the same." },
         { id = "h_tauren", when = { race = "Tauren" },
           text = "Mind your horns on the lintel, friend, the goblins built the doorways for goblins. I'm glad to see you, because tauren herbalists always teach me something before they leave." },
         { id = "h_troll", when = { race = "Troll" },

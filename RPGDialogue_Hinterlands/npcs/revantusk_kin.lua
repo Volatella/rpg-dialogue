@@ -241,9 +241,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, me favourite customer be back! Come see, mon, I got new arrows fletched since you left." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy your arrows an' go, an' don't be standin' round my quivers all day." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, back again. Buy your arrows an' go, an' don't be standin' round my quivers all day." },
     { id = "g_default", text = "Arrows, mon, sharp ones an' rough ones an' quivers to put dem in. What you be needin'?" },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, an' your quiver be lookin' thin! Come, come, Renn'az fix dat." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Hunter, your quiver be lookin' thin! Come, come, Renn'az fix dat." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Good. Arrows be de only ting dat always run out, mostly when de Vilebranch come callin'." },
   },
 

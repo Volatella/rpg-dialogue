@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best customer, and in a jerkin of mine, which is the finest compliment there is. Come in and see the new hides." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the hides, buy what you came for, and spare me your opinions on my stitching." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among the hides? Mind them, buy what you came for, and spare me your opinions on my stitching." },
     { id = "g_default", text = "Come in, come in, and mind the hides by the door. Some of them are still deciding whether to be armor." },
     { id = "g_leather", when = { class = { "ROGUE", "DRUID", "HUNTER" } }, text = "Ah, someone who wears leather for a living. Turn around, let me see the seams, and then let me apologise on behalf of whoever sewed them." },
     { id = "g_away", when = { away = 14 }, text = "{away} away, and you come back in the same jerkin. I'm wounded, though I'll recover if you buy something." },
@@ -213,9 +213,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the one customer who knows which end of the bow goes where. Come in; somebody finally brought me some decent wood." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The bows are on the rack, and the armorer's two doors down if you'd rather bother him." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my rack? The bows are on it, and the armorer's two doors down if you'd rather bother him." },
     { id = "g_default", text = "Bows, arrows, strings. If you want a sword, the armorer's two doors down, and he's welcome to you." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Good, finally someone who knows which end of the bow goes where." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Your bow's well kept. Good, finally someone who knows which end of the bow goes where." },
     { id = "g_warrior", when = { class = { "WARRIOR", "ROGUE" } }, text = "Looking for something to throw at things from a safe distance? Sensible, for once." },
   },
   notice = {
@@ -656,7 +656,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, and hello to whoever you've brought along. The beasts settle when you come in, you know, and that's rare." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Slowly, please, and quietly. The beasts remember you, and I'm afraid I do as well." },
     { id = "g_default", text = "Slowly, please. The beasts don't like sudden movements, and they like the dead even less." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, with a companion, I hope. Bring them in and let me have a look." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "You're a hunter, with a companion, I hope. Bring them in and let me have a look." },
     { id = "g_pet", when = { pet = { type = "Beast" } }, text = "And who's this? {pet}, is it? Hello, {pet}, aren't you a fine one." },
   },
   notice = {

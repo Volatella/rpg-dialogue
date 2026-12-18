@@ -82,13 +82,13 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Gwyn Farrow, and I sell mushrooms to the Sepulcher. They grow well in the dark and the damp, which is the only thing this forest has more of than worgen." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman! You'll know which mushrooms the spirits like, I expect, and I'd love to know, because I've three here I can't put a name to." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, come to see my mushrooms! I keep them in the dark under the stairs, and they grow better here than anything I tried to grow in life." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior! You'll be hungry after the worgen, I'd wager, and I've a few mushrooms that won't hurt you even if you're still breathing." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter! You'll walk past more mushrooms in a day than I find in a week, so look down now and then, would you?" },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Oh, you carry totems! You'll know which mushrooms the spirits like, I expect, and I'd love to know, because I've three here I can't put a name to." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "You're a druid, come to see my mushrooms! I keep them in the dark under the stairs, and they grow better here than anything I tried to grow in life." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You've a fighter's appetite, I'd wager! You'll be hungry after the worgen, I'd wager, and I've a few mushrooms that won't hurt you even if you're still breathing." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You've a hunter's eyes! You'll walk past more mushrooms in a day than I find in a week, so look down now and then, would you?" },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, how lovely! Mind the purple caps at the end of the table, dear, because they'd have you seeing visions you never prayed for." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage! Can you tell what a mushroom is just by looking at it? No? Then you'll have to trust me." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin! Oh, how lovely, and would you mind holding your hand over these caps, because I've always wondered whether a mushroom that grows in a crypt can stand a bit of the Light." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A knight of the Light! Oh, how lovely, and would you mind holding your hand over these caps, because I've always wondered whether a mushroom that grows in a crypt can stand a bit of the Light." },
       },
       choices = {
         { text = "Do any of your mushrooms help with healing, Gwyn?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -187,9 +187,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and dressed properly for once! Come in; I've robes I'd actually trust you to wear." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, and your clothes are no better. Buy something, please, and then wear it somewhere I can't see." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you've come back, and your clothes are no better. Buy something, please, and then wear it somewhere I can't see." },
     { id = "g_shop", text = "Robes, gloves and boots, and none of them moth-eaten, which is rare in a crypt. Come and look." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and your clothes are worse than last time. Come in before I faint." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh dear, it's you, and your clothes are worse than last time. Come in before I faint." },
   },
   notice = {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
@@ -257,11 +257,11 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Andrea Boynton, clothier, and I sell robes and cloth armor to the Sepulcher's mages and priests. Most of them come to me looking like they dressed in the dark, which I suppose they did." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, in mail and furs with totems knocking about your belt? Come here and let me at least fix how all that's tied on." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! You change shape, I'm told, so tell me, what happens to the robe?" },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. I don't sell anything you'd wear, {class}, but I'll say this much: that tabard needs mending, and badly." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter, tracking mud across my floor. Your lot are always the worst, because you've been crawling through the undergrowth for days." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, and in robes that have seen far too many roads. Come here and let me look at that hem before it drags you into a bog." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "A rogue! Dark leather, I suppose, and all of it buckled wrong. Stand still and let me look at you." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "I hear druids change shape! You change shape, I'm told, so tell me, what happens to the robe?" },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "You've a soldier's look. I don't sell anything you'd wear, {class}, but I'll say this much: that tabard needs mending, and badly." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You're a hunter, tracking mud across my floor. Your lot are always the worst, because you've been crawling through the undergrowth for days." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "You're a priest, and in robes that have seen far too many roads. Come here and let me look at that hem before it drags you into a bog." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "Leathers and daggers! Dark leather, I suppose, and all of it buckled wrong. Stand still and let me look at you." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, in plate over dead shoulders! Come here and let me see how that tabard sits, because the Silver Hand always wore theirs crooked and I'll not have you carrying on the tradition." },
       },
       choices = {
@@ -361,7 +361,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, I see, and still coming back to me. The forest hasn't eaten you yet, and I'm glad of it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Take what you need for the forest and go, and try not to let it eat you on my account." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stocking up for the forest again? Take what you need and go, and try not to let it eat you on my account." },
     { id = "g_shop", text = "Food, water and bags, enough to get you through the forest if you're careful. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "Still alive, or whatever we call it? Then the forest hasn't eaten you yet, which is good for business." },
   },
@@ -429,13 +429,13 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Edwin Harly, and I keep the supplies for the Sepulcher. Silverpine is a forest that eats travelers, so everything I sell is meant to help you get out of it alive, or as alive as you were when you came in." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman. You'll want water and food like any of the living, and I've both, though the water tastes of the crypt." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Spirit-talkers eat too, I suppose. You'll want water and food like any of the living, and I've both, though the water tastes of the crypt." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. You'll be going into the forest, I expect, so buy what you need now, because the forest won't sell you anything." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. You'll need more than a sword to get through Silverpine, {class}, so buy rations and water before you start swinging." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter. You'll eat off the land, I expect, and I'd advise against it, because half the land in Silverpine is trying to eat you." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. Good, you can pray over the bandages I sell, because Silverpine goes through them faster than I can stock them." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "A warlock. Your demon won't need food, but you will, and this forest eats travelers who forget." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin. Silverpine eats travellers, holy or not, so buy your supplies and don't count on the Light to find the road for you in the fog." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "That sword won't feed you. You'll need more than a sword to get through Silverpine, {class}, so buy rations and water before you start swinging." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "You'll be a hunter, then. You'll eat off the land, I expect, and I'd advise against it, because half the land in Silverpine is trying to eat you." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Good, a priest. Good, you can pray over the bandages I sell, because Silverpine goes through them faster than I can stock them." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "You smell of the Twisting Nether. Your demon won't need food, but you will, and this forest eats travelers who forget." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "Holy plate rusts in this fog too, paladin. Silverpine eats travellers, holy or not, so buy your supplies and don't count on the Light to find the road for you in the fog." },
       },
       choices = {
         { text = "How many travellers does Silverpine take, Edwin?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },

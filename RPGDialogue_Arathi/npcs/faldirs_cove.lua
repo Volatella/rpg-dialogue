@@ -57,7 +57,7 @@ P:NPC {
         { id = "h_seahorn", when = { questDone = TODO_QUEST("Death From Below") },
           text = "Seahorn's going to hear about all this eventually, and I'd like to be the one who tells him. A captain who brings home some gold gets forgiven for a lot." },
         { id = "h_rogue", when = { class = "ROGUE" },
-          text = "A rogue! You'd fit right in with the Raiders, matey, and nobody here asks where your last purse came from." },
+          text = "Soft boots and quick fingers, eh? You'd fit right in with the Raiders, matey, and nobody here asks where your last purse came from." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "Horde, eh? The Blackwater Raiders sail for Booty Bay and gold, not for kings or warchiefs, so you're as welcome here as anyone who pulls an oar." },
         { id = "h_dd_drowned", when = { deathCause = "drowning" },

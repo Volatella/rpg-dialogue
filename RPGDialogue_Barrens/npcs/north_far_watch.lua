@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_prej", when = { prejudiced = true }, text = "Skyborne. I've got a whole border to watch, and now there's people coming down out of the sky that nobody told me about. Don't take it personally that I keep an eye on you." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You know, I wrote to Orgrimmar about you lot the first time you came through. I might write again and tell them you're all right, if I can find the ink." },
     { id = "g_watch", text = "Far Watch Post. If you're lost, the Crossroads is west, and if you're not, state your business." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, because nobody else climbs up here unless Sergra Darkthorn sends them, and you don't look like one of hers." },
+    { id = "g_back", when = { metBefore = true }, text = "Another climber, and a familiar one. Good, because nobody else comes up here unless Sergra Darkthorn sends them, and you don't look like one of hers." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away} and back in one piece? Most of the runners who leave this post can't say that." },
   },
 
@@ -234,7 +234,7 @@ P:NPC {
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
       text = "I can smell the Nether on your sleeves, and so can the Burning Blade, so don't go near Dreadmist unless you want them to try to recruit you." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Good, the elements will tell you what I can't, which is how sick this land gets wherever the cult lights its fires." },
+      text = "The elements will tell you what I can't, which is how sick this land gets wherever the cult lights its fires." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc. Then you know what the Blade was, before Thrall, and you'll understand why some of us still look over our shoulders." },
   },
@@ -417,7 +417,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren, by the weight on the stones. Orm Stonehoof up on the bluffs is a friend of mine, and he says your people are slow to buy and quick to break things, and he means it kindly." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, and young by the sound of it. Come here and let me put a hand on your shield, because I can tell more by touch than most smiths can by looking." },
+      text = "You sound young, warrior. Come here and let me put a hand on your shield, because I can tell more by touch than most smiths can by looking." },
   },
 
   start = "hello",
@@ -587,7 +587,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You stand straighter than you did, {class}. Good; it means you listened, and few enough of the young ones do that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, and still slouching. Say what you came to say, and then get out of my sight until you've learned to stand." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look at that spine. Still slouching. Say what you came to say, and then get out of my sight until you've learned to stand." },
     { id = "g_default", text = "Stand up straight when you come to me, {class}. Slouching gets you killed." },
     { id = "g_path", when = { questActive = TODO_QUEST("Path of Defense") }, text = "Well? Have you got what I sent you for, or have you come to tell me why not?" },
     { id = "g_ready", when = { questReady = TODO_QUEST("Path of Defense") }, text = "You've the horns, I can smell the lizard on you. Bring them here and let's have a look at your shield arm." },
@@ -597,7 +597,7 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Let's see your feet, because they tell me more than your axe ever will." },
+      text = "Let's see your feet, because they tell me more than your axe ever will." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "Look at the state of that armor. You've been taking hits you should have turned, and I can count each one in the dents." },
   },

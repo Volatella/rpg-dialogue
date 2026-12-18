@@ -211,7 +211,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Come in, and don't bother with the maps; I've found a book I want to tell you about." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Take a map if you want one, but don't touch the books, I've only just put them in order." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for a map? Take one if you want, but don't touch the books, I've only just put them in order." },
     { id = "g_hi", text = "If you're after a map, take one, they're all the same and they're all wrong. If you're after a book, now that's a different conversation." },
     { id = "g_tome", when = { questActive = TODO_QUEST("Tome of the Cabal") }, text = "The Tome of the Cabal! Have you found the rest of it? Tell me you've found the rest of it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Did you bring a book? No? Well, come in anyway, I've a map to ignore." },
@@ -221,7 +221,7 @@ P:NPC {
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
       text = "A warlock, and a well-read one, I can tell from your eyes. You have the squint." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, so you've had a library at your back all your life and probably never thanked it. I'd give this whole desk for one afternoon in Dalaran's stacks." },
+      text = "Dalaran-bred, so you've had a library at your back all your life and probably never thanked it. I'd give this whole desk for one afternoon in Dalaran's stacks." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A troll! Your people keep their histories in songs, I've read, and never write them down. That's either very wise or the saddest thing I've ever heard." },
   },

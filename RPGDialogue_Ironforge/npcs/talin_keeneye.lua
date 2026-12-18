@@ -104,7 +104,7 @@ P:NPC {
         { id = "h_mail", when = { questActive = TODO_QUEST("Coldridge Valley Mail Delivery") },
           text = "Mail from Sten, is it? Hand it over, an' I'll wager half o' it's no' even fer me." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, an' a fresh one, by the look o' ye. There's no better place tae learn than a valley that's too full o' game." },
+          text = "Ye're a hunter, an' a fresh one, by the look o' ye. There's no better place tae learn than a valley that's too full o' game." },
         { id = "h_gnome", when = { race = "Gnome" },
           text = "A gnome, out by the lake in the cold! Ye're braver than ye look, an' ye'll want tae keep yer feet dry." },
         { id = "dd_newthreat", when = { questDone = TODO_QUEST("A New Threat") },

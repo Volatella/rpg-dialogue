@@ -32,7 +32,7 @@ P:NPC {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "Kaldorei. I see your hand drift toward your weapon; the Sentinels taught you well, though I have done nothing to you." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, glowing like a lantern. The demons will see you coming a league away, and perhaps that is the point." },
+      text = "You glow like a lantern, paladin. The demons will see you coming a league away, and perhaps that is the point." },
     { id = "n_skyborne", cat = "race", when = { race = "Skyborne" },
       text = "Elves from the sky, here on the mountain. I have heard of your people only in passing, and I find I am curious, which happens rarely." },
   },
@@ -483,7 +483,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Jereman, and the Cradle rests under my wings. Below me the slopes are still sick, and above me the great tree is still burned, and here, for a little while, there is quiet. Ask what you came to ask." },
         { id = "h_nelf", when = { race = "NightElf" }, text = "A {g:son|daughter} of the stars, returned to the mountain at last. Your people once came to the Cradle to rest; now they send only those they have cast out." },
-        { id = "h_apriest", when = { class = "PRIEST" }, text = "A priest. Your Light is a sun I have flown under for a very long time, and it has never once told me anything I needed to know." },
+        { id = "h_apriest", when = { class = "PRIEST" }, text = "Your Light is a sun I have flown under for a very long time, and it has never once told me anything I needed to know." },
       },
       again = { { id = "h_again", text = "Another question. Ravens are patient, little one; ask it." } },
       choices = {

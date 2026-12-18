@@ -25,7 +25,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest, and one who has walked far to stand here. I can see both lights in you, {class}, the bright and the dim, and neither one is wicked by itself." },
+      text = "You are a priest, and one who has walked far to stand here. I can see both lights in you, the bright and the dim, and neither one is wicked by itself." },
     { id = "n_forsaken", cat = "race", when = { race = "Scourge" },
       text = "You died and returned, as I died and did not quite leave. We are neither of us where we were meant to be, I think, and yet here we both stand." },
   },
@@ -40,7 +40,7 @@ P:NPC {
         { id = "h_notpriest", when = { class = { "WARRIOR", "ROGUE", "HUNTER", "MAGE", "WARLOCK", "SHAMAN", "DRUID" } },
           text = "My trial is for priests, and you are not one, though you may sit with me awhile if you like. The dead are glad of company, whatever road brought it." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin, the Light's sword and shield together. My trial isn't yours to take, but you understand already that the Light must sometimes strike, so we'll get along." },
+          text = "You bear the hammer, the Light's sword and shield together. My trial isn't yours to take, but you understand already that the Light must sometimes strike, so we'll get along." },
       },
       again = {
         { id = "h_again", text = "The crypt is patient, and so am I." },

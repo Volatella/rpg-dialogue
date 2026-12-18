@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior! You stand like my brother does, all shoulders and frown. Smile, it won't kill you." },
+      text = "You stand like my brother does, all shoulders and frown. Smile, it won't kill you." },
     { id = "n_weary", cat = "weary", when = { resSick = true },
       text = "You look half dead, friend, and this camp has buried enough of the other kind. Rest by the fire a while." },
   },

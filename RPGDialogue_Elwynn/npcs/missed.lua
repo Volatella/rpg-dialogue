@@ -395,7 +395,7 @@ P:NPC {
     ygrow = {
       lines = {
         { id = "yg_default", text = "A ranger, like the ones Mother says used to walk the borders of Lordaeron, the ones with the long bows who could see a deer at a mile. I practise on the gryphons, because if you can follow a gryphon you can follow anything." },
-        { id = "yg_hunter", when = { class = "HUNTER" }, text = "A hunter, like you! I practise on the gryphons over Stormwind, because if you can follow a gryphon you can follow anything. Will you tell me how you learned?" },
+        { id = "yg_hunter", when = { class = "HUNTER" }, text = "I'm a hunter, like you! I practise on the gryphons over Stormwind, because if you can follow a gryphon you can follow anything. Will you tell me how you learned?" },
       },
       choices = {
         { text = "Who could teach you?", next = "yteach" },

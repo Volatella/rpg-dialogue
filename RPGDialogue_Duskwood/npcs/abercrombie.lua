@@ -134,7 +134,7 @@ P:NPC {
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "My, so slender! Your people are built for the wind, aren't they, with such light bones? Wonderful, professionally speaking." },
         { id = "h_priest", when = { class = "PRIEST" },
-          text = "A priest, how nice! You'll say a word for an old man's wife, won't you? From here is fine, dear; from here is best, really." },
+          text = "Oh, you're a priest, how nice! You'll say a word for an old man's wife, won't you? From here is fine, dear; from here is best, really." },
         { id = "h_paladin", when = { class = "PALADIN" },
           text = "Oh my, all that shine! Do stand a little further off, dear, because my eyes aren't what they were, and nor is anything else of me." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "Oh, a warrior, dear! Such a sturdy build, and all of it still attached, which you can't say for most folk round Raven Hill, not anymore." },

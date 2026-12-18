@@ -166,7 +166,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. The reports speak well of you, and the Dawn needs every capable blade. Come, look at the map with me." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I've read the reports, and I'm not impressed, so keep this brief and keep out of my soldiers' way." },
     { id = "g_default", text = "You've come to fight, I hope, because the Dawn has no use for sightseers. Speak your piece." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, the reports say you've been busy, and busy is what we need." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. Good, the reports say you've been busy, and busy is what we need." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
@@ -319,7 +319,7 @@ P:NPC {
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, sister or brother of the Circle! Then you feel it too, the land screaming beneath the plague." },
+      text = "You are of the Circle, druid! Then you feel it too, the land screaming beneath the plague." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "One of the Kaldorei, so far from the forests of home. The Circle needs every one of us here." },
   },
@@ -488,7 +488,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
       text = "A smith! Come, feel the heat o' this forge, an' tell me if ye've ever felt one burn this clean." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, by the Light! Armor for a paladin is the best work a smith can do, for it's the Light's own work." },
+      text = "By the Light, ye wear a paladin's oath! Armor for a paladin is the best work a smith can do, for it's the Light's own work." },
   },
   start = "hello",
   nodes = {
@@ -1311,7 +1311,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hurt", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Save your prayers for someone who can still walk out of here. I want you to listen instead." },
+      text = "Put down your prayer book, priest. Save your prayers for someone who can still walk out of here. I want you to listen instead." },
   },
   start = "hello",
   nodes = {
@@ -1829,7 +1829,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to see me again! I can feel the light more clearly when you're here, stranger." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm grateful, truly, but I'd rather face the light alone, if you don't mind." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still here, living one? I'm grateful, truly, but I'd rather face the light alone, if you don't mind." },
     { id = "g_default", text = "I'm free. Oh, Light, I'm free of it. Thank you, stranger, thank you." },
     { id = "g_back", when = { metBefore = true }, text = "Another of us loosed from those things. Bless you for every one." },
   },
@@ -1967,7 +1967,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! At last, someone who listens to me, because no one else ever does." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll mutter at you whether you like it or not, so you may as well stand still for it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Listen, listen! I'll mutter at you whether you like it or not, so you may as well stand still for it." },
     { id = "g_default", text = "You can see me. Good. Then you'll listen, because no one else will." },
     { id = "g_back", when = { metBefore = true }, text = "Still here, and so am I. You won't be rid of me that easily." },
   },

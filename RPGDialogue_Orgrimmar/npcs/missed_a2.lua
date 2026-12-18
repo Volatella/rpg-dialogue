@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Hmph. Pull up a stump, then, if you must, since you are better company than most who stand in my light." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you want and stand back, {class}, because I've no intention of stopping my hammer for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hrm, you. Say what you want and stand back, {class}, because I've no intention of stopping my hammer for you." },
     { id = "g_default", text = "Hmph. Another one come to stand in my light. Say what you want, {class}, and do not expect me to stop hammering for it." },
     { id = "g_back", when = { metBefore = true }, text = "You are back, are you? The plate is no closer to finished for your asking." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Old Ways") }, text = "The armorsmith returns. Your work was not shameful, and that is as much praise as you will get out of me today." },
@@ -156,7 +156,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Throm-ka, friend. Tell me what you want made, and I'll give it my best steel." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Throm-ka, {class}. If you want a weapon made, speak up. I'll make it, but I won't enjoy it." },
     { id = "g_default", text = "Throm-ka, {class}. If you want a weapon made, speak up over the hammer." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. That makes forty axe-heads since you were last here, if you were wondering." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at last. That makes forty axe-heads since you were last here, if you were wondering." },
   },
   notice = {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },

@@ -27,7 +27,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! You got water spirits that let you breathe down there? Then you be the perfect friend for me, mon." },
+      text = "Hey, spirit-talker! You got water spirits that let you breathe down there? Then you be the perfect friend for me, mon." },
   },
 
   start = "hello",

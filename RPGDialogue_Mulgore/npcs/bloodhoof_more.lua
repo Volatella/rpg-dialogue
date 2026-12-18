@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to old Skorn. Sit, young one, and let me tell you another story; you're the only one who ever listens." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak up if you want to be heard, and then let an old hunter rest; my stories are not for everyone." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my fire? Speak up if you want to be heard, and then let an old hunter rest; my stories are not for everyone." },
     { id = "g_default", text = "Come closer, young one. In my time I could hear the flutter of a prey's heart, but now you must speak up if you want your words heard." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Sit by an old hunter a while; my stories have nowhere else to go." },
     { id = "g_cloak", when = { questActive = TODO_QUEST("The Demon Scarred Cloak") }, text = "That hide on your back, I know that hide. Earth Mother, let me look at it closely, young one." },
@@ -46,7 +46,7 @@ P:NPC {
         { id = "h_hunterway", when = { questActive = TODO_QUEST("The Hunter's Way") },
           text = "Melor Stonehoof waits on the Hunter's Rise, and he will want to see the flatland prowlers' claws. Do not bring him broken ones; he notices." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter! Sit down, sit down, because hunting is a tauren's greatest honor, and it warms an old heart to see a young one take it up." },
+          text = "Sit down, sit down, hunter, because hunting is a tauren's greatest honor, and it warms an old heart to see a young one take it up." },
         { id = "h_orc", when = { race = "Orc" },
           text = "An orc of Thrall's Horde. Your people hunt hungry, and mine hunt grateful, but we both come home with meat, and that is a kind of friendship." },
       },
@@ -189,7 +189,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend! Good to see you; I've some new stitching that I think you'll want to see before anyone else does." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The leather's for sale like always, so look it over and pay, and keep your opinions on my stitching to yourself." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for leather? It's for sale like always, so look it over and pay, and keep your opinions on my stitching to yourself." },
     { id = "g_default", text = "Welcome, friend. Leather for the road, or are you just admiring the stitching?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, good, business is lively and I like a familiar face in it." },
     { id = "g_hides", when = { questActive = TODO_QUEST("A Bundle of Hides") }, text = "The hides go to Tak first, our wind rider master, and then up to Ahanu in Thunder Bluff. Don't let them get wet." },
@@ -364,9 +364,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, {class}, and I be glad. Every friend I find out here makes dese plains feel less big." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. If you not be bringin' word of de young priests, then I be askin' you to let me look in peace." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Var'jun see you, mon. If you not be bringin' word of de young priests, then I be askin' you to let me look in peace." },
     { id = "g_default", text = "I be seekin' someone, {class}. Please, if you not be them, leave me to look." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, mon. I still be lookin', and the plains still be very big." },
+    { id = "g_back", when = { metBefore = true }, text = "Still here, mon, and still lookin'. De plains still be very big." },
     { id = "g_troll_priest", when = { race = "Troll", class = "PRIEST" }, text = "There you be! A Darkspear priest, at last, and me standin' here so long the tauren think I be a post." },
   },
 
@@ -724,9 +724,9 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Seikwa, and I keep the beasts of hunters while they travel without them. Each beast gets fed, brushed and spoken to, whether its hunter comes back in a day or a season." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, with a friend at heel. Do you need me to keep someone for you, or are you only visiting the others?" },
+          text = "You've a friend at heel, hunter. Do you need me to keep someone for you, or are you only visiting the others?" },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid! Please don't change into anything in here, friend; it frightens the cats, and the cats frighten everyone else." },
+          text = "Please don't change into anything in here, druid; it frightens the cats, and the cats frighten everyone else." },
       },
       again = {
         { id = "h_again", text = "Softly, please, if there's more, or the cats will wake." },

@@ -361,7 +361,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {class}. Good; I've a dispatch from Redridge I'd sooner discuss with someone I trust." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Make your report brief, {class}; I've no time to spare on you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Reporting in? Make it brief, {class}; I've no time to spare on you." },
     { id = "g_default", text = "State your business, {class}. I've dispatches waiting, and they rarely carry good news." },
     { id = "g_back", when = { metBefore = true }, text = "You again. If you've something to report, report it." },
   },

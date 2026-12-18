@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite customer! Hands behind your back, still, but I've a new batch you'll want to hear all about." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Don't touch the jars, any of them, and pay before you so much as think about sniffing one." },
     { id = "g_default", text = "Don't touch the green jars, or the blue ones, and actually, keep your hands behind your back." },
-    { id = "g_rogue", when = { class = "ROGUE" }, text = "A rogue! Come closer, I've a fresh batch that'll make a Dalaran wizard forget his own name." },
+    { id = "g_rogue", when = { class = "ROGUE" }, text = "Quick fingers, have you? Come closer, I've a fresh batch that'll make a Dalaran wizard forget his own name." },
   },
 
   start = "hello",
@@ -164,7 +164,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back. You swing that pick like you mean it now, and the hills haven't woken yet, so let's keep at it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll teach you, but keep that pick pointed at the rock and well away from me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to learn the pick? I'll teach you, but keep it pointed at the rock and well away from me." },
     { id = "g_default", text = "Mind the pick. It's sharper than it looks, and so am I." },
   },
 

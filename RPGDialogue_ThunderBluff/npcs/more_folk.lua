@@ -28,7 +28,7 @@ P:NPC {
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. You will know that the spirits do not live in the wood, but they do look kindly on a totem made with care." },
+      text = "You will know, shaman, that the spirits do not live in the wood, but they do look kindly on a totem made with care." },
     { id = "n_skyborne", cat = "race", when = { race = "Skyborne" },
       text = "One of the Windshapers. Your people carve for the winds, I am told; one day you must tell me what colours the air prefers." },
   },
@@ -215,7 +215,7 @@ P:NPC {
     { id = "n_herb", cat = "craft", when = { profession = { name = "Herbalism", min = 75 } },
       text = "You carry the smell of silverleaf and earthroot. You have been gathering, and gathering well, I think." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You will know half of what I teach before I say it, so I will try to teach you the other half." },
+      text = "You walk the druid's path, so you will know half of what I teach before I say it, so I will try to teach you the other half." },
   },
   start = "hello",
   nodes = {
@@ -560,7 +560,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend! Your knife is sharp, I can tell. Come, let's skin something." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you've come to learn skinning, sharpen your knife first. And your manners." },
     { id = "g_hi", text = "If you've come to learn skinning, sharpen your knife first. A dull blade dishonours the beast." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Show me your hands; I want to see if you've been working." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, child. Show me your hands; I want to see if you've been working." },
     { id = "g_away", when = { away = 14 }, text = "{away}, and I hope you wasted nothing in all that time." },
   },
   notice = {
@@ -733,7 +733,7 @@ P:NPC {
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! You'll be wanting the lodge across the way, but come back to me afterward, because they'll send you for supplies." },
+      text = "Spirits guide you, shaman! You'll be wanting the lodge across the way, but come back to me afterward, because they'll send you for supplies." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
       text = "Another priest! You'll be wanting candles, then, and I've just had a fresh box up from Bloodhoof." },
     { id = "n_skyborne", cat = "race", when = { race = "Skyborne" },
@@ -903,7 +903,7 @@ P:NPC {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "A druid's hands. You'll want a staff that bends before it breaks, and I have one or two." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Take this rainstick in your hands and tell me the water spirits don't know it." },
+      text = "Take this rainstick, shaman, in your hands and tell me the water spirits don't know it." },
   },
   start = "hello",
   nodes = {
@@ -1063,7 +1063,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc. Your people like their axes heavy at the head, and I keep a few that way for exactly that reason." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Good, I like selling to someone who will actually use what they buy." },
+      text = "Warrior, eh? I like selling to someone who will actually use what they buy." },
   },
   start = "hello",
   nodes = {
@@ -1215,7 +1215,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come in from the wind, friend. The cornbread is warm, and it's yours." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in from the wind. The cornbread is warm. It costs the same as always." },
     { id = "g_hi", text = "Come in from the wind. The cornbread is still warm, and warm bread should not wait." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and hungry, I hope. I baked extra this morning." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, and hungry, I hope. I baked extra this morning." },
     { id = "g_away", when = { away = 14 }, text = "{away} without my bread. You look as though you felt it." },
   },
   notice = {
@@ -5292,7 +5292,7 @@ P:NPC {
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You will want a staff, and you will want one that was cut with permission, so let me show you those first." },
+      text = "A druid will want a staff, and you will want one that was cut with permission, so let me show you those first." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "The spirits walk close to you, shaman. A mace has always been your people's weapon and mine, and I am glad to see it kept." },
     { id = "n_priest", cat = "class", when = { class = { "PRIEST", "MAGE", "WARLOCK" } },
@@ -5450,7 +5450,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "You have the frame for a great weapon, as our people do. It would be a waste to fill hands like yours with something small." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. You will want to try the weight of everything, so take your time, for I am in no hurry." },
+      text = "A warrior will want to try the weight of everything, so take your time, for I am in no hurry." },
   },
   start = "hello",
   nodes = {
@@ -5746,7 +5746,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Kuna Thunderhorn will have told you that a bow is the only honest weapon, and I ask only that you hear my side." },
+      text = "Hunter, Kuna Thunderhorn will have told you that a bow is the only honest weapon, and I ask only that you hear my side." },
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
       text = "Are those powder burns on your fingers? At last, here is someone on this bluff I can talk to properly." },
   },
@@ -5896,7 +5896,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, and one who has been hit recently, by the way you are favouring that side. Sit down and tell me where the armor failed." },
+      text = "You have been hit recently, warrior, by the way you are favouring that side. Sit down and tell me where the armor failed." },
     { id = "n_worn", cat = "kit", when = { durability = { max = 0.3 } },
       text = "That gear is held together by habit, friend. Take it down to Karn's forge today, and then come and see me about what cannot be saved." },
   },
@@ -7104,7 +7104,7 @@ P:NPC {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
       text = "You enchant! I can feel it on your gloves. Whose work is that? No, let me guess from the way it hums." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Is it true that your kind can do with one word what takes me a rod and a morning? My father says I should not ask that." },
+      text = "Is it true that mages can do with one word what takes me a rod and a morning? My father says I should not ask that." },
   },
   start = "hello",
   nodes = {
@@ -7717,7 +7717,7 @@ P:NPC {
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, and one who took the lifts like everybody else. We shall have to do something about that." },
+      text = "A mage who took the lifts like everybody else. We shall have to do something about that." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "One of our hosts. Your people have been patient with us, and I am aware that we are not easy guests." },
     { id = "n_scourge", cat = "race", when = { race = "Scourge" },
@@ -8644,11 +8644,11 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hm. Greetings, friend. Sit, and say what you came to say. I'll listen." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hm. Greetings, {class}. Say what you came to say, and be done." },
     { id = "g_default", text = "Hm. Greetings, {class}. Say what you came to say, and I'll listen." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I am still here, as you see, and glad enough of the company." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, a visitor again. I am still here, as you see, and glad enough of the company." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. You stand well, with your weight low, and that is more than most young ones manage." },
+      text = "You stand well for a warrior, with your weight low, and that is more than most young ones manage." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc. Your people stood beside mine against the centaur, and I have not forgotten it." },
   },

@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, welcome back! The bats have fled at the very sight of you, and the Garretts are honoured by your return." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Step around the droppings, please, and don't track anything across my nice clean stones." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the roost? Step around the droppings, please, and don't track anything across my nice clean stones." },
     { id = "g_hi", text = "Step around the droppings, please, I've only just swept there. The bats have no respect for my labour, none at all." },
     { id = "g_broom", when = { questDone = TODO_QUEST("Reclaimed Treasures") }, text = "Behold, the Garrett family weapon of choice, and the bats tremble before it! You're bloody well worth every silver I spent on you, I say." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "Welcome, welcome, and do forgive the smell. It is the bats, I assure you, and not the Garretts." },
@@ -180,8 +180,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You did right by my wife's memory, and I'll not forget it, though I've forgotten most things." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm no cook any longer, and I'm in no mood to talk, so say what you came to say." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. You did right by my wife's memory, and I'll not forget it, though I've forgotten most things." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm no cook any longer, and I'm in no mood to talk, so say what you came to say." },
     { id = "g_hi", text = "If you're looking for a cook, I'm no longer one. Try the inn." },
     { id = "g_ring", when = { questActive = TODO_QUEST("Raleigh and the Undercity") }, text = "That ring you're carrying, let me see it. Yes, I know it, because I gave it to my wife." },
   },
@@ -338,7 +338,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I've got a new joke for you about the sewers, and I promise it's better than the last one, which isn't saying much." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Any shinbones yet? No? Then I'll spare you my jokes, since you never laughed at the last one." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? Any shinbones yet? No? Then I'll spare you my jokes, since you never laughed at the last one." },
     { id = "g_hi", text = "Welcome to the finest forge in the Undercity, which isn't saying much, because it's mostly sewers. That was a joke." },
     { id = "g_bones", when = { questActive = TODO_QUEST("Dragonmaw Shinbones") }, text = "Any shinbones yet? Sturdy ones, mind, and test them, because if you can snap one with your bare hands it's no good to me." },
   },

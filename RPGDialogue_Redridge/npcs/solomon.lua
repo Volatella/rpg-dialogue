@@ -304,7 +304,7 @@ P:NPC {
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "An elf from the sky, is it? If your people could fly I'd want a dozen on the walls, but I'm told you glide, and I'll gladly take gliders." },
         { id = "h_priest", when = { class = "PRIEST" },
-          text = "A priest, in my hall. I asked the kingdom for soldiers and bandages. It seems to have sent the next best thing." },
+          text = "A priest in my hall, is it? I asked the kingdom for soldiers and bandages. It seems to have sent the next best thing." },
         { id = "h_letters", when = { metBefore = true }, text = "Another letter to Stormwind this morning. The court notes that it is the fortieth. The court also notes that it expects no reply." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "The court is closed, but the magistrate is not. Say what you came to say, and say it briefly." },
         { id = "h_warm", when = { disposition = { min = 70 } },
@@ -313,7 +313,7 @@ P:NPC {
           text = "The court recognises you, which is not the same as welcoming you. State your business." },
         { id = "h_redridge_born", when = { origin = "human_redridge_born" },
           text = "One of our own, back from the wider world. The court remembers your family's name, and it would rather see you on the walls than on a list of the missing." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and I'll ask you to be brief. I've another letter to write that nobody will answer, so tell me, do your spirits carry letters?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I'll ask you to be brief, shaman. I've another letter to write that nobody will answer, so tell me, do your spirits carry letters?" },
       },
       again = {
         { id = "h_again", text = "Quickly, if you would; the docket is long and the day is not." },

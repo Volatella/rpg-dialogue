@@ -532,7 +532,7 @@ P:NPC {
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Aggressive Encroachment"), days = 2 } },
           text = "Well done. The Rangers of the Grove are in your debt, and the children can play by the tree again, at least for a while." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid. Xyton, our druid trainer, would say the ursera are only doing what hunger tells them, and he's right, but hunger doesn't care whose child is in the way." },
+          text = "Druid, listen. Xyton, our druid trainer, would say the ursera are only doing what hunger tells them, and he's right, but hunger doesn't care whose child is in the way." },
       },
       again = {
         { id = "h_again", text = "Quickly, while the grove is quiet; the wind changes fast here." },

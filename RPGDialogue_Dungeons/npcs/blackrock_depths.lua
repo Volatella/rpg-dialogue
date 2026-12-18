@@ -418,7 +418,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Stand easy, {class}, and welcome back. You're the best friend a prisoner ever had, and I'll not forget it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Open the door if you're going to, and spare me the talk; I've waited long enough." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my cell. Open the door if you're going to, and spare me the talk; I've waited long enough." },
     { id = "g_default", text = "Stand easy, {class}. If you've come through all that to reach this cell, you're the best news I've had in months." },
     { id = "g_break", when = { questActive = TODO_QUEST("Jail Break!") }, text = "Is it time? Then get this door open and keep close, because the Dark Irons won't let us walk out of here politely." },
   },
@@ -610,7 +610,7 @@ P:NPC {
   nodes = {
     x6_windsor = {
       lines = {
-        { id = "x6_windsor_l0", text = "A warrior, whatever his skin. He drills every morning in a cell where I would barely stand, and I roar the time for him through the wall, and he has learned to answer. If we meet on a battlefield after this, I will be sorry to kill him." },
+        { id = "x6_windsor_l0", text = "He is a warrior, whatever his skin. He drills every morning in a cell where I would barely stand, and I roar the time for him through the wall, and he has learned to answer. If we meet on a battlefield after this, I will be sorry to kill him." },
       },
       choices = {
         { text = "Would you truly kill him?", next = "x6_windsor2" },
@@ -1612,7 +1612,7 @@ P:NPC {
   temper = { "brutish", "hungry" }, values = { "self" },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "The good one comes back! Ograbisi remembers you, and Ograbisi will not try to eat you, maybe." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Ograbisi does not like you, and Ograbisi is thinking you would taste better than gruel." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Little one come back. Ograbisi does not like you, and Ograbisi is thinking you would taste better than gruel." },
     { id = "g_default", text = "You smell like food that walks. Ograbisi is very hungry, and the little dwarfs only bring gruel." },
   },
   start = "hello",
@@ -1766,7 +1766,7 @@ P:NPC {
   notices = { "race" },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Light has kept you whole in this heathen pit. I'll count you in my prayers tonight, friend." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll pray for your soul, since no one else will, but keep your distance from my cell." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to gawk at the prisoner? I'll pray for your soul, since no one else will, but keep your distance from my cell." },
     { id = "g_default", text = "Halt! Before you come one step nearer, tell me whether you are clean of the plague, stranger." },
     { id = "g_undead", when = { race = "Scourge" }, text = "Abomination! Even in this pit the Light sends me trials, and you are the foulest of them." },
   },

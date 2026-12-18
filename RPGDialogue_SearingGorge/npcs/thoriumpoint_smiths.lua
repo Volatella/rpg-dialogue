@@ -222,7 +222,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' I've counted ye in gladly this time. Ye're one o' the few at the Point I dinnae mind countin'." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the carts. I've counted ye in, an' I'll count ye out again, an' I'll be glad when I've done the second." },
     { id = "g_default", text = "Mind the carts. If ye're no' pushin' one, ye're in the way of one, an' that's the whole of the law at this end o' the Point." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I've counted ye in, so ye'd best be here for a reason." },
+    { id = "g_back", when = { metBefore = true }, text = "In ye come, then. I've counted ye, so ye'd best be here for a reason." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, an' I'd noticed, for I notice everyone who comes an' goes. Habit, ye understand, an' no' a pleasant one." },
   },
 

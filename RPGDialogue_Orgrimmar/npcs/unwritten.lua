@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! The little ones will be glad, because they still talk about you, and I'll admit I'm glad too, so wipe your boots." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Wipe your boots and lower your voice, because I have twenty children behind me and no patience for another." },
     { id = "g_default", text = "Wipe your boots before you come any closer, {class}. I have scrubbed this step twice today already." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The little ones still ask about the warrior who stood in my doorway, so you made an impression on somebody." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, it's you. The little ones still ask about the warrior who stood in my doorway, so you made an impression on somebody." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" }, text = "An orc grown and armed. Half the children in here want to be you, and the other half want to be the Warchief, so mind how you behave in front of them." },
@@ -324,7 +324,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and I am almost pleased. You are one of the few who brings what I ask without a lecture on the subject." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have a ledger to keep and lotus to sort, so be brief, {class}, and do try to be useful." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "The errand-runner returns. I have a ledger to keep and lotus to sort, so be brief, {class}, and do try to be useful." },
     { id = "g_default", text = "You have come to the war effort, or else you are lost. Either way, I could use purple lotus, {class}." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Purple Lotus!") }, text = "The lotus does not pick itself, I am sorry to say. Bring it soon, while the war still has a use for it." },
   },
@@ -481,7 +481,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! The grunts still speak of your steaks, {class}, and I've a place by my fire for you any time you want it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've no time for talk while the grunts go hungry, so bring me steaks or bring me nothing." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, it's you. I've no time for talk while the grunts go hungry, so bring me steaks or bring me nothing." },
     { id = "g_default", text = "You there, {class}! An army marches on its stomach, and right now its stomach is empty." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Lean Wolf Steaks!") }, text = "Where are my steaks? The grunts are already eating their boots." },
   },
@@ -636,7 +636,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have come back to the old fisherman, {class}. The river is kind to those who return to it, and so am I." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Bring salmon if you have it, young one, and spare me the rest; even my patience has a bottom to it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, young one. Bring salmon if you have it, and spare me the rest; even my patience has a bottom to it." },
     { id = "g_default", text = "May the Earth Mother guide your steps, {class}. If she guides them toward a river, all the better." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Baked Salmon!") }, text = "The salmon swim where they will, young one. Take your time, but do not take too much of it." },
   },
@@ -758,7 +758,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my reliable pair of hands returns, still attached, I see. Splendid. You have no idea how rarely that happens, {class}." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Rugged leather, if you please, and quickly, because I have little use for those who waste a surgeon's time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my reluctant supplier. Rugged leather, if you please, and quickly, because I have little use for those who waste a surgeon's time." },
     { id = "g_default", text = "Ah, a fresh pair of hands. Do try to keep them attached while you work for me, {class}." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Rugged Leather!") }, text = "Rugged leather, if you please, not the flimsy rubbish you find on rabbits." },
   },
@@ -1382,7 +1382,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and standing straight this time! That's more like it, {class}. Bring me your thick hides, and I'll be glad of them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand straight, speak quickly, and don't bring me anything thin, because I'm in no mood for it today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Eyes front. Stand straight, speak quickly, and don't bring me anything thin, because I'm in no mood for it today." },
     { id = "g_default", text = "Stand straight when you speak to me, {class}. I have no time for slouches or thin hides." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Thick Leather!") }, text = "Thick leather, I said, and I meant thick. Bring it soon." },
   },
@@ -1764,12 +1764,12 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The hunter returns! Sit, friend, and tell me of your quarry, for I have a fine arrow put aside for someone who earns it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I trade with hunters who keep their word, {class}, and I am still deciding whether you are one of them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I trade with hunters who keep their word, and I am still deciding whether you are one of them." },
     { id = "g_default", text = "You have the look of someone who hunts, {class}. Sit, if you like, and we shall talk of quarry." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the hunt? Then tell me what you caught, or show me." },
   },
   notice = {
-    { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "A hunter. Then you will know good arrows when you see them." },
+    { id = "n_hunter", cat = "class", when = { class = "HUNTER" }, text = "You will know good arrows when you see them." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "A {g:brother|sister} of the plains, far from home like me. The Earth Mother sends us all over her lands, it seems." },
   },
   start = "hello",
@@ -1892,7 +1892,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I told the Faire's folk about you, {class}, and they say you'll have the best seat at the ring toss when it comes." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Faire is coming, and it does not care whether you like me, so read the flier and move along." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The Faire is coming, and it does not care whether you like me, so read the flier and move along." },
     { id = "g_default", text = "Hear me, Orgrimmar! The Darkmoon Faire is coming, and you do not want to miss it, {class}!" },
   },
   start = "hello",
@@ -2140,7 +2140,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, de shadows be smilin' when you walk in, {class}. Come, sit by Zando'zan, and tell me who you been sneakin' up on." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands where de light can see dem, mon, because Zando'zan be watchin' and he not be smilin'." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, de shadow be walkin' back in. Keep your hands where de light can see dem, mon, because Zando'zan be watchin' and he not be smilin'." },
     { id = "g_default", text = "Ya walk loud for someone in de Cleft, {class}. De shadows be hearin' every step." },
   },
   notice = {
@@ -2263,8 +2263,8 @@ P:NPC {
     third = "{name} met Mokvar, an orc in Grommash Hold who takes an interest in heroes and their armor.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Few heroes come back to me with armor worth rebuilding, but you are one of them, {class}." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have a proposition for those who have earned it, and I am not yet sure you are among them." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. Few heroes come back to me with armor worth rebuilding, but you are one of them, {class}." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You have returned. I have a proposition for those who have earned it, and I am not yet sure you are among them." },
     { id = "g_default", text = "A moment, {class}. I have a proposition for someone who has seen the inside of Blackrock Spire." },
   },
   notice = {
@@ -3168,7 +3168,7 @@ P:NPC {
     { id = "g_default", text = "Welcome to Skyfury Staves, {class}. Every staff here was carved by hands that know the wood." },
   },
   notice = {
-    { id = "n_shaman", cat = "class", when = { class = "SHAMAN" }, text = "A shaman. My staves carry the spirits well, if you treat them with respect." },
+    { id = "n_shaman", cat = "class", when = { class = "SHAMAN" }, text = "My staves carry the spirits well, shaman, if you treat them with respect." },
   },
   start = "hello",
   nodes = {
@@ -4567,7 +4567,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Happy Winter Veil. Smokywood Pastures wishes you joy. Some joy, anyway." },
     { id = "g_default", text = "Happy Winter Veil! Smokywood Pastures wishes you joy, cheer, and reasonable prices!" },
     { id = "g_festival", when = { holiday = "winterveil" }, text = "Winter Veil is here at last! Great-father Winter is in fine spirits, and so is Smokywood Pastures." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Are you on the nice list? Don't answer that; it's above my pay grade." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello, hello! Are you on the nice list? Don't answer that; it's above my pay grade." },
   },
   start = "hello",
   nodes = {

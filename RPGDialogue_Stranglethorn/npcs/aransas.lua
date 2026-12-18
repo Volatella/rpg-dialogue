@@ -312,7 +312,7 @@ P:NPC {
     },
     q_offer2 = {
       big = true,
-      lines = { { id = "qo2_default", text = "Others come back with a story about how brave they were; a rogue comes back with the man. So tell me, {class}: would ye do this for coin, or because a man's in a cage?" } },
+      lines = { { id = "qo2_default", text = "Others come back with a story about how brave they were; a rogue comes back with the man. So tell me: would ye do this for coin, or because a man's in a cage?" } },
       choices = {
         { text = "A man's in a cage. That's reason enough.", next = "BACK", reply = "That's all I needed to hear, {class}. Get Wendel out and the whole crew will drink to ye for a month.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "For coin, Captain, and plenty of it.", next = "BACK", reply = "Coin I can manage, within reason, and the Raiders pay their debts. Just bring him back with all his fingers, because he needs them for the stew.", fx = { align = { honor = -1 } } },

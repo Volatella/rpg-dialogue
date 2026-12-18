@@ -25,7 +25,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Then you know what it is to serve something you cannot see, and to wonder some nights whether it is listening." },
+      text = "You are a priest, so you know what it is to serve something you cannot see, and to wonder some nights whether it is listening." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A Darkspear, so far from the islands. Your people also know what it is to be driven from home by those who should have been kin." },
   },

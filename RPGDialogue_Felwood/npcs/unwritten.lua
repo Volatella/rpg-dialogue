@@ -182,7 +182,7 @@ P:NPC {
   },
   notice = {
     { id = "n_elf", cat = "race", when = { race = "NightElf" }, text = "A kaldorei, come to the woods our people lost. Do not despair; the land remembers us." },
-    { id = "n_druid", cat = "class", when = { class = "DRUID" }, text = "A druid. Then you feel how sick this forest is far better than I can tell it." },
+    { id = "n_druid", cat = "class", when = { class = "DRUID" }, text = "You're of the Circle, so you feel how sick this forest is far better than I can tell it." },
   },
   start = "hello",
   nodes = {
@@ -358,7 +358,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! My hands have finally stopped shaking, friend, so let me thank you properly this time." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm out and I'm grateful, but Rakaiah's still down there, so don't waste my time standing about." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? I'm out and I'm grateful, but Rakaiah's still down there, so don't waste my time standing about." },
     { id = "g_default", text = "Out. We're actually out. I'll thank you properly when my hands stop shaking." },
     { id = "g_q", when = { questActive = TODO_QUEST("Retribution of the Light") }, text = "Rakaiah's still down there, and so is Trey. Don't come back up without both of them settled." },
     { id = "g_done", when = { questDone = TODO_QUEST("Retribution of the Light") }, text = "Rakaiah's dead, and Trey's no longer alone in the dark. I owe you more than I can carry." },

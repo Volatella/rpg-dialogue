@@ -17,9 +17,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Come stand with us, and don't mind Theresa; she's quite used to people by now." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Gerard would prefer you didn't stare, and I'd prefer you didn't linger." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Gerard would prefer you didn't stare, and I'd prefer you didn't linger." },
     { id = "g_default", text = "If you've come to stare at Theresa, do it quickly, because Gerard dislikes it when she's distracted from her errands." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. We are still talking about the same thing, since very little else happens in this corner." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in our corner? We are still talking about the same thing, since very little else happens here." },
   },
   notice = {
     { id = "n_living", cat = "race", when = { race = { "Orc", "Tauren", "Troll" } },
@@ -327,7 +327,7 @@ P:NPC {
     third = "{name} met Lucian Fenner, a Forsaken of the Rogues' Quarter with a professional interest in locks.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, friend. Your buckles are still on, you'll notice. I only admire the friends I like." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again, friend. Your buckles are still on, you'll notice. I only admire the friends I like." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you. Keep a hand on that purse, then; I'll not take offence, but I won't pretend I'm not looking." },
     { id = "g_default", text = "I'm not selling anything, friend, and I'm not buying, so you may put your hand back on your purse and relax." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back with everything you left with, I trust. I'd hate to be blamed for somebody else's work." },

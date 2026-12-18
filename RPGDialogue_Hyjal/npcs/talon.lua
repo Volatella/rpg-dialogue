@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "g_default", text = "Keep your voice down near the nests, and keep walking if you've nothing to say." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still in one piece. The mountain hasn't eaten you yet, then." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. The mountain hasn't eaten you yet, then." },
     { id = "g_warm", when = { metBefore = true, disposition = { min = 70 } }, text = "There you are! I was hoping you'd come back up this way; I've got opinions to share and nobody worth sharing them with." },
     { id = "g_cold", when = { disposition = { max = 34 } }, text = "Oh, it's you. Say your piece, and then let me get back to work." },
     { id = "g_initiate", when = { origin = "nightelf_druid_initiate" }, text = "Oh, you're one of the ones who slept through everything, aren't you? Don't look like that, I'm not cross, only you've a lot of catching up to do, and the mountain won't wait while you yawn." },
@@ -144,9 +144,9 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest. Good, actually; there's more dying on this mountain than there ought to be, and not all of it stays dead." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, with your beast at your heel. Keep it off the nests and I'll like you well enough." },
+          text = "You keep your beast at heel, hunter. Keep it off the nests and I'll like you well enough." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage. You'll feel the old magic pooling in places up here; don't go poking at it just because it hums." },
+          text = "You'll feel the old magic pooling in places up here; don't go poking at it just because it hums." },
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Night's the best time on the mountain. The owls hunt, the moon's close, and nobody from Everlook is shouting prices at me." },
       },

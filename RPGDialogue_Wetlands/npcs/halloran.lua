@@ -105,7 +105,7 @@ P:NPC {
         { id = "h_daily", tags = { "news" }, when = { questActive = TODO_QUEST("Daily Delivery") },
           text = "That's Einar Stonegrip's bundle, I'd know his knots anywhere. He'd rather send a stranger than walk into town himself, and I've stopped asking why." },
         { id = "h_hunter", when = { class = "HUNTER", faction = "Alliance" },
-          text = "A hunter! If you've skins to sell, you've come to the right man, and if your beast's hungry, the scraps are behind the shed." },
+          text = "You've a hunter's pack on you! If you've skins to sell, you've come to the right man, and if your beast's hungry, the scraps are behind the shed." },
       },
       again = {
         { id = "h_again", text = "I've hides soaking, friend, and they don't like waiting." },

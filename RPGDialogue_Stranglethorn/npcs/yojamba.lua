@@ -693,11 +693,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, warrior, and you smell of battle. Good. Jin'rokh does not waste words on many, but he will waste a few on you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, de warrior return, and you smell of battle. Good. Jin'rokh does not waste words on many, but he will waste a few on you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Did you kill anything since I last saw you, or did you only talk? Speak, and be brief." },
     { id = "dp_rep_zt_h", when = { rep = { faction = "Zandalar Tribe", min = "Honored" } }, text = "De Zandalar honour you, and so Jin'rokh honour you. Come, see what I forge." },
     { id = "g_default", text = "I am Jin'rokh de Breaker, warrior of de Zandalar. My dealings are with warriors and paladins, so tell me which you are." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, mon. Did you kill anything since I last saw you, or only talk?" },
+    { id = "g_back", when = { metBefore = true }, text = "So you come back, mon. Did you kill anything since I last saw you, or only talk?" },
   },
 
   notice = {
@@ -800,7 +800,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Paragons of Power are de old mojo of the Gurubashi Empire, and the Zandalar will take that mojo for our own, so the Blood God cannot. Seek the coins, the bijous and the primal things in Zul'Gurub, bring dem to de tribe, and earn our respect and our battle gear." },
         { id = "h_warrior", when = { class = "WARRIOR" },
-          text = "A warrior, finally, someone worth my time. De tribe makes armor for fighters like you, and I give it out, and I do not give it to anyone soft." },
+          text = "Finally, someone worth my time. De tribe makes armor for fighters like you, and I give it out, and I do not give it to anyone soft." },
         { id = "h_paladin", when = { class = "PALADIN" },
           text = "One of de Light's warriors, a paladin. You heal and you hit, which I do not understand, but de tribe makes armor for you too, if you earn it." },
         { id = "h_rep", when = { reputation = { faction = ZT, min = "honored" } },

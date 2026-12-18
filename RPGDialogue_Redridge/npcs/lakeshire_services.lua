@@ -42,7 +42,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I'm Penny, and I keep the stables, which in Lakeshire means horses, hunters' beasts and the occasional goat that wandered in from the hills. I'll look after anything with four legs and a temper." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, good. Do you need me to keep someone, or swap one out? I've room, now that the caravans have stopped coming." },
+          text = "Hunter, do you need me to keep someone, or swap one out? I've room, now that the caravans have stopped coming." },
       },
       again = {
         { id = "h_again", text = "Anything else, love? I've hay to fork." },
@@ -510,7 +510,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walked all the way out here again. Come in, then, and I'll show you the cuts that save the best of the hide." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll teach you, since that's what I'm here for, but don't expect me to make it pleasant." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back up my canyon. I'll teach you, since that's what I'm here for, but don't expect me to make it pleasant." },
     { id = "g_default", text = "Long walk out here for a chat. You want to learn to skin, or are you lost?" },
     { id = "g_back", when = { metBefore = true }, text = "You again. Must be serious about skinning, coming all this way twice." },
   },

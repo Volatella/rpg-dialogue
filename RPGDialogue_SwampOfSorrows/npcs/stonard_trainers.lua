@@ -245,7 +245,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, with mud to the knee and still in one piece. The swamp has been a good teacher, and so have I." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I teach hunters because the Horde needs them, not because I like them, so be grateful for the lesson." },
     { id = "g_default", text = "Don't waste my time, {class}. If you've no bow and no beast, you've no business here." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, and with mud to the knee, so you've been out in the swamp already. Good, now we can talk." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "You've mud to the knee, hunter, so you've been out in the swamp already. Good, now we can talk." },
     { id = "g_back", when = { metBefore = true, class = "HUNTER" }, text = "Back again, and still in one piece. The swamp must be teaching you something, too." },
   },
 
@@ -253,7 +253,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "Your {pet} keeps its nose to the wind toward the Pool of Tears. It smells the jaguars over there, so trust it, because it's smarter than you about this swamp." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You'd make a fine quarry in cat shape, so don't go prowling round the hunters' camps after dark." },
+      text = "You walk like a cat, druid. You'd make a fine quarry in cat shape, so don't go prowling round the hunters' camps after dark." },
   },
 
   start = "hello",
@@ -490,7 +490,7 @@ P:NPC {
         { id = "h_hunter", when = { class = "HUNTER" },
           text = "Grokor, and I teach your beast the things you can't, a harder bite, a thicker hide and a growl that makes an ogre think twice. Bring me a beast that trusts you and I'll send back one that keeps you alive." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid! You've worn more beasts' shapes than I've trained, so I'll not tell you your business, but you might tell me what the jaguars are thinking." },
+          text = "You wear the shapes of beasts, druid! You've worn more beasts' shapes than I've trained, so I'll not tell you your business, but you might tell me what the jaguars are thinking." },
         { id = "h_tauren", when = { race = "Tauren" },
           text = "A tauren. Your people raise kodos and mine raised wolves, and I've always thought we'd have a good deal to say to each other about it." },
       },
@@ -729,7 +729,7 @@ P:NPC {
         { id = "h_alch", when = { profession = "Alchemy" },
           text = "Rogvar, and you've come to the right orc, because there's no better posting for an alchemist in the Eastern Kingdoms. Thrall sent me here himself, and every morning the swamp hands me something new to boil." },
         { id = "h_shaman", when = { class = "SHAMAN" },
-          text = "A shaman! I always thank the earth when I pull a root, though most herbalists don't bother, so I hope the spirits haven't any complaints about me." },
+          text = "You speak to the earth! I always thank the earth when I pull a root, though most herbalists don't bother, so I hope the spirits haven't any complaints about me." },
       },
       again = {
         { id = "h_again", text = "Keep talking, I'm only stirring." },

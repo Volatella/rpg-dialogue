@@ -144,7 +144,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll want to sort out the Maclures, I expect, and I'll tell you now that swinging a hammer won't help, though it would be fun to watch." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Well now, a paladin! You'll want to sort out the Maclures, I expect, and I'll tell you now that swinging a hammer won't help, though it would be fun to watch." },
         { id = "h_default", text = "I'm the oldest Stonefield still breathing, and that gives me the right to say this feud is a waste of good years, and I say it often." },
         { id = "h_speak", key = true, tags = { "news" }, when = { questActive = TODO_QUEST("Speak with Gramma") },
           text = "So Tommy Joe's in love with a Maclure. Of course he is; I've known since spring, when he started washing behind his ears." },
@@ -166,9 +166,9 @@ P:NPC {
           text = "Light-fingered, are you? I can tell from the way you're looking at my pie tin, so mind it, child, because it's spoken for." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You've a cold air about you, child, colder than this kitchen in January. Sit by the stove and tell me what you've been up to." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. My husband was one, in the old days, and he spent most of it fighting things that weren't Maclures." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Princess, the Brackwells' sow, has been at our field again, and nobody's had the nerve to do anything about her." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Can you make the Maclures and my lot see sense with a spell? No? Then you're no more use than a priest." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "So you're a warrior. My husband was one, in the old days, and he spent most of it fighting things that weren't Maclures." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll be a hunter, then, so listen. Princess, the Brackwells' sow, has been at our field again, and nobody's had the nerve to do anything about her." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Now, mage, can you make the Maclures and my lot see sense with a spell? No? Then you're no more use than a priest." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, at my door! Well, aren't you a sight. Sit down; I'm scheming something, and your spirits might help." },
       },
       again = {

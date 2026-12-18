@@ -26,7 +26,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Good; you'll understand that pulling a weed counts as healing, even if it doesn't look like one." },
+      text = "You're of the Circle, so you'll understand that pulling a weed counts as healing, even if it doesn't look like one." },
     { id = "n_bear", cat = "form", when = { form = "bear" },
       text = "Those claws would make short work of the brambles. Mind the roots of the good growth while you're at it." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
@@ -63,7 +63,7 @@ P:NPC {
         { id = "h_recent", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Celastrus the Bitter"), days = 3 } },
           text = "Celastrus is gone. The deer came back into the hollow the very next morning, and I stood and watched them graze for longer than I'd care to admit." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
-          text = "A priest. Your kind heals bodies; up here, the ground needs healing first, and it takes a blade more often than a prayer." },
+          text = "Your kind heals bodies; up here, the ground needs healing first, and it takes a blade more often than a prayer." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "Horde or not, a pair of hands is a pair of hands. The brambles don't ask who you're loyal to before they bite." },
       },
@@ -209,7 +209,7 @@ P:NPC {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "A hunter, praise da loa. Ya know a good fletchin' when ya see one, so ya know why I be beggin' for feathers." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! Da spirits up here be loud, mon, an' dey don't care for us much, so ask 'em nicely to go easy on da camp." },
+      text = "Ya carry totems, mon! Da spirits up here be loud, mon, an' dey don't care for us much, so ask 'em nicely to go easy on da camp." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "Ya look like ya been fightin' our fight already. Rest a while; nobody here gonna judge ya." },
   },
@@ -369,7 +369,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again? I've made some progress since we last spoke, though I fear the elements have not." },
   },
   notice = {
-    { id = "n_shaman", cat = "class", when = { class = "SHAMAN" }, text = "A shaman! Then you speak to the elements as I only study them. Fascinating." },
+    { id = "n_shaman", cat = "class", when = { class = "SHAMAN" }, text = "Oh, you're a shaman? Then you speak to the elements as I only study them. Fascinating." },
   },
   start = "hello",
   nodes = {

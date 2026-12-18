@@ -485,7 +485,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and I am glad to see you safe. The road below has been cruel this season, traveller." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The lift is open to all, but I keep my own counsel about who rides it. What do you want?" },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Riding up again? The lift is open to all, but I keep my own counsel about who rides it. What do you want?" },
     { id = "g_default", text = "Greetings, traveller. The lift is safe, but the road below it is not." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Has there been word from below?" },
   },

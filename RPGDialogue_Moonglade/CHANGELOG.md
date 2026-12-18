@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.41.0 (2026-12-18): Many Mouths
+- Class lines open in each NPC's own voice instead of 'A <class>.'
+
 ## 1.40.0 (2026-12-17): Answers That Fit
 - Questions that shared someone else's answer now get one that fits.
 

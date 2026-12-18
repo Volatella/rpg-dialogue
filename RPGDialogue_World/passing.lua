@@ -330,7 +330,7 @@ P:Pool { id = "pass_cit_darkshire", role = "citizen", community = "darkshire",
     { id = "b_raven", text = "The Night Watch says the dead walk in Raven Hill. I believe them; I've seen the graves open." },
     { id = "b_low", when = { maxLevel = 25 }, text = "Duskwood's no place for a youngster, friend. Stay close to town after dark." },
     { id = "b_night", when = { timeOfDay = "night" }, text = "Lock your doors, friend. The Night Watch can't guard every street in Darkshire." },
-    { id = "b_priest", when = { class = "PRIEST" }, text = "A priest! Light bless you; we could use more prayers around here." },
+    { id = "b_priest", when = { class = "PRIEST" }, text = "Light bless you, priest; we could use more prayers around here." },
     { id = "b_warlock", when = { class = "WARLOCK" }, text = "You smell of shadow, warlock. Duskwood has enough darkness already." },
   } }
 
@@ -441,7 +441,7 @@ P:Pool { id = "pass_trainer_warlock", role = "trainer", subtitle = "warlock trai
   barks = {
     { id = "b_power", text = "Power demands a price, {class}. Pay it wisely, or the demons will collect it for you." },
     { id = "b_imp", when = { pet = { family = "Imp" } }, text = "Your imp is mouthy today, warlock. Teach it some manners before it teaches you." },
-    { id = "b_paladin", when = { class = "PALADIN" }, text = "A paladin, here? Careful, the Light doesn't care for what we do in this room." },
+    { id = "b_paladin", when = { class = "PALADIN" }, text = "Careful, paladin, the Light doesn't care for what we do in this room." },
   } }
 
 P:Pool { id = "pass_trainer_paladin", role = "trainer", subtitle = "paladin trainer",
@@ -711,7 +711,7 @@ P:Pool { id = "pass_cit_ironforge_more", role = "citizen", community = "ironforg
     { id = "b_m_tinker", text = "The gnomes in Tinker Town blew up another workshop yesterday. Shook the dust off the ceiling." },
     { id = "b_m_troggs", text = "The troggs came up from the deep and took Gnomeregan. That's the worst of it, if ye ask me." },
     { id = "b_m_dwarf", when = { race = "Dwarf" }, text = "Bronzebeard or Wildhammer, {g:lad|lass}? Either way, ye're welcome at my table." },
-    { id = "b_m_mage", when = { class = "MAGE" }, text = "A mage, eh? Keep yer fireballs away from my beard, if ye please." },
+    { id = "b_m_mage", when = { class = "MAGE" }, text = "Keep yer fireballs away from my beard, if ye please." },
     { id = "b_m_rogue", when = { stealthed = true }, text = "I can hear ye creepin', {g:lad|lass}. Dwarven ears are sharper than ye think." },
     { id = "b_m_low", when = { maxLevel = 10 }, text = "Still young and wobbly on yer feet, I see. Dun Morogh'll make ye tough as stone." },
     { id = "b_m_holiday", when = { holiday = "winterveil" }, text = "Winter Veil's here, {g:lad|lass}! Greatfather Winter's set up shop by the forge again." },
@@ -776,7 +776,7 @@ P:Pool { id = "pass_cit_undercity_more", role = "citizen", community = "undercit
     { id = "b_m_terenas", text = "King Terenas died in that throne room above. His son killed him, and then killed us all." },
     { id = "b_m_human", when = { race = "Human" }, text = "A human, here? How exquisitely brave of you, or how exquisitely lost." },
     { id = "b_m_warlock", when = { class = "WARLOCK" }, text = "Your demons are welcome here, warlock. We have seen far worse in our time." },
-    { id = "b_m_rogue", when = { class = "ROGUE" }, text = "A rogue, sneaking about the canals. How very Lordaeron of you." },
+    { id = "b_m_rogue", when = { class = "ROGUE" }, text = "Sneaking about the canals, are we? How very Lordaeron of you." },
     { id = "b_m_night", when = { timeOfDay = "night" }, text = "Night above, night below. In the Undercity, it is always night." },
     { id = "b_m_regular", when = { timesTalked = { min = 5 } }, text = "{name}, still alive, or at least still moving. I suppose that's something." },
   } }

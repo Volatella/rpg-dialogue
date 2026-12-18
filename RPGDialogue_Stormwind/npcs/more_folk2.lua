@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_x2", cat = "race", when = { race = "Gnome" },
       text = "A gnome! If ye've come about training one o' those clockwork chickens, {g:lad|lass}, I'll tell ye now it's nae a beast and I'll nae be bitten by a spring again." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and one that keeps their beast fed, by the shine on its coat. That's more than half of them manage." },
+      text = "You keep your beast fed, by the shine on its coat. That's more than half of them manage." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf! Ye'll know the rams of Dun Morogh, then, and how they'll butt ye if ye turn yer back. Pets are no different." },
   },
@@ -392,7 +392,7 @@ P:NPC {
     { id = "n_x2", cat = "drink", when = { race = "Dwarf" },
       text = "A dwarf at a wine bar. I'll not insult you with the list; I've one cask of stout I keep for exactly this, and it's yours." },
     { id = "n_mage", cat = "arcane", when = { class = "MAGE" },
-      text = "A mage! Your lot make up most of my trade. I'll ask you what I ask them all: no conjured water in my glasses, please." },
+      text = "Mages make up most of my trade. I'll ask you what I ask them all: no conjured water in my glasses, please." },
     { id = "n_drunk", cat = "drink", when = { drunk = true },
       text = "You've had a few already, I can see. I'll pour you something light, and you can thank me tomorrow." },
   },
@@ -735,7 +735,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you, friend. I've a short blade on the rack with a balance I think your hand will like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The blades are sharp and so am I today, so buy or move along." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Blades again? They're sharp and so am I today, so buy or move along." },
     { id = "g_x1", when = { class = { "WARRIOR", "PALADIN" } }, text = "There's a hand that knows a hilt. Try anything on the rack, and tell me if the balance offends you." },
     { id = "g_x2", when = { timeOfDay = "night" }, text = "Late for buying steel, friend. I'll sell it, but I'll ask what the hurry is." },
     { id = "g_default", text = "Swords, friend, long and short, and every one of them sharp. Have a look, and don't touch the edges unless you're buying." },
@@ -930,7 +930,7 @@ P:NPC {
     { id = "n_x2", cat = "light", when = { class = "PALADIN" },
       text = "A knight of the Light. The Cathedral orders its table wine from us, so you've likely had our red without knowing it." },
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest! We've a sacramental red that the Cathedral should be buying, if only they'd try it." },
+      text = "Ah, a priest! We've a sacramental red that the Cathedral should be buying, if only they'd try it." },
     { id = "n_drunk", cat = "drink", when = { drunk = true },
       text = "You've already started, I see. I'll sell you a bottle for later, then, and not for now." },
   },
@@ -1286,7 +1286,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are! Ye've earned yer rank honestly, an' I've a breastplate here that's been waitin' for ye." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Rank's rank, an' I'll sell what yours allows, but I'll nae pretend ye've earned my good opinion." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye've come back, then. Rank's rank, an' I'll sell what yours allows, but I'll nae pretend ye've earned my good opinion." },
     { id = "g_default", text = "Well met. The armour on these racks is for those the Alliance has ranked, and I'm the one who checks the rank. Let's see yours." },
     { id = "g_2", when = { metBefore = true }, text = "Ye've returned. Has the rank changed, or only the dents?" },
     { id = "g_3", when = { pvpRank = false }, text = "No rank on ye at all, I see. Ye may look, and ye may ask, and when ye've fought for it ye may buy." },
@@ -2025,9 +2025,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, good. Pull up a chair; you're one of the few who asks a battle-mage sensible questions." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've maps to study and little time for you, so if it's the quartermasters you want, they're by the racks." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? I've maps to study and little time for you, so if it's the quartermasters you want, they're by the racks." },
     { id = "g_default", text = "Good day to you. If you've come for the quartermasters, they're by the racks, and if you've come to ask a mage about war, I'd sit down first." },
-    { id = "g_2", when = { metBefore = true }, text = "You again, and good. You're one of the few who doesn't ask me to set something on fire." },
+    { id = "g_2", when = { metBefore = true }, text = "Ah, the sensible one, and good. You're one of the few who doesn't ask me to set something on fire." },
     { id = "g_3", when = { class = "MAGE" }, text = "A colleague, in this hall of swordsmen. Pull up a chair, and tell me they're still teaching the fundamentals at the Sanctum." },
   },
   notice = {
@@ -2381,7 +2381,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Boots wiped already, I see, which is more than most of the officers manage." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Boots, manners, and no trouble, and I'll be watching for all three." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening, {g:lad|lass}. Boots, manners, and no trouble, and I'll be watching for all three." },
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Evening. Night watch on this door is the easy one; it's the officers who can't sleep, and they only want a nod." },
     { id = "g_default", text = "Good day to you. Champions' Hall. Wipe your boots, mind your manners, and you'll have no trouble from me." },
     { id = "g_2", when = { metBefore = true }, text = "Back again, good. Boots, please, the same as before." },
@@ -2752,9 +2752,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, friend. Sit downwind, an' keep yer voice low, but sit close, for you're the one face on this bridge I don't mind." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind your shadow, an' mind your mouth, for you're scarin' the fish an' the folk who pass by both." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hsst, mind the line. Mind your shadow, an' mind your mouth, for you're scarin' the fish an' the folk who pass by both." },
     { id = "g_default", text = "Mind your shadow, friend, you're scarin' the fish. Not that it makes a deal of difference." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. Sit downwind, and don't talk loud." },
+    { id = "g_2", when = { metBefore = true }, text = "Shh. Sit downwind, and don't talk loud." },
     { id = "g_3", when = { questActive = TODO_QUEST("The Missing Diplomat") }, text = "You've got the look of somebody carryin' a letter. If it's for me, hand it over slow, like you're passin' me bait." },
   },
   notice = {
@@ -3506,9 +3506,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and I've already measured you in my head. Stand to the light; I've something in your size." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand still, choose quickly, and spare me the conversation, please." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Next. Stand still, choose quickly, and spare me the conversation, please." },
     { id = "g_default", text = "Good day. Stand still a moment, please. Yes, I have your size." },
-    { id = "g_2", when = { metBefore = true }, text = "You again, and you've lost weight on the road. I shall take the last one in, in my head." },
+    { id = "g_2", when = { metBefore = true }, text = "Welcome back, and you've lost weight on the road. I shall take the last one in, in my head." },
     { id = "g_3", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Ah, someone who will wear what I sell and not merely look at it. Come to the light, {class}." },
   },
   notice = {
@@ -5334,7 +5334,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've returned. I've a new staff of Ashenvale oak that's practically humming, and I'd like you to hold it first." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Look at the staves if you must, but please don't lean on the display." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, a browser. Look at the staves if you must, but please don't lean on the display." },
     { id = "g_default", text = "Welcome to Stormwind Staves. Do take your time, and please don't lean on the display." },
     { id = "g_2", when = { metBefore = true }, text = "Ah, you've returned. I trust the last one hasn't warped, because I'd want to know." },
     { id = "g_3", when = { class = { "MAGE", "WARLOCK", "PRIEST", "DRUID" } }, text = "A practitioner, good. You'll want to hold several before you choose, and I insist on it." },
@@ -6464,10 +6464,10 @@ P:NPC {
     third = "{name} met Connor Rivers, apprentice chef at the Blue Recluse in Stormwind's Mage Quarter.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, good! Sit at the end of the counter, and I'll find you something Chef hasn't sent back." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, good! Sit at the end of the counter, and I'll find you something Chef hasn't sent back." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. We're busy, Chef's in a mood, and I've no time for you today." },
     { id = "g_default", text = "Hello! Mind the pot, it's hot, and so is Chef this morning." },
-    { id = "g_2", when = { metBefore = true }, text = "You again! Good, a friendly face. I've had two mages send back the soup for being \"insufficiently warm\"." },
+    { id = "g_2", when = { metBefore = true }, text = "Oh, thank goodness, a friendly face. I've had two mages send back the soup for being \"insufficiently warm\"." },
     { id = "g_3", when = { timeOfDay = "night" }, text = "We're at the supper rush, friend, so talk fast and I'll chop faster." },
   },
   notice = {

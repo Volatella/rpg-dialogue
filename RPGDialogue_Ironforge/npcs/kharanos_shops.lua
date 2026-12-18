@@ -125,7 +125,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest in Kharanos! Ye'll want bandages, I'd guess, for yer prayers won't last the whole road tae Ironforge, an' I've seen priests try." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Ye'll want rations an' a whetstone, an' maybe a stern word for the recruits, for they'll listen tae a paladin before they'll listen tae me." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Och, a paladin! Ye'll want rations an' a whetstone, an' maybe a stern word for the recruits, for they'll listen tae a paladin before they'll listen tae me." },
         { id = "h_default", key = true,
           text = "Kreg Bilmn, general supplies, an' I've kept this shop in Kharanos since before most o' the new recruits were born. Whatever ye forgot tae bring from Anvilmar, I've likely got it." },
         { id = "h_gnome", when = { race = "Gnome" },
@@ -135,10 +135,10 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "Someone like ye in Kharanos is a rare thing, an' I'll tell ye now the recruits will stare. Ignore them, an' they'll get bored soon enough." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Ye'll want rations an' a whetstone, an' ye'll want them before ye go up intae the high snows." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? I've shot an' arrows on the back shelf, an' meat for yer beast if ye've one." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ye've a quiver on ye, eh? I've shot an' arrows on the back shelf, an' meat for yer beast if ye've one." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in Kharanos. Ye'll need less from me than most, I expect, but here's advice for free: the wendigo up the hills don't care what shape ye're in." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. Ye'll be after water an' bread, I'd guess, except ye can make yer own, so what is it ye're really here for?" },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Ye'll be wantin' somethin' tae carry yer totems in, I expect. I've sacks, but I've never been asked tae make one holy." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Ye're a mage, are ye? Ye'll be after water an' bread, I'd guess, except ye can make yer own, so what is it ye're really here for?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Ye talk tae the elements! Ye'll be wantin' somethin' tae carry yer totems in, I expect. I've sacks, but I've never been asked tae make one holy." },
       },
       again = {
         { id = "h_again", text = "Anythin' else? I've a crate tae unpack." },
@@ -334,9 +334,9 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage buyin' a blade! I'd ask what for, but I suppose even mages run out o' spells." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? I don't make guns, but I make the blade ye'll want when the bear gets too close for one." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid. I've heard yer kind fight wi' claws an' teeth, which is fine, but ye'll still want a good mace for when ye're on two legs." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Ye'll be one o' the shapechangers. I've heard yer kind fight wi' claws an' teeth, which is fine, but ye'll still want a good mace for when ye're on two legs." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I'll sell ye a dagger or a staff, but I'll ask ye no' tae let whatever follows ye touch the steel, for it leaves a mark on the metal I cannae polish out." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I've a mace or two that would carry a lightnin' strike well, if ye don't mind it scorchin' the grip." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Ye smell o' lightnin'! I've a mace or two that would carry a lightnin' strike well, if ye don't mind it scorchin' the grip." },
       },
       again = {
         { id = "h_again", text = "I've steel coolin', so be quick." },
@@ -523,7 +523,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Ye'll want somethin' light, I'd guess, but I'll tell ye now my armor's kept more recruits alive than any prayer, an' I'll stand by that." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Ye wear robes, I see! Ye'll want somethin' light, I'd guess, but I'll tell ye now my armor's kept more recruits alive than any prayer, an' I'll stand by that." },
         { id = "h_default", key = true,
           text = "Boran Ironclink, armorer, an' my armor's kept more recruits alive in Dun Morogh than any priest. Mail, shields, helms, the lot, an' all made tae keep the cold out as well as the claws." },
         { id = "h_paladin", when = { class = "PALADIN" },
@@ -533,10 +533,10 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "Ye'll no' be wantin' plate, I'd guess, wi' hands that cold, so what is it ye're after?" },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Now there's someone who'll wear a coat o' mail an' thank me for it." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? Ye'll want mail ye can kneel in, for a hunter's always crouchin' in the snow behind somethin'." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Ye'll want somethin' that fits whether ye're a bear or an elf, an' I'm sorry tae say I've never made such a thing." },
-        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue! Ye'll no' want mail, I know, for it clanks, but have ye considered that clankin' is a small price tae pay for no' bein' stabbed?" },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Ye'll want mail, then, for I hear the elements dinnae care much whose side ye're on when they get goin'." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ye've a hunter's crouch, eh? Ye'll want mail ye can kneel in, for a hunter's always crouchin' in the snow behind somethin'." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Ye change yer shape, do ye! Ye'll want somethin' that fits whether ye're a bear or an elf, an' I'm sorry tae say I've never made such a thing." },
+        { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "Ye've light fingers! Ye'll no' want mail, I know, for it clanks, but have ye considered that clankin' is a small price tae pay for no' bein' stabbed?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Ye talk tae the elements, eh? Ye'll want mail, then, for I hear the elements dinnae care much whose side ye're on when they get goin'." },
       },
       again = {
         { id = "h_again", text = "Anythin' more, friend? Mail, advice, the weather?" },
@@ -717,16 +717,16 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, fresh out o' Anvilmar! Ye'll want somethin' warm under all that mail, an' I've a padded shirt that'll keep the cold out." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Ye're a paladin, fresh out o' Anvilmar! Ye'll want somethin' warm under all that mail, an' I've a padded shirt that'll keep the cold out." },
         { id = "h_default", key = true,
           text = "Durnan Furcutter, cloth an' leather. Every recruit who comes through Anvilmar needs somethin' warmer than what they arrived in, an' I make sure they get it." },
         { id = "h_mage", when = { class = { "MAGE", "PRIEST", "WARLOCK" } },
           text = "Durnan Furcutter, cloth an' leather, an' ye'll be wantin' the cloth, I'd guess. Robes are warm enough, as long as ye stay near a fire, which a spellcaster always seems tae manage somehow." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue fresh out o' Anvilmar! Ye'll want leather that doesnae creak, an' I've a few pieces that'll suit ye." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Ye'll be wantin' mail soon enough, but for now let me give ye somethin' warm tae wear under it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Ye've a soldier's arms! Ye'll be wantin' mail soon enough, but for now let me give ye somethin' warm tae wear under it." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? Ye'll want leather, then, an' good leather's my trade, so ye've come tae the right dwarf." },
-        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid, an' ye look half frozen, though I expect ye'd say ye're fine. Kaldorei always say that, an' then they start shiverin'." },
+        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "Ye're a druid, an' ye look half frozen, though I expect ye'd say ye're fine. Kaldorei always say that, an' then they start shiverin'." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I've wolf pelts an' bear hides aplenty, though I suppose ye'd want tae ask the beasts' leave before ye wore one." },
       },
       again = {

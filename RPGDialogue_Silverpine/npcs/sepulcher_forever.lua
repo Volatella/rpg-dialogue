@@ -15,11 +15,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still standing, in our sense of the word. Good. Your reports are nearly as exact as mine, and that's rare." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still standing, in our sense of the word. Good. Your reports are nearly as exact as mine, and that's rare." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Make it quick. I've a patrol to walk, and I've no more patience for you than I have for the gnolls." },
     { id = "g_default", text = "Make it quick. I've a patrol to walk and the gnolls don't wait." },
     { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "Another paladin. Your lot are getting to be a habit around here." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still alive, in our sense of the word?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, it's you. Still alive, in our sense of the word?" },
     { id = "g_saved", when = { questDone = TODO_QUEST("The Windshaper's Wrath") }, text = "You're the paladin who found that elf on Fenris Isle. I'd never have bet on it, and I'm glad I didn't." },
   },
 
@@ -214,7 +214,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you came back! It's lonely by the stones, and I'm always glad to see a kind face, especially yours." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm waiting by the stones, as I always am, and I'd rather wait quietly today, if you don't mind." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm waiting by the stones, as I always am, and I'd rather wait quietly today, if you don't mind." },
     { id = "g_default", text = "Praise to the Banshee Queen, it isn't often I have visitors out here." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I'm glad; it's lonely by the stones." },
     { id = "g_after", when = { questDone = TODO_QUEST("A Frightened Request") }, text = "Hello again, friend. I hoped our paths would cross without so much sorrow, and here you are." },
@@ -411,7 +411,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Come in, friend; I've always got something on the boil, and I'd rather share it with you than with Baldren." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak quickly, because I've work to do, and I'd prefer to do it without you looking over my shoulder." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back looking over my shoulder? Speak quickly, because I've work to do, and I'd prefer to do it without you there." },
     { id = "g_default", text = "In the darkest of nights, trust in the Light to protect you, and a sturdy mace never hurts either." },
     { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "One of ours! Come in, before Baldren starts muttering." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Good; I've always got something on the boil." },

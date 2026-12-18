@@ -55,7 +55,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Second Mate Shandril, of the Horizon Scout, or what's left of her. She's down there, under the water just off this point, and some of our crew are still inside, alive, because a gnome named Roland is keeping them breathing with some sort of spell. I'm waiting for them to come up, and I won't go anywhere until they do." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage! Can you tell me how long a ward like Roland's can hold? Nobody here understands magic, and I've been counting the days on my fingers." },
+          text = "You know magic? Can you tell me how long a ward like Roland's can hold? Nobody here understands magic, and I've been counting the days on my fingers." },
       },
       again = {
         { id = "h_again", text = "Ask what you like; I'll keep my eyes on the water while you do." },
@@ -183,7 +183,7 @@ P:NPC {
     { id = "n_gnome", cat = "gnome", when = { race = "Gnome" },
       text = "A fellow gnome! At the bottom of the sea! If this were Gnomeregan I'd say we were having a perfectly ordinary day." },
     { id = "n_mage", cat = "mage", when = { class = "MAGE" },
-      text = "A mage, oh, thank goodness. Would you look at my ward's lattice and tell me it's holding? I've been staring at it so long the runes have started looking back." },
+      text = "You're a mage? Oh, thank goodness. Would you look at my ward's lattice and tell me it's holding? I've been staring at it so long the runes have started looking back." },
   },
 
   start = "hello",

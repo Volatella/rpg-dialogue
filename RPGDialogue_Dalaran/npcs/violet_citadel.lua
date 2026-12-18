@@ -534,10 +534,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_prej", when = { prejudiced = true }, text = "A warlock, inside the Violet Citadel. I'll keep a ward up while we talk, {class}; the last demon to walk these halls was Archimonde, and he left by flattening the city." },
+    { id = "g_prej", when = { prejudiced = true }, text = "A warlock, inside the Violet Citadel. I'll keep a ward up while we talk; the last demon to walk these halls was Archimonde, and he left by flattening the city." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you. I still keep a ward up when you come in, but I've noticed I no longer weave it with my whole attention." },
     { id = "g_default", text = "Yes? Be quick, please; I'm very busy." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Is it urgent, or merely interesting?" },
+    { id = "g_back", when = { metBefore = true }, text = "Another call upon my time. Is it urgent, or merely interesting?" },
     { id = "g_helped", when = { questDone = TODO_QUEST("Friend of the Kirin Tor") }, text = "Ah, the mote-bearer. Come in, but mind the circle on the floor." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the wards have not been quiet once in that time. Is it urgent, then, or merely a visit?" },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "I hear you frightened someone in the streets. This city has had enough of fear, so please take yours outside the walls." },
@@ -546,7 +546,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Then you can hear the wards humming, and you'll understand why I can't stop to chat while they do." },
+      text = "You can hear the wards humming, mage, so you'll understand why I can't stop to chat while they do." },
     { id = "n_horde", cat = "faction", when = { faction = "Horde" },
       text = "Horde, in the Citadel. I'll be counting the books on my shelves after you leave, so don't take it personally." },
     { id = "n_texts", cat = "origin", when = { origin = "gnome_forbidden_texts" },
@@ -635,7 +635,7 @@ P:NPC {
         { id = "h_quarter", when = { origin = "human_mage_quarter" },
           text = "Stormwind-trained, by that accent and that very particular way of standing back from a ward. Your masters were ours once, so tell them from me that the circle is still drawn clockwise, whatever they've been teaching." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
-          text = "A priest. If you're looking for the apprentices who were hurt, they're in the lower halls; Modera will have told you." },
+          text = "If you're looking for the apprentices who were hurt, priest, they're in the lower halls; Modera will have told you." },
         { id = "h_skyborne", when = { race = "Skyborne" },
           text = "Another of the High Order. Your people ask more questions in an hour than my last three apprentices did in a year, and I mean that as a compliment, mostly." },
       },
@@ -913,7 +913,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. I'm sorry the shelves are thin again, but you've always been gracious about it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Look, don't touch, and pay before you go, and I'll not apologise for asking it of you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to browse? Look, don't touch, and pay before you go, and I'll not apologise for asking it of you." },
     { id = "g_default", text = "Supply and logistics, at your service, such as it is." },
     { id = "g_back", when = { metBefore = true }, text = "Back to see if the stock has changed? Sometimes it has." },
     { id = "g_away", when = { away = 14 }, text = "You've been away {away}, and yes, the stock has changed, though mostly by getting smaller. Cloth and metal go to the scaffolds first, I'm afraid." },

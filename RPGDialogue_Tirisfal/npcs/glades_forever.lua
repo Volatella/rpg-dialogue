@@ -39,7 +39,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Hadric Harlson, of the Argent Dawn. I know what you are, and I'll be plain: the cultists I hunt out here started by calling on the same things you do, so give me cause to trust you." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. I've stopped expecting you to turn on me, which is more than I can say for most who carry the shadow. Keep low; the cult is close." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Along my road again? I've stopped expecting you to turn on me, which is more than I can say for most who carry the shadow. Keep low; the cult is close." },
         { id = "h_default", key = true,
           text = "Hadric Harlson, of the Argent Dawn. Keep your voice down, {class}, because there are Cult of the Damned skulking around the outskirts of the city, and I want them to hear nothing until we're on them." },
         { id = "h_emissary", tags = { "news" }, when = { questActive = TODO_QUEST("The Argent Emissary") },
@@ -222,10 +222,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and harder than ever. Good. I've something to show you, and I'd trust it to very few others on this road." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and harder than ever. Good. I've something to show you, and I'd trust it to very few others on this road." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. State your business and be done with it. I don't like being told I'm wrong, and you've done it before." },
     { id = "g_default", text = "There is no escape, even in death. State your business." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good; I've been pulling on that thread, and I may need a willing blade." },
+    { id = "g_back", when = { metBefore = true }, text = "Good timing. I've been pulling on that thread, and I may need a willing blade." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened since I first saw you on this road. Good, because what's coming will need hard people." },
   },
 
@@ -233,7 +233,7 @@ P:NPC {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "Your armor's in pieces. Brill has a smith; use him before the Scourge finishes the job." },
     { id = "n_fpal", cat = "class", when = { class = "PALADIN", race = "Scourge" },
-      text = "A paladin. I'd heard Deathguard Billmuth was telling stories about your kind, and I'll reserve judgment until I've seen you fight." },
+      text = "Paladin, eh? I'd heard Deathguard Billmuth was telling stories about your kind, and I'll reserve judgment until I've seen you fight." },
   },
 
   start = "hello",
@@ -420,10 +420,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and not lost this time, by the look of you. That's a pleasant surprise, and I don't get many of those." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Here again, and not lost this time, by the look of you. That's a pleasant surprise, and I don't get many of those." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again? Keep moving, and if you're lost, ask somebody else for directions." },
     { id = "g_default", text = "Keep moving, unless you need directions." },
-    { id = "g_back", when = { metBefore = true }, text = "You again? Don't tell me you're still lost." },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? Don't tell me you're still lost." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "You're off the zeppelin, I take it. Brill is north and the Undercity is east of it, and that's two questions I've saved you asking." },
   },
 
@@ -596,7 +596,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, friend. Billmuth says I talk about you more than I ought, and I suppose he's right." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your head down, because the Scarlets are over the rise, and I've no time to keep watch for you as well." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Heads down, you. The Scarlets are over the rise, and I've no time to keep watch for you as well." },
     { id = "g_default", text = "Keep your head down. The Scarlets' camp is just over the rise." },
     { id = "g_back", when = { metBefore = true }, text = "You came back. I'm still here, and I'm still breathing, in a manner of speaking." },
   },
@@ -796,7 +796,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and good company for the wait. The zeppelin's late, naturally, so we'll have plenty of time to complain about it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The zeppelin still isn't here, and I'd rather wait for it alone, if it's all the same to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still waiting too, are you? The zeppelin still isn't here, and I'd rather wait for it alone, if it's all the same to you." },
     { id = "g_default", text = "Waiting for the zeppelin? It'll be late, because it's always late." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. The zeppelin still isn't here, in case you wondered." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "A tauren, and still on the platform after a whole minute. You've already outlasted the last one of your people I saw here." },
@@ -974,7 +974,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Max is growling a little, I'm afraid, and I've learned to trust his opinion of people." },
     { id = "g_default", text = "Hello there. Mind Max; he'll want to sniff you." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Max remembers you, I think; look at that tail." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Max, sit, and let the {class} see what a well-kept dog looks like. He's a little vain about his coat, I'm afraid." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Hunter, welcome! Max, sit, and let the {class} see what a well-kept dog looks like. He's a little vain about his coat, I'm afraid." },
   },
 
   notice = {
@@ -1332,7 +1332,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I'd know that walk anywhere, even with one eye. Come round to my left side, friend, and stay a while." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay on my right side, then, where I can't see you, and we'll both be happier for it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "On my blind side again, are you? Stay on my right side, then, where I can't see you, and we'll both be happier for it." },
     { id = "g_default", text = "Come round to my left side, would you? That's the one that works." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. I'd know that walk anywhere, even with one eye." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Light feet, and coming up on my blind side. Try the other, friend, it's better manners and you'll get a straighter answer." },
@@ -1342,7 +1342,7 @@ P:NPC {
     { id = "n_stealth", cat = "stealth", when = { stealthed = true },
       text = "You can come out of the shadows, friend. One eye or not, I've been watching shadows on this wall for longer than you've been sneaking." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You'll have better eyes than mine, then, so tell me if you see anything moving out past the ridge." },
+      text = "Hunter? You'll have better eyes than mine, then, so tell me if you see anything moving out past the ridge." },
     { id = "n_living", cat = "class", when = { race = { "Orc", "Troll", "Tauren" } },
       text = "You'll want to step back from the edge when the wind turns, friend. What blows over from the east doesn't trouble us, but I've seen it lay a living orc out flat." },
   },

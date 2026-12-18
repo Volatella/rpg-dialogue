@@ -105,19 +105,19 @@ P:NPC {
       lines = {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "An Ironforge dwarf who hears the wind! The gryphons'll fly ye gentler than most, {class}, for they know a friend o' the sky when one comes up the steps." },
         { id = "h_apaladin", when = { class = "PALADIN" },
-          text = "A paladin, an' in full plate! The birds'll grumble at the weight, {class}, but they've carried heavier, an' they're proud tae carry one o' the Light's own." },
+          text = "Full plate, is it! The birds'll grumble at the weight, {class}, but they've carried heavier, an' they're proud tae carry one o' the Light's own." },
         { id = "h_default", key = true,
           text = "Guthrum Thunderfist, and I keep the gryphons of Aerie Peak flyin'. The Wildhammer were ridin' these birds before Ironforge ever thought to tame one, and I'll send ye anywhere the wind can carry ye, so long as ye treat 'em with respect." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "Ye've climbed a long way to be turned back, stranger, but no Wildhammer gryphon carries the Horde. Yer own lot keep wind riders with the trolls at Revantusk, down by the coast." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage, an' ye still want a gryphon? Good, {class}, for I've never trusted a spell that drops ye in a city wi' no view on the way." },
+          text = "A spell-slinger who still wants a gryphon? Good, {class}, for I've never trusted a spell that drops ye in a city wi' no view on the way." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Ye walked up on my birds without a sound, {class}, an' that's a fine way tae lose a hand around here, for gryphons like tae see who's comin'." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, an' ye'll be wantin' tae fly tae the fightin', no doubt. My birds carried the Wildhammer intae the Second War, so they know a soldier when they see one." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Ye'll understand my birds better than most, then, for ye know a beast's a comrade an' no a saddle wi' feathers." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Ye've a fighter's look, an' ye'll be wantin' tae fly tae the fightin', no doubt. My birds carried the Wildhammer intae the Second War, so they know a soldier when they see one." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ye keep a beast, I see! Ye'll understand my birds better than most, then, for ye know a beast's a comrade an' no a saddle wi' feathers." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf druid! The gryphons don't take kindly tae shapechangers, so stay on two legs on the platform, if ye please." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! The birds'll carry ye gladly, {class}, an' I'll ask ye tae say a word for the riders who've no' come back from Jintha'Alor this season, for there's been more than I'd like." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Ach, a priest! The birds'll carry ye gladly, an' I'll ask ye tae say a word for the riders who've no' come back from Jintha'Alor this season, for there's been more than I'd like." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ye'll fly, {g:lad|lass}, for ye're Alliance an' that's the rule, but the birds'll smell what ye've been handlin', so dinnae expect a smooth ride." },
       },
       again = {
@@ -238,9 +238,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's yerself! The coal's no' got any cheaper, but I hauled the good bars up first, knowin' ye'd be back." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy yer coal an' flux an' go, an' don't moan about the price; I carried it up the mountain." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, a customer. Buy yer coal an' flux an' go, an' don't moan about the price; I carried it up the mountain." },
     { id = "g_shop", text = "Coal, flux and bars, hauled up the mountain on my own back, near enough. What d'ye need?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Well, the coal hasn't got any cheaper since ye left." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, are ye? Well, the coal hasn't got any cheaper since ye left." },
   },
 
   notice = {
@@ -324,19 +324,19 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman from Ironforge, is it? If ye can ask the earth tae carry my carts up that mountain path, {class}, I'll be the first Wildhammer tae say Ironforge did somethin' useful." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman from Ironforge, is it? If ye can ask the earth tae carry my carts up that mountain path, I'll be the first Wildhammer tae say Ironforge did somethin' useful." },
         { id = "h_default", key = true,
           text = "Harggan, blacksmithing supplies. Every bar of iron and every sack of coal in Aerie Peak came through my door, and most of it came up that mountain path on a cart that nearly went over the edge twice." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "Ye smell o' sulphur, {class}, an' I'd know, for I've hauled enough brimstone up this mountain tae smell it in my sleep. Keep yer fires tae yerself an' we'll get on." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "I saw yer eyes go tae my strongbox, {class}, an' I'll tell ye now it's empty, for every copper I have goes on haulin' coal up this mountain." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. That armour came from somebody's forge, an' that forge burned coal I hauled up this mountain, so ye're welcome, though ye didnae know tae thank me." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. If ye're headin' down the road, keep an eye on the treeline for me, for the Witherbark like tae watch my carts from cover." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Look at that mail, warrior. That armour came from somebody's forge, an' that forge burned coal I hauled up this mountain, so ye're welcome, though ye didnae know tae thank me." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, if ye're headin' down the road, keep an eye on the treeline for me, for the Witherbark like tae watch my carts from cover." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid of the kaldorei. Ye'll not want iron, I'd guess, but if ye're after a hand axe for kindling, I've plenty." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. That plate didnae come cheap, {class}, an' it didnae come up this mountain on its own either, so I'll be lookin' it over the way a smith looks at another smith's handiwork." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. Ye'll not be wantin' iron, I'd guess, {class}, but if ye've a prayer for the carters on the mountain road, I'll take one o' those instead." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. Ye'll be no use tae me at the forge, {class}, unless ye can make coal out of thin air, an' I've yet tae meet a mage who could." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, eh? That plate didnae come cheap, {class}, an' it didnae come up this mountain on its own either, so I'll be lookin' it over the way a smith looks at another smith's handiwork." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Prayin' sort, aye? Ye'll not be wantin' iron, I'd guess, {class}, but if ye've a prayer for the carters on the mountain road, I'll take one o' those instead." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Magic hands, aye? Ye'll be no use tae me at the forge, {class}, unless ye can make coal out of thin air, an' I've yet tae meet a mage who could." },
       },
       again = {
         { id = "h_again", text = "You've more to say, then?" },

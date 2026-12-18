@@ -1226,7 +1226,7 @@ P:NPC {
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid! Then you, at least, have a way down that does not depend on anyone's memory. I envy you more than I can say." },
+      text = "You are of the Circle, so you, at least, have a way down that does not depend on anyone's memory. I envy you more than I can say." },
   },
   start = "hello",
   nodes = {

@@ -681,7 +681,7 @@ P:NPC {
     { id = "g_hi", text = "Hides on the left, tools on the right, and don't touch either without asking. A beast gave its life for each one, and an orc honors that." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Show me your work and I'll show you what's wrong with it." },
     { id = "g_boots", text = "Let me see your boots first, because boots tell me everything I need to know about a body." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, so tell me you kill clean, or turn around and go back out that door." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Tell me you kill clean, hunter, or turn around and go back out that door." },
   },
   notice = {
     { id = "n_lw", cat = "craft", when = { profession = { name = "Leatherworking", min = 100 } },

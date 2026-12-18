@@ -20,10 +20,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and walk with me gladly. The Council has spoken well of you, and I've taken your name off my list." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back; walk with me gladly. The Council has spoken well of you, and I've taken your name off my list." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Walk with me if you must, but you're still on my list, and I've a long memory for names." },
     { id = "g_hello", text = "Halt a moment. The Council of the Forest has orders for those who walk this road." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Walk with me, then; I don't stop on this road." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on the road? Walk with me, then; I don't stop on it." },
     { id = "g_zenn", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, questDone = TODO_QUEST("Zenn's Bidding") }, text = "The Council knows what you did for the satyr Foulhoof. We should speak." },
     { id = "g_bounty", when = { questActive = TODO_QUEST("Gnarlpine Bounty") }, text = "Have you the fangs? The Council's decree stands until the Gnarlpine are no longer a danger." },
   },
@@ -567,7 +567,7 @@ P:NPC {
     { id = "n_dwarf", cat = "class", when = { race = "Dwarf", class = "HUNTER" },
       text = "A dwarf hunter! Your people favour bears and boars, I'm told, and good stout ones. I should like to meet one, if you ever bring it this far." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Have you found your first companion yet, or are you still looking?" },
+      text = "Have you found your first companion yet, hunter, or are you still looking?" },
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your {pet} looks well fed and well treated. That's half of what I teach, and you've already learned it." },
   },
@@ -899,7 +899,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. I keep a few staves of Teldrassil wood, fallen and never cut. I thought you would wish to know that before you asked." },
+      text = "I keep a few staves of Teldrassil wood, fallen and never cut. I thought a druid would wish to know that before asking." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
       text = "You hold yourself like someone who's been taught by a good master. The Warrior's Terrace, or your own people?" },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -1072,7 +1072,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "race", when = { class = "DRUID" },
-      text = "A druid! Kal will have been at you about balance already, I expect. Have a pear, it's the only balanced thing I sell." },
+      text = "Kal will have been at you about balance already, druid, I expect. Have a pear, it's the only balanced thing I sell." },
     { id = "n_weary", cat = "weary", when = { resting = true },
       text = "You look worn through. Eat something before Keldamyr sees you, or he'll give you a lecture about rest." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
@@ -1262,7 +1262,7 @@ P:NPC {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "A young druid, newly woken. Then you may feel it as I do, a sourness under the green, like a note sung a little flat." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You will have seen it in the eyes of the grells before you loosed, a meanness that was not there in years past." },
+      text = "You will have seen it in the eyes of the grells before you loosed, hunter, a meanness that was not there in years past." },
     { id = "n_outsider", cat = "race", when = { race = { "Human", "Dwarf", "Gnome" } },
       text = "A child of the far lands, here under Aldrassil! The trees do not know your scent yet. Walk gently, and they will learn it." },
   },
@@ -1446,7 +1446,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk more quietly now. Good; the forest has noticed, and so have I, and you're welcome here." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You still walk loudly. Stand there, with the wind behind you, and tell me what you need before the beasts hear you." },
     { id = "g_hello", text = "You walk loudly. That can be mended. What brings you to me?" },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Stand there, where the wind is behind you, and tell me what you smell." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Stand there, hunter, where the wind is behind you, and tell me what you smell." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Let me see how you carry your bow before you speak." },
     { id = "g_done", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "You have a companion at your side, and it chose to stay. Good. That is all the proof I ask." },
     { id = "g_path", when = { any = { { questActive = TODO_QUEST("The Hunter's Path") }, { questActive = TODO_QUEST("Taming the Beast") } } }, text = "You come to be tested, and the beasts of Teldrassil will do the testing. I only hand you the rod and watch." },
@@ -1624,7 +1624,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Walk where you like. The verges are safe enough with you about." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep to the middle of the road. The verges are not safe, and neither, I think, are you." },
     { id = "g_hello", text = "Keep to the middle of the road, traveler. The verges belong to the Gnarlpine this season." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The road has been kind to you so far." },
+    { id = "g_back", when = { metBefore = true }, text = "Ishnu-alah, traveler. The road has been kind to you so far." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Road to Darnassus") }, text = "The ambushers are thinned, and the Priestess rides easier. You have a huntress's thanks." },
   },
 
@@ -2023,9 +2023,9 @@ P:NPC {
     { id = "n_hurt", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Your armor is in ribbons, and I would guess the skin under it is not much better. Hold still, please." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. You can close a wound with a word, and I envy it. But the word fails when you are spent, and a bandage does not, so learn both." },
+      text = "You can close a wound with a word, priest, and I envy it. But the word fails when you are spent, and a bandage does not, so learn both." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. You are the sort who says it is only a scratch. Show me the scratch." },
+      text = "You are the sort of warrior who says it is only a scratch. Show me the scratch." },
   },
 
   start = "hello",
@@ -2222,7 +2222,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You will want arrows from Jeena, but the quiver oil and the spare string you can have from me, and you will want both." },
+      text = "You will want arrows from Jeena, hunter, but the quiver oil and the spare string you can have from me, and you will want both." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome! I have a small pack that nobody here will buy because it sits too high on the shoulders. I think I have been keeping it for you." },
     { id = "n_worn", cat = "kit", when = { durability = { max = 0.3 } },
@@ -2805,7 +2805,7 @@ P:NPC {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
       text = "You hold your hands as Frahun's students do, a little too still. I have daggers for you. They are honest steel, whatever use you put them to." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Keina sells the bows, by the door, but you will want a knife for close work, and that is mine to provide." },
+      text = "Keina sells the bows, hunter, by the door, but you will want a knife for close work, and that is mine to provide." },
     { id = "n_outsider", cat = "race", when = { race = { "Human", "Dwarf", "Gnome" } },
       text = "An outlander, in Aldrassil. You will find our blades lighter than you are used to. Swing one before you judge it." },
   },
@@ -3191,7 +3191,7 @@ P:NPC {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
       text = "There is strange dust on your gloves, and a little essence under the nail. You have been unmaking things. Was it hard, the first time? It is for everyone." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You pull magic out of the air, and I only coax out what is already sleeping in a thing. I should think my way would seem very slow to you." },
+      text = "You pull magic out of the air, mage, and I only coax out what is already sleeping in a thing. I should think my way would seem very slow to you." },
   },
 
   start = "hello",
@@ -3741,7 +3741,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. Mail, leather and shields. Sized for most. Not discounted for you." },
     { id = "g_hello", text = "Well met. Mail, leather and shields, all sized for those who are only beginning. Hold out your arm and let me see the length of it." },
     { id = "g_back", when = { metBefore = true }, text = "You have come back whole, and so the armor did its work. Let me look at the dents and learn what hit you." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior. Then Alyissia has sent you, and she will have told you a shield is half of fighting. She is right." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Alyissia has sent you, warrior, and she will have told you a shield is half of fighting. She is right." },
   },
 
   notice = {
@@ -3929,8 +3929,8 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day to you, friend! Bows, arrows, and a wink for my favorite customer!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Bows, arrows and quivers. No winks today." },
     { id = "g_hello", text = "Good day to you! Bows, arrows and quivers, and a word of advice with each, whether you want it or not." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Tell me you still have all your arrows, and I shall know you are lying." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Ayanna sent you down, did she? Then stand over there and let me see your draw before I sell you anything." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for arrows! Tell me you still have all yours, and I shall know you are lying." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Ayanna sent you down, did she, hunter? Then stand over there and let me see your draw before I sell you anything." },
   },
 
   notice = {

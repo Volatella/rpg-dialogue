@@ -181,7 +181,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your {pet} be eyein' my raptors. Tell it not to try, mon, or it be dinner." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and you be lookin' at my raptors like dey be wild ones. Dese are raised by hand, mon, so keep your tamin' tricks for de coast." },
+      text = "You be lookin' at my raptors like dey be wild ones, hunter. Dese are raised by hand, mon, so keep your tamin' tricks for de coast." },
     { id = "n_mounted", cat = "mount", when = { mounted = true },
       text = "You ride in on dat? Well, it got four legs and it didn't throw you, so I say nothin' more about it." },
   },
@@ -522,13 +522,13 @@ P:NPC {
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! You talk to de elements, and I talk to de loa, so we be almost cousins, mon." },
+      text = "You talk to de elements, shaman, and I talk to de loa, so we be almost cousins, mon." },
     { id = "n_dead", cat = "race", when = { race = "Scourge" },
       text = "Oh, a dead one who walks and talks! Master Gadrin says I shouldn't stare, so I be starin' very politely." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A Darkspear who don't know me yet! Dat means nobody warned you, mon, so stand still a moment while I think of somethin' small." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! Un'Thuwa says your kind turn people into sheep on purpose, and get it right every time. Dat sounds very borin', mon." },
+      text = "Un'Thuwa says your kind turn people into sheep on purpose, mage, and get it right every time. Dat sounds very borin', mon." },
   },
   start = "hello",
   nodes = {
@@ -834,7 +834,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, you. Hungry again? I saved a good cut for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Meat and drink. Pay and go." },
     { id = "g_default", text = "Meat and drink, west of the inn, just like the sign says. If you're hungry, you're in the right place." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still got all your fingers? Good, keep it that way." },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? Still got all your fingers? Good, keep it that way." },
     { id = "g_morning", when = { timeOfDay = "dawn" }, text = "You're early. The boar came in at dawn and it's still warm, so you'll not get fresher in Durotar." },
     { id = "g_away", when = { away = 14 }, text = "Haven't seen you in a while. I'd assumed the Barrens ate you, and it's the other way round, I hope." },
   },
@@ -1014,7 +1014,7 @@ P:NPC {
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, and still wearing that thin robe from the valley. You'll want something warmer before the Barrens wind gets you." },
+      text = "Still wearing that thin robe from the valley, mage? You'll want something warmer before the Barrens wind gets you." },
     { id = "n_worn", cat = "kit", when = { durability = { max = 0.3 } },
       text = "That gear is hanging off you in strips. Uhgar can mend the metal, and whatever is past mending I can replace." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
@@ -1175,7 +1175,7 @@ P:NPC {
     third = "{name} met Dhugru Gorelust, the warlock trainer in Razor Hill.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Brave or foolish, I've decided you're brave. Come in." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Back at my door. Brave or foolish, I've decided you're brave. Come in." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Another curious one. Brave or foolish? Foolish, I think." },
     { id = "g_default", text = "Another curious one. Most in Razor Hill walk wide of my door, so you're either brave or foolish, and I've no use for the second kind." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, which is more than most manage. The craft rewards persistence, and so do I, within reason." },
@@ -1487,7 +1487,7 @@ P:NPC {
     third = "{name} met Zlagk, the butcher in the Valley of Trials.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Hungry? I've got boar and water, as usual, and a little extra for you." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Back by my fire, friend? Hungry? I've got boar and water, as usual, and a little extra for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hungry? Buy something before you faint." },
     { id = "g_default", text = "Hungry? Everyone who comes through this valley is hungry. Buy something, before you faint on my stall." },
     { id = "g_back", when = { metBefore = true }, text = "You survived the boars. Good, now buy some of them." },
@@ -1661,12 +1661,12 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. Good. Ride with us a moment, friend, and tell me the news." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Need something? Speak up. The patrol doesn't stop." },
     { id = "g_default", text = "Need something? Speak up, the patrol doesn't stop for long." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Road's been quiet, mostly, if you're asking." },
+    { id = "g_back", when = { metBefore = true }, text = "Throm-ka. Road's been quiet, mostly, if you're asking." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Travelling after dark? Stay near the patrol if you're going our way, the scorpids come up onto the road when it cools." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, walking the road on foot. Get yourself a wolf, recruit, your legs will thank you." },
+      text = "Walking the road on foot, warrior? Get yourself a wolf, recruit, your legs will thank you." },
     { id = "n_green", cat = "greenness", when = { maxLevel = 5 },
       text = "Straight out of the Den, by the look of you. Stay on the road till Razor Hill and you'll get there with all your limbs." },
     { id = "n_mounted", cat = "mount", when = { mounted = true },
@@ -1974,14 +1974,14 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece. I'll admit, I've begun to look forward to your visits, which is rare round the back of the Den." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak plainly and quickly, because I've recruits to test and little patience left for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my sight? Speak plainly and quickly, because I've recruits to test and little patience left for you." },
     { id = "g_default", text = "You've come round the back of the Den, where the grunts prefer not to look. Either you are lost, or you were sent." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "I know that look. You've heard something whispering at the edge of your thoughts, and you came to find out what it wants." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Speak plainly, and keep your voice low while you do it." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman, standing as far from me as good manners allow. Tell Shikrik I've not soured her valley yet." },
+      text = "You stand as far from me as good manners allow, shaman. Tell Shikrik I've not soured her valley yet." },
     { id = "n_imp", cat = "fel", when = { class = "WARLOCK", pet = { family = "Imp" } },
       text = "Your imp is watching me and not you. Correct that, or it will learn that your attention can be stolen." },
   },
@@ -2728,7 +2728,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You looked twice. Still not good enough. What do you want?" },
     { id = "g_default", text = "You looked at this corner twice before you saw me. That's better than most, and I'll take it as a greeting." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Your left boot scuffs when you turn. We'll mend that before it gets you killed, recruit." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You came in quieter this time, though I still heard you at the door." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are. You came in quieter this time, though I still heard you at the door." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone long enough that I'd stopped listening for your step. It's changed, and for the better." },
   },
   notice = {
@@ -2904,7 +2904,7 @@ P:NPC {
     { id = "n_broke", cat = "purse", when = { money = { max = 50 } },
       text = "That purse doesn't jingle much. Sell me what the boars dropped first, and then we'll talk about buying." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You conjure your own bread and water, I know, so I'll not waste breath on you until you need a bag to put it in." },
+      text = "You conjure your own bread and water, mage, I know, so I'll not waste breath on you until you need a bag to put it in." },
   },
   start = "hello",
   nodes = {
@@ -3060,7 +3060,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the cart. Ore or lessons? Pick one." },
     { id = "g_default", text = "Mind the cart, it's full and the wheel's bad. What do you want, ore or lessons?" },
     { id = "g_miner", when = { profession = "Mining" }, text = "There's rock dust on your boots, and not from the road. Good. Let's see what you've been finding." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Find anything worth swinging at?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the wilds? Find anything worth swinging at?" },
     { id = "g_away", when = { away = 14 }, text = "Been a while. The hills haven't moved, and neither have I." },
   },
   notice = {
@@ -3376,7 +3376,7 @@ P:NPC {
     { id = "n_alch", cat = "craft", when = { profession = "Alchemy" },
       text = "You brew, I can smell it on your sleeves. Miao'zan mixes de potions here and takes everything I pick, so mind you don't come between us." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You talk to de plants, dey say, and I only listen to dem, but I think we hear de same things." },
+      text = "You talk to de plants, druid, dey say, and I only listen to dem, but I think we hear de same things." },
   },
   start = "hello",
   nodes = {
@@ -3666,7 +3666,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Frang will teach you to swing, and I'll tell you what he won't: the arm that holds the shield wins as many fights as the arm that holds the axe." },
+      text = "Frang will teach you to swing, warrior, and I'll tell you what he won't: the arm that holds the shield wins as many fights as the arm that holds the axe." },
     { id = "n_worn", cat = "kit", when = { durability = { max = 0.3 } },
       text = "That gear has taken a beating and given up. There is no shame in the dents, only in walking out again without mending them." },
   },
@@ -3810,7 +3810,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your voice down. The imps listen." },
     { id = "g_default", text = "Keep your voice down in here. The imps listen, and they repeat what they hear to things you'd rather not meet." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Another of Nartok's students. Let me see how your demon stands when you speak to it, and then I'll know what you need from me." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Has it obeyed you since we last spoke, or has it only let you think so?" },
+    { id = "g_back", when = { metBefore = true }, text = "So, you return. Has it obeyed you since we last spoke, or has it only let you think so?" },
     { id = "g_away", when = { away = 14 }, text = "You've been gone a long while, and you still have your eyebrows. Either you've learned something or you've been lucky, and I'd like to know which." },
   },
   notice = {
@@ -3959,7 +3959,7 @@ P:NPC {
     third = "{name} met Wuark, the armorer and shieldcrafter at the forge in Razor Hill.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good fire today. Come, I've a fine shield for you." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, back at my anvil! Good fire today. Come, I've a fine shield for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mail or shields? Then pay. Blades are with Uhgar." },
     { id = "g_default", text = "If you want mail or a shield, you've found the right fire. If you want a blade, Uhgar is two paces to your left." },
     { id = "g_back", when = { metBefore = true }, text = "Back at my anvil. Let me see what Durotar has done to you since." },
@@ -4108,7 +4108,7 @@ P:NPC {
     third = "{name} met Ghrawt, the bowyer of Razor Hill.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. Draw this one; it's my best." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Back for another bow, friend? Good. Draw this one; it's my best." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows and arrows. Don't loose one dry." },
     { id = "g_default", text = "Bows, arrows and quivers. Draw one if you like, but don't loose it dry, or you'll buy it whether you want it or not." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Good, then you'll know what you're holding. Thotar sends me his best and his worst, and I can't yet tell which you are." },
@@ -4406,7 +4406,7 @@ P:NPC {
     third = "{name} met Dwukk, the blacksmithing trainer at the forge in Razor Hill.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good hands. Pick up the tongs; I'll show you something new." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, the good hands are back. Pick up the tongs; I'll show you something new." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Pick up the tongs, or stand where the sparks fly." },
     { id = "g_default", text = "If you've come to learn, pick up the tongs. If you've come to watch, stand where the sparks don't reach." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "You've held a hammer before, I can see it in your wrist. Show me something you've made, and don't choose your best piece." },
@@ -4742,7 +4742,7 @@ P:NPC {
     third = "{name} met Kitha, who trains warlocks' demons in Razor Hill.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. No looking over your shoulder. I like that." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Back, and no looking over your shoulder. I like that." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You walked straight to me. Brave or stupid? Stupid, I think." },
     { id = "g_default", text = "You walked straight to me without looking over your shoulder. Either you're a warlock, or you've no idea what I teach." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Dhugru said he'd be sending someone. Let me see the demon first and you second, since that's the order that matters." },
@@ -5197,7 +5197,7 @@ P:NPC {
     { id = "n_imp", cat = "fel", when = { pet = { family = "Imp" } },
       text = "Your imp has gone quiet since you walked up. It knows whom I serve, and it would rather I didn't remember its name." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Swart and I nod to one another across the square, and that is as far as it goes. We each think the other is playing with fire, and we are each right." },
+      text = "Swart and I nod to one another across the square, shaman, and that is as far as it goes. We each think the other is playing with fire, and we are each right." },
   },
   start = "hello",
   nodes = {
@@ -5355,7 +5355,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's the one with my bag! Come up, come up, and tell me the stitching's held, because I've been bragging about it to the guards." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've no canvas and no invasion to report, then I've a quiet hill to keep and no time to chat." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on my hill, are you? If you've no canvas and no invasion to report, then I've a quiet one to keep and no time to chat." },
     { id = "g_default", text = "You climbed the hill, so either you've news of an invasion or you've heard about the bags. I'm hoping for the bags." },
     { id = "g_active", when = { questActive = TODO_QUEST("Carry Your Weight") }, text = "Have you my canvas yet? Eight good scraps off the Kul Tiras men at Tiragarde Keep, and mind they're not too badly cut about." },
     { id = "g_done", when = { questDone = TODO_QUEST("Carry Your Weight") }, text = "There's the one with my bag on their shoulder! Has the stitching held? Tell me the truth, I can take it." },
@@ -5824,7 +5824,7 @@ P:NPC {
     { id = "n_alch", cat = "craft", when = { profession = "Alchemy" },
       text = "You brew, I can tell by de stains. Miao'zan buys half my vials and breaks a third of dose dancing, so I keep plenty." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Lar comes home from de crags smelling just like you do. I mean dat kindly, mostly." },
+      text = "Lar comes home from de crags smelling just like you do, hunter. I mean dat kindly, mostly." },
   },
   start = "hello",
   nodes = {
@@ -6255,17 +6255,17 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, and your step be quieter dan before! Somebody listened to Kali Remik, mon, and I be pleased." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You still walk loud, mon, and I still got no time to teach you twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here you come stompin' again. You still walk loud, mon, and I still got no time to teach you twice." },
     { id = "g_default", text = "You walk loud, mon. Dat's fine in a village, but de things out dere got better ears dan I do." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Ah, a hunter. Let me look at how you hold dat bow. Mm, it's not bad, and somebody taught you not to grip it like a club." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Hunter's Path") }, text = "Still here? Thotar's waiting in Razor Hill, and de beasts aren't getting any tamer while you stand about." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Quieter dis time, I didn't hear you till de second hut." },
+    { id = "g_back", when = { metBefore = true }, text = "Eh, it be you, mon. Quieter dis time, I didn't hear you till de second hut." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "So you got one already. {pet} looks fed and it looks at you before it looks at me, and dat's what I want to see." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You don't tame de beast, you become it, yes? I'd like to know what a raptor thinks of dat." },
+      text = "You don't tame de beast, druid, you become it, yes? I'd like to know what a raptor thinks of dat." },
   },
   start = "hello",
   nodes = {

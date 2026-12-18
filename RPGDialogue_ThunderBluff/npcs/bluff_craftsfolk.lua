@@ -341,7 +341,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend! I've made a few new pieces I think you'll like, and the hides came up softer than ever this season." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The leather's for sale, so look it over and pay, but please, don't handle the hides that are drying." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you've returned. The leather's for sale, so look it over and pay, but please, don't handle the hides that are drying." },
     { id = "g_hi", text = "Welcome to Hewa's Armory, friend. Mind the hides, some of them are still drying." },
     { id = "g_bundle", when = { questActive = TODO_QUEST("Ride to Thunder Bluff") }, text = "Is that a bundle of hides off the wind riders? Ah, wonderful, set it down here and let me see." },
   },
@@ -477,7 +477,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend! Mind the kodo, but she likes you. She won't bite you, I promise." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the kodo on your left. She bites when she's bored, and when she's annoyed." },
     { id = "g_hi", text = "Mind the kodo on your left, she bites when she's bored, and she's always bored." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, and a companion with you. Bring your friend over and let me have a look." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "You've a companion with you, hunter. Bring your friend over and let me have a look." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { class = "HUNTER" },

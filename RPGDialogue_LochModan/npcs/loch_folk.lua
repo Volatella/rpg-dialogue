@@ -79,7 +79,7 @@ P:NPC {
         { id = "h_done", when = { questRecent = { Q_SHIPMENT, days = 7 } },
           text = "Every barrel at the dig, an' not a scratch on me, which my mother will never believe. I owe ye a drink at the Stoutlager, an' I mean tae pay it someday." },
         { id = "h_warrior", when = { class = "WARRIOR" },
-          text = "A warrior, good, for I'm no fighter, an' Saean always said I'd hide under the cart if trouble came. I didnae, as it happens, but it was close." },
+          text = "Thank goodness, a warrior, for I'm no fighter, an' Saean always said I'd hide under the cart if trouble came. I didnae, as it happens, but it was close." },
       },
       again = {
         { id = "h_again", text = "Aye? What else, friend? I've a minute while the ponies drink." },
@@ -285,7 +285,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I'm Lina Hearthstove, an' this is my stable, an' those are my rams, an' that's my brother's inn, so ye could say Thelsamar's half Hearthstove by now. What can I do for ye an' yer beast?" },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, good, for I like folk who look after their animals. Bring them in out o' the wind an' tell me what they eat." },
+          text = "Ach, a hunter, good, for I like folk who look after their animals. Bring them in out o' the wind an' tell me what they eat." },
         { id = "h_pet", when = { pet = { named = true } },
           text = "Is that {pet}? Hello, sweetheart, ye've come a long road by the look o' yer paws. Yer {g:lad|lass} there can wait a moment while we say hello." },
       },

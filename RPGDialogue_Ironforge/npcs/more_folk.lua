@@ -22,7 +22,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I'd hoped you'd come back, because you're the only one who's taken my proposition seriously, and I've another." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm still waiting for the king, and I'd rather wait in silence than with someone who's wasted my time before." },
     { id = "g_wait", text = "Good day. If you've come to see the king, you'll want to join the queue, and I'm afraid I'm at the front of it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I'm still waiting, as you can see, and the guards have started nodding to me like a neighbour." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again. I'm still waiting, as you can see, and the guards have started nodding to me like a neighbour." },
     { id = "g_vet", when = { minLevel = 55 }, text = "Now there's someone who has seen the inside of a few strongholds. Have you a moment for a proposition?" },
     { id = "g_active", when = { questActive = TODO_QUEST("An Earnest Proposition") }, text = "Have you gathered what I asked for? I can't begin the work without it, and I'd rather not wait longer than I must." },
   },
@@ -197,7 +197,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best fetcher's back! Come in, an' mind the shelves, for I've a new list, an' ye're the only one I'd trust tae fill it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the books, for some o' them bite, an' I'll no' stop them if they take a liking tae ye." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the stacks, are ye? Mind the books, for some o' them bite, an' I'll no' stop them if they take a liking tae ye." },
     { id = "g_shop", text = "Runes and Dooms, that's what the sign says, an' that's what I sell. Mind the shelves; some o' those books bite." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, for I've a list that never gets shorter, an' ye've the look o' someone who goes places." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, one o' the cavern's own sort. Ye'll find the folk in here don't ask what ye do wi' yer evenings, an' I'd thank ye tae return the favour." },
@@ -556,10 +556,10 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye've come back tae the Hall, an' standin' straight, too. Come in, for ye've done the Stormpike name proud, an' I'll no' forget it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand straight an' state yer business, for I've young warriors tae test an' little patience for idlers." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, recruit? Stand straight an' state yer business, for I've young warriors tae test an' little patience for idlers." },
     { id = "g_hi", text = "Stand straight when ye come into the Hall o' Arms. What's yer business wi' Muren Stormpike?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, are ye? Good, for it's the ones who don't come back that I worry about." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior, an' a young one. Granis Swiftaxe sent ye, I'll wager, an' he always sends me the stubborn ones." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Ye're a warrior, an' a young one. Granis Swiftaxe sent ye, I'll wager, an' he always sends me the stubborn ones." },
   },
   notice = {
     { id = "n_war", cat = "class", when = { class = "WARRIOR", race = "Dwarf" },
@@ -716,14 +716,14 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' I'll gladly stop the hammer for ye. Ye've earned a place by my fire, which is more than most can say." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "It's you. Stand back from the sparks an' say yer piece quick, for I've blades on the fire that matter more than this." },
     { id = "g_hi", text = "Mind the sparks, an' state yer business. I've three blades on the fire an' no patience for idle talk." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, is it? If ye've come tae watch me work, stand back an' don't touch anythin'." },
+    { id = "g_back", when = { metBefore = true }, text = "Ach, company. If ye've come tae watch me work, stand back an' don't touch anythin'." },
     { id = "g_muren", when = { questActive = TODO_QUEST("Tormus Deepforge") }, text = "Muren sent ye, did he? Then ye've killed Vejrek, an' I'll believe it when I've seen yer hands." },
   },
   notice = {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
       text = "A smith, eh? Ye hold yer hammer too high, I'd guess, but most young smiths do." },
     { id = "n_war", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, so let me see yer weapon. Hmph, it's held together by hope, an' I've seen better on a trogg." },
+      text = "Ye're a warrior, so let me see yer weapon. Hmph, it's held together by hope, an' I've seen better on a trogg." },
   },
   start = "hello",
   nodes = {

@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, {class}. Sit on my steps a moment, if you like; they're still mine, whatever the Deathguard say." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the fences, and don't sit on my steps, because those are still mine." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my village. Mind the fences, and don't sit on my steps, because those are still mine." },
     { id = "g_default", text = "Welcome to Tarren Mill, {class}. Mind the fences; I built that one, and it's the only thing in town that hasn't fallen down." },
   },
   start = "hello",
@@ -164,7 +164,7 @@ P:NPC {
     third = "{name} met Vinna Wayne, a Forsaken who works around Tarren Mill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, {class}, and I'm glad of it. You'd carry a bucket if I asked, I think, which is more than most around here." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, {class}, and I'm glad of it. You'd carry a bucket if I asked, I think, which is more than most around here." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Out of the way, {class}. I've buckets to carry, and I've no time to waste on you." },
     { id = "g_default", text = "Out of the way, {class}, unless you'd like to carry one of these. No? Then out of the way." },
   },
@@ -309,7 +309,7 @@ P:NPC {
     third = "{name} met Deathstalker Lesh, a Forsaken scout who watches Hillsbrad Fields from Southpoint Tower.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and good. Keep low beside me, {class}; you're the one visitor who knows how to watch a field without being seen." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the shadows, and good. Keep low beside me, {class}; you're the one visitor who knows how to watch a field without being seen." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Keep low, {class}, and keep quiet. I've been at this post too long to have you ruin it with a careless step." },
     { id = "g_default", text = "Keep low, {class}. The farmers below have keen eyes and keener pitchforks, and I've been at this post too long to be spotted now." },
   },
@@ -601,7 +601,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day to you again, {class}. It's good to see a face I don't have to dig a grave for." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the fresh ground, and keep moving, because the dead need their peace and I need mine." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the graveyard. Mind the fresh ground, and keep moving, because the dead need their peace and I need mine." },
     { id = "g_default", text = "Good day to you, {class}. Mind the fresh ground, please; the dead deserve a little peace." },
   },
   start = "hello",
@@ -750,7 +750,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, thank the Light, it's you again! If anyone can help warn Southshore, it's you, {class}." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again? I've no time for you, because there are assassins on the road and I've got to reach the guards!" },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, not now! I've no time for you, because there are assassins on the road and I've got to reach the guards!" },
     { id = "g_default", text = "Hear ye, hear ye! Oh, Light, give me a moment to breathe, {class}, because assassins are on their way to Southshore!" },
   },
   start = "hello",
@@ -896,7 +896,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, {class}. Come into the shade; I've a shirt half done that would fit you well." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy what you want, and then I'd thank you to move along from my table." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for shirts? Buy what you want, and then I'd thank you to move along from my table." },
     { id = "g_default", text = "Looking for cloth, {class}? I've shirts and robes for honest work, and a few for less honest work, if you don't ask questions." },
   },
   start = "hello",
@@ -1448,7 +1448,7 @@ P:NPC {
     third = "{name} met an assassin of Ravenholdt in the hills of Alterac.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and quieter this time. Pass, {class}, and Ravenholdt will remember you kindly." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and quieter this time. Pass, {class}, and Ravenholdt will remember you kindly." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You walk loudly, and you walked loudly last time too. Pass if you must, but Ravenholdt is listening." },
     { id = "g_default", text = "You walk loudly, {class}. Ravenholdt hears everything that comes up this road." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "One of us, or near enough. You may pass, but quietly." },
@@ -1727,7 +1727,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, {class}. You came back to the valley, and the Frostwolves have not forgotten your blade." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Fight the Stormpike if you must, but stay out of my way while you do it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the valley. Fight the Stormpike if you must, but stay out of my way while you do it." },
     { id = "g_default", text = "Throm-ka, {class}. The valley is cold, but the fighting keeps us warm." },
   },
   start = "hello",
@@ -2156,7 +2156,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. You've done right by us before, so stand where you like and keep the dead away." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either grab a pick or get out of the way, because we've ore to haul and no time for you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the mine? Either grab a pick or get out of the way, because we've ore to haul and no time for you." },
     { id = "g_default", text = "If you're not here to dig, you're in the way. Unless you're here to guard; then stand over there." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde! To arms, lads, they're at the mine again!" },
   },

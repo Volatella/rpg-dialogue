@@ -29,14 +29,14 @@ P:NPC {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "That weapon's been through a few fights it didn't win. I can't mend it, but I can sell you one that'll win the next." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
-      text = "A rogue. You'll want the daggers on the left, and you'll want to keep your hands where I can see them while you choose." },
+      text = "Light fingers, eh? You'll want the daggers on the left, and you'll want to keep your hands where I can see them while you choose." },
   },
   start = "hello",
   nodes = {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Nargal Deatheye. I sell blades, axes and maces to anyone at the Crossroads who can pay, and I tell them which ones will get them killed, which is a service nobody thanks me for." },
-        { id = "h_warrior", when = { class = "WARRIOR" }, text = "A warrior. Good, you'll know a real axe from a pretty one, which saves us both time." },
+        { id = "h_warrior", when = { class = "WARRIOR" }, text = "You'll know a real axe from a pretty one, which saves us both time." },
       },
       again = { { id = "h_again", text = "Out with it, then. I've customers, and an orc's time is worth steel." }, { id = "h_again2", text = "Keep your fingers off the edges, and I'll answer what I can." } },
       choices = {
@@ -176,7 +176,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Leather breathes. Buy, please." },
     { id = "g_default", text = "Welcome, friend. Leather breathes in this heat, which is more than you can say for plate, and the kodo who gave it walked these same plains." },
     { id = "g_back", when = { metBefore = true }, text = "You've walked a long way since I last saw those boots, friend. Come, stand in the shade, and let the dust settle before we talk." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Come in, and tell me what you've taken this season, and how much of it you used." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Come in, hunter, and tell me what you've taken this season, and how much of it you used." },
   },
   notice = {
     { id = "n_skin", cat = "craft", when = { profession = { "Skinning", "Leatherworking" } },
@@ -351,7 +351,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, friend. You may touch the cloth; your hands are always clean." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Wipe your hands before you touch the cloth." },
     { id = "g_default", text = "Wipe your hands before you touch the cloth, please. The dust in this place gets into everything." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Stand there, on the mat, where the dust can't follow you in." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, with the road on your boots. Stand there, on the mat, where the dust can't follow you in." },
     { id = "g_robe", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "A robe-wearer! Let me see the hem before you say anything, because I can always tell how a caster's been treating their clothes." },
   },
   notice = {
@@ -723,7 +723,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "Whoa, whoa, look at your {pet}, now there's a beast with a good return on investment. Feed costs extra for the big ones, but I'll write it down on account." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! My favorite kind of customer, because you always come back, and you always bring somethin' with teeth." },
+      text = "Hunters are my favorite kind of customer, because you always come back, and you always bring somethin' with teeth." },
   },
   start = "hello",
   nodes = {
@@ -868,7 +868,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Browsers to the left. Buyers to the right." },
     { id = "g_default", text = "Buying or browsing? Browsers stand to the left, and buyers come right up." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, our last haggle was too easy, and I've been sharpening my prices since." },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior. You'll know a fair fight when you see one, so come and haggle like you mean it." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "You'll know a fair fight when you see one, so come and haggle like you mean it." },
   },
   notice = {
     { id = "n_woman", cat = "gender", when = { gender = "female", faction = "Horde" },
@@ -1060,7 +1060,7 @@ P:NPC {
     { id = "n_rich", cat = "purse", when = { money = { min = 500000 } },
       text = "Listen, listen, I can hear your purse from here, pal, and it's singin' my song. Let's find you somethin' with a little more shine on the blade." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior! Sparks and sprockets, I've got an axe here with your name on it, metaphorically speakin', because engravin' costs extra." },
+      text = "Sparks and sprockets, I've got an axe here with your name on it, metaphorically speakin', because engravin' costs extra." },
   },
   start = "hello",
   nodes = {

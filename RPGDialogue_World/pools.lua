@@ -453,7 +453,7 @@ P:Pool {
     v_flirt = {
       lines = {
         { id = "vf_default", text = "For company like yours? I might knock a copper off, if you stay and talk long enough for the next customer to see you here. A {g:handsome|pretty} face at the stall is better than a painted sign." },
-        { id = "vf_warm", when = { npcFlagBefore = "vfl_warm" }, text = "You again, and twice as charming as last time. I'm starting to think you come for the conversation and buy the odd thing out of politeness." },
+        { id = "vf_warm", when = { npcFlagBefore = "vfl_warm" }, text = "My charming regular, and twice as charming as last time. I'm starting to think you come for the conversation and buy the odd thing out of politeness." },
         { id = "vf_rogue", when = { class = "ROGUE" }, text = "Company, is it? Last time someone that charming leaned on my stall, I was missing a ring by sundown. Smile all you like, but I'm watching both your hands." },
         { id = "vf_gnome", when = { race = "Gnome" }, text = "Good company comes in small packages, my mother always said, though I don't think she meant it quite like this. Stay a while and we'll see about that copper." },
       },

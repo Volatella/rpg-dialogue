@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Come in; you may even touch the books, carefully." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand where I can see you, and keep away from my books." },
     { id = "g_wary", text = "Stand where I can see you, and keep your hands away from my books." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. My servants let you through, which means I must have told them to, though I don't remember deciding it." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in my tower? My servants let you through, which means I must have told them to, though I don't remember deciding it." },
     { id = "g_proof", when = { questActive = TODO_QUEST("Proving Allegiance") }, text = "The altar is off the southern shore. Light the candle, and we'll see whose servant you are." },
     { id = "g_free", when = { questDone = TODO_QUEST("Proving Allegiance") }, text = "Ah, the one who proved there are more of us. Come in, and mind the zombies; they're slow to change their opinions." },
     { id = "g_away", when = { away = 14 }, text = "It's been {away}, and I spent most of it wondering whether I'd dreamt you. That's what this island does to a mind." },
@@ -75,7 +75,7 @@ P:NPC {
         { id = "h_forsaken", when = { race = "Scourge", questBefore = TODO_QUEST("Return the Book") },
           text = "You walk like one of the dead and look at me like one of the living. Either you're a very clever puppet or something I didn't think existed, and I'm not yet sure which." },
         { id = "h_mage", when = { class = "MAGE", questDone = TODO_QUEST("Proving Allegiance") },
-          text = "A mage, and a free one. Sit, if you can find a chair that isn't holding up a stack of notes, and tell me what they teach in the towers now." },
+          text = "A free mage, at last. Sit, if you can find a chair that isn't holding up a stack of notes, and tell me what they teach in the towers now." },
       },
       again = {
         { id = "h_again", text = "Well? I've had years of silence, so I can certainly spare a moment more." },

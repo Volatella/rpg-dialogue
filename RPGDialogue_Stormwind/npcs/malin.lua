@@ -76,7 +76,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_ml_mage", when = { class = "MAGE" },
-          text = "A mage, and one who reads, by the ink on your cuff. Trelane always said you could tell a real student by the cuffs, and he was usually right, though he said the same of cooks." },
+          text = "You're one who reads, by the ink on your cuff. Trelane always said you could tell a real student by the cuffs, and he was usually right, though he said the same of cooks." },
         { id = "h_default", key = true, when = { ["not"] = { questDone = TOWER } }, text = "Archmage Malin, of the Wizard's Sanctum. I teach a little, write far too much, and spend more of my evenings than I'd like worrying about the Arathi Highlands." },
         { id = "h_before", key = true, tags = { "news" }, when = { questBefore = Q, minLevel = 28 },
           text = "You look like someone who has been north and lived to complain of it. I have a matter in the Arathi Highlands, if you'll hear it, and it concerns my old master's tower." },

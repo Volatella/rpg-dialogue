@@ -86,7 +86,7 @@ P:NPC {
         { id = "h_morbent", when = { questDone = TODO_QUEST("Morbent Fel") },
           text = "I'm told Morbent Fel is dead, and that you had a hand in it. The council will argue about whose idea that was for a month, but I know it wasn't ours." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin. This place stinks of grave-dirt and worse, and I'd welcome anyone who can push back against it." },
+          text = "Light be thanked, a paladin. This place stinks of grave-dirt and worse, and I'd welcome anyone who can push back against it." },
       },
       again = {
         { id = "h_again", text = "The council reconvenes shortly, more's the pity." },

@@ -290,7 +290,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, oh, a real reader! Don't look too close at the lettering on my Intellect scrolls, scholar, just enjoy how they make you feel." },
+      text = "Ooh, a real reader! Don't look too close at the lettering on my Intellect scrolls, scholar, just enjoy how they make you feel." },
     { id = "n_poor", cat = "purse", when = { money = { max = 1000 } },
       text = "Your purse is a little light, scholar, but don't you worry, because a single scroll of Stamina costs less than the bandages you'll need without it." },
   },
@@ -749,10 +749,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, partner, and still breathin'! I'd hire you on every caravan I've got if I could afford you, and I almost can." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Make it quick, partner, because every minute you stand here is feed I'm payin' for, and I don't pay for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite partner, and still breathin'! I'd hire you on every caravan I've got if I could afford you, and I almost can." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are ya? Make it quick, partner, because every minute you stand here is feed I'm payin' for, and I don't pay for you." },
     { id = "g_default", text = "Make it quick, partner, because I've got wagons to load and every hour they sit here is an hour of feed I'm payin' for." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, partner, and still breathin'! That puts you ahead of six drivers I hired this year, rest their ledgers." },
+    { id = "g_back", when = { metBefore = true }, text = "Partner! Back, and still breathin'! That puts you ahead of six drivers I hired this year, rest their ledgers." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, partner, and I'd already written you into the ledger under losses, so you've done my accounts a favour by walkin' in." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? The Cartel's wagons carry for anybody who pays, partner, and the raptors don't check colours either." },
   },
@@ -905,7 +905,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, passenger! The Fancy's sailing smooth, the chowder's hot, and I've saved you the best seat on the deck." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, passenger. Ticket's the same price as always, and the chowder's no better, so don't expect any favours." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back aboard, passenger? Ticket's the same price as always, and the chowder's no better, so don't expect any favours." },
     { id = "g_default", text = "Welcome to the berth of the Maiden's Fancy, passenger! Have you tried the chowder yet? You should try the chowder." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, passenger! Either you missed the boat or you came back for the chowder, and I hope it's the chowder." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, passenger, and the Fancy's made the crossing four times while you were away. Kelsey Yance at the cook shop has changed his clams twice, too, so you've got some catching up to do." },
@@ -916,7 +916,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf on my dock! Your people are the worst sailors I've ever carried, passenger, so sit near the middle of the deck and keep your eyes on the horizon." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, eh? You could probably just blink yourself across the sea, passenger, but you'd miss the chowder in Ratchet, which isn't as good as ours, but it's close." },
+      text = "You could probably just blink yourself across the sea, passenger, but you'd miss the chowder in Ratchet, which isn't as good as ours, but it's close." },
   },
 
   start = "hello",

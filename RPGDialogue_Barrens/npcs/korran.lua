@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, mon! You come back to old Korran, and I be glad of it. Come, I got new things to tell you about dem bugs." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. Stand out of de south road and say what you want, because I be busy watching for de swarm." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hey, mon, step over here. Stand out of de south road and say what you want, because I be busy watching for de swarm." },
     { id = "g_watch", text = "Easy, mon. I be watching the south road, and you be standing in the way of it." },
     { id = "g_eggs", when = { questActive = TODO_QUEST("Egg Hunt") }, text = "The eggs be in the mounds in the Field of Giants, mon. Dig with the claw I gave you, and don't stay long by any one mound." },
     { id = "g_note", when = { questActive = TODO_QUEST("The Swarm Grows") }, text = "Belgrom be outside de warriors' hall in Orgrimmar, mon. Put the note in his hand, not his guard's." },

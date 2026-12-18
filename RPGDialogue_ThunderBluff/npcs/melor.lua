@@ -27,7 +27,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your companion watches me as closely as you do. Good. A beast that trusts its hunter too easily hasn't been taught well." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Then you've already learned that the kill is the smallest part of the hunt." },
+      text = "As a hunter, you've already learned that the kill is the smallest part of the hunt." },
   },
 
   start = "hello",

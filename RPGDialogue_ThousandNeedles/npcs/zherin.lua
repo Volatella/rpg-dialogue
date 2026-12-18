@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and the flats are a good deal quieter for your visits. The goblins even stopped complaining for a week." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay off the track, stay off the flats, and tell me what you want before the next heat starts." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again? Stay off the track, stay off the flats, and tell me what you want before the next heat starts." },
     { id = "g_track", text = "Stay off the track when the flags are up, friend. The racers don't brake for anything, tauren included." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Bump in the Road") }, text = "Thin out the basilisks on the flats, the big ones and the crystal-hided ones, but please don't kill them on the track." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Bump in the Road") }, text = "Not a single basilisk on the course last race. The goblins thanked me, which I didn't enjoy as much as I expected." },
@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Keep your companion off the track, friend. A rocket car won't care whose pet it is." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, good. You'll know the basilisks follow the salt licks, then, and you'll know to wait for them there." },
+      text = "You track, good. You'll know the basilisks follow the salt licks, then, and you'll know to wait for them there." },
   },
 
   start = "hello",

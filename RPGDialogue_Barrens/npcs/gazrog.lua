@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_raptorpet", cat = "pet", when = { pet = { family = "Raptor" } },
       text = "Is that a raptor? Keep it away from my strongbox, I mean it, I've been robbed by its cousins once already." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
-      text = "A rogue. If you'd stolen the silver I'd at least understand it, but what does a raptor want with coin?" },
+      text = "If you'd stolen the silver I'd at least understand it, but what does a raptor want with coin?" },
   },
 
   start = "hello",

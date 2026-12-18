@@ -92,7 +92,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "I am Coral Moongale. A human archmage has raised a tower on kaldorei ruins and fills it with Highborne relics, and I thought that someone of my people ought to be near enough to see what he does with them." },
-        { id = "yh_mage", when = { class = "MAGE" }, text = "A mage, on the cliff below the tower. You will forgive me if I watch your hands. I am Coral Moongale, and I watch everyone's hands near Xylem's door." },
+        { id = "yh_mage", when = { class = "MAGE" }, text = "Another spellcaster on the cliff below the tower. You will forgive me if I watch your hands. I am Coral Moongale, and I watch everyone's hands near Xylem's door." },
       },
       again = {
         { id = "h_again", text = "What more would you ask? I can watch that tower and talk at once." },

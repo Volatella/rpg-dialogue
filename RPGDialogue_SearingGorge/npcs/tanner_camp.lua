@@ -26,7 +26,7 @@ P:NPC {
     { id = "n_lw", cat = "craft", when = { profession = "Leatherworking" },
       text = "You've leather-worker's hands, the knife calluses and the stained nails. Let me see your stitching before you say a word." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Then you hear what I only feel, and I'd trade my best hide for a single morning with your ears." },
+      text = "You speak to the spirits, I see. Then you hear what I only feel, and I'd trade my best hide for a single morning with your ears." },
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "Another human, out here! Don't look so surprised; I'm not the strangest thing in the Gorge, though I may be the friendliest." },
   },

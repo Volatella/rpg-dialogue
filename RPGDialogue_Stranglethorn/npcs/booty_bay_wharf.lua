@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, my favourite customer! Step up, buddy, I've been savin' the big rockets for you, and they're only a little bit dangerous." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, buddy. Keep the torch on the far side of the railing, and keep your opinions there too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more sparks, buddy? Keep the torch on the far side of the railing, and keep your opinions there too." },
     { id = "g_default", text = "Step up, buddy, step up, and keep that torch on the far side of the railing while you do it!" },
     { id = "g_back", when = { metBefore = true }, text = "Hey, it's my favourite customer, or my second favourite, since the Baron buys by the crate. What's it gonna be today, buddy?" },
     { id = "g_away", when = { away = 14 }, text = "Look who's back after {away}! I was startin' to think you'd gone off with a bang somewhere, and not one of mine, which would be a real waste." },
@@ -28,7 +28,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, huh? You throw fire around for free, and I gotta tell ya, that's terrible for my business, so please don't do it near the stock." },
+      text = "You throw fire around for free, and I gotta tell ya, that's terrible for my business, so please don't do it near the stock." },
     { id = "n_engineer", cat = "profession", when = { profession = { name = "Engineering", min = 1 } },
       text = "You've got blasting powder under your fingernails, buddy, I can smell it from here. Takes one to know one, so keep your hands out of my crates." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -46,7 +46,7 @@ P:NPC {
         { id = "h_hunter", when = { class = "HUNTER" },
           text = "Whoa, whoa, keep the beast back a step, buddy, because animals and my merchandise don't get along. The last raptor that sniffed a crate here is still runnin', as far as I know." },
         { id = "h_warlock", when = { class = "WARLOCK" },
-          text = "A warlock! Listen, I sell green fire too, real nice, perfectly harmless, and it don't come with any whispering, which I hear is a plus for you people." },
+          text = "Listen, I sell green fire too, real nice, perfectly harmless, and it don't come with any whispering, which I hear is a plus for you people." },
         { id = "h_night", when = { timeOfDay = "night" },
           text = "Now this is the hour, buddy, when the sky's dark and the rum's flowin' and everybody on the wharf suddenly wants to see somethin' explode. Business is booming, if you'll pardon the expression." },
       },
@@ -235,10 +235,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, chum, and welcome! I saved you the freshest catch of the day, and I only argued with it a little bit." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, chum. The fish are fresh, the prices ain't friendly, and neither am I today, so buy or shove off." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Chum! There you are, and welcome! I saved you the freshest catch of the day, and I only argued with it a little bit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my stall, chum. The fish are fresh, the prices ain't friendly, and neither am I today, so buy or shove off." },
     { id = "g_default", text = "Fish, chum, fresh this morning, and if it ain't fresh it's cured, and if it ain't cured it's bait. What'll it be?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again, chum. You buyin' this time, or just standin' in my smell for free?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, chum? You buyin' this time, or just standin' in my smell for free?" },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, chum, and the catch has gone up two coppers a pound while you were out. Don't look at me, look at the sharks." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh? Fish don't care what flag you fly, chum, and neither do I, so long as your coin don't smell worse than my stock." },
   },
@@ -418,7 +418,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, sweetheart! Come on down, mind the board, and tell me you've kept your line wet like I taught ya." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't whistle on my dock, and don't waste my time, sweetheart, because patience costs extra today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on my dock? Don't whistle on my dock, and don't waste my time, sweetheart, because patience costs extra today." },
     { id = "g_default", text = "Come on down, sweetheart, mind the loose board, and don't whistle on my dock, because whistling scares off the luck." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, sweetheart! Did you keep your line wet and your thumbs crossed, like I told ya?" },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, sweetheart, and I bet you didn't fish once the whole time. I can see it in your wrists, they've gone all stiff." },
@@ -429,7 +429,7 @@ P:NPC {
     { id = "n_fisher", cat = "profession", when = { profession = { name = "Fishing", min = 150 } },
       text = "Look at that casting hand, sweetheart, you've been at it a while. A bit more and you'll be ready for the big book, and the big book ain't cheap." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! You talk to the water, don't ya, sweetheart? Ask it where the snapper are, would ya, and I'll split the take with you." },
+      text = "You talk to the water, don't ya, sweetheart? Ask it where the snapper are, would ya, and I'll split the take with you." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "A night elf, all the way down here! Your people have the patience for fishing, sweetheart, I'll give ya that, since you've had a few thousand years to practise." },
   },
@@ -443,9 +443,9 @@ P:NPC {
         { id = "h_fisher", when = { profession = { name = "Fishing", min = 1 } },
           text = "Ooh, a fisher! Let me see your knots, sweetheart, because I can tell everything about a person from their knots, and most folk who come down here tie 'em like they're angry at the line." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and you'll take to fishing like a heron to a pond, sweetheart, since it's the same trade with wetter feet. Bring your beast down by the water, it can have the heads." },
+          text = "You'll take to fishing like a heron to a pond, sweetheart, since it's the same trade with wetter feet. Bring your beast down by the water, it can have the heads." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid! Now don't you go turnin' into a seal and stealing my students' fish, sweetheart, because it happened once and I still don't know who did it." },
+          text = "Now don't you go turnin' into a seal and stealing my students' fish, sweetheart, because it happened once and I still don't know who did it." },
         { id = "h_sunday", when = { questActive = TODO_QUEST("Master Angler") },
           text = "You're in the tournament, sweetheart, I can see it in your eyes! Go east along the coast, cast where the gulls are diving, and don't you dare whistle." },
       },
@@ -622,10 +622,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, boss, and welcome! Your beasts were the best company I've had all week, and you're not bad either." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, boss. Mind the bucket, mind the raptor, and mind your manners, because my beasts don't like you much." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, boss, welcome back! Your beasts were the best company I've had all week, and you're not bad either." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the pens, boss. Mind the bucket, mind the raptor, and mind your manners, because my beasts don't like you much." },
     { id = "g_default", text = "Stables, boss. Mind the bucket, mind the raptor, and mind your fingers, in that order." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, boss. Your beasts were better company than you, but I'll take both." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see ya, boss. Your beasts were better company than you, but I'll take both." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, boss. I hope whatever you left in my stalls didn't notice, 'cause I did." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde, eh, boss? Wolves bed down at the back where they can't see the horses, and that's the only rule I've got about it." },
   },
@@ -636,7 +636,7 @@ P:NPC {
     { id = "n_mount", cat = "mount", when = { mounted = true },
       text = "Get down off that before you come any closer, boss. My stalls are for beasts that are resting, not ones that are working." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Good, you'll know which end bites, boss, so I won't waste my breath tellin' ya." },
+      text = "You'll know which end bites, boss, so I won't waste my breath tellin' ya." },
   },
 
   start = "hello",
@@ -646,11 +646,11 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Grimestack, stable master, and yes, boss, the name's earned, and no, I ain't washing for nobody. I keep beasts for hunters, horses for the rich and the odd raptor for whoever paid last, and every one of 'em gets fed before I do." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and that's my kind of customer, boss, because you keep your beasts like they're family and not like they're furniture. Need a stall? I've got a dry one at the back, away from the parrots." },
+          text = "That's my kind of customer, boss, because you keep your beasts like they're family and not like they're furniture. Need a stall? I've got a dry one at the back, away from the parrots." },
         { id = "h_hunter_pet", when = { class = "HUNTER", pet = { type = "Beast" } },
           text = "A hunter, and that {pet} of yours is lookin' at my stalls like it's been here before, boss. Need a stall? I've got a dry one at the back, away from the parrots, and I'll give it the good straw." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid, huh? Do me a favour, boss, and don't turn into anything while you're in my stables, because the horses lose their minds and I'm the one who has to calm 'em down." },
+          text = "Do me a favour, druid, and don't turn into anything while you're in my stables, because the horses lose their minds and I'm the one who has to calm 'em down." },
         { id = "h_tauren", when = { race = "Tauren" },
           text = "A tauren in my stable, and every beast in here's gone quiet, boss. Your people have a way with 'em that I'd pay good gold to learn." },
       },
@@ -822,7 +822,7 @@ P:NPC {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome! Now don't start, pal, I know what you're gonna say about the wiring, and Oglethorpe, the gnome engineer up the way, already said it, louder." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, huh? You can teleport for free, pal, I know, I know, but can you do it while eatin' a sandwich? Neither can the pad, but I'm workin' on it." },
+      text = "You can teleport for free, pal, I know, I know, but can you do it while eatin' a sandwich? Neither can the pad, but I'm workin' on it." },
   },
 
   start = "hello",
@@ -1000,7 +1000,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still alive, friend, and still bidding. That's the best kind of customer, and you know how rare they are in my trade." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Bid, pay the cut, and go, friend; I've handled drowned men's lots with more charm than you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another lot, is it? Bid, pay the cut, and go, friend; I've handled drowned men's lots with more charm than you." },
     { id = "g_default", text = "Good day, friend, or a day, anyway. Bids are open, and the cut is what it is." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive, friend. The last owners of most of my lots weren't so lucky, and that's how they became my lots." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde coin bids the same as Alliance coin here, friend. In the end it all goes to the same place, which is usually the bottom of the bay." },
@@ -1010,7 +1010,7 @@ P:NPC {
     { id = "n_rich", cat = "purse", when = { money = { min = 1000000 } },
       text = "That's a heavy purse, friend. I've sold the effects of several men who carried one like it through the jungle, so keep it close." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Say a word for my lots sometime, friend, because most of 'em came from people who didn't get one." },
+      text = "Say a word for my lots sometime, friend, because most of 'em came from people who didn't get one." },
   },
 
   start = "hello",
@@ -1343,7 +1343,7 @@ P:NPC {
     { id = "n_rich", cat = "purse", when = { money = { min = 500000 } },
       text = "Now that's a purse with ambition, champ! My granddad used to say a heavy purse is just a bid waiting to happen." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior! Champ, I got an axe in the back that once belonged to a famous ogre, and I'll tell ya the story for free." },
+      text = "Champ, I got an axe in the back that once belonged to a famous ogre, and I'll tell ya the story for free." },
   },
 
   start = "hello",

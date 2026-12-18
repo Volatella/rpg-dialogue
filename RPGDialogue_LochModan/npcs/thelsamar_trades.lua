@@ -253,7 +253,7 @@ P:NPC {
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
       text = "Ye've green under yer nails an' a herb pouch that's seen use. Good, for I've no patience for herbalists who only pick what's by the road." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid! Ye'll know half o' what I teach already, I expect, though ye might no' know the dwarven names for it." },
+      text = "Ye're a druid! Ye'll know half o' what I teach already, I expect, though ye might no' know the dwarven names for it." },
   },
 
   start = "hello",

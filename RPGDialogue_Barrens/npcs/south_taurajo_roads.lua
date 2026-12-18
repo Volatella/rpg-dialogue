@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, {class}, and I'm glad. Not many come out this way twice; the Bristleback make sure of that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your eyes on the treeline and don't distract me; I've lost enough friends out here already." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Eyes front, {race}. Keep them on the treeline and don't distract me; I've lost enough friends out here already." },
     { id = "g_hi", text = "Keep your eyes on the treeline if you're standing here, the Bristleback like to try their luck at dusk." },
     { id = "g_draught", when = { questActive = TODO_QUEST("Dogran's Captivity") }, text = "You've got the draught? Then go, and quickly, before his wounds take him first." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Dogran's Captivity") }, metBefore = true }, text = "You're back. Any word from the north, from the huts? No, I can see there isn't, or you'd have said it first." },
@@ -178,7 +178,7 @@ P:NPC {
     { id = "n_healer", cat = "class", when = { class = { "PRIEST", "SHAMAN", "DRUID", "PALADIN" } },
       text = "You've a healer's eyes, going straight to the leg. Look if you must, but spare me the face you're about to make." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Then you'll understand me better than Logmar does, when I tell you how I mean to finish this." },
+      text = "Then you'll understand me, warrior, better than Logmar does, when I tell you how I mean to finish this." },
   },
 
   start = "hello",

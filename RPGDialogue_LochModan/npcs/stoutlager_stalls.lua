@@ -218,10 +218,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, an' welcome. I've a fresh crate o' flux in, an' I put the best of it aside for ye." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. I've a fresh crate o' flux in, an' I put the best of it aside for ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy yer goods an' go, for I've nae patience for ye today." },
     { id = "g_default", text = "I'm Drac Roughcut, an' I sell trade goods. If ye're makin' somethin', I've likely got the bit ye're missin'." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, for I've restocked the flux an' I'd like somebody tae buy it." },
+    { id = "g_back", when = { metBefore = true }, text = "Flux, friend? Good, for I've restocked it an' I'd like somebody tae buy it." },
   },
 
   notice = {
@@ -417,7 +417,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Now there's a customer who knows the difference between a rifle an' a club wi' a hole in it." },
+      text = "Ah, a rifle-bearer! Now there's a customer who knows the difference between a rifle an' a club wi' a hole in it." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf", class = { "HUNTER", "WARRIOR", "ROGUE" } },
       text = "A dwarf who fights for a livin'! Then ye already know the finest sound in Khaz Modan is a good barrel goin' off." },
   },
@@ -499,7 +499,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I sell shot an' pouches for anyone wi' a gun, an' repairs for anyone wi' a gun that's stopped bein' one. The mountaineers keep me in business, for the troggs never run short an' neither should they." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, good! I've heavy shot in for the bears up by Farstrider, an' light shot for anythin' ye'd rather no' ruin the hide of." },
+          text = "Hunter, good! I've heavy shot in for the bears up by Farstrider, an' light shot for anythin' ye'd rather no' ruin the hide of." },
         { id = "h_elf", when = { race = "NightElf" },
           text = "A kaldorei! Yer folk favour the bow, I know, but ye've never heard a blunderbuss in a canyon, an' I'd dearly like tae change that." },
       },

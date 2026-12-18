@@ -235,7 +235,7 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, and you hold yourself like someone who's broken a few weapons in their time. That's good for my business and, I hope, bad for the satyrs." },
+      text = "You hold yourself like someone who's broken a few weapons in their time. That's good for my business and, I hope, bad for the satyrs." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
       text = "You keep your hands where I can't see them, which I'll take as habit rather than intent. I sell daggers, if you're running short." },
   },
@@ -286,7 +286,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I'm Mylini Frostmoon, and I sell swords, axes, maces and staves to whoever is brave or foolish enough to fight in this forest. I keep everything well oiled, because the damp in Felwood eats an edge in a week if you let it." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. Most of you want bows from the glade's bowyers, but the beasts here don't always die from arrows, so you might want something for when they get close." },
+          text = "Most hunters want bows from the glade's bowyers, but the beasts here don't always die from arrows, so you might want something for when they get close." },
       },
       again = {
         { id = "h_again", text = "Anything else, or shall I get back to my whetstone?" },

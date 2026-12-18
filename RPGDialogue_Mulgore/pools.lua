@@ -26,7 +26,7 @@ P:Pool {
     { id = "l_default", text = "Baine keeps the village and we keep the roads, so ask, and we'll point you where you're going, Earth Mother willing." },
       { id = "ybloodh_l0", text = "The Venture Company has camps to the north now, and their machines cut the trees faster than the Earth Mother can grow them. Baine says watch, and so we watch." },
     { id = "ybloodh_l1", when = { race = "Tauren" }, text = "Welcome home, cousin. The village is well, the kodo are fat, and the gnolls are hungry, which is how Mulgore likes it." },
-    { id = "ybloodh_l2", when = { class = "DRUID" }, text = "A druid! The kodo are calmer when your kind walk among them. Stay a while, if you can." },
+    { id = "ybloodh_l2", when = { class = "DRUID" }, text = "The kodo are calmer when a druid walks among them. Stay a while, if you can." },
     { id = "ybloodh_l3", when = { race = "Orc" }, text = "Friend of Thrall, friend of Mulgore. The Warchief's people are welcome by our fires." },
   },
   choices = { { text = "Thank you, Brave.", next = "END", fx = { standing = { bloodhoof = 1 } } } , { text = "Drive the goblins out before they take more land.", next = "END", reply = "Many of us want to. Baine says patience, and we listen to Baine.", fx = { align = { honor = 1 } } }, { text = "Trade with the goblins. Their coin can help the village.", next = "END", reply = "Some do. But the trees remember who cut them, and so do we.", fx = { align = { honor = -1 } } }, { text = "What news from Thunder Bluff?", next = "END", reply = "Cairne is well, the lifts still run, and the Grimtotem keep to themselves on Elder Rise. Mostly." } },
@@ -64,7 +64,7 @@ P:Pool {
     { id = "l_x_class", when = { class = "SHAMAN" }, text = "The young shaman come here to hear the earth for the first time. Listen well, and do not be afraid when it answers." },
       { id = "ynarach_l0", text = "Grull Hawkwind sets the Rites, and he is hard, but he is fair. Every brave of Mulgore has stood before him." },
     { id = "ynarach_l1", when = { race = "Tauren" }, text = "You stood here once yourself, I would wager, nervous and proud. Now you return taller. The camp is glad of it." },
-    { id = "ynarach_l2", when = { class = "HUNTER" }, text = "A hunter! The plainstriders are thick this season, and the cougars are bold. You will find work here." },
+    { id = "ynarach_l2", when = { class = "HUNTER" }, text = "The plainstriders are thick this season, hunter, and the cougars are bold. You will find work here." },
   },
   choices = {
     { text = "Hunt the quilboar back into the hills.", next = "END", reply = "So the hunters say, and so they do, every season.", fx = { align = { honor = 1 } } },

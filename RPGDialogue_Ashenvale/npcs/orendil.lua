@@ -83,7 +83,7 @@ P:NPC {
         { id = "h_cure_done", when = { questDone = TODO_QUEST("Orendil's Cure") },
           text = "Pelturas tells me the cure eased her, but did not end it. I feared as much; whatever has hold of her has deeper roots than any herb of mine can reach." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid. Then you'll know that some sicknesses grow from the land itself, and an herb can only treat what the land has not decided to keep." },
+          text = "You carry the Circle's leaf, so you'll know that some sicknesses grow from the land itself, and an herb can only treat what the land has not decided to keep." },
       },
       again = {
         { id = "h_again", text = "I can talk while I sort leaves, friend, so stay." },

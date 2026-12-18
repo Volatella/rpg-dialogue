@@ -26,7 +26,7 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Then you'll understand that the trial is not about the harpies, it is about what you learn while fighting them." },
+      text = "You'll understand, warrior, that the trial is not about the harpies, it is about what you learn while fighting them." },
     { id = "n_green", cat = "greenness", when = { maxLevel = 6 },
       text = "You're young for the Windfury yet. Spend a few more days near the village first; there's no shame in it." },
   },

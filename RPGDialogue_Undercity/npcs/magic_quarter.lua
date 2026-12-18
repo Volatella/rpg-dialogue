@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and still in one piece. I'm almost pleased, and pleasure is a rare thing in my lessons. Come in." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the chalk, because some of those lines are holding something in, and I'd like them to keep holding it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my circles? Mind the chalk, because some of those lines are holding something in, and I'd like them to keep holding it." },
     { id = "g_default", text = "Mind the chalk on the floor. Some of those lines are holding something in, and I prefer that they go on holding it." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, which puts you ahead of a few of my students." },
     { id = "g_summons", when = { questActive = TODO_QUEST("Halgar's Summons") }, text = "So Ageron managed to find you. Let's waste no time on pleasantries, since there is a great deal you still have to learn and I have no intention of teaching it twice." },
@@ -245,7 +245,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Sit, sit; I've a new contract on the table, and I'd value a steady pair of eyes on it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stand, if you're staying. And keep well back from the inkwell; it's been hungry today." },
     { id = "g_default", text = "Sit, if you're staying, and don't touch the inkwell, because it isn't ink." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Let's see whether your last lesson stuck or rotted." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for another lesson? Let's see whether your last one stuck or rotted." },
     { id = "g_woman", when = { gender = "female", class = "WARLOCK" }, text = "Ah, madam, a warlock. I'd wager your curses are the neatest in the quarter, and I'd like to see one." },
   },
 
@@ -620,7 +620,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Sit by the candle if you like; it's burning down slower when there's someone worth talking to." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The candle is short, and so is my patience, and you're spending both." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned to my candle, have you? It is short, and so is my patience, and you're spending both." },
     { id = "g_default", text = "Speak quickly. The candle I'm reading by is the last one I have." },
     { id = "g_back", when = { metBefore = true }, text = "Back so soon. Either you're learning fast or forgetting faster." },
     { id = "g_human_tone", when = { gender = "male", class = "MAGE" }, text = "Another young man who thinks a fireball makes him interesting. Prove me wrong, please; I'd enjoy the novelty." },
@@ -1101,7 +1101,7 @@ P:NPC {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
       text = "An enchanter. Show me your rod; I can tell more from a rod than from any letter of introduction." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You'll understand, then, that magic poured into steel is a different thing from magic flung across a room, and considerably more refined." },
+      text = "You've studied the arcane, so you'll understand, then, that magic poured into steel is a different thing from magic flung across a room, and considerably more refined." },
   },
 
   start = "hello",
@@ -1277,7 +1277,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and on a lucky day besides! I've set aside a pinch of the good grave dust for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Step round the horseshoe, not under it; I'll have no more bad luck on your account." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, are you? Step round the horseshoe, not under it; I'll have no more bad luck on your account." },
     { id = "g_default", text = "Powders, candles, chalk and grave dust, the usual things for the unusual folk. What'll it be?" },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? I knew you would be; everyone runs out of something, and down here the dead run out of patience first." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Evening, love. Mind you step in with your right foot first; it's a dark night, and I'm not taking chances." },

@@ -20,10 +20,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and Arathor is glad of it. Stand with us, friend, as you've always done." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your blade up near the hall, and keep your words short, because I'm on watch." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "On your feet still, I see. Keep your blade up near the hall, and keep your words short, because I'm on watch." },
     { id = "dp_rep_la", when = { rep = { faction = "League of Arathor", min = "Honored" } }, text = "The League honours you, and Arathor remembers its friends. Stand with us." },
     { id = "g_default", text = "Keep your blade up near the hall, {class}. The Defilers like to test the road from the Stables when they think we're all out at the flags." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and on your own feet, which is more than I can say for half the lads who rode out with you last time." },
+    { id = "g_back", when = { metBefore = true }, text = "Still standing, and on your own feet, which is more than I can say for half the lads who rode out with you last time." },
     { id = "g_horde", when = { faction = "Horde" }, text = "You're a long way from the Den, and you'll find no welcome at Trollbane Hall. Say your piece quickly, Horde." },
     { id = "g_honored", when = { reputation = { faction = "League of Arathor", min = "honored" } }, text = "The Hall knows your name, friend, and so do the Defilers, I'd wager. Come in out of the wind a moment." },
   },
@@ -207,7 +207,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Dark Lady is well served by it. Even the apothecaries speak well of you, which is rare." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Try not to die before you've made yourself useful, because the apothecaries are busy enough." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still upright, more or less. Try not to die before you've made yourself useful, because the apothecaries are busy enough." },
     { id = "dp_rep_df", when = { rep = { faction = "The Defilers", min = "Honored" } }, text = "The Defilers honour you. The Dark Lady will hear of your deeds in the basin." },
     { id = "g_default", text = "Another body for the basin, {class}. Try to keep yours in one piece, since the apothecaries are busy enough." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, or still walking, at any rate. Either will do for the Dark Lady's purposes." },
@@ -415,7 +415,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Sergeant of the Hall, which means I count the horses, the arrows and the dead, and none of the three ever adds up right. What do you want?" },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, good. I could use someone who can watch the Lumber Mill ridge without falling asleep. What do you want?" },
+          text = "Good, a bow I can use. I could use someone who can watch the Lumber Mill ridge without falling asleep. What do you want?" },
       },
       again = {
         { id = "xh_again2", text = "Back again? Then make it short; the ledger won't fill itself." },
@@ -505,7 +505,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite living visitor. Mind the crates, though I suspect you'd survive whatever's in them." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Do not open the crates, and do not stand so close; some of my samples like you more than I do." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to hover, I see. Do not open the crates, and do not stand so close; some of my samples like you more than I do." },
     { id = "g_default", text = "Mind the crates, {class}, and do not open any of them. Some of what's inside is still deciding whether it's dead." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "A living specimen, wandering into the Den on its own. How very considerate of you." },
   },
@@ -553,10 +553,10 @@ P:NPC {
         { id = "h_default", key = true,
           text = "The Royal Apothecary Society sends its regards, and very little else, to the soldiers of this camp. I'm here for the soil and what lies under it, so ask quickly." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage, and not one of Dalaran's simpering sort, I hope. You'd appreciate the chemistry here, if you've the stomach for it. Ask quickly." },
+          text = "You reek of the arcane, mage, and I hope not of Dalaran's simpering sort. You'd appreciate the chemistry here, if you've the stomach for it. Ask quickly." },
       },
       again = {
-        { id = "xh_again2", text = "You again. Either you're curious or you're stalling, and I hope it's the former." },
+        { id = "xh_again2", text = "Another visit. Either you're curious or you're stalling, and I hope it's the former." },
         { id = "h_again", text = "Something else? My reagents are settling, and I'd rather not be standing over them when they finish." },
       },
       choices = {
@@ -865,7 +865,7 @@ P:NPC {
   key = "bg_ab_forsaken_blacksmith", id = 15064, name = "Forsaken Blacksmith", role = "smith", tier = "service",
   communities = { "defilers" }, temper = { "cold", "sardonic" }, values = { "craft", "loyal" },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. The forge is warm and I am not, but I find I mind your company less than most." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your blade's dull; I can hear it from here. The forge is warm and I am not, but I find I mind your company less than most." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'll work the Defilers' steel for you, but the quench is cold and so is my opinion of you." },
     { id = "g_default", text = "The forge is warm and I am not. Speak, if you have business with the Defilers' steel." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "A living thing at my anvil. How quaint. You'll make a fine quenching, I imagine." },

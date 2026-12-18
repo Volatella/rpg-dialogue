@@ -30,7 +30,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Tell me, do all of you come back from the Dream this sleepy, or is it only the one I chose?" },
+      text = "So you're another of the Cenarion sort. Tell me, do all of you come back from the Dream this sleepy, or is it only the one I chose?" },
     { id = "n_weary", cat = "weary", when = { resting = true },
       text = "You look tired. Please don't fall asleep here, I've had quite enough of that from one person." },
   },
@@ -231,7 +231,7 @@ P:NPC {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "You've a hunter's eyes, always on the treeline. Please don't shoot the deer that drink here, hehe, they're my guests and they'd never forgive me." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid! You smell of the Moonglade, or of somewhere very like it. Have you come to help, or only to visit?" },
+      text = "Oh, you smell of the Moonglade, druid, or of somewhere very like it. Have you come to help, or only to visit?" },
     { id = "n_form", cat = "form", when = { form = { "bear", "cat", "travel" } },
       text = "You're wearing an animal, how lovely! The treants won't be fooled, though, they can smell what's under any fur." },
   },
@@ -274,7 +274,7 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Raene's Cleansing") },
           text = "Raene has her rod and I have my well, and the treants are still sick, but one thing at a time. You did well, you really did." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid, come up the hill! Father Cenarius would be glad of you, and so am I, because there are treants in these woods that need someone who understands what they were." },
+          text = "Someone who knows Cenarius's ways, come all the way up the hill! Father Cenarius would be glad of you, and so am I, because there are treants in these woods that need someone who understands what they were." },
       },
       again = {
         { id = "h_again3", text = "Oh, do stay a little longer! The frogs are good company, but they never ask me anything." },
@@ -397,7 +397,7 @@ P:NPC {
     { id = "n_lock", cat = "fel", when = { class = "WARLOCK" },
       text = "You smell like the satyr do, of smoke and something sour. I'll assume you're on our side, but I'll watch you." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Anilia loved the druids; she used to follow them through the woods and hide their boots for a joke." },
+      text = "You have the Circle's look about you. Anilia loved the druids; she used to follow them through the woods and hide their boots for a joke." },
   },
 
   start = "hello",
@@ -546,7 +546,7 @@ P:NPC {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "One of our own people! Please don't tell the Sentinels at Astranaar how near the water I've pitched this, because they've warned me twice already." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You'll understand, I hope, that a lock made by the Highborne isn't the sort of thing you pick with a hairpin." },
+      text = "Oh, a spellcaster, what a relief! You'll understand, I hope, that a lock made by the Highborne isn't the sort of thing you pick with a hairpin." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf! The Explorers' League would give their beards for what's under that water, so don't tell them I said so." },
   },
@@ -716,7 +716,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Maluressian, and I keep the stables here on the island. I'll look after any companion you leave with me as if it were my own, and better than some keep their own." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. Your companions are safe with me, though I'll ask you to come and visit them, because they notice when you don't." },
+          text = "I can see you keep beasts of your own. Your companions are safe with me, though I'll ask you to come and visit them, because they notice when you don't." },
         { id = "h_druid", when = { class = "DRUID" },
           text = "A druid, and the sabers lifted their heads when you came up the path, which they only do for kin. I am Maluressian, and I keep the stables here; you'll forgive me if I talk to them more than to you." },
       },

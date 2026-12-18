@@ -102,7 +102,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You'll want nothing from my shelves, I expect, unless your order's taken up tinctures." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Your order heals with prayer, paladin, so you'll want nothing from my shelves, I expect, unless your order's taken up tinctures." },
         { id = "h_default", text = "Candles, tinctures, a few small mercies in bottles. What can I do for you?" },
         { id = "q_candles", when = { questActive = TODO_QUEST("Kobold Candles") },
           text = "Kobold candles burn longer than any wax in Stormwind. Don't ask me why; I stopped asking long ago." },
@@ -117,13 +117,13 @@ P:NPC {
         { id = "q_shipment", when = { questActive = TODO_QUEST("Shipment to Stormwind") },
           text = "Straight to my brother Morgan at our shop in Stormwind, please, and don't sit on the crate; candles bruise. Well, they dent, which is much the same to a candle." },
         { id = "h_druidcl", when = { class = "DRUID" },
-          text = "A druid! Now, I'll wager you know the herbs of the wild better than any alchemist, and I'd love to compare notes." },
+          text = "Druid! Now, I'll wager you know the herbs of the wild better than any alchemist, and I'd love to compare notes." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Quick hands and a quiet step. I've a few things on the back shelf that your sort might find useful, if you're asking." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Something for the bruises, perhaps, or a candle to read your letters home by?" },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. I've a salve for scratches, and a candle that keeps the midges off, if you're camping by the lake." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Back from the road, warrior? Something for the bruises, perhaps, or a candle to read your letters home by?" },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Camping out, hunter? I've a salve for scratches, and a candle that keeps the midges off, if you're camping by the lake." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Black candles, is it? I sell candles and small mercies, and I suspect you'll want more of the first than the second." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Don't drink from that bottle, or that one either; your spirits may protect you, but my potions won't." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Careful, shaman. Don't drink from that bottle, or that one either; your spirits may protect you, but my potions won't." },
       },
       again = {
         { id = "h_again", text = "Hmm? Sorry, I was counting drops; do go on." },

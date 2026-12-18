@@ -20,7 +20,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Walk with me, friend; the Cleft is quieter with you beside me, and I've a few things I've been saving to say." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you again. Walk with me if you must, though I find I've little to share with you these days." },
     { id = "g_hi", text = "Walk with me a moment, would you? I think better on my feet, and this ramp is the only stretch of the Cleft nobody sells anything on." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and walking the same circle I walk. People will think we're plotting something." },
+    { id = "g_back", when = { metBefore = true }, text = "Our paths cross again, and on the same circle I walk. People will think we're plotting something." },
     { id = "g_done", when = { questDone = TODO_QUEST("Alliance Relations") }, text = "Keldran speaks well of you, and he barely speaks at all, so I'd listen when he does." },
   },
 
@@ -357,7 +357,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Kaplak's quiet one returns. Good. You've the makings of a fine blade, and I am glad to see you still keep your edge." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your voice down and your business short, because the Hand has little use for those who disappoint it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the Cleft? Keep your voice down and your business short, because the Hand has little use for those who disappoint it." },
     { id = "g_hi", text = "Keep walking, unless you've business with the Hand. If you do, keep your voice down while you tell me." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Kaplak said you'd come, and here you are, quieter than most. Good, because that's the first lesson and you've already learned it." },
   },

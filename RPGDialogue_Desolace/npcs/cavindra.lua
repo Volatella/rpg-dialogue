@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren. You walk softly for something so large, as my father always said your people did, and the earth here remembers that kindly." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid! You've walked the Dream, or you will, and my grandfather Cenarius taught your teachers. Please, help my brother." },
+      text = "Oh, druid, you've walked the Dream, or you will, and my grandfather Cenarius taught your teachers. Please, help my brother." },
     { id = "n_lock", cat = "fel", when = { class = "WARLOCK" },
       text = "You smell of the same darkness as the satyr in the purple caves. I'm frightened of you, but I'm more frightened for my brother, so I'll ask you anyway." },
   },

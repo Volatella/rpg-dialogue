@@ -486,7 +486,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are, friend. Aedis has been saving his best lie for when you came back round." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Aedis and I would sooner walk on quietly, if it's all the same to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, hello again. Aedis and I would sooner walk on quietly, if it's all the same to you." },
     { id = "g_default", text = "Good day to you, friend. Don't mind Aedis, because he's only loud until the second mug." },
     { id = "g_back", when = { metBefore = true }, text = "There you are again. We've not got any further than the canal bridge, as you can see." },
   },

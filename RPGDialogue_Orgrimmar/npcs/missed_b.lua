@@ -306,7 +306,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, and one who keeps the edge clean. I will show you the good steel and not the peon knives." },
+      text = "You keep your edge clean, warrior. I will show you the good steel and not the peon knives." },
   },
   start = "hello",
   nodes = {
@@ -580,7 +580,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! I can talk and stir and listen at the same time now, so come and tell me everything, but don't breathe near the green flask." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. You. Mind the bench and don't touch the flasks, because Yelmak will blame me if anything happens, and something always does." },
     { id = "g_default", text = "Mind the bench, {class}, and do not breathe too deeply over the green flask. I am Whuut, and I will be with you as soon as this stops smoking." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Good, because I can talk and stir at the same time now, and last time I could not." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! Good, because I can talk and stir at the same time now, and last time I could not." },
   },
   notice = {
     { id = "n_alch", cat = "profession", when = { profession = "Alchemy" },
@@ -874,7 +874,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior! Then you will take my side, because you know what an axe is for." },
+      text = "You carry an axe! Then you will take my side, because you know what an axe is for." },
   },
   start = "hello",
   nodes = {
@@ -1007,7 +1007,7 @@ P:NPC {
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Then you know the worth of a quiet place, which is more than my friend does." },
+      text = "You hear the spirits, so you know the worth of a quiet place, which is more than my friend does." },
   },
   start = "hello",
   nodes = {

@@ -28,7 +28,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "soldier", when = { class = "HUNTER", faction = "Alliance" },
-      text = "A hunter. The gulch is narrow and the orcs run straight, which suits a good bow and a patient eye." },
+      text = "You've an archer's patience about you. The gulch is narrow and the orcs run straight, which suits a good bow and a patient eye." },
     { id = "n_exalted", cat = "reputation", when = { reputation = { faction = "Silverwing Sentinels", min = "exalted" } },
       text = "Your name is spoken at Silverwing Grove as one of our own, and that is an honour few outsiders have ever held." },
   },
@@ -211,7 +211,7 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "soldier", when = { class = "WARRIOR", faction = "Horde" },
-      text = "A warrior. Hellscream would have liked the look of you, and he did not like the look of many." },
+      text = "Those scars say warrior. Hellscream would have liked the look of you, and he did not like the look of many." },
     { id = "n_exalted", cat = "reputation", when = { reputation = { faction = "Warsong Outriders", min = "exalted" } },
       text = "Exalted among the Outriders. The whole clan drinks to you at Mor'shan, and I will drink with them." },
   },

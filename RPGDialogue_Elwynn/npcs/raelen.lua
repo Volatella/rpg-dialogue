@@ -137,7 +137,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Can you carry wood? No, never mind; I'd rather you scared the bears off, and you'd have the lads' thanks, which is all I've got to give." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You, paladin! Can you carry wood? No, never mind; I'd rather you scared the bears off, and you'd have the lads' thanks, which is all I've got to give." },
         { id = "h_default", text = "Supervisor Raelen. I make sure the wood gets cut, stacked and shipped on time. Everybody else makes sure it doesn't." },
         { id = "h_before", when = { questBefore = TODO_QUEST("A Bundle of Trouble") },
           text = "The wolves and bears up north ran my lads off the cut wood, and now it's lying there with nobody willing to fetch it, and the order's due." },
@@ -151,14 +151,14 @@ P:NPC {
         { id = "h_daylight", when = { timeOfDay = "day", metBefore = true },
           text = "Daylight's still on us, so the axes should be going. Hear that? Neither do I, so excuse me a moment while I go and shout at somebody." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue. You'll want to steer clear of the stacks, because I've had enough timber walk off this camp at night." },
+          text = "I've my eye on you, rogue. You'll want to steer clear of the stacks, because I've had enough timber walk off this camp at night." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage at my logging camp. I don't suppose you could turn a tree into planks with a wave of your hand?" },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. If you're here to fight bears, good; if you're here to cut wood, better, but I'll take either." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. The bears and wolves up north are your trade, I'd think, and they're my problem." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Warrior, if you're here to fight bears, good; if you're here to cut wood, better, but I'll take either." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, the bears and wolves up north are your trade, I'd think, and they're my problem." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, and if you've come to tell me the trees have feelings, get in line behind the bowyer. I've an order due in Stormwind by the week's end." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "If that thing at your heel can carry timber, I'll pay it a wage, and if it can't, I've no use for it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've bundles to count and deadlines to meet. Talk quickly, and keep your spirits away from the timber." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Quickly, shaman. I've bundles to count and deadlines to meet. Talk quickly, and keep your spirits away from the timber." },
       },
       again = {
         { id = "h_again", text = "Be quick about it; daylight's money." },

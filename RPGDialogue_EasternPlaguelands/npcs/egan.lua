@@ -44,7 +44,7 @@ P:NPC {
         { id = "h_forsaken", when = { race = "Scourge" },
           text = "You're risen, but you're your own, I can see that. You're exactly the sort I'm fighting for, so don't look at me like I'm going to point the blaster at you." },
         { id = "h_paladin", when = { class = "PALADIN", faction = "Alliance" },
-          text = "A paladin, eh? Don't go smiting the ghosts in Stratholme, they've suffered enough. They need setting free, not setting on fire." },
+          text = "Oh, you've got the Light all over you, haven't you? Don't go smiting the ghosts in Stratholme, they've suffered enough. They need setting free, not setting on fire." },
       },
       again = {
         { id = "h_again", text = "Talk while I tighten this, {g:lad|lass}; it helps me think, same as a hammer on an anvil." },

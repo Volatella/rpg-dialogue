@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, {class}, and I find I am glad of it, which is a strange thing for a ghost to feel." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}, and I find I am glad of it, which is a strange thing for a ghost to feel." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Even a dead orc can tire of a face, and I have tired of yours." },
     { id = "g_default", text = "Let us not mince words, {class}, for my time here is limited, and an orc who dies twice should spend what's left on the demon rather than on pleasantries." },
     { id = "g_back", when = { metBefore = true }, text = "I'm still here, and still lingering, which surprises me more than you. Ask quickly, before the ancestors call me home." },
@@ -25,7 +25,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc. Thrall's Grasp was full of faces like yours, young and certain, and the Legion ate them one at a time." },
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
-      text = "A warlock, smelling of the same fire they put in me. Be careful, for the demons here know your kind and like the taste." },
+      text = "You smell of the same fire they put in me, warlock. Be careful, for the demons here know your kind and like the taste." },
   },
 
   start = "hello",

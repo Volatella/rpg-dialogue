@@ -18,8 +18,8 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still uncursed! Come up, come up, and mind the third rung; I've saved you a stool." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the ladder and the charts, and tell me what you want before I lose my place." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, and still uncursed! Come up, come up, and mind the third rung; I've saved you a stool." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Up my ladder again, are you? Mind the charts, and tell me what you want before I lose my place." },
     { id = "g_hello", text = "Mind the ladder; the third rung is a liar. Come up, come up, and don't touch the charts." },
     { id = "g_knife", when = { questActive = TODO_QUEST("The Knife Revealed") }, text = "Ginro sent you with something, I see, and I can guess what he said about my debts." },
     { id = "g_grain", when = { questActive = TODO_QUEST("Morrowgrain to Feathermoon Stronghold") }, text = "More morrowgrain? Set it down gently. I want to know what it is before it knows what I am." },
@@ -46,7 +46,7 @@ P:NPC {
         { id = "h_reading", tags = { "news" }, when = { questActive = TODO_QUEST("Psychometric Reading") },
           text = "I saw gnolls, Woodpaw gnolls, quarrelling over packs by firelight, and a boat breaking in the surf. Take that to Ginro, and tell him the debt is paid in full." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid, and a Moonglade one by the look of you. Then perhaps you can tell me what nobody in Darnassus will: why the Arch Druid needs quite so much morrowgrain." },
+          text = "You've a Moonglade druid's look about you, so perhaps you can tell me what nobody in Darnassus will: why the Arch Druid needs quite so much morrowgrain." },
         { id = "h_dd_woodpaw", tags = { "news" }, when = { questDone = TODO_QUEST("The Woodpaw Gnolls") }, text = "Ginro says you went into the Woodpaw camps and came back with Raschal's packs, just as the knife showed me. I don't often get to see a reading proven so plainly, and I can't say I enjoyed it." },
       },
       again = {

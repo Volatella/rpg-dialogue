@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are again! You're always welcome on this island, and I mean that more than I usually mean anything." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. State your business, and keep it short; the naga don't wait for pleasantries." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Off the boat again? State your business, and keep it short; the naga don't wait for pleasantries." },
     { id = "o_tyr_admire", when = { gossip = { topic = "tyrande", stance = "admire" } }, text = "The General says you spoke well of the High Priestess. That will earn you some patience from me, and I have very little to spare." },
     { id = "g_default", text = "State your business. The naga don't stop for pleasantries, so neither do I, and my boots have been full of seawater since dawn." },
     { id = "g_scales", when = { questActive = TODO_QUEST("Against the Hatecrest") }, text = "Bring me ten Hatecrest scales, in good condition. You know where the naga are." },
@@ -99,7 +99,7 @@ P:NPC {
         { id = "h_human", when = { race = "Human" },
           text = "A human on Sardor Isle, and carrying a blade rather than a petition. Stormwind's envoys come to Darnassus asking for Sentinels often enough, so I suppose it's only fair that one of you finally came to us." },
         { id = "h_latro_soft", when = { npcFlagBefore = "latro_soft" },
-          text = "You again, the one who argued me out of a grudge on my own shore. I've told Vestia about it, and she has not let me forget it for a single evening." },
+          text = "Ah, the one who argued me out of a grudge on my own shore. I've told Vestia about it, and she has not let me forget it for a single evening." },
       },
       again = {
         { id = "h_again", text = "Something else? Make it quick; the naga have had ten thousand years to plan, and I will not hand them another hour." },

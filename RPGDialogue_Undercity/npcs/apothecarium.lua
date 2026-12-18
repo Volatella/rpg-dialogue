@@ -203,7 +203,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Martha Alliestar. I teach herbalism to anyone with the patience for it, and I learned it on a farm near Brill, where my mother kept a garden the whole village came to for remedies." },
-        { id = "h_druid", when = { class = "DRUID" }, text = "A druid! Oh, you'll know far more than I do about growing things. Will you look at my peacebloom and tell me if it's happy?" },
+        { id = "h_druid", when = { class = "DRUID" }, text = "A druid, in the Apothecarium! Oh, you'll know far more than I do about growing things. Will you look at my peacebloom and tell me if it's happy?" },
       },
       again = {
         { id = "h_again", text = "Anything else, dear? I've all the time in the world, and the peacebloom doesn't mind a chat." },

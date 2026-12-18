@@ -633,10 +633,10 @@ P:NPC {
     third = "{name} met Miner Grothor, working a seam north of Gol'Bolar Quarry.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. The seam's still here, and so am I, and I'm glad to have someone worth talkin' to." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand back a pace, as before, and maybe a pace further while ye're at it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I know, and welcome. The seam's still here, and so am I, and I'm glad to have someone worth talkin' to." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful there. Stand back a pace, as before, and maybe a pace further while ye're at it." },
     { id = "g_default", text = "Stand back a pace, the chips fly further than ye'd think." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The seam's still here, and so am I." },
+    { id = "g_back", when = { metBefore = true }, text = "Back down the tunnel, are ye? The seam's still here, and so am I." },
   },
   start = "hello",
   nodes = {
@@ -4523,7 +4523,7 @@ P:NPC {
         { text = "Why fish for an army?", next = "why" },
         { text = "Where do yellowtail run?", next = "where" },
         { text = "You seem amused by your post.", next = "amused" },
-        { text = "A hunter, counting fish? That's a waste.", next = "fellow", when = { class = "HUNTER" } },
+        { text = "You're a hunter, and you're counting fish? That's a waste.", next = "fellow", when = { class = "HUNTER" } },
         { text = "Tell me about your cat.", next = "ycat" },
         { text = "What do you think of the dwarves?", next = "ydwarves" },
         { text = "Sister, how are the Sentinels faring?", next = "BACK", when = { race = "NightElf" }, reply = "Stretched thin, from Ashenvale to Feralas. But we hold, as we have always held." },
@@ -4623,7 +4623,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, {class}. You have shown more honor than most of your kind, and I will speak with you gladly." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have no use for idle staring, and less for you. Speak your business, or move along." },
     { id = "g_default", text = "You stare, {class}. Most here do. Speak, or move along." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You are braver than most of your kind." },
+    { id = "g_back", when = { metBefore = true }, text = "So, you return. You are braver than most of your kind." },
   },
   start = "hello",
   nodes = {
@@ -4758,7 +4758,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, there's a face I'd hoped tae see by the fire! Sit down, {g:lad|lass}, for I've saved ye the best tale I know." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll tell ye a tale if ye've the patience for one, but I'll no' waste my good ones on folk who dinnae listen." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, another listener. I'll tell ye a tale if ye've the patience for one, but I'll no' waste my good ones on folk who dinnae listen." },
     { id = "g_default", text = "Welcome, welcome, {g:lad|lass}! The bonfires are lit and the summer's at its height, so pull up a stone and hear some old lore." },
     { id = "g_festival", when = { holiday = "midsummer" }, text = "Midsummer's here, {g:lad|lass}, and the fires burn in every city! There's nae a better night for a good tale." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more tales, are ye? Good, I've a cartload of them and nae enough ears." },

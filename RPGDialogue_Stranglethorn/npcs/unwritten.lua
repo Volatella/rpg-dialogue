@@ -363,7 +363,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite friend of de tribe returns! De Zandalar speak well of you, and Rin'wosho always listens to what de Zandalar say." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. De tribe tells me who has earned what, stranger, and today dey have told me nothin' good about you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you come back. De tribe tells me who has earned what, stranger, and today dey have told me nothin' good about you." },
     { id = "g_default", text = "Welcome, welcome! De Zandalar reward dose who fight Hakkar, and Rin'wosho is de one who hands out de rewards, so you want to be friends with me." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, friend of de Zandalar! Let me see how much de tribe trusts you now." },
   },
@@ -521,10 +521,10 @@ P:NPC {
     third = "{name} spoke with one of the Zandalar enforcers on Yojamba Isle.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and Molthor speaks your name with respect. Walk Yojamba freely, friend, and dis spear stays at my side." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it be you, and Molthor speaks your name with respect. Walk Yojamba freely, friend, and dis spear stays at my side." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. One wrong step on dis sand, stranger, and you will be swimmin' home." },
     { id = "g_default", text = "You stand on Zandalar ground now. Behave, and you will leave on your own feet, mon." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Molthor says you are useful, so I will not throw you in de sea today." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on Yojamba. Molthor says you are useful, so I will not throw you in de sea today." },
   },
   notice = {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
@@ -856,7 +856,7 @@ P:NPC {
   },
   notice = {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
-      text = "A rogue! Ya'll be wantin' to sneak in and grab the chest while everyone else is bleedin', and I can't say I disapprove, pal." },
+      text = "Ya'll be wantin' to sneak in and grab the chest while everyone else is bleedin', and I can't say I disapprove, pal." },
   },
   start = "hello",
   nodes = {
@@ -1177,7 +1177,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank goodness, a friendly face for once! You can come up behind me any time, really, well, nearly any time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh no, it's you again. Please, whatever you want, say it from over there, and don't make any sudden moves." },
     { id = "g_default", text = "Oh! Oh, you startled me, please don't come up behind a fellow like that, my heart can't take much more of this town." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! You're not here for MacKinley, are you? Please say you're not here for MacKinley." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's only you! You're not here for MacKinley, are you? Please say you're not here for MacKinley." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
@@ -1910,7 +1910,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Heyyy, it's my best pal in the whole cove! I remember you this time, I'm almost sure, and you're one of the good ones." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You! I remember you, and I don't think I like you, and I got a club that agrees with me." },
     { id = "g_default", text = "Heyyy, friend! You look like a friend. Are you a friend? Because I got a club for the other kind." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! I remember you. I think. Did I owe you money?" },
+    { id = "g_back", when = { metBefore = true }, text = "Hey! I remember you. I think. Did I owe you money?" },
   },
   start = "hello",
   nodes = {
@@ -2379,10 +2379,10 @@ P:NPC {
     third = "{name} met a Rebel Watchman guarding the Rebel Camp in northern Stranglethorn.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Lieutenant Doren's inside, and the lads at the fire speak well of you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you back, and welcome. Lieutenant Doren's inside, and the lads at the fire speak well of you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. State your business, and keep your hands where I can see them." },
     { id = "g_default", text = "Halt there. You're not a troll and you're not a panther, so I suppose you can pass." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Lieutenant Doren's inside if you've business with him." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the jungle. Lieutenant Doren's inside if you've business with him." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Keep your hands where I can see them. We've trouble enough from the jungle without the Horde at our gate." },
   },
   start = "hello",

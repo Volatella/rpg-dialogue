@@ -22,7 +22,7 @@ P:Pool {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "You've been in the Blackwood, or with the murlocs; either way, see the smith before you go back." },
     { id = "n_druid", cat = "form", when = { class = "DRUID" },
-      text = "A druid! Terenthis, our druid by the shore, will want a word with you, for everyone with a druid's eye is needed out there." },
+      text = "You've the look of a druid! Terenthis, our druid by the shore, will want a word with you, for everyone with a druid's eye is needed out there." },
   },
   react = { { id = "r_stealth", on = "stealth", text = "There's a shadow on the pier. Step into the lamplight, please, and slowly." } },
   lines = {

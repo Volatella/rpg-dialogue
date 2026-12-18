@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Walk with me, friend! I always walk faster with someone beside me who knows how to fight the quilboar." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep pace or fall behind, but don't slow me down, because I've no patience left for those who only talk." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to keep pace with me? Then keep it or fall behind, but don't slow me down, because I've no patience left for those who only talk." },
     { id = "g_road", text = "Walk with me, if you like. I don't stop moving on this road, and the quilboar have learned to respect that." },
     { id = "g_active", when = { questActive = TODO_QUEST("Break Sharptusk!") }, text = "Sharptusk is in Brambleblade Ravine, east of here, and he keeps to the middle of his camp like a coward." },
     { id = "g_done", when = { questDone = TODO_QUEST("Break Sharptusk!") }, text = "The ravine's quieter since Sharptusk fell. I still walk this road, though, because quiet never lasts." },

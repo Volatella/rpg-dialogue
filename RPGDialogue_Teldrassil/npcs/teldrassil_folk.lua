@@ -21,10 +21,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you've kept clear of satyrs, I hear. Good; the Council speaks well of you, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. You've kept clear of satyrs, I hear; good, the Council speaks well of you, and so do I." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt a moment. You again, and the Council still has an eye on you, so mind where you walk in Dolanaar." },
     { id = "g_hello", text = "Halt a moment, {class}. The Council of the Forest has an eye on everyone who passes through Dolanaar." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I trust you've kept clear of satyrs since we last spoke." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in Dolanaar? I trust you've kept clear of satyrs since we last spoke." },
     { id = "g_zenn", when = { ["not"] = { questDone = TODO_QUEST("Seek Redemption!") }, questDone = TODO_QUEST("Zenn's Bidding") },
       text = "The Council has heard that you aided Zenn Foulhoof, the satyr by the road. You'll want to hear what I have to say about that." },
     { id = "g_redeemed", when = { questDone = TODO_QUEST("Seek Redemption!") },
@@ -33,7 +33,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. The Council expects more of you than of most, because you of all people should know better than to help a satyr." },
+      text = "The Council expects more of a druid than of most, because you of all people should know better than to help a satyr." },
     { id = "n_human", cat = "race", when = { race = { "Human", "Dwarf", "Gnome" } },
       text = "You're a guest on Teldrassil. The Council is patient with guests, but its patience has an end." },
   },
@@ -272,7 +272,7 @@ P:NPC {
     { id = "g_gnome", when = { race = "Gnome" }, priority = 5,
       text = "A gnome. If anything you carry ticks, hums or smokes, it stays out on the road where the harpies can have it." },
     { id = "g_soft", when = { npcFlagBefore = "arynia_soft" }, priority = 10,
-      text = "You again. I've struck you off the list of outsiders I curse at dawn, so don't make me write you back on it." },
+      text = "Ah, the outsider returns. I've struck you off the list of outsiders I curse at dawn, so don't make me write you back on it." },
   },
 
   notice = {
@@ -671,7 +671,7 @@ P:NPC {
 
   notice = {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
-      text = "A rogue! Syurna only speaks to rogues, you know, so you might be my best hope yet." },
+      text = "Syurna only speaks to rogues, you know, so you might be my best hope yet." },
   },
 
   start = "hello",
@@ -849,7 +849,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I'm Seriadne, and I keep the stables here in Dolanaar. Leave a companion with me and I'll feed it and brush it and tell it stories until you come back." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and a companion with you, or soon to be! I'm Seriadne, and whatever you tame out there, I'll look after it here as if it were my own." },
+          text = "A companion with you, hunter, or soon to be! I'm Seriadne, and whatever you tame out there, I'll look after it here as if it were my own." },
       },
       again = {
         { id = "h_again", text = "The sabers are napping, so we can talk." },
@@ -976,7 +976,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, wonderful, sit down and tell me everything you've seen, and I'll find you a book to match it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Please don't touch the stacks, and if you're borrowing, I'll want it back exactly as you found it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the library? Please don't touch the stacks, and if you're borrowing, I'll want it back exactly as you found it." },
     { id = "g_hello", text = "Oh, hello! Careful with that stack, it's in order, though I admit it doesn't look it." },
     { id = "g_back", when = { metBefore = true }, text = "You're back! Have you been somewhere interesting? Tell me everything." },
     { id = "g_book", when = { questDone = TODO_QUEST("Return to Troyas") },

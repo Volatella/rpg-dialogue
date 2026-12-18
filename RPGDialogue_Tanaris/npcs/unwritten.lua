@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_default", text = "Ah, you have arrived. You are neither early nor late, which is more than most mortals manage." },
     { id = "g_brood", when = { reputation = { faction = "Brood of Nozdormu", min = "friendly" } }, text = "Champion. The sands have spoken of you, and for once they spoke kindly." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome. Your people measure time in gears and springs. Mine measure it in what must not be changed." },
-    { id = "yg_1", when = { class = "MAGE" }, text = "A mage. You feel it, do you not, the stillness around these caverns? Do not reach for it." },
+    { id = "yg_1", when = { class = "MAGE" }, text = "You feel it, mage, do you not, the stillness around these caverns? Do not reach for it." },
   },
   notice = {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
@@ -1213,7 +1213,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again! I'm still here, and the gates are still shut, if ye were wonderin'." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Easy now, I'm just a dwarf with a pick an' a notebook. Nothin' here worth fightin' over." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome! Grand, ye've small hands. I've a crack in that gate I cannae get my fingers intae." },
-    { id = "yg_1", when = { class = "PALADIN" }, text = "A paladin! The Light's a long way from here, but ye're a sight for sore eyes." },
+    { id = "yg_1", when = { class = "PALADIN" }, text = "A paladin, by my beard! The Light's a long way from here, but ye're a sight for sore eyes." },
   },
   notice = {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" }, text = "A fellow {g:son|daughter} o' the mountain! Tell me, how's the ale in Ironforge these days?" },
@@ -1384,7 +1384,7 @@ P:NPC {
     { id = "yg_0", when = { race = "Goblin" }, text = "A fellow goblin! You know how the Cartel works, pal. Let's skip the speech and get to the discount." },
   },
   notice = {
-    { id = "n_rogue", cat = "class", when = { class = "ROGUE" }, text = "A rogue! I bet you're the type who's always needin' my services, ain't ya?" },
+    { id = "n_rogue", cat = "class", when = { class = "ROGUE" }, text = "I bet a rogue like you's the type who's always needin' my services, ain't ya?" },
   },
   start = "hello",
   nodes = {

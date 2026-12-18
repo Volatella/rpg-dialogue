@@ -97,7 +97,7 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Bartolo's Yeti Fur Cloak") },
           text = "And how is the cloak? Warm, yes? Admired, yes? Do not answer; Bartolo already knows." },
         { id = "h_mage", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! You may conjure water and bread, but you cannot conjure a cloak like Bartolo's." },
+          text = "You may conjure water and bread, mage, but you cannot conjure a cloak like Bartolo's." },
         { id = "h_rogue", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue, I think, from the way you are looking at my fabrics. Hands off the cloaks, my friend, for Bartolo counts them nightly." },
         { id = "h_dwarf", when = { race = "Dwarf" },

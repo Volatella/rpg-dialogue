@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Neighbour! Great to see ya! For you, I've got the good stuff under the counter, and I mean the really good stuff." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Shop's open, prices are up, and no, that's not a coincidence." },
     { id = "g_default", text = "Hey there, neighbour! Lotta ruckus today, huh? Great day for business, though, if you know where the good stuff landed." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, pal! Still lookin' around, or lookin' for me? 'Cause only one of those does anything for my margins." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, pal, you're back! Still lookin' around, or lookin' for me? 'Cause only one of those does anything for my margins." },
     { id = "g_away", when = { away = 14 }, text = "Hey, neighbour, back after {away} away! I've rescued a whole lotta stuff since you left, and some of it's even for sale, at a very reasonable markup." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "Word is you pulled a fast one on somebody upstairs, sweetheart, and by my last copper, that's the most Dalaranian thing I've heard all week. A fellow citizen after my own heart, that's what you are." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I hear you sweet-talked somebody in the city round to your way of thinkin'. Nice work, pal, but don't try it on me, 'cause I'm the one who wrote the sales pitch." },
@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
       text = "Oh, I know that walk, pal, you're in the trade, aren't ya? Relax, I won't tell if you won't, 'cause silence between professionals comes standard." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, in here? Aw, come on, sweetheart, I'm just browsin', and browsin' ain't a crime in any city I ever paid taxes in, which is none of 'em." },
+      text = "Aw, come on, paladin, I'm just browsin', sweetheart, and browsin' ain't a crime in any city I ever paid taxes in, which is none of 'em." },
   },
 
   start = "hello",

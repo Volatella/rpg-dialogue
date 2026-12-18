@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_default", text = "You can see me? Then you've come a long way, and through a great deal of darkness." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back. The others never remember a face, but I do." },
     { id = "g_painting", when = { questActive = TODO_QUEST("Of Love and Family") }, text = "The Scarlet Bastion, behind the painting of our twin moons. Chip gently; it is my master work underneath." },
-    { id = "g_paladin", when = { class = "PALADIN" }, text = "A paladin! For a moment, I thought Tirion had come at last. Forgive a ghost her hopes." },
+    { id = "g_paladin", when = { class = "PALADIN" }, text = "For a moment, paladin, I thought Tirion had come at last. Forgive a ghost her hopes." },
   },
 
   notice = {
@@ -216,10 +216,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. I'll not mind your company today; the fish still won't bite, but at least you know when to keep quiet." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Sit, if you like. I'll not mind your company today; the fish still won't bite, but at least you know when to keep quiet." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've told you I wish to be left to my line, and the dead have long memories." },
     { id = "g_default", text = "Another one who can see us. Leave me to my line, if you please." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The fish haven't bitten since I died, in case you were wondering." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the water's edge. The fish haven't bitten since I died, in case you were wondering." },
     { id = "g_fisher", when = { profession = "Fishing" }, text = "You fish? Then you'll know the lake was good, once." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "A dead one that knows it. Well, that's two of us on this shore, then." },
   },
@@ -377,7 +377,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the tidy one, back again! You never leave a mess for me, friend, and in this house that's a kindness." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Last time you tracked muck all over my clean floor, and I've not forgotten it, so mind the bins." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Wipe your feet! Last time you tracked muck all over my clean floor, and I've not forgotten it, so mind the bins." },
     { id = "g_default", text = "Busy day, busy day. Mind the bins, friend." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? The Barov house never stops, so neither do I." },
     { id = "g_eng", when = { profession = "Engineering" }, text = "Now there's somebody who appreciates a well-built handcart, I can see it. Have a look at those axles, friend, greased this morning." },
@@ -765,7 +765,7 @@ P:NPC {
     { id = "n_schol", cat = "deeds", when = { deed = "dungeon:Scholomance" },
       text = "You have been inside the school. I can see it on you, as one sees a courtroom on a man who has just been sentenced." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, properly trained. The one I mean to destroy was a hedge wizard who never earned his robes, and I think that is where his resentment began." },
+      text = "You were properly trained, mage. The one I mean to destroy was a hedge wizard who never earned his robes, and I think that is where his resentment began." },
   },
 
   start = "hello",

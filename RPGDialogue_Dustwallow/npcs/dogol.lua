@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to Do'gol! Good, because Do'gol likes a strong arm that does not complain about the smell of the forge." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Do'gol is busy hitting metal, so you talk quick, and you talk loud." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hrm. Do'gol is busy hitting metal, so you talk quick, and you talk loud." },
     { id = "o_jaina_dist", when = { gossip = { topic = "jaina", stance = "distrust" } }, text = "Krog says you do not trust the human lady Jaina. Do'gol does not trust her either, but Do'gol trusts a good shield, so you buy one, yes?" },
     { id = "g_default", text = "Do'gol is busy hitting metal, so you talk loud." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Black Shield") }, text = "You have the spider sacs? Do'gol is waiting, and the shield is waiting, and nobody likes waiting." },
@@ -44,7 +44,7 @@ P:NPC {
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Black Shield"), days = 3 } },
           text = "Do'gol maybe used too much acid on the black shield, but the name on the rim came up, and the smell is almost gone from Do'gol's hands. Mosarn, it said, and Do'gol never heard of him." },
         { id = "h_warrior", when = { class = "WARRIOR" },
-          text = "A warrior! Then you know a shield is not for hiding behind, it is for hitting people with when the axe is busy." },
+          text = "Warrior! Then you know a shield is not for hiding behind, it is for hitting people with when the axe is busy." },
         { id = "h_dd_justice", tags = { "news" }, when = { questDone = TODO_QUEST("Justice Dispensed") }, text = "Krog says the ones who burned the human inn are dealt with, and that the black shield helped find them. Do'gol is proud of the acid now, even if it took off half the name." },
       },
       again = {

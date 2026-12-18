@@ -129,7 +129,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Sit, and I'll tell you about the murders, because I've told everyone else and none of them carried a hammer." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Sit, paladin, and I'll tell you about the murders, because I've told everyone else and none of them carried a hammer." },
         { id = "h_default", text = "The name's Smitts. I pour, I listen, and I keep a record of what this town would rather forget, because somebody should." },
         { id = "h_haggard", key = true, when = { heardLine = "haggard.h_raven" },
           text = "Haggard asked after me, did he, the old goat? He and his lads used to fill that corner every night, so tell him I still keep his mug." },
@@ -148,10 +148,10 @@ P:NPC {
         { id = "h_priest", when = { class = "PRIEST" },
           text = "Sit near the fire, {g:Brother|Sister}. My regulars talk easier when someone's listening who isn't me." },
         { id = "h_case", when = { metBefore = true }, text = "I spent the night with my old notes again. There's never anything new in them, but I read them anyway, same as every night." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. I'll pour you something, but you'll drink it with your back to the wall like everyone else in here, because that's how Darkshire drinks." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, and your beast is welcome by the fire, so long as it doesn't drink from the bucket under the bar, because that's for washing." },
-        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid. I'll write you down, if you don't mind, because I note everyone who walks in out of that forest, and a night elf is a first." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I pour, listen, and remember what Darkshire wants to forget. Your spirits must do the same." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Sit, warrior. I'll pour you something, but you'll drink it with your back to the wall like everyone else in here, because that's how Darkshire drinks." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Your beast is welcome by the fire, so long as it doesn't drink from the bucket under the bar, because that's for washing." },
+        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "I'll write you down, if you don't mind, because I note everyone who walks in out of that forest, and a night elf is a first." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Your spirits and I have something in common, shaman. I pour, listen, and remember what Darkshire wants to forget. Your spirits must do the same." },
       },
       again = {
         { id = "h_again", text = "Can I do more for you? I've a long memory and a short queue." },

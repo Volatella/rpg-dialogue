@@ -217,7 +217,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "One of the clans! Good, the desert will not frighten you after the camps. Nothing out there is worse than that." },
     { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR", faction = "Horde" },
-      text = "A warrior. Kirika will put you where the fighting is, so keep your axe sharp and your waterskin full." },
+      text = "You carry that axe like you've used it. Kirika will put you where the fighting is, so keep your axe sharp and your waterskin full." },
   },
   start = "hello",
   nodes = {
@@ -744,7 +744,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, ya come back, mon, and ya shadow be smilin' too! Sit with Shai a while, de dead won't mind it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. De dead be restless when you near, and so be Shai, so say what ya need." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, de stranger return, mon. De dead be restless when you near, and so be Shai, so say what ya need." },
     { id = "g_default", text = "Step soft, mon. De dead be thick in dis sand, and dey don't like bein' walked on." },
     { id = "g_2", when = { metBefore = true }, text = "Ya come back, and ya shadow came back with ya. Dat be more dan some can say out here." },
     { id = "g_3", when = { questActive = TODO_QUEST("The Orgrimmar Legion Needs Mojo!") }, text = "Ya brought de mojo? Good, good. De Legion be runnin' dry, and I can't be mendin' warriors with sand." },

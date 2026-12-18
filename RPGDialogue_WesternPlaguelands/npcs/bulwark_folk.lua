@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ey, it be my favourite friend of de Dawn! Come, mon, Hasana been savin' de good stock for you, and she not be sayin' dat to everybody." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. De Dawn's stores be open to you, but Hasana's smile, dat be closed today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at Hasana's table, mon. De Dawn's stores be open to you, but Hasana's smile, dat be closed today." },
     { id = "g_default", text = "Ey, welcome to de Dawn's stores, mon. Everyting here be for de Dawn's friends, so tell me, be you one?" },
     { id = "g_stranger", when = { reputation = { faction = "Argent Dawn", max = "neutral" } }, text = "De Dawn don't know you yet, mon. Go see Garush, bring him some scourgestones, an' den come back to Hasana." },
     { id = "g_honored", when = { reputation = { faction = "Argent Dawn", min = "honored" } }, text = "Dere be one de officers talk about! Come, come, Hasana got good tings for you." },
@@ -545,7 +545,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Come in, and tell me you've come about the termites, because you're the only one at the Bulwark who listens." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the jars, because my little friends are hungry, and I'm not inclined to stop them today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my rotten little corner. Mind the jars, because my little friends are hungry, and I'm not inclined to stop them today." },
     { id = "g_default", text = "Mind the jars. They're full of very hungry little friends, and they don't care what they eat." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Tell me you've come about the termites, because nobody else at the Bulwark wants to hear about them." },
   },

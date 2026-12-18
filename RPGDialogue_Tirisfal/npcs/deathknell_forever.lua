@@ -207,7 +207,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your hands are clean of torn leaves. Come and learn something new; the herbs deserve someone careful." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Show me your hands, and if they're green with torn leaves, I'll not teach you a thing today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come for a lesson? Show me your hands, and if they're green with torn leaves, I'll not teach you a thing today." },
     { id = "g_default", text = "If you've come to learn herbs, then come and learn them properly." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Show me your hands; I want to see whether you've been tearing leaves." },
     { id = "g_alch", when = { profession = "Alchemy" }, text = "An alchemist. Then you'll want your herbs whole and not bruised, and for once I'll have a pupil who understands why it matters." },
@@ -301,7 +301,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Herbalism is the gentlest trade there is, and most people do it as if they were pulling weeds. I can teach you to do it properly, if you'll listen." },
-        { id = "h_druid", when = { class = "DRUID" }, text = "A druid. I suppose you think you know plants already, and perhaps you do, but Tirisfal's soil has been through the plague, and it grows things differently now." },
+        { id = "h_druid", when = { class = "DRUID" }, text = "Druid, I suppose you think you know plants already, and perhaps you do, but Tirisfal's soil has been through the plague, and it grows things differently now." },
       },
       again = {
         { id = "h_again", text = "Well? What else? And stay on the path." },
@@ -392,7 +392,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again. Your knife's sharp and your hides are clean, and that's all I ever ask of a student." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your knife sharp and your cuts clean, because I'll not waste good hides on you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Something else to skin? Keep your knife sharp and your cuts clean, because I'll not waste good hides on you." },
     { id = "g_default", text = "Care to learn how to take leather from a beast, or do you need new tools?" },
     { id = "g_back", when = { metBefore = true }, text = "Hello again. Keep your knife sharp; a dull one ruins more hides than a careless hand." },
   },
@@ -409,7 +409,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Skinning is slow, careful work, and the dead are good at slow work. I can teach you, and I sell knives and salt and coarse thread for whatever you mean to do with the hides." },
-        { id = "h_hunter", when = { class = "HUNTER" }, text = "A hunter. You'll leave a trail of carcasses behind you wherever you go, so you might as well learn to take the hides from them as well." },
+        { id = "h_hunter", when = { class = "HUNTER" }, text = "Hunter, you'll leave a trail of carcasses behind you wherever you go, so you might as well learn to take the hides from them as well." },
       },
       again = {
         { id = "h_again", text = "Is there something more, my dear? There's no hurry; the hides can wait." },
@@ -540,7 +540,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! You've the dust of a good vein on you, I can see it. Come and tell me all about it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If it's about rocks, I'll help you, but I'll not chat about it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Brought your pick again? If it's about rocks, I'll help you, but I'll not chat about it." },
     { id = "g_default", text = "How can I help you? If it's about rocks, I'm your man." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Found any good veins yet?" },
   },
@@ -817,7 +817,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still walking, I see, and still on the safe side of the gate when it matters. Good; you've learned faster than most." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Inside is safe and outside is not, as I told you, and I'd as soon you stayed outside for a while." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "In from outside, I see. Inside is safe and outside is not, as I told you, and I'd as soon you stayed outside for a while." },
     { id = "g_default", text = "Newly risen, are you? Inside is the safe side of this gate, and outside is not, so keep that straight." },
     { id = "g_back", when = { metBefore = true }, text = "Still walking, I see. That's more than most manage their first week." },
   },
@@ -865,7 +865,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I've held Deathknell's gate since the Dark Lady took it back from the Scourge, and I've watched a great many fresh corpses walk out of it. The mindless wander the fields, and the Scarlet Crusade comes over the hills when they feel bold, so mind both." },
-        { id = "yh_warrior", when = { class = "WARRIOR" }, text = "A warrior. Keep your shield up past the gate, and don't charge the first Scarlet you see. There are always two more behind him." },
+        { id = "yh_warrior", when = { class = "WARRIOR" }, text = "Listen, warrior. Keep your shield up past the gate, and don't charge the first Scarlet you see. There are always two more behind him." },
       },
       again = { { id = "h_again", text = "I'll be here, and so will the gate." } },
       choices = {
@@ -949,7 +949,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and you've stopped to talk to a kneeling man. That's kind, and I'll remember it once the leg's back on." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm still kneeling and the stitches still aren't done, so if you're not a surgeon, carry on." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come to gawk? I'm still kneeling and the stitches still aren't done, so if you're not a surgeon, carry on." },
     { id = "g_default", text = "Don't mind me, I'm only resting, and I'll be back on my feet once someone sews my leg on properly." },
     { id = "g_back", when = { metBefore = true }, text = "Still kneeling, as you see. The stitches are taking their time." },
   },
@@ -998,7 +998,7 @@ P:NPC {
       narr = "One of his greaves lies on the ground beside him, and so, you notice, does part of the leg.",
       lines = {
         { id = "h_default", key = true, text = "The Scarlets caught our patrol on the road west of here, and I came off worse than I'd like to admit. The good news about being dead is that it hurts less than it should, and the bad news is that I mend slower than a living man." },
-        { id = "yh_priest", when = { class = "PRIEST" }, text = "A priest. Don't waste the Light on me, it stings. A bit of shadow mending, though, I'd not say no." },
+        { id = "yh_priest", when = { class = "PRIEST" }, text = "Easy, priest. Don't waste the Light on me, it stings. A bit of shadow mending, though, I'd not say no." },
       },
       again = { { id = "h_again", text = "Something more? I'm not going anywhere, as you can see, and nor is my leg." } },
       choices = {

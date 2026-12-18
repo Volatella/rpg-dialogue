@@ -205,8 +205,8 @@ P:NPC {
           text = "Come closer to the candle, so I can see your face properly. Ah, yes; the stars did say fair of face, but the stars are known to understate." },
         { id = "h_flirt_yes", when = { flirt = true, npcFlagBefore = "eva_flirt_yes" }, priority = 6, cooldown = "1d",
           text = "There you are, and the candle leaned toward the door before you opened it. Even the flame has its favourites, child." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. The cards showed me a sword drawn against the dark, and I wondered whose hand would be on the hilt, but now I suppose I know." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. The cards spoke of a beast at your side and a beast in your path, and I'm glad to see it's the first that walked in with you." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "The cards showed me a sword drawn against the dark, and I wondered whose hand would be on the hilt, but now I suppose I know." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "The cards spoke of a beast at your side and a beast in your path, and I'm glad to see it's the first that walked in with you." },
       },
       again = {
         { id = "h_again", text = "There is more, child; there is always more, so ask." },

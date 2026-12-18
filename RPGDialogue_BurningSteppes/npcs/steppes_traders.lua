@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the customer who actually brings their blades back whole! I'll put an edge on it like Windsor himself would carry." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll mend your weapon, since that's my trade, but don't stand over my shoulder while I do it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Brought me a dull edge, have you? I'll mend your weapon, since that's my trade, but don't stand over my shoulder while I do it." },
     { id = "g_default", text = "Weapons sold, weapons mended, no complaints taken. What's broken?" },
     { id = "g_back", when = { metBefore = true }, text = "Back already? Let me guess: you hit something harder than your weapon." },
   },
@@ -218,7 +218,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, and you are welcome at my oven, {class}. Sit, and I'll give you the bread from the middle of the tray." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Eat, if you must, but you have the stink of the Blackrock about you, and I don't forget it." },
     { id = "g_default", text = "Bread's hot, the water's warm, and there's no cold drink anywhere in these Steppes. Take it or don't." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Eat, before the goblins sell you something you don't need." },
+    { id = "g_back", when = { metBefore = true }, text = "Sit down, sit down. Eat, before the goblins sell you something you don't need." },
   },
 
   notice = {
@@ -277,7 +277,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Gruna. I bake bread at Flame Crest for whoever comes through, grunts and goblins and riders and lost fools alike. The ground here is so hot I hardly need a fire, which is the only kind thing I'll ever say about these Steppes." },
         { id = "dd_deaths", when = { deaths = { min = 10 } },
-          text = "You again, and still alive, or alive again, I can never tell with you. Eat something, because the spirit healer doesn't bake, and you look like you've been to see her often." },
+          text = "Back, and still alive, or alive again, I can never tell with you. Eat something, because the spirit healer doesn't bake, and you look like you've been to see her often." },
       },
       again = {
         { id = "h_again", text = "Something else? The bread won't watch itself, and the goblins will if I let them." },

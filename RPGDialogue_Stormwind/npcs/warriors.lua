@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and your stance is better than when you left. Come, show me what the road has taught your feet." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Your feet are still wrong, and I suspect your manners are too. Stand by the wall until I have time for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stop. Your feet are still wrong, and I suspect your manners are too. Stand by the wall until I have time for you." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "Feet first, then the blade. Show me your stance." },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "This hall is for warriors, friend, though you may watch if you stand by the wall." },
   },
@@ -113,8 +113,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. Your feet are close together, like someone who prays more than they fight, and that's fine, but it won't save you." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Show me your feet, and then tell me why you trust the Light more than your own legs." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Your feet are close together, like someone who prays more than they fight, and that's fine, but it won't save you." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Show me your feet, and then tell me why you trust the Light more than your own legs." },
         { id = "h_default", key = true,
           text = "Wu Shen. I train Stormwind's warriors, and I teach them the same thing every day until they stop needing to be told: where your feet are decides whether you live." },
         { id = "h_young", when = { class = "WARRIOR", maxLevel = 15 },
@@ -132,13 +132,13 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" },
           text = "The hall's quiet at this hour, and the Champions' Hall next door has emptied into the Pig and Whistle. This is when I practise, so the students can't see me make mistakes." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue. Your feet are light, which is good, but they are always ready to run, which is not, and I can see it from here." },
+          text = "Your feet are light, which is good, but they are always ready to run, which is not, and I can see it from here." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage. You stand like a candle in a draught, and I could knock you over with one finger, though I suspect you'd set my sleeve alight on the way down." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, in the warriors' hall. Your feet are good, which surprises me; hunters usually stand like they're waiting for something." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid. Your feet do not know how many of them you will have in a moment, and I can see it in how you stand." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Your feet are good, which surprises me; hunters usually stand like they're waiting for something." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Your feet do not know how many of them you will have in a moment, and I can see it in how you stand." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Your feet are wrong, and I know why: you stand as though something else will do the fighting." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, here among the warriors. Every lesson in this hall is the same lesson, and though your spirits may teach otherwise, your feet will learn it just the same." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Every lesson in this hall is the same lesson, and though your spirits may teach otherwise, your feet will learn it just the same." },
       },
       again = {
         { id = "h_again", text = "Keep your weight on the balls of your feet while you ask." },
@@ -460,7 +460,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my recruit! You've been hitting things harder every time I see you, and I'll take credit for half of it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Still hesitating, I'd wager, and I've no patience for hesitation, so either swing or stand aside." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ha, there's my ditherer! Still hesitating, I'd wager, and I've no patience for hesitation, so either swing or stand aside." },
     { id = "g_warrior", when = { class = "WARRIOR" }, text = "There's my recruit! Did you hit something today, and will you hit it harder tomorrow?" },
     { id = "g_other", when = { ["not"] = { class = "WARRIOR" } }, text = "Not a warrior? That's a shame, because you've almost got the shoulders for it." },
   },
@@ -548,7 +548,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! You've got anger too, recruit, I can see it, you just keep it buried under all that calm." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You've got fire in your belly, recruit, but you keep it locked up behind all that righteousness." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You've got fire in your belly, recruit, but you keep it locked up behind all that righteousness." },
         { id = "h_default", key = true,
           text = "Ilsa Corbin. Wu teaches you to stand and Ander teaches you to hide behind a shield, and I teach you what to do with all that anger you've been carrying about." },
         { id = "h_veteran", when = { class = "WARRIOR", minLevel = 40 },
@@ -558,12 +558,12 @@ P:NPC {
         { id = "h_other", when = { ["not"] = { class = "WARRIOR" } },
           text = "Ilsa Corbin, warrior trainer. You're not one of mine, but if you ever get tired of whatever you are, come back and I'll find you a sword." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! You've got all that fire in your hands and none of it in your belly, and I'd like to fix that." },
+          text = "You've got all that fire in your hands and none of it in your belly, and I'd like to fix that." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You've the same look as half my students, all that anger with nowhere to put it. Yours just happens to have horns." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, in a warriors' hall. You've anger in you too, I'd wager, though you keep it on a leash with your beast." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! You've got a bear inside you somewhere, recruit, and I'd love to know if it's as angry as I hope it is." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, recruit! Ever swung a sword that big? Your spirits won't help you lift it." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You've anger in you too, I'd wager, though you keep it on a leash with your beast." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You've got a bear inside you somewhere, recruit, and I'd love to know if it's as angry as I hope it is." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Ever swung a sword that big? Your spirits won't help you lift it." },
       },
       again = {
         { id = "h_again", text = "Quick, recruit, my arm's getting cold." },
@@ -873,8 +873,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You'll be behind the line, {class}, and the line's only as strong as the healer behind it." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll be in the line, {class}, and you'll hold it, because your order's never learned to step back." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You'll be behind the line, and the line's only as strong as the healer behind it." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You'll be in the line, {class}, and you'll hold it, because your order's never learned to step back." },
         { id = "h_default", key = true,
           text = "Ander Germaine. I teach the shield, and the line, and the plain fact that you're never fighting for yourself alone, whatever you tell yourself on the road." },
         { id = "h_veteran", when = { class = "WARRIOR", minLevel = 40 },
@@ -890,12 +890,12 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue. You work alone, I expect, and I'll tell you what I tell everyone: nobody's as alone as they think." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage. I've stood in front of a good many of your kind, and I've only been set on fire twice, which I count as a fine record." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid. I've been told your people can be a shield one moment and a healer the next, and I'd like to see how that fits in a line." },
+          text = "I've stood in front of a good many of your kind, and I've only been set on fire twice, which I count as a fine record." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "I've been told your people can be a shield one moment and a healer the next, and I'd like to see how that fits in a line." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You stand behind the line, I suppose, and send your friend in front of it, which is not how I'd do it." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock in the warriors' hall. I watched a demon walk through my line in the Second War, so keep yours back and keep this short." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. You've never let your creature near my students, and I've noticed. Speak, then, and quickly." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The line needs every hand. Your spirits might help hold it, if they're steady." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Good day, {class}. You've never let your creature near my students, and I've noticed. Speak, then, and quickly." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "The line needs every hand. Your spirits might help hold it, if they're steady." },
       },
       again = {
         { id = "h_again", text = "The recruits are running laps, so I've time for another question." },

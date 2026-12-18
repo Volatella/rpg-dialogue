@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", place = "before", when = { resSick = true },
       text = "You look worse than I feel, and I was knocked senseless by a Lost One. Sit by the fire a moment before you go back into that muck." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, out here? I prayed for help every night since the ambush, though I never thought the Light would send it in plate." },
+      text = "The Light, out here? I prayed for help every night since the ambush, though I never thought the Light would send it in plate." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
       text = "A priest. If you've a prayer to spare, say one for the lads I couldn't bury properly, because the swamp took them before I could." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -497,10 +497,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, good. I have finished something since you were here, and I would like you to be the first to see it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back, good. I have finished something since you were here, and I would like you to be the first to see it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look at the hides if you must, but do not touch the drying racks, and please be quick." },
     { id = "g_default", text = "I have hides, patterns and fine work here. Look as long as you like, but do not touch the drying racks, please." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, because I have finished something since you were last here, and I would like someone to see it." },
+    { id = "g_back", when = { metBefore = true }, text = "It's you. Good, because I have finished something since you were last here, and I would like someone to see it." },
     { id = "g_lw", when = { profession = { name = "Leatherworking", min = 200 } }, text = "Ah, you have the hands of a worker, scarred in the right places. Come, I will show you the good patterns, not the ones I sell to tourists." },
   },
 
@@ -508,7 +508,7 @@ P:NPC {
     { id = "n_lw", cat = "craft", when = { profession = { name = "Leatherworking" } },
       text = "Your armor is your own stitching, I think. The seams are honest, though the third from the left is pulling; you can fix it with a waxed thread." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Bring me green scales from the whelps near the temple and I will think well of you, though I cannot pay more for them than they are worth." },
+      text = "You hunt, I see. Bring me green scales from the whelps near the temple and I will think well of you, though I cannot pay more for them than they are worth." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "You smell of growing things, not of the swamp's rot. It is pleasant, and unusual in this place." },
   },

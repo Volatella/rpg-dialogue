@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Come in; I've a report that's only half grim, and I'd like to tell it to someone who'll appreciate the difference." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm in the middle of a report, and none of it is pleasant, so keep yours short." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, if you can help it. I'm in the middle of a report, and none of it is pleasant, so keep yours short." },
     { id = "g_default", text = "Come in, but quietly. I'm in the middle of a report, and none of it is pleasant." },
     { id = "g_active", when = { questActive = TODO_QUEST("Bring the End") }, text = "Razorfen Downs, {class}, and the Coldbringer's skull. I'll not rest easy until I see it on this table." },
     { id = "g_done", when = { questDone = TODO_QUEST("Bring the End") }, text = "The one who ended the Coldbringer. My reports have grown a little shorter since, and I thank you for it." },
@@ -29,7 +29,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren, here in the Undercity. You'll know more of the quilboar than any of my agents, I suspect, and I'd be glad of what you know." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. You'll understand, better than most, what it means for a lich to bind the dead to its will." },
+      text = "Priest, you'll understand, better than most, what it means for a lich to bind the dead to its will." },
   },
 
   start = "hello",
@@ -240,7 +240,7 @@ P:NPC {
     { id = "n_notlock", cat = "class", when = { class = { "PRIEST", "PALADIN" } },
       text = "You've the look of someone who prays. Pray quietly, please, because it distracts the imps." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Mistress Hatebringer's hall is further round the quarter, and she will tell you our art is a shortcut, though you'll notice she says it from a safe distance." },
+      text = "Lost, mage? Mistress Hatebringer's hall is further round the quarter, and she will tell you our art is a shortcut, though you'll notice she says it from a safe distance." },
     { id = "n_lock_pet", cat = "class", when = { class = "WARLOCK", minLevel = 10 },
       text = "Your demon is fidgeting, student. A servant that fidgets is a servant that has been allowed to think, and I do not recommend it." },
   },
@@ -409,7 +409,7 @@ P:NPC {
     { id = "n_lw", cat = "profession", when = { profession = "Leatherworking" },
       text = "A leatherworker. Arthur will want you to learn skinning too, if you haven't, and so will your purse." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You'll have been skinning your own kills already, I'd wager, and doing it roughly. Let me see your knife before I say more." },
+      text = "Show me your knife, hunter. You'll have been skinning your own kills already, I'd wager, and doing it roughly. Let me see your knife before I say more." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren. Your people waste nothing of a kill, I've heard, and say a word over it besides. I can't teach you the word, but the cuts are the same." },
   },
@@ -774,17 +774,17 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back, and quiet on your feet. Those soles of mine are serving you well, I see." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll sell you boots, but I'd rather hear you coming, so don't expect my quietest pair." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for boots? I'll sell you some, but I'd rather hear you coming, so don't expect my quietest pair." },
     { id = "g_default", text = "Soft soles, dark leather, no creaks. Whatever you're up to, I've something that won't give you away." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "One of the quarter's regulars, or soon to be. You'll want the dark tan; everyone does." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and I never heard you on the stair. Either the last pair fits, or you've come for a quieter one." },
+    { id = "g_back", when = { metBefore = true }, text = "There you are, and I never heard you on the stair. Either the last pair fits, or you've come for a quieter one." },
   },
 
   notice = {
     { id = "n_plate", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
       text = "You clank. Down here, that's a confession. The War Quarter sells plate; I sell silence." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You'll want something that turns a claw and doesn't scare the game, and I'd sooner fit you properly than have you blame my leather when you miss." },
+      text = "For a hunter? You'll want something that turns a claw and doesn't scare the game, and I'd sooner fit you properly than have you blame my leather when you miss." },
     { id = "n_lw", cat = "profession", when = { profession = "Leatherworking" },
       text = "You work leather yourself, I can see it in the way you're reading my seams. Go on and look, I've nothing to hide, and Arthur taught half the hands that made them." },
   },
@@ -1149,7 +1149,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the customer with the well-packed bags! I've a new one with five pockets, and I saved it for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, with your things spilling out. I'll sell you a bag, but I can't help what you put in it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Spilling out again, I see. I'll sell you a bag, but I can't help what you put in it." },
     { id = "g_default", text = "Bags! Bags for everything, and everything in its bag. Come and look." },
     { id = "g_back", when = { metBefore = true }, text = "Back already? I knew it; you're full up. Everyone always is." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "A living customer! You'll be carrying food, then, and food wants its own bag, well away from everything else. Come and see." },
@@ -1157,7 +1157,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! You'll want a quiver, I expect, and the bag vendor in the War Quarter will tell you he has better ones, but he doesn't." },
+      text = "Off hunting? You'll want a quiver, I expect, and the bag vendor in the War Quarter will tell you he has better ones, but he doesn't." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
       text = "One of the quarter's own! I've a pouch with a false bottom that I'm not supposed to mention, so I shan't, but it's on the left." },
     { id = "n_herb", cat = "profession", when = { profession = { "Herbalism", "Alchemy" } },
@@ -1336,7 +1336,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're standing up straight already. Well done. Come in, I've a new robe in dreadful black." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Do try not to drag your hem through my shop this time." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my shop, are you? Do try not to drag your hem through it this time." },
     { id = "g_default", text = "Robes for the learned, the devout and the dreadful. Do come in, and do stand up straight." },
     { id = "g_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Ah, a caster in need of something better than that. Let me see what would suit you." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, dear, and wearing the same thing. We really must do something about that." },
@@ -1717,7 +1717,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Mind the blue one; it's new, and I've only singed myself twice with it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Point that one away from me, and keep it pointed away until you're gone." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back with that thing? Point it away from me, and keep it pointed away until you're gone." },
     { id = "g_default", text = "Wands! Mind where you point that one. Actually, mind where you point all of them." },
     { id = "g_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "A caster! You'll appreciate these. Every one tested, personally, some of them twice." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's you! The one from before worked, then? Nothing came off? Good, good." },
@@ -1729,7 +1729,7 @@ P:NPC {
     { id = "n_ench", cat = "profession", when = { profession = "Enchanting" },
       text = "You're an enchanter, aren't you? Your fingertips have that glow, or maybe I've been looking at wands too long. Could I ask you something about lesser magic wands, after?" },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Not wands for you, I'm afraid, but your bow's lovely. Does it ever fire backwards? No? How restful that must be." },
+      text = "Not wands for you, I'm afraid, but your bow's lovely. Does it ever fire backwards? No? How restful that must be." },
   },
 
   start = "hello",
@@ -1903,7 +1903,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. I've a staff of Tirisfal ash, close grain, and I thought of you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, back at last. I've a staff of Tirisfal ash, close grain, and I thought of you." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Look, if you must. Don't touch the grain." },
     { id = "g_default", text = "Staves. Good wood, well cut. Have a look." },
     { id = "g_druid", when = { class = { "MAGE", "PRIEST", "WARLOCK", "SHAMAN", "DRUID" } }, text = "You'll want something to lean on and channel through. I've ash and yew both." },
@@ -1914,7 +1914,7 @@ P:NPC {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren. Your people know wood, I'm told. Tell me what you think of the grain on that one." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You'll hear the wood better than I do, I expect. I'd take it kindly if you told me what the yew says." },
+      text = "You're kin to the forests, druid, so you'll hear the wood better than I do, I expect. I'd take it kindly if you told me what the yew says." },
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "ROGUE" } },
       text = "You'd snap these over somebody's head inside a week. The War Quarter sells what you want." },
   },
@@ -2093,7 +2093,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you! I've saved you the freshest mushroom in the city, which means it's only mildly sad." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The water's free from the canal, if you'd rather not pay for mine." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Thirsty again? The water's free from the canal, if you'd rather not pay for mine." },
     { id = "g_default", text = "Mushrooms and water. The finest the Undercity has to offer, which isn't saying much." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "A living customer! You'll actually taste these. I'm almost jealous." },
     { id = "g_back", when = { metBefore = true }, text = "You came back for more, which either means they were good or you're not fussy. I shan't ask which." },
@@ -2105,7 +2105,7 @@ P:NPC {
     { id = "n_cook", cat = "profession", when = { profession = "Cooking" },
       text = "A cook. You'll find I'm no use to you at all, because Ronald Burch in the Trade Quarter sells the proper supplies, and all I have is what grows in the dark." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, and you'll conjure your own water, I suppose. Every mage in this quarter does, and then they come to me anyway, because conjured bread tastes of nothing even to the living." },
+      text = "No doubt you'll conjure your own water, I suppose. Every mage in this quarter does, and then they come to me anyway, because conjured bread tastes of nothing even to the living." },
   },
 
   start = "hello",
@@ -2473,7 +2473,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. I've a charter ready for you whenever your guild cares to sign." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll take your fee and file your papers, nothing more." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another filing, then. I'll take your fee and file your papers, nothing more." },
     { id = "g_default", text = "A guild charter, perhaps? Or only browsing the cloth?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Have you found your fellows yet?" },
     { id = "g_guild", when = { guild = true }, text = "You wear a company's colours already. Then you'll know my hand, since I very likely wrote your charter." },
@@ -2483,7 +2483,7 @@ P:NPC {
     { id = "n_living", cat = "race", when = { race = { "Orc", "Troll", "Tauren" } },
       text = "A charter from the Undercity carries the Dark Lady's seal, but it serves the whole Horde. You needn't be Forsaken to sign." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. You have looked twice at my staff already, and I'd be obliged if we began with the business of charters." },
+      text = "Priest, you have looked twice at my staff already, and I'd be obliged if we began with the business of charters." },
     { id = "n_new", cat = "level", when = { maxLevel = 12 },
       text = "You're newly risen, or newly arrived. There's no hurry to sign anything, because a name on a charter outlasts most things, and it ought to be chosen with care." },
   },
@@ -2631,12 +2631,12 @@ P:NPC {
     { id = "g_default", text = "Speak, {class}, and keep it short. I stand a long watch in this room, and I don't spend it on idle talk." },
     { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar, {class}. It's good to hear a voice in here that has breath behind it." },
     { id = "g_books", when = { questActive = TODO_QUEST("The Power to Destroy...") }, text = "The books from Ragefire, do you have them? Hand them to me, and to nobody else in this city." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, I remember who's useful." },
+    { id = "g_back", when = { metBefore = true }, text = "Lok'tar. Good to see you; I remember who's useful." },
   },
 
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
-      text = "A warlock. I've watched what that craft did to my people, so understand me: I'll judge you by what you do with it, and I'll be watching while you do." },
+      text = "So you call on demons. I've watched what that craft did to my people, so understand me: I'll judge you by what you do with it, and I'll be watching while you do." },
     { id = "n_scourge", cat = "race", when = { race = "Scourge" },
       text = "One of the Dark Lady's own. You fight well, your kind, and I've said so to the Warchief. I've said a few other things to him as well." },
   },
@@ -2814,7 +2814,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My avenger returns! Come closer, dear, you're the only one I don't mind standing near me any longer." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't stand so close; I've had quite enough taken from me already, and I trust you as little as the rest." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not you again. Don't stand so close; I've had quite enough taken from me already, and I trust you as little as the rest." },
     { id = "g_default", text = "Don't stand so close, I've had quite enough taken from me already." },
     { id = "g_active", when = { questActive = TODO_QUEST("To Steal From Thieves") }, text = "Well? Have you been to Arathi? I want all three heads, and I want hers most of all." },
     { id = "g_done", when = { questDone = TODO_QUEST("To Steal From Thieves") }, text = "My figure of vengeance returns. I slept the better for it, or I would have, if I slept." },
@@ -2994,7 +2994,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Set down what you carry where the light is good, and tell me everything. I've been waiting for someone sensible." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm busy, and my notes are not for sharing, so say what you want and be on your way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to pry, are you? I'm busy, and my notes are not for sharing, so say what you want and be on your way." },
     { id = "g_default", text = "One moment. There, the line is finished. Now, what do you want of me?" },
     { id = "g_tablet", when = { questActive = TODO_QUEST("Rin'ji's Secret") }, text = "Well, now, what is this you're carrying? Set it down where the light is better." },
     { id = "g_lines", when = { questActive = TODO_QUEST("Lines of Communication") }, text = "Keeping the Highvale elves isolated is the key. Have you found the lodge?" },
@@ -3004,7 +3004,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A Darkspear. I mean no offence when I say your Witherbark cousins interest me more, since yours is a tribe that still writes its own history." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You'll have been taught that troll script is crude. It isn't, and I can show you a Witherbark tally that would shame a Dalaran ledger." },
+      text = "Dalaran-taught, I'd guess? You'll have been taught that troll script is crude. It isn't, and I can show you a Witherbark tally that would shame a Dalaran ledger." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
       text = "You've spent time in wild country. Good. I may ask you presently how tall a Hinterlands troll stands, since my sources disagree by a full head." },
   },
@@ -3176,7 +3176,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it is you. Keever is pleased. Keever will even let you stand a little nearer the vials today." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keever has not forgotten. Stand far over there, by the cages." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, this one. Keever has not forgotten. Stand far over there, by the cages." },
     { id = "g_default", text = "Hmm? Oh. Keever did not send for anyone. Stand over there, away from the vials, and Keever will attend to you presently." },
     { id = "g_back", when = { metBefore = true }, text = "It is the one from before. Keever remembers, and Keever does not remember many." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "A living one, and walking about loose! Keever was not told of a new subject. No? A visitor. How disappointing." },
@@ -3186,7 +3186,7 @@ P:NPC {
     { id = "n_alch", cat = "profession", when = { profession = "Alchemy" },
       text = "Those are an alchemist's stains. Keever approves. Perhaps the visitor can tell Keever whether earthroot weakens a transmuting serum, because Keever has begun to suspect it." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Mages make sheep with a word and a wave, and Keever needs three vials and a subject. Keever finds this unjust." },
+      text = "Ah, a mage. Mages make sheep with a word and a wave, and Keever needs three vials and a subject. Keever finds this unjust." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "So large! Keever wonders what the serum would make of so much subject. No, no, Keever only wonders. Keever has been told not to wonder aloud at guests." },
   },
@@ -3524,7 +3524,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. The grimoires remember you fondly, and so do I. Come and look at the new imp primer." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands off the grimoires; they've told me what they think of you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among the grimoires? Keep your hands off them; they've told me what they think of you." },
     { id = "g_default", text = "Grimoires on the left, and don't open one unless you mean to buy it, because they bite the idle." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Let's have a look at what you've brought me. Stand it where I can see it, and tell it to stop that." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another book? Your servant must be learning faster than you are." },
@@ -3869,7 +3869,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, feet wiped, hands washed, I hope. I've a new recipe that relies on smell alone." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Wash your hands twice, and don't touch my good pans." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for a cooking lesson? Wash your hands twice, and don't touch my good pans." },
     { id = "g_default", text = "Wipe your feet and wash your hands, in that order. I don't care that you're dead, the food does." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "A cook already, are you? Let me see your hands. Hm. You stir too fast, but we can mend that." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "A customer with a tongue in their head! Sit down, you're tasting for me today, and I won't hear no." },
@@ -3926,7 +3926,7 @@ P:NPC {
     w3_worst = {
       lines = {
         { id = "w3_worst_1", text = "A young mage who thought a fireball would boil water faster than a stove, and he was quite right about that, though he was wrong about the pot. We had stew on the ceiling for a week, and the Magic Quarter still teases him about it, I'm happy to say." },
-        { id = "w3_worst_2", when = { class = "MAGE" }, text = "A mage, dear, and I hope you'll take this as a warning: he thought a fireball would boil water faster than a stove. He was right about the water and wrong about the pot, and we scraped stew off the ceiling for a week." },
+        { id = "w3_worst_2", when = { class = "MAGE" }, text = "You're a mage, dear, so I hope you'll take this as a warning: he thought a fireball would boil water faster than a stove. He was right about the water and wrong about the pot, and we scraped stew off the ceiling for a week." },
       },
       choices = {
         { text = "Did he ever learn to cook properly?", next = "w3_learnt" },
@@ -4064,7 +4064,7 @@ P:NPC {
     { id = "n_herb", cat = "profession", when = { profession = "Herbalism" },
       text = "You gather growing things, don't you? You've soil under your nails that isn't from here. I'd love to know what the ground is like where the sun still reaches it." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Oh, I've wanted to meet one. Would you tell my mushrooms they're doing well? They'd take it better from you." },
+      text = "A druid! Oh, I've wanted to meet one. Would you tell my mushrooms they're doing well? They'd take it better from you." },
   },
 
   start = "hello",
@@ -4220,7 +4220,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Mind the pins, come in; I've a new bolt of mageweave and I'm humming already." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the pins, and mind the door on your way out, if you please." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good day again. Mind the pins, and mind the door on your way out, if you please." },
     { id = "g_default", text = "Come in, come in, and mind the pins. I've a hem to finish, but I talk better with my hands busy." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor! Sit down, sit down. Show me your running stitch, and we'll see where you've got to." },
     { id = "g_back", when = { metBefore = true }, text = "There you are again. I was only just humming, and here's company. Splendid." },

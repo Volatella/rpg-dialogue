@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Evening. It's good to see you on these streets; they feel a little safer with you on them." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep to the lit streets, and keep out of trouble, because I'll know if you don't." },
     { id = "g_post", text = "Night Watch. Keep to the lit streets, and you'll be fine." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Stay safe out there; the woods are worse than they look." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. Stay safe out there; the woods are worse than they look." },
     { id = "g_ring", when = { questActive = TODO_QUEST("A Daughter's Love") }, text = "Please take it to him. I've wanted to for years, and I never could." },
     { id = "g_after", when = { questDone = TODO_QUEST("A Daughter's Love") }, text = "I sleep a little better now. I didn't think I would." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}. I'm glad you came back from wherever it was; not everyone does." },

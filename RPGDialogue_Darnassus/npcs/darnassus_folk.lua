@@ -315,7 +315,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Silvaria, and I teach your companions what they're ready to learn. A beast can learn as much as a student, if you're patient, and much more if you're kind." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and your companion with you. Let's see what it's ready for, and what you're ready to let it do." },
+          text = "You've brought your companion with you, hunter. Let's see what it's ready for, and what you're ready to let it do." },
       },
       again = {
         { id = "h_again", text = "Your companion is listening too, you know. Ask." },
@@ -597,7 +597,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! You've no idea how nice it is to see a fellow student of the arcane in a city that thinks we're one step from a satyr." },
+      text = "You've no idea how nice it is to see a fellow student of the arcane in a city that thinks we're one step from a satyr." },
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "Another human! Where are you from? I'm Stormwind born, though I've been here long enough that I've started to sleep through the day." },
   },
@@ -646,9 +646,9 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Elissa Dumas. I teach mages to open a portal to Darnassus, which is a useful thing to know and a difficult thing to learn. If you're not a mage, I'm afraid I can't do much for you except talk." },
         { id = "h_mage_low", when = { class = "MAGE", maxLevel = 39 },
-          text = "A mage, but a young one. Come back when you've more power in your hands, and I'll teach you to fold the world between here and wherever you're standing." },
+          text = "You're a mage, but a young one. Come back when you've more power in your hands, and I'll teach you to fold the world between here and wherever you're standing." },
         { id = "h_mage", when = { class = "MAGE", minLevel = 40 },
-          text = "A mage, and seasoned enough. Portals are a matter of precision, so if your mind wanders while you cast, you'll end up somewhere you'd rather not." },
+          text = "You're seasoned enough now, mage. Portals are a matter of precision, so if your mind wanders while you cast, you'll end up somewhere you'd rather not." },
       },
       again = {
         { id = "h_again", text = "Is there anything else? Ask it quietly, if you would." },

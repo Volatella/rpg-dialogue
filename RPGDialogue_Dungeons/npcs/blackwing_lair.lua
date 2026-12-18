@@ -199,7 +199,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc of Thrall's tame little Horde. Rend's warriors were your blood once, and they serve me gladly." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, I see. You fancy yourself a scholar of power, so you will appreciate the elegance of my work." },
+      text = "You fancy yourself a scholar of power, mage, so you will appreciate the elegance of my work." },
   },
 
   start = "hello",

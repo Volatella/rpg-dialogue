@@ -22,7 +22,7 @@ P:NPC {
   },
   notice = {
     { id = "n_mage", cat = "kin", when = { class = "MAGE" },
-      text = "A mage! Please don't do anything clever in front of Gil, or I shall hear about nothing else until supper." },
+      text = "Please don't do anything clever in front of Gil, or I shall hear about nothing else until supper." },
   },
   start = "hello",
   nodes = {

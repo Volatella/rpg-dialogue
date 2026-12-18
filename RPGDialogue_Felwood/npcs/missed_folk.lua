@@ -27,7 +27,7 @@ P:NPC {
     { id = "n_1", cat = "craft", when = { profession = "Herbalism" },
       text = "You gather, and you have been gathering here, for I can smell the taint on your hands. Wash them in the moonwell before you eat anything." },
     { id = "n_2", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Then you feel it as we do, how the trees are still alive under the sickness, and still asking for help." },
+      text = "You are one of the Circle, so you feel it as we do, how the trees are still alive under the sickness, and still asking for help." },
   },
   start = "hello",
   nodes = {
@@ -424,7 +424,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Nalesette Wildbringer. I keep the stables here and look after the hunters' companions, and I mend what Felwood does to them, which is the larger part of my work in these days." },
-        { id = "hello_2", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Then your beast comes first and you second, as is proper. Bring it here, and let us see what it has learned and what it has suffered." },
+        { id = "hello_2", when = { class = "HUNTER", faction = "Alliance" }, text = "Your companion's paws are muddy, hunter, so your beast comes first and you second, as is proper. Bring it here, and let us see what it has learned and what it has suffered." },
       },
       again = {
         { id = "hello_again1", text = "My owl is settled, so I may listen." },

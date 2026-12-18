@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Good. Keep your voice down, but I'm glad you're here." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak softly and stand back from me; the wolves have keener ears than you'd think." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Hsst, it's you. Speak softly and stand back from me; the wolves have keener ears than you'd think." },
     { id = "g_quiet", when = { ["not"] = { questDone = TODO_QUEST("Pyrewood Ambush") } }, text = "Keep your voice down. The Council could walk through that door any moment." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to Pyrewood on purpose. Either you're brave, or you've come to help me finish the job." },
     { id = "g_ready", when = { questActive = TODO_QUEST("Pyrewood Ambush") }, text = "Be ready. They come in waves, and the Lord Mayor always arrives last, as if he were too important to die early." },

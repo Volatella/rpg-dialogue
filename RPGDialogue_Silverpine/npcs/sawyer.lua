@@ -147,7 +147,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Abigail Sawyer, bowyer to the Sepulcher. The deathstalkers need something that kills quietly at a distance, and a bow is quieter than any gun the goblins ever sold." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, and not a moment too soon, because I've a rack of good bows going to waste on deathguards who hold them like brooms. Tell me what you're hunting, and I'll tell you what you need." },
+          text = "You're a real hunter, and not a moment too soon. Tell me what you're hunting, and I'll tell you what you need." },
         { id = "h_warrior", when = { class = { "WARRIOR", "ROGUE" } },
           text = "You'll want something to throw at the worgen before they reach you, I expect, and I'd say that's wise. Even a fighter should be able to put an arrow in a wolf's eye." },
         { id = "h_tauren", when = { race = "Tauren" },

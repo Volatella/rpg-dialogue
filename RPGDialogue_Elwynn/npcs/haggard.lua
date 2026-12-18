@@ -151,7 +151,7 @@ P:NPC {
           text = "Dughan's finally got Hogger's claw on his wall, and they say it was you who brought it in. I chased that gnoll for two summers when I was younger and never got near him, so you've my respect for it." },
 
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest? My eyes aren't what they were, but I know the smell of incense, so sit down; you're the first one up here in a month who isn't swearing." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. I served beside a few of your sort in the Second War, and they were the only ones who didn't sing on the march." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, eh? I served beside a few of your sort in the Second War, and they were the only ones who didn't sing on the march." },
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Dead-Tooth Jack") } }, text = "I'm Haggard, and I ran the Stormwind Guard once, back when I could read a duty roster. Now I sit here and listen to the loggers swear, and lately I can't even keep hold of my own badge." },
         { id = "h_jack_before", when = { questBefore = TODO_QUEST("Dead-Tooth Jack") },
           text = "A fellow came up the path in the dark wearing a Stormwind tabard. I took him for Marshal Dughan and handed him my old badge. A lifetime in uniform, and I fell for that." },
@@ -174,12 +174,12 @@ P:NPC {
           text = "I can't see you, but I can't hear you either, which tells me plenty. You're one of the quiet ones, aren't you?" },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "There's a hum in the air when you're near, like a hive. That'll be a mage, then, or else my ears are going the way of my eyes." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. We had a few in the Guard, back when, for tracking deserters and gnolls. Handy folk, and quiet." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You've a hunter's look. We had a few in the Guard, back when, for tracking deserters and gnolls. Handy folk, and quiet." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf, by the sound of you, or rather by the lack of it. You walk quieter than any soldier I ever commanded." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I can't see well any more, but I can smell sulphur on you, and I've smelled it before." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Sulphur, and close. I know a warlock when one stands on my step, blind or not, so say what you want and keep your creature off my porch." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Ah, it's you, sulphur and all. I'll grant you've never brought trouble to my door, though I keep my cane handy anyway." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, I hear, by the step. I ran the Stormwind Guard once, and I fought orc shamans in the Second War. Forgive an old man if he's wary." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You walk like a shaman, I hear it in the step. I ran the Stormwind Guard once, and I fought orc shamans in the Second War. Forgive an old man if he's wary." },
       },
       again = {
         { id = "h_again", text = "If you're still there, speak up, will you, because my ears are the last good part of me." },

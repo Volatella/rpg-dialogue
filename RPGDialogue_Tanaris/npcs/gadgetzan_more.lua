@@ -185,10 +185,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still with all your fingers! Good, pal, because you're one of the few customers I'd hate to lose." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still with all your fingers! Good, pal, because you're one of the few customers I'd hate to lose." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Touch nothing, pal, and I mean nothing, because I've had enough trouble out of you already." },
     { id = "g_default", text = "Welcome to the Gizmorium, pal. Touch nothing that's ticking, and if it's not ticking, still don't touch it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still got all your fingers? Good, keep it that way, it's bad for business when customers lose 'em in my shop." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, pal. Still got all your fingers? Good, keep it that way, it's bad for business when customers lose 'em in my shop." },
     { id = "g_booster", when = { questActive = TODO_QUEST("Safety First") }, text = "That's Razzeric the racer's booster in your bag, isn't it? Hand it over carefully, pal, like it's an egg made of fire." },
     { id = "g_away", when = { away = 21 }, text = "Gone {away}, and Razzeric's still alive, against every engineering principle I know." },
   },
@@ -199,7 +199,7 @@ P:NPC {
     { id = "n_b1", cat = "race", when = { race = "Gnome" },
       text = "A gnome, and looking at my fuses like you could do better. Maybe you could, pal, but mine have never once gone off in the box." },
     { id = "n_b2", cat = "class", when = { class = "MAGE" },
-      text = "A mage, huh? Do me a favor and keep the sparks in your sleeves, because this whole shop is one big fuse." },
+      text = "Do me a favor and keep the sparks in your sleeves, because this whole shop is one big fuse." },
   },
 
   start = "hello",
@@ -1453,7 +1453,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you again, pal! At least one person in this family's life turns out reliable, and I'm glad it's you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. If you're not here about Ribbly or money, pal, then I've got no time to waste on ya." },
     { id = "g_default", text = "You're not here about Ribbly, are ya? If he owes you money too, pal, get in line, and the line starts in Booty Bay." },
-    { id = "g_2", when = { metBefore = true }, text = "You again! Any news? No? Then you're about as much use as my brother, though you smell better." },
+    { id = "g_2", when = { metBefore = true }, text = "Hey, you're back! Any news? No? Then you're about as much use as my brother, though you smell better." },
     { id = "g_3", when = { questActive = TODO_QUEST("Yuka Screwspigot") }, text = "Why are ya still standing in Tanaris? My sister's at Flame Crest in the Burning Steppes, pal, and she ain't getting any more patient." },
     { id = "g_4", when = { questDone = TODO_QUEST("Ribbly Screwspigot") }, text = "So it's done, then. Well, the family's books are balanced, and I guess that's what he'd have wanted, if he'd ever wanted anything sensible." },
   },

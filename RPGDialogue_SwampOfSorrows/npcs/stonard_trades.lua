@@ -108,7 +108,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I'm Hekkru, and I keep the stables for Stonard. If you've a beast that needs rest, I'll keep it dry and fed while you go and get yourself bitten by something." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter, good, because you'll understand why I don't let anyone else feed the beasts. Do you need one stabled, or one brought out?" },
+          text = "Good, a hunter. Do you need one stabled, or one brought out?" },
         { id = "h_pet", when = { pet = { type = "Beast" } },
           text = "That {pet} of yours has the look of a beast that's been dragged through every bog between here and the Blasted Lands. I'll look after it, if you want it looked after." },
         { id = "h_tauren", when = { race = "Tauren" },
@@ -332,7 +332,7 @@ P:NPC {
         { id = "h_alch", when = { profession = "Alchemy" },
           text = "An alchemist, and a working one by the look of you, so you'll know that the swamp air ruins anything that isn't stoppered. I keep the stoppers tight, so what do you need?" },
         { id = "h_lock", when = { class = "WARLOCK" },
-          text = "A warlock, and I can see you eyeing the dark bottles, but those are for Rogvar's work and not for whatever you're summoning. The ordinary vials are on the left." },
+          text = "You're a warlock, and I can see you eyeing the dark bottles, but those are for Rogvar's work and not for whatever you're summoning. The ordinary vials are on the left." },
       },
       again = {
         { id = "h_again", text = "Carefully, now. Nothing on these shelves likes to be rushed." },

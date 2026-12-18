@@ -14,7 +14,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to Dustwind Gulch, and you've learned the whelps' ways, I see. Sit by my fire, friend, and I'll show you a hide worth seeing." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll teach you, because the craft is older than my dislike, but I've no warmth to spare for you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more hides? I'll teach you, because the craft is older than my dislike, but I've no warmth to spare for you." },
     { id = "g_default", text = "You walked a long way into dragon country, stranger, so either you are lost or you want to learn something worth the walk." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and with all your limbs. The whelps must be getting slow, or you are getting quick." },
   },

@@ -63,16 +63,16 @@ P:NPC {
           text = "Another Darkspear. Tan'jani, our headhunter, will want to talk spears with you, so let him, then come to me for real work." },
         { id = "h_forsaken", when = { race = "Scourge" },
           text = "The Forsaken, here. The Hammer worships death and darkness too, so you'll forgive the grunts if they watch you closely until you have killed a few cultists in front of them." },
-        { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior. Good, because Krol'dok is full of ogres who think they are hard to kill, and I want someone who will prove them wrong." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter. Neza Bloodsnout, our huntress, will want to size you up, so stand still for it, because I trust Neza's measure more than my own." },
+        { id = "h_warcl", when = { class = "WARRIOR" }, text = "You carry a warrior's weapon. Good, because Krol'dok is full of ogres who think they are hard to kill, and I want someone who will prove them wrong." },
+        { id = "h_huntcl", when = { class = "HUNTER" }, text = "You keep a beast, hunter. Neza Bloodsnout, our huntress, will want to size you up, so stand still for it, because I trust Neza's measure more than my own." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You came up quiet. One human assassin broke the old Horde's siege of Farholde that way, twenty years ago, so I don't laugh at knives in the dark." },
-        { id = "h_hpriest", when = { class = "PRIEST" }, text = "A priest. The cultists pray too, and their prayers bleed, so show me what yours can do." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage. The cultists hold a human tower in Sunnyglade and do things with it at night, and I would like it burned by someone who understands what burns." },
+        { id = "h_hpriest", when = { class = "PRIEST" }, text = "You pray, priest. The cultists pray too, and their prayers bleed, so show me what yours can do." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "You command fire, mage. The cultists hold a human tower in Sunnyglade and do things with it at night, and I would like it burned by someone who understands what burns." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I know your kind. Gul'dan's warlocks poured demon blood down our throats and called it strength, and the Twilight's Hammer grew from that same poison. Say what you want, and say it quickly." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. You fight the Hammer like an orc of the true Horde, and I have stopped looking for the demon in your eyes. Speak." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Back among us, warlock. You fight the Hammer like an orc of the true Horde, and I have stopped looking for the demon in your eyes. Speak." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I smell the old sickness on you. The Horde has made use of your kind before, and paid for it, so keep that demon on a short chain in my hall." },
         { id = "h_shamcl", when = { class = "SHAMAN" }, text = "A shaman. The spirits along this river are angry, and I would know whether they are angry at the Hammer or at us." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. The glades round Sunnyglade are sick with the Hammer's work, and I'm told your kind feels that like a wound." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "You walk with Cenarius, druid. The glades round Sunnyglade are sick with the Hammer's work, and I'm told your kind feels that like a wound." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Twilight", min = 40 } },
           text = "The scouts on the ridge say the Twilight camps are thinning, and the bodies have your marks on them. Keep at it, and Krol'dok will have to come out to us." },
         -- Opinion pass: word from elsewhere in Rog'mar.
@@ -490,7 +490,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and your beast stands well. I'll judge you by how it eats and sleeps, because a pet always tells the truth about its master." },
+      text = "You're a hunter, and your beast stands well. I'll judge you by how it eats and sleeps, because a pet always tells the truth about its master." },
     { id = "n_pet", cat = "pet", when = { pet = { named = true } },
       text = "That's {pet}, is it? A good name, and a better animal, from the look of its feet." },
   },
@@ -550,10 +550,10 @@ P:NPC {
           text = "A tauren, so you've hunted kodo on the plains. Then you'll know that a beast this size wants patience more than arrows." },
         { id = "h_troll", when = { race = "Troll" },
           text = "Another troll. If Tan'jani, our spear-thrower, sent you to prove spears are better than arrows, you can tell him I said no." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue, and you'll have your own poisons, no doubt. Show me yours sometime and I'll show you mine, and we'll see whose kills quicker." },
-        { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior. You'll want to stand in front and hit things, and I'll want to stand behind you and shoot them, so we'll get along." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "You smell of poison. Show me yours sometime and I'll show you mine, and we'll see whose kills quicker." },
+        { id = "h_warcl", when = { class = "WARRIOR" }, text = "You carry a warrior's blade. You'll want to stand in front and hit things, and I'll want to stand behind you and shoot them, so we'll get along." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Keep that little horned thing of yours away from my traps; the last one sprang three of them and laughed the whole time." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. If you go about on four legs out there, wear something bright, or I'll mistake you for supper." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "You wear fur sometimes, druid. If you go about on four legs out there, wear something bright, or I'll mistake you for supper." },
       },
       again = {
         { id = "h_again", text = "The light's good, so make use of it." },
@@ -763,8 +763,8 @@ P:NPC {
         { id = "h_forsaken", when = { race = "Scourge" },
           text = "A dead one walkin'. I seen de headhunters' juju make worse den you, so don't ya worry, Tan'jani don't scare easy." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Sneaky! Ya walk like a headhunter already, mon, so all ya need is a spear." },
-        { id = "h_shamcl", when = { class = "SHAMAN" }, text = "A shaman, eh? Ask de spirits to make my spears fly straight, and I give ya de first one." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! Ya could set my spears on fire, mon, and den I really be stickin' 'em good." },
+        { id = "h_shamcl", when = { class = "SHAMAN" }, text = "Ya be talkin' to spirits, eh? Ask de spirits to make my spears fly straight, and I give ya de first one." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "Ya got de look of a magic-slinger! Ya could set my spears on fire, mon, and den I really be stickin' 'em good." },
       },
       again = {
         { id = "h_again", text = "Quick, mon, de spears be gettin' lonely without Tan'jani." },
@@ -896,16 +896,16 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the fire's still hot. Come stand by it; I don't offer that to many." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've iron on the fire and no patience to spare, so out with it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the forge? I've iron on the fire and no patience to spare, so out with it." },
     { id = "g_default", text = "Mind the sparks. What do you need?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The fire's still hot, so talk." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, are you? The fire's still hot, so talk." },
   },
 
   notice = {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "Look at that armor. Whatever hit you didn't like you much, so put it on the bench and let me see what's left." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, so you'll be back here every week with dented plate. I'll start heating the iron now." },
+      text = "You're a fighter, so you'll be back here every week with dented plate. I'll start heating the iron now." },
   },
 
   start = "hello",

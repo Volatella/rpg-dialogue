@@ -23,13 +23,13 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I flew against the Horde's warlocks in the Second War, an' I've no' forgotten. What d'ye want?" },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "Ye've flown against the Vilebranch an' brought nothin' foul back wi' ye. I'll drink wi' ye, but I'll no' sit wi' my back tae ye." },
     { id = "g_default", text = "Another face at the Peak. If ye're here tae fight trolls, ye're welcome, an' if ye're here tae sightsee, ye're in the way." },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior, by the look o' that shield! Good, we've trolls enough for everyone." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "Ye're a warrior, by the look o' that shield! Good, we've trolls enough for everyone." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? How many trolls this time? Round up, I won't check." },
   },
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Good, for ye can drop a troll before he throws, an' that's the only kind o' troll I've any use for." },
+      text = "A hunter? Good, for ye can drop a troll before he throws, an' that's the only kind o' troll I've any use for." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "An Ironforge dwarf, on foot as usual. We'll have ye in a saddle before ye leave, an' ye'll never look at a ram again." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },
@@ -206,7 +206,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I saw ye comin' a mile off, an' for once I was glad o' it. Come up, then." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I saw ye comin', an' I'd have been happier if ye'd turned round. What d'ye want?" },
     { id = "g_default", text = "I saw ye comin' up the path a good while ago, so don't look so surprised. What d'ye want?" },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Ye've got the eyes for it, I'll give ye that, though mine are better." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Hunter, ye've got the eyes for it, I'll give ye that, though mine are better." },
     { id = "g_back", when = { metBefore = true }, text = "Ye again. I watched ye fly in this time; ye sit a gryphon like a sack o' grain." },
   },
 

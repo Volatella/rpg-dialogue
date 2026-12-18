@@ -16,7 +16,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to my forge, and I am not sorry to see it. Stand by the quench and talk, {class}, while the metal rests." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I am mid-heat and I do not stop for those who have given me no reason to, so be quick about it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, I am mid-heat, and I do not stop for those who have given me no reason to, so be quick about it." },
     { id = "g_default", text = "Stand clear of the quench, {class}. I am Okothos Ironrager, and I do not stop a heat to make talk." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Show me your hands, and I will know whether you have been working or only wandering." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "You have a smith's burns on your forearms. Good, because then you and I have something to speak about." },
@@ -348,7 +348,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Talk while I work, friend. I like the company, and this plate won't finish itself." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Talk if you must, {class}. I'll keep hammering, and I won't be listening very closely." },
     { id = "g_default", text = "Talk while I work, {class}, because this plate will not wait and neither will the grunt who ordered it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Hand me those tongs if you mean to stand there." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you. Hand me those tongs if you mean to stand there." },
   },
   notice = {
     { id = "n_smith", cat = "profession", when = { profession = "Blacksmithing" },
@@ -626,7 +626,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back! Come and see, I made an axe yesterday that sings when you swing it, and I saved it to show you first." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand back from the anvil, because Ug'thok is swinging the big hammer, and today he does not much mind where it lands." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ug'thok remembers you! Stand back from the anvil, because Ug'thok is swinging the big hammer, and today he does not much mind where it lands." },
     { id = "g_default", text = "Ho, {class}! Ug'thok, apprentice smith. Stand back a pace, because I am swinging the big hammer today." },
     { id = "g_back", when = { metBefore = true }, text = "You are back! Come and look at this edge, and tell me it is not the best you have seen." },
   },

@@ -34,7 +34,7 @@ P:NPC {
     { id = "n_warlock", cat = "warlock", when = { class = "WARLOCK", race = "Orc" },
       text = "An orc who still keeps demons. The Burning Blade wore your face too, and they still hide in the caves of Durotar with theirs." },
     { id = "n_hunter", cat = "hunter", when = { class = "HUNTER" },
-      text = "A hunter. Tell me you take only what you need, and tell me true, because the goblins never learned how." },
+      text = "Tell me, hunter, that you take only what you need, and tell me true, because the goblins never learned how." },
   },
 
   start = "hello",

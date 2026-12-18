@@ -109,7 +109,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! I've no bows for you, I expect, but you're welcome to sit while I work, and you can tell me if my language offends." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Oh, you're a priest! I've no bows for you, I expect, but you're welcome to sit while I work, and you can tell me if my language offends." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin in my shop! You'll not want a bow, I know, but I'll show you anyway, because I'm proud of them." },
         { id = "h_default", text = "I'm Rallic Finn, the bowyer here. The loggers bring me the straight-grained pieces they can't sell to Stormwind, and I turn them into bows and arrows for the camp and anyone passing through." },
         { id = "h_nelf", when = { race = "NightElf" }, text = "One of the kaldorei, at my bench! Your people made bows before mine had learned to sharpen a stick, so I'll take any criticism you care to give and try not to sulk about it." },
@@ -312,19 +312,19 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! I carry candles and I carry linen, and I'll sell you both at a fair price, which is a high price, because of the road." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You'll want oil for that plate, and I've plenty, counted, and I'll not ask what you've been smiting." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Good day, priest. I carry candles and I carry linen, and I'll sell you both at a fair price, which is a high price, because of the road." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, you'll want oil for that plate, and I've plenty, counted, and I'll not ask what you've been smiting." },
         { id = "h_default", text = "I'm Drake Lindgren, and I sell general and trade supplies. Everything in this house came up the road from Stormwind on a cart, so if you think the prices are high, blame the road." },
         { id = "h_gnome", when = { race = "Gnome" }, text = "A gnome! I've nothing clever in stock, I'm afraid, but there's plenty of plain flux and thread if you're building something that won't explode." },
         { id = "h_rogue", when = { class = "ROGUE" }, text = "Throwing knives are on the left, and I've counted them, so you know. It's nothing personal; I count everything." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage, and you'll be wanting reagents, I suppose. I carry a few, but the tower charges less, which is the one thing I'll never say in front of a customer." },
+          text = "Reagents for the mage, I suppose. I carry a few, but the tower charges less, which is the one thing I'll never say in front of a customer." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "I know what you are, and I'll tell you now that I don't carry anything your trade needs." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You'll want a whetstone and some linen, and I've both, counted twice." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Arrows are on the right, shot on the left, and before you ask, I've counted those too." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Warrior, you'll want a whetstone and some linen, and I've both, counted twice." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter? Arrows are on the right, shot on the left, and before you ask, I've counted those too." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "Kaldorei, and a long way from the sea you crossed. I've never sold to one of your people before, so tell me what a druid runs short of and I'll see if the cart brings it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Totems need carrying, and I've packs for that. Buy something and we'll get along famously." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, then. Totems need carrying, and I've packs for that. Buy something and we'll get along famously." },
       },
       again = {
         { id = "h_again", text = "Walk with me; this cart wants unloading before dark." },
@@ -407,10 +407,10 @@ P:NPC {
     third = "{name} met Terry Palin, a cheerful lumberjack at the Eastvale mill.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Come and stand by the mill; you're better company than the sawdust." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's my favourite visitor! Come and stand by the mill; you're better company than the sawdust." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Say what you need, and don't keep an honest man from his work." },
     { id = "g_default", text = "Mind the sawdust, friend; it gets everywhere and never comes out." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Come to watch an honest man work, or to keep him from it?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the lumber camp! Come to watch an honest man work, or to keep him from it?" },
   },
   notice = {
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
@@ -508,8 +508,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Say a word for my back, would you? It's past saving, but a word can't hurt." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You've the arms for an axe, friend, though I suppose you'd rather swing at something that swings back." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Priest, a favour! Say a word for my back, would you? It's past saving, but a word can't hurt." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, eh? You've the arms for an axe, friend, though I suppose you'd rather swing at something that swings back." },
         { id = "h_default", text = "Terry Palin, and before you ask, yes, I've been cutting trees since I could lift an axe. This mill turns Elwynn's oaks into beams for Stormwind, and I turn my back into knots doing it." },
         { id = "h_bundle", when = { questActive = TODO_QUEST("A Bundle of Trouble") }, text = "Out gathering the bundles we left in the woods? Bless you, because I'm not going back for them with the bears out there, and Raelen knows it." },
         { id = "h_warrior", when = { class = "WARRIOR" }, text = "You've shoulders for this work, friend. If you ever tire of the sword, Raelen pays every week and the bears only bite now and then." },
@@ -518,10 +518,10 @@ P:NPC {
           text = "You came in so quiet I nearly put my axe through you thinking you were a stump. Make a noise next time, will you?" },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "There's a chill come in with you that I don't like, and it's not the weather. Keep your distance from the mill, if you would." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Are you here for the bears? Say you're here for the bears, because I've a stack of bundles out in the woods with my name on them." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, are you? Are you here for the bears? Say you're here for the bears, because I've a stack of bundles out in the woods with my name on them." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf in a logging camp, and I can see by your face what you think of all these stumps. I'll not argue, but I'll tell you I leave the young ones standing." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. Don't set any fires near my timber, because I've worked too hard on those beams to watch them go up in a flash." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can your spirits make the supervisor smile? Because nothing else has worked." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A word, mage. Don't set any fires near my timber, because I've worked too hard on those beams to watch them go up in a flash." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, tell me something. Can your spirits make the supervisor smile? Because nothing else has worked." },
       },
       again = {
         { id = "h_again", text = "I'm meant to be stacking, so ask quickly." },

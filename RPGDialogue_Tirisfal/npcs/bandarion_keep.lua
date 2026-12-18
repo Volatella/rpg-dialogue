@@ -405,7 +405,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome home, friend, and welcome back! The gate still sticks, but the murlocs have learned to fear your name." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Watch the gate, because it sticks, and watch the murlocs, because I won't be watching them for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At the gate again? Watch it, because it sticks, and watch the murlocs, because I won't be watching them for you." },
     { id = "g_default", text = "Welcome home, friend. Watch the gate; it sticks." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and in one piece. That's more than the murlocs can say." },
     { id = "g_murloc", when = { questActive = TODO_QUEST("Murlocs at the Gates") }, text = "These murlocs just don't quit, do they? Keep at it." },
@@ -628,7 +628,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll admit I'm glad of it. I've counted the crates twice, and they're fuller because of you." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you're carrying lumber, I've nothing to give you and no time to talk." },
     { id = "g_default", text = "Mind the crates. They're the only thing standing between us and starving, and I've counted them twice." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Unless you're carrying lumber, I'm afraid I've nothing to give you." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the camp? Unless you're carrying lumber, I'm afraid I've nothing to give you." },
     { id = "g_repairs", when = { questActive = TODO_QUEST("Making Repairs") }, text = "I need twelve pieces of good lumber from the root cellar in Shadowvale. I'll be here counting what we haven't got." },
   },
 
@@ -1048,7 +1048,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}! I'm always glad to see you, and the Light is glad as well, I think. I owe you more than I can repay." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Light's on my side, whatever you think of me, so say your piece and let me be on my way." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come to judge me again, have you? The Light's on my side, whatever you think of me, so say your piece and let me be on my way." },
     { id = "g_default", text = "Light bless you for finding me." },
     { id = "g_active", when = { questActive = TODO_QUEST("Seeking Refuge") }, text = "Prepare yourself; they'll see us from the road." },
     { id = "g_done", when = { questDone = TODO_QUEST("Seeking Refuge") }, text = "{name}! I owe you my unlife, and I haven't forgotten it." },
@@ -1256,7 +1256,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, recruit, and standing straighter than last time. Good. Maybe I'll tell you how I got my name someday." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand straight, recruit, and don't ask me any questions, because I'm in no mood to answer them." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Fall in, recruit, and stand straight, and don't ask me any questions, because I'm in no mood to answer them." },
     { id = "g_default", text = "Why do they call me the Breaker? Trust me, you don't want to know." },
     { id = "g_back", when = { metBefore = true }, text = "Still standing, recruit? Good. Stand straighter." },
     { id = "g_active", when = { questActive = TODO_QUEST("As Above, So Below") }, text = "Bring me glowing bones, recruit, not dull ones and not nice ones, glowing ones." },
@@ -1492,7 +1492,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and only a little broken this time. Bring it over, and I'll find a decent bit of salvage to mend it with." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Put it on the anvil and stand back, because I've no stories for you today, nor jokes either." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph. Put it on the anvil and stand back, because I've no stories for you today, nor jokes either." },
     { id = "g_default", text = "Need something mended, or something new? It's all salvage either way." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Let's see what you've broken this time." },
     { id = "g_fpal", when = { class = "PALADIN", race = "Scourge" }, text = "Another of Danitha's knights. Stand still and let me look at your straps, because I'll wager nobody has since you left Deathknell." },
@@ -1660,9 +1660,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. Walk with me to the tower, if you like; it's a long way, and better shared with a friend." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The road's quiet, and I'd prefer it stayed that way, so say what you need and let me be." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "On my road again? It's quiet, and I'd prefer it stayed that way, so say what you need and let me be." },
     { id = "g_default", text = "The road's quiet for now, though it rarely stays that way." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Walk with me a bit, if you like; I've a long way to the tower." },
+    { id = "g_back", when = { metBefore = true }, text = "Good to see you again. Walk with me a bit, if you like; I've a long way to the tower." },
   },
 
   notice = {
@@ -1848,7 +1848,7 @@ P:NPC {
     { id = "n_paladin", cat = "paladin", when = { class = "PALADIN", race = "Scourge" },
       text = "You're one of them, aren't you? Sorry, I don't mean it like that. I'm still getting used to it, that's all." },
     { id = "n_priest", cat = "light", when = { class = "PRIEST", race = "Scourge" },
-      text = "A priest. Your lot sent me away when I asked for help, you know, though I don't suppose it was you personally." },
+      text = "Priest, eh? Your lot sent me away when I asked for help, you know, though I don't suppose it was you personally." },
   },
 
   start = "hello",
@@ -2053,7 +2053,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and you've wiped your boots without my asking. The old keep likes you, I think, and so do I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Wipe your boots, keep off the north stairs, and try not to track anything in that I'll have to sweep." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, and in those boots? Wipe them, keep off the north stairs, and try not to track anything in that I'll have to sweep." },
     { id = "g_default", text = "Mind the north stairs; they're older than I am, and I'm dead." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Wipe your boots, if you would; I've just swept." },
     { id = "g_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "Oh! A guest with a pulse. Do mind your head on the lintels, because the keep was built for men of Lordaeron and nobody thought to allow for horns or tusks." },
@@ -2215,8 +2215,8 @@ P:NPC {
     third = "{name} spoke with one of the Forsaken paladins who guard the walls of Bandarion Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. The Light's dead keep a watch on every stranger here, but they've stopped watching you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The walls are still standing, and so am I, so state your business and be about it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. The Light's dead keep a watch on every stranger here, but they've stopped watching you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the keep? The walls are still standing, and so am I, so state your business and be about it." },
     { id = "g_default", text = "Walk in the Light, or at least walk carefully. This keep is held by the Light's own dead, and we keep a sharp watch." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The walls are still standing, if that was your question." },
     { id = "g_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "A {g:brother|sister} of the order, risen like the rest of us. The Light welcomes you home, whatever the Apothecaries mutter." },

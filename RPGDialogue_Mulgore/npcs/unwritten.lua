@@ -348,7 +348,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, there be my favourite shooter! Step up, mon, and show dese tauren what a real good eye looks like." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, mon. De targets be there, de price be the same, so shoot or step aside for somebody else." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, de shooter come back, mon. De targets be there, de price be the same, so shoot or step aside for somebody else." },
     { id = "g_default", text = "Step up, step up, mon! The Faire be in town, and Rinling wants to see you smile." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, mon! You got a good eye, or you just like losin' to targets?" },
   },
@@ -1618,7 +1618,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ho, friend! You came at a good time. Nothing's tried to eat me, and you're here to boast to!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ho, {class}. Nothing's tried to eat me today. I'd like to keep it that way, so mind yourself." },
     { id = "g_default", text = "Ho, {class}! You came to Bloodhoof at a good time; nothing has tried to eat anyone all morning." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Have you come to hear about my stomp? Everyone does, sooner or later." },
+    { id = "g_back", when = { metBefore = true }, text = "Ho, it's you! Have you come to hear about my stomp? Everyone does, sooner or later." },
   },
   notice = {
     { id = "n_tauren", cat = "race", when = { race = "Tauren" }, text = "Another young one from the village, out seeing the world. I will catch you up soon, you watch." },

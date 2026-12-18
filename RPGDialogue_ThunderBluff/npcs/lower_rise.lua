@@ -585,7 +585,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, young one, and you still listen. That's rare enough that I'll tell you another story of the Stonespire, if you'll sit." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll tell you nothing about the past if you mean to tell me to forget it, so say your piece and go." },
     { id = "g_hi", text = "Hm. Another young one who'll tell me to let go of the past, as if the land forgets." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Well, you're still listening, and the young rarely sit still for an old one's stories." },
+    { id = "g_back", when = { metBefore = true }, text = "Here for another story, then? Well, you're still listening, and the young rarely sit still for an old one's stories." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Vengeful Fate") }, text = "Charlga's heart, {class}. Bring it here, and I'll die easier than I've lived." },
     { id = "g_done", when = { questDone = TODO_QUEST("A Vengeful Fate") }, text = "The crone is dead, and I slept the whole night through for the first time in years. Sit down, if you like." },
   },
@@ -742,7 +742,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Show me your hands, friend, and I'll bet they've been working; you've a leatherworker's patience, I always said so." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Step over the hides, and mind where your hooves go this time; the kodo who gave them deserve better." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, careful. Step over the hides, and mind where your hooves go this time; the kodo who gave them deserve better." },
     { id = "g_hi", text = "Come in, come in, and step over the hides. They're drying, and the kodo who gave them deserve better than a careless hoof." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Let me see your hands, and I'll tell you whether you've been working." },
     { id = "g_bag", when = { questDone = TODO_QUEST("Kodo Hide Bag") }, text = "Still carrying that kodo hide bag you made? Good. The first one's always ugly and always the one you keep." },

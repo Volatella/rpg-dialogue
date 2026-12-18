@@ -48,7 +48,7 @@ P:NPC {
         { id = "h_ursal", tags = { "news" }, when = { questDone = TODO_QUEST("Ursal the Mauler") },
           text = "Ursal is dead, they tell me, and the Gnarlpine are quieter for it. I take no joy in it, for I knew their tribe when it traded honestly at our edges." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid. Then you understand what it means to me that my brothers and sisters lie dreaming beneath the earth with only me to guard them." },
+          text = "You're a druid, so you understand what it means to me that my brothers and sisters lie dreaming beneath the earth with only me to guard them." },
       },
       again = {
         { id = "h_again", text = "Plainly, please; I have no strength for riddles. What would you know?" },

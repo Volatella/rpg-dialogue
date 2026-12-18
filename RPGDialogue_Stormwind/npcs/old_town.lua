@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Pull up a stool; the regulars will mind themselves, and you're good company in a tavern full of bad." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a friendly face, and welcome. Pull up a stool; the regulars will mind themselves, and you're good company in a tavern full of bad." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, you. Sit in the corner and drink quiet, for I've not forgotten what sort you are, and neither have the regulars." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I lost my whole squad at Blackrock Spire to things your sort called up. Sit in the corner, drink, and don't talk to my regulars." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Every soldier in this tavern has a story about warlock fire, and none of them end well. Mind how you walk in here." },
@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_table", text = "Pull up a stool, if you can find one that isn't broken. Most of them are, round here." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Sit down, then; my knees won't let me stand for you." },
     { id = "g_willem_kept", when = { class = "WARRIOR", thread = { id = "war_willem", state = "resolved" } }, text = "Sit down, sit down. I read the whole list last night, every name on it, and it went easier than it has in years." },
-    { id = "g_willem_broke", when = { class = "WARRIOR", thread = { id = "war_willem", state = "soured" } }, text = "You again. Sit if you like, but don't ask me about Westfall, because I've a pen in my pocket and a short temper tonight." },
+    { id = "g_willem_broke", when = { class = "WARRIOR", thread = { id = "war_willem", state = "soured" } }, text = "Pull up a chair if you like, but don't ask me about Westfall, because I've a pen in my pocket and a short temper tonight." },
   },
 
   notice = {
@@ -119,8 +119,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Sit down and have a pint, {class}, because the Pig and Whistle could use someone to bless the ale, and nobody else here will." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! I fought beside your sort in the war, {class}, and I'll say this, they were the last ones off the field every time." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Sit down and have a pint, {class}, because the Pig and Whistle could use someone to bless the ale, and nobody else here will." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! I fought beside your sort in the war, and I'll say this, they were the last ones off the field every time." },
         { id = "h_default", key = true,
           text = "Harry Burlguard. I carried a sword for the kingdom more years than you've been alive, and now I sit here and teach the young ones how to keep breathing, usually by setting them on Bartleby, the drunk at the end of the bar. It's quieter, mostly." },
         { id = "h_training", tags = { "news" }, when = { questActive = TODO_QUEST("A Warrior's Training") },
@@ -136,15 +136,15 @@ P:NPC {
         { id = "h_haggard_done", when = { questDone = TODO_QUEST("Marshal Haggard") },
           text = "Haggard looked after you, then? He's kept more spare swords than any man I know, and I'm glad one of them found its way to you." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue, is it? I fought beside a few of your sort in the Second War, and they were always somewhere else when the charge came, though they always turned up when it mattered." },
+          text = "I fought beside a few of your sort in the Second War, and they were always somewhere else when the charge came, though they always turned up when it mattered." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage in the Pig and Whistle, and you're not here for the ale, I'll wager. Sit down anyway; you look like you could use a stool that doesn't float." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. We had a few of your sort scouting for us in the Second War, and each of 'em saved my company at least once." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in the Pig and Whistle! We never had your sort in the Second War, more's the pity, because a bear on the flank would've done wonders for morale." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've the Lamb's cellar on your boots, in the Pig and Whistle. Sit down where the regulars can see you, or they'll start a fight just to find out what you are." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock in the Pig and Whistle, bold as you like. I fought your kind's demons in the Second War, so keep yours outside and keep your voice down." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You again. You've never once started trouble in here, so sit down, though I'll keep my eye on you all the same." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Sit down, I've a regular here who'll test your mettle. You've never fought a shaman, have you, Bartleby? Well, there's a first time for everything." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Evening. You've never once started trouble in here, so sit down, though I'll keep my eye on you all the same." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down, I've a regular here who'll test your mettle. You've never fought a shaman, have you, Bartleby? Well, there's a first time for everything." },
       },
       again = {
         { id = "h_again", text = "I've half a pint left and all evening, so ask away." },
@@ -442,8 +442,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Come to tell me to put the mug down, have you? Well, you'll have to pray harder than that." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You want my mug? Come and take it, shiny, and we'll see whose Light's brighter." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Come to tell me to put the mug down, have you? Well, you'll have to pray harder than that." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You want my mug? Come and take it, shiny, and we'll see whose Light's brighter." },
         { id = "h_default", key = true,
           text = "Bartleby's the name, and this is my mug, and this is my stool, and that's my end of the bar. Anybody who wants any of the three can try taking them." },
         { id = "h_drunk_q", tags = { "news" }, when = { questActive = TODO_QUEST("Bartleby the Drunk") },
@@ -458,11 +458,11 @@ P:NPC {
           text = "Don't even think about it; I've seen your sort eyeing my mug. Better thieves than you have tried and gone home with nothing but a sore head." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You smell like burnt hair and bad decisions, and I'd know, because I've made most of them. Keep that little beast of yours away from my ale." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, eh? Don't get any ideas about my stool. I've seen off bigger than you, though not lately, and not sober." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Don't get any ideas about my stool. I've seen off bigger than you, though not lately, and not sober." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. You'll be wanting a drink, then, after a long day squatting in a bush. Don't bring your beast near my end of the bar." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid. Don't turn into anything near my mug, because I've seen a cat drink beer and I'll not have it happen to me." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage, eh? You so much as look at my mug with a spell in mind and I'll show you what a real fight looks like." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Try and take this mug, I dare you. Spirits or no spirits, it's mine." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Don't turn into anything near my mug, because I've seen a cat drink beer and I'll not have it happen to me." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "You so much as look at my mug with a spell in mind and I'll show you what a real fight looks like." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Try and take this mug, I dare you. Spirits or no spirits, it's mine." },
       },
       again = {
         { id = "h_again", text = "What is it now? I'm busy drinking, and it's skilled work, whatever Harry tells you." },
@@ -698,7 +698,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, love! Mind the soldiers, because they'll ask you to bless their pints and then spill them on you." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Mind the soldiers, love, because they'll ask you to bless their pints and then spill them on you." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! The soldiers behave better with your lot in the room, love, so stay as long as you like." },
         { id = "h_default", text = "Elly Langston, and I run the drinks round the Pig and Whistle while Reese keeps the taps. Sit where you like, except Bartleby's stool, because he bites." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "Busy tonight, love, the soldiers are in. Shout if you need me and duck if you hear a stool." },
@@ -708,11 +708,11 @@ P:NPC {
           text = "I count the mugs when your sort comes in, love, and I count them again when you leave. Nothing personal; I do it to Bartleby too." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You're one of the Lamb's lot, aren't you? I can always tell, because you never sit with your back to the door." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Sit down, sweetheart, but not on Bartleby's stool, and not near the door, because that's where the brawls start." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Bring your beast in, sweetheart; I like a bit of fur by the fire, and Bartleby can grumble all he likes." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, love? We don't get many of your people in the Pig and Whistle, and the regulars will stare, but they stare at everyone." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Don't you dare go chilling the ale for anyone, because Reese has opinions about that and I'll be the one who hears them." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and wanting a drink, I'd guess. Ale, stout, or whatever your spirits prefer? I'll have it before you finish asking." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Sit down, sweetheart, but not on Bartleby's stool, and not near the door, because that's where the brawls start." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Bring your beast in, sweetheart; I like a bit of fur by the fire, and Bartleby can grumble all he likes." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "We don't get many of your people in the Pig and Whistle, and the regulars will stare, but they stare at everyone." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Don't you dare go chilling the ale for anyone, because Reese has opinions about that and I'll be the one who hears them." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Thirsty, shaman? I'd guess so. Ale, stout, or whatever your spirits prefer? I'll have it before you finish asking." },
       },
       again = {
         { id = "h_again", text = "Anything else, love? I've six mugs in each hand." },
@@ -806,13 +806,13 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! You've a good palate and steady hands, and I'm always glad to teach a real cook." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll teach you, since cooks are scarce, but I'll not put up with nonsense in my kitchen." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for a lesson? I'll teach you, since cooks are scarce, but I'll not put up with nonsense in my kitchen." },
     { id = "g_cook", text = "I don't get many cooks asking to learn, but I'll teach you if you're ready." },
   },
 
   notice = {
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest. You can bless the ribs if you like, but they're already the best thing in this tavern, so the Light has little to add." },
+      text = "You can bless the ribs if you like, but they're already the best thing in this tavern, so the Light has little to add." },
     { id = "n_human", cat = "kin", when = { race = "Human" },
       text = "You'll have eaten Elwynn boar, then. Most folk cook it too fast, and I'll teach you not to." },
     { id = "n_cook", cat = "craft", when = { profession = "Cooking" },
@@ -914,19 +914,19 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. Eat something, {class}, because I've watched healers faint on an empty stomach, and it's no way to save anybody." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Eat something, {class}, because I've watched healers faint on an empty stomach, and it's no way to save anybody." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Sit, eat, and don't tell me about your battles, because I've heard enough stories to last me." },
         { id = "h_default", text = "Stephen Ryback. I cook for the Pig and Whistle and teach anybody who wants to learn, which isn't many, because most folk would rather eat than learn to." },
         { id = "h_back", when = { metBefore = true }, text = "You're back. Did the last lesson take, or did you burn it?" },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You've got quick hands, and a cook notices hands. If they're as quick with a knife on an onion, I could make something of you." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! Every mage who comes in here asks whether they can cook with a fireball, and the answer's yes, once, badly." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! You'll eat like three men and complain like four, I expect, which makes you my favourite kind of customer." },
+          text = "Every mage who comes in here asks whether they can cook with a fireball, and the answer's yes, once, badly." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You'll eat like three men and complain like four, I expect, which makes you my favourite kind of customer." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Now there's someone who can bring me fresh meat instead of whatever the butcher's been hiding in his back room." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in my kitchen. Your sort don't eat much meat, I'm told, so you'll be giving my ribs a dark look, and I'll take it personally." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've the cellar's smell on you. You'll eat at the bar like everyone else, and your friend can wait outside, because I won't cook for something that doesn't have a stomach." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Sit down and eat. I'm just a cook, and you're just hungry, I'd guess." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down and eat. I'm just a cook, and you're just hungry, I'd guess." },
       },
       again = {
         { id = "h_again", text = "Mind the smoke on your way, because those ribs want me back at the grill." },
@@ -998,7 +998,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to the Protective Hide. Your hands have got better since last time, and I've a hide worth your trouble." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the drying racks, take your lesson, and then leave me to my work." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the drying racks, take your lesson, and then leave me to my work; I've hides waiting." },
     { id = "g_hide", text = "Welcome to the Protective Hide. Mind the drying racks, they've hides on them older than you." },
   },
 
@@ -1108,15 +1108,15 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest in the Protective Hide! Don't mind the smell, {class}, because the beasts are past caring and we use every scrap of them." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll want a good leather jerkin under that plate, {class}, or you'll chafe raw before you've crossed Elwynn." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest in the Protective Hide! Don't mind the smell, because the beasts are past caring and we use every scrap of them." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll want a good leather jerkin under that plate, or you'll chafe raw before you've crossed Elwynn." },
         { id = "h_default", text = "Simon Tanner. I teach leatherworking, Randal helps when he's not admiring himself, and Jillian sells the thread and the dye if you've a project of your own." },
         { id = "h_skin", when = { profession = "Skinning" }, text = "You skin, I can tell; there's always a little of the job left under a skinner's nails. Hides want working, and I can teach you how." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue, so you'll want soft leather that doesn't creak. I can teach you to make it, though I can't promise you'll sit still long enough to learn." },
+          text = "Soft leather that doesn't creak is what a rogue wants. that doesn't creak. I can teach you to make it, though I can't promise you'll sit still long enough to learn." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "There's ash on your sleeves, which makes three from the Lamb this week. Leather doesn't like fire, whatever you may have heard." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Leather's lighter than mail, and plenty of soldiers wear a jerkin underneath, so don't turn your nose up at the craft." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Leather's lighter than mail, and plenty of soldiers wear a jerkin underneath, so don't turn your nose up at the craft." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! You'll be bringing me hides, I hope, and not the ragged sort Randal keeps buying off the canal boys." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at the Protective Hide. I'll not pretend you'll like everything hanging on my walls, but I'll ask you to look at the stitching before you judge." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage, in a leatherworker's shop. You'll want a satchel for your scrolls, I'd guess, or a pair of gloves that won't scorch." },
@@ -1182,7 +1182,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and your hand's nowhere near my purse. That's either good manners or good training, and I'm glad of either." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll keep one hand on my coin and one eye on you, friend, for I've not forgotten your last visit." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Evening, friend. I'll keep one hand on my coin and one eye on you, for I've not forgotten your last visit." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "You look like the sort I should keep an eye on my purse around. Good, that means you're learning." },
     { id = "g_other", when = { ["not"] = { class = "ROGUE" } }, text = "I don't think you want anything I teach, friend. Your own trainer's elsewhere." },
   },
@@ -1281,7 +1281,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at SI:7's door. Either you're lost or someone in here needs patching, and I'd guess the second." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin at SI:7's door. I'll ask you to keep your voice down and your sense of justice in your pocket, {class}." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin at SI:7's door. I'll ask you to keep your voice down and your sense of justice in your pocket." },
         { id = "h_default", key = true,
           text = "They call me the Night Man, because I work late and I'm hard to see. I train the ones who come to SI:7's door, and I send away the ones who shouldn't have found it." },
         { id = "h_request", tags = { "news" }, when = { questActive = TODO_QUEST("A Simple Request") },
@@ -1298,10 +1298,10 @@ P:NPC {
           text = "A mage in Old Town after dark is either lost or brave, and the Sanctum doesn't teach brave. I'll assume you've a reason." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "One of the Lamb's cellar crowd, two streets from my door. You lot and SI:7 have an understanding, and I'd like it to stay understood." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, at the Night Man's door. Either you're lost, or someone sent you, and I'd like to know which before you say another word." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, and a quiet one, which I appreciate. You know how to wait and watch, and that's most of my trade too." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Either you're lost, or someone sent you, and I'd like to know which before you say another word." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You're a quiet one, which I appreciate. You know how to wait and watch, and that's most of my trade too." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in Old Town after dark. I hear your people can walk as a cat and nobody hears a thing, which makes you competition." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Keep your hands where I can see them and your spirits quiet. Rogues don't care much for things that whisper." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Keep your hands where I can see them and your spirits quiet. Rogues don't care much for things that whisper." },
       },
       again = {
         { id = "h_again", text = "Something more? Keep it low, and keep your hands where I can count them." },
@@ -1470,7 +1470,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest, buying from me? I sell nothing that heals, friend, but if you need something that stops a heart, I'll keep your secret." },
+      text = "Buying from me, priest? I sell nothing that heals, friend, but if you need something that stops a heart, I'll keep your secret." },
     { id = "n_human", cat = "kin", when = { race = "Human" },
       text = "Stormwind born. Good, you'll understand why we keep the Defias in our sights; they were Stormwind born too, most of them." },
     { id = "n_stealth", cat = "stealth", when = { stealthed = true },
@@ -1570,7 +1570,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. I've nothing for you, unless you've come to bless a vial, and I'll thank you not to." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I've nothing for you, unless you've come to bless a vial, and I'll thank you not to." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, at my stall. You'll be wanting to know where my stock comes from, and I'll be wanting you to leave." },
         { id = "h_default", key = true,
           text = "Jasper Fel. I sell the tools of a quiet trade to the people who practise it, and I don't ask what they're for, so long as nobody asks me where I got them." },
@@ -1584,10 +1584,10 @@ P:NPC {
           text = "A mage at my stall, which is rare, because your people buy their tricks upstairs in the Sanctum. Still, a bit of flash powder never hurt anyone who threw it the right way." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "One of the Lamb's people, and you'll want something for your shadows, I expect. I don't sell soul shards, mind; you'll have to gather your own." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, at my counter. You're not my usual customer, friend, but your coin's as good as anyone's." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, at my stall. I've a little poison for the arrows, if you've a mind to make them bite deeper, though I'd never call it that out loud." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You're not my usual customer, friend, but your coin's as good as anyone's." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I've a little poison for the arrows, if you've a mind to make them bite deeper, though I'd never call it that out loud." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at my stall. Your people know every plant in the forest that kills, I imagine, though you'd likely never admit it." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I know your business already, more or less. Do you need anything for your blades, or are your spirits enough?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I know your business already, more or less. Do you need anything for your blades, or are your spirits enough?" },
       },
       again = {
         { id = "h_again", text = "Still here? Keep your voice down, then; the walls in this alley have ears." },

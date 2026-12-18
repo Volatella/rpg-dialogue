@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Wonderful, because the drills are terrible listeners, and you're the only one who's ever laughed at the right places." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Yes, I know the name, and no, I don't want to hear your joke about it, so let's just get to business." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? Yes, I know the name, and no, I don't want to hear your joke about it, so let's just get to business." },
     { id = "g_default", text = "Yes, yes, I know the name, everyone has a joke about the name, and I've heard all of them, so let's skip ahead to the part where you help me." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Good, I've been talking to the drills all morning, and they're terrible listeners." },
   },
@@ -298,7 +298,7 @@ P:NPC {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "One of the kaldorei, here, among the humans! Tell me, how fares Auberdine? I have been away too long." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You will feel it too, then, the strain in the land across the sea, even from this far away." },
+      text = "You are of the Circle, so you will feel it too, then, the strain in the land across the sea, even from this far away." },
   },
 
   start = "hello",

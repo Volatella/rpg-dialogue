@@ -182,11 +182,11 @@ P:NPC {
     third = "{name} spoke with a Silverpine Deathguard on the roads around the Sepulcher.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still in one piece. The Sepulcher could use more errand-runners like you, and fewer of the other kind." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still in one piece. The Sepulcher could use more errand-runners like you, and fewer of the other kind." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep to the road and make no trouble near the Sepulcher, because the Deathguard are watching you." },
     { id = "g_default", text = "Walk carefully in Silverpine. The worgen don't care which side of death you're on." },
     { id = "g_alive", when = { race = "Orc" }, text = "Orc. Keep to the road and you'll keep your skin. The woods are less polite than we are." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still in one piece, which is more than most of the Dark Lady's errand-runners manage." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in one piece, which is more than most of the Dark Lady's errand-runners manage." },
   },
   start = "hello",
   nodes = {

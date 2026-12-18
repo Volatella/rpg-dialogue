@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have returned, and I find I do not mind. That is rarer than you might think, {class}, so take it kindly." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I was counting something, and now I must begin again, so I hope your business is worth the trouble." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Must you? I was counting something, and now I must begin again, so I hope your business is worth the trouble." },
     { id = "g_hello", text = "Be still a moment, {class}. I was counting something, and I would rather not begin again." },
     { id = "g_gems", when = { questActive = TODO_QUEST("The Burning of Spirits") }, text = "Activate the gem only when they are close to death, or it will be useless. I made the magic simple; do not make it difficult." },
     { id = "g_corrupter", when = { questActive = TODO_QUEST("The Corrupter") }, text = "The demon who signed that contract, Lord Azrethoc, is still out there. Find him before the Blade binds another warlock to him." },

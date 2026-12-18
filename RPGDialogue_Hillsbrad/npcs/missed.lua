@@ -208,10 +208,10 @@ P:NPC {
     third = "{name} found Tog'thar, an orc warrior held captive by the Syndicate in Durnholde Keep.",
   },
   greetings = {
-    { id = "dp_svw", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true, disposition = { min = 60 } }, text = "You again, and Marlgen is far down the hall. Sit by the bars, {class}, and I'll tell you what I've counted since last time." },
+    { id = "dp_svw", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true, disposition = { min = 60 } }, text = "Good, you came, and Marlgen is far down the hall. Sit by the bars, {class}, and I'll tell you what I've counted since last time." },
     { id = "dp_svc", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true, disposition = { max = 34 } }, text = "You. Marlgen passes in two hundred breaths, and I'd rather spend them listening for him than talking to you." },
     { id = "g_default", text = "A new face, and no mask on it. Come closer, {class}, and keep your voice below the wind." },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true }, text = "You again. Marlgen passes every two hundred breaths, so we have a little time." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") }, metBefore = true }, text = "Quietly now. Marlgen passes every two hundred breaths, so we have a little time." },
     { id = "g_free", when = { questDone = TODO_QUEST("The Rescue") }, text = "Throm-ka, {class}. I had counted on dying in those chains, and I am glad to have counted wrong." },
   },
   notice = {
@@ -706,10 +706,10 @@ P:NPC {
     third = "{name} met Warden Belamoore, the Kirin Tor mage who commands the Lordamere Internment Camp.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I find I've moved you from the persistent list to the trusted one. That is a rare promotion, so do try to keep it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've returned, and I find I've moved you from the persistent list to the trusted one. That is a rare promotion, so do try to keep it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You remain off my visitors' list, and I have added a second note beneath your name that you would not enjoy reading." },
     { id = "g_default", text = "This is a prison of the Kirin Tor, and you are not on my list of visitors. Explain yourself, and do it concisely." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. You are still not on my list, but I have made a note that you are persistent." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again. You are still not on my list, but I have made a note that you are persistent." },
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },

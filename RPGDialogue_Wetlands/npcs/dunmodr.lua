@@ -96,7 +96,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" },
           text = "A dwarf o' Khaz Modan! Ye'll understand what it means tae see the Span broken, for that bridge was older than my grandfather's grandfather." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin. Say a word for the lads we lost on the Span, if ye would; they died wi' their faces tae the enemy." },
+          text = "Ye bear the Light, paladin. Say a word for the lads we lost on the Span, if ye would; they died wi' their faces tae the enemy." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "Horde, this far south? Ye've no business wi' us, an' we've none wi' ye, so pass by quiet an' I'll do the same." },
         { id = "dd_nekrosh", tags = { "news" }, when = { questDone = TODO_QUEST("Defeat Nek'rosh") },

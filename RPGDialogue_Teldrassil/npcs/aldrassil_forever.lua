@@ -215,7 +215,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "druid", when = { class = "DRUID" },
-      text = "A druid! You'll hear the plants better than I do, I expect, but I can still teach you which ones to pick." },
+      text = "You'll hear the plants better than I do, druid, I expect, but I can still teach you which ones to pick." },
     { id = "n_herb", cat = "herbalist", when = { profession = { "Herbalism" } },
       text = "You've been picking, I can smell the peacebloom on your gloves. Come, let's see what more you can learn." },
   },
@@ -566,7 +566,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "I'm Terunne Bearshaper, and I teach skinning here beneath Aldrassil. It's a quiet craft, but it asks more of you than a sharp knife." },
-        { id = "h_hunter", when = { class = "HUNTER" }, text = "A hunter, so you'll be bringing me plenty of hides before long. I'll teach you to take them cleanly, and Ayanna will teach you to deserve them." },
+        { id = "h_hunter", when = { class = "HUNTER" }, text = "You'll be bringing me plenty of hides before long, hunter. I'll teach you to take them cleanly, and Ayanna will teach you to deserve them." },
       },
       again = {
         { id = "h_again", text = "Something else? I'll keep my knife still while you ask." },

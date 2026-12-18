@@ -36,7 +36,7 @@ P:NPC {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "An orc, at my bridge. Whatever colours you wear, keep your hands where I can see them." },
     { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR" },
-      text = "A warrior. Good; I've no use for anyone in Redridge who can't swing a blade." },
+      text = "Good, a warrior; I've no use for anyone in Redridge who can't swing a blade." },
   },
 
   start = "hello",

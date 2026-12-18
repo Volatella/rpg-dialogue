@@ -233,7 +233,7 @@ P:NPC {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Look at the state of your gear, sweetie! That's what the hills do to you, and it's marvelous, though you'll want it mended before you go back out, and Everlook's smith don't work for smiles." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Then you'll understand, won't you, what it is to spend golden hours out there with nothing but the snow and your own wits?" },
+      text = "Oh, you hunt! Then you'll understand, won't you, what it is to spend golden hours out there with nothing but the snow and your own wits?" },
   },
 
   start = "hello",
@@ -297,7 +297,7 @@ P:NPC {
         { id = "h_before", when = { questBefore = TODO_QUEST("Trouble in Winterspring!") },
           text = "Trouble! That's what it was, trouble in Winterspring. Donova Snowden at the hot springs can tell you all about it, because she was the one who told me, I'm nearly sure." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid, so you'll know about the hills already, sweetie, though not the way a goblin knows 'em, I'd wager. We notice where the good rocks are and what they'd fetch in Booty Bay." },
+          text = "You'll know about the hills already, sweetie, though not the way a goblin knows 'em, I'd wager. We notice where the good rocks are and what they'd fetch in Booty Bay." },
       },
       again = {
         { id = "h_again", text = "Where was I? Oh, yes, you were asking something." },

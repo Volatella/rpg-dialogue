@@ -181,7 +181,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back to the bench, and how lovely to see you! I've a new sample I'm dying to show you, and I mean that quite literally." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Careful of the jars, and do be brief; I've samples to test and none of them involve you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the lab? Careful of the jars, and do be brief; I've samples to test and none of them involve you." },
     { id = "g_hi", text = "Careful, that jar is alive, more or less. What brings you to my bench?" },
     { id = "g_slime", when = { questActive = TODO_QUEST("A Sample of Slime...") }, text = "Felwood samples? Put them by the testing equipment, and we'll see which of them are most corrupt." },
     { id = "g_back", when = { metBefore = true }, text = "Back to the bench! Mind your sleeve, the green one's been reaching for things since you left." },
@@ -346,7 +346,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, so you've at least held a book before. Whether you read it is another question." },
+      text = "Mage, so you've at least held a book before. Whether you read it is another question." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "A tauren student of lore, which still surprises me. Your people remember everything by song, I'm told, and I've always envied that." },
   },

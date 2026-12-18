@@ -14,12 +14,12 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. You've proven yourself more than useful, and I'll admit that I am glad to see you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak quickly; the orcs are still cutting our trees, and I have work that won't wait for your idle talk." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, and welcome back. You've proven yourself more than useful, and I'll admit that I am glad to see you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned so soon? Speak quickly; the orcs are still cutting our trees, and I have work that won't wait for your idle talk." },
     { id = "g_hu_prej", when = { race = "Human" }, priority = 5,
       text = "A human, in Ashenvale. Speak quickly; the orcs your kings set loose are still cutting our trees, and I have work." },
     { id = "g_hu_soft", when = { race = "Human", npcFlagBefore = "velene_human_soft" }, priority = 10,
-      text = "You again, human. Good; you've proven useful, and that is more than I can say for most of your kind." },
+      text = "The human returns. Good; you've proven useful, and that is more than I can say for most of your kind." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Elemental Bracers") } }, text = "Ishnu-alah. Have you seen the elementals in our lake? It is a sorry sight, and I mean to know who put them there." },
     { id = "g_bracers", when = { questActive = TODO_QUEST("Elemental Bracers") }, text = "The bracers, {class}. Pry them off the elementals in the lake, and we'll learn who's pulling their strings." },
     { id = "g_sarilus", when = { questActive = TODO_QUEST("Mage Summoner") }, text = "Dreadmist Peak, in the Barrens, and mind the Horde on the way. Bring me that smirking head." },
@@ -31,7 +31,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "arcane", when = { class = "MAGE" },
-      text = "A mage. I will be watching your hands, because the last mage I heard of fouled my whole lake." },
+      text = "Keep your hands where I can see them, spellcaster, because the last mage I heard of fouled my whole lake." },
     { id = "n_undead", cat = "race", when = { race = "Scourge" },
       text = "One of the Forsaken, here? You walk like Sarilus must walk, and you'll understand why that does you no favours at Silverwind." },
   },

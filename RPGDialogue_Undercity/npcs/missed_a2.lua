@@ -315,7 +315,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Did you learn to watch the feet yet, or are you still staring at the blades?" },
     { id = "g_default", text = "If you've come to watch, watch Tyler's feet. Everyone here stares at the blades, and they miss the whole of it." },
     { id = "g_back", when = { metBefore = true }, text = "Back at the rail? Then you've sense, or at least a taste for blood, and either will do." },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior. Good, then you can tell Andrew that I'm right about footwork, since he won't hear it from me." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "Warrior? Good, then you can tell Andrew that I'm right about footwork, since he won't hear it from me." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
@@ -407,7 +407,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Chloe Curthas. I come for the fighting, and I stay for the pleasure of telling Andrew Hartwell he has backed the wrong man again. Tyler is the better of the two, and anyone with eyes can see it." },
-        { id = "yh_warrior", when = { class = "WARRIOR" }, text = "A warrior. Finally, someone who might agree with me that Edward drops his guard on every third swing." },
+        { id = "yh_warrior", when = { class = "WARRIOR" }, text = "Warrior! Finally, someone who might agree with me that Edward drops his guard on every third swing." },
       },
       again = {
         { id = "h_again", text = "Talk while they're resetting the sand, and watch Tyler's left foot." },
@@ -627,10 +627,10 @@ P:NPC {
     third = "{name} met Edrick Killian, who walks the Undercity's inner ring with Mattie Alred.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and good timing. Fall in, Mattie and I were just arguing about the rock in this wall." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, good timing. Fall in, Mattie and I were just arguing about the rock in this wall." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep walking on your own, if you please; Mattie and I have our own pace." },
     { id = "g_default", text = "Walk along if you want a word, because Mattie and I don't stop, or we'd never start again." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. We've been round the ring a time or two since, and it's the same ring." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for another lap? We've been round the ring a time or two since, and it's the same ring." },
     { id = "g_miner", when = { profession = "Mining" }, text = "That's a pick on your back, and a used one. You'll have met my kinsman Brom, then, and been lectured for your pains." },
   },
   notice = {

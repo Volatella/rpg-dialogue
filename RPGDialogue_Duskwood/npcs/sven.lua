@@ -93,9 +93,9 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Farthing would like you, I expect, but don't preach to me, because I've heard all of it already." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Farthing would like a paladin, I expect, but don't preach to me, because I've heard all of it already." },
         { id = "h_druidx", when = { class = "DRUID" },
-          text = "A druid, all the way out here. Then you'll have noticed the woods are wrong. The animals won't come near the farm anymore." },
+          text = "A druid, all the way out here. You'll have noticed the woods are wrong. The animals won't come near the farm anymore." },
         { id = "h_default", text = "I'm Sven Yorgen, and I remember when this forest was green, and when I still had a family to share it with. Nobody believes me anymore, and that's all right, because some days I barely believe it myself." },
         { id = "h_farm", when = { questBefore = TODO_QUEST("The Shadowy Figure") },
           text = "I came home and they were gone, my wife and my children both. Riders in black, the tracks said, and something was watching from the barn." },
@@ -116,8 +116,8 @@ P:NPC {
         { id = "h_priest", when = { class = "PRIEST" },
           text = "Pray if you want to, priest; I stopped. I'll stand next to you while you do it, though, and that's as far as I go." },
         { id = "h_quiet", when = { metBefore = true }, text = "You came back, and most don't. Sit if you like, but I don't talk much; the forest does it for me." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. I've a farm I can't go back to and a family I can't bring back, so if you're looking for something to fight, the Defias on my land would be a start." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I remember when this forest was green. Do your spirits remember too?" },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "I've a farm I can't go back to and a family I can't bring back, so if you're looking for something to fight, the Defias on my land would be a start." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I remember when this forest was green. Do your spirits remember too?" },
       },
       again = {
         { id = "h_again", text = "It makes no difference to me, though I'll answer." },

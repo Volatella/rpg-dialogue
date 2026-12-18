@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_op_city_proud", when = { opinion = { topic = "stormwind", stance = "proud" } }, text = "Still proud of the city, are you? Walk down my street at night once, and then come and tell me." },
     { id = "g_op_masons", when = { gossip = { topic = "defias", stance = "masons_wronged" } }, text = "They say down the street that you stood up for the stonemasons. Good. Just don't forget a boy died in the Stockade for their grudge." },
     { id = "g_default", text = "If you're selling something, I've nothing to buy it with, and if you're from the Watch, you're a month late." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Well, sit if you're stopping; I don't like folk looming over me." },
+    { id = "g_back", when = { metBefore = true }, text = "Hm, you. Well, sit if you're stopping; I don't like folk looming over me." },
     { id = "g_quest", when = { questActive = Q }, text = "Have you got them? Don't stand there with your hands empty and tell me how hard it was, I'll not hear it." },
     { id = "g_after", when = { questDone = Q }, text = "Come in, come in. You're the one who went down there for my Mac, and I'll not forget it while I've breath." },
     { id = "g_away", when = { away = 14, questDone = Q }, text = "Gone {away}, and I'd begun to think the Stockade had swallowed you too. Sit down; you're thin." },
@@ -38,7 +38,7 @@ P:NPC {
     { id = "n_young", cat = "kin", when = { maxLevel = 15, race = "Human" },
       text = "Light, you're barely older than he was. Does your grandmother know where you are?" },
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest. The Cathedral sent a brother to say the words over Mac, and they were lovely words, and I couldn't hear one of them." },
+      text = "The Cathedral sent a brother to say the words over Mac, and they were lovely words, and I couldn't hear one of them." },
   },
 
   start = "hello",

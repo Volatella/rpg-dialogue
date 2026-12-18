@@ -26,7 +26,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. You talk to spirits nice, and I put dem in jars, so we not gonna agree on everything." },
+      text = "Ah, a shaman. You talk to spirits nice, and I put dem in jars, so we not gonna agree on everything." },
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Dat {pet} got a strong muisek, I can feel it from here. Don't worry, mon, I'm only lookin'." },
   },

@@ -101,7 +101,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Ah, now, I said I'd bring one next time, an' here ye are, a mite late but welcome all the same." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Is that a paladin? Ah, now, I said I'd bring one next time, an' here ye are, a mite late but welcome all the same." },
         { id = "h_default", text = "Henze Faulk. Gazin an' me were watchin' the Defias for the king's advisors, an' when they near enough caught Gazin, I went in after him, an' they caught me properly." },
         { id = "h_after", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Symbol of Life"), days = 3 } },
           text = "I was dead, I know I was: cold an' quiet an' nothin'. Then there was you, an' a light, an' a terrible taste in my mouth, so thank ye, an' I mean it." },
@@ -113,15 +113,15 @@ P:NPC {
           text = "A dwarf talkin' to the elements! My granddad would've fallen off his stool, but I'm glad somebody's listenin' to the ground, for it's got plenty to say." },
         { id = "h_dead", when = { metBefore = true }, text = "Still dead-ish? No, still alive; I check every mornin'. It's a good habit once ye've been the other thing." },
         { id = "h_priest", when = { class = "PRIEST" },
-          text = "A priest. If ye've come to read me the last rites, ye're late, for I've been dead already an' come back." },
+          text = "Ye've a priest's robes on. If ye've come to read me the last rites, ye're late, for I've been dead already an' come back." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Ye walk like Gazin does, quiet as a cat. Are ye one o' the king's eyes as well, or just a thief wi' good manners?" },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "What's that creepin' along behind ye? I've been dead once already, so I'd be obliged if ye'd keep it from takin' an interest." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Ye'd have been handy in that Defias camp, so ye would; I could've done with someone bigger than me." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Is that a dwarven rifle, or a bow? Either way, I like a body who hits things from a distance." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Look at the size o' ye, warrior! Ye'd have been handy in that Defias camp, so ye would; I could've done with someone bigger than me." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ye're a hunter! Is that a dwarven rifle, or a bow? Either way, I like a body who hits things from a distance." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf! I was dead a good while, so I've missed who's been comin' an' goin', but you're a fine surprise to wake up to." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Can ye work a spell for a man who can't move his legs? No? Well, it never hurts tae ask, an' I ask everybody." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Ye're a mage, aren't ye? Can ye work a spell for a man who can't move his legs? No? Well, it never hurts tae ask, an' I ask everybody." },
       },
       again = {
         { id = "h_again", text = "I'm no' goin' anywhere, mind, since my legs are still on strike." },

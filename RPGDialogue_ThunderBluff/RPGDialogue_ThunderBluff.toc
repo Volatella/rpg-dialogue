@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Thunder Bluff |cff8a8a8a1.51.0|r
+## Title: RPG Dialogue: Thunder Bluff |cff8a8a8a1.52.0|r
 ## Notes: The tauren capital on its mesas: Cairne Bloodhoof, the Archdruid on Elder Rise, and the Elder Crone who thinks she should be chief.
 ## Author: RPG Dialogue
-## Version: 1.51.0
+## Version: 1.52.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.thunderbluff

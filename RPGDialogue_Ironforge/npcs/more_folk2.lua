@@ -167,7 +167,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' a sight for sore eyes ye are! Sit a minute, for my legs are done an' I'd rather talk tae you than Steelgrill's crates." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If Steelgrill sent ye, the tools are nae ready, an' if he didnae, I'm still workin', so be quick." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, it's you. If Steelgrill sent ye, the tools are nae ready, an' if he didnae, I'm still workin', so be quick." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Aye, I'm still at it, an' the lamp's burnin' Beldin's coin. What d'ye need at this hour?" },
     { id = "g_hi", text = "If ye're from Steelgrill, tell him I'm workin' as fast as I can, an' if ye're no', I'm still workin' as fast as I can." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Good, I've another crate for the Depot an' my legs are done for the day." },
@@ -177,7 +177,7 @@ P:NPC {
     { id = "n_smith", cat = "craft", when = { profession = "Blacksmithing" },
       text = "A smith! I don't suppose ye'd fancy makin' a few dozen spanners in yer spare time? No, I thought no'." },
     { id = "n_war", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, eh? Ye've arms on ye like a forge hand, an' I could use a pair o' those." },
+      text = "Ye fight, eh? Ye've arms on ye like a forge hand, an' I could use a pair o' those." },
   },
   start = "hello",
   nodes = {
@@ -491,7 +491,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back again! Have ye come for a lesson or for the ale? The lesson comes first, whichever it is ye came for." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The drill's done for the day an' the taps are open, so sit yerself down an' talk, if ye've a mind tae." },
     { id = "g_hi", text = "Ho, there! Mind the barrels; I've knocked over more than one wi' a backswing." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior! Come in, come in, an' let's see what ye've learned since Anvilmar." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Ye've the look o' a fighter! Come in, come in, an' let's see what ye've learned since Anvilmar." },
   },
   notice = {
     { id = "n_drunk", cat = "drunk", when = { drunk = true },
@@ -1310,11 +1310,11 @@ P:NPC {
     third = "{name} met Lomac Gearstrip, a suspicious gnome chemist in Tinker Town who makes the explosive NG-5.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still in one piece! Come in, then, a step closer than usual, because you're the one person I almost trust round my bench." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, and still in one piece! Come in, then, a step closer than usual, because you're the one person I almost trust round my bench." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stop right there. You've been here before, and I've counted every jar since, so keep your hands where I can see them." },
     { id = "g_gnome", when = { race = "Gnome" }, text = "A gnome. Fine, you can come two steps closer than the others, but no further, and touch nothing." },
     { id = "g_hi", text = "Stop right there, and don't lean on that bench! Who sent you, and what did they tell you I had?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still in one piece, which is more than I'd have wagered. What is it this time?" },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see, which is more than I'd have wagered. What is it this time?" },
     { id = "g_gaxim", when = { questActive = TODO_QUEST("An Old Colleague") }, text = "Ahhh, Gaxim sent you, did he? And how do I know you're not lying to me, hmm? Hmm?" },
     { id = "g_potions", when = { questActive = TODO_QUEST("Ineptitude + Chemicals = Fun") }, text = "I can't make any Nitromirglyceronium without those potions, you know, because they're vital to the mixture. Have you brought them?" },
   },
@@ -1765,7 +1765,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt. Ach, it's only you. State yer business an' keep walkin', for I've a gate tae watch an' nae time for chatter." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Who goes? Step intae the lantern light. Ach, a traveller. It's a cold night for the tunnel, friend." },
     { id = "g_hi", text = "Halt! Ach, ye're no trogg, so come ahead, then, an' tell me if ye're bound for Loch Modan." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Good, for it's a dull watch an' I've a thirst for talk." },
+    { id = "g_back", when = { metBefore = true }, text = "Ho there, back again! Good, for it's a dull watch an' I've a thirst for talk." },
     { id = "g_active", when = { questActive = TODO_QUEST("Stout to Kadrell") }, text = "Ye've the cask still? Kadrell patrols the road through Thelsamar, an' mind ye don't sample it on the way." },
     { id = "g_done", when = { questDone = TODO_QUEST("Stout to Kadrell") }, text = "Kadrell sent word he felt like he could fly! That's my brother's stout for ye, an' I thank ye for carryin' it." },
   },
@@ -3430,7 +3430,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye shot, for a gun's no good empty. But ye'll take it an' go, an' let Skolmin deal wi' ye if ye want to talk." },
     { id = "g_hi", text = "Goldfury's! Guns on my side, bows on Skolmin's, an' if ye cannae decide I'll decide for ye, an' it'll be a gun." },
     { id = "g_back", when = { metBefore = true }, text = "Back for more shot? Good, that means ye've been usin' it instead o' polishin' the barrel." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Come round this side o' the shop, {g:lad|lass}, an' don't let my kinsman talk ye intae a bit o' bent wood." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Ye've a beast an' a bow! Come round this side o' the shop, {g:lad|lass}, an' don't let my kinsman talk ye intae a bit o' bent wood." },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
@@ -4593,7 +4593,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my most discreet customer. You've never once asked a foolish question, and I've come to value that enormously." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll sell to you, for I'm not in the business of turning gold away, but I'll be watching the door while I do." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more vials, are you? I'll sell to you, for I'm not in the business of turning gold away, but I'll be watching the door while I do." },
     { id = "g_hi", text = "Good day. Do keep your voice down, if you would, and tell me what sort of problem you have." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. I take it the last purchase did what it said on the label I didn't put on it." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "One of Hulfdan's, unless I'm mistaken, and I'm not. Come round where the lamp doesn't reach." },
@@ -7292,7 +7292,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again. I'll train ye, but I'll no' be askin' how many shots it took, for I doubt I'd like the answer." },
     { id = "g_hi", text = "Ho there! Mind where ye point that, an' come an' tell me what ye're huntin'." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! How many shots tae the kill this time? Be honest, I'll ken if ye're lyin'." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Let me see yer piece. Aye, she's fouled at the breech, when did ye last clean her?" },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Ye've a gun on ye, hunter! Let me see yer piece. Aye, she's fouled at the breech, when did ye last clean her?" },
     { id = "g_path", when = { questActive = TODO_QUEST("The Hunter's Path") }, text = "Ye're still under the mountain? Grif Wildheart's waitin' in Kharanos, {g:lad|lass}, an' the beasts o' Dun Morogh willnae tame themselves." },
   },
   notice = {
@@ -7451,7 +7451,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "He's decided what he thinks o' ye, an' so have I. Ye can train, but keep yer hands where he can see them." },
     { id = "g_hi", text = "Easy, he'll no' bite. He's only decidin' what he thinks o' ye, an' he's quicker at it than I am." },
     { id = "g_back", when = { metBefore = true }, text = "He remembers ye, look, his tail went. That's a better welcome than I give." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, good! Where's yer beast, an' is it fed? That's the first two things I ask anybody." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Ye're a hunter, good! Where's yer beast, an' is it fed? That's the first two things I ask anybody." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
@@ -8050,11 +8050,11 @@ P:NPC {
     third = "{name} met Dink, a gnome mage trainer in the Hall of Mysteries in Ironforge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Good, take this end, the proper end this time, because you've a steady hand and I've come to rely on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't touch the brass one, or the copper one, or frankly anything, until I've finished this lesson." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}! Good, take this end, the proper end this time, because you've a steady hand and I've come to rely on it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Don't touch the brass one, or the copper one, or frankly anything, until I've finished this lesson." },
     { id = "g_hi", text = "Hello! Don't touch the brass one, because it's holding a charge, and actually, please don't touch any of them." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Good, hold this for a moment, no, the other end, and thank you." },
-    { id = "g_mage", when = { class = "MAGE" }, text = "A mage, excellent! Cast something small at this dial, would you, because I want to see how far the needle goes." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, perfect timing! Hold this for a moment, no, the other end, and thank you." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "Robes and a wand, excellent! Cast something small at this dial, would you, because I want to see how far the needle goes." },
   },
   notice = {
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
@@ -8505,11 +8505,11 @@ P:NPC {
     third = "{name} met Jubahl Corpseseeker, the demon trainer in the Forlorn Cavern of Ironforge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'll admit the imp perked up when you came in, which is the closest thing to a compliment he gives." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met again, and I'll admit the imp perked up when you came in, which is the closest thing to a compliment he gives." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands where the imp can see them, and keep the visit short, because neither of us likes the company." },
     { id = "g_hi", text = "Well, a visitor. Keep your voice down and your hands where the imp can see them, he startles." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Either you like the company or you need a grimoire, and nobody likes the company." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "A warlock, good. Which of your servants is testing its chains? It's always one of them." },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? Either you like the company or you need a grimoire, and nobody likes the company." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "You're a warlock, good. Which of your servants is testing its chains? It's always one of them." },
     { id = "g_succ", when = { class = "WARLOCK", pet = { family = "Succubus" } }, text = "Ah, you've brought her along. Tell her to stop smiling at me, would you, because I've watched better men than me fall for that look." },
   },
   notice = {

@@ -18,7 +18,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite customer, still breathing and still buying. Come round the back, friend, where the competition can't see us." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll sell to you, since I sell to anyone, but keep your voice down and your hands out of my crates." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more, are you? I'll sell to you, since I sell to anyone, but keep your voice down and your hands out of my crates." },
     { id = "g_default", text = "Quietly, friend. Some of the folk round here don't like competition." },
     { id = "g_back", when = { metBefore = true }, text = "Still alive? Good for you, and good for business." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde coin spends the same as anyone's, and I'm not fussy. Come in out of sight." },
@@ -34,7 +34,7 @@ P:NPC {
     { id = "n_lw", cat = "stealth", when = { profession = "Leatherworking" },
       text = "You work leather, by the look of your palms. Then you'll see I don't sell rubbish, and you'll keep the prices I paid for it to yourself." },
     { id = "n_hunter", cat = "kit", when = { class = "HUNTER" },
-      text = "A hunter. Keep that beast of yours quiet, friend, because a growl carries a long way off these walls." },
+      text = "Keep that beast of yours quiet, hunter, because a growl carries a long way off these walls." },
   },
 
   start = "hello",
@@ -196,7 +196,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and your seams are holding nicely, I see. Do come in; I've a new dye I think you'll appreciate." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Take your thread and your needles, and try not to bleed on them, as I've asked before." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my careless customer. Take your thread and your needles, and try not to bleed on them, as I've asked before." },
     { id = "g_default", text = "Thread, needles, dye. Do try not to bleed on any of it." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. I'd hoped someone in this town would learn to sew." },
     { id = "g_tailor", when = { profession = "Tailoring" }, text = "A tailor! Finally, someone who will appreciate the good thread." },
@@ -373,7 +373,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the hungry one. I grew a fresh batch in the cellar for you, and no, I'll still not tell you where the cellar is." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The mushrooms are fresh enough, and you can take them or leave them, as you please." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hungry again, are you? The mushrooms are fresh enough, and you can take them or leave them, as you please." },
     { id = "g_default", text = "Mushrooms, fresh from the dark. Well, fresh enough." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Folk always come back to my baskets, living or otherwise." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "A tauren! You lot like your greens, so you'll love my greys." },
@@ -891,10 +891,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to the hills, and with clean cuts on your herbs, I'd wager. Show me, and then we'll go further." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep off the drying racks, cut only what I tell you, and don't trample anything else in my hills." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among the herbs. Keep off the drying racks, cut only what I tell you, and don't trample anything else in my hills." },
     { id = "g_default", text = "Don't step on the drying racks, if you please. Everything on them took a morning to find." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "You've green on your fingers and a sickle on your belt. Good. Show me how you cut, before you pick anything else in my hills." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Did you find the stream bank I told you of, or did you walk past it like everyone else?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, my student. Did you find the stream bank I told you of, or did you walk past it like everyone else?" },
   },
 
   notice = {
@@ -1223,7 +1223,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a friendly face! I saved a good cut for whoever came in first today, and it looks as if that's you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The cuts are on the block and the prices are on the slate, and I'll leave you to it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for beef, are you? The cuts are on the block and the prices are on the slate, and I'll leave you to it." },
     { id = "g_default", text = "Good day to you! Fresh cuts on the block, and none of it's been further than the Fields." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Now there's a customer who knows a proper joint. Come and see the haunch I've been saving." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! I told the wife you'd be back. Nobody buys from Bront just the once." },
@@ -1576,7 +1576,7 @@ P:NPC {
     { id = "n_new", cat = "kit", when = { maxLevel = 22 },
       text = "You're new to the road, aren't you? No shame in it. Take two waterskins and not one, and don't let anybody sell you a map of Alterac." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! Master Odelic of the Kirin Tor is staying in town, did you know? He bought every candle I had, so I hope you weren't after candles." },
+      text = "Master Odelic of the Kirin Tor is staying in town, mage, did you know? He bought every candle I had, so I hope you weren't after candles." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "Oh, mind the bottom shelf, love, that's where I keep things for customers of your height. You'd be surprised how many pass through." },
   },
@@ -1741,7 +1741,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, one of my favourite regulars! Shut the door, quickly, and let me show you what came in this week." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I sell to everyone, so I'll sell to you, but I'll be glad when the door shuts behind you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, my least favourite customer. I sell to everyone, so I'll sell to you, but I'll be glad when the door shuts behind you." },
     { id = "g_default", text = "Come in, come in, and shut the door. The magistrate's wife walks past at this hour, and she worries." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah. One of my regulars, or one who will be. I've fresh stock, and I never saw you." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Either it worked or it didn't, and I never ask which." },
@@ -1749,7 +1749,7 @@ P:NPC {
 
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin. Now, before you say anything, the reagents are all perfectly holy, and the other shelf is rat poison. Mostly rat poison." },
+      text = "Now, paladin, before you say anything, the reagents are all perfectly holy, and the other shelf is rat poison. Mostly rat poison." },
     { id = "n_caster", cat = "class", when = { class = { "MAGE", "PRIEST", "DRUID", "SHAMAN", "WARLOCK" } },
       text = "You'll be wanting the reagent side. Runes, powders, the usual. I keep them well apart from the other things, since I had a mix-up once." },
     { id = "n_nightelf", cat = "race", when = { race = "NightElf" },
@@ -1911,7 +1911,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stop there, keep your hands where I can see them, and don't move until I say." },
     { id = "g_1", text = "You were quiet on the lower path and careless on the upper one, so stop there a moment and let me look at you." },
     { id = "g_2", when = { class = "ROGUE" }, text = "One of the trade. You crossed the open ground at a walk, which was right. Running is what gets noticed." },
-    { id = "g_3", when = { metBefore = true }, text = "You again. Same boots, I see, and a new scuff on the left one." },
+    { id = "g_3", when = { metBefore = true }, text = "Back on my road. Same boots, I see, and a new scuff on the left one." },
   },
 
   notice = {
@@ -2590,7 +2590,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Throm-ka, {class}. You come back to this hill, and I am glad of it. Stand with me and watch the drills." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand out of the line, and keep silent, for the sentries do not need your distraction." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Stand out of the line, and keep silent, for the sentries do not need your distraction." },
     { id = "g_1", text = "Stand there, out of the line, and watch if you wish. They learn better when a stranger's eyes are on them." },
     { id = "g_2", when = { race = "Orc" }, text = "Throm-ka, {class}. It is long since I have heard our tongue on this hill, so speak a little before you go." },
     { id = "g_3", when = { class = { "WARRIOR", "ROGUE" } }, text = "You carry yourself like one who has been drilled. Your left shoulder leads, though. Someone let that pass who should not have." },
@@ -2767,7 +2767,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite colleague, and on a day when neither of us is working. Do sit, and tell me about your last little errand." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm not working this afternoon, which is your good fortune, so do keep it brief." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "What a pleasant surprise. I'm not working this afternoon, which is your good fortune, so do keep it brief." },
     { id = "g_1", text = "Good day to you. Do be at ease, since I am not working this afternoon, and I never mix the two." },
     { id = "g_2", when = { class = "ROGUE" }, text = "A colleague, of sorts. You carry two blades where one would do, which tells me you expect to be seen. We must talk about that." },
     { id = "g_3", when = { metBefore = true }, text = "We meet again, and both still in good health. I take it as a compliment to us both." },
@@ -2941,7 +2941,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. You walk the worn moss now as if you were born to it, and the garden has noticed." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep to the worn moss, please, for I would not have the garden take offence at your careless feet." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the heavy-footed one. Keep to the worn moss, please, for I would not have the garden take offence at your careless feet." },
     { id = "g_1", text = "Ishnu-alah, traveller. Walk where the moss is worn, if you please, for the rest of the garden is not as gentle as it appears." },
     { id = "g_2", when = { race = "NightElf" }, text = "Elune light your steps, {g:brother|sister}. It gladdens me to see one of our own on this cold hill, though I can guess what you are thinking of my employers." },
     { id = "g_3", when = { class = "DRUID" }, text = "You feel it, I think. The roots here have been asked to do an unusual thing, and they did not all consent at once." },
@@ -3283,10 +3283,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, and you found the path without anyone telling you. I like that in a customer." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You found me, so I'll sell to you, but I'd thank you not to tell anyone the way." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's only you. You found me, so I'll sell to you, but I'd thank you not to tell anyone the way." },
     { id = "g_1", text = "Ah! You've found me. Nobody finds me by accident, so who told you, and do I owe them anything?" },
     { id = "g_2", when = { profession = { "Leatherworking", "Skinning" } }, text = "A leatherworker, or near enough. Then you've come for thread and salt, and not for me, which is a relief." },
-    { id = "g_3", when = { metBefore = true }, text = "You again. Good. You didn't bring anyone, did you? No. Good." },
+    { id = "g_3", when = { metBefore = true }, text = "Oh, it's you. Good. You didn't bring anyone, did you? No. Good." },
   },
 
   notice = {
@@ -3456,7 +3456,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Come and look at the turnips, then, because this lot came up nearly the right colour." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the furrow, and keep your boots off my rows, because they're hard enough to keep straight." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my field. Mind the furrow, and keep your boots off my rows, because they're hard enough to keep straight." },
     { id = "g_1", text = "Mind the furrow, if you would, since I've only just turned it and it's the straightest thing I've managed this year." },
     { id = "g_2", when = { profession = "Herbalism" }, text = "You know plants. Come and look at this, then, and tell me if you've ever seen a turnip go that colour." },
     { id = "g_3", when = { metBefore = true }, text = "Back again. Nothing's come up since you were here, in case you were hoping." },
@@ -3808,10 +3808,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, if it isn't the hero again. You've done more good in Tarren Mill than the last ten combined, so I'll grant you a civil word." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Another hero, I'm sure. The inn's that way, and I'd thank you to go and stay there." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, look. Another hero, I'm sure. The inn's that way, and I'd thank you to go and stay there." },
     { id = "g_1", text = "Well, look at this. Another hero come to save Tarren Mill, I suppose, and you'll be wanting directions to the inn first." },
     { id = "g_2", when = { faction = "Horde" }, text = "You're with the Horde, so I'll be civil. Don't mistake it for cheer." },
-    { id = "g_3", when = { metBefore = true }, text = "You again. Still alive, or still whatever you are. I'd lost a small wager with myself." },
+    { id = "g_3", when = { metBefore = true }, text = "Back, are you? Still alive, or still whatever you are. I'd lost a small wager with myself." },
   },
 
   notice = {
@@ -3982,7 +3982,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "I saw you on the river road an hour ago and knew it was you by the way you walk. Stand on my left, as before." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I saw you at the river bend. Stay out of my line, and don't think I've stopped watching you." },
     { id = "g_1", text = "I saw you at the river bend a quarter hour ago, so you needn't introduce your arrival." },
-    { id = "g_2", when = { class = "HUNTER" }, text = "A hunter. You checked the wind before you spoke to me. Good. Stand on my left, so you're not in the line." },
+    { id = "g_2", when = { class = "HUNTER" }, text = "You checked the wind before you spoke to me, hunter. Good. Stand on my left, so you're not in the line." },
     { id = "g_3", when = { metBefore = true }, text = "You. You've changed your pack since last time. It rides better." },
   },
 

@@ -379,7 +379,7 @@ P:NPC {
     { id = "g_default", text = "Lower your voice, please; sound carries down here, and so do names." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Ah, a student. Come closer to the light, such as it is, and let me see how far you've come." },
     { id = "g_other", when = { ["not"] = { class = "WARLOCK" } }, text = "You're not one of ours, which means you're either lost or very curious, and curiosity is the more dangerous of the two." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Sit, if you like; I'll be counting shards while you talk, so don't take offence." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, a familiar step. Sit, if you like; I'll be counting shards while you talk, so don't take offence." },
     { id = "g_word_deceived", when = { word = "deceived" }, text = "I hear you told someone upstairs a lie and they believed it. Well done, though you might try not to be caught in the telling of it." },
   },
 
@@ -695,7 +695,7 @@ P:NPC {
     { id = "n_shadowweave", cat = "cloth", when = { profession = { name = "Tailoring", min = 150 } }, place = "after",
       text = "Your stitching's tight and even; I can see it on your own sleeves. Most tailors who find their way down here sew like they're mending sacks." },
     { id = "n_priest", cat = "shadow", when = { class = "PRIEST" }, place = "before",
-      text = "A priest, and you didn't flinch at the stairs. There are priests of your order who wear my robes under their vestments, and you'd be surprised which ones." },
+      text = "You didn't flinch at the stairs. There are priests of your order who wear my robes under their vestments, and you'd be surprised which ones." },
   },
 
   start = "hello",
@@ -917,9 +917,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Sit at the bar, friend; you're one of the few who comes up those cellar stairs with clean boots." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll pour you one, but drink it near the door, where I can see you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Thirsty, are you? I'll pour you one, but drink it near the door, where I can see you." },
     { id = "g_default", text = "What'll it be? And stay away from the shadows, friend, if you know what's good for you." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Same as last time, or are you feeling brave?" },
+    { id = "g_back", when = { metBefore = true }, text = "Same as last time, or are you feeling brave tonight?" },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Going down? Wipe your feet on the way back up; whatever's on the cellar floor, I don't want it on mine." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Late for a drink, but not late for this place. Pull up a stool and keep your back to the wall." },
     { id = "g_fl_dry", when = { flirt = true, chance = 0.4 },
@@ -1613,7 +1613,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back! I've set aside a box of the good candles, the ones that don't smoke at vespers." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The reagents are on the shelves, and please mind the candle boxes on your way past." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for reagents? They're on the shelves, and please mind the candle boxes on your way past." },
     { id = "g_default", text = "Light be with you. Mind the candle boxes, please; the sacred ones are on top and I've only just stacked them." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back! Running short of something, I expect, for everyone always is." },
     { id = "g_mage", when = { class = "MAGE" }, text = "Feathers or powder, {class}? I keep the arcane things on the left shelf, away from the incense, after the incident." },
@@ -1633,7 +1633,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", text = "Brother Cassius, and these are the Cathedral's reagents: holy candles, feathers, symbols, powders and a few things for the druids I don't fully understand. Everyone who serves the Light needs something from this room sooner or later." },
-        { id = "h_priest", when = { class = "PRIEST" }, text = "A priest! Then you'll want candles, I expect, holy or sacred, for your prayers of fortitude. I've lit a few myself, just to be sure they burn properly, which Brother Kristoff says is wasteful." },
+        { id = "h_priest", when = { class = "PRIEST" }, text = "Candles, then, priest, I expect, holy or sacred, for your prayers of fortitude. I've lit a few myself, just to be sure they burn properly, which Brother Kristoff says is wasteful." },
         { id = "h_rogue", when = { class = "ROGUE" }, text = "Light be with you. I'll admit you're not my usual sort of customer, but flash powder is flash powder, and better you buy it here, blessed, than off a cart in Old Town cut with chalk." },
       },
       again = {
@@ -1861,7 +1861,7 @@ P:NPC {
       lines = {
         { id = "h_default", text = "Lord Tony Romano, at your service, and I mean that more literally than most lords would. I teach the city's rogues their trade, and I'll tell you the first lesson for free: nobody ever won a war by playing fair." },
         { id = "h_rogue", when = { class = "ROGUE" }, text = "Another blade for the shadows, and a sharp one by the look of you. Let's see what you've learned on the road, and let's see what the road's taught you wrong." },
-        { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin, in Old Town, and in my rooms. I'll assume you're lost, and I'll be charming about it, because you're carrying a very large hammer." },
+        { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin, in my rooms. I'll assume you're lost, and I'll be charming about it, because you're carrying a very large hammer." },
       },
       again = {
         { id = "h_again", text = "Anything else, friend? Speak low." },
@@ -2074,7 +2074,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Bows on the left and guns on the right; take your pick and don't point either at me." },
     { id = "g_default", text = "Welcome to the Empty Quiver! Bows on the left, guns on the right, and don't point either at my brother, however tempting." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Did the last one shoot straight, or have you come to complain?" },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, and you've the look of someone who's been sleeping in ditches. What are you shooting with these days?" },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "You've the look of someone who's been sleeping in ditches. What are you shooting with these days?" },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf! Come and tell me my Ironforge stock is rubbish, because every dwarf does, and then buy it anyway." },
   },
 
@@ -2297,10 +2297,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' I'll wager ye've learned tae love a proper axe by now! Come here, for I've one that'll sing for ye." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Axes are on the wall; take one or don't, but I'll nae be makin' small talk." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, it's yerself. Axes are on the wall; take one or don't, but I'll nae be makin' small talk." },
     { id = "g_default", text = "Axes, axes and more axes. If ye want a sword, the humans have plenty, and they'll bend on ye too." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Either that axe broke, or ye've finally learned to appreciate a proper blade." },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior! Come here, {g:lad|lass}, and lift this one; tell me it doesn't sing in yer hands." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "Come here, {g:lad|lass}, and lift this one; tell me it doesn't sing in yer hands." },
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "Well met, cousin, Ironforge or no. Mind ye don't stare at the tattoos; it's rude, even among our kind." },
   },
 
@@ -2528,7 +2528,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your shield's still in one piece! Let me see the dents; you've been fighting well." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the rack, take a shield, and be on your way." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need a shield? Mind the rack, take one, and be on your way." },
     { id = "g_default", text = "Shields, friend. Wood, iron and steel, and I've rapped on each one to be sure it'll take a hit you couldn't." },
     { id = "g_back", when = { metBefore = true }, text = "Back already? Let's see the shield; I can tell a lot about a fighter from the dents." },
     { id = "g_warrior", when = { class = { "WARRIOR", "PALADIN" } }, text = "Ah, someone who'll actually use one. Come in, and mind the rack; it bites." },
@@ -2551,7 +2551,7 @@ P:NPC {
           text = "That's a rank on your collar from the Champions' Hall, and I've sold shields to soldiers who never earned one. Let me knock on what you're carrying and see whether it's kept you alive by luck or by craft." },
 
         { id = "h_default", text = "Bryan Cross, shield merchant, and Old Town's been my corner since the city was rebuilt. A sword wins the fight, but a shield gets you home to eat supper, and I sleep better selling the second." },
-        { id = "h_warrior", when = { class = "WARRIOR" }, text = "A warrior, and you've been using that shield hard, by the look of the rim. I'll sell you a new one, but come and tell me what's been hitting the old one first." },
+        { id = "h_warrior", when = { class = "WARRIOR" }, text = "You've been using that shield hard, by the look of the rim. I'll sell you a new one, but come and tell me what's been hitting the old one first." },
         { id = "h_paladin", when = { class = "PALADIN" }, text = "One of the Cathedral's knights, are you? Your lot always want them blessed, and I always tell you the Light doesn't care what the shield's made of, only who's behind it." },
       },
       again = {
@@ -2779,7 +2779,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", text = "Darian Singh, and I sell only the finest arcane gear and fireworks, made by the crafters and mages here in the city of Stormwind. Since the fall of Dalaran it's been hard work keeping these shelves full, but I manage." },
-        { id = "h_mage", when = { class = "MAGE" }, text = "A mage! I sell a few things for your trade as well as for festivals, though I'll warn you now that Archmage Malin's students have already bought all the good candles." },
+        { id = "h_mage", when = { class = "MAGE" }, text = "I sell a few things for your trade as well as for festivals, though I'll warn you now that Archmage Malin's students have already bought all the good candles." },
       },
       again = {
         { id = "h_again", text = "Got a minute? I've a rocket here that whistles in three notes." },
@@ -2983,9 +2983,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's a face I'm glad to wave through! Stand easy, friend, for you've done more for this city than most who pass under that gate." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep moving, citizen, and keep your business short, for the Valley's for heroes and I've not decided yet which you are." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again, citizen? Keep moving, and keep your business short, for the Valley's for heroes and I've not decided yet which you are." },
     { id = "g_default", text = "Move along, citizen, unless you've business with the army. The Valley's for heroes and for those of us who guard them." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still in one piece, I see, and I can't say that for every face I've waved through this gate." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see, and I can't say that for every face I've waved through this gate." },
     { id = "g_soldier", when = { class = { "WARRIOR", "PALADIN" } }, text = "Stand easy, soldier. Or don't; I like a fighter who keeps their guard up." },
     { id = "g_onyxia", tags = { "news" }, when = { questDone = ONY_VICTORY }, text = "There's the one who brought down the Black Dragon! Every time I look up at that gate, I think of you." },
     { id = "g_masq", when = { questDone = MASQUERADE, ["not"] = { questDone = ONY_VICTORY } }, text = "I heard what happened in the throne room. Light help us, she sat beside the king's own son, and none of us saw it." },
@@ -3278,7 +3278,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've returned, precisely as I'd planned. Do come in; you're the one visitor whose arrival never throws my schedule off track." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, without an appointment. I'll see you, I suppose, but I'll be noting the interruption, and the last one too." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Once more without an appointment. I'll see you, I suppose, but I'll be noting the interruption, and the last one too." },
     { id = "g_default", text = "Ah, a visitor. Do you have an appointment? No? Well, I'll make an exception, but write it down for next time." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, exactly as I'd anticipated. I do like it when things go according to plan." },
     { id = "g_nef", tags = { "news" }, when = { questDone = NEF }, text = "The slayer of Nefarian! Stand there, if you please, so the recruits can see what a properly executed operation looks like." },
@@ -3551,7 +3551,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your rank's climbed, I see! I've a fine war mount waiting that suits it perfectly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The mounts are for officers, and I'll check your rank twice before I hand one over." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Come about a mount again? They're for officers, and I'll check your rank twice before I hand one over." },
     { id = "g_default", text = "Champions' Hall is behind me, and the war mounts are beside me, and both are for officers. What can I do for you?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Let's see if that rank has moved since last time." },
     { id = "g_commander", when = { pvpRank = 11 }, text = "Commander! Stand easy, {g:sir|ma'am}; you've earned the right to choose your mount, and I've a beauty waiting." },

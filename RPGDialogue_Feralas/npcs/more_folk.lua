@@ -339,7 +339,7 @@ P:NPC {
       lines = {
         { id = "h_default", text = "I am Antarius, and I care for the companions of those who come to Feathermoon. Most of them arrive soaked and angry, and they leave dry and only a little less angry." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. Feralas has fine beasts for the taming, and I would know, because sooner or later most of them end up in my pens." },
+          text = "If you're looking for a companion, hunter, Feralas has fine beasts for the taming, and I would know, because sooner or later most of them end up in my pens." },
       },
       again = {
         { id = "h_again", text = "Is there more? Speak softly; the nightsaber is sleeping." },
@@ -493,11 +493,11 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Welcome back, friend. I've the herbs you need, and news of who came in on the last boat." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Welcome to Sardor Isle. Reagents are on the shelf. Help yourself, then go." },
     { id = "g_default", text = "Welcome to Sardor Isle. If you need powders or herbs for your craft, you need not go further than this dock." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and dry this time. You are learning." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on the isle, and dry this time. You are learning." },
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, and one who came over the water. I keep wild thornroot and other seeds for your rites, if you need them." },
+      text = "You crossed the water to reach us, druid of the Circle. I keep wild thornroot and other seeds for your rites, if you need them." },
     { id = "n_travel", cat = "travel", when = { durability = { max = 0.4 } },
       text = "You look as though the crossing was not kind to you. Rest at Shyria's inn before you go anywhere near the naga shore." },
     { id = "n_b1", cat = "race", when = { race = { "Human", "Dwarf", "Gnome" } },
@@ -974,7 +974,7 @@ P:NPC {
     third = "{name} met Shyrka Wolfrunner, the orc stable master at Camp Mojache.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. Your beast's pen is clean, and the meat is fresh." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "There you are. Good. Your beast's pen is clean, and the meat is fresh." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You need a pen? Speak, and pay, and go." },
     { id = "g_default", text = "You need a pen for a beast? I have pens, and I have meat. Speak." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Your beast was well behaved, I will say that." },
@@ -985,7 +985,7 @@ P:NPC {
     { id = "n_wolf", cat = "pet", when = { pet = { family = "Wolf" } },
       text = "A wolf! Now there is a proper companion. My clan rode wolves before we ever learned to tame anything else." },
     { id = "n_b1", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. You should ride a wolf into battle once before you die, {class}, because nothing else in this world is like it." },
+      text = "You should ride a wolf into battle once before you die, {class}, because nothing else in this world is like it." },
   },
   start = "hello",
   nodes = {
@@ -1337,7 +1337,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and even Jewel lifted her head for you. Sit, friend, and tell me what you have learned." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the cat and the maps, and tell me what you need; I have a great deal of reading to do." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among my books? Mind the cat and the maps, and tell me what you need; I have a great deal of reading to do." },
     { id = "g_default", text = "Ishnu-alah. Mind the cat, please; Jewel has chosen my best map to sleep on, and I have not the heart to move her." },
     { id = "g_2", when = { metBefore = true }, text = "You return, and Jewel has not stirred since you left. I envy her the certainty of her purpose." },
     { id = "g_3", when = { questActive = TODO_QUEST("In Search of Knowledge") }, text = "Has Daryn Lightwind parted with the book? He guards the Temple's shelves as a dragon guards gold." },
@@ -1530,15 +1530,15 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned, and I have saved you a chair and a dozen questions. Sit, sit." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I am rather busy, so if this is not about Eldre'Thalas, I would ask you to be brief." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, you've returned. I am rather busy, so if this is not about Eldre'Thalas, I would ask you to be brief." },
     { id = "g_default", text = "Yes? If you have come about the ruins in the east, sit down. If not, I am rather busy." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. Good, for I have thought of three more things to ask you." },
+    { id = "g_2", when = { metBefore = true }, text = "Excellent, you've returned, for I have thought of three more things to ask you." },
     { id = "g_3", when = { questActive = TODO_QUEST("Elven Legends") }, text = "Have you been inside Eldre'Thalas yet? Tell me you have at least seen the gates." },
     { id = "g_4", when = { questDone = TODO_QUEST("Elven Legends") }, text = "So he died there, among the books. It is not the ending I hoped for, but it is an ending, and I thank you for it." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Then you may understand why the relics of one fugitive Highborne are worth ten years of my life." },
+      text = "You study the arcane yourself, so you may understand why the relics of one fugitive Highborne are worth ten years of my life." },
     { id = "n_2", cat = "race", when = { race = "Tauren" },
       text = "A tauren, on Sardor Isle! If Sage Korolusk has sent you to learn how far I have got, you may tell him that I am well ahead." },
   },
@@ -2274,7 +2274,7 @@ P:NPC {
     { id = "n_2", cat = "race", when = { race = { "Human", "Dwarf", "Gnome" } },
       text = "You will be wanting something heavier than kaldorei fare, I know. I keep a dark loaf for our allies, and they have yet to send one back." },
     { id = "n_b1", cat = "class", when = { class = "DRUID" },
-      text = "A druid! Then you will take the seed loaf, I think, for your order never seems to want anything that once had a face." },
+      text = "One of the Circle! You will take the seed loaf, I think, for your order never seems to want anything that once had a face." },
   },
   start = "hello",
   nodes = {
@@ -2603,7 +2603,7 @@ P:NPC {
     third = "{name} met Cawind Trueaim, the gunsmith and bowyer of Camp Mojache.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. I've a bow set aside, the best I've made this season." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Earth Mother's blessings, you've come back. I've a bow set aside, the best I've made this season." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows left, rifles right. Buy or don't." },
     { id = "g_default", text = "Bows on the left, rifles on the right. The arrows are fresh, and the powder is dry, which was not easy." },
     { id = "g_2", when = { metBefore = true }, text = "You are back. Did the string hold? Good; I thought that it would." },
@@ -2790,7 +2790,7 @@ P:NPC {
     { id = "n_2", cat = "craft", when = { profession = "Herbalism" },
       text = "You have been gathering, and I can smell golden sansam on you. If you have more than you need, friend, I am buying." },
     { id = "n_b1", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! The elements have their own remedies, I know, but even a shaman may want a potion on the day the spirits are busy elsewhere." },
+      text = "The elements have their own remedies, I know, but even a shaman may want a potion on the day the spirits are busy elsewhere." },
   },
   start = "hello",
   nodes = {

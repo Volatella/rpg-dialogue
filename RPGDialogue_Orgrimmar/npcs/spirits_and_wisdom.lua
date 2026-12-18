@@ -322,9 +322,9 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "The fire spirits are calm around you, friend. That's a rare thing. Come closer." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The fire spirits are restless today. Stand back, because they don't care for you." },
     { id = "g_hi", text = "The fire spirits are restless today, so stand back from the brazier, if you value your eyebrows." },
-    { id = "g_shaman", when = { class = "SHAMAN" }, text = "A shaman, come to learn more. Good, because the elements always have more to teach." },
+    { id = "g_shaman", when = { class = "SHAMAN" }, text = "Back to learn more, shaman? Good, because the elements always have more to teach." },
     { id = "g_brazier", text = "Come in, but mind the brazier, because it has burned since this city's first wall went up and I'll not have you kick it over." },
-    { id = "g_mage", when = { class = "MAGE" }, text = "A mage, so keep your hands at your sides in here, because the fire spirits remember every fireball." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "Keep your hands at your sides in here, mage, because the fire spirits remember every fireball." },
   },
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
@@ -490,7 +490,7 @@ P:NPC {
     { id = "g_hi", text = "If you're bleeding, sit down, and if you're not, stand over there and wait your turn." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece, I see. The grunts I patch up are rarely so lucky twice." },
     { id = "g_tally", text = "Don't lean on that wall, because those chalk marks are every grunt I've patched this season and I'm not counting them twice." },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior, so you'll be back on my bench before long. I'll keep the linen ready for you." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "With that axe, you'll be back on my bench before long. I'll keep the linen ready for you." },
   },
   notice = {
     { id = "n_weary", cat = "weary", when = { resSick = true },

@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.55.0 (2026-12-18): Many Mouths
+- Class lines open in each NPC's own voice instead of 'A <class>.'
+
 ## 1.54.0 (2026-12-18): Loose Threads
 - Smoothed NPC lines that still answered a different choice.
 

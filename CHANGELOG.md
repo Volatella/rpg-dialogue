@@ -2,6 +2,11 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.130.0 (2026-12-18): Many Mouths
+
+- About 1,150 returning greetings that opened "You again." now greet you in the NPC's own way (Rexxar: "Misha's ears went up before I saw you."; Cazul: "I know that step."); gruff and suspicious NPCs keep it. About 125 lines no longer name your class twice.
+- NPCs no longer all greet your class the same way. About 5,300 class lines that opened "A hunter.", "A warrior, and..." now open in the speaker's own voice (Durgen Stormpike: "Ach, there's a bow on yer back!"; Skuerto: "Ye clank like a smithy, warrior."); about one in six keep the plain opener where it fits best.
+
 ## 0.129.0 (2026-12-18): Loose Threads
 
 - When a plain question and a class-, race- or profession-only question shared one answer, a player who fit the gate got the gated answer to the plain question too (a hunter asking Clyde who buys black leather heard about their beast's hide). The 218 gated questions now have their own answer node.

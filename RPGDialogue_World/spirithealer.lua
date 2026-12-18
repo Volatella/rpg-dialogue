@@ -15,7 +15,7 @@ P:Pool {
   notices = { "death", "dark", "lock_soulstone", "lock_shards", "lock_stones", "lock_shadow", "lock_taint" },
   temper = { "sharp", "steady" },
   greetings = {
-    { id = "g_again", when = { deaths = { min = 5 } }, text = "You again, and your file grows thicker every time I open it." },
+    { id = "g_again", when = { deaths = { min = 5 } }, text = "Returned to me once more, and your file grows thicker every time I open it." },
     { id = "g_first", when = { deaths = { max = 1 } }, text = "Do not be afraid, not yet anyway. Come closer, and let me have a look at you." },
     { id = "g_plain", text = "Your body is waiting for you, and so am I." },
     { id = "g_hush", text = "Speak quietly, if you would; the others are listening today." },

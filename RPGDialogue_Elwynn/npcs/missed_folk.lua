@@ -16,7 +16,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back. Your bindings have grown stronger, and I confess I've been looking forward to seeing them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak your business, and briefly. My patience with you is thinner than the veil." },
     { id = "g_default", text = "Good day. If you've no business with the things beyond, then mine isn't with you, and we may part friends." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. The Brothers haven't driven me off yet, as you see." },
+    { id = "g_2", when = { metBefore = true }, text = "We meet again among the graves. The Brothers haven't driven me off yet, as you see." },
     { id = "g_3", when = { class = "WARLOCK" }, text = "Ah, a practitioner. Are you weary of one of your charges, or only hoping for one with a more agreeable name?" },
   },
   notice = {
@@ -551,7 +551,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and welcome. You're the one person on this pier I'd sooner talk to than Lee, which isn't saying much, but I mean it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Fresh fish, if you're buying, and if you're only looking, look quietly and leave Lee to his stories." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the pier, are you? Fresh fish, if you're buying, and if you're only looking, look quietly and leave Lee to his stories." },
     { id = "g_default", text = "Morning. Fresh off the lake, if you're buying. If you're only looking, look quietly, or Lee will give you the speech." },
     { id = "g_2", when = { metBefore = true }, text = "Back again. The fish haven't got any cheaper, nor any scarcer, which is about all I ask of a day." },
     { id = "g_3", when = { questActive = TODO_QUEST("A Net Disaster") }, text = "Any luck with what I asked? I've been fishing with a hand line since, like a boy, and Lee's enjoying it far too much." },
@@ -740,7 +740,7 @@ P:NPC {
     third = "{name} met Quartermaster Hicks, who keeps the weapons at Westbrook Garrison in Elwynn Forest.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Good. The better blades are in the back rack; sign for what you take." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back at the rack. Good. The better blades are in the back rack; sign for what you take." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Sign for what you take and move along. I've a garrison to arm." },
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Night issue. Sign for what you take, and bring it back with blood on it or not at all." },
     { id = "g_default", text = "Westbrook armoury. Swords on the left, axes on the right, and hands off the rack until you've said what you want." },
@@ -927,7 +927,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you survived! That's rare enough out here that I kept a good shield back, just in case you did." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy what you need; you'll be dead in those woods soon enough anyway, mark my words." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still alive, are you? Buy what you need; you'll be dead in those woods soon enough anyway, mark my words." },
     { id = "g_y1", when = { timeOfDay = "night" }, text = "Out at night, are you? Wonderful. They can see in the dark, you know, and you can't. Take a second shield." },
     { id = "g_default", text = "Come for armour? Good, because you'll need it. Have you seen what's out in those woods? No, you haven't, or you'd be wearing more." },
     { id = "g_2", when = { metBefore = true }, text = "You're alive! That's a pleasant surprise, and I don't get many." },
@@ -1113,7 +1113,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back! That jerkin's worn in beautifully, and I've just the oil for it, as it happens." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy what you need, friend, and save the small talk for someone else." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my corner. Buy what you need, friend, and save the small talk for someone else." },
     { id = "g_default", text = "Good day, good day! Leather's my line, friend, light on the shoulders and quiet in the woods. Let me look at the length of your arm." },
     { id = "g_2", when = { metBefore = true }, text = "Welcome back! That jerkin's worn in nicely. It'll be the better for a little oil, mind, which I happen to sell." },
     { id = "g_3", when = { class = { "ROGUE", "HUNTER", "DRUID" } }, text = "Now here's somebody who knows what they need. Step past the ironmongers, friend, the good stuff's in my corner." },

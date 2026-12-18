@@ -18,9 +18,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, it's you. I've a ledger full o' problems an' you're the one visitor who tends tae solve them instead o' addin' tae them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If ye've a ghost story for me, save it, for I've had my fill o' frightened keepers this week." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ach, you. If ye've a ghost story for me, save it, for I've had my fill o' frightened keepers this week." },
     { id = "g_default", text = "If ye've come tae gawp at the old stair, gawp quickly, for I've ledgers tae finish." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good; at least you came up the stair, while my keepers wait for the stair to come to them." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, and good; at least you came up the stair, while my keepers wait for the stair to come to them." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Restless Dead") }, text = "I don't have time for ghouls and ghosts, so I'm hopin' you've made some for me. Well?" },
     { id = "g_after", when = { questDone = TODO_QUEST("The Restless Dead") }, text = "There's the one who put my dead back tae bed. The keepers are goin' below again, grumblin', but goin'." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the hall stayed quiet, which I'll take as a compliment tae your work." },

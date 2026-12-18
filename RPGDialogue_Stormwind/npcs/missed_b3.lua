@@ -193,7 +193,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello! You're nice, and you're not poking me, so you can walk with us if you like." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You're nearly as annoying as Twain, and he's very annoying." },
     { id = "g_default", text = "Hello. We've been walking forever, and Twain keeps poking me, and Miss Danna won't do anything about it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! We're still walking, and he's still poking me." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, hi! We're still walking, and he's still poking me." },
   },
   notice = {
     { id = "n_gnome", cat = "wonder", when = { race = "Gnome" },
@@ -1077,7 +1077,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Don't tell Donna which way I went, please, because you're on my side." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. You'll tell Donna where I am, I know you will, so I'm not stopping." },
     { id = "g_default", text = "Can't stop, can't stop! Is she behind me, and how far, because I'm not allowed to look round?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again! She's still after me, and I've been round the whole square twice." },
+    { id = "g_back", when = { metBefore = true }, text = "Hide me, hide me! She's still after me, and I've been round the whole square twice." },
   },
   notice = {
     { id = "n_fast", cat = "watch", when = { class = { "ROGUE", "HUNTER" } },

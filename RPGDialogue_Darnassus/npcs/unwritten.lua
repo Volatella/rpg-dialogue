@@ -551,7 +551,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Walk where you like; the city knows you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. Keep to the paths." },
     { id = "g_default", text = "Ishnu-alah. Keep to the paths, traveler, and the city will keep you." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I'd say you're lost, but you walk like you know exactly where you are going." },
+    { id = "g_back", when = { metBefore = true }, text = "Ishnu-alah, wanderer. I'd say you're lost, but you walk like you know exactly where you are going." },
   },
   start = "hello",
   nodes = {
@@ -724,7 +724,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, {name}! Your last donation filled half a crate, and I counted it twice for the pleasure of it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've something for the stockpiles, put it down, and if not, please don't stand in front of my ledger." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the stockpiles, are you? If you've something for them, put it down, and if not, please don't stand in front of my ledger." },
     { id = "g_default", text = "You there! Do you have anything to give for the war effort? Every bandage and bar of copper counts." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Alliance Needs Your Help!") }, text = "The Alliance needs your help, {name}. Have you brought anything for the stockpiles?" },
   },
@@ -1265,7 +1265,7 @@ P:NPC {
     { id = "g_quest", when = { questActive = TODO_QUEST("The Lunar Festival") }, text = "Valadar Starsong waits for you in Moonglade. Go when you are ready, and go with a light heart." },
   },
   notice = {
-    { id = "n_druid", cat = "class", when = { class = "DRUID" }, text = "A druid! You need no directions to Moonglade, I think; your own wings will carry you there." },
+    { id = "n_druid", cat = "class", when = { class = "DRUID" }, text = "You need no directions to Moonglade, druid, I think; your own wings will carry you there." },
   },
   start = "hello",
   nodes = {

@@ -29,7 +29,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Then you'll understand that the Hunt isn't about killing; it's about knowing a beast well enough to earn the right." },
+      text = "You are a hunter, so you know that the Hunt isn't about killing; it's about knowing a beast well enough to earn the right." },
     { id = "n_pet", cat = "pet", when = { pet = true },
       text = "Your companion walks proudly. Treat it well, for the forest is watching how we treat its children." },
   },
@@ -126,7 +126,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_torek", when = { questDone = TODO_QUEST("Torek's Assault") }, text = "Torek's raiders say you stood with them at the Silverwing Outpost. I understand why the Horde fights here, little one, but I hope you will remember the forest when the fighting is done." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman. You must feel it too, the way the ancient spirits of this forest watch us, and how little they welcome what we do here." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Earth Mother guide you, shaman. You must feel it too, the way the ancient spirits of this forest watch us, and how little they welcome what we do here." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. So many hunters come back hurt from the trees that I am glad of anyone who can mend them, whatever voice answers your prayers." },
         { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "The arcane comes off you like heat off a stone, and I can feel it from here. Please be careful with your fire in this forest, because it is the most beautiful thing I know, and it would burn very quickly." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "This forest still has burned ground where the demons walked not so long ago, and it goes quiet around you. I will not turn you away, but I would ask you to keep what follows you close." },
@@ -146,7 +146,7 @@ P:NPC {
         { id = "h_call", when = { metBefore = true },
           text = "Can you hear the Hunt calling? It is quiet, and it doesn't come from the trees; it comes from somewhere deep inside you." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. You will want to fight in this forest, I know, but I ask you to look at it first." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid, walking in this forest! Then you see what I see, and you know how it hurts to fight the kaldorei over trees we both love." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "One who walks the Dream, here in this forest! Then you see what I see, and you know how it hurts to fight the kaldorei over trees we both love." },
       },
       again = {
         { id = "h_again", text = "The forest is listening, and so are the ancestors, so speak softly." },
@@ -352,9 +352,9 @@ P:NPC {
       lines = {
         { id = "o_ashenvale_wrong", tags = { "news" }, when = { gossip = { topic = "ashenvale", stance = "wrong" } },
           text = "Senani says you think the logging's wrong. I count the logs, and I'd count fewer if you had your way, but I'd still count them." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman. You lot talk to everything, I hear, so maybe you can talk my wagon wheels out of the mud on the Splintertree road." },
-        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest. Good, then you can pray over the next wagon the elves set fire to, because I've run out of things to say to them." },
-        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "A mage, and I suppose you'll want to know where the caravans are headed. Don't light anything near the timber, that's all I ask, because a burning wagon means a week of recounting." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Totems, eh? You lot talk to everything, I hear, so maybe you can talk my wagon wheels out of the mud on the Splintertree road." },
+        { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "Holy type, are you? Good, then you can pray over the next wagon the elves set fire to, because I've run out of things to say to them." },
+        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "Spellcaster, is it? I suppose you'll want to know where the caravans are headed. Don't light anything near the timber, that's all I ask, because a burning wagon means a week of recounting." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "The kodos don't like the smell of whatever you keep in that pocket, and neither do I, so state your business and keep your pet away from the harness." },
         { id = "h_hrogue", when = { class = "ROGUE", race = { "Orc", "Troll", "Scourge" } }, text = "You're the sort who counts other people's wagons, I can tell. So am I, so let's be clear that every crate here has already been counted twice." },
         { id = "h_default", text = "Name's Mastok. I track every caravan in and out of Splintertree, because people are trouble and wagons are just wagons, and the Horde fights on its supplies whether the warriors admit it or not." },
@@ -363,9 +363,9 @@ P:NPC {
         { id = "h_standstill", when = { questActive = TODO_QUEST("Stonetalon Standstill") },
           text = "The lake by the Talondeep Path has come alive and attacks anything on the road, so the transports to Stonetalon are at a standstill. Put it down, and while you're there, scout that gazebo on Mystral Lake." },
         { id = "h_count", when = { metBefore = true }, text = "Seventeen wagons this week, and the elves burned three of them. I count the burned ones too, so I remember who to be angry at." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. The elves keep burning my wagons on the Stonetalon road, and a few axes riding along might change their minds." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Good, an axe. The elves keep burning my wagons on the Stonetalon road, and a few axes riding along might change their minds." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter. Your beast had better not spook the kodos, because a spooked kodo is a wagon in a ditch." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid. If you're here to tell me the lumber hurts the trees, you'll have to get in line, and the line is long." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "There's leaf-smell on you. If you're here to tell me the lumber hurts the trees, you'll have to get in line, and the line is long." },
       },
       again = {
         { id = "h_again", text = "What now? Make it quick, because I've wagons to count." },
@@ -511,9 +511,9 @@ P:NPC {
         { id = "h_dd_torek", tags = { "news" }, when = { questDone = TODO_QUEST("Torek's Assault") }, text = "You went with Torek to hit the elves' outpost and came back with all your fingers, mon. Dat be a good day for Splintertree, and a bad one for de Sentinels." },
         { id = "o_warchief_soft", tags = { "news" }, when = { gossip = { topic = "warchief", stance = "soft" } },
           text = "Torek be tellin' everyone you think Thrall gone soft, mon. Careful, de Darkspear owe him our lives, an' we don't forget it." },
-        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, eh? The night elves got their own spirits in these trees, and they be whispering about us, so keep your ears open on the paths." },
+        { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Spirits be walkin' wit' you, I see. The night elves got their own spirits in these trees, and they be whispering about us, so keep your ears open on the paths." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest walkin' into Splintertree, mon. The loa or the Light or whatever you be listenin' to, I hope it tell you where the elves be hidin', because the trees sure won't." },
-        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "A mage, eh? De elf runners be too quick for arrows half the time, so if you can freeze one where he stand, Kuray'bin gonna like you a lot." },
+        { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } }, text = "You got da arcane in your fingers, mon. De elf runners be too quick for arrows half the time, so if you can freeze one where he stand, Kuray'bin gonna like you a lot." },
         { id = "h_hlock", when = { class = "WARLOCK", race = { "Orc", "Scourge" } }, text = "The orcs here be watchin' you sideways, mon, so don't take it personal. They got long memories about the kind of power you smell of." },
         { id = "h_default", text = "I be Kuray'bin, and I watch the paths into Splintertree. The night elves send runners through the trees, quick and quiet, and I make sure they don't get home." },
         { id = "h_outrunners", tags = { "news" }, when = { questActive = TODO_QUEST("Ashenvale Outrunners") },
@@ -521,8 +521,8 @@ P:NPC {
         { id = "h_creak", when = { metBefore = true }, text = "Every night the trees creak and I think it be elves, and every morning I still be alive. Either I'm lucky, mon, or the trees be on my side." },
         { id = "h_blind", when = { questDone = TODO_QUEST("Ashenvale Outrunners") },
           text = "Those outrunners won't be tellin' anybody nothin' now. Blind the Alliance, mon, and they think twice before they come." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior, mon. The elf runners be too quick for big axes, so you gonna have to learn to move." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid, mon. You be listening to dis forest more than any of us, so tell me, is it angry with da Horde or only with da axes?" },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Big axe you got dere, mon. The elf runners be too quick for big axes, so you gonna have to learn to move." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "You smell like da woods, druid. You be listening to dis forest more than any of us, so tell me, is it angry with da Horde or only with da axes?" },
       },
       again = {
         { id = "h_again", text = "Keep your voice down out here, mon, and tell me what you be needin'." },

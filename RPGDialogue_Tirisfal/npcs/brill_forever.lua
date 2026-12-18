@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Good; I've been wondering how you've fared, and I'm glad to see the Light hasn't burned you through yet." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak, if you need something; I'll listen, but I'll not pretend to be glad of it today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "At my door again. Speak, if you need something; I'll listen, but I'll not pretend to be glad of it today." },
     { id = "g_default", text = "The Light shines for everyone, even here. What can I do for you?" },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "Welcome, paladin. Have you come to train, or only to stand somewhere you're not stared at?" },
     { id = "g_back", when = { metBefore = true }, text = "You're back. Good; I like to see how my people are faring." },
@@ -262,7 +262,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again! Pull up a stool by the fire, friend, because I've a new recipe and you're the only one who praises my stew." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Take a stool and follow the recipe exactly, and please don't tell me again that it tastes of nothing." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for another lesson? Take a stool and follow the recipe exactly, and please don't tell me again that it tastes of nothing." },
     { id = "g_default", text = "I can teach you how to cook! Pull up a stool." },
     { id = "g_cook", when = { profession = "Cooking" }, text = "Cooking is a lifelong pursuit, and I see we share the same passion!" },
     { id = "g_back", when = { metBefore = true }, text = "Back in my kitchen! Mind the pot; it's always hotter than it looks." },
@@ -453,7 +453,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, the one who gives me something to watch. Brill's a duller play without you in it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Brill must agree with you, though I can't say I do, so carry on past me." },
     { id = "g_default", text = "Another new face in Brill. They come and go like the fog these days." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Brill must agree with you." },
+    { id = "g_back", when = { metBefore = true }, text = "Still here, are you? Brill must agree with you." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "A tauren, in Brill. You've made my week, and I shall be telling the Gallows' End about you before you've reached the end of the street." },
   },
 

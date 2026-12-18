@@ -22,7 +22,7 @@ P:Pool {
     { id = "ybguardrefuge1", when = { race = "Dwarf" }, text = "Ironforge's men stood on these hills once. If you see the King, tell him Stromgarde remembers." },
     { id = "yguardrefuge3", text = "The Dabyrie farm sends us bread when they can. Kenata's a hard old woman, but she bakes like a saint." },
     { id = "yguardrefuge4", when = { race = "Human" }, text = "From Stormwind, are you? Tell them we're still here. Tell them we could use some help." },
-    { id = "yguardrefuge5", when = { class = "PALADIN" }, text = "A paladin! Lieutenant Valorcall will be glad to see you. He's the last of the Silver Hand in these parts." },
+    { id = "yguardrefuge5", when = { class = "PALADIN" }, text = "Light bless you, paladin! Lieutenant Valorcall will be glad to see you. He's the last of the Silver Hand in these parts." },
     { id = "xl_dwarf", when = { race = "Dwarf" }, text = "Ironforge sent us rifles once, before the Third War. If you're writing home, {g:lad|lass}, tell them we'd take more." },
     { id = "xl_trollbane", text = "Lord Galen's sworn to retake the keep, and every one of us here has sworn it with him, for whatever that's worth to a soldier in a tent." },
     { id = "l_default", text = "The Third War took the keep, but it didn't take us, and we'll be here until Stromgarde is ours again." },
@@ -60,7 +60,7 @@ P:Pool {
   },
   react = { { id = "r_stealth", on = "stealth", text = "Someone's creeping by the wall, so show yourself before I put an axe in the shadow." } },
   lines = {
-    { id = "ybguardhammerfall1", when = { class = "SHAMAN" }, text = "A shaman. The spirits are restless here, so close to the old cages. Say a word to them for us." },
+    { id = "ybguardhammerfall1", when = { class = "SHAMAN" }, text = "You hear them too, shaman. The spirits are restless here, so close to the old cages. Say a word to them for us." },
     { id = "yguardhammerfall3", text = "My father stood in chains in this very yard. I stand guard on the same stones, free, and I spit on them every morning." },
     { id = "yguardhammerfall4", when = { race = "Tauren" }, text = "A tauren this far east! Brumn Winterhoof camps on the hill to the north. He'll be glad to hear a voice from home." },
     { id = "yguardhammerfall5", when = { race = "Troll" }, text = "Darkspear, eh? The Witherbark in the hills are no kin of yours, I hope. They've been drumming every night." },

@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {class}. Sit, and I'll pour you something; Hammerfall is a lonelier place than it looks." },
-    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you need and go, because I have no patience left for you today." },
+    { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? Say what you need and go, because I have no patience left for you today." },
     { id = "g_default", text = "Welcome, {class}. Sit, if you like; few in Hammerfall do." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Summoning the Princess") }, metBefore = true }, text = "You return. The Lady said you might." },
     { id = "g_away", when = { ["not"] = { questDone = TODO_QUEST("Summoning the Princess") }, away = 14 }, text = "Gone {away}, and the stones beneath Arathi have not stopped whispering. Did you hear them, where you went?" },
@@ -26,9 +26,9 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. The earth speaks to you, then, as it speaks to me, though I think it tells us very different things." },
+      text = "The earth speaks to you, then, as it speaks to me, though I think it tells us very different things." },
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
-      text = "A warlock. You understand, I think, that power answers to those who are willing to call it by name." },
+      text = "You smell of the Twisting Nether, warlock. You understand, I think, that power answers to those who are willing to call it by name." },
     { id = "n_lore", cat = "lore", when = { questDone = TODO_QUEST("Summoning the Princess") },
       text = "You smell of the shards, and of something broken there. I will not ask what you did, for I think I already know." },
   },

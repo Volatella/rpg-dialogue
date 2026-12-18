@@ -19,9 +19,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you. Fine, fine, I'll admit you're the only one who never asks who I was. Want a roach? I'll pick you a lively one." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Want a roach or not? I'm not in the mood for chatter, and I'm certainly not in the mood for questions." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my cages? Want a roach or not? I'm not in the mood for chatter, and I'm certainly not in the mood for questions." },
     { id = "g_default", text = "What? You want a roach or not? I haven't got all night, and neither have they." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Did the last roach die? They don't, usually; they're tougher than you." },
+    { id = "g_back", when = { metBefore = true }, text = "Back already? Did the last roach die? They don't, usually; they're tougher than you." },
     { id = "g_blues", when = { questActive = TODO_QUEST("The Jeremiah Blues") }, text = "Who sent you? Bauhaus? That census-counting busybody needs to keep my old name out of his mouth." },
     { id = "g_charm", when = { questActive = TODO_QUEST("Good Luck Charm") }, text = "Did you get my good luck charm back from Janice's farm yet? Then why are you standing here looking at me?" },
   },
@@ -233,7 +233,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to me! I've a cloak in Lordaeron blue that I hid from the others especially for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll show you the green things today, since you clearly have no eye for the blue." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my stall? I'll show you the green things today, since you clearly have no eye for the blue." },
     { id = "g_default", text = "Ah, a discerning customer! I can always tell; they look at the blue things first." },
     { id = "g_back", when = { metBefore = true }, text = "My favourite customer returns! Well, one of my favourites, but you're very high on the list." },
     { id = "g_green", when = { race = "Scourge" }, text = "Welcome, welcome, and you'll forgive me for saying it, but a touch of blue would do wonders against that greenish cast of yours." },
@@ -611,7 +611,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Mind the left, that's still live. No, come in, I've finally got the dragonling's wing to flap." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, it's you! Mind the left, that's still live. No, come in, I've finally got the dragonling's wing to flap." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stay right where you are, on that flagstone. I've wired the rest of the floor, and I'm in no mood to warn you twice." },
     { id = "g_default", text = "Careful where you step! No, the other way; that one's live." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, wonderful! I've just about finished something that will either impress you or remove the eyebrows you've got left." },
@@ -798,10 +798,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a customer who keeps coming back! I've wiped your name off the other tally entirely." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Coin first, then powder. I've chalked you up as a slow payer, and the chalk doesn't lie." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back with coin this time? Coin first, then powder. I've chalked you up as a slow payer, and the chalk doesn't lie." },
     { id = "g_default", text = "Blasting powder, bolts, copper tubes. Whatever you're building, I hope it works better than Graham's." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Still in one piece, I see, which puts you ahead of most of my customers." },
-    { id = "g_regular", when = { timesTalked = { min = 4 } }, text = "You again, and with all your fingers, too. I may stop saving you a space on my wall of customers who never came back." },
+    { id = "g_regular", when = { timesTalked = { min = 4 } }, text = "Look at that, all your fingers still on. I may stop saving you a space on my wall of customers who never came back." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Yes, I'm open. Explosions don't keep shop hours, so I gave up keeping them myself." },
   },
 
@@ -979,7 +979,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I've a stack of cured hides on the left, set by for someone who knows their worth." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Hides on the left, tools on the right, and your hands in your pockets, if you please." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the shop? Hides on the left, tools on the right, and your hands in your pockets, if you please." },
     { id = "g_default", text = "Hides on the left, tools on the right, and don't touch either without asking." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Bring me anything worth tanning?" },
     { id = "g_skinner", when = { metBefore = true, profession = "Skinning" }, text = "Back again, and with a skinning knife on your belt. Let's hope you've been using it properly this time." },

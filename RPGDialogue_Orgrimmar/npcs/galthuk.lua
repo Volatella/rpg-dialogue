@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_troll", when = { race = "Troll" }, text = "Leave the charms and the shrunken heads at the edge of the stall, troll. My blades don't need blessing, only a strong arm." },
     { id = "g_orc", when = { race = "Orc" }, text = "Lok'tar, {g:brother|sister}. It's good to see a proper orc face in a city this full of trolls and walking corpses." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Either you liked my steel or you liked my company, and nobody likes my company." },
-    { id = "g_back_dead", when = { metBefore = true, race = "Scourge" }, text = "You again. I'll say this for you, corpse, you don't scare off, and I've seen living grunts run from my stall for less." },
+    { id = "g_back_dead", when = { metBefore = true, race = "Scourge" }, text = "Still haunting my stall, corpse? I'll say this for you, you don't scare off, and I've seen living grunts run from my stall for less." },
     { id = "g_soft", priority = 20, when = { npcFlagBefore = "told_brother", race = "Scourge" },
       text = "Ah, it's you. Stand where you like; I've been thinking on what you said about the dead remembering." },
     { id = "g_away", when = { away = 14 }, text = "{away} gone, and the city didn't fall without you. Still, I'll admit the stall was quieter." },

@@ -33,7 +33,7 @@ P:NPC {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
       text = "A young druid! There's word waiting for you from your teacher. The glade has been expecting you." },
     { id = "n_lock_shadow", cat = "lock_shadow", when = { class = "WARLOCK" },
-      text = "The boars I count every morning have all turned their heads toward you, and they do that only for a hunter or a storm. Your shadow lies heavier on the grass than it ought to, {class}, and the balance of this glade feels it." },
+      text = "The boars I count every morning have all turned their heads toward you, and they do that only for a hunter or a storm. Your shadow lies heavier on the grass than it ought to, and the balance of this glade feels it." },
   },
 
   start = "hello",
@@ -217,7 +217,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Mind the cubs, stranger. They're curious little things, and they've gone very still since you came up the path." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Grell", min = 20 } },
           text = "The grells have thinned since you began your work in the glade, and the balance is easier to keep for it. Take care not to tip it the other way, though, because Shadowglen needs a few of everything, even grells." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The morning light delights me every day, and one who speaks with spirits delights me too. Ishnu-alah, and welcome to Shadowglen." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "The morning light delights me every day, and one who speaks with spirits delights me too. Ishnu-alah, shaman, and welcome to Shadowglen." },
       },
       again = {
         { id = "h_again", text = "The light's moving; walk with me a little, and ask as we go." },
@@ -343,7 +343,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The roots are quiet when you come now, and I've stopped worrying about it. Welcome back, friend; Aldrassil seems to like you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay on the ramp, please, and speak from there; the roots are uneasy when you come too near." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at Aldrassil? Stay on the ramp, please, and speak from there; the roots are uneasy when you come too near." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I won't have a demon-caller at Aldrassil's roots. Say your piece from the ramp, please, and come no closer." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "The roots stay still when you come now, or nearly. I don't understand it, and I'm not sure I like it, but I'll hear you." },
     { id = "g_tree", text = "Peace, young one. Aldrassil is listening, as it always is. Speak kindly near it." },
@@ -450,7 +450,7 @@ P:NPC {
         { id = "h_dd_balance", when = { questDone = TODO_QUEST("The Balance of Nature") }, text = "Ilthalaine says you thinned the nightsabers and boars as he asked, and the glade breathes easier for it. Some would call that killing, but a druid calls it tending, and so do I." },
         { id = "h_dd_iverron", tags = { "news" }, when = { questDone = TODO_QUEST("Iverron's Antidote") }, text = "Iverron came out to the glade this morning, pale but walking, and he told everyone who would listen that you brought the cure. I am glad the antidote worked, {class}." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at Aldrassil's roots! I've often wondered whether a prayer does a tree any good, and now I can ask someone who would know." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! I've only read of your order, and I confess I imagined you taller, though perhaps that's the armor making me expect it." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "I've only read of your order, paladin, and I confess I imagined you taller, though perhaps that's the armor making me expect it." },
         { id = "h_default", key = true,
           text = "I am Melithar Staghelm. I tend Aldrassil's roots and the young ones who come to it, and both need the kind of patience only long centuries teach." },
         { id = "h_woodland", tags = { "news" }, when = { questActive = TODO_QUEST("The Woodland Protector") },
@@ -458,13 +458,13 @@ P:NPC {
         { id = "h_hum", when = { metBefore = true }, text = "Aldrassil hums when the wind is right, so put your ear to the bark one day and listen. Tenaron, up at the crown, finds it undignified, but Tenaron is wrong." },
         { id = "h_moss", when = { questDone = TODO_QUEST("The Woodland Protector") },
           text = "So there was fel moss on the grells, and Tarindrella was right to come. If it's in them, I fear it's in the Gnarlpine too." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Lower your voice near the roots, please, because Aldrassil has heard enough clashing steel for one age." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. The young ones of Aldrassil learn the bow and the beast together, and I'm glad to see one who has stuck with it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Lower your voice near the roots, warrior, please, because Aldrassil has heard enough clashing steel for one age." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "The young ones of Aldrassil learn the bow and the beast together, and I'm glad to see a hunter who has stuck with it." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage, beneath Aldrassil! Forgive me for staring, but I've never seen one this close to the old tree, and I can't help wondering whether it hums for you as it hums for us." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "The Gnarlpine went mad from the same rot you carry, and I won't let it near Aldrassil. Speak from where you are." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've come and gone without the roots shuddering, mostly. Say what you need, and I'll try not to stare." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "The roots of Aldrassil shivered when you came up the ramp. Keep whatever follows you away from them, because the old tree has felt enough of the fel already." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Speak softly near the roots, for I believe Aldrassil hears every word, as the old forests of Ashenvale did. Do your spirits hear it too?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Speak softly near the roots, shaman, for I believe Aldrassil hears every word, as the old forests of Ashenvale did. Do your spirits hear it too?" },
       },
       again = {
         { id = "h_again", text = "Aldrassil's in no hurry, and neither am I." },
@@ -720,8 +720,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, all the way up at Aldrassil's crown! From here the moon seems close enough to touch, and I've always thought priests ought to see it so." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, in Shadowglen of all places! Mind your step on the ramp, {class}, because Aldrassil's bark has seen fewer iron boots than you have." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "All the way up at Aldrassil's crown, priest! From here the moon seems close enough to touch, and I've always thought your kind ought to see it so." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, in Shadowglen of all places! Mind your step on the ramp, because Aldrassil's bark has seen fewer iron boots than you have." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A young druid, setting out from Shadowglen. Aldrassil has watched many of the Circle's children go down that path, and each carried a little of its strength away with them." },
         { id = "h_default", key = true,
           text = "I am Tenaron Stormgrip, and I watch over Shadowglen from Aldrassil's crown. Every young kaldorei who leaves the glade passes beneath me on the way, and I remember each of them." },
@@ -734,7 +734,7 @@ P:NPC {
           text = "You came back up the tree. Most don't, once the world below has them. Sit, and tell me what you've seen down there." },
         { id = "h_visitor", when = { ["not"] = { race = "NightElf" } },
           text = "A visitor, all the way up to Aldrassil's crown! You are either very curious or very lost, and both are welcome here." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, come to the crown of Aldrassil! I have watched every young one walk down to Dolanaar for longer than your mountains have had names, and your path is unusual, but welcome." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Come to the crown of Aldrassil, shaman! I have watched every young one walk down to Dolanaar for longer than your mountains have had names, and your path is unusual, but welcome." },
       },
       again = {
         { id = "h_again", text = "The view will keep. What would you ask?" },
@@ -1172,7 +1172,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_egg", when = { questDone = TODO_QUEST("Webwood Egg") }, text = "Gilshalan says you brought a Webwood egg out of the spiders' den, which was braver than it was wise. Every nest disturbed is one less brood of the venom that nearly took Iverron, so I am glad of it all the same." },
-        { id = "h_apriest", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "PRIEST", faction = "Alliance" }, text = "A priest! Oh, I'm glad, for my friend Iverron lies poisoned near the Webwood and I can't stop thinking of him, so perhaps you'll go and see him for me." },
+        { id = "h_apriest", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "PRIEST", faction = "Alliance" }, text = "Oh, a priest, I'm glad, for my friend Iverron lies poisoned near the Webwood and I can't stop thinking of him, so perhaps you'll go and see him for me." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, here in Shadowglen? Then perhaps you'll understand why I worry so, because your order swears to stand by those who can't stand alone." },
         { id = "h_default", key = true,
           when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") } }, text = "I am Dirania Silvershine, and Shadowglen has always felt like home to me, even now, though a friend of mine has me worried today, Elune keep him." },
@@ -1183,12 +1183,12 @@ P:NPC {
         { id = "h_saved", when = { questDone = TODO_QUEST("Iverron's Antidote") }, text = "Iverron's on his feet already, and talking about going back into the cave. Some friends you have to keep saving. Thank you for this time." },
         { id = "h_bitten", tags = { "news" }, when = { questActive = TODO_QUEST("A Friend in Need") },
           text = "Bitten by Githyiss? I've warned him about those spiders more times than I can count! All right, then, we can make an antidote." },
-        { id = "h_warcl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Oh, good, because my friend Iverron went too near the spider cave, and I'm not much use with a blade." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! You'll know spider tracks when you see them, and there are far too many near the cave today." },
-        { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "DRUID", faction = "Alliance" }, text = "A druid! Iverron has gone near the spider cave again, and I keep thinking a druid's healing might do more for that venom than anything I can brew." },
-        { id = "h_magecl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "MAGE", faction = "Alliance" }, text = "A mage, here? You couldn't magic away spider venom, I suppose, because Iverron's gone into the Webwood again." },
+        { id = "h_warcl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "WARRIOR", faction = "Alliance" }, text = "Oh, good, a warrior, because my friend Iverron went too near the spider cave, and I'm not much use with a blade." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You'll know spider tracks when you see them, hunter, and there are far too many near the cave today." },
+        { id = "h_druidcl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "DRUID", faction = "Alliance" }, text = "Iverron has gone near the spider cave again, and I keep thinking a druid's healing might do more for that venom than anything I can brew." },
+        { id = "h_magecl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "MAGE", faction = "Alliance" }, text = "You couldn't magic away spider venom, mage, I suppose, because Iverron's gone into the Webwood again." },
         { id = "h_lockcl", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "WARLOCK", faction = "Alliance" }, text = "I suppose that little horror of yours doesn't mind spider venom? Iverron's gone and got himself bitten again." },
-        { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Forgive me, my friend is in the spider cave again and I keep looking for him, so if your spirits can see further than I can, please ask them." },
+        { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "SHAMAN", faction = "Alliance" }, text = "Forgive me, shaman, my friend is in the spider cave again and I keep looking for him, so if your spirits can see further than I can, please ask them." },
       },
       again = {
         { id = "h_again", text = "Sorry, I keep looking toward the cave. What were you saying?" },
@@ -1366,7 +1366,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_dd_balance", when = { questDone = TODO_QUEST("The Balance of Nature") }, text = "The Conservator says you have kept the young nightsabers and boars in balance for him. Good, because a glade overrun with hungry beasts drives the spiders out of their den looking for food, and I would rather they stayed in it." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You've a gentle look about you, and the folk who come asking about the cave usually have only swords and boasting." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You've a gentle look about you, priest, and the folk who come asking about the cave usually have only swords and boasting." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "You're very loud, {class}, and I mean that kindly, but the spiders feel every step on the stone, so go into the cave knowing they'll be waiting." },
         { id = "h_default", key = true,
           text = "I'm Gilshalan Windwalker, and I study the Webwood spiders in the cave to the north, from a distance, mostly." },
@@ -1378,12 +1378,12 @@ P:NPC {
           text = "Tenaron is asking for you, at the very top of the tree. He is a patient elf, but I wouldn't test it." },
         { id = "h_shipped", when = { questDone = TODO_QUEST("Webwood Egg") },
           text = "The egg has gone to Darnassus with the venom, and I'll follow when I'm done here, or when it hatches, whichever comes first." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. You'll want to study the Webwood spiders up close, I suppose, which is the opposite of my method." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid. You'll want to tell me the Webwood spiders are part of the balance too, and I won't argue, though I'd like the balance to keep its fangs to itself." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You'll want to study the Webwood spiders up close, warrior, I suppose, which is the opposite of my method." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You'll want to tell me the Webwood spiders are part of the balance too, druid, and I won't argue, though I'd like the balance to keep its fangs to itself." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I study the Webwood spiders from a careful distance, and I'd like to study whatever is behind you from a slightly greater one." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Webwood", min = 20 } },
           text = "By my count, and I do count, you've cut the Webwood's numbers down by a fair few. The spiders are no less hungry for it, but there are fewer of them, which from a distance is the next best thing." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I study the Webwood spiders, mostly from a respectful distance, and I suspect your spirits could study them a good deal more closely than I'd care to." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I study the Webwood spiders, mostly from a respectful distance, shaman, and I suspect your spirits could study them a good deal more closely than I'd care to." },
       },
       again = {
         { id = "h_again", text = "I'm only sitting, after all. Stay as long as you like." },

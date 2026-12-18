@@ -92,7 +92,7 @@ P:NPC {
         { id = "h_morbent", when = { questDone = TODO_QUEST("Morbent Fel") },
           text = "Sven sat up all night after Morbent Fel fell, not talking. I think that was him being glad." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter! Thank the Light, someone who knows which end of a rabbit to start on." },
+          text = "Thank the Light, someone who knows which end of a rabbit to start on." },
       },
       again = {
         { id = "h_again", text = "Talk while the rabbit's on, and mind the smoke; the wind's turning." },

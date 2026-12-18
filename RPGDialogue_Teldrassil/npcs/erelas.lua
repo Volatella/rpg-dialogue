@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back! The little one on your left remembers you, I think, and she hasn't bitten you yet." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the nest on your left, please, and mind your hands; my birds are uneasy around you today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among my birds? Mind the nest on your left, please, and mind your hands; they are uneasy around you today." },
     { id = "g_hello", text = "Ishnu-alah, friend. Mind the nest on your left; that one bites, and she's only two weeks old." },
     { id = "g_feathers", when = { questActive = TODO_QUEST("Favored of Elune?") }, text = "Any luck in the Hinterlands? Bring the feathers carefully, if you can, and not too bloodied." },
     { id = "g_moon", when = { questActive = TODO_QUEST("Moontouched Wildkin") }, text = "Winterspring feathers, friend, the ones that have fallen in the snow. I can hardly sit still waiting for them." },

@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and in one piece, which my lists always enjoy. You're near the top of them now, I'm afraid." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've a great many lists to keep and little time for anyone who isn't on them, so be brief." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, have you? I've a great many lists to keep and little time for anyone who isn't on them, so be brief." },
     { id = "g_default", text = "Another pair of hands for the war. Good, I've a list of places to put them." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and in one piece, which is more than my lists usually manage to say." },
     { id = "g_duty", when = { questActive = TODO_QUEST("Field Duty") }, text = "Your papers won't sign themselves. Report to the camp, do the work, and bring them back to me." },
@@ -194,10 +194,10 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite customer, back and still breathing! Come in, friend, and I'll even let you touch the vials on the right." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands away from the vials, friend, and away from my pockets, if you please." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Keep your hands away from the vials, friend, and away from my pockets, if you please." },
     { id = "g_default", text = "Hullo there. Don't touch the vials on the left, and I mean that kindly." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of ours, or near enough. I can always tell by the way you look at my pockets." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Still breathing, which is how I like my customers." },
+    { id = "g_back", when = { metBefore = true }, text = "Ha! Still breathing, which is how I like my customers." },
   },
 
   notice = {
@@ -251,7 +251,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Dirk Thunderwood, of Ravenholdt Manor, at your service. My brother and I run the manor's poison work, and Lord Ravenholdt sent me down here to find a new compound, one made from the venom of the nastiest beasts in Zul'Gurub and the Ruins of Ahn'Qiraj." },
         { id = "h_rogue", when = { ["not"] = { questDone = TODO_QUEST("The Perfect Poison") }, class = "ROGUE" },
-          text = "A rogue! Then I'll speak plainly. I need two venom sacs, from Venoxis in Zul'Gurub and from Kurinnaxx in the Ruins of Ahn'Qiraj, and the manor will be eternally grateful, which in our trade is worth a good deal." },
+          text = "One of the trade, I see, so I'll speak plainly. I need two venom sacs, from Venoxis in Zul'Gurub and from Kurinnaxx in the Ruins of Ahn'Qiraj, and the manor will be eternally grateful, which in our trade is worth a good deal." },
         { id = "h_recent", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Perfect Poison"), days = 3 } },
           text = "Both sacs, and still fresh! Ravenholdt thanks you, hero. I'll be up half the night working with these, and the other half writing to my brother about how clever I am." },
       },
@@ -365,7 +365,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Good. I'll knock a bit off the salt for you, because Silithus doesn't have many decent folk left." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the shade. Good. I'll knock a bit off the salt for you, because Silithus doesn't have many decent folk left." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Salt, thread, dye. Buy what you need. I've no patience left for anything else today." },
     { id = "g_default", text = "Salt, thread, dye. Silithus takes the rest, so buy what you can carry." },
     { id = "g_back", when = { metBefore = true }, text = "Back at Valor's Rest. Nobody comes here twice by accident." },

@@ -16,7 +16,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. I'll admit, I'm faintly amused to see you, and with me that's very nearly a welcome." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Be quick, because my circle's drawn and it doesn't care for interruptions, and neither, today, do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, the circle! Be quick, because it's drawn and it doesn't care for interruptions, and neither, today, do I." },
     { id = "g_default", text = "If you've a question, be quick about it, because I've a circle drawn and it doesn't like to wait." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A young warlock, and you look like you'd rather command something than be commanded. That's the first lesson, and you seem to have learned it on your own." },
     { id = "g_active", when = { questActive = TODO_QUEST("Piercing the Veil") }, text = "Three skulls from the Rattlecages by the old smithy, if you please, and not cracked ones, because a cracked skull leaks." },
@@ -370,7 +370,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my attentive student, back again. Sit, sit, and I promise the lecture will be short, though we both know I'm lying." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Sit, pay attention, and don't interrupt, because I've less patience for you than for the Kirin Tor." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "In my classroom again? Sit, pay attention, and don't interrupt, because I've less patience for you than for the Kirin Tor." },
     { id = "g_mage", when = { class = "MAGE" }, text = "A student. Sit, and pay attention, and I'll try to keep the lecture short, though I've never once managed it." },
     { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "You're not a mage, but I suppose you can listen. Most of my students don't, so it would make a pleasant change." },
   },

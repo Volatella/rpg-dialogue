@@ -184,7 +184,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your voice down, and keep your distance. I don't trust anyone easily in this hive, least of all you." },
     { id = "g_default", text = "Keep your voice down, {class}. The walls carry sound in here, and everything in this hive is listening." },
     { id = "g_report", when = { questActive = TODO_QUEST("Hive'Zora Scout Report") }, text = "The Hold sent you for my report? Good. Take it quickly, because I cannot stay in one tunnel for long." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still alive. Speak softly, and be quick." },
+    { id = "g_back", when = { metBefore = true }, text = "Shh, it's you, and still alive. Speak softly, and be quick." },
   },
   notice = {
     { id = "n_rogue", cat = "stealth", when = { class = { "ROGUE", "DRUID" } },

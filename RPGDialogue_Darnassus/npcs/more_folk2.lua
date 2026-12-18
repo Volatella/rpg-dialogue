@@ -216,7 +216,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Good day, friend. Your item and price, and I'll handle the rest." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Item and lowest price. Now." },
     { id = "g_hello", text = "Good day. If you are selling, I shall need the item and the lowest price you will bear. If you are buying, the board is there." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Your account is in order, for I looked at it this morning." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. Your account is in order, for I looked at it this morning." },
     { id = "g_craft", when = { profession = { "Enchanting", "Alchemy", "Tailoring", "Leatherworking" } }, text = "You make things for sale, I think. Then price them by what they cost you and not by what you hope, and we shall get on." },
   },
 
@@ -404,7 +404,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf of Ironforge! Is it true that your city is inside a mountain, and that there is a river of molten rock in the middle of it? I have been told so, and I am determined to believe it." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. The older folk here will look at you sidelong, and I ask you to forgive them. I should like very much to see a small trick, when Tolon is not watching." },
+      text = "The older folk here will look at a mage sidelong, and I ask you to forgive them. I should like very much to see a small trick, when Tolon is not watching." },
   },
 
   start = "hello",
@@ -578,7 +578,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met. Both hands, all your attention. Which do you lack?" },
     { id = "g_hello", text = "Well met. I sell arms that want both of your hands and all of your attention. Which do you favour, the sword, the staff or the polearm?" },
     { id = "g_back", when = { metBefore = true }, text = "You return, and you are carrying it properly now, across the back and not dragging. I am glad to see that." },
-    { id = "g_war", when = { class = "WARRIOR" }, text = "A warrior. Take the greatsword from the wall and show me a single cut. I shall know from that what to sell you." },
+    { id = "g_war", when = { class = "WARRIOR" }, text = "Take the greatsword from the wall, warrior, and show me a single cut. I shall know from that what to sell you." },
   },
 
   notice = {
@@ -1330,7 +1330,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "You hefted that as a dwarf does, by the throat of the haft and not the end. I have been trying to teach my own people that for years, and they hold it like a broom." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You need not look at me so. Not one of these has ever touched a living tree, and I say so to every one of your order, daily." },
+      text = "You need not look at me so, druid. Not one of these has ever touched a living tree, and I say so to every one of your order, daily." },
   },
 
   start = "hello",
@@ -1515,7 +1515,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Elune-adore. Maces and staves. Buy, please." },
     { id = "g_hello", text = "Elune-adore. I sell maces and staves, the arms of those who would rather not draw blood and know that they sometimes must." },
     { id = "g_back", when = { metBefore = true }, text = "You are welcome back. I trust it has served you, and that you have needed it seldom." },
-    { id = "g_priest", when = { class = "PRIEST" }, text = "A priest. Then you already know what I sell and why. Come and choose, and take your time over it." },
+    { id = "g_priest", when = { class = "PRIEST" }, text = "A priest already knows what I sell and why. Come and choose, and take your time over it." },
   },
 
   notice = {
@@ -1698,7 +1698,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Good day. Each staff says something. Yours says little." },
     { id = "g_hello", text = "Good day to you. Every staff here was carved by hand, and each one says something. Tell me a little of yourself and I shall find the one that says it." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you have come back. Has the staff grown used to you? It takes a season, sometimes two." },
-    { id = "g_druid", when = { class = "DRUID" }, text = "A druid. Welcome. You will want to feel the wood before you look at the carving, and so you should." },
+    { id = "g_druid", when = { class = "DRUID" }, text = "Welcome, druid. You will want to feel the wood before you look at the carving, and so you should." },
   },
 
   notice = {
@@ -2463,7 +2463,7 @@ P:NPC {
     { id = "n_human", cat = "race", when = { race = { "Human", "Gnome" } },
       text = "You wear your robe closed to the throat, as your people do. Ours fall open at the collar, to the moon. I can close one for you, though I shall sigh while I do it." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Your order wears a robe as though it had been found on a branch. I have a few in the Enclave's greens, and I ask only that you do not sleep in them." },
+      text = "Your order wears a robe as though it had been found on a branch, druid. I have a few in the Enclave's greens, and I ask only that you do not sleep in them." },
   },
 
   start = "hello",
@@ -3029,7 +3029,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf. I shall tell you before you ask that there is no ale. There is moonberry wine, which is not the same thing, and I have seen your people grow thoughtful over it." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, and you have come over from the Enclave bridge with your jaw set. Sit down. I keep a spiced fruit that is very good for those who have just been spoken to by the Arch Druid." },
+      text = "You have come over from the Enclave bridge with your jaw set, druid. Sit down. I keep a spiced fruit that is very good for those who have just been spoken to by the Arch Druid." },
   },
 
   start = "hello",

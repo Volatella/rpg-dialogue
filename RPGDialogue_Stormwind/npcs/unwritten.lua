@@ -189,9 +189,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're welcome at our fire any night you like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The League needs every sword, but I'd sooner Stromgarde trusted someone else's." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stromgarde salutes you, barely. The League needs every sword, but I'd sooner Stromgarde trusted someone else's." },
     { id = "g_default", text = "Well met, {class}. The League of Arathor needs fighters, and you have the look of one." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Have you come to sign on at last, or only to admire the map?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, my map's admirer. Have you come to sign on at last, or only to admire it?" },
   },
   notice = {
     { id = "n_warrior", cat = "kit", when = { class = { "WARRIOR", "PALADIN" } },
@@ -355,7 +355,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye've fought well in the snow, I hear! The Stormpike Guard's glad o' ye, an' so am I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The valley needs fighters, but I'd sooner it were someone else." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hah, back for more? The valley needs fighters, but I'd sooner it were someone else." },
     { id = "g_default", text = "Well met, {g:lad|lass}! Ye've the look o' someone who'd like a proper fight in proper snow." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, eh? The valley's still there, and so are the Frostwolves, more's the pity." },
   },
@@ -520,7 +520,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hail, friend. You've fought well, and the company remembers it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind where ye stand, an' dinnae touch the flags." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind yer step, eh? Mind where ye stand, an' dinnae touch the flags." },
     { id = "g_default", text = "Mind the map, {g:lad|lass}, ye're standin' on the Redridge Mountains. Step back an' look at it properly." },
     { id = "g_back", when = { metBefore = true }, text = "Back tae see the map again? It's changed since ye left, it always does." },
   },
@@ -687,7 +687,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's one I'm glad to see! You've answered the call more than once, {class}, and the war effort's stronger for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Alliance needs help, but it needs help that sticks, so either stop and listen properly or keep walking." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Passing through again? The Alliance needs help, but it needs help that sticks, so either stop and listen properly or keep walking." },
     { id = "g_default", text = "You there, {class}! The Alliance needs your help, and I mean that, so stop and listen a moment." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Good, the war effort can use every pair of hands that comes back twice." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Alliance Needs Your Help!") }, text = "There's one who answered the call. Keep it up; the quotas don't fill themselves." },
@@ -1593,14 +1593,14 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm glad of it! You always bring a little hope with you, and I could do with some about the marshal." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Any word of the marshal? No? Then I'll ask you to step aside, for I'm watching the road." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hello again. Any word of the marshal? No? Then I'll ask you to step aside, for I'm watching the road." },
     { id = "g_default", text = "Good day, {class}. If you have word of Marshal Windsor, I beg you to tell me." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Any news? I ask everyone, so don't take it to heart." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, hello. Any news? I ask everyone, so don't take it to heart." },
     { id = "g_rendezvous", when = { questActive = TODO_QUEST("Stormwind Rendezvous") }, text = "You've come from the marshal? Then he's alive, and he's coming, and I'll have Mercutio saddled before he reaches the bridge." },
   },
   notice = {
     { id = "n_paladin", cat = "watch", when = { class = "PALADIN" },
-      text = "A paladin! The marshal used to say the Light rode with the best knights. I hope it rides with you." },
+      text = "The marshal used to say the Light rode with the best knights. I hope it rides with you." },
   },
   start = "hello",
   nodes = {
@@ -1900,7 +1900,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and the shadows still like you, it seems. Come and sit by the circles, if you like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the circles, keep to the wall, and don't disturb our studies." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. Mind the circles, keep to the wall, and don't disturb our studies." },
     { id = "g_default", text = "You've found the cellar, then. Mind the circles on the floor; they're older than you think." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. The shadows must like you." },
   },
@@ -2103,7 +2103,7 @@ P:NPC {
     third = "{name} met Zggi, Zardeth's imp, beneath the Slaughtered Lamb.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again? Zggi remembers you, and Zggi does not hate you as much as the others, which is high praise from Zggi." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hah! Zggi remembers you, and Zggi does not hate you as much as the others, which is high praise from Zggi." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You! Zggi remembers you, and Zggi would bite your ankle if Zardeth allowed it." },
     { id = "g_default", text = "What do you want, mortal? Zggi is busy, very busy, doing nothing at all for Zardeth." },
     { id = "g_back", when = { metBefore = true }, text = "You again? Zggi remembers you, and Zggi is not impressed." },
@@ -2385,9 +2385,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {class}, you have the admiral's attention, and gladly this time. You've proven yourself a sound vessel, and I've few enough of those." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Be brief, for I've a fleet to command and little patience for those who waste the admiral's time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? Be brief, for I've a fleet to command and little patience for those who waste the admiral's time." },
     { id = "g_default", text = "You have the admiral's attention, {class}, which is not a thing I hand out lightly. Be brief." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Have you any reports, or are you merely sightseeing in the keep?" },
+    { id = "g_back", when = { metBefore = true }, text = "Another visit? Have you any reports, or are you merely sightseeing in the keep?" },
   },
   notice = {
     { id = "n_human", cat = "race", when = { race = "Human" }, text = "A Stormwind face. Good; the fleet always needs citizens who know which end of a ship floats." },
@@ -2552,7 +2552,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, an' ye've earned a few more ranks, I see! Come in; I've a fine set o' plate that suits ye." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Rank's rank, an' I'll outfit ye, but I'll nae be pleased about it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Rank's rank, an' I'll outfit ye, but I'll nae be pleased about it." },
     { id = "g_default", text = "Welcome to the Champions' Hall, {class}. Only those who've earned rank against the Horde trade with me." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Earned a few more ranks, have ye?" },
   },

@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, {class}, and I slept a little better knowing you were out there. Sit, and tell me what news you bring." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've had little enough sleep this week, so say what you need, and then leave me to my troubles." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? I've had little enough sleep this week, so say what you need, and then leave me to my troubles." },
     { id = "g_hall", when = { ["not"] = { questDone = TODO_QUEST("Leaders of the Fang") } }, text = "Some truths only come to us in dreams, {class}, though lately I wish they'd find another door." },
     { id = "g_active", when = { questActive = TODO_QUEST("Leaders of the Fang") }, text = "Cobrahn, Anacondra, Pythas, Serpentis. Bring me their gems, and bring yourself back too." },
     { id = "g_done", when = { questDone = TODO_QUEST("Leaders of the Fang") }, text = "I slept through the night last night, under Mu'sha's light and nothing else. I'd almost forgotten how." },

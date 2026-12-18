@@ -191,17 +191,17 @@ P:NPC {
     third = "{name} met Balos Jacken, the deserter lieutenant holed up at Lost Point.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm not even sorry to see you. Don't tell Vimes, mind; he'll think I've gone soft." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in the marsh, and I'm not even sorry to see you. Don't tell Vimes, mind; he'll think I've gone soft." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I've cooperated, haven't I? So whatever Vimes wants now, he can come and ask me himself." },
     { id = "g_default", text = "Put that away, will you? I said we'd cooperate, and I meant it, more or less." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Vimes must have run out of errands for the rest of his lackeys." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Vimes must have run out of errands for the rest of his lackeys." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Deserters") }, text = "Did Vimes send you? Couldn't do his dirty work himself, could he?" },
   },
   notice = {
     { id = "n_soldier", cat = "soldier", when = { class = "WARRIOR", faction = "Alliance" },
       text = "You carry yourself like a soldier. Give it a year in this swamp on half rations, and see how straight you're standing then." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, come to judge me? Get in line behind the captain and my own conscience, friend." },
+      text = "Come to judge me, paladin? Get in line behind the captain and my own conscience, friend." },
   },
   start = "hello",
   nodes = {
@@ -374,7 +374,7 @@ P:NPC {
     third = "{name} met Privateer Groy, an impatient reed dealer on the Theramore docks.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'm glad of it. You're the only one round here who brings me what I ask without a fuss." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ahoy, it's you, and I'm glad of it. You're the only one round here who brings me what I ask without a fuss." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I've a client waiting and no patience to spare, so either you've brought me something or you're in my light." },
     { id = "g_default", text = "What? I've got better things to do than talk to the likes of you, so make it worth my while." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Unless you've got a bundle under your arm, I'm busy." },
@@ -725,7 +725,7 @@ P:NPC {
       lines = {
         { id = "h_default", text = "Michael, stable master. I look after the animals of folk staying at the inn, and of hunters who've more companions than they can keep at heel." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. I'll keep whatever you leave with me fed, dry and out of the mud, which is more than the marsh will do for it." },
+          text = "I'll keep whatever beast you leave with me fed, dry and out of the mud, which is more than the marsh will do for it." },
       },
       again = {
         { id = "h_again", text = "Make it quick. I've a cat in the back that needs brushing." },
@@ -1241,7 +1241,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "hello_default", key = true, text = "I am Captain Evencane, and I train the warriors of the Theramore Guard. Every soldier on these walls has stood in my yard until his arms shook, and every one of them is still alive, and those two facts are related." },
-        { id = "hello_2", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Good, because I've little patience for anyone else today. Show me your stance, and then we'll talk about what it's costing you." },
+        { id = "hello_2", when = { class = "WARRIOR", faction = "Alliance" }, text = "Ah, a warrior. Good, because I've little patience for anyone else today. Show me your stance, and then we'll talk about what it's costing you." },
         { id = "hello_berserk", when = { class = "WARRIOR", faction = "Alliance", minLevel = 30, maxLevel = 44 }, text = "You've come down from Fray Island, by the look of you, and you're still standing like Klannoc's ring is under your feet. Ease off it, soldier, because this is a citadel, not an arena." },
         { id = "hello_old", when = { class = "WARRIOR", faction = "Alliance", minLevel = 50 }, text = "A soldier who's outgrown every yard in the Alliance, standing in mine. I'll not pretend I've much left to teach you, but I'd take it kindly if you let the recruits watch you train." },
         { id = "hello_3", when = { faction = "Horde" }, text = "You've some nerve, walking into the citadel. The Lady's peace covers you, so keep your hands still and be brief." },
@@ -1403,7 +1403,7 @@ P:NPC {
     { id = "n_1", cat = "class", when = { class = "PALADIN" },
       text = "You carry a libram, and you carry it where you can reach it. Good, because too many of the young ones pack it under their rations." },
     { id = "n_2", cat = "light", when = { class = "PRIEST" },
-      text = "A priest. We serve the same Light, you and I, though you mend what I can only stand guard over." },
+      text = "Well met, priest. We serve the same Light, you and I, though you mend what I can only stand guard over." },
     { id = "n_3", cat = "class", when = { class = "WARLOCK" },
       text = "I can smell brimstone on you, and I won't pretend otherwise. The Lady's peace holds for you as it does for anyone, so we'll both keep it." },
   },
@@ -1766,7 +1766,7 @@ P:NPC {
     { id = "n_2", cat = "weary", when = { durability = { max = 0.35 } },
       text = "The marsh has had a go at you, I see. Sit down a moment, because nothing grows faster for being picked by a tired hand." },
     { id = "n_b1", cat = "class", when = { class = "DRUID" },
-      text = "A druid! Then you can tell me whether the cypress by the north gate is sickening or only sulking, because I can't decide." },
+      text = "A druid! Maybe you can tell me whether the cypress by the north gate is sickening or only sulking, because I can't decide." },
   },
   start = "hello",
   nodes = {
@@ -2464,14 +2464,14 @@ P:NPC {
     third = "{name} met the orc Zanara, who sells bows in Brackenwall Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again. Good. I've a bow the marsh hasn't touched. Look." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Back in Brackenwall? Good. I've a bow the marsh hasn't touched. Look." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows, arrows, strings. Look, and be quick." },
     { id = "g_default", text = "Bows, arrows, and strings that the marsh has not rotted. Look them over, and be quick about it." },
     { id = "g_2", when = { metBefore = true }, text = "You return. Good, for the last one who bought from me came back too, and that is the best thing a bowyer can hear." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. At last, a customer who will not ask me which end the arrow goes in." },
+      text = "At last, a customer who will not ask me which end the arrow goes in." },
     { id = "n_2", cat = "kit", when = { class = { "WARRIOR", "ROGUE" } },
       text = "You could use something that reaches further than your arm. The spiders here spit, and they do not wait for you to close with them." },
     { id = "n_b1", cat = "race", when = { race = "Troll" },

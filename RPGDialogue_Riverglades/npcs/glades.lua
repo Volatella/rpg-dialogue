@@ -429,7 +429,7 @@ P:NPC {
           text = "A tauren! You know how many tickets I could sell with a tauren on the bill, kid? I'd need a bigger arena, and a bigger cash box, and I'm already pricin' both." },
         { id = "h_gnome", when = { race = "Gnome" },
           text = "A gnome, huh? Don't worry, kid, the crowds love an underdog, and they love it even more when the underdog bites, and they pay double for the biting." },
-        { id = "h_hpriest", when = { class = "PRIEST" }, text = "A priest! Every good fight needs a healer standin' by, so you're hired, kid, in spirit, and the pay is also in spirit for now." },
+        { id = "h_hpriest", when = { class = "PRIEST" }, text = "Robes and a holy book, perfect! Every good fight needs a healer standin' by, so you're hired, kid, in spirit, and the pay is also in spirit for now." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Whoa, whoa, where'd you come from? The crowd can't cheer what it can't see, kid, so stay visible if you want to get paid." },
       },
       again = {

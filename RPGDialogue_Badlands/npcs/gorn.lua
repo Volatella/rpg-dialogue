@@ -17,7 +17,7 @@ P:NPC {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You stand straight now, {class}, and I see it. Come, sit by an old orc, and speak plainly as you always do." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say your piece quickly, because I have little patience left for you." },
     { id = "g_default", text = "Stand straight when you speak to me, {class}, and speak plainly. I'm too old for riddles, and an orc's word should be as blunt as his axe." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, I had a use for you, and the last grunt I had a use for is still picking drake scales out of his teeth." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, grunt? Good, I had a use for you, and the last grunt I had a use for is still picking drake scales out of his teeth." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the drakes are still breathing in their ravine. Tell me you've come to change that." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "You've grown since I saw you last, and you carry yourself like you've earned it. Good, because Lethlor Ravine doesn't care how brave you feel." },
     { id = "g_word_scared", when = { word = "intimidated" }, text = "Word is you've been frightening folk in Kargath. Save that for the Blackrock, who deserve it, and leave your own clan their peace." },

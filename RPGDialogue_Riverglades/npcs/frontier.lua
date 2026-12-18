@@ -46,13 +46,13 @@ P:NPC {
         { id = "h_after", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Helping Hands"), days = 3 } },
           text = "Curly's on his feet, mostly. He says thank you, and he also says he had it handled, which he didn't." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "Oh good, a fighter. If you're staying a bit, could you stand near Curly? He wanders, and the woods don't like wanderers." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Could you say a word for Curly while you're here? He'd laugh at it, but I'd feel better." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter. Has your beast smelled anything odd in the woods? Because I keep smelling something odd, and Curly says it's me." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You've a holy look about you! Could you say a word for Curly while you're here? He'd laugh at it, but I'd feel better." },
+        { id = "h_huntcl", when = { class = "HUNTER" }, text = "You've a hunter's nose, or your beast does. Has your beast smelled anything odd in the woods? Because I keep smelling something odd, and Curly says it's me." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Oh! You gave me a start. Do you always come up on folk so quiet? Curly does that, and it takes a year off me every time." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Please tell me nobody's hurt; it's not Curly, is it?" },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Oh no, a priest! Please tell me nobody's hurt; it's not Curly, is it?" },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage. You couldn't conjure up a bit of luck, could you? I'm running short." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You've got a... friend with you. Is it friendly? It isn't, is it? Could it stand over there, maybe?" },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! You couldn't ask the trees to fall the right way, could you? Curly's been flattened twice this month." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Oh, a shaman! You couldn't ask the trees to fall the right way, could you? Curly's been flattened twice this month." },
       },
       again = { { id = "h_again", text = "Something else? Quick, before Curly wanders off again." } },
       choices = {
@@ -208,9 +208,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and I'll admit it's good to see you. Pick up a saw if you like; I'll even pay you for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've timber stacked to the eaves and no time for idle hands, so either work or move along." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the mill? I've timber stacked to the eaves and no time for idle hands, so either work or move along." },
     { id = "g_default", text = "If you're buying timber, talk. If you're just standing around, there's an axe over there." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Pick up a saw or pick a direction." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, eh? Pick up a saw or pick a direction." },
   },
 
   notice = {
@@ -234,14 +234,14 @@ P:NPC {
         { id = "h_default", key = true, text = "Halligan Turner. This camp feeds Farholde its timber, the Brotherhood keeps the cultists off it, mostly, and I keep the loggers off each other." },
         { id = "h_after", tags = { "news" }, key = true, when = { questRecent = { TODO_QUEST("Helping Hands"), days = 3 } },
           text = "You brought Curly back. He's a good worker when he isn't being an idiot, so... thanks, and that's all you're getting." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. If you're here to bless the trees, they're getting cut down anyway, so save your breath." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter, good. My meat store keeps getting raided, and my lads couldn't track a cart down a road." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Holy plate, is it? If you're here to bless the trees, they're getting cut down anyway, so save your breath." },
+        { id = "h_huntcl", when = { class = "HUNTER" }, text = "You've the look of a tracker, good. My meat store keeps getting raided, and my lads couldn't track a cart down a road." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "I know your sort. Keep your hands where I can see them when you're near the payroll." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, out here? Has Sister Rowland sent you to nag me about the lads' cuts again?" },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage. Don't you start any fires in my camp, or you'll be paying for the timber." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Robes, out here? Has Sister Rowland sent you to nag me about the lads' cuts again?" },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "Those are mage's robes. Don't you start any fires in my camp, or you'll be paying for the timber." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I don't care what you are, so long as that pet of yours can carry logs. Can it?" },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. Go on, then, tell me I'm cutting down your cousins; Hurley already warned me you lot would." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, standing still. Everybody here works, so if your spirits can carry a log, put them to it." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "Leaves in your hair, druid? Go on, then, tell me I'm cutting down your cousins; Hurley already warned me you lot would." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Don't just stand there, shaman. Everybody here works, so if your spirits can carry a log, put them to it." },
       },
       again = { { id = "h_again", text = "Daylight's money, so be quick." } },
       choices = {
@@ -423,7 +423,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you're back! Come on in, and mind the fence, but don't mind me, I'm just glad of the company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Careful by the fence, and careful with my patience while you're at it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Careful by the fence, and careful with my patience while you're at it." },
     { id = "g_default", text = "Careful by the fence. Those reapers don't stay in the field." },
   },
 
@@ -443,15 +443,15 @@ P:NPC {
         { id = "h_default", key = true, text = "Benjy Wheeler, and this is Wheeler's Grange. It was a farm, before the harvest reapers got into the fields, and now it's a farmhouse with a view of trouble." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "Hear that clicking? That's them, all night, up and down the rows." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A fighter. Good; the reapers don't care about hoes, but they might care about that." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, out at the Grange. I'll not say no to the Light, though I'd take a sharpened scythe just as gladly." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter. The deer won't come near the fields anymore, so I hope you're not hungry for venison." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "There's a knight of the Light out at the Grange. I'll not say no to the Light, though I'd take a sharpened scythe just as gladly." },
+        { id = "h_huntcl", when = { class = "HUNTER" }, text = "You've a bow, I see. The deer won't come near the fields anymore, so I hope you're not hungry for venison." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You crept up on me like a reaper, except they click and you don't, and I'm not sure that's better." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. Folk out here used to walk to Farholde's chapel on rest days, before the reapers, and now nobody walks anywhere." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "A mage. If you can melt one of those reapers, I'll feed you till you burst." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You'll be a priest, then. Folk out here used to walk to Farholde's chapel on rest days, before the reapers, and now nobody walks anywhere." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "They say mages can make fire from nothing. If you can melt one of those reapers, I'll feed you till you burst." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Whatever that is beside you, keep it off the rows. I've enough things walking in them already." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. The soil's still good, you know; it's only the things walking on it that have gone wrong." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "You've the look of the wild about you. The soil's still good, you know; it's only the things walking on it that have gone wrong." },
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Reaper", min = 20 } }, text = "The clicking's quieter at night, and I've counted fewer reapers in the near rows this week. Somebody's been breaking them, and I've a fair idea who." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Can you hear the reapers in the rows? The ground has to feel that clicking too." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You're one who listens to the earth, aren't you? Can you hear the reapers in the rows? The ground has to feel that clicking too." },
       },
       again = { { id = "h_again", text = "That fence won't mend itself, but it can wait a breath." } },
       choices = {
@@ -622,7 +622,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my favourite pair of hands, back on my bit of beach! Come, friend, I've a job that needs a clean worker." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't stand about on the sand where folk can see you, friend, and tell me what you want." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ahoy again, friend. Don't stand about on the sand where folk can see you, and tell me what you want." },
     { id = "g_default", text = "Well now, a visitor on my bit of beach, and one who didn't come by boat. Speak up, friend, and tell me what you're buying." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Either you liked the company or you've found something worth selling, and I'm hoping it's the second." },
     { id = "g_active", when = { questActive = TODO_QUEST("Smuggler's Special") }, text = "You've not finished my little errand yet, so don't stand about on the sand where folk can see you. Off you go, and quietly." },

@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.52.0 (2026-12-18): Many Mouths
+- Class lines open in each NPC's own voice instead of 'A <class>.'
+
 ## 1.51.0 (2026-12-18): Words Taken to Heart
 - Stances get a lead-in reply so the NPC answers what you said.
 

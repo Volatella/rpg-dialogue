@@ -20,7 +20,7 @@ P:Pool {
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
       text = "The trolls gave ye a hiding, so get mended, then go an' give 'em one back." },
     { id = "xn_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, eh? Ye'll find plenty o' game in these hills, though the owlbeasts hunt back, so watch yer neck." },
+      text = "Got yer bow strung, hunter? Ye'll find plenty o' game in these hills, though the owlbeasts hunt back, so watch yer neck." },
   },
   react = { { id = "r_stealth", on = "stealth", text = "Sneakin' about the aviary? The gryphons can smell ye, even if I can't see ye." } },
   lines = {

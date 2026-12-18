@@ -29,7 +29,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome back. Stand at the map with me, soldier, for you've helped win back more of Arathi than most of my men." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say your business quickly, for I've farms to win back and little patience left for those who waste my time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "State your name for the roll, then. No, I know it; say your business quickly, for I've farms to win back and little patience left for those who waste my time." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I know a warlock when one walks into my camp. You'll find no welcome here from me." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I fought the Horde when its warlocks burned the Arathi farms in the Second War. Say your business quickly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've fought for the League without bringing your arts to my table, and I've noticed. Stand at the map, then, but I'll keep an eye on you." },
@@ -701,7 +701,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Narj Deepslice, butcher, an' the only reason half these soldiers can still lift a sword. Haunches, chops, sausage, the lot, all good Highland meat." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter! If ye've any boar or raptor in yer bags, I'll no' say no tae a trade, but I'll still sell ye supper." },
+          text = "Bow on yer back, eh? If ye've any boar or raptor in yer bags, I'll no' say no tae a trade, but I'll still sell ye supper." },
       },
       again = {
         { id = "h_again", text = "I've a carcass waitin' on me, so quick now." },
@@ -903,7 +903,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Tharlidun, and I keep the beasts of Hammerfall. Wolves, raptors, the hunters' pets, all of them eat before I do, so tell me what you need and let me get back to them." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. Good. Leave your beast with me and I'll treat it as my own, which is better than I treat most people." },
+          text = "Hunters I like. Leave your beast with me and I'll treat it as my own, which is better than I treat most people." },
       },
       again = {
         { id = "h_again", text = "Something more? Speak plainly, and slowly. The grey one bites strangers who wave their hands about." },
@@ -1012,7 +1012,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I am glad of it, because you pay quickly and you do not waste my time." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My quickest customer, and I am glad of it, because you pay quickly and you do not waste my time." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Buy what you need, and step aside for the next in line." },
     { id = "g_default", text = "Thread, dye, flux, salt. Buy something or step aside, because there's a line behind you." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. What did you run out of this time?" },

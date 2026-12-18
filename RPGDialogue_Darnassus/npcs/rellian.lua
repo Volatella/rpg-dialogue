@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend, and welcome back. Even the timberlings seem calmer when you're near, and I'm glad of your company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the seedlings, please, because they're the only healthy things here, and I'd rather they stayed so." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back among my seedlings, I see. Mind them, please, because they're the only healthy things here, and I'd rather they stayed so." },
     { id = "g_hello", text = "Ishnu-alah, friend. Mind the seedlings, for they are the only healthy things on this table." },
     { id = "g_tumors", when = { questActive = TODO_QUEST("Tumors") }, text = "The timberlings at Wellspring Lake, friend, the ones that wander the shore. Bring me the tumors so they can be burned." },
     { id = "g_denalan", when = { questActive = TODO_QUEST("Return to Denalan") }, text = "Go to Denalan quickly. If he has found the cause, I want to hear it from him before nightfall." },

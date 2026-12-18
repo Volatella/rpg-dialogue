@@ -212,7 +212,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { class = "HUNTER", pet = { type = "Beast" } },
       text = "Your {pet} carries itself well, but its paws are sore from the stone paths. Let it drink before you go anywhere, and it will fight harder for you." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. The beasts in my pens are calmer around you already, so they know something about you that I don't." },
+      text = "The beasts in my pens are calmer around you already, druid, so they know something about you that I don't." },
   },
 
   start = "hello",

@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the Light still answers you, I see. Come closer, and speak; I've a moment for you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak plainly and quietly, and then go, because my students are trying to listen to things you cannot hear." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hush. Speak plainly and quietly, and then go, because my students are trying to listen to things you cannot hear." },
     { id = "g_default", text = "Speak plainly and quietly. I've students who are trying to listen to things you can't hear." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "A priest. Good; come closer, and let me see how much of the Light still answers you." },
     { id = "g_active", when = { questActive = TODO_QUEST("Garments of Darkness") }, text = "Deathguard Kel is north of the cemetery, waiting on a healer. Mend him, shield him, and come back to me." },
@@ -221,8 +221,8 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my best student, and you've not singed Renee's tablecloth once. Sit, sit; I've a lesson I've been saving for you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand back from the table, keep your fire to yourself, and listen without interrupting me." },
-    { id = "g_mage", when = { class = "MAGE" }, text = "A mage! Sit down, sit down, and mind Innkeeper Renee's tablecloth, she's very particular after last time." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the impatient one. Stand back from the table, keep your fire to yourself, and listen without interrupting me." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "Ah, a mage! Sit down, sit down, and mind Innkeeper Renee's tablecloth, she's very particular after last time." },
     { id = "g_other", when = { ["not"] = { class = "MAGE" } }, text = "You're not one of mine, but you may watch, provided you stand well back. My students have enthusiasm, and not all of it aims where they mean it to." },
     { id = "g_anastasia", when = { questActive = TODO_QUEST("Speak with Anastasia") }, text = "Anastasia Hartwell is waiting in the Undercity's Magic Quarter, so go, and give her my regards, and don't tell her about the tablecloth." },
   },
@@ -573,7 +573,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back, and your boots are clean this time. Come and let me smell your satchel; I'm sure it's in fine order." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Wipe your boots, and then tell me what you've torn up by the roots since you were here last." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back from the fields? Wipe your boots, and then tell me what you've torn up by the roots since you were here last." },
     { id = "g_default", text = "Wipe your boots, please; you've brought half of the cemetery in on them." },
     { id = "g_herb", when = { profession = "Herbalism" }, text = "An herbalist! Let me smell your satchel: peacebloom, earthroot, and something at the bottom that's gone off." },
   },

@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_wounds", cat = "wounds", when = { resSick = true },
       text = "You've died recently, I can see it on you. Lie down a moment, it's very restful, take it from an expert." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest! I don't suppose the Light does anything for us these days, but if your shadow can knit a leg, I'm not proud." },
+      text = "Are those priest's robes? I don't suppose the Light does anything for us these days, but if your shadow can knit a leg, I'm not proud." },
   },
 
   start = "hello",

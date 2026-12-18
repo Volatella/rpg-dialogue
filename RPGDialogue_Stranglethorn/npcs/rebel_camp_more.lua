@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again. You're in my ledger, and you're in it on the good page, which is more than most can say." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You're in my ledger, and I'm still deciding which page to put you on, so mind yourself." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Let me find you. You're in my ledger, and I'm still deciding which page to put you on, so mind yourself." },
     { id = "g_default", text = "Name and business, please, and spell the name, because I've had three Thomases this month and I'm not having a fourth." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. You're in my ledger, so you're welcome, more or less." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}. I'd marked you as missing on the river road, and I'm glad to cross it out again." },
@@ -245,7 +245,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, friend! Sit by the fire, and tell me where you've been walking; I'd like to know you're still safe out there." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Where have you been walking, then? You'll forgive me if I ask, and if I'm curious about the answer." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in camp! Where have you been walking, then? You'll forgive me if I ask, and if I'm curious about the answer." },
     { id = "g_default", text = "Sit down, friend, sit, the fire's the only dry place in this camp and you look like you've walked the river road." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Where have you been walking, then? Anything stirring out by the Colonel's camp?" },
   },
@@ -513,7 +513,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Corporal Bluth, and I keep the stores for the Rebel Camp, which mostly means I keep count of how little we have left. Food, water, arrows and shot, and a few odds and ends the men bring back from the river." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter! You'll want arrows or shot, and I've a little of each, though the damp gets into the powder if you leave it in the pack too long." },
+          text = "Bow or gun, you'll want arrows or shot, and I've a little of each, though the damp gets into the powder if you leave it in the pack too long." },
       },
       again = {
         { id = "h_again", text = "I'm counting tins, and I keep losing my place." },

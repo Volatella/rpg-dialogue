@@ -721,7 +721,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye've returned. I'll teach ye what the Light allows, but I'll be watchin' how ye use it." },
     { id = "g_hi", text = "Light be wi' ye. Mind the noise from below, an' tell me what brings ye up the stair." },
     { id = "g_back", when = { metBefore = true }, text = "Ye've returned. Have ye kept up yer prayers, or only yer travels?" },
-    { id = "g_priest", when = { class = "PRIEST" }, text = "A priest, good. I'll hear how ye've used what ye were taught at Anvilmar before I teach ye more." },
+    { id = "g_priest", when = { class = "PRIEST" }, text = "Ye're a priest, good. I'll hear how ye've used what ye were taught at Anvilmar before I teach ye more." },
   },
   notice = {
     { id = "n_hurt", cat = "greenness", when = { deaths = { min = 5 } },
@@ -971,7 +971,7 @@ P:NPC {
     others = {
       lines = { { id = "ot_default", text = "Thran Khorman has the warriors, Bromos Grummner the paladins, Thorgas Grimson the hunters an' Solm Hargrin the rogues, though ye'll no' see Solm unless he wants ye tae. The gnomes have their mage an' their warlock in the back, an' we all share the one fire." } },
       choices = {
-        { text = "A warlock, sharing a priest's fire?", next = "others_warlock" },
+        { text = "A warlock is sharing a priest's fire? ", next = "others_warlock" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1017,7 +1017,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye're back. I'll teach ye, for the Light is for everyone, but I'll no' pretend I'm glad o' it today." },
     { id = "g_hi", text = "Well met! Come up out o' the crush, there's room on the landing an' the Light's as good here as anywhere." },
     { id = "g_back", when = { metBefore = true }, text = "Ye're back, an' still in one piece! The Light's been busy wi' ye." },
-    { id = "g_pal", when = { class = "PALADIN" }, text = "A paladin, grand! Show me how ye hold that hammer, an' then show me how ye kneel." },
+    { id = "g_pal", when = { class = "PALADIN" }, text = "Ye're a paladin, grand! Show me how ye hold that hammer, an' then show me how ye kneel." },
   },
   notice = {
     { id = "n_pal", cat = "class", when = { class = "PALADIN", minLevel = 10 },
@@ -1163,7 +1163,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back. Careful of the bucket, and careful of me, because I'm not in the mood for stories today." },
     { id = "g_hi", text = "Hello! Careful of the bucket, it's there for a reason, and the reason is mostly Tuesdays." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, splendid! Have you blown anything up, on purpose, I mean?" },
-    { id = "g_mage", when = { class = "MAGE" }, text = "A mage, wonderful! Light this candle for me, would you, and only the candle, please, because the beam above it is load-bearing." },
+    { id = "g_mage", when = { class = "MAGE" }, text = "Oh, a mage, wonderful! Light this candle for me, would you, and only the candle, please, because the beam above it is load-bearing." },
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE", minLevel = 10 },
@@ -2051,7 +2051,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome back. Keep yer hands low an' yer voice soft, for the bear an' I are both still decidin' about ye." },
     { id = "g_hi", text = "Hello there. Keep yer hands low an' yer voice soft a moment, for I've a young bear here who's still decidin' about strangers." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. Let me see how ye've both been gettin' on." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, good. I'll no' ask how well ye shoot, but I will ask when yer beast last ate, an' whether ye ate first." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Ye've a beast, good. I'll no' ask how well ye shoot, but I will ask when yer beast last ate, an' whether ye ate first." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
@@ -2193,7 +2193,7 @@ P:NPC {
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
       text = "Your hands are steady and your eyes are tired, which is the correct arrangement. Reverse them and I would not teach you." },
     { id = "n_pal", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, and you'll want to tell me what I am. Azar Stronghammer does so weekly on the stair, and I've begun to time him." },
+      text = "You wear the Light, and you'll want to tell me what I am. Azar Stronghammer does so weekly on the stair, and I've begun to time him." },
   },
   start = "hello",
   nodes = {
@@ -2325,14 +2325,14 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hello. Nothing's followed you in, has it? Good, then let's be quick, because I'm not in the mood for company." },
     { id = "g_hi", text = "Hello! Don't mind the smell, it's only brimstone, and you stop noticing after about a fortnight." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! Nothing's followed you in, has it? No, good, though one does have to ask." },
-    { id = "g_lock", when = { class = "WARLOCK" }, text = "A warlock! Lovely. Bring it out, then, and let's see whether it fears you yet." },
+    { id = "g_lock", when = { class = "WARLOCK" }, text = "You're a warlock! Lovely. Bring it out, then, and let's see whether it fears you yet." },
     { id = "g_void", when = { class = "WARLOCK", pet = { family = "Voidwalker" } }, text = "Oh, a voidwalker, and a big gloomy one too! Mind the beam, dear, it's only six feet up and they never look." },
   },
   notice = {
     { id = "n_imp", cat = "class", when = { class = "WARLOCK", pet = { family = "Imp" } },
       text = "Your imp is sulking, I can tell from how you keep glancing down. It's been told off recently and it thinks it didn't deserve it." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest! You're very welcome, truly, but would you mind standing a little to the left? You're making the voidwalker go a funny colour." },
+      text = "Holy robes, oh my! You're very welcome, truly, but would you mind standing a little to the left? You're making the voidwalker go a funny colour." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
       text = "Oh, a mage! Would you hold out your hand a moment? The felhunter's asleep in the corner, and I'd love to see whether it wakes up." },
   },
@@ -3363,7 +3363,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Ye wouldnae have a haunch o' anythin' on ye? I'll trade ye a hot bowl for it, an' gladly." },
+      text = "Ye've a bow on yer back! Ye wouldnae have a haunch o' anythin' on ye? I'll trade ye a hot bowl for it, an' gladly." },
     { id = "n_hungry", cat = "hunger", when = { durability = { max = 0.3 } },
       text = "Ye've the look o' somebody who's fought on a dry biscuit. Here's a bowl, so sit an' eat it, an' then we'll talk." },
   },
@@ -3647,7 +3647,7 @@ P:NPC {
     { id = "n_kit", cat = "weapon", when = { durability = { max = 0.3 } },
       text = "That's near done for. I can see the crack from here, runnin' up from the guard. Please dinnae take it down the pit like that." },
     { id = "n_war", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Ye'll ken more about usin' these than I do about makin' them. Tell me if the balance is off, I'd be glad tae hear it." },
+      text = "Ye're a warrior. Ye'll ken more about usin' these than I do about makin' them. Tell me if the balance is off, I'd be glad tae hear it." },
   },
   start = "hello",
   nodes = {

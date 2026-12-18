@@ -32,7 +32,7 @@ P:NPC {
     { id = "n_young", cat = "kin", when = { race = "Skyborne", maxLevel = 3 },
       text = "Look at you, so bright-eyed I could read by you. You only come of age once, so try to remember how today feels." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Tai'ree, our hunter trainer, will want you before the day's out, and the Rangers will want you after that, so you'll be a busy one." },
+      text = "Welcome, hunter! Tai'ree, our hunter trainer, will want you before the day's out, and the Rangers will want you after that, so you'll be a busy one." },
     { id = "n_ranger", cat = "origin", when = { origin = "skyborne_thendal_ranger" },
       text = "I'd know a Ranger's walk anywhere: heel down, quiet, and always looking past whoever you're talking to." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
@@ -858,7 +858,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Winds above, it's you! Come and see what I've finished since; I think you'll like the balance on it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Look, don't touch, and pay before you go, windstones or coin." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, a customer with taste. Look, don't touch, and pay before you go, windstones or coin." },
     { id = "g_default", text = "Blades, mending, an honest opinion. Which will it be?" },
     { id = "g_broken", when = { durability = { max = 0.30 } }, text = "Winds above, what have you been hitting? Let me see that." },
   },
@@ -1049,7 +1049,7 @@ P:NPC {
     { id = "n_young", cat = "race", when = { race = "Skyborne", maxLevel = 3 },
       text = "Still in your coming-of-age clothes, I see. They're lovely, and they'll last about one afternoon in the grove." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! The High Order folk always want the finest cloth, and then they set the hems alight practising." },
+      text = "Robes, is it? The High Order folk always want the finest cloth, and then they set the hems alight practising." },
   },
 
   start = "hello",
@@ -1208,7 +1208,7 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Good, because half the young ones who come in here want something light and shiny, and you look like you want something that works." },
+      text = "A warrior? Good, because half the young ones who come in here want something light and shiny, and you look like you want something that works." },
   },
 
   start = "hello",
@@ -1431,11 +1431,11 @@ P:NPC {
       lines = { { id = "gr_default", text = "An Empyrean Blade, like in the stories, with a shining sword and a cloak that snaps in the wind. Or a ranger, because rangers get to climb things and nobody tells them off for it. What are you?" } },
       choices = {
         { text = "A warrior.", next = "grow2", when = { class = "WARRIOR" } },
-        { text = "A rogue. I'm good at climbing too.", next = "grow2", when = { class = "ROGUE" } },
-        { text = "A hunter, like the rangers.", next = "grow2", when = { class = "HUNTER" } },
+        { text = "Are you a rogue? I'm good at climbing too.", next = "grow2", when = { class = "ROGUE" } },
+        { text = "You're a hunter, like the rangers.", next = "grow2", when = { class = "HUNTER" } },
         { text = "A mage of the High Order.", next = "grow2", when = { class = "MAGE" } },
-        { text = "A shaman. I listen to spirits like that one.", next = "grow2", when = { class = "SHAMAN" } },
-        { text = "A druid. I can turn into a bear.", next = "grow2", when = { class = "DRUID" } },
+        { text = "You talk to spirits? I listen to spirits like that one.", next = "grow2", when = { class = "SHAMAN" } },
+        { text = "Druid? I can turn into a bear.", next = "grow2", when = { class = "DRUID" } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

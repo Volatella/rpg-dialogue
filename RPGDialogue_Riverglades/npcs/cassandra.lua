@@ -107,7 +107,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" },
           text = "A dwarf! You'll want the dark ale, then, which nobody else here drinks. I keep a cask for Bertrand, and he won't miss a pint." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. If you bring me boar or crawdad from the river, I'll know what to do with it, and so will every hungry soldier in the keep." },
+          text = "Your quiver's half empty, hunter. If you bring me boar or crawdad from the river, I'll know what to do with it, and so will every hungry soldier in the keep." },
       },
       again = {
         { id = "h_again", text = "Anything else, love? I've a pot on." },

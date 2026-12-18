@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
       text = "You're of the Silver Hand, or near enough. My friend Trey carried that same Light into this place, and it didn't save him." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, down here? The Circle should be burning this place out, not sending one of you into it alone." },
+      text = "One of the Circle, down here? The Circle should be burning this place out, not sending one of you into it alone." },
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
       text = "Your armor's in pieces. Whatever you met on the way down, there's worse waiting on the way up, so be ready for it." },
   },

@@ -117,7 +117,7 @@ P:NPC {
       lines = {
         { id = "h_pt_maybell", tags = { "news" }, when = { party = { race = "Human", gender = "male" } },
           text = "Is that your companion? {companion} is very handsome, if you don't mind me saying, though not as handsome as Tommy Joe, and please don't tell my father I said either of those things." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You won't tell Pa I've been at the river, will you? You've got an honest face, and that's the trouble with honest faces." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Oh, no, a paladin! You won't tell Pa I've been at the river, will you? You've got an honest face, and that's the trouble with honest faces." },
         { id = "h_default", text = "Maclures and Stonefields don't speak; that's the rule, and it's older than me. I've never been very good at rules." },
         { id = "h_before", when = { questBefore = TODO_QUEST("Young Lovers") },
           text = "There's someone across the river I'm not allowed to see. If anyone asks, I'm out here counting grapes." },
@@ -137,10 +137,10 @@ P:NPC {
           text = "Oh, a druid! Are you one of those who can talk to the animals? I've always wondered if the cows have opinions." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "You're a mage! Do you know any spells that could carry a letter across the river without anyone seeing?" },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Could you stand at the river crossing for a bit? Only if anyone comes, you could look terribly fierce." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! You must be good at going places without being seen, and I'd love to know how you do it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Oh, you're a warrior! Could you stand at the river crossing for a bit? Only if anyone comes, you could look terribly fierce." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You hunt, don't you? You must be good at going places without being seen, and I'd love to know how you do it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You smell like a snuffed candle, and Pa says only one sort of person does. Oh, you won't tell Pa I spoke to you, will you? He thinks I'm wicked enough already." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! You talk to spirits? Could you, perhaps, tell me whether a certain boy is thinking of me?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "You talk to spirits, shaman? Could you, perhaps, tell me whether a certain boy is thinking of me?" },
       },
       again = {
         { id = "h_again", text = "Be quick, though; Billy's somewhere about, and Billy hears everything." },

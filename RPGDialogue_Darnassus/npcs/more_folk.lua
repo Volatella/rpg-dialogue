@@ -221,7 +221,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. The Dawn has many of your calling, and we could always use more who can mend what the darkness breaks." },
+      text = "The Dawn has many of your calling, priest, and we could always use more who can mend what the darkness breaks." },
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "You're a long way from Lordaeron, though I suppose your people might say the same of the Dawn. We began in your old kingdom, you know." },
   },
@@ -397,7 +397,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! I've three orders waiting and a fresh bolt of moonglow, so come in and lend me those clever hands." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come to buy, buy, and if you've come to stand in my light, I'd ask you to move." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in my light, are you? If you've come to buy, buy, and if you've come to stand in it, I'd ask you to move." },
     { id = "g_hello", text = "Mind the hides, they're drying. Are you here to buy, to help or to stand in my light?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? I've three more orders since you left, so I hope you've brought hands." },
     { id = "g_lw", when = { profession = "Leatherworking" }, text = "A leatherworker, by the calluses. Come here and let me see your stitching." },
@@ -898,12 +898,12 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Step up. Let me look. Hm." },
     { id = "g_hello", text = "Armor for the field, fitted properly. Step up and let me look at you." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. My work, or your luck?" },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior. Good, you'll know what you need before I tell you, and I'll tell you anyway." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "You'll know what you need before I tell you, warrior, and I'll tell you anyway." },
   },
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You'll want the mail cut short at the bow arm, and you'll not have to ask me twice. Jocaste's students taught me that by complaining." },
+      text = "You'll want the mail cut short at the bow arm, hunter, and you'll not have to ask me twice. Jocaste's students taught me that by complaining." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
       text = "You favour your left side. Has someone been hitting you there, or is the plate too tight?" },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
@@ -1194,7 +1194,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "craft", when = { class = "DRUID" },
-      text = "A druid. I've seen your kind swim that lake as seals, or something like them, and come up with a fish I'd been after all week. I don't hold it against you, much." },
+      text = "I've seen your kind swim that lake as seals, druid, or something like them, and come up with a fish I'd been after all week. I don't hold it against you, much." },
     { id = "n_fish", cat = "craft", when = { profession = "Fishing" },
       text = "You've a fisher's hands. Have you tried the lake here at dusk? Don't tell the priestesses I sent you." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -1347,7 +1347,7 @@ P:NPC {
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
       text = "You have peacebloom in your satchel, I can smell it. Fresh, too. Firodren says a potion is only as good as the hand that picked for it." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You could simply ask the plant what it is good for, could you not? I have to boil it and see." },
+      text = "You could simply ask the plant what it is good for, druid, could you not? I have to boil it and see." },
   },
 
   start = "hello",
@@ -1522,7 +1522,7 @@ P:NPC {
     { id = "n_ench", cat = "craft", when = { profession = "Enchanting" },
       text = "There is dust on your sleeve that was a blade this morning, I think. Did you ask yourself whether the blade was worth more whole? One should, each time." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You will be watched in this city, courteously. Do not take it ill. We have long memories, and the last of our people who drew on the arcane as freely as you do drowned half the world." },
+      text = "You will be watched in this city, mage, courteously. Do not take it ill. We have long memories, and the last of our people who drew on the arcane as freely as you do drowned half the world." },
   },
 
   start = "hello",
@@ -1725,7 +1725,7 @@ P:NPC {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
       text = "You touched the selvage of that bolt before you looked at the colour. Someone taught you properly. Grondal Moonbreeze of Auberdine, perhaps? I know his students by their caution." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. The Temple's robes are cut on this terrace, every one, and I can tell you the Sisters are far harder on a hem than any warrior." },
+      text = "The Temple's robes are cut on this terrace, priest, every one, and I can tell you the Sisters are far harder on a hem than any warrior." },
   },
 
   start = "hello",
@@ -1888,7 +1888,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again. Good. Pick up the knife; I'll teach you more." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, my student returns. Good. Pick up the knife; I'll teach you more." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "If you're squeamish, the Temple Gardens are that way." },
     { id = "g_hello", text = "If you have come to learn the knife, good. If you have come to be squeamish, the Temple Gardens are that way." },
     { id = "g_back", when = { metBefore = true }, text = "Back. Show me your last hide, or tell me honestly why you did not bring it." },
@@ -1899,9 +1899,9 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "Your knife is sharp and your sheath is clean. Half my students manage one or the other." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Then you have already killed it, and the question is only whether you will let the rest go to the crows. I teach people not to." },
+      text = "If you're a hunter, you have already killed it, and the question is only whether you will let the rest go to the crows. I teach people not to." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You are going to tell me the beast's spirit is owed respect. I teach the same. We will get on, once you stop looking at my knife like that." },
+      text = "You are going to tell me the beast's spirit is owed respect, druid. I teach the same. We will get on, once you stop looking at my knife like that." },
   },
 
   start = "hello",
@@ -3351,7 +3351,7 @@ P:NPC {
     { id = "n_lw", cat = "craft", when = { profession = "Leatherworking" },
       text = "You have dye under three of your nails and each is a different colour. I mean no criticism at all. I only wonder how you bear it." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. If you skin what you shoot, salt the hide before the day is out. I sell the salt, and Eladriel will tell you the rest." },
+      text = "If you skin what you shoot, hunter, salt the hide before the day is out. I sell the salt, and Eladriel will tell you the rest." },
   },
 
   start = "hello",
@@ -4086,7 +4086,7 @@ P:NPC {
     { id = "n_alch", cat = "craft", when = { profession = "Alchemy" },
       text = "There is a stain on your sleeve that was a healing draught and is now something else. You let it boil. They always smell of pears when they have been boiled." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Your order gathers the herbs that I render down, and it has opinions about how many. I am always careful to count aloud when one of you is watching." },
+      text = "Your order gathers the herbs that I render down, druid, and it has opinions about how many. I am always careful to count aloud when one of you is watching." },
   },
 
   start = "hello",
@@ -4603,7 +4603,7 @@ P:NPC {
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
       text = "There is sap on your sickle that has dried black. That is from briarthorn, pulled when you should have cut. It will grow again, but slowly, and it will remember." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You need no telling, then, that these pots are listening. Most of my customers think it a figure of speech." },
+      text = "You need no telling, druid, that these pots are listening. Most of my customers think it a figure of speech." },
   },
 
   start = "hello",

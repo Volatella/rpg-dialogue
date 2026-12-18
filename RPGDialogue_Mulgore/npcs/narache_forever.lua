@@ -199,7 +199,7 @@ P:NPC {
     { id = "n_herb", cat = "craft", when = { profession = { name = "Herbalism", min = 50 } },
       text = "Your satchel is full and your hands are careful. You have learned to take only what the plant can spare, and I am glad." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Then you know the green things listen, and perhaps you hear them answer more clearly than I do." },
+      text = "You know the green things listen, druid, and perhaps you hear them answer more clearly than I do." },
   },
   start = "hello",
   nodes = {
@@ -379,7 +379,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Care to learn properly this time? Or have you come to waste another hide?" },
     { id = "g_default", text = "Care to learn how to take a hide from a beast properly? Or have you come for tools?" },
     { id = "g_skin", when = { profession = "Skinning" }, text = "You've been working. Did you thank them before you cut, as I taught you?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Show me your knife before you show me anything else." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again? Show me your knife before you show me anything else." },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },

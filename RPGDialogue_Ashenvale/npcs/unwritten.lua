@@ -20,7 +20,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found the path again, and I'm glad it was you who found it. Sit, friend; Harlown will be pleased you came." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You found the path, and I suppose I can't stop you, but keep your voice down while you're here." },
     { id = "g_default", text = "How did you find this place? No, don't tell me. Just keep your voice down." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I suppose you can find the path now whether I like it or not." },
+    { id = "g_back", when = { metBefore = true }, text = "Found your way back, did you? I suppose you can find the path now whether I like it or not." },
   },
   start = "hello",
   nodes = {
@@ -1951,7 +1951,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Friend! Good to see you; keep up, I've news to share, and I'd rather share it with you than anyone else on this road." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've orders to carry and no time to stop, so say it fast or say it to someone else." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Not now, not now! I've orders to carry and no time to stop, so say it fast or say it to someone else." },
     { id = "g_default", text = "Make it fast, friend. I've orders to carry, and the elves shoot at anything that stands still." },
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You, friend! I'll tell you the news as I run. Quick, keep up!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Make it fast. I've orders to carry." },

@@ -367,7 +367,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, {class}! The goblin and I were just saying the road's been quieter with you walking it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep walking, {class}, and keep your business with the goblin, not with me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still hanging about Darkshire? Keep walking, {class}, and keep your business with the goblin, not with me." },
     { id = "g_y1", when = { race = "Human", class = "WARRIOR" }, text = "A Stormwind sword, on my road? Don't tell me they've finally sent the company we asked for, because one of you is a thin sort of company." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Stay on the road and keep that light up, {class}. The goblin's lantern is the only other one between here and the bend." },
     { id = "g_default", text = "Halt, {class}, and state your business. Unless it's with the goblin, in which case go on, he's expecting you." },
@@ -733,7 +733,7 @@ P:NPC {
     { id = "n_x2", cat = "watch", when = { minLevel = 30 },
       text = "You've the eyes of someone who's seen the dead get up. Then I needn't explain Darkshire to you." },
     { id = "n_watch", cat = "watch", when = { class = "PRIEST" },
-      text = "A priest. We could use you at the graveyard; there's more dead there than prayers to go round." },
+      text = "We could use a priest at the graveyard; there's more dead there than prayers to go round." },
   },
   start = "hello",
   nodes = {
@@ -1398,11 +1398,11 @@ P:NPC {
     third = "{name} met Watcher Paige of the Night Watch at the Duskwood crossroads.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'll put you down in ink, because you've earned it. Which road is it today, {class}?" },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll write you down in charcoal, {class}, and I won't trouble to keep it dry." },
-    { id = "g_y1", when = { race = "Human", class = "PALADIN" }, text = "A paladin, on my crossroads. Then I'll write this one down in ink and not in charcoal." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on my road, and I'll put you down in ink, because you've earned it. Which road is it today, {class}?" },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another entry for you, then. I'll write you down in charcoal, {class}, and I won't trouble to keep it dry." },
+    { id = "g_y1", when = { race = "Human", class = "PALADIN" }, text = "The Light stands on my crossroads today, so I'll write this one down in ink and not in charcoal." },
     { id = "g_default", text = "Hold there a moment, {class}. Tell me which road you came by and which you're taking, and then I'll let you get on." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. I had you down as gone west, so I'm glad to strike that line out." },
+    { id = "g_2", when = { metBefore = true }, text = "There's a face I know. I had you down as gone west, so I'm glad to strike that line out." },
     { id = "g_3", when = { timeOfDay = "night" }, text = "Keep to the middle of the road and keep moving. I'll hold the lamp up until you're past the bend." },
   },
   notice = {
@@ -1590,7 +1590,7 @@ P:NPC {
     { id = "n_1", cat = "craft", when = { profession = "Engineering" },
       text = "An engineer! Tell me there's a lamp that burns half the oil for the same light, and tell me a goblin doesn't hold the plans." },
     { id = "n_2", cat = "watch", when = { class = "MAGE" },
-      text = "A mage. I don't suppose you could hang a light over the square that never needs filling? No, the last one said the same, and looked at me the same way." },
+      text = "I don't suppose, mage, you could hang a light over the square that never needs filling? No, the last one said the same, and looked at me the same way." },
   },
   start = "hello",
   nodes = {
@@ -3444,7 +3444,7 @@ P:NPC {
     { id = "n_2", cat = "craft", when = { profession = "Engineering" },
       text = "An engineer! Tell me honestly, can you turn a bronze tube that's true along its whole length? Because the smith here can't, and he won't admit it." },
     { id = "n_3", cat = "arcane", when = { class = "MAGE" },
-      text = "A mage! You people see far things with a scrying bowl. I'm trying to do it with glass and arithmetic, and I'd like you to know that mine doesn't need a bowl." },
+      text = "You people see far things with a scrying bowl. I'm trying to do it with glass and arithmetic, and I'd like you to know that mine doesn't need a bowl." },
   },
   start = "hello",
   nodes = {

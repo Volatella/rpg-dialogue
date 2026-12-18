@@ -342,7 +342,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, with a beast at heel and mud to the knee. You're the first soul this week who looks as though they've slept somewhere without a roof." },
+      text = "A beast at heel and mud to the knee: a hunter, then. You're the first soul this week who looks as though they've slept somewhere without a roof." },
   },
   start = "hello",
   nodes = {
@@ -809,7 +809,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You! Good, stand by the rail, you're lucky. I fought my best bout last time you watched." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand off the rail, friend, I've a big one coming and don't need the bad luck." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the rail? Stand off it, friend, I've a big one coming and don't need the bad luck." },
     { id = "g_default", text = "Talk fast, friend, because Malach doesn't wait, and the next one's usually bigger than the last." },
     { id = "g_back", when = { metBefore = true }, text = "You came back to watch! Stay for the abomination; I've been working on something for it." },
   },
@@ -974,7 +974,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you're back. Stand by me, and quietly. I'll lend you my notes on the felhunter." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Please, a little farther off. Mistress Pruitt is half summoning, and you make me nervous." },
     { id = "g_default", text = "Not so loud, please. Mistress Pruitt has something half summoned, and I'm told they come through in a worse temper if they're startled." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. We've had the imp twice since you left, and it remembered my name, which I didn't care for." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, are you? We've had the imp twice since you left, and it remembered my name, which I didn't care for." },
   },
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
@@ -1027,7 +1027,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "Victor Bartholomew, student. Mistress Pruitt calls the demons up one at a time and tells us what each is good for, and I write it all down, because I've no power of my own yet and a notebook is what I have in its place." },
-        { id = "yh_warlock", when = { class = "WARLOCK" }, text = "A warlock. Could I ask you, very quickly, what the first summoning felt like? For my notes. You needn't answer. I'll understand." },
+        { id = "yh_warlock", when = { class = "WARLOCK" }, text = "A warlock, really? Could I ask you, very quickly, what the first summoning felt like? For my notes. You needn't answer. I'll understand." },
       },
       again = {
         { id = "h_again", text = "Yes? Quietly, if you would, she's started the next circle." },
@@ -1096,7 +1096,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Ask me anything; I've just learned the true name of a voidwalker, more or less." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've a question, I suppose you'll have to ask Mistress Pruitt after all." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back with another question? I suppose you'll have to ask Mistress Pruitt after all." },
     { id = "g_default", text = "If you have a question, ask me and not Mistress Pruitt, since she's mid-summoning and I very probably know the answer." },
     { id = "g_back", when = { metBefore = true }, text = "You're back. I have learned the felhunter's binding since you left, in theory, and I'd be glad to recite it." },
   },
@@ -1151,7 +1151,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "Winifred Kerwin. I attend Mistress Pruitt's lessons with Adrian Bartlett and Victor Bartholomew, and I intend to be the first of us permitted to summon, which shouldn't be difficult, given the competition." },
-        { id = "yh_warlock", when = { class = "WARLOCK" }, text = "A warlock. Do you know my kinsman Richard? I trust you'll tell him I was at the front of the class today." },
+        { id = "yh_warlock", when = { class = "WARLOCK" }, text = "You'll be a warlock, then. Do you know my kinsman Richard? I trust you'll tell him I was at the front of the class today." },
       },
       again = {
         { id = "h_again", text = "Another question? Good, I like them, as long as they're not Adrian's." },

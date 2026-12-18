@@ -19,11 +19,11 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. Good. Tell me of a fight, or sit and let me tell you of mine." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "What? Unless you bring word of a fight, go away." },
     { id = "g_default", text = "What do you want, {class}? Unless you bring word of a fight, make it short." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Tell me you have seen battle since we spoke, because I have not." },
+    { id = "g_back", when = { metBefore = true }, text = "Lok'tar, it's you. Tell me you have seen battle since we spoke, because I have not." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, with an edge that has been used. Good, for there are too many at this post who carry axes like walking sticks." },
+      text = "That edge has seen use, warrior. Good, for there are too many at this post who carry axes like walking sticks." },
   },
   start = "hello",
   nodes = {
@@ -527,7 +527,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Yes? You may sit, if you must. I do not recommend it." },
     { id = "g_default", text = "Yes? You may sit, if you must, though I warn you the orcs think this corner is unlucky." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "Dark Lady watch over you. How pleasant to see a face here that does not flinch at mine." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still breathing, I notice. Do sit down." },
+    { id = "g_back", when = { metBefore = true }, text = "Still breathing, I notice, and at my table again. Do sit down." },
   },
   notice = {
     { id = "n_living", cat = "race", when = { race = { "Orc", "Troll", "Tauren" } },
@@ -864,12 +864,12 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned, and promptly. I find your competence refreshing, which is a thing I rarely say to anyone." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Do not step on the samples, and state your purpose briefly; I have little patience for the incompetent." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the errand-runner returns. Do not step on the samples, and state your purpose briefly; I have little patience for the incompetent." },
     { id = "g_default", text = "Do not step on the samples. If the Horde has sent you, state your purpose, and if not, kindly stand somewhere less in my light." },
     { id = "g_concoction", when = { questActive = TODO_QUEST("Apothecary's Concoction") }, text = "You have my ingredients, I trust? The mixture will not wait, and neither, I assure you, shall I." },
     { id = "g_done", when = { questDone = TODO_QUEST("Apothecary's Concoction") }, text = "Ah, my assistant. The concoction is maturing nicely, and it has only killed two of the test rats so far." },
     { id = "g_scourge", when = { race = "Scourge" }, text = "The Dark Lady's blessing. At last, someone who will not ask me whether the work is 'right'." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, for I have need of hands that are not my own." },
+    { id = "g_back", when = { metBefore = true }, text = "Back in my workshop? Good, for I have need of hands that are not my own." },
   },
   notice = {
     { id = "n_herb", cat = "profession", when = { profession = { "Herbalism", "Alchemy" } },

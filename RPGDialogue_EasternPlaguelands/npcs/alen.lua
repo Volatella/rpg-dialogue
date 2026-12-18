@@ -92,7 +92,7 @@ P:NPC {
         { id = "h_hu", when = { race = "Human" },
           text = "Every one of those down in the pit was somebody's somebody, and most of them were human, because that's who lived here. Somebody's got to keep count, and the Dawn doesn't pay me enough to forget." },
         { id = "h_dd_deaths", when = { deaths = { min = 10 } },
-          text = "You again, and still upright! I keep a list of folk I reckon I'll be tossing in the pit before the month's out, and your name's been on it more than once." },
+          text = "Ha, and still upright! I keep a list of folk I reckon I'll be tossing in the pit before the month's out, and your name's been on it more than once." },
         { id = "h_default", key = true, text = "Alen, caretaker, which is a fancy word for the fellow with the shovel. I keep the pit, I sell the bandages, and I don't get paid near enough for either." },
         { id = "h_zaeldarr_before", when = { questBefore = TODO_QUEST("Zaeldarr the Outcast") },
           text = "As if the Plaguelands weren't trouble enough, now I've got grave robbers, and they're dead trolls, of all things, who sneak in at night and cart the bodies off out of my pit. Their chief is a big rotten brute called Zaeldarr, and he hides out in the Undercroft to the west." },
@@ -103,7 +103,7 @@ P:NPC {
         { id = "h_souls_done", tags = { "news" }, when = { questDone = TODO_QUEST("The Restless Souls") },
           text = "Egan says you freed a good few of those poor souls in Stratholme. Don't make a fuss about it, but I had a drink for each of them, and that's a lot of drinks." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin, eh? Ashbringer this, Ashbringer that, all you lot ever talk about. Never heard of it, myself, and stop asking." },
+          text = "Another of you shining lot, is it? Ashbringer this, Ashbringer that, all you lot ever talk about. Never heard of it, myself, and stop asking." },
       },
       again = {
         { id = "h_again", text = "The pit isn't going to fill itself. Well, actually, out here it does, which is the whole trouble." },

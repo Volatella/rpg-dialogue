@@ -207,7 +207,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are! Pull up a rock and tell me what you've been killing, because I've been bored stiff up here." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've not forgotten our last talk, so if you want something, say it straight and be done." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again. I've not forgotten our last talk, so if you want something, say it straight and be done." },
     { id = "g_default", text = "You climbed all the way up here, so you must want something. Good; so do I." },
     { id = "g_active", when = { questActive = TODO_QUEST("Vyletongue Corruption") }, text = "Fill the vial at the orange pool and pour it on the vines. Watch for what crawls out when the vines are cleansed, because Vyletongue still holds them." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vyletongue Corruption") }, text = "Eight vines are clean now. It isn't much against all of Maraudon, but it's eight more than before." },
@@ -216,7 +216,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. You'll feel the sickness in Maraudon worse than the rest of us, so go in with a strong stomach." },
+      text = "Druid, you'll feel the sickness in Maraudon worse than the rest of us, so go in with a strong stomach." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "One of our own. Then you'll understand why the poisoned caverns trouble me, because the earth there is the Earth Mother's flesh." },
     { id = "n_kills", cat = "deeds", when = { killed = { name = "Noxxious", min = 8 } },

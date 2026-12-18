@@ -80,7 +80,7 @@ P:NPC {
         { id = "h_parent", tags = { "news" }, when = { questDone = TODO_QUEST("Becoming a Parent") },
           text = "How's the wee one gettin' on? If it's eatin' well an' bitin' things, then it's healthy, an' ye're doin' fine." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter! Ye'll know a thing or two about beasts, then, an' I'll want tae hear how ye tamed yer companion." },
+          text = "Ach, a hunter! Ye'll know a thing or two about beasts, then, an' I'll want tae hear how ye tamed yer companion." },
         { id = "h_druid", when = { class = "DRUID" },
           text = "A druid at the Peak! The gryphons'll love ye, an' I'll be jealous, for they never look at me like that." },
       },

@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Redridge Mountains |cff8a8a8a1.44.0|r
+## Title: RPG Dialogue: Redridge Mountains |cff8a8a8a1.45.0|r
 ## Notes: Lakeshire: the magistrate, the marshal, the broken bridge and everyone waiting on it.
 ## Author: RPG Dialogue
-## Version: 1.44.0
+## Version: 1.45.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.redridge

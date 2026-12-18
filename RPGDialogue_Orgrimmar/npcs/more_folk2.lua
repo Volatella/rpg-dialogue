@@ -201,7 +201,7 @@ P:NPC {
     { id = "n_broke", cat = "purse", when = { money = { max = 100 } },
       text = "Empty purse, eh? Then you're a seller today. Turn out your pack, and we'll see what the Horde will pay for it." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! Hides and claws and good raw meat. Every leatherworker in the Drag watches this floor for what you bring in." },
+      text = "Ah, my favourite sellers! Hides and claws and good raw meat. Every leatherworker in the Drag watches this floor for what you bring in." },
   },
   start = "hello",
   nodes = {
@@ -360,7 +360,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, a trusted name. Buying or selling, friend? I'll waive the dispute fee." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Name and business. Buying, selling, or disputing? The dispute fee is doubled for you." },
     { id = "g_default", text = "Name and business. Buying, selling, or come to dispute a fee?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Your last sale cleared, if that's what you've come to ask." },
+    { id = "g_back", when = { metBefore = true }, text = "Come to check your ledger? Your last sale cleared, if that's what you've come to ask." },
     { id = "g_rich", when = { money = { min = 1000000 } }, text = "You're carrying a great deal of coin for someone standing in a crowd. I'd spend it or bank it, and soon." },
   },
   notice = {
@@ -1402,7 +1402,7 @@ P:NPC {
     { id = "n_worn", cat = "gear", when = { durability = { max = 0.3 } },
       text = "There are open rings all down your left side. Mail fails one link at a time, and you have let a good many go." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. You carry a shield, by the wear on your sleeve, and so you will want the heavier weave on that arm only." },
+      text = "You carry a shield, shaman, by the wear on your sleeve, and so you will want the heavier weave on that arm only." },
   },
   start = "hello",
   nodes = {
@@ -1917,8 +1917,8 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend! Boar, more boar, and the best boar for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Boar, or more boar. Make up your mind." },
     { id = "g_default", text = "What'll it be? I've boar, I've more boar, and I've a little strider if you're quick about it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The same cut as before, or have you grown ambitious?" },
-    { id = "g_hunter", when = { class = "HUNTER", pet = { type = "Beast" } }, text = "A hunter. If that beast of yours is hungry, say so now, and I'll see what I have in the scrap pail." },
+    { id = "g_back", when = { metBefore = true }, text = "Hungry again? The same cut as before, or have you grown ambitious?" },
+    { id = "g_hunter", when = { class = "HUNTER", pet = { type = "Beast" } }, text = "If that beast of yours is hungry, say so now, and I'll see what I have in the scrap pail." },
   },
   notice = {
     { id = "n_thin", cat = "hunger", when = { maxLevel = 10 },
@@ -2253,7 +2253,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Reagents. Tell me the spell, and I'll tell you the price, and that's the end of it." },
     { id = "g_default", text = "Reagents. Tell me the spell and I'll tell you what you need for it, and you can save us both the time of looking round." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, so you've run out again. Buy double this time, and spare your boots the walk." },
-    { id = "g_shaman", when = { class = "SHAMAN" }, text = "A shaman, and you'll be after ankhs. They're in the jar on the left, and I'll not ask what you plan to die of." },
+    { id = "g_shaman", when = { class = "SHAMAN" }, text = "Totems on your belt, so you'll be after ankhs. They're in the jar on the left, and I'll not ask what you plan to die of." },
   },
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },

@@ -19,11 +19,11 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "You again. Good. I've a shield set aside that'll suit you better than anything on the rack." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ah, there you are. Good. I've a shield set aside that'll suit you better than anything on the rack." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Armor and shields. Prices are fixed. Buy or move along." },
     { id = "g_hello", text = "Armor and shields. If you're heading up the coast, you'll want both." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the coast with all your limbs, I see. Something of mine must have held." },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior. Come in, I've a shield that's been waiting for a proper arm." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "Warrior, is it? Come in, I've a shield that's been waiting for a proper arm." },
   },
 
   notice = {
@@ -176,7 +176,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, dear? Then go and see Tharnariun Treetender when you've eaten, because he's been fretting over the beasts of this shore and could use a friendly ear." },
+      text = "Druid, are you, dear? Then go and see Tharnariun Treetender when you've eaten, because he's been fretting over the beasts of this shore and could use a friendly ear." },
     { id = "n_weary", cat = "weary", when = { resting = true },
       text = "You've the look of someone who's walked from Bashal'Aran without stopping. Sit down before you fall down." },
     { id = "n_human", cat = "race", when = { race = "Human" },
@@ -526,9 +526,9 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Your robe has seen the road, and I mean no unkindness when I say the hem is a tragedy. Let me show you something that hangs properly." },
+      text = "You serve the Temple, I see. Your robe has seen the road, and I mean no unkindness when I say the hem is a tragedy. Let me show you something that hangs properly." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Your people do like their robes long, don't they? I've one or two that would suit." },
+      text = "Ah, the arcane sort. Your people do like their robes long, don't they? I've one or two that would suit." },
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
       text = "A tailor. Look at the stitching on the cuffs, then, and tell me honestly what you think." },
   },
@@ -706,11 +706,11 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Your leathers want to stretch when you change, I'm told, so I cut them loose at the shoulder. Tharnariun has never complained." },
+      text = "Ah, a druid. Your leathers want to stretch when you change, I'm told, so I cut them loose at the shoulder. Tharnariun has never complained." },
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "You skin, by the knife on your belt. Strider hides here are thin; cut slowly or you'll ruin them." },
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
-      text = "A rogue. Dark leather, I expect, and soft boots. I've both." },
+      text = "Rogue, are you? Dark leather, I expect, and soft boots. I've both." },
   },
 
   start = "hello",
@@ -1271,7 +1271,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back again! I'd composed a very long prayer of thanks to Elune about you, and I've decided to say all of it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm grateful for what was done, I suppose, but I'd rather you stopped breathing so loudly." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. I'm grateful for what was done, I suppose, but I'd rather you stopped breathing so loudly." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("Therylune's Escape") } }, text = "Hsst! Here, behind the stones. You are not one of them, are you? No. You are breathing too loudly." },
     { id = "g_back", when = { metBefore = true }, text = "You came back for me. I had begun to compose what I would say to Elune about you if you did not." },
     { id = "g_active", when = { questActive = TODO_QUEST("Therylune's Escape") }, text = "Stay close, and strike the ones who chant first. I can walk, but I cannot run far." },
@@ -1671,7 +1671,7 @@ P:NPC {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
       text = "Your stitches are even, and a little timid. You are afraid of the cloth. It can tell, and it will pucker out of spite." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage, in a robe whose hem has plainly been set on fire and then stamped out. I see the same every week. I have begun to teach a flame-proof hem as a matter of course." },
+      text = "I see a mage, in a robe whose hem has plainly been set on fire and then stamped out. I see the same every week. I have begun to teach a flame-proof hem as a matter of course." },
   },
 
   start = "hello",
@@ -2238,7 +2238,7 @@ P:NPC {
     { id = "n_tailor", cat = "craft", when = { profession = "Tailoring" },
       text = "You run the cloth between your fingers before you look at the price. That is how I know a tailor from a customer." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. I keep a bolt of white aside for the Temple's people. It is the one thing I have never yet run short of, for I order it first." },
+      text = "Welcome, priest. I keep a bolt of white aside for the Temple's people. It is the one thing I have never yet run short of, for I order it first." },
   },
 
   start = "hello",

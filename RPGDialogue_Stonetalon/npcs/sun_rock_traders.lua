@@ -562,12 +562,12 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Bows, arrows, and I'll mend your gear for nothing while you browse." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Bows, arrows, quivers. I'll mend your gear too, if you pay for it." },
     { id = "g_default", text = "Bows, arrows and quivers, and I'll mend what you're wearing while you look. Mind the shavings." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Did the last string hold? It should have; I waxed it myself." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the hunt? Did the last string hold? It should have; I waxed it myself." },
   },
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, at last someone who'll know what they're looking at. Most here buy a bow by the colour." },
+      text = "At last, a hunter who'll know what they're looking at. Most here buy a bow by the colour." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
       text = "A warrior at the bowyer's. You'll want a bow for pulling harpies down off the rocks, which is wise, because they won't come down to your axe on their own." },
     { id = "n_troll", cat = "race", when = { race = "Troll" },

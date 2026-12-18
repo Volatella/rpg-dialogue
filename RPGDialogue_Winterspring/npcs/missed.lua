@@ -830,7 +830,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you! The big fellow lets you in now, I see. Good. Come, look at what I've got!" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "What?! How did you get past the big fellow again? Never mind. What do you want?" },
     { id = "g_default", text = "What?! How did you get past the big fellow at the door? Oh, never mind, business has been dreadful, so come in and tell me which of your infernal needs I can meet." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, {name}! Yes, I know your name, I'm a demon, it's what we do, and I know your true one as well, so I'd buy something expensive." },
+    { id = "g_back", when = { metBefore = true }, text = "{name}, back so soon! Yes, I know your name, I'm a demon, it's what we do, and I know your true one as well, so I'd buy something expensive." },
   },
   notice = {
     { id = "n_warlock", cat = "warlock", when = { class = "WARLOCK" },

@@ -19,7 +19,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. You have proven yourself useful, which is more than I can say for the livestock. Come, but touch nothing." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Stand by the door, and do not breathe near the samples." },
     { id = "g_default", text = "Do not touch the table, and do not breathe on the flasks. Now, what is it that could not wait?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I trust you have washed since you were last near my samples." },
+    { id = "g_back", when = { metBefore = true }, text = "Your boots smell of the road. I trust you have washed since you were last near my samples." },
   },
   notice = {
     { id = "n_forsaken", cat = "race", when = { race = "Scourge" },
@@ -302,7 +302,7 @@ P:NPC {
     third = "{name} met Caretaker Nevlin, the wariest of the keepers of Trollbane's tomb.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and the candlesticks were all there after your last visit. I'll grant you that much trust." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the visitor with honest hands; the candlesticks were all there after your last visit. I'll grant you that much trust." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Hands where I can see them, and I'll be counting the candlesticks again." },
     { id = "g_default", text = "That's far enough. Keep your hands where I can see them, and tell me what brings you down here." },
     { id = "g_back", when = { metBefore = true }, text = "You again. I counted the candlesticks after you left, and you may thank your luck they were all there." },
@@ -453,7 +453,7 @@ P:NPC {
   },
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest! Would you say a word over him before you go? We keep the rites as best we can, but none of us is ordained." },
+      text = "Oh, you're a priest! Would you say a word over him before you go? We keep the rites as best we can, but none of us is ordained." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf, in our crypt! Your masons would have something to say about our stonework, I expect, and none of it kind." },
   },
@@ -610,10 +610,10 @@ P:NPC {
     third = "{name} met Deckhand Moishe, a goblin of the Blackwater Raiders stranded at Faldir's Cove.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, pal? Good, finally somebody who don't want me to work. Sit down a minute." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, pal, back already? Good, finally somebody who don't want me to work. Sit down a minute." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Whaddaya want? Make it quick, I got a whole lotta nothin' to do." },
     { id = "g_default", text = "Yeah, yeah, whaddaya want? If it's a job, I'm busy, and if it's a payin' job, I just got free." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, pal? Still no tide, still no wages, so nothin's changed but my mood, and that got worse." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, pal. Still no tide, still no wages, so nothin's changed but my mood, and that got worse." },
   },
   notice = {
     { id = "n_swim", cat = "class", when = { class = { "DRUID", "SHAMAN" } },

@@ -37,7 +37,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Joy Ar'nareth, of Quel'Thalas, and I'm here because Azshara is the only place in the world where you can walk through what our ancestors built before they left these shores. Rayan and I came to study under the Archmage, or at least near him; he rarely notices we're here." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage! Then you'll understand why I put up with this drafty tower. The Highborne worked magic here that the Kirin Tor can't even describe, and some of it is still humming in the stones." },
+          text = "One of the arcane-minded! Then you'll understand why I put up with this drafty tower. The Highborne worked magic here that the Kirin Tor can't even describe, and some of it is still humming in the stones." },
         { id = "h_morphaz", when = { questDone = TODO_QUEST("Destroy Morphaz") },
           text = "You're the one who went down into that drowned temple for the Archmage's shard. He hasn't stopped humming since, which is almost worse than the sulking." },
       },

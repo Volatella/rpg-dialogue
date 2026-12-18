@@ -175,7 +175,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, {class}, and still not in an open grave. That's a fine habit to keep, and I'm glad to see it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the open graves, and do us both a favour by not falling into one near me." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Among the graves again, are you? Mind the open ones, and do us both a favour by not falling into one near me." },
     { id = "g_default", text = "Welcome to Deathknell, {class}, where the air is foul and the company is worse. Mind the open graves on your way through." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Most people only need to visit a graveyard once, and I include myself in that." },
   },
@@ -335,10 +335,10 @@ P:NPC {
     third = "{name} met Deathguard Phillip, a stern guard of the Deathknell watch.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and useful to someone, by all accounts. That's the best a soldier can say of anyone, so take it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and useful to someone, by all accounts. That's the best a soldier can say of anyone, so take it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I hope you've been more useful than last time, though I can't say I'm expecting it." },
     { id = "g_default", text = "State your business or walk on, {class}. The Crusade doesn't rest, and neither does this watch." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I hope you've been useful to someone since we last spoke." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on my watch? I hope you've been useful to someone since we last spoke." },
   },
   notice = {
     { id = "n_priest", cat = "class", when = { class = "PRIEST", race = "Scourge" },
@@ -653,7 +653,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found your way back to the road, and I'm glad of it. Walk with me a while, {class}, and tell me where you're bound." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I don't stop for anyone, least of all you, so walk on and find your own way." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Out of my way. I don't stop for anyone, least of all you, so walk on and find your own way." },
     { id = "g_default", text = "Lost already, {class}? Walk with me a moment and say where you're bound, because I don't stop for anyone." },
     { id = "g_back", when = { metBefore = true }, text = "You found your way back to the road, then. That's more than some manage." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The road's darker than it looks, and the hounds hunt it after sundown. Tell me where you're going and be quick." },
@@ -811,8 +811,8 @@ P:NPC {
     third = "{name} met Deathguard Kel, who holds the ground north of the Brill cemetery.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you're the only one who stops to ask after the hole in my side. Do what you came to do, friend." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the dogs, mind the plague, and leave me to bleed in peace, if you don't mind." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Come to check on me? You're the only one who stops to ask after the hole in my side. Do what you came to do, friend." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Mind the dogs, mind the plague, and leave me to bleed in peace, if you don't mind." },
     { id = "g_default", text = "Mind where you tread, {class}. The dogs out here have the plague, and they don't care whose leg they take." },
     { id = "g_active", when = { questActive = TODO_QUEST("Garments of Darkness") }, text = "Beryl sent you, did she? Then do what you came to do, priest, because I've a hole in my side that's letting the wind in." },
     { id = "g_done", when = { questDone = TODO_QUEST("Garments of Darkness") }, text = "The priest who patched me up. I'm holding together well enough, and I told Beryl so." },
@@ -972,7 +972,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and you're standing straight, which pleases me more than I'd care to admit. Well done, {class}." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand up straight, at the very least, since you clearly haven't learned anything else." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Slouching again, I see. Stand up straight, at the very least, since you clearly haven't learned anything else." },
     { id = "g_default", text = "Stand up straight, {class}. You may be dead, but there's no reason to look it." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back, and with all your limbs. I had wondered." },
   },
@@ -1131,7 +1131,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, one of my better students returns. Come in, sit, and let us find out how much more you've learned to do properly." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Sit at the back and say nothing, because I've a lesson to teach and little patience left for you." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Late, as before. Sit at the back and say nothing, because I've a lesson to teach and little patience left for you." },
     { id = "g_default", text = "You've wandered into a lesson, {class}. Sit quietly at the back, or better still, don't sit at all." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Ah, one of mine. Come in, and let us find out whether death has left you with any talent worth the trouble of teaching." },
     { id = "g_scroll", when = { questActive = TODO_QUEST("Tainted Scroll") }, text = "You have my scroll, I see, and you had the sense to bring it rather than read it. That is a promising start." },
@@ -1278,7 +1278,7 @@ P:NPC {
     { id = "g_default", text = "Come tae gawp at the dwarf, have ye? Take a good long look, ye walking carcass, for I'm the liveliest thing in this whole stinking town." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "By my beard, a friendly face in this pit! Keep yer voice down, {g:lad|lass}, for the dead have ears even when they've nae got any." },
     { id = "g_pumpkin", when = { questActive = TODO_QUEST("A New Plague") }, text = "What's that ye've brought me, then? If it's food I'll take it, and if it's a trick I'm too hungry tae care." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I'm still here and still breathing, which I'll wager annoys the lot of ye." },
+    { id = "g_back", when = { metBefore = true }, text = "Och, ye came back. I'm still here and still breathing, which I'll wager annoys the lot of ye." },
   },
   notice = {
     { id = "n_orc", cat = "race", when = { race = "Orc" },
@@ -1526,7 +1526,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Ratslin Maime, and that's a name I give out sparingly. I keep my ears open in Brill, which is easy work, since a town full of the dead has very little to do except talk." },
-        { id = "yh_rogue", when = { class = "ROGUE" }, text = "A rogue. You stepped over the loose board by the door. Who told you about it? Nobody? Then you're better than most." },
+        { id = "yh_rogue", when = { class = "ROGUE" }, text = "You stepped over the loose board by the door. Who told you about it? Nobody? Then you're better than most." },
       },
       again = {
         { id = "h_again", text = "Fishing for more? The board's quiet." },

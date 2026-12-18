@@ -105,7 +105,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Renato will try to give you a free bottle, and I'll ask you, as someone sworn to honour, to pay for it anyway." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Renato will try to give you a free bottle, and I'll ask you, as someone sworn to honour, to pay for it anyway." },
         { id = "h_default", key = true,
           text = "Suzetta Gallina. My brother Renato sells the wine in the square and hands out tickets for free bottles, Julia sells it at the counter and Roberto keeps the cellar, so somebody has to keep the books, and that's me." },
         { id = "h_ticket", tags = { "news" }, when = { questActive = TODO_QUEST("Wine Shop Advert") },
@@ -115,10 +115,10 @@ P:NPC {
         { id = "h_merlot", when = { questActive = TODO_QUEST("Dry Times") },
           text = "A cask of merlot for Lakeshire? Roberto has one ready; Barkeep Daniels writes to us whenever the roads are open, and lately they rarely are." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! Please don't conjure anything near my barrels, because Roberto still talks about the apprentice who tried to make the merlot colder." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Mind your elbows near the shelves, please; the last soldier who leaned on them cost us two casks and a very long argument with Roberto." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, and you smell of the woods, which is nicer than most of what walks in off the canals. Roberto will want to know if you've seen any wild boar near the vineyards." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! If you can talk sense into the boars at our vineyard you'd be the first, and Roberto would stop complaining for a whole week." },
+          text = "Please don't conjure anything near my barrels, because Roberto still talks about the apprentice who tried to make the merlot colder." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Mind your elbows near the shelves, please; the last soldier who leaned on them cost us two casks and a very long argument with Roberto." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You smell of the woods, which is nicer than most of what walks in off the canals. Roberto will want to know if you've seen any wild boar near the vineyards." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "If you can talk sense into the boars at our vineyard you'd be the first, and Roberto would stop complaining for a whole week." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've the look of the Lamb's end of town about you. You'll take your wine like anyone else, I hope, and not ask me to pour a glass for whatever follows you." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, is it? If your spirits can tell me where my brother sends all his free bottles, I'll pour you one myself." },
       },
@@ -233,9 +233,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, and I'm glad of it, though don't go telling anyone. Carry a bucket a ways with me, would you, and we'll talk." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've buckets to carry and no time for idle chatter, so either lend a hand or get out of my path." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmph, you. I've buckets to carry and no time for idle chatter, so either lend a hand or get out of my path." },
     { id = "g_water", text = "What? Can't you see I've buckets to carry? Speak up, then, and be quick about it." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Well, you're better company than the well, I'll give you that." },
+    { id = "g_back", when = { metBefore = true }, text = "Came back, did you? Well, you're better company than the well, I'll give you that." },
   },
 
   notice = {
@@ -336,7 +336,7 @@ P:NPC {
         { id = "dd_hogger_emma", when = { killed = { name = "Hogger" } },
           text = "My nephew drives a cart to Goldshire, and he came home saying Hogger's dead and a hero killed him. I told them I'd seen that very hero walk past my door with a sword on their back, and nobody believed me." },
 
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, is it? Well, don't go looking at me like I need saving, dearie, because I've only got sore arms and a long memory." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Don't go looking at me like I need saving, dearie, because I've only got sore arms and a long memory." },
         { id = "h_default", key = true,
           text = "They call me Ol' Emma, as if I'd never been young, and I carry the water for this whole street. Of course I talk to myself, dearie; it's the only decent conversation in this city." },
         { id = "h_parcel", tags = { "news" }, when = { questActive = TODO_QUEST("Good Natured Emma") },
@@ -354,8 +354,8 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "There's something cold coming off you, like the cellar of the Lamb down the way. I don't ask what goes on down there, and you'll not tell me, so we're even." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Oh, a warrior, dearie, all clank and shoulders. My Harold was a soldier once, though he spent the whole of the Second War guarding a bridge that nobody wanted to cross." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, is it? You've mud on your boots and leaves in your hair, dearie, and you'll not track any of that across my clean step." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, carrying nothing at all, while I've two buckets and a bad back. Your lot can turn into beasts, so I'm told, though none of you ever turns into a mule." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You've mud on your boots and leaves in your hair, dearie, and you'll not track any of that across my clean step." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You druids carry nothing at all, while I've two buckets and a bad back. Your lot can turn into beasts, so I'm told, though none of you ever turns into a mule." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Another one from the Quarter, with your nose in the air and your robes in the puddles. Mind the buckets." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Talking to spirits now, are you? Well, I talk to myself, so who am I to judge where folk find decent conversation?" },
       },
@@ -593,8 +593,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, and a hem worn thin from kneeling, I'd wager. The Cathedral's novices come to me in droves, though lately it isn't robes the Cathedral wants from me." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, and that tabard's been mended by someone who didn't know a needle from a nail. Let me see to it before you go out again." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "That hem is worn thin from kneeling, I'd wager. The Cathedral's novices come to me in droves, though lately it isn't robes the Cathedral wants from me." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "That tabard's been mended by someone who didn't know a needle from a nail. Let me see to it before you go out again." },
         { id = "h_default", key = true,
           text = "Rema Schneider, and this is the Canal Tailor and Fit Shop. We sew for merchant households all along the canal, and lately it's knitted shirts and sturdy trousers, more than we can manage." },
         { id = "h_harlan", tags = { "news" }, when = { questActive = TODO_QUEST("Harlan Needs a Resupply") },
@@ -607,9 +607,9 @@ P:NPC {
           text = "Dark cloth, soft soles and no buckles to catch the light, dear, so whoever outfitted you knew exactly what they were doing." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "Mage robes again! Every apprentice in the Quarter scorches the cuffs, and not one of them will admit it was his own spell." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, and you've torn your padding at the shoulder again, I can see it from here. Everyone in armor wants a cushion under the mail until they need one sewn." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You've torn your padding at the shoulder again, I can see it from here. Everyone in armor wants a cushion under the mail until they need one sewn." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, in my shop! You'll be wanting something that doesn't flap in the wind and frighten the deer, I suppose." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, and in good leather, though I've heard your sort change shape and leave their clothes behind. Tell me that's only a rumour, dear, because I can't sew for a bear." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "That's good leather, though I've heard your sort change shape and leave their clothes behind. Tell me that's only a rumour, dear, because I can't sew for a bear." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Spirits of the earth, they say you hear. Ask them why every noble in town suddenly wants sturdy clothes, would you?" },
       },
       again = {
@@ -710,7 +710,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest. Fishing's a sort of prayer, if you ask me, because you sit, you wait and you take what's given." },
+      text = "Fishing's a sort of prayer, if you ask me, because you sit, you wait and you take what's given." },
     { id = "n_human", cat = "kin", when = { race = "Human" },
       text = "Stormwind born? Then you'll have fished these canals as a nipper, everybody did, and caught nothing but boots." },
     { id = "n_fisher", cat = "craft", when = { profession = "Fishing" },
@@ -812,8 +812,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Fishing's halfway to praying, you know, all waiting and hoping and not much said, so I expect you'll take to it quicker than most." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, in all that plate! You'll want to stand well back from the edge, friend, because the canals are deeper than they look and armour floats about as well as an anvil." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Fishing's halfway to praying, you know, all waiting and hoping and not much said, so I expect you'll take to it quicker than most." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "All that plate! You'll want to stand well back from the edge, friend, because the canals are deeper than they look and armour floats about as well as an anvil." },
         { id = "h_default", text = "Arnold Leland. I teach fishing, and Catherine there sells the poles and bait, and between us we've fished every bit of water within a day's walk of this city." },
         { id = "h_back", when = { metBefore = true }, text = "Back again! Caught anything worth bragging about, or only the ones that got away?" },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
@@ -901,7 +901,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest! Bless me, holy one, and if the blessing comes with a copper in it, so much the better." },
+      text = "Bless me, holy one, and if the blessing comes with a copper in it, so much the better." },
     { id = "n_human", cat = "kin", when = { race = "Human" },
       text = "A Stormwind face, ye'll know what it's like to fall on hard times in this city, then. Or ye will, one day, so be kind now." },
     { id = "n_rich", cat = "purse", when = { money = { min = 1000000 } },
@@ -1006,18 +1006,18 @@ P:NPC {
         { id = "dd_drown_morris", when = { deathCause = "drowning" },
           text = "You've drowned somewhere, haven't you? I can always tell, because folk who've done it look at the canal water like it owes them an apology, and mind you don't fall in on my watch." },
 
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Bless me, then, {class}, bless me twice, for I've been a terrible sinner and a terrible farmer both, or so the story goes." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Bless me, then, {class}, bless me twice, for I've been a terrible sinner and a terrible farmer both, or so the story goes." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Oh, a paladin. Now I never took a thing that wasn't given me, whatever the guards might say." },
         { id = "h_default", text = "Morris Lawry, at yer service, guv, an' blind as a mole, near enough. I'll polish yer armor for a copper, carry yer bags for two, and pay ye back on Tuesday for a meal today, I swear it." },
-        { id = "h_back", when = { metBefore = true }, text = "You again! Ye've a kind face, I said so the first time, didn't I? Or I meant to." },
+        { id = "h_back", when = { metBefore = true }, text = "Oh! Oh, it's only you! Ye've a kind face, I said so the first time, didn't I? Or I meant to." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Now don't look at me like that, guv, because I can see ye've the same trade as me, only ye're better paid for it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "Ye've a whiff of the Lamb's cellar on ye, guv, sulphur an' candle wax. I won't tell nobody, if ye've a copper to help me forget." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, guv! Now there's a suit of armor that wants polishin', an' I'm just the man, rates very reasonable, payment Tuesday at the latest." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, guv! Pelts, is it? I know a man who knows a man who buys pelts an' asks no questions, which is the best kind of man." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Now there's a suit of armor that wants polishin', an' I'm just the man, rates very reasonable, payment Tuesday at the latest." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Pelts, is it, guv? I know a man who knows a man who buys pelts an' asks no questions, which is the best kind of man." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Well, a druid, guv, an' one o' the tall ones. I've a story about a farm an' a wolf ye might like, if ye've a copper for the tellin'." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage, guv! Spare a copper for an old farmer, or spare a little bread, if you're the conjuring sort." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Spare a copper for an old farmer, or spare a little bread, if you're the conjuring sort." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf talking to rocks, is it? I talked to a rock once, back on the farm, before the farm went. Which farm, you ask? Depends on the day." },
       },
       again = {
@@ -1281,7 +1281,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and welcome. You're one of the few who reads the manifest before lifting a crate, and I do appreciate it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Anyone can work the harbor, as I've said, but if a crate falls on you, I'll not be weeping." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Mind the ropes there. Anyone can work the harbor, as I've said, but if a crate falls on you, I'll not be weeping." },
     { id = "g_harbor", text = "Anyone can work the harbor, but if a crate falls on you, that's your own affair. Now, what is it?" },
   },
 
@@ -1387,8 +1387,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. If you've come to bless a ship, you'll have to wait your turn, because every captain at these piers wants a blessing before he wants his cargo found." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Splendid, if you're here to tell me who's been lifting crates off my docks at night, and less splendid if you're here to inspect my ledgers." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "If you've come to bless a ship, you'll have to wait your turn, because every captain at these piers wants a blessing before he wants his cargo found." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Splendid, paladin, if you're here to tell me who's been lifting crates off my docks at night, and less splendid if you're here to inspect my ledgers." },
         { id = "h_default", key = true,
           text = "Manifest Clerk Philmor. Every crate that comes into this harbor passes my ledger, and this week half my dockhands haven't, so the cargo schedule is a work of fiction." },
         { id = "h_favor", tags = { "news" }, when = { questActive = TODO_QUEST("Philmor's Favor") },
@@ -1398,9 +1398,9 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You've the look of somebody who knows how cargo goes missing, which is the one thing my ledger can't tell me." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage, good. If you're waiting on a crate for the Mage Quarter, it's late, and so is everything else on this harbor." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, and with arms on you, too. If you're looking for work, the dockhands have all gone off to Westfall and I've crates stacked to the rafters." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, are you? Then you'll be wanting to know whether the furs from Darkshore came in, and the answer is yes, but I can't find them." },
+          text = "If you're waiting on a crate for the Mage Quarter, it's late, and so is everything else on this harbor." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You've arms on you, soldier. If you're looking for work, the dockhands have all gone off to Westfall and I've crates stacked to the rafters." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "By the look of your pack, you'll be wanting to know whether the furs from Darkshore came in, and the answer is yes, but I can't find them." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at my docks. A good share of the cargo on these piers comes up from Menethil, and some of it came from your Auberdine before that, so I'd guess you took the same long road." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "There's something in your satchel that moves when you don't. The work's open to anyone, and so is the risk, but don't bring that thing near my ledgers." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, eh? If you can talk the sea into carrying our cargo gently, the harbour has work for you. Your safety's your own affair." },

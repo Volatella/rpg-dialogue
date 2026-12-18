@@ -29,7 +29,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest! The Cathedral pours wine on holy days, you know, and I've always thought it deserved better than what they pour. Tell the Archbishop the Gallinas would be honoured." },
+      text = "The Cathedral pours wine on holy days, you know, and I've always thought it deserved better than what they pour. Tell the Archbishop the Gallinas would be honoured." },
     { id = "n_human", cat = "kin", when = { race = "Human" },
       text = "You're a Stormwind face, I can tell, so you've no excuse never to have tried our red. It's a crime against your own city, friend." },
     { id = "n_dwarf", cat = "kin", when = { race = "Dwarf" },
@@ -122,7 +122,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Here, a ticket for a free bottle, because a hero should never have to pay for a good red, and don't tell my sister." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Here, a ticket for a free bottle, because a hero should never have to pay for a good red, and don't tell my sister." },
         { id = "h_default", key = true,
           text = "Renato Gallina, at your service! My family keeps the Gallina Winery along the canals, and if you've drunk better wine in Stormwind, I'd like to know who poured it. Take a ticket, friend, and your first bottle's free." },
         { id = "h_ticket", tags = { "news" }, when = { questActive = TODO_QUEST("Wine Shop Advert") },
@@ -136,9 +136,9 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Ah, a light-fingered look, and in my square! I'll keep the bottles close, friend, and you keep your hands where the wine can see them." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! The Mage Quarter buys my red by the case, you know, because they say it clears the head after a long day's study. I say it does the opposite, and they're welcome to it." },
+          text = "The Mage Quarter buys my red by the case, you know, because they say it clears the head after a long day's study. I say it does the opposite, and they're welcome to it." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Every hero in the old stories drank wine before the battle, and I'm happy to report the Gallinas have kept that tradition alive." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Tell me, have you seen the vineyards outside the city? The boars are at them again, and Roberto's beside himself." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Tell me, have you seen the vineyards outside the city? The boars are at them again, and Roberto's beside himself." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in my square! Oh, you'll appreciate this, friend, because a good wine is only the land in a bottle, and nobody knows the land like your people." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "A connoisseur of the dark arts, by the look of those cuffs, and I'd wager a connoisseur of a fine dark red as well! Come, come, taste this." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman with discerning taste, I can tell! Do your spirits prefer a red or a white? Try both, my friend!" },
@@ -277,9 +277,9 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and welcome. The cheddar remembers you, and so do I, fondly in both cases, which is more than most get." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The cheese is on the shelves, and the prices are marked, and I'll be watching you while you choose." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hands where I can see them. The cheese is on the shelves, and the prices are marked, and I'll be watching you while you choose." },
     { id = "g_cheese", text = "Good day. If you're here for cheese, you're in the right place, and if you're here for anything else, you're still buying cheese." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The cheddar remembers you, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for cheddar? It remembers you, and so do I." },
   },
 
   notice = {
@@ -378,7 +378,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You'll want the soft cheese for the orphans, I expect, which is what the Cathedral always sends for." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin in my shop. I'm sure you're here for cheese, {class}, and I'm sure you'll keep your eyes off my stairs." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin in my shop. I'm sure you're here for cheese, and I'm sure you'll keep your eyes off my stairs." },
         { id = "h_default", key = true,
           text = "Elaine Trias. I make the cheese, my son Ben sells it, and my husband Elling stands at the counter looking trustworthy, which is harder work than it looks." },
         { id = "h_philmor", tags = { "news" }, when = { questActive = TODO_QUEST("Philmor's Favor") },
@@ -395,10 +395,10 @@ P:NPC {
           text = "A mage, and you'll be wanting something that keeps on the road. Don't conjure cheese at me, please; I've tasted it, and it's an insult." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You've a smell of sulphur about you, and I'll have to air the shop out after. Buy something, at least, so the airing's worth it." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! You'll be wanting something that keeps in a pack, and nothing keeps like my dwarven sharp; ask any soldier in the Barracks." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Off on the march? You'll be wanting something that keeps in a pack, and nothing keeps like my dwarven sharp; ask any soldier in the Barracks." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! I'd wager you've some game to trade. Elling won't tell you this, but I smoke the best venison in the Trade District." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid. I'd guess you've a nose sharper than any guard's, so you'll know there's nothing upstairs but cheese." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. My husband sells cheese, only cheese, and I watch the stairs, so don't let your spirits wander up them." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "My husband sells cheese, only cheese, and I watch the stairs, so don't let your spirits wander up them." },
       },
       again = {
         { id = "h_again", text = "Back for more? Cheese questions are free; the cheese isn't." },
@@ -624,20 +624,20 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! You'll have forgotten candles, I expect, every priest does, and bandages, and a spare pair of socks." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll have remembered your hammer and forgotten the oil for your plate, I'd wager, because they always do." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You'll have forgotten candles, I expect, every priest does, and bandages, and a spare pair of socks." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You'll have remembered your hammer and forgotten the oil for your plate, I'd wager, because they always do." },
         { id = "h_default", text = "Thurman Mullby. Water, bread, bags and the little things, and if you're going out through the gate, I can tell you what you've forgotten before you've forgotten it." },
         { id = "h_back", when = { metBefore = true }, text = "Back for more? Then you've learned the road eats bread faster than any traveller expects." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "Late shoppers are the ones who forgot something, so let's find out what it was." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue, so I'll guess you've forgotten nothing and brought nothing, because you travel light. Rope, though; your sort always forgets rope." },
+          text = "I'll guess you've forgotten nothing and brought nothing, because you travel light. Rope, though; your sort always forgets rope." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! You'll tell me you can conjure water, and you can, but you can't conjure a waterskin to carry it in, can you?" },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Off through the gate, are you? You've forgotten your flint, or your bandages, or a spare bowstring for the camp, I'd bet on it." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, headed out. You'll want salt for the hides and twine for the snares, and I'll bet you've forgotten at least one." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Now, your sort never forgets anything, because you carry nothing, and that's very bad for business." },
+          text = "You'll tell me you can conjure water, and you can, but you can't conjure a waterskin to carry it in, can you?" },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Off through the gate, are you? You've forgotten your flint, or your bandages, or a spare bowstring for the camp, I'd bet on it." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Headed out on the hunt? You'll want salt for the hides and twine for the snares, and I'll bet you've forgotten at least one." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Your sort never forgets anything, because you carry nothing, and that's very bad for business." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Off to the wilds with candle wax on your cuffs? Now, you'll have forgotten whatever it is your lot carry, and I don't sell that, but you'll have forgotten bread too, and I do." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Do you have everything? Water, rope, bandages? Your spirits won't carry your pack for you, I'd guess." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Do you have everything? Water, rope, bandages? Your spirits won't carry your pack for you, I'd guess." },
       },
       again = {
         { id = "h_again", text = "Anything else on your list? Or shall I read you mine?" },
@@ -709,7 +709,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest. You'll want a mace, then, or a staff; the Church has rules about edges, and I've stopped asking why." },
+      text = "A mace or a staff for you, then; the Church has rules about edges, and I've stopped asking why." },
     { id = "n_human", cat = "kin", when = { race = "Human" },
       text = "Stormwind steel for a Stormwind hand. You'll find nothing on these walls made further off than Ironforge." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.25 } },
@@ -812,18 +812,18 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You'll want a mace, then, or a staff, though you hold yourself like someone who'd rather not hit anything at all." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Let me see your grip, {class}, because too many knights I sell to hold a hammer like it's a candle." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Let me see your grip, {class}, because too many knights I sell to hold a hammer like it's a candle." },
         { id = "h_default", text = "Gunther Weller. Marda and I keep this arsenal, and we sell steel that does what it's meant to, and not one piece of it was bought for its polish." },
         { id = "h_warrior", when = { class = { "WARRIOR", "PALADIN" } }, text = "You've got a fighter's grip, so you'll want something with weight. Try the axes on the far wall and see what your arm says." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue, so you'll be looking at the daggers, and you'll be looking at them closely. Ask before you test the edge, because Marda counts them." },
+          text = "Rogues always look at the daggers, and you'll be looking at them closely. Ask before you test the edge, because Marda counts them." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage in an arsenal, which is like a fish in a stable. You'll be wanting a dagger for the day the spells run out, I'd guess." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Finally, someone who won't ask me which sword is the prettiest. Pick it up, feel the balance, and tell me what your hands say." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! I've no bows here, mind, but I've got axes and short swords for when the beast gets too close for arrows." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, so you'll not want a blade, I suppose, since you've claws when you need them. Hold a staff for me, though, so I can see your balance." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Finally, someone who won't ask me which sword is the prettiest. Pick it up, feel the balance, and tell me what your hands say." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I've no bows here, mind, but I've got axes and short swords for when the beast gets too close for arrows." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You'll not want a blade, I suppose, since you've claws when you need them. Hold a staff for me, though, so I can see your balance." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "A warlock, at my arsenal. I'll sell you a dagger or a staff, and that's all a warlock's arm is good for." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Show me how you hold a weapon. Talk to spirits all you like, but your grip will tell me more." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Show me how you hold a weapon. Talk to spirits all you like, but your grip will tell me more." },
       },
       again = {
         { id = "h_again", text = "Talk while I work, then; I've a blade to finish." },
@@ -1001,8 +1001,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Hear ye, hear ye, the Cathedral seeks volunteers for the refugee kitchens, and here's one already!" },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Hear ye, hear ye, a champion of the Silver Hand walks among us, and the city is the safer for it!" },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Hear ye, hear ye, the Cathedral seeks volunteers for the refugee kitchens, and here's one already!" },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Hear ye, hear ye, a champion of the Silver Hand walks among us, and the city is the safer for it!" },
         { id = "h_default", key = true,
           text = "Crier Goodman, voice of the city! Every notice that's nailed up in Stormwind passes through my throat first, and I'll tell it to anyone who's willing to be a hero." },
         { id = "h_young", when = { maxLevel = 49 },
@@ -1018,12 +1018,12 @@ P:NPC {
         { id = "h_dawn", when = { timeOfDay = "dawn" },
           text = "You're up early! I practise on the canal bridges at dawn, where the echo's best, before the city wakes and starts talking over me." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue! I've cried more notices about thieves than anything else, so please don't make me cry one about you." },
+          text = "I've cried more notices about thieves than anything else, so please don't make me cry one about you." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! You could make my voice carry across the whole city with one spell, I'm sure, and I'd be out of work by supper." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Hear ye, hear ye, the kingdom needs heroes, and here stands one in a proper set of armour!" },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Hear ye, hear ye, the kingdom's roads are full of beasts, and here comes someone to thin them!" },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! Hear ye, hear ye, a druid in the Trade District, and I'll cry it to the whole street if you'll stand still for it!" },
+          text = "You could make my voice carry across the whole city with one spell, I'm sure, and I'd be out of work by supper." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Hear ye, hear ye, the kingdom needs heroes, and here stands one in a proper set of armour!" },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hear ye, hear ye, the kingdom's roads are full of beasts, and here comes someone to thin them!" },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Hear ye, hear ye, a druid in the Trade District, and I'll cry it to the whole street if you'll stand still for it!" },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Hear ye, hear ye, a visitor from the Lamb's cellar in the Trade District, and a polite one by the look of it! I'll cry that, if you don't mind." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Hear ye! A dwarf shaman in the Trade District! I'll announce you, friend, unless your spirits object." },
       },
@@ -1152,7 +1152,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the roost, {g:lad|lass}, an' the gryphons know ye now. Tell me where ye're bound, an' I'll pick ye the best of them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Tell me where ye're bound, an' no, before ye ask, I'm human, an' I'll no' explain the name twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, are ye? Tell me where ye're bound, an' no, before ye ask, I'm human, an' I'll no' explain the name twice." },
     { id = "g_roost", text = "Need a gryphon, {g:lad|lass}? Tell me where you're bound, and I'll tell you if they know the way." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the roost! Good, you've learned not to walk." },
   },
@@ -1247,8 +1247,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! My gryphons fly the wounded home from Lakeshire more often than I'd like, so I'm always glad to see a healer on the roost." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll want a gryphon to take you somewhere dangerous, I expect, and they'll go, so long as you've been there before." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "My gryphons fly the wounded home from Lakeshire more often than I'd like, so I'm always glad to see a healer on the roost." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Off somewhere dangerous, paladin? You'll want a gryphon to take you somewhere dangerous, I expect, and they'll go, so long as you've been there before." },
         { id = "h_default", key = true,
           text = "Dungar Longdrink, gryphon master of Stormwind. Every bird on this roost flies home to me, and they'll take you anywhere you've already been, as long as you've been there." },
         { id = "h_crate", tags = { "news" }, when = { questActive = TODO_QUEST("Dungar Longdrink") },
@@ -1258,11 +1258,11 @@ P:NPC {
         { id = "h_storm", when = { timeOfDay = "night" },
           text = "Night flights are smooth, but the birds don't like them. Hold tight over the Westfall coast; the wind's always worse after dark." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage, which means you'll tell me you can teleport home and don't need my birds. You can't teleport to Sentinel Hill, though, and my gryphons can." },
+          text = "You'll tell me you can teleport home and don't need my birds. You can't teleport to Sentinel Hill, though, and my gryphons can." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "A rogue, so you'll want to fly at night with nobody watching. My birds don't gossip, but I do keep a ledger." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, wantin' a gryphon! Mind ye don't wear too much plate, {g:lad|lass}, for my birds can carry a dwarf in full armour, but they'll complain about it." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, and I hear your lot run faster on four legs than my gryphons fly, which I'll believe when I see it." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Mind ye don't wear too much plate, {g:lad|lass}, for my birds can carry a dwarf in full armour, but they'll complain about it." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "I hear your lot run faster on four legs than my gryphons fly, which I'll believe when I see it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "There's brimstone on ye! Whatever follows ye stays on the ground, an' so does anythin' else that smells of it, because my gryphons won't fly with it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, and I'm not one, whatever my name says. The gryphons have gone quiet looking at you; I think they can smell the wind on you." },
       },
@@ -1376,13 +1376,13 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in, and you may touch the blue jars this time, for I've measured you up and you're steadier than most." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Don't touch the blue jars, or the green ones, and keep your elbows well away from my shelves." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Careful, careful. Don't touch the blue jars, or the green ones, and keep your elbows well away from my shelves." },
     { id = "g_shop", text = "Pestle's Apothecary. Don't touch the blue jars, and mind your elbows near the shelves." },
   },
 
   notice = {
     { id = "n_priest", cat = "light", when = { class = "PRIEST" },
-      text = "A priest. You heal with prayers and I heal with tinctures, and between us I'd say we keep the city on its feet." },
+      text = "You heal with prayers and I heal with tinctures, and between us I'd say we keep the city on its feet." },
     { id = "n_human", cat = "kin", when = { race = "Human" },
       text = "From Elwynn, by the look of you? Then you may have met my brother William, at the Goldshire inn, smelling of candle wax." },
     { id = "n_alch", cat = "craft", when = { profession = "Alchemy" },
@@ -1474,7 +1474,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! You'll want mana potions, I expect, or you'll want them and then say a prayer instead, like most of your lot." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You'll heal yourself, I suppose, and never buy a thing, but at least take a potion for the road in case the Light's busy." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You'll heal yourself, I suppose, and never buy a thing, but at least take a potion for the road in case the Light's busy." },
         { id = "h_default", key = true,
           text = "Morgan Pestle. My brother William keeps our shop in Goldshire and I keep this one, and the Bouchers by the door sell the reagents so I can get on with the brewing." },
         { id = "h_shipment", tags = { "news" }, when = { questActive = TODO_QUEST("Shipment to Stormwind") },
@@ -1484,13 +1484,13 @@ P:NPC {
         { id = "h_william", when = { heardLine = "pestle.l_default" },
           text = "William's been telling you about the young lovers, hasn't he? He's soft about that sort of thing, always was, and I tell him so in every letter." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! You'll want mana potions, and you'll want them stronger than whatever the Sanctum's apprentices brew in their rooms." },
+          text = "Mana potions for the mage, then, and you'll want them stronger than whatever the Sanctum's apprentices brew in their rooms." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "One of the Lamb's people, so I'll guess you're not here for a healing draught. I don't sell anything that calls up anything, so don't bother asking." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! You'll want healing potions, then, and plenty, because I've never met a warrior who came home with as many as he left with." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! I've a salve for beasts as well as men, if your companion's been in a scrape, and nobody else in the city bothers to brew one." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "I've a salve for beasts as well as men, if your companion's been in a scrape, and nobody else in the city bothers to brew one." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! You'll know half my ingredients by their first names, I expect, and you'll want to tell me I've cut them wrong." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've always wondered whether your spirits make my powders work differently on you than on most folk." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "I've always wondered whether your spirits make my powders work differently on you than on most folk." },
       },
       again = {
         { id = "h_again", text = "Mind the bench as you go; I've a flask on the heat." },
@@ -1680,8 +1680,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You'll want cloth from Carla, I expect, though lately I'm selling more mail than cloth and I can't say I like what that means." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Aldric has plate in the back, and he'll want to show it to you before anyone else gets their hands on it." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Cloth from Carla for a priest, I expect, though lately I'm selling more mail than cloth and I can't say I like what that means." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Aldric has plate in the back, and he'll want to show it to you before anyone else gets their hands on it." },
         { id = "h_default", key = true,
           text = "Harlan Bagley, and this is my armory. Carla sells the cloth, Lara the leather and Aldric the mail, and I count the coin, which is more of it lately than I know what to do with." },
         { id = "h_resupply", tags = { "news" }, when = { questActive = TODO_QUEST("Harlan Needs a Resupply") },
@@ -1691,13 +1691,13 @@ P:NPC {
         { id = "h_rema", when = { heardLine = "rema.h_default" },
           text = "Rema asked you why I need so much, didn't she? She asks me every time, and every time I tell her I don't know, and that's the truth." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
-          text = "A rogue, so it's leather you'll be wanting, and Lara keeps the best of it. Pay at my counter, please, and not through the back window." },
+          text = "It's leather you'll be wanting, and Lara keeps the best of it. Pay at my counter, please, and not through the back window." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage, so it's cloth for you, and Carla will measure you properly. Don't let her talk you into anything with brass buttons, because they spark." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! Lara has leather in every cut a hunter could want, and I'll count the coin, which is the part of the trade I'm best at." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, in my armory. Business is better than it's ever been, and even your people are buying leather now, which worries me more than I can say." },
+          text = "It's cloth for you, and Carla will measure you properly. Don't let her talk you into anything with brass buttons, because they spark." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Lara has leather in every cut a hunter could want, and I'll count the coin, which is the part of the trade I'm best at." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Business is better than it's ever been, and even your people are buying leather now, which worries me more than I can say." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Scorched cuffs, in an armory? I've cloth and a little leather, and I'll not ask what scorched your last robe." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, buying armour. Business has never been better, and it worries me. Do your spirits know why?" },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Business has never been better, and it worries me. Do your spirits know why?" },
       },
       again = {
         { id = "h_again", text = "Make it quick, friend; there's a queue behind you." },

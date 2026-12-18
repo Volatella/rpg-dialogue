@@ -183,7 +183,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know that walk, an' I know yer name now as well. One step out o' line an' ye'll be explainin' yerself tae the guard." },
     { id = "g_default", text = "Keep movin', citizen, an' keep a hand on yer coin. I've a round tae walk, so make it quick." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "I know that walk. Whatever ye're thinkin' o' doin', do it in some other city, an' we'll get on fine." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Yer purse is still on yer belt, so my day's goin' well enough." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on my beat, eh? Yer purse is still on yer belt, so my day's goin' well enough." },
   },
   notice = {
     { id = "n_purse", cat = "purse", when = { minLevel = 30 },

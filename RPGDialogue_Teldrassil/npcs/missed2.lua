@@ -355,7 +355,7 @@ P:NPC {
     { id = "g_default", text = "Hold there, {class}. This path is watched, even if the watcher is bleeding on it." },
     { id = "g_garments", when = { questActive = TODO_QUEST("Garments of the Moon") }, text = "Laurna sent you, and I can guess why. Very well, priest, do what you came to do, and be quick about it." },
     { id = "g_done", when = { questDone = TODO_QUEST("Garments of the Moon") }, text = "My healer returns. The arm is sound and the patrol is walked, and I have you to thank for both." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I am still here, and no, I have not gone back to the village." },
+    { id = "g_back", when = { metBefore = true }, text = "Ishnu-alah again. I am still here, and no, I have not gone back to the village." },
   },
   notice = {
     { id = "n_priest", cat = "priest", when = { class = "PRIEST" },
@@ -716,7 +716,7 @@ P:NPC {
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
       text = "You carry Elune's light, I think. Would you say a word to her for me, if I can't find the breath?" },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Then you will feel it, the foulness in this wound, the same sickness that is in the forest." },
+      text = "You will feel it, druid, the foulness in this wound, the same sickness that is in the forest." },
   },
 
   start = "hello",

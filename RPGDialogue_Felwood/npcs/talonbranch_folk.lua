@@ -25,7 +25,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, and so a walker in the Dream. Be careful when you sleep in Felwood, for the sickness reaches even there." },
+      text = "You walk the Dream as I do, druid. Be careful when you sleep in Felwood, for the sickness reaches even there." },
     { id = "n_dwarf", cat = "race", when = { race = "Tauren" },
       text = "One of the People, this far from the grass of Mulgore. It is good to see a tauren face among all these tall elves." },
   },
@@ -232,7 +232,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Shi'alune purrs when she sees you, and I've learned to trust her. Come in, and tell me what you're hunting." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Shi'alune doesn't like you today, and neither do I. Ask what you need and keep your distance." },
     { id = "g_default", text = "My cat Shi'alune doesn't mind you, so neither do I. What do you need?" },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter, this far into Felwood. Come, let's see what you've learned on the way." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "You've brought your bow this far into Felwood. Come, let's see what you've learned on the way." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Shi'alune remembered you before I did." },
   },
 
@@ -250,7 +250,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "I am Kaerbrus, and I train hunters for the Sentinels here at Talonbranch. Shi'alune and I have kept this glade for a long time, and between us we've learned what Felwood does to a beast that drinks the wrong water." },
         { id = "h_hunter", when = { class = "HUNTER" },
-          text = "A hunter. Good, then you can learn from me, and you can also learn from this forest, which is a harsher teacher. Watch the bears and wolves here, because the corruption has made them strong and stupid in the same breath." },
+          text = "Your beast follows you well, hunter, so you can learn from me, and you can also learn from this forest, which is a harsher teacher. Watch the bears and wolves here, because the corruption has made them strong and stupid in the same breath." },
         { id = "h_horde", when = { faction = "Horde" },
           text = "You're Horde, and this is a Sentinel glade, so I'd keep your weapons put away. I'll answer what you ask, though Shi'alune has her own opinions about your people." },
       },

@@ -14,7 +14,7 @@ P:Pool {
   greetings = {
     { id = "g_watch", text = "Keep your eyes south, friend; that's where they always come from." },
     { id = "g_tired", when = { timeOfDay = "night" }, text = "Night watch again, and my boots haven't been dry since the last rain. I'd trade this spear for a bed in a heartbeat, but don't you tell Gryan I said so." },
-    { id = "g_liked", when = { townStanding = { town = "sentinel_hill", min = 30 } }, text = "You again? Good, it feels safer with you on the hill." },
+    { id = "g_liked", when = { townStanding = { town = "sentinel_hill", min = 30 } }, text = "Back on the hill, are you? Good, it feels safer with you here." },
     { id = "g_distrust", when = { townStanding = { town = "sentinel_hill", max = -20 } }, text = "Gryan says to let you pass, but that doesn't mean I have to like it." },
   },
   notice = {

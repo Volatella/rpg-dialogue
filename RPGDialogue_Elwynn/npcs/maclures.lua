@@ -14,9 +14,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come on through the vines, then, for you've done right by my family, and I'll not forget that soon." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the vines, and I hope to the Light you've not been sneaking messages for the Stonefield lot." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on my land, are you? Mind the vines, and I hope to the Light you've not been sneaking messages for the Stonefield lot." },
     { id = "g_vines", text = "Mind the vines. They're older than you and worth more, most likely." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Not come from the Stonefield place, I hope." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on the farm, eh? Not come from the Stonefield place, I hope." },
   },
   notice = {
     { id = "n_stealth", cat = "stealth", place = "replace", when = { stealthed = true },
@@ -109,7 +109,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, in my vines. If you've come about the Stonefields, you can turn around, because there's no prayer that'll mend that." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. Well, there's a thing; maybe you can tell the Defias to stop walking through my rows at night, because they don't listen to me." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Paladin, eh? Well, there's a thing; maybe you can tell the Defias to stop walking through my rows at night, because they don't listen to me." },
         { id = "h_default", text = "This is the Maclure vineyard, and I'm Pa Maclure. My family's worked these vines longer than anyone in Goldshire can remember, and we'll work them long after." },
         { id = "h_young", tags = { "news" }, when = { questActive = TODO_QUEST("Young Lovers") },
           text = "Maybell's been mooning about the house all week, sighing at nothing. Girls her age do that, I'm told. You've not seen anything, have you?" },
@@ -121,10 +121,10 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "You've a stink about you like a burned field, and I don't want it near my vines, so state your business and go." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior on Maclure land. Good, because there are folk on the Stonefield side who'd do with a fright." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. If you've come for the boars, they're in the low rows, rooting up my vines like they own them." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, eh? If you've come for the boars, they're in the low rows, rooting up my vines like they own them." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf on Maclure land, and I'll ask you plain whether the Stonefields sent you. If they didn't, you're welcome to look at the vines." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. Keep your sparks away from my vines, or I'll have my son Joshua run you off the farm with a pitchfork." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, on my land. Well, I've an opinion on that, as I have on most things, so mind the vines." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "Mage! Keep your sparks away from my vines, or I'll have my son Joshua run you off the farm with a pitchfork." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, on my land? Well, I've an opinion on that, as I have on most things, so mind the vines." },
       },
       again = {
         { id = "h_again", text = "I've vines to see to before dark, so say what you came to say." },
@@ -351,8 +351,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. You'll want something gentle, then, and I've a white that won't keep you up praying all night." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You'll want something strong and honest, and I've a red that's both, and that's more than the Lion's Pride can say of its ale." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "For a holy sort, you'll want something gentle, then, and I've a white that won't keep you up praying all night." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "For a paladin? You'll want something strong and honest, and I've a red that's both, and that's more than the Lion's Pride can say of its ale." },
         { id = "h_default", text = "Joshua Maclure. I sell what the vineyard makes, and a few things it doesn't, to whoever comes up the path. Don't mind Pa; he's sharper than he means to be." },
         { id = "h_dwarf", when = { race = "Dwarf" },
           text = "A dwarf! You'll want ale, and I've a little, though Pa says ale's for folk who can't wait on a grape. Don't tell him I stock it." },
@@ -361,12 +361,12 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "I'll show you everything I've got, but I'd thank you to keep your hands on the counter, because Pa counts bottles at night." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage. You'll be after a bottle for the long nights with your books, I'd guess, and I've just the vintage." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, and you'll want something strong, I expect. I've a red that'll stand up to anything you've fought." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. If you're after something for a long night in a cold camp, I've just the bottle." },
+          text = "Ah, a scholar of the arcane. You'll be after a bottle for the long nights with your books, I'd guess, and I've just the vintage." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Hard day's fighting, warrior? You'll want something strong, I expect. I've a red that'll stand up to anything you've fought." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Out in the wilds, are you? If you're after something for a long night in a cold camp, I've just the bottle." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A night elf! Here, have a taste, because I've never poured for one of your people and I'd love to know what you make of it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've a strange look about you, friend. Pa won't like it, but Pa doesn't like anybody, so you're in good company. What can I sell you?" },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Have a taste of the wine, and don't mind Pa's grumbling; your spirits might like it even if he doesn't." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Welcome, shaman! Have a taste of the wine, and don't mind Pa's grumbling; your spirits might like it even if he doesn't." },
       },
       again = {
         { id = "h_again", text = "Pa's watching, so I'd best look busy while we talk." },

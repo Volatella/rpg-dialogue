@@ -21,7 +21,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back from the gulch with honor, and I respect that. The night elves know your face now, {class}, and they fear it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either go to the gulch and earn something, or stop wasting my time with talk." },
     { id = "g_hi", text = "The gulch is always open, and the night elves are always waiting in it. Will you go and earn your honor, or aren't you going?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Either you liked the gulch or you've come to complain about it, and I only listen to one of those." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the fighting? Either you liked the gulch or you've come to complain about it, and I only listen to one of those." },
     { id = "g_ranked", when = { pvpRank = 6 }, text = "I know that rank, {rank}. You've earned it the hard way, and the Sentinels know your face by now." },
     { id = "g_away", when = { away = 21 }, text = "Gone {away}, and the Outriders lost a stand of timber while you were away. Next time, tell me before you take a holiday." },
   },
@@ -30,7 +30,7 @@ P:NPC {
     { id = "n_flagged", cat = "pvp", when = { pvpFlagged = true },
       text = "You've already got the scent of a fight on you, I see. Good, because the gulch rewards those who come in hot." },
     { id = "n_druid", cat = "class", when = { race = "Tauren", class = "DRUID" },
-      text = "A druid, and a tauren one, I'd wager. The night elves will hate you twice over, because they think your kind of magic belongs to them." },
+      text = "A shapeshifter, and a tauren one, I'd wager. The night elves will hate you twice over, because they think your kind of magic belongs to them." },
   },
 
   start = "hello",
@@ -175,7 +175,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The wolves know your scent now, and they're glad of it, and so am I. Come into the yard, {class}, and give them a scratch." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands to yourself and away from my wolves; they remember who treats them poorly, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Near my wolves again? Keep your hands to yourself and away from them; they remember who treats them poorly, and so do I." },
     { id = "g_hi", text = "Mind the wolves, {class}. They know you're new, and they like to see if you'll flinch, the way any orc would." },
     { id = "g_back", when = { metBefore = true }, text = "You came back, and the wolves remember you. That's either a good thing or a bad one, depending on how you smelled last time." },
     { id = "g_mounted", when = { mounted = true }, text = "Off the beast before you come into my yard, if you please. The wolves don't like strangers riding in on their own territory." },
@@ -579,7 +579,7 @@ P:NPC {
     { id = "g_hi", text = "Let me see what you're carrying, warrior, and then let me guess what you should be carrying instead." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another weapon? Good, because there's always another weapon." },
     { id = "g_grip", text = "Hold that up for me. No, the other way, the way you'd hold it if somebody were actually trying to kill you." },
-    { id = "g_warrior", when = { class = "WARRIOR" }, text = "A warrior, and I can see from here you've been leaning on that weapon like a walking stick. We'll fix that, if you'll listen." },
+    { id = "g_warrior", when = { class = "WARRIOR" }, text = "I can see from here you've been leaning on that weapon like a walking stick. We'll fix that, if you'll listen." },
   },
   notice = {
     { id = "n_gear", cat = "gear", when = { durability = { max = 0.25 } },
@@ -1098,7 +1098,7 @@ P:NPC {
     { id = "n_rich", cat = "purse", when = { money = { min = 500000 } },
       text = "That purse rings like a full one, friend. Come, let me show you the good shelf." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! You are my favorite kind of customer, because you buy ammo by the crate and you never stop shooting." },
+      text = "Hey, ammo buyer! You are my favorite kind of customer, because you buy ammo by the crate and you never stop shooting." },
   },
   start = "hello",
   nodes = {

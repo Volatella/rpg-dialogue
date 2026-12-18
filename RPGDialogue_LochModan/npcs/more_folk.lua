@@ -31,7 +31,7 @@ P:NPC {
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome. The gyrocopter he flew was gnome-made, an' it never once failed him; it was the beast that got him, no' the machine." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Ye'd know how tae track a bear, then, an' that's what I need." },
+      text = "Ye're a hunter. Ye'd know how tae track a bear, then, an' that's what I need." },
   },
   start = "hello",
   nodes = {
@@ -205,7 +205,7 @@ P:NPC {
     { id = "g_back", when = { metBefore = true }, text = "Back at the Lodge. Did ye hit what ye aimed at, or what was standin' next tae it?" },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Nae shootin' in this light. Sit by the fire an' I'll talk, if talk's what ye're after." },
     { id = "g_hi", text = "Mind the trophies; Marek's very proud o' them. What brings ye tae the Lodge?" },
-    { id = "g_hunt", when = { class = "HUNTER" }, text = "A hunter! Come in, an' let's see how yer aim's improved." },
+    { id = "g_hunt", when = { class = "HUNTER" }, text = "Back again, hunter! Come in, an' let's see how yer aim's improved." },
   },
   notice = {
     { id = "n_pet", cat = "class", when = { pet = { type = "Beast" } },
@@ -718,7 +718,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, an' travellin' light, I see. That's grand till the third day out, when ye'd trade yer rifle for a dry pair o' socks." },
+      text = "Travellin' light, I see, hunter. That's grand till the third day out, when ye'd trade yer rifle for a dry pair o' socks." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Yer kit's seen better days, friend. I cannae mend it, but I can sell ye the oil an' thread tae stop it gettin' worse." },
   },
@@ -871,11 +871,11 @@ P:NPC {
     { id = "g_dwarf", when = { race = "Dwarf" }, text = "A dwarf, good, then ye'll want a rifle that outlasts ye, same as yer grandsire's did. Step up an' let me see what ye're carryin' now." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "I dinnae test barrels after dark, so it's quiet for once. What are ye after?" },
     { id = "g_hi", text = "Rifles, shot an' powder. If ye've come tae tell me yer last one pulled left, I'll ask tae see ye shoot it first." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Did it shoot true, or did ye?" },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the hunt, are ye? Did it shoot true, or did ye?" },
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Let me see the lock on that piece o' yours. Aye, ye clean it, which puts ye ahead o' most who walk in here." },
+      text = "Hunter, eh? Let me see the lock on that piece o' yours. Aye, ye clean it, which puts ye ahead o' most who walk in here." },
     { id = "n_eng", cat = "craft", when = { profession = "Engineering" },
       text = "Ye build yer own, by the look o' yer hands. I'll no' sell ye a rifle, then, but I'll sell ye a barrel that's bored straighter than ye'll manage at a bench." },
   },
@@ -1180,7 +1180,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece. I'll take that as proof my stitching holds." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Pick what you want and pay for it, because I've no time for chatter." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Good, then you'll have hides for me, or you'll want something to keep yours whole. Which is it?" },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Good, a hunter, then you'll have hides for me, or you'll want something to keep yours whole. Which is it?" },
     { id = "g_night", when = { timeOfDay = "night" }, text = "I'm stitching by lamplight, so mind you don't stand in it. What do you need?" },
     { id = "g_hi", text = "Leather armour, cut and stitched here at the Lodge. Have a look, and tell me what's been biting you." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Did the last piece hold, or did something get through it?" },
@@ -1644,7 +1644,7 @@ P:NPC {
   },
   notice = {
     { id = "n_pal", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin! Now there's a callin' that understands a hammer. I've one wi' a longer haft that'd suit ye, an' it rings like a bell on a helm." },
+      text = "Ach, a paladin! Now there's a callin' that understands a hammer. I've one wi' a longer haft that'd suit ye, an' it rings like a bell on a helm." },
     { id = "n_blade", cat = "class", when = { class = "ROGUE" },
       text = "Ye're a knife sort, I can tell by the way ye're lookin' at my stock as if it were furniture. Nae matter. Ye'd be surprised what a wee cudgel can do from behind." },
   },

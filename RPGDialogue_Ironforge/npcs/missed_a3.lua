@@ -837,7 +837,7 @@ P:NPC {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
       text = "One of Hulfdan's, or near enough. The short blades are on the left, blackened so they'll nae catch the lamplight, and ye'll find the balance to yer likin'." },
     { id = "n_pala", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, down here? Ye'll find nothin' unlawful on my wall, friend, only good steel, and what folk do with it after is nae a shopkeeper's sin." },
+      text = "One o' the Light's knights, down here? Ye'll find nothin' unlawful on my wall, friend, only good steel, and what folk do with it after is nae a shopkeeper's sin." },
   },
   start = "hello",
   nodes = {

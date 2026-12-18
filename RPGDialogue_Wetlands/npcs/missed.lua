@@ -23,7 +23,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "It's good tae see another dwarf in this soggy town. Ye'll understand me when I say a child should grow up wi' stone under his feet, an' nae a dock." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, are ye? Then tell my Gimlok the crocolisks are nae pets, for he'll nae hear it from his mother." },
+      text = "Ye hunt, do ye? Then tell my Gimlok the crocolisks are nae pets, for he'll nae hear it from his mother." },
   },
   start = "hello",
   nodes = {

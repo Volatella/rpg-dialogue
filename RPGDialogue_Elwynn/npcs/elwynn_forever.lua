@@ -30,7 +30,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! Please don't polymorph me, I've had a very long day and I've only just stopped feeling like a sheep from the last time." },
+      text = "Oh no, a mage! Please don't polymorph me, I've had a very long day and I've only just stopped feeling like a sheep from the last time." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "Another gnome, out here among all these trees! It's lovely to talk to someone at a sensible height for once." },
   },
@@ -209,7 +209,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite hunter's back! Come in, and let's see how well you've been drawing that bow since you left." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here to learn, learn, and if you're here to waste my time, you know where the door is." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the range, are you? If you're here to learn, learn, and if you're here to waste my time, you know where the door is." },
     { id = "g_hunter", when = { class = "HUNTER" }, text = "Greetings, hunter. Come to learn, or come to show me what you've already learned?" },
     { id = "g_other", when = { ["not"] = { class = "HUNTER" } }, text = "Sorry, you don't look like you could fully draw a longbow, nor load a musket. I teach real hunters." },
     { id = "g_tame", when = { class = "HUNTER", questActive = TODO_QUEST("Taming the Beast") }, text = "Well? Did the beast take the rod, or did it take a piece of you?" },
@@ -477,7 +477,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll sell ye shot, since that's my trade, but I'll nae pretend I'm glad o' the company." },
     { id = "g_default", text = "Bows, guns, arrows an' shot! Step up, friend, an' have a look at somethin' that'll keep the wolves honest." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Run out o' shot already? That's the sign of a busy {class}, that is." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter! Now there's a customer who knows the difference between a good barrel an' a bad one." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Ah, a hunter! Now there's a customer who knows the difference between a good barrel an' a bad one." },
   },
 
   notice = {
@@ -665,10 +665,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still no kobolds on your heels. Come in and look at this vein I've found, for you're the only one who'd appreciate it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back down the mine, and still no kobolds on your heels. Come in and look at this vein I've found, for you're the only one who'd appreciate it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Blast these kobolds, and blast you too, for you're about as useful as they are, getting in the way of my work." },
     { id = "g_default", text = "Blast these kobolds. I can't get any work done with them running back and forth, getting in my way." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still no kobolds on your heels, which makes you better company than most." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, and still no kobolds on your heels, which makes you better company than most." },
     { id = "g_miner", when = { profession = "Mining" }, text = "There's a miner, I can see it in your knuckles. Come to learn something new?" },
   },
 
@@ -962,7 +962,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I'm Nancy Songflower, and I teach the young ones how to pick herbs without ripping up the whole hillside. Northshire's a lovely place to learn, too, with peacebloom and silverleaf all over the valley." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid! I've always wanted to ask one of your kind whether the plants really talk to you, or whether that's just a story the Brothers tell." },
+          text = "Oh, are you a druid? I've always wanted to ask one of your kind whether the plants really talk to you, or whether that's just a story the Brothers tell." },
       },
       again = {
         { id = "h_again", text = "I'm happy to chat while I sort these, so stay a while." },
@@ -1070,7 +1070,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good, you're back. Let's see those wolf pelts; I'll wager your cuts are cleaner than last time." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll teach you the knife, since it's my duty, but don't expect a chat." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more skinning? I'll teach you the knife, since it's my duty, but don't expect a chat." },
     { id = "g_default", text = "Care to learn how to gather leather from slain beasts? Or do you need some new tools?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and you've been busy with the wolves, by the look of your sleeves." },
     { id = "g_skin", when = { profession = "Skinning" }, text = "A skinner! Show me your knife, let's see if you've been keeping it sharp." },
@@ -1463,10 +1463,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Oh, thank goodness, for you're the only good news I've had in weeks, and you always are." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you! Oh, thank goodness, for you're the only good news I've had in weeks, and you always are." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. I'm still working out how to tell the camp about the tools, so if you could leave me to it, I'd be grateful." },
     { id = "g_default", when = { ["not"] = { questDone = TODO_QUEST("Downstream") } }, text = "Oh, hello. Don't mind me, I'm only standing here working out how to tell the camp I've lost their tools." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Please tell me you've come with good news, I've had none all week." },
+    { id = "g_back", when = { metBefore = true }, text = "Thank the Light, it's you! Please tell me you've come with good news, I've had none all week." },
     { id = "g_active", when = { questActive = TODO_QUEST("Downstream") }, text = "Did you find the supplies? I've been watching the river all day, in case anything else floats past." },
     { id = "g_done", when = { questDone = TODO_QUEST("Downstream") }, text = "There's the hero of the riverbank! Still damp, or have you dried out yet?" },
   },

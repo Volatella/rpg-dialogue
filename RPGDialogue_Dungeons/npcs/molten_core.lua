@@ -18,7 +18,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. If I must serve, I suppose I'd rather it were you than the others, though it scalds me to say it." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, mortal. If I must serve, I suppose I'd rather it were you than the others, though it scalds me to say it." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Every word I give you burns, and you've given me reason to wish it burned you instead." },
     { id = "g_default", text = "Impudent whelps. You have bested me, so I am bound to serve your wishes, though it burns worse than any flame." },
   },
@@ -27,7 +27,7 @@ P:NPC {
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf, in my master's hall. Your Dark Iron cousins knelt here three centuries ago, and you will learn why." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman, who thinks fire is a spirit to be asked politely. My master will teach you otherwise." },
+      text = "Here is a shaman who thinks fire is a spirit to be asked politely. My master will teach you otherwise." },
   },
 
   start = "hello",
@@ -129,7 +129,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     shaman = {
-      lines = { { id = "sh_default", text = "A shaman, who begs favours of the elements and calls it balance. The Firelord does not bargain, little spirit-talker, and the fire you pray to answers to him in the end." } },
+      lines = { { id = "sh_default", text = "You beg favours of the elements and call it balance, shaman. The Firelord does not bargain, little spirit-talker, and the fire you pray to answers to him in the end." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     dwarf = {

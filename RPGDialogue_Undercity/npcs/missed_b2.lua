@@ -17,7 +17,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, our good companion! You may walk with us all the way to the Magic Quarter today, not only to the bridge." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'm afraid we're quite full on our constitutional this afternoon. Good day to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Good afternoon once more. I'm afraid we're quite full on our constitutional this afternoon. Good day to you." },
     { id = "g_default", text = "Good day to you. We are taking our constitutional, such as it is, and you may accompany us as far as the bridge if you've something to say." },
     { id = "g_back", when = { metBefore = true }, text = "We meet again on the promenade. I was just explaining to Selina what is wrong with the auction house, and I've barely begun." },
   },
@@ -176,7 +176,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, friend. Watch Edward's shield with me; it's taken three hits since you arrived and not a dent." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'd watch the fight and not me, if I were you. My arms aren't folded for you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back ringside, are you? I'd watch the fight and not me, if I were you. My arms aren't folded for you." },
     { id = "g_default", text = "Watch Edward's shield arm, stranger. That's Van Brunt steel on it, and it has not buckled yet." },
     { id = "g_back", when = { metBefore = true }, text = "Back for another round? You've come at the right time, for Malach's about to bring out something big." },
   },
@@ -332,7 +332,7 @@ P:NPC {
     third = "{name} met Riley Walker, who wagers on the fights in the Undercity's War Quarter.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you're my luck, I swear it. Stand by me while I lay this bet." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "My lucky charm, back again! Stand by me while I lay this bet." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Stand away; you cost me eight coppers last time, just by being near." },
     { id = "g_default", text = "Hush a moment, I've four coppers on how long the zombie lasts, and Gossom is trying to distract me." },
     { id = "g_back", when = { metBefore = true }, text = "It's you again. I lost on the last bout, so if you've brought any luck with you, stand a little closer." },
@@ -705,7 +705,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "Samantha Shackleton. I read for the mages of this quarter, which means I go through what was saved from Lordaeron's shelves and tell them which parts are true, and they thank me and then ignore the list." },
-        { id = "yh_mage", when = { class = "MAGE" }, text = "A mage. Then you won't mind if I keep reading while we talk. Pierce never does, and he's family." },
+        { id = "yh_mage", when = { class = "MAGE" }, text = "Mage? Then you won't mind if I keep reading while we talk. Pierce never does, and he's family." },
       },
       again = {
         { id = "h_again", text = "Yes, what else? I've lost my place already, which is the third time this page." },
@@ -779,7 +779,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warlock", cat = "class", when = { class = "WARLOCK" },
-      text = "A warlock. You'll have met Luther Pickman, then, who shares my name and none of my manners, and I'll thank you not to judge the family by him." },
+      text = "Brimstone on your cuffs. You'll have met Luther Pickman, then, who shares my name and none of my manners, and I'll thank you not to judge the family by him." },
   },
   start = "hello",
   nodes = {
@@ -864,7 +864,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "Selina Pickman. I walk with Reginald and Davitt because one learns more on the move than standing still, and this city tells you everything if you pass the same doors at the same hour each day." },
-        { id = "yh_rogue", when = { class = "ROGUE" }, text = "A rogue. We're in a similar trade, you and I, though I never take anything that isn't said aloud." },
+        { id = "yh_rogue", when = { class = "ROGUE" }, text = "Ah, a rogue. We're in a similar trade, you and I, though I never take anything that isn't said aloud." },
       },
       again = {
         { id = "h_again", text = "I may even tell you, if it's interesting." },
@@ -931,9 +931,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Stand up straight, {class}! No, I'm glad to see you. Bosk could learn something from watching you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay behind the line, and don't distract my recruits; they've enough trouble without you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the line? Stay behind it, and don't distract my recruits; they've enough trouble without you." },
     { id = "g_default", text = "Stand clear of the dummies, {class}, unless you want Bosk to take your ear off by mistake. He's improving, but not that quickly." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. If you've come to watch, watch quietly, because these three need no more distractions than they've got." },
+    { id = "g_back", when = { metBefore = true }, text = "Come to watch again? Then watch quietly, because these three need no more distractions than they've got." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },

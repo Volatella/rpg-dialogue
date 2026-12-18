@@ -77,7 +77,7 @@ P:Pool {
         { id = "h_lock_void", when = { class = "WARLOCK", npcNamed = VOID }, text = "You have spoken names like mine into the dark, binder, and something answered every time. I am one of the things that answers, and I have never once been asked whether I wished to." },
         { id = "h_lock_succ", when = { class = "WARLOCK", npcNamed = SUCC }, text = "You know exactly what I am, darling, which takes all the fun out of the first part. Still, a binder who comes to chat with someone else's servant is either lonely or shopping, and I don't mind which." },
         { id = "h_lock_doom", when = { class = "WARLOCK", npcNamed = DOOM }, text = "One of your kind dragged me out of the Legion's ranks with a ritual and a stolen life, and now I stand guard like a hound. You will understand, binder, why I do not find your company soothing." },
-        { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin, and your hand has gone straight to your hammer, I see. Strike me if you like, but the one who bound me will only call me back, and they'll be cross with you." },
+        { id = "h_paladin", when = { class = "PALADIN" }, text = "Your hand has gone straight to your hammer, I see, paladin. Strike me if you like, but the one who bound me will only call me back, and they'll be cross with you." },
       },
       again = {
         { id = "a_again", text = "I'm feeling generous, mortal, so make use of it." },
@@ -549,11 +549,11 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to play! Oh, you're my favourite chaser, you know, because you never give up." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again! You're very boring and very slow, and I've no wish to play with you today." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Bah, the slowpoke's back! You're very boring and very slow, and I've no wish to play with you today." },
     { id = "g_default", text = "Oh, look at you, all puffed up and ready for a fight! If it's the key you want, you'll have to run for it, and I'm much faster than you." },
     { id = "g_quest", when = { questActive = { TODO_QUEST("Pusillin and the Elder Azj'Tordin"), TODO_QUEST("Pusillin The Thief") } },
       text = "Somebody sent you after the book, didn't they? Of course they did; everybody wants Pusillin's book, and nobody ever catches Pusillin." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! You're very stubborn for something that runs so slowly, but I do like a game that lasts." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for more chasing! You're very stubborn for something that runs so slowly, but I do like a game that lasts." },
   },
 
   notice = {

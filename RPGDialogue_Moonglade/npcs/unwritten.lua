@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Peace, little one. I'm glad you've come back to us. The glade always seems kinder when you're in it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Peace, {class}. In Moonglade, even those I'm unsure of are given a quiet place to stand." },
     { id = "g_default", text = "Peace, little one. In Moonglade, no one needs a weapon in hand." },
-    { id = "g_druid", when = { class = "DRUID" }, text = "A druid! Welcome home, then, for every druid's home is here, whatever their tribe." },
+    { id = "g_druid", when = { class = "DRUID" }, text = "Welcome home, druid, for every druid's home is here, whatever their tribe." },
   },
   start = "hello",
   nodes = {

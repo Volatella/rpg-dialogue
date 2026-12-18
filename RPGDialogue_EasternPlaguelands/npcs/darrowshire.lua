@@ -16,11 +16,11 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to Darrowshire, friend, and the Light comes with you! Stand with me awhile; the day may yet be ours." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll fight beside anyone against the Scourge, but I'd sooner not have you at my shoulder." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Light's sake, {name}. I'll fight beside anyone against the Scourge, but I'd sooner not have you at my shoulder." },
     { id = "g_default", text = "Stand fast, friend! If the dead are walking in Darrowshire again, then so am I." },
     { id = "g_paladin", when = { class = "PALADIN" }, text = "A {g:brother|sister} of the Hand! Light's blessing on you, {class}, and on whatever brought you to my town." },
     { id = "g_battle", when = { questActive = TODO_QUEST("The Battle of Darrowshire") }, text = "Keep Horgus off me this time, friend, and I'll keep the rest off Joseph. We've a debt to settle with that brute." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, friend! Good. A familiar face in this square is worth ten prayers." },
+    { id = "g_back", when = { metBefore = true }, text = "Friend, you're back! Good. A familiar face in this square is worth ten prayers." },
   },
 
   notice = {

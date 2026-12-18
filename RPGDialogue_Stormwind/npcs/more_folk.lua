@@ -338,7 +338,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and the squirrel is delighted, and so am I, which is two of us, statistically a majority! Come in, mind the mixtures." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Not now, the mixture's at a critical temperature, and the squirrel has advised me to be careful with you." },
     { id = "g_default", text = "Not now, not now, the mixture's at a critical temperature! Oh, it's a person. Come in, then, and don't touch the green one." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! The squirrel said you'd be back, and the squirrel is right roughly sixty-two percent of the time." },
+    { id = "g_back", when = { metBefore = true }, text = "Aha, the visitor! The squirrel said you'd be back, and the squirrel is right roughly sixty-two percent of the time." },
     { id = "g_zanzil", when = { questActive = TODO_QUEST("The Touch of Zanzil") }, text = "Osborne sent you down, did he? Then it's Zanzil's touch you're carrying, and we've work to do before it spreads." },
   },
   notice = {
@@ -811,7 +811,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back to the Royal Library. You've never once reshelved a book yourself, which makes you my very favourite sort of reader." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Speak softly, and put nothing back on a shelf yourself, for I've only just repaired what happened the last time." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, a reader returns. Speak softly, and put nothing back on a shelf yourself, for I've only just repaired what happened the last time." },
     { id = "g_default", text = "Welcome to the Royal Library. Speak softly, please, and put nothing back on a shelf yourself; that's what I'm here for." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you've come back. I hope you're returning something rather than borrowing it." },
     { id = "g_reading", when = { questActive = TODO_QUEST("Reading Room") }, text = "You're here about the reading room? Good, good, it's in a terrible state and I haven't the hands for it." },

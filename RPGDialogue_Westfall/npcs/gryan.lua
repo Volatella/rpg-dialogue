@@ -201,7 +201,7 @@ P:NPC {
         { id = "h_deadmines", tags = { "news" }, when = { deed = "dungeon:The Deadmines" },
           text = "You went under Moonbrook and walked out again. Edwin VanCleef has had his own way down there too long. Now he knows we can reach him." },
         { id = "h_paladin", when = { class = "PALADIN", minLevel = 12 },
-          text = "A paladin. It wasn't the Light that sent me home from the north, it was Westfall, but the Light came along with me and made itself useful." },
+          text = "It wasn't the Light that sent me home from the north, it was Westfall, but the Light came along with me and made itself useful." },
         { id = "h_priest", when = { class = "PRIEST" },
           text = "A priest on my hill, is it? The militia will want a blessing before every patrol, so give them the first few, and after that they'll be content just to stand near you." },
         { id = "h_wiley", when = { heardLine = "wiley.h_defias" },

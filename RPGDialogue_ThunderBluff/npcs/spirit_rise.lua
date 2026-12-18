@@ -1658,7 +1658,7 @@ P:NPC {
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Forgive me if I stare; I have always wondered what the spirits sound like to those who can truly hear them." },
+      text = "Forgive me, shaman, if I stare; I have always wondered what the spirits sound like to those who can truly hear them." },
     { id = "n_scourge", cat = "race", when = { race = "Scourge" },
       text = "One of the Forsaken, on Spirit Rise. The spirits here are restful ones, friend; I hope they are kind to you." },
   },

@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "It is a beautiful day, friend, and lovelier for your company. Sit, if you like." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "It is a beautiful day. Please, let me enjoy it alone." },
     { id = "g_default", text = "It's a beautiful day, is it not?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again, small one. Have you come to admire the day with me?" },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, the small one returns. Have you come to admire the day with me?" },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A beautiful night, is it not? The marsh sings louder in the dark." },
   },
 
@@ -27,7 +27,7 @@ P:NPC {
     { id = "n_small", cat = "small", when = { race = "Gnome" },
       text = "Oh, you are very small, even for one of your kind. I shall be careful where I put my tail." },
     { id = "n_druid", cat = "druid", when = { class = "DRUID" },
-      text = "A druid. You may tell your Circle that I have harmed no tree and eaten no traveller, and that I intend to keep it so." },
+      text = "You may tell your Circle that I have harmed no tree and eaten no traveller, and that I intend to keep it so." },
     { id = "n_mage", cat = "mage", when = { class = "MAGE" },
       text = "You smell of the arcane, little mage. Do not try anything clever; I have met cleverer, and they were very sorry." },
   },

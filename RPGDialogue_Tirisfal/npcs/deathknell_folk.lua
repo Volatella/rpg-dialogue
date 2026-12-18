@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { class = "WARLOCK", metBefore = true, disposition = { min = 60 } }, text = "Ah, there you are, and your demon's behaving better than mine. Come in, and let's see what else it can learn." },
-    { id = "dp_svc", when = { class = "WARLOCK", metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your demon on a short leash, and keep it away from mine, because he's sulking already." },
+    { id = "dp_svc", when = { class = "WARLOCK", metBefore = true, disposition = { max = 34 } }, text = "Brought your pet along again? Keep your demon on a short leash, and keep it away from mine, because he's sulking already." },
     { id = "g_default", text = "Don't step on the imp. He bites, and then he sulks, and the sulking is worse." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Another of Maximillion's pupils, and you've brought something with you, or you will soon enough. Come in and let me see how it's behaving." },
     { id = "g_back", when = { metBefore = true }, text = "You're back, and you've still got all your fingers, which is more than I'd have wagered on the first day." },
@@ -205,7 +205,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back! You're the best-dressed corpse in Deathknell, and I'll take the credit for that, if you don't mind." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll fit you, since that's my trade, but don't expect me to fuss over your seams." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here for a fitting? I'll fit you, since that's my trade, but don't expect me to fuss over your seams." },
     { id = "g_default", text = "Out of the shroud and into something decent, that's my trade. What can I fit you for?" },
   },
 

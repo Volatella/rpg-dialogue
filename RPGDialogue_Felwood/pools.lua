@@ -24,7 +24,7 @@ P:Pool {
     { id = "yl0", text = "I came to Felwood with Trull Failbane's braves, three seasons ago. We were twelve when we came, and we are eight now. The forest has taken the rest, one by one." },
     { id = "yl1", text = "The druids say the corruption comes from the demons who walked here in the war. They say it can be cleansed, but I have seen nothing get cleaner in three seasons." },
     { id = "yl2", text = "My mother in Thunder Bluff writes to ask when I am coming home. I tell her soon, because I do not know what else to tell her." },
-    { id = "yl3", when = { class = "DRUID" }, text = "A druid! Can you feel it, the sickness in the ground? I feel it through my hooves, and I am no druid. It is like walking on a wound." },
+    { id = "yl3", when = { class = "DRUID" }, text = "You're a druid, aren't you? Can you feel it, the sickness in the ground? I feel it through my hooves, and I am no druid. It is like walking on a wound." },
     { id = "l_x1", text = "The Emerald Circle druids at Talonbranch Glade may share the cleansing work, but they don't share their tea. Not with us, anyway." },
     { id = "l_x2", text = "I've seen a deer walk out of the woods with eyes like green coals. I let it go. Some things you don't want to know the taste of." },
     { id = "l_x3", when = { race = "Orc" }, text = "Orc, you of all people know what fel does to a land. Look around, and remember why we turned from it." },

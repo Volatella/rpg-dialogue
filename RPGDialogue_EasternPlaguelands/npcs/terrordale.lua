@@ -49,9 +49,9 @@ P:NPC {
         { id = "h_forsaken", when = { race = "Scourge" },
           text = "Another free one! The Undercity sends people out now and then, and they always ask me to come home with them, and I always tell them this is home." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin, and you haven't hit me yet! That's a very good start, {class}, and I'd like it to continue, so let's talk about mushrooms instead." },
+          text = "Ooh, you're a big shiny knight, and you haven't hit me yet! That's a very good start, {class}, and I'd like it to continue, so let's talk about mushrooms instead." },
         { id = "h_priest", when = { class = "PRIEST" },
-          text = "A priest, a priest! Don't go praying at me too hard, {class}, because the last one who tried made my teeth itch for a week." },
+          text = "Robes, robes, it's a priest! Don't go praying at me too hard, because the last one who tried made my teeth itch for a week." },
       },
       again = {
         { id = "h_again", text = "More, more? I've got all day, and all night, and all of the next day as well." },

@@ -21,7 +21,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back! Oh, thank the ancestors, you're the only one around here who's ever actually found those pages." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Unless you've found more pages, I've no time to talk; the Lumber Camp's going to have my hide as it is." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? Unless you've found more pages, I've no time to talk; the Lumber Camp's going to have my hide as it is." },
     { id = "g_hello", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") } }, text = "You! Have you seen any loose pages blowing about? Paper, with pictures of gears on it?" },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pages") }, metBefore = true }, text = "Back again. Tell me you've found more pages, because the Lumber Camp is going to have my hide." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Lost Pages") }, text = "Any pages yet? Every hour I sit here is an hour I'm not on duty." },
@@ -34,7 +34,7 @@ P:NPC {
     { id = "n_troll", cat = "race", when = { race = "Troll" },
       text = "A troll. Your people dealt with the goblins in Ratchet, didn't they? The one who sold me this talked so fast I caught every third word." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Good, you'll understand: I was trained to swing an axe, not to read about one." },
+      text = "Another axe-swinger, good, you'll understand: I was trained to swing an axe, not to read about one." },
   },
 
   start = "hello",
@@ -194,7 +194,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, like my brother. Then you know how the bear's shape can carry you far from home without your noticing." },
+      text = "You walk the Earth Mother's path as my brother does, so you know how the bear's shape can carry you far from home without your noticing." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },
       text = "One of the herd, so far from Mulgore. It does my heart good to see you." },
   },
@@ -344,7 +344,7 @@ P:NPC {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "A shaman walks lighter than a warrior, but mail turns an arrow just the same. I keep a few hauberks cut for those who must still raise their arms to the spirits." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. You'll want the thickest mail I have, and a helm, for the Sentinels aim high." },
+      text = "Fighting in this forest, warrior? You'll want the thickest mail I have, and a helm, for the Sentinels aim high." },
     { id = "n_worn", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Your armor has fought many battles, and lost a few. Let me see what can be done." },
   },
@@ -513,7 +513,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and still in one piece! I'm almost disappointed the Gulch hasn't had you yet, but mostly I'm glad, I promise." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Brave or bored, I can't tell, but if you're buying, buy, and if you're not, let the next volunteer through." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So you've come back. Brave or bored, I can't tell, but if you're buying, buy, and if you're not, let the next volunteer through." },
     { id = "g_hello", text = "Another volunteer for the Gulch. Brave, or just bored?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still in one piece. The Gulch hasn't had you yet." },
     { id = "g_done", when = { questDone = TODO_QUEST("Sentinel Basic Care Package") }, text = "Did you enjoy the care package? I packed it myself, mostly." },
@@ -672,7 +672,7 @@ P:NPC {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "Sister of the forest, or brother, it is all one at this tunnel. You were raised under these boughs, and I will expect more of you than of the outlanders." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. The Gulch needs those who will stand at the flag and not move." },
+      text = "Your stance tells me you are a warrior. The Gulch needs those who will stand at the flag and not move." },
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "A human, fighting for our forest. I'm grateful, though I'm not sure your people understand what we lose with each tree." },
   },
@@ -1005,7 +1005,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Your kind eat like birds in one shape and like bears in the other, so tell me which of you is hungry and I will know how many loaves to wrap." },
+      text = "Druids are the hardest folk to bake for. Your kind eat like birds in one shape and like bears in the other, so tell me which of you is hungry and I will know how many loaves to wrap." },
     { id = "n_weary", cat = "weary", when = { resting = true },
       text = "You look as though you've walked all the way from Darkshore. Sit, eat, and then go and see Kimlya about a bed." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
@@ -1182,9 +1182,9 @@ P:NPC {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "One of our own. Then I may speak more plainly to you than to the outlanders, for you know what it means when a Sentinel does not report." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You read tracks, and the Vale is full of them, though most were not made by anything that walks on two legs by day." },
+      text = "You have a tracker's eyes, and the Vale is full of them, though most were not made by anything that walks on two legs by day." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. The wolves of the Howling Vale are not as wolves should be, and I would value your judgment on what you see there." },
+      text = "Walker of the Dream, hear this: the wolves of the Howling Vale are not as wolves should be, and I would value your judgment on what you see there." },
   },
 
   start = "hello",
@@ -1365,10 +1365,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and by the same road, but this time I'm glad of it. Welcome back to Maestra's Post, friend." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "By the same road once more, but this time I'm glad of it. Welcome back to Maestra's Post, friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hold there. You again, and I've counted you every time you've passed, so state your business and move on." },
     { id = "g_hello", text = "Hold there a moment. State where you have come from, and then you may pass or stay as you please." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and by the same road. You are becoming a habit, traveler." },
+    { id = "g_back", when = { metBefore = true }, text = "Along the same road again, traveler? You are becoming a habit." },
     { id = "g_done", when = { questDone = TODO_QUEST("One Shot. One Kill.") }, text = "Aynasha is back on her feet and complaining about the bandages, which is how I know she is mending. You have my thanks for that." },
   },
 
@@ -1543,7 +1543,7 @@ P:NPC {
 
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, by the Light! I never thought to meet one of the Order this far from Stormwind. Stand by me a while, and the road will feel a good deal shorter." },
+      text = "One o' the Silver Hand, by the Light! I never thought to meet one of the Order this far from Stormwind. Stand by me a while, and the road will feel a good deal shorter." },
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "Another human under these trees. It does my heart good, friend, for the elves are courteous and I have still not heard a joke in a month." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
@@ -1918,7 +1918,7 @@ P:NPC {
     { id = "n_skin", cat = "craft", when = { profession = "Skinning" },
       text = "You carry a skinning knife, and it has been used today. Tell me the beast was not taken near the Thistlefur dens, for I will not have that leather on my frames." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. You will wear through the left bracer first, as every archer does. Come to me before it parts, and I will show you how to double it yourself." },
+      text = "You draw a bow, so you will wear through the left bracer first, as every archer does. Come to me before it parts, and I will show you how to double it yourself." },
   },
 
   start = "hello",
@@ -2287,9 +2287,9 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! Your people use arcane powder as freely as flour, and I can never keep enough of it. Tell me, does it truly weigh nothing once the spell is cast?" },
+      text = "Ah, you smell faintly of the arcane! Your people use arcane powder as freely as flour, and I can never keep enough of it. Tell me, does it truly weigh nothing once the spell is cast?" },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. You will want the holy candles, and I have them, though I confess I still do not understand why your Light needs a flame to see by." },
+      text = "You will want the holy candles, priest, and I have them, though I confess I still do not understand why your Light needs a flame to see by." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
       text = "You carry an ankh at your belt. I had never seen one before the war brought your people so near, and I have wondered about it ever since." },
   },
@@ -2485,7 +2485,7 @@ P:NPC {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },
       text = "You checked the door and both windows before you looked at me. Good habits, and I shall not ask who taught you them." },
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin. You will want the lamp oil and the whetstone, and you will pretend not to see the lower shelf. We understand one another." },
+      text = "Well, the Silver Hand. You will want the lamp oil and the whetstone, and you will pretend not to see the lower shelf. We understand one another." },
     { id = "n_gnome", cat = "race", when = { race = "Gnome" },
       text = "A gnome. Your people ask for tools I have never heard of and then draw them for me on the counter. I have kept two of the drawings." },
   },
@@ -2679,7 +2679,7 @@ P:NPC {
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
       text = "You've green on your fingers and a bulging satchel. If any of that is liferoot, I'll talk terms with you before Cylania does." },
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. You're the sort I brew for, mostly. Do me a kindness and actually drink the potion before you've lost half your blood." },
+      text = "Scarred knuckles and a dented helm. You're the sort I brew for, mostly. Do me a kindness and actually drink the potion before you've lost half your blood." },
   },
 
   start = "hello",
@@ -2846,7 +2846,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. My riders like you, and they don't like many people." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Throm-ka, {name}. Good; my riders like you, and they don't like many people." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Want a wind rider? Pay and get on." },
     { id = "g_hello", text = "You want a wind rider? Good. Where to, and how fast do you need to be gone?" },
     { id = "g_back", when = { metBefore = true }, text = "Back on our beach. Either you like the naga, or you forgot something." },
@@ -3420,7 +3420,7 @@ P:NPC {
     { id = "n_lw", cat = "craft", when = { profession = "Leatherworking" },
       text = "You have been stitching with a split awl, for I can see it in your seams. I have a sound one for less than the thread it will save you." },
     { id = "n_skin", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. If you are bringing hides into Astranaar, salt them before you cross the bridge. Aayndia will not take a hide that has turned, and she can smell it from her bench." },
+      text = "Those are a skinner's hands, so if you are bringing hides into Astranaar, salt them before you cross the bridge. Aayndia will not take a hide that has turned, and she can smell it from her bench." },
   },
 
   start = "hello",
@@ -3616,7 +3616,7 @@ P:NPC {
     { id = "n_herb", cat = "craft", when = { profession = "Herbalism" },
       text = "You have stranglekelp in that pouch, and it is still wet. You have been in the lake. Stay out of the middle of it, for the elementals there are not what they were." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Then you will feel it without my saying so, that the ground is sour for a bowshot round every Warsong stump. Tell your Circle that I am still counting them." },
+      text = "You walk the Dream, so you will feel it without my saying so, that the ground is sour for a bowshot round every Warsong stump. Tell your Circle that I am still counting them." },
   },
 
   start = "hello",
@@ -3991,14 +3991,14 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Have you a companion? Then let it come forward. Not you." },
     { id = "g_hello", text = "Well met, and welcome to the Refuge. I work with hunters and their companions. Have you a beast with you, or are you only curious?" },
     { id = "g_back", when = { metBefore = true }, text = "You are back. And how is your companion? Let it come to me in its own time." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Then it is your friend that I should like to speak with. You may stand there and listen, if you like." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Ah, you've brought a companion. Then it is your friend that I should like to speak with. You may stand there and listen, if you like." },
   },
 
   notice = {
     { id = "n_pet", cat = "pet", when = { class = "HUNTER" },
       text = "Your companion favours its left forepaw, a very little. It is an old hurt, and it has healed, but the beast remembers. Go easy on the downhill, for its sake." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. The beasts here will know you for something between themselves and us. The bear by the door has been watching you since you came up the path." },
+      text = "You smell of moss and moonlight. The beasts here will know you for something between themselves and us. The bear by the door has been watching you since you came up the path." },
   },
 
   start = "hello",
@@ -4340,7 +4340,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "String your bow, or go. I do not waste time talking." },
     { id = "g_hello", text = "Well met. If you have come to train, string your bow. If you have come to talk, talk while I watch the line, for I shall not take my eyes off it." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Then show me whether you remember anything, or whether I must say it all again." },
-    { id = "g_hunter", when = { class = "HUNTER" }, text = "A hunter. Stand at the mark and loose three, and then we shall both know where to begin." },
+    { id = "g_hunter", when = { class = "HUNTER" }, text = "Bow in hand already? Good. Stand at the mark and loose three, and then we shall both know where to begin." },
   },
 
   notice = {
@@ -4876,7 +4876,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Good; you're one of the few who comes back to this post twice, and that's worth more to me than a hundred promises." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are. Good; you're one of the few who comes back to this post twice, and that's worth more to me than a hundred promises." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak quickly. I've a map with too many elves on it, and you're standing in my light again." },
     { id = "g_hello", text = "Speak quickly. I have a map with too many elves on it and not enough orcs, and you are standing in my light." },
     { id = "g_back", when = { metBefore = true }, text = "You again. Good. I can use anyone who comes back to this post twice." },
@@ -5068,7 +5068,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid! Oh, I am glad. You will understand. When a sister of the forest is frightened, all of us feel it, like a cold wind in the leaves." },
+      text = "Oh, you walk the Dream! I am so glad. You will understand. When a sister of the forest is frightened, all of us feel it, like a cold wind in the leaves." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "A child of the stars. Your people have always been kind to us. Please, if you go north, will you keep an eye open for a dryad with more curiosity than sense?" },
   },

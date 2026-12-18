@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "That the orcs feed them better than they fed me, and that they're kept on the east side of Stonewatch where the wind carries the scent away from the walls. A hunter who knew that could come at the keep from downwind." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the orcs feed them better than they fed me, and they're kept on the east side of Stonewatch, so a hunter could come at the keep from downwind. Your {pet} would give those wolves a fight, {class}, and I'd pay a month's wages to watch it." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the orcs feed them better than they fed me, and they're kept on the east side of Stonewatch, so a hunter could come at the keep from downwind. Your {pet} would give those wolves a fight, and I'd pay a month's wages to watch it." },
       },
       choices = {
         { text = "I'll go in downwind and take the wolves first.", next = "BACK", reply = "Do that and the orcs lose their noses on the walls, which is half their watch. I'd come with you if my legs were up to it.", fx = { align = { honor = 1 } } },
@@ -150,7 +150,7 @@ P:NPC {
         { id = "h_cl_ubrs", tags = { "news" }, when = { cleared = "Upper Blackrock Spire", faction = "Alliance" },
           text = "You've been to the top of Blackrock Spire and come down again, and I was a prisoner of the Blackrock long enough to know what that costs. They used to boast about the Spire in my hearing every night, as though I'd never live to see it." },
         { id = "h_druidx", when = { class = "DRUID" },
-          text = "A druid. I spent a long while in those hills with nothing but the wolves for company, so I've a soft spot for anyone who speaks their tongue." },
+          text = "A druid, eh? I spent a long while in those hills with nothing but the wolves for company, so I've a soft spot for anyone who speaks their tongue." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "The Blackrock had warlocks of their own, and I heard what they did to the men in the next cell. I'll speak with you, but I'll keep my back to the wall." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "I still flinch when you come near, and I'm a little sorry for it. You've been straight with me, so go on." },
         { id = "h_default", text = "Corporal Keeshan, Stormwind Army. I was on the walls at Stonewatch when it fell, and the orcs kept me alive, because they like a prisoner who can talk." },
@@ -163,8 +163,8 @@ P:NPC {
         { id = "h_young", when = { maxLevel = 20 },
           text = "How old are you? Never mind; I was younger when I first went to war, and that's not the comfort it sounds like." },
         { id = "h_sleep", when = { metBefore = true }, text = "I slept through the night, the first time since the camp, and woke up reaching for a sword that wasn't there. That's progress, I suppose." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. In the Blackrock pens I heard their wolves at night, and I'd like to think someone like you might teach those beasts some manners." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I spent a long while in Blackrock hands and heard their shamans chanting every night, so don't take it ill if I don't smile." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? In the Blackrock pens I heard their wolves at night, and I'd like to think someone like you might teach those beasts some manners." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Shaman, is it? I spent a long while in Blackrock hands and heard their shamans chanting every night, so don't take it ill if I don't smile." },
       },
       again = {
         { id = "h_again", text = "Keep it short, if you would; my head's still ringing." },

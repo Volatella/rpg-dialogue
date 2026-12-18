@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! I didn't think I'd ever be glad to see someone up here, but I am, and I mean that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've learned to be careful of people who keep turning up where the Grimtotem are, so say your piece." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hm, it's you once more. I've learned to be careful of people who keep turning up where the Grimtotem are, so say your piece." },
     { id = "o_grim_redeem", when = { opinion = { grimtotem = "redeemable" } }, text = "They say you think the Grimtotem can be redeemed. Arnak killed my brother in front of me, so I do not want to hear it today." },
     { id = "g_whisper", text = "Quietly, please. The Grimtotem guards come by when they hear voices." },
     { id = "g_active", when = { questActive = TODO_QUEST("Free at Last") }, text = "Stay close to me. If we stop, they'll surround us." },

@@ -536,7 +536,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and one who's been at it a while. Yer kind does best in mail once ye've the strength for it, for ye can still climb, crouch and run in it." },
+      text = "Ye're a hunter, and one who's been at it a while. Yer kind does best in mail once ye've the strength for it, for ye can still climb, crouch and run in it." },
     { id = "n_worn", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Yer gear's in a sorry state, friend, and I can hear it rattlin' from here. Have a smith look at it before ye go back out through the gates." },
   },

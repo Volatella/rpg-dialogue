@@ -18,7 +18,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and you still fight like an orc should. Good; I like a grunt who brings me horns." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back for more, and you still fight like an orc should. Good; I like a grunt who brings me horns." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Speak fast, and if you have no horns for me, don't speak at all." },
     { id = "g_hello", text = "Speak up, and speak fast. I have horns to count." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Grim Discovery") }, text = "Bring me twenty Grimtotem horns, and don't bring me calves' nubs. I'll know." },
@@ -230,7 +230,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage! Then you'll understand why an elven master's lost artifacts would be worth chasing across the sea." },
+      text = "Ah, a student of the arcane, so you'll understand why an elven master's lost artifacts would be worth chasing across the sea." },
     { id = "n_b1", cat = "race", when = { race = "NightElf" },
       text = "A kaldorei, here! Forgive an old tauren's eagerness, but your people remember the Highborne, and I have ten thousand questions." },
     { id = "n_b2", cat = "class", when = { class = "DRUID" },
@@ -406,7 +406,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "The sky's wet and the riders are happy, and you're here! Where to, friend?" },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Riders are fed. Pay and fly." },
     { id = "g_hello", text = "The riders are fed and the sky is wet, which is how they like it. Where to?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again! They remember you; this one tried to nibble your hair last time." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, look who's here! They remember you; this one tried to nibble your hair last time." },
   },
 
   start = "hello",

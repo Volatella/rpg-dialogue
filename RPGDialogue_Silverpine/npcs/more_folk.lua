@@ -231,7 +231,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my most attentive pupil. Come to the anvil; your last rivets were very nearly acceptable, which from me is high praise." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand to the left of the anvil, keep your hands still, and do not touch my tongs without asking." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at my anvil. Stand to the left of it, keep your hands still, and do not touch my tongs without asking." },
     { id = "g_default", text = "Stand to the left of the anvil, if you please. The right is where the scale flies, and I have blinded one pupil already." },
     { id = "g_smith", when = { profession = "Blacksmithing" }, text = "You have a smith's hands, and you hold them away from your sides as a smith does. Show me your hammer, and I shall know the rest." },
     { id = "g_back", when = { metBefore = true }, text = "You return. Good, because the craft is not learned in one visit, whatever the Deathguard seem to believe." },
@@ -405,7 +405,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You found the path again, and I find I am glad of it. Sit a while, since the wall makes poor company." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The dust is for sale and the silence is mine, so take the one and leave me the other." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more dust? The dust is for sale and the silence is mine, so take the one and leave me the other." },
     { id = "g_default", text = "You have walked a long way to buy a rod. Sit, if you like, since I see few enough people to forget my manners." },
     { id = "g_ench", when = { profession = "Enchanting" }, text = "An enchanter, this far south. Then you have come on purpose, and I shall not waste your time pretending to be surprised." },
     { id = "g_back", when = { metBefore = true }, text = "You found the path a second time, which most do not. The dust has kept, and so have I." },
@@ -415,7 +415,7 @@ P:NPC {
     { id = "n_weary", cat = "weary", when = { durability = { max = 0.3 } },
       text = "You came through Pyrewood or past the keep, by the state of you. Either way you were lucky, and I would not count on being lucky going back." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Stand a moment with your back to the wall and tell me whether you feel it too, that faint pull, like a tide going out. I have never had a second opinion." },
+      text = "You've the arcane about you, so humour me. Stand a moment with your back to the wall and tell me whether you feel it too, that faint pull, like a tide going out. I have never had a second opinion." },
     { id = "n_living", cat = "class", when = { race = { "Orc", "Troll", "Tauren" } },
       text = "Keep your voice down on this hill, if you would. The worgen hunt by scent, and you carry a good deal more of it than I do." },
   },
@@ -573,7 +573,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Keep your lines clear of mine and mind the third plank, because I'll not warn you twice." },
     { id = "g_default", text = "Fresh fish, if you want it, and nothing else, if you don't. Mind the third plank, it has opinions." },
     { id = "g_fisher", when = { profession = "Fishing" }, text = "You've a rod, and you're eyeing my end of the dock. There's room at the other end, and I'll thank you to cast away from my lines." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The lake hasn't changed, and I've not either, so you know what's for sale." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the lake, are you? It hasn't changed, and I've not either, so you know what's for sale." },
   },
 
   notice = {

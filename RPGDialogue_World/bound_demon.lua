@@ -40,7 +40,7 @@ P:Pool {
     { id = "g_mann", when = { npcNamed = MANN }, text = "The spell bites, and I bite back harder. Talk, little warlock, and then give me something to kill." },
     { id = "g_inf", when = { npcNamed = INF }, text = "*The infernal turns toward you with a sound like a millstone, and the green fire in its chest flares bright, then low, then bright again.*" },
     { id = "g_hound", when = { npcNamed = HOUND }, text = "*The fel beast swings its tendrils toward you and goes very still, the way a dog goes still just before it decides whether to bite.*" },
-    { id = "g_back", when = talk { metBefore = true }, text = "You again. Still holding on, I see, though your hand shakes a little more each time you come back to me." },
+    { id = "g_back", when = talk { metBefore = true }, text = "Back to me, mortal? Still holding on, I see, though your hand shakes a little more each time you come back." },
     { id = "g_night", when = talk { timeOfDay = "night" }, text = "It's dark, warlock, and you're tired. A tired hand is a loose hand, and I can be very patient." },
     { id = "g_dead", when = talk { deaths = { min = 40 } }, text = "Back from the spirit healer again? I've watched you die so often that I've started to find it restful." },
     { id = "g_party", when = talk { party = true }, text = "You've brought friends. Good, because when this binding breaks I'll want a choice of throats." },

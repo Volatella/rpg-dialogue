@@ -396,7 +396,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, hello again! Come and watch, because I've finally got the tongs right, or so Therum grunted." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the quench barrel, please, and keep your lesson short today." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Morning. Mind the quench barrel, please, and keep your lesson short today." },
     { id = "g_default", text = "Hello there! Mind the quench barrel, it's deeper than it looks, and I'd know." },
     { id = "g_2", when = { metBefore = true }, text = "Aye, welcome back, and by that I mean yes. They've got me doing it now." },
     { id = "g_3", when = { profession = "Blacksmithing" }, text = "Another smith! Come and tell me I'm holding these tongs right, because Therum says I'm not." },
@@ -780,7 +780,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I heard ye coming a mile off, an' I'd as soon ye'd kept walkin'." },
     { id = "g_default", text = "Well met. Ye walk loud for someone carrying a bow, but we can mend that." },
     { id = "g_2", when = { metBefore = true }, text = "There ye are. I heard ye coming from the tram steps, which is better than last time." },
-    { id = "g_3", when = { class = "HUNTER" }, text = "A hunter, and nae a bad-looking beast at your heel, if ye've one. Come and show me how ye stand." },
+    { id = "g_3", when = { class = "HUNTER" }, text = "Nae a bad-looking beast at your heel, if ye've one. Come and show me how ye stand." },
   },
   notice = {
     { id = "n_1", cat = "pet", when = { pet = { type = "Beast" } },
@@ -967,10 +967,10 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ha, back again, an' I'll wager ye're hittin' what ye aim at now! Come here, for ye've earned a proper lesson." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll teach ye, since it's my post, but I'll nae be braggin' about ye in the tavern." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ha, my most middlin' pupil! I'll teach ye, since it's my post, but I'll nae be braggin' about ye in the tavern." },
     { id = "g_default", text = "Ha! Another one come to learn from the finest shot south of Ironforge. Stand there, where I can see ye." },
     { id = "g_2", when = { metBefore = true }, text = "Back again! Have ye hit anything yet, or are ye still frightening the trees?" },
-    { id = "g_3", when = { class = "HUNTER" }, text = "A hunter! Good. Tell me that's a gun on your back and nae one of them bent sticks." },
+    { id = "g_3", when = { class = "HUNTER" }, text = "Tell me that's a gun on your back and nae one of them bent sticks." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = "HUNTER" },
@@ -1908,7 +1908,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite palate returns! I have a cask in the corner that has been waiting, I think, for you particularly." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I shall count the barrels as you come in, and once more as you go." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the thirsty one. I shall count the barrels as you come in, and once more as you go." },
     { id = "g_default", text = "Welcome, welcome! Mind the barrels, please. I have counted them, and I shall count them again when you leave." },
     { id = "g_2", when = { metBefore = true }, text = "Ah, you return to the cellar! Then your palate is not beyond saving." },
     { id = "g_3", when = { questActive = TODO_QUEST("Dry Times") }, text = "You have come for Lakeshire's cask! It has been waiting, and I have turned it every week so that it should not sulk." },
@@ -2453,7 +2453,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you again. Your name's come up in my reports, and only for the right reasons." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. My guards have your name, and they'll be watching where you go." },
     { id = "g_default", text = "Citizen. Keep the peace and you'll have no quarrel with my guards." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. No complaints against you yet, which is more than I can say for most." },
+    { id = "g_2", when = { metBefore = true }, text = "Still clean, I see. No complaints against you yet, which is more than I can say for most." },
     { id = "g_3", when = { origin = "human_city_guard" }, text = "I know that stance, and you've worn the tabard. It's good to see one of ours." },
   },
   notice = {
@@ -2801,10 +2801,10 @@ P:NPC {
     third = "{name} met Tyrion, a gnome working on a clockwork device in the gardens of Stormwind Keep.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and good. Stand behind the hedge, if you please, but stay close, for you're the only one I'd trust near the spybot." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Shh, it's you, and good. Stand behind the hedge, if you please, but stay close, for you're the only one I'd trust near the spybot." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Shh! It's you. Stand well back, keep quiet, and please don't step on the roses, because I've pruned them twice since your last visit." },
     { id = "g_default", text = "Shh! Not so loud. I'm a gardener, as far as anyone here knows, and gardeners don't get visitors." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. Stand behind the hedge this time, will you? You're taller than the roses." },
+    { id = "g_2", when = { metBefore = true }, text = "Standing in the open again? Stand behind the hedge this time, will you? You're taller than the roses." },
     { id = "g_3", when = { questActive = TODO_QUEST("Infiltrating the Castle") }, text = "Trias sent you? It's about time, because I've been pruning the same bush for three days, and it's nearly gone." },
     { id = "g_4", when = { questActive = TODO_QUEST("The Attack!") }, text = "It's now or never. Stay put, keep quiet, and don't move until I say. The spybot goes in first." },
   },
@@ -2969,9 +2969,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, you, good. You're one of the few who comes by here to help rather than to gawk." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're hurt I'll tend you, but don't linger in my doorway." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hmm, it's you. If you're hurt I'll tend you, but don't linger in my doorway." },
     { id = "g_default", text = "Are you hurt at all? If not, then mind the doorway, please, they bring them out this way." },
-    { id = "g_2", when = { metBefore = true }, text = "You again. You're still in one piece, I see. Good, I've no spare beds." },
+    { id = "g_2", when = { metBefore = true }, text = "Back on your feet, and still in one piece, I see. Good, I've no spare beds." },
     { id = "g_3", when = { class = { "PRIEST", "PALADIN" } }, text = "Light be praised, someone with healing hands. If you've a moment, I've a guard inside with a cracked skull." },
   },
   notice = {
@@ -3506,7 +3506,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You are back, and I am still waiting, but it is good to see someone in this hall who understands." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The line is behind me, and I have no wish to share my waiting with you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still here, I see. The line is behind me, and I have no wish to share my waiting with you." },
     { id = "g_default", text = "Good day. If you are waiting to be heard, the line begins behind me, and it has not moved since the spring." },
     { id = "g_2", when = { metBefore = true }, text = "You are back, and I am still here. You may draw your own conclusions about the court." },
     { id = "g_3", when = { class = "HUNTER" }, text = "You carry yourself like one who reads ground. It is pleasant to meet someone in this hall who looks at the floor for a reason." },

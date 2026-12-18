@@ -76,7 +76,7 @@ P:NPC {
         { id = "h_after", when = { questDone = TODO_QUEST("The Deathstalkers"), class = "ROGUE" },
           text = "My favorite messenger! I told them I'd rather they kept sending you, and here you are. Somebody's finally listening to me." },
         { id = "h_mage", when = { class = "MAGE" },
-          text = "A mage! You'll like my stock, or the bits I'm allowed to show you. Old highborne stuff, mostly, and some of it still hums." },
+          text = "Ah, a mage, a discerning eye! You'll like my stock, or the bits I'm allowed to show you. Old highborne stuff, mostly, and some of it still hums." },
         { id = "h_dd_syndicate", tags = { "news" }, when = { killed = { name = "Syndicate", min = 30 } },
           text = "Oh, it's you, the one who's been killing all those Syndicate fellows in the hills. Not that I'd know any of them, of course, but do be careful who you're seen with, friend." },
       },

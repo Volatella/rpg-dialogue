@@ -23,7 +23,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Then you can read the webs in Sishir Canyon better than I can, and you will know that the big one does not come out for small prey." },
+      text = "You've a tracker's eyes, so you can read the webs in Sishir Canyon better than I can, and you will know that the big one does not come out for small prey." },
     { id = "n_orc", cat = "race", when = { race = "Orc" },
       text = "It is good to hear an orc's step among all these trolls. They are worthy allies, but they laugh at everything, and I have not felt like laughing for some time." },
   },

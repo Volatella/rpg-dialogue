@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_ne", cat = "race", when = { race = "NightElf" },
       text = "A child of Elune. Your people bled here alongside the dragonflights a thousand years ago. Anachronos remembers them, and so do I." },
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. Do not tamper with the flow of time near me, even in jest. My flight guards magic jealously, and the bronze guard time more jealously still." },
+      text = "Do not tamper with the flow of time near me, mage, even in jest. My flight guards magic jealously, and the bronze guard time more jealously still." },
   },
 
   start = "hello",
@@ -471,7 +471,7 @@ P:NPC {
 
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Keep your companion close; the qiraji think any beast is food." },
+      text = "Keep your companion close, hunter; the qiraji think any beast is food." },
   },
 
   start = "hello",

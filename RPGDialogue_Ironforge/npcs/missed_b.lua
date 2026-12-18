@@ -548,10 +548,10 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Sit close, friend, for ye're one o' the few I'd trust tae keep their voice down about what I study." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind what ye say an' how loudly ye say it, for there are ears in this Library an' I'd rather keep my secrets." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So ye've come back. Mind what ye say an' how loudly ye say it, for there are ears in this Library an' I'd rather keep my secrets." },
     { id = "g_default", text = "Keep yer voice down, friend, for the librarians have ears like bats. Were ye lookin' for a book, or for me?" },
     { id = "g_lock", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ah, I know that smell o' brimstone, for I carry it myself. Sit down an' speak quietly, for no' everyone in this hall needs tae know our business." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Sit, then, an' mind what ye say near the curator." },
+    { id = "g_back", when = { metBefore = true }, text = "Back, are ye? Sit, then, an' mind what ye say near the curator." },
     { id = "g_tome", when = { questActive = TODO_QUEST("Tome of the Cabal") }, text = "So Strahad sent ye after the Tome, did he? I had a feelin' that old debt would walk through the door one day." },
   },
   notice = {

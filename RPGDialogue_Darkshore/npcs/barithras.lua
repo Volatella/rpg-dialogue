@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune's light on you, friend, and welcome back. Come, sit, and mind the jars; I've a new tincture you'll want to see." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind the jars and say what you need; I've work to finish, and my patience is shorter than it was." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back so soon? Mind the jars and say what you need; I've work to finish, and my patience is shorter than it was." },
     { id = "g_hello", text = "Elune's light on you. Mind the jars, for some of them are not as harmless as they look." },
     { id = "g_mush", when = { questActive = TODO_QUEST("Cave Mushrooms") }, text = "Scaber stalks and a death cap, and a careful look around that cave. Have you been yet?" },
     { id = "g_onu", when = { questActive = TODO_QUEST("Onu") }, text = "Onu is waiting for you at the Grove of the Ancients. The Ancients do not wait lightly, so I would not keep him long." },

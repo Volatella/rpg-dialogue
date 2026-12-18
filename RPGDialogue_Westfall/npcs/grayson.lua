@@ -133,10 +133,10 @@ P:NPC {
           text = "You've a pirate's way of standing, weight on the balls of the feet and one hand near the knife. I'd have signed you on." },
         { id = "h_night", when = { timeOfDay = "night" }, text = "The flame burns brightest when nobody's looking at it, and I'm always looking at it. That comes with being dead, I find." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, and a living one. I mean you no harm; I only mean to keep the flame lit, and you could help." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Your beast sees me plainly, I think, because animals are better at seeing the dead than people are." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. I'd half expected your Light to burn me where I stand, but it only feels warm, which is a strange thing for a dead man to feel." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Your beast sees me plainly, I think, because animals are better at seeing the dead than people are." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "I'd half expected your Light to burn me where I stand, but it only feels warm, which is a strange thing for a dead man to feel." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A child of the kaldorei, if this old ghost's eyes still serve. I never sailed far enough to see your people's shores, and now I never shall." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, living, and come to see a ghost. Do your spirits speak to me, then? I've had little enough company out here." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A living shaman, come to see a ghost. Do your spirits speak to me, then? I've had little enough company out here." },
       },
       again = {
         { id = "h_again", text = "The dead have nothing but time, and I've had a good many years of it." },

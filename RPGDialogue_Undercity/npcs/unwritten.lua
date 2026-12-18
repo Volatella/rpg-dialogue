@@ -15,7 +15,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return for Hallow's End! You remember the day we broke the Lich King's chains, {class}, and I honour you for it." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep well away from the Wickerman, and from me, until you show you understand what this festival means." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the Wickerman? Keep well away from it, and from me, until you show you understand what this festival means." },
     { id = "g_default", text = "Hallow's End is upon us, {class}. Tonight the Forsaken remember the day we threw off the Lich King's chains, and the Wickerman burns for it." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "A living thing from the south, at our festival? Keep well away from the Wickerman, or the guardians will make kindling of you." },
   },
@@ -580,7 +580,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Brother Malach, of the Forgotten Shadow. I keep the bouts in this pit, and I mend the fighters afterward, because a priest of shadow knows exactly where a body breaks." },
-        { id = "yh_priest", when = { class = "PRIEST" }, text = "A priest. You'll understand, then, that suffering is a teacher, and that I merely provide it with a classroom." },
+        { id = "yh_priest", when = { class = "PRIEST" }, text = "Ah, a priest. You'll understand, then, that suffering is a teacher, and that I merely provide it with a classroom." },
       },
       again = { { id = "h_again", text = "The next bout starts soon, and Edward is already pacing." } },
       choices = {
@@ -918,8 +918,8 @@ P:NPC {
     third = "{name} met Senior Sergeant Grimsford, who collects supplies in the Undercity for the Horde's war effort.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and with full pockets, I hope! Your name's in my ledger more than most, {class}, and I like seeing it there." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've supplies, set them down; if you haven't, step aside for someone who has." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, and with full pockets, I hope! Your name's in my ledger more than most, {class}, and I like seeing it there." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the depot? If you've supplies, set them down; if you haven't, step aside for someone who has." },
     { id = "g_default", text = "You there, {class}! The Horde is gathering for war in the south, and the war needs more than swords. Have you any supplies to spare?" },
   },
   start = "hello",
@@ -1295,7 +1295,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Midsummer greetings, old friend! I've saved you a garland, and I'll even hand it over from this safe distance." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Buy your taper and keep it lit away from me; I remember you standing too near the fire." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for a taper? Buy it and keep it lit away from me; I remember you standing too near the fire." },
     { id = "g_default", text = "Midsummer greetings, {class}. Come and buy something festive, and please don't push me toward the fire." },
   },
   start = "hello",
@@ -1423,7 +1423,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a client of taste! I've mixed a new dye, and the green lamps have nearly failed to ruin it." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Your guild's colours were dreadful last time, and I doubt they've improved." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the guild with the dreadful colours. They were dreadful last time, and I doubt they've improved." },
     { id = "g_default", text = "Ah, a client, or at least someone standing near enough to become one. Do you have a guild, {class}, and does it have taste?" },
   },
   start = "hello",

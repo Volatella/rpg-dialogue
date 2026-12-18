@@ -64,7 +64,7 @@ P:Pool {
     { id = "yl3", when = { race = "Dwarf" }, text = "A dwarf! My grandfather swore by dwarven ale for any fever. Sister won't let me have any, but you could sneak me some, maybe?" },
     { id = "l_x1", text = "The man in the next cot snores like a saw going through oak. I'd ask to be moved, but I can't stand up yet." },
     { id = "l_x2", text = "My wife's in Lakeshire, I think. Tell her I'm mending, if you pass that way, and don't tell her how I look." },
-    { id = "l_x3", when = { class = "PRIEST" }, text = "A priest! Say something holy over me, please. It can't hurt, and the Sister's voice is getting hoarse." },
+    { id = "l_x3", when = { class = "PRIEST" }, text = "Thank goodness, a priest! Say something holy over me, please. It can't hurt, and the Sister's voice is getting hoarse." },
 
     { id = "l_default", text = "Sister Rowland says the fever will pass, though she says that to everyone. I believe her anyway." },
     { id = "l_bored", text = "Thirty days on this cot, and the bedbugs know me by name. I've counted the beams: forty-one, or forty-two if you count the cracked one." },
@@ -98,7 +98,7 @@ P:Pool {
     { id = "yl0", text = "I had a farm on the other side of the river, before the Twilight burned it. Now I build walls for the Brotherhood and hope they stand longer than my barn did." },
     { id = "yl1", text = "Bertrand says we'll have the north wall finished by the next full moon. If the cultists don't come back and knock it down first, that is." },
     { id = "yl2", text = "My son wants to join the Brotherhood as a rider. I want him to stay and lay stone with me, where it's safe. He's sixteen, and he doesn't listen." },
-    { id = "yl3", when = { class = "PALADIN" }, text = "A paladin! Would you bless this wall for us? Bertrand says it's superstition, but I've seen the Light do stranger things." },
+    { id = "yl3", when = { class = "PALADIN" }, text = "You're a paladin! Would you bless this wall for us? Bertrand says it's superstition, but I've seen the Light do stranger things." },
     { id = "l_x1", text = "We're rebuilding what the Twilight burned. Every stone I set, I think of the fellow who set it the first time." },
     { id = "l_x2", text = "Lunch is bread and onions again, and Bertrand calls that a feast. I'd like to see his idea of a famine." },
     { id = "l_x3", when = { class = "WARRIOR" }, text = "You've got the shoulders for this work, friend. If you ever tire of fighting, Bertrand's always hiring." },

@@ -28,7 +28,7 @@ P:NPC {
     { id = "n_human", cat = "race", when = { race = "Human" },
       text = "Another Stormwind face! Where are you from? I'm Elwynn born, near Goldshire, and I haven't seen a green field in two years." },
     { id = "n_priest", cat = "class", when = { class = "PRIEST" },
-      text = "A priest. Would you say a word over the lads' graves behind the barracks before you go? Brother Anton of the Scarlet Crusade offers, but he says the wrong sort of words." },
+      text = "You're a priest, aren't you? Would you say a word over the lads' graves behind the barracks before you go? Brother Anton of the Scarlet Crusade offers, but he says the wrong sort of words." },
     { id = "n_dwarf", cat = "race", when = { race = "Dwarf" },
       text = "A dwarf! Kreldig Ungor, our salvager, will want to know you're here, and he'll talk your ear off about salvage, so consider yourself warned." },
     { id = "n_kills", cat = "soldier", when = { killed = { name = "Kolkar", min = 30 } },
@@ -222,7 +222,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back to Nijel's Point, and the vines of Maraudon have one more friend for it. Sit with me a while, {class}." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I have prayed over those vines longer than you have been alive, so say what you need and let me return to it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you interrupt me. I have prayed over those vines longer than you have been alive, so say what you need and let me return to it." },
     { id = "g_default", text = "Ishnu-alah, {class}. You've the look of someone who might go where I cannot." },
     { id = "g_active", when = { questActive = TODO_QUEST("Vyletongue Corruption") }, text = "Fill the vial at the orange pool, then pour it on the vines. Be ready for what Vyletongue sends out of them." },
     { id = "g_done", when = { questDone = TODO_QUEST("Vyletongue Corruption") }, text = "Eight vines are healed. It is a small thing against all he has poisoned, but every healing is a word against him." },
@@ -233,7 +233,7 @@ P:NPC {
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "One of our people. Then you'll understand what a satyr is, and what he once was, and why it shames us that he lives." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. The vines in Maraudon will speak to you if you let them, though you won't like what they say." },
+      text = "Child of the Circle, the vines in Maraudon will speak to you if you let them, though you won't like what they say." },
     { id = "n_lock", cat = "class", when = { class = "WARLOCK" },
       text = "You carry the stink of the Legion, the same stink that made the satyrs. Do not bring it near the vines." },
   },

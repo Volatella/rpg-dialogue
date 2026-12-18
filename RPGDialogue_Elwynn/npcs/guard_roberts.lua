@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_warm", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true, disposition = { min = 60 } }, text = "Ah, good to see you. Pull up a rock; I'd stand, but my leg's still not on speaking terms with me." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'm resting, and I'd rest better if you moved along." },
     { id = "g_lake", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") } }, text = "Don't mind me. I'm only resting my eyes, and my leg, and most of my ribs." },
-    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true }, text = "You again. Come to see if I've got up yet? I haven't." },
+    { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true }, text = "Oh, you. Come to see if I've got up yet? I haven't." },
     { id = "g_healed", when = { questDone = TODO_QUEST("Garments of the Light") }, text = "Still a bit stiff, but I'm standing my post again, thanks to you. Well, sitting it, mostly." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and I've counted every duck on this lake while you were away. There are eleven, if you were wondering." },
     { id = "g_grown", when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") }, metBefore = true, levelsSince = 8 }, text = "You've grown since you last found me lying here. I've not moved much, as you can see." },
@@ -28,7 +28,7 @@ P:NPC {
 
   notice = {
     { id = "n_priest", cat = "priest", when = { class = "PRIEST" },
-      text = "A priest! Did Priestess Josetta in Goldshire send you? Don't answer that; just tell me it won't sting." },
+      text = "Thank the Light, a priest! Did Priestess Josetta in Goldshire send you? Don't answer that; just tell me it won't sting." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "You look nearly as battered as I do. Sit down a minute before you fall down." },
   },
@@ -86,7 +86,7 @@ P:NPC {
         { id = "h_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Garments of the Light"), days = 3 } },
           text = "I can breathe without wincing, and I'd forgotten what that was like. You've a gift, and I'll say so to Josetta if she asks." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin, and here's me flat on my back like a turtle. Don't tell the Cathedral you saw me like this." },
+          text = "Plate and a holy hammer, and here's me flat on my back like a turtle. Don't tell the Cathedral you saw me like this." },
         { id = "h_night", when = { timeOfDay = "night" },
           text = "It gets cold by the water at night, and the wolves come down to drink. I keep very still and hope they think I'm a log." },
       },

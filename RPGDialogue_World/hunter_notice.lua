@@ -220,7 +220,7 @@ P:Pool {
   id = "hun_vendor_ranged", role = "vendor", subtitle = { "gunsmith", "bowyer", "bow merchant", "guns", "bows", "fletcher" },
   notice = {
     { id = "n_hn_class", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter! You'll be my best customer this week, I can tell, because your sort go through arrows like a dwarf goes through ale." },
+      text = "Hunter! You'll be my best customer this week, I can tell, because your sort go through arrows like a dwarf goes through ale." },
     { id = "n_hn_noammo", cat = "gear", when = { class = "HUNTER", minLevel = 10, ["not"] = { carrying = AMMO } },
       text = "Out of ammunition entirely? Then you've come to the right counter, and none too soon, because a hunter with an empty quiver is just someone holding a stick." },
     { id = "n_hn_dwarf", cat = "class", when = { class = "HUNTER", race = "Dwarf" },
@@ -483,7 +483,7 @@ P:Pool {
   id = "hun_trainer_mage", role = "trainer", subtitle = "mage trainer",
   notice = {
     { id = "n_hn_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and your beast is sniffing at my reagent shelves. I've polymorphed better-behaved animals than that, so do keep it close." },
+      text = "Your hunting beast is sniffing at my reagent shelves. I've polymorphed better-behaved animals than that, so do keep it close." },
     { id = "n_hn_owl", cat = "pet", when = { pet = OWL },
       text = "An owl? Ah, the old wizards of Dalaran kept them, you know, though I think theirs were better read. Yours seems to be judging me." },
   },

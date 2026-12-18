@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You. Good. I've stopped looking east, but I'm glad to look at you." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I've stopped looking east, and I'll stop looking at you too." },
-    { id = "g_op_westfall_help", when = { opinion = { topic = "westfall", stance = "self_reliance" } }, text = "You again, the one who said Westfall should look after itself. I've thought on it, and I've stopped looking east for the king's soldiers." },
+    { id = "g_op_westfall_help", when = { opinion = { topic = "westfall", stance = "self_reliance" } }, text = "Ah, the one who said Westfall should look after itself. I've thought on it, and I've stopped looking east for the king's soldiers." },
     { id = "g_map", text = "Don't stand on the map." },
     { id = "g_bandanas", when = { questActive = TODO_QUEST("Red Leather Bandanas") }, text = "Bandanas? Count them out on the table; every one's a pin on my map." },
     { id = "g_after", when = { questDone = TODO_QUEST("Red Leather Bandanas") }, text = "My map's half red now, and that's your doing. It's a good red, too." },
@@ -138,10 +138,10 @@ P:NPC {
         { id = "h_human_hunter", when = { race = "Human", class = "HUNTER" },
           text = "A human who tracks with a beast at heel. Not many of our folk take to it. The ones who do make the best scouts I've seen." },
         { id = "h_dust", when = { metBefore = true }, text = "Westfall hides nothing from a patient eye, though it hides everything under dust. I've dust in my boots, my bedroll, and my bread, and I've stopped minding." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. The Defias front moves, so I hope you move with it, rather than standing in one place to be found." },
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. The militia lose more men to fever and wounds than to the Defias, so you are welcome on my side of the map." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin. You will want to charge the Defias front, I expect, so let me show you where it actually is first." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Don't stand on my maps. Do your spirits know these roads better than my pins do?" },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "The Defias front moves, so I hope you move with it, rather than standing in one place to be found." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "The militia lose more men to fever and wounds than to the Defias, so you are welcome on my side of the map." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "You will want to charge the Defias front, I expect, so let me show you where it actually is first." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Don't stand on my maps, shaman. Do your spirits know these roads better than my pins do?" },
       },
       again = {
         { id = "h_again", text = "Be quick about it, since I lose the light at dusk." },

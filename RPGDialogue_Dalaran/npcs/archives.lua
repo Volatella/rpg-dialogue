@@ -20,7 +20,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You have kept your hands off his things, and I am glad to see you. Come in, friend, and look, for you have earned that." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Say what you need from where you stand, and then leave me to my work among his belongings." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please; these were his. Say what you need from where you stand, and then leave me to my work among his belongings." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "The Grand Magus died in this city at the hands of a demon lord, and you bargain with that lord's kin. Keep well back from the cases." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not have a warlock near his belongings. Say what you need from where you stand, and then leave me to my work." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have kept your hands off his things and your creatures out of this shop, every time. I don't like you, but I begin to think he'd have given you a hearing." },
@@ -631,7 +631,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my favourite canvas returns. Come, let us see what the road has done to your silhouette this time." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'll alter your look, since it's my trade, but I would sooner dress a scarecrow." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another fitting, is it? I'll alter your look, since it's my trade, but I would sooner dress a scarecrow." },
     { id = "g_default", text = "Ah, a customer. Those boots and that coat have never been introduced, have they?" },
     { id = "g_nightelf", when = { race = "NightElf" }, text = "Ishnu-alah. Yes, a kaldorei spellweaver; you may close your mouth now." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and I see you've kept the look. Good taste is catching." },

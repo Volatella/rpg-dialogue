@@ -337,7 +337,7 @@ P:Views { topic = "furbolgs", views = {
   } },
   { id = "cure", text = "If there's a cure, it's worth finding before they're all gone.", fx = { opinion = { furbolgs = "hope" }, trait = { curious = 1 } }, replies = {
     { id = "a", text = "The druids are trying, and some say the corruption comes from one source. Find that, and maybe you've found the cure." },
-    { id = "b", when = { class = "DRUID" }, text = "That's a druid's thought, {class}, and a good one. The Circle would welcome any help in it.", fx = { affinity = 1 } },
+    { id = "b", when = { class = "DRUID" }, text = "That's a druid's thought, and a good one. The Circle would welcome any help in it.", fx = { affinity = 1 } },
   } },
 } }
 

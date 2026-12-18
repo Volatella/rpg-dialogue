@@ -24,11 +24,11 @@ P:NPC {
     third = "{name} met Kagil, the junior skinning trainer at the Den in the Valley of Trials.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again, and your knife's cleaner than last time. Sit down; I'll show you a cut I don't teach the peons." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Look who's back, and with a cleaner knife than last time. Sit down; I'll show you a cut I don't teach the peons." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Got a knife? Good. Use it somewhere else unless you're paying." },
     { id = "g_default", text = "Got a knife? Then you've got half of what you need, and I'll teach you the other half." },
     { id = "g_skin", when = { profession = "Skinning" }, text = "Blood on your sleeves, I see. Show me your hands, and tell me you haven't been sawing at hides like a peon." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The boars are still out there, and they're still wearing good leather." },
+    { id = "g_back", when = { metBefore = true }, text = "Back for more hides? The boars are still out there, and they're still wearing good leather." },
   },
   notice = {
     { id = "n_skin", cat = "craft", when = { profession = { name = "Skinning", min = 50 } },
@@ -679,7 +679,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back to Sen'jin, mon! For once my eyes be looking at you and not de Echo Isles, and dat be a fine thing." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I be busy with my work, mon, so say what you want and leave me to it." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Dis one come back. I be busy with my work, mon, so say what you want and leave me to it." },
     { id = "g_default", text = "Welcome to Sen'jin, {class}. Forgive me if I look past you, mon, because my eyes always drift to the Echo Isles across the water." },
     { id = "g_active", when = { questActive = QPZ }, text = "Do you have the residue yet, mon? I need three, and don't you dare put one of those pendants round your neck while you're about it." },
     { id = "g_ready", when = { questReady = QPZ }, text = "I can see the glow on you from here, mon. Bring it over, quick, before it fades." },
@@ -881,7 +881,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You be back, mon! I be careful dis time, I promise, and I be glad you came, because I trust you more dan Master Vornal." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I not be needin' rescue dis time, mon, so don't look at me like dat." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back to stare at Pal'juh, eh? I not be needin' rescue dis time, mon, so don't look at me like dat." },
     { id = "g_default", text = "Psst! Down here, mon, and keep your head low before the centaur see you." },
     { id = "g_active", when = { questActive = QPJ }, text = "We best hurry before more of them show up, mon." },
     { id = "g_done", when = { questDone = QPJ }, text = "Yes, I'm back in the crag, and yes, Master Vornal shouted. I'm being careful this time, mon, I swear it." },
@@ -1092,7 +1092,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You. The little beast likes you, so you can come closer." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Watch your step. Stay away from the beast." },
     { id = "g_default", text = "Watch your step. This little beast has been through enough." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Morok'ra's eating now, so mind your fingers." },
+    { id = "g_back", when = { metBefore = true }, text = "Back again, pal? Morok'ra's eating now, so mind your fingers." },
   },
   notice = {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
@@ -1158,7 +1158,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "I'm Slizzy Kreeg. This is Morok'ra, and it was left for dead, but it'll start its training soon. Once it's broken and battle-hardened, we'll ride into battle as one, and our enemies will learn to fear us both." },
-        { id = "h_hunter", when = { class = "HUNTER" }, text = "A hunter, so you'll know not to loom over a frightened beast. This is Morok'ra, and once it's strong we'll ride to war together." },
+        { id = "h_hunter", when = { class = "HUNTER" }, text = "You'll know not to loom over a frightened beast, hunter. This is Morok'ra, and once it's strong we'll ride to war together." },
       },
       again = {
         { id = "h_again", text = "Morok'ra needs feeding, so keep it short." },
@@ -1256,7 +1256,7 @@ P:NPC {
     third = "{name} met Turroc of the Razor Hill barracks, who honors the Horde warriors who fell at Tiragarde Keep.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, {name}, and welcome. The wall stands because of you, and I'll not forget it while I live." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "{name}, welcome back. The wall stands because of you, and I'll not forget it while I live." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Speak plainly and quickly. I've little patience left, {class}, and none at all for those who've wasted it." },
     { id = "g_default", text = "Speak plainly, {class}. I've no patience left for anything else." },
     { id = "g_active", when = { questActive = QTU }, text = "Have you done what I asked? The bow, the axe and the shield, and not one of them left in human hands." },
@@ -1265,7 +1265,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior. Good, then you'll know what it means when a blade comes home without the hand that held it." },
+      text = "Then you'll know, warrior, what it means when a blade comes home without the hand that held it." },
     { id = "n_vet", cat = "soldier", when = { minLevel = 20 },
       text = "You've seen fighting since you left the valley, I can tell by the way you stand. Then you've lost friends too, and you know why I ask what I ask." },
   },

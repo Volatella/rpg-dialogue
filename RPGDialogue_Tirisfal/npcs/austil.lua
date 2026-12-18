@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back again, and your feet are where I told you to put them. Good; come to the bar, and let's see if your shield arm has caught up." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Feet apart, shield up, and no back talk, because I've less patience for you than I have for a lazy stance." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for another beating? Feet apart, shield up, and no back talk, because I've less patience for you than I have for a lazy stance." },
     { id = "g_drill", text = "Feet apart, shield up, and stop leaning on the bar; dead knees don't lock the way living ones did. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "Back for more? Good. The ones who stop coming back are usually the ones who stopped getting up." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}. I hope you were fighting, though in Brill a corpse can sit in the tavern for a month and nobody can tell it from the furniture." },

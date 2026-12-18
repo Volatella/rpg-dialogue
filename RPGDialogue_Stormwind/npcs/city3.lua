@@ -17,7 +17,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my dear friend, how pleasant. Do sit, if you like; you are one of the few visitors who knows how to behave in a library." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I do hope you've learned to lower your voice, for the scholars here have had quite enough of adventurers for one season." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the adventurer returns. I do hope you've learned to lower your voice, for the scholars here have had quite enough of adventurers for one season." },
     { id = "g_library", text = "Quietly, please. This is a library, not a market, whatever the Trade District has taught you." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again, still adventuring, I see. How very tireless of you." },
   },
@@ -142,10 +142,10 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You've been looking at my satchel since you came in. It contains nothing of interest, which you may tell whoever asked." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage, in the Royal Library. Let me guess that Dalaran wants a book back, and the Kirin Tor are too grand to ask in person." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior, in the garden. Do try not to trample the hedges; the House of Nobles takes its gardens more seriously than its soldiers." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, back from the countryside. I suppose you see a good deal more of the kingdom than the House does." },
-        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid, in the Royal Library. The kaldorei have been very gracious to the crown, and I've always wondered what a people so old expect in return." },
+          text = "Let me guess that Dalaran wants a book back, and the Kirin Tor are too grand to ask in person." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Do try not to trample the hedges; the House of Nobles takes its gardens more seriously than its soldiers." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You have the look of the countryside about you. I suppose you see a good deal more of the kingdom than the House does." },
+        { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "The kaldorei have been very gracious to the crown, and I've always wondered what a people so old expect in return." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Someone from beneath the Lamb, in the Royal Library? How unexpected, and how very interesting, since your sort rarely come up from the Mage Quarter in daylight." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. How novel. Ironforge sends us all sorts these days, and I suppose some of them must be useful." },
       },
@@ -376,7 +376,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest? Ye'll have come tae patch me up, then, because I've a fight planned for tonight an' I'll want tae be fresh for the next one." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Now there's someone who looks like they could take a punch, though I'd wager ye're not allowed tae throw one back." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Now there's someone who looks like they could take a punch, though I'd wager ye're not allowed tae throw one back." },
         { id = "h_default", text = "Dashel Stonefist. Folk call me Fist, on account o' the fists, an' I drink in Old Town an' settle arguments in Old Town, usually the same evening." },
         { id = "h_diplomat", key = true, tags = { "news" }, when = { questActive = TODO_QUEST("The Missing Diplomat") },
           text = "A diplomat? Never met one, an' if ye ask me that again ye'll be askin' from the floor." },
@@ -389,10 +389,10 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "Old Town's full o' your lot, an' they all think they're clever. Try anythin' clever in here an' I'll show ye somethin' simple." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
-          text = "A mage! Go on, then, try that sheep spell on me, because the last fella who did it found me still punchin' when I came back." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, eh? Ye'd do better wi' a pair o' fists in Old Town, but I'll not knock the bow, since it keeps folk well away from ye." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid, is it? Folk say ye can turn intae a bear, an' I've always wanted tae know if I could take one in a fair fight." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "A warlock, eh? Put that wee demon of yours where I can see it, or I'll knock its horns off before it gets a word out." },
+          text = "Go on, then, try that sheep spell on me, because the last fella who did it found me still punchin' when I came back." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Ye'd do better wi' a pair o' fists in Old Town, but I'll not knock the bow, since it keeps folk well away from ye." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Folk say ye can turn intae a bear, an' I've always wanted tae know if I could take one in a fair fight." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Put that wee demon of yours where I can see it, or I'll knock its horns off before it gets a word out." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "What are ye lookin' at? A dwarf who talks tae the wind, is it? Well, the wind's got nothin' tae say tae me." },
       },
       again = {
@@ -509,7 +509,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, back again, an' wi' more dents, I'd wager. Bring them here, friend, for I'll always make time for a shield that's earned them." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Shields an' mail, made right, an' if ye've come tae argue my prices, ye can take yer dents elsewhere." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Need mendin' again, do ye? Shields an' mail, made right, an' if ye've come tae argue my prices, ye can take yer dents elsewhere." },
     { id = "g_shop", text = "Shields an' mail, made right. If it's got a dent, I'll take it out. If it's got a hole, I'll tell ye how ye got it." },
     { id = "g_back", when = { metBefore = true }, text = "Back wi' more dents, are ye? Let's see the damage, then." },
   },
@@ -615,8 +615,8 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, eh? I've mended more robes than ye'd think, for armour won't stop a dagger if the priest inside it won't wear any." },
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Now there's a set o' plate I'd like a look at, because I can tell ye've been hit, an' I can tell ye didnae fall over." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "I've mended more robes than ye'd think, for armour won't stop a dagger if the priest inside it won't wear any." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Now there's a set o' plate I'd like a look at, because I can tell ye've been hit, an' I can tell ye didnae fall over." },
         { id = "h_default", text = "Furen Longbeard, maker o' shields an' armour. I learned from Grimand Elmore, an' I'm still learnin', which he tells me daily." },
         { id = "h_elmore", when = { heardLine = "elmore.h_default" },
           text = "Ye've met the master, then. Did he say anything about me? No? That means he's pleased, because when he's not pleased, he'll talk yer ear off till supper." },
@@ -632,10 +632,10 @@ P:NPC {
           text = "Leather, is it? I dinnae work leather, but I'll put a mail linin' in a jerkin if ye want somethin' that turns a knife." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage! Ye'll no' want my armour, then, an' I'll no' be offended, much." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, wantin' armour? Mail rattles in the bushes, ye ken, so I'll fit ye somethin' that sits quiet." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! I've never armoured one o' yer kind, since ye keep changin' shape on me, but I'd like tae try." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Wantin' armour for the hunt? Mail rattles in the bushes, ye ken, so I'll fit ye somethin' that sits quiet." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "I've never armoured one o' yer kind, since ye keep changin' shape on me, but I'd like tae try." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Black robes an' somethin' small hidin' behind 'em, an' no use for my shields, though I'll mend a buckle if ye ask nicely." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! My grandfather told stories o' an old Wildhammer who spoke tae the winds, but I never thought I'd see one o' ours from Ironforge doin' it." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf wi' totems! My grandfather told stories o' an old Wildhammer who spoke tae the winds, but I never thought I'd see one o' ours from Ironforge doin' it." },
       },
       again = {
         { id = "h_again", text = "Aye? What else needs fixin'?" },
@@ -736,7 +736,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you. Come in, then; you've been in and out of here a dozen times and nobody's died, which makes you my favourite visitor." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Quickly and quietly, please, for I've a Stockade to keep and I don't need you making my letters worse." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh dear, back again? Quickly and quietly, please, for I've a Stockade to keep and I don't need you making my letters worse." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "No. No, not in my Stockade. The last warlock in these cells called up something that killed one of my guards, and I'm still writing the reports." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I know what you are, and I want you out of here before something follows you in. Say it quickly, please." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've been in and out of here a dozen times, and nobody's died. I'll take that, though I'd still like you nearer the door." },
@@ -869,11 +869,11 @@ P:NPC {
           text = "Please don't call up anything in here. I've had one of the Lamb's crowd in the cells before, and the thing he brought didn't care which side of the bars it was on." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock in my Stockade, of all the places in the city. Keep your hands still and your creature outside, or I'll have you put in a cell of your own." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "It's you, and nothing's gone wrong yet. Please keep it that way, because I can't afford another inquiry." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. If you're here to sign on with the Stockade guard, I've a place for anyone who can stand a long shift and a bad smell." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Don't bring the beast near the Stockade gate; the prisoners bang on the bars at anything with four legs." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "If you're here to sign on with the Stockade guard, I've a place for anyone who can stand a long shift and a bad smell." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Don't bring the beast near the Stockade gate; the prisoners bang on the bars at anything with four legs." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid at the Stockade. The prisoners will want to see you turn into something, so please don't; they've had trouble enough this season." },
-        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. I've had mages through my cells, and none of them stayed as long as their sentence, so you'll forgive my looking at you twice." },
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. If your spirits could make my prisoners as quiet as the stone, I'd be in your debt. Please don't mention the recent trouble." },
+        { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "I've had mages through my cells, and none of them stayed as long as their sentence, so you'll forgive my looking at you twice." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "If your spirits could make my prisoners as quiet as the stone, I'd be in your debt. Please don't mention the recent trouble." },
       },
       again = {
         { id = "h_again", text = "Yes, what else? Be quick about it, please." },

@@ -33,7 +33,7 @@ P:NPC {
     { id = "n_horde", cat = "race", when = { race = { "Orc", "Troll", "Tauren", "Scourge" } },
       text = "The Circle says Horde and Alliance stand together here, and I will honor that. The qiraji do not care which banner you fly." },
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Fandral's people or Cenarius's, it hardly matters in here. We need every claw." },
+      text = "Fandral's people or Cenarius's, druid, it hardly matters in here. We need every claw." },
   },
 
   start = "hello",

@@ -16,7 +16,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, thank Elune, a friendly face! You've no idea how much it helps to see someone sensible in this awful sand." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Oh. It's you. Well, I'm very low on supplies, so whatever you want, I probably haven't got much of it." },
     { id = "g_default", text = "Oh dear, I'm running dangerously low on supplies! By Elune, what is taking that blasted goblin so long?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again! You haven't passed a goblin with a cart on the road, by any chance? No, of course not." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh! You haven't passed a goblin with a cart on the road, by any chance? No, of course not." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the goblin still hasn't come. I've started counting the thread twice a day." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "People here like you, which is a relief, because I've no patience left for difficult customers this week." },
   },

@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good to see you still standing, {class}. Walk with me a while; the road's shorter beside someone I trust." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Walk your own way, {class}. I'd not trust you at my back on this road." },
     { id = "g_default", text = "Keep walking if you're going my way, {class}. I don't stop on this road, and neither should you." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Walk with me a stretch, then, but keep your eyes on the fields." },
+    { id = "g_back", when = { metBefore = true }, text = "Out on my rounds with me? Walk a stretch, then, but keep your eyes on the fields." },
   },
   notice = {
     { id = "n_low", cat = "travel", when = { maxLevel = 12 },

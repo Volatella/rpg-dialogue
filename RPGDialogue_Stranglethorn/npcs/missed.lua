@@ -16,10 +16,10 @@ P:NPC {
     third = "{name} met Jang, the Fishmaster's apprentice at Booty Bay's fishing contest.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still counting honest. Good. You're one of the few on this dock I'd trust with a fish scale." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Count them yourself before you hand them over, because I'll know if you've slipped me four and a boot." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back on the dock, and still counting honest. Good. You're one of the few on this dock I'd trust with a fish scale." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "More fish? Count them yourself before you hand them over, because I'll know if you've slipped me four and a boot." },
     { id = "g_default", text = "Tastyfish in lots of five, pal, and I count 'em myself. Don't hand me four and a boot." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, you count honest, and that puts you ahead of half this dock." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, you. Good, you count honest, and that puts you ahead of half this dock." },
   },
   notice = {
     { id = "n_fisher", cat = "craft", when = { profession = "Fishing" },

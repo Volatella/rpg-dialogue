@@ -23,7 +23,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. The Light was kind to me this morning, and I'd gladly share some of its warmth with you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Light forgives a great deal, I've found, but I'm only its servant and I'm slower about it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back before the Light, are you? It forgives a great deal, I've found, but I'm only its servant and I'm slower about it." },
     { id = "g_default", text = "Do you require training in the ways of the Light? It still answers here, whatever the Scarlets in their Monastery say." },
     { id = "g_notpal", when = { ["not"] = { class = "PALADIN" } }, text = "You may not be a paladin, but you may yet find solace in the Light, should you ever go looking for it." },
     { id = "g_back", when = { metBefore = true, class = "PALADIN" }, text = "Back again. Show me your stance, and then tell me what the Light has cost you since we last spoke." },
@@ -340,7 +340,7 @@ P:NPC {
     { id = "n_living", cat = "race", when = { race = { "Orc", "Tauren", "Troll" } },
       text = "The living don't usually stop for me. I think I make them think about what's waiting, and I don't blame them for walking faster." },
     { id = "n_priest", cat = "kindness", when = { class = "PRIEST" },
-      text = "A priest. Do you know any prayers for holding a body together? I don't mean that cleverly; I'd say one every night if it helped." },
+      text = "Priest, do you know any prayers for holding a body together? I don't mean that cleverly; I'd say one every night if it helped." },
     { id = "n_knight", cat = "paladin", when = { origin = "forsaken_risen_knight" },
       text = "You were a knight, weren't you, one of the Silver Hand? They came through our village once, before, and my wife baked for them, and they thanked her like she was a lady." },
   },

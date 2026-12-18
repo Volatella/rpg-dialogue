@@ -799,7 +799,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xdruid = {
-      lines = { { id = "xdr_default", text = "A druid, in my aisle. The volume is not mine to lend, but if you bring back the lost copy, you may read every page of it, and I will try very hard not to stand over your shoulder." } },
+      lines = { { id = "xdr_default", text = "The volume is not mine to lend, druid, but if you bring back the lost copy, you may read every page of it, and I will try very hard not to stand over your shoulder." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xshaman = {
@@ -1296,8 +1296,8 @@ P:NPC {
   temper = { "surly", "bitter" }, values = { "vengeance", "craft" },
   notices = { "quest" },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and I'll admit I'm glad. You're the only one who's ever lifted a finger against those ogres for me." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Can't you see I'm busy? Say what you want and go." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, are you? I'll admit I'm glad. You're the only one who's ever lifted a finger against those ogres for me." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "What now? Can't you see I'm busy? Say what you want and go." },
     { id = "g_default", text = "Speak up, stranger. Can't you see I'm busy?" },
     { id = "g_anthion", when = { questActive = TODO_QUEST("Anthion's Old Friend") }, text = "Anthion sent you, you say? I thought he was dead. Well, I've heard stranger things in my life." },
   },

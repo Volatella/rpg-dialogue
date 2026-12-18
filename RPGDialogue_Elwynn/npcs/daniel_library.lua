@@ -31,7 +31,7 @@ P:NPC {
     { id = "n_prof", cat = "profession", when = { profession = { "Blacksmithing", "Tailoring", "Leatherworking", "Alchemy" } },
       text = "Is that a trade I see? Oh, tell me who taught you; I keep a list, and I'm always missing someone." },
     { id = "n_book", cat = "lore", when = { class = "MAGE" },
-      text = "A mage! You won't have borrowed any of our books by accident, will you? I'm only asking everyone." },
+      text = "Oh, you're a mage! You won't have borrowed any of our books by accident, will you? I'm only asking everyone." },
   },
 
   start = "hello",

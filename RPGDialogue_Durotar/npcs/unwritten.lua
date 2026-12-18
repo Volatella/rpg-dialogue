@@ -490,7 +490,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you return. I remember faces, and I remember yours kindly, which is rare at the Dark Lady's gate. Pass, friend." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep walking, or state your business, and do not mistake my stillness for patience." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the tower, are you? Keep walking, or state your business, and do not mistake my stillness for patience." },
     { id = "g_default", text = "Keep walking, or state your business. The Dark Lady's gate is no place to loiter, so I would prefer you were brief." },
     { id = "g_back", when = { metBefore = true, ["not"] = { race = "Scourge" } }, text = "You again. I remember faces, living one, and yours has not rotted yet." },
     { id = "g_undead", when = { race = "Scourge" }, text = "Ah, one of our own, and still in one piece. The Dark Lady's blessing upon you, cousin." },
@@ -809,10 +809,10 @@ P:NPC {
     third = "{name} met Holgar Stormaxe, who watches the road beneath Orgrimmar's gates.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still standing straight. Good, {class}, because I've told the new recruits about you, and I'd hate to be made a liar." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand straight, state your business and keep moving. I've recruits to watch and no time for you." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still standing straight. Good, {class}, because I've told the new recruits about you, and I'd hate to be made a liar." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Stand straight, state your business and keep moving. I've recruits to watch and no time for you." },
     { id = "g_default", text = "Halt and stand straight, {class}. Everyone who climbs to Orgrimmar passes me first, and I like to see their faces." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and you still have all your limbs. That is more than I wagered." },
+    { id = "g_back", when = { metBefore = true }, text = "Ha, back with all your limbs. That is more than I wagered." },
     { id = "g_ally", when = { faction = "Alliance" }, text = "You have strayed a very long way, human-friend. Turn around before the grunts on the wall see you." },
   },
   notice = {

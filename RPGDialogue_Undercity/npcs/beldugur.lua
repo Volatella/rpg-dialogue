@@ -97,7 +97,7 @@ P:NPC {
         { id = "h_mage", when = { class = "MAGE", race = "Scourge" },
           text = "One of Dalaran's, risen and free. You'll have been taught that some doors are not to be opened, and I'd be interested to know whether you still believe it." },
         { id = "h_warlock", when = { class = "WARLOCK" },
-          text = "A warlock. You, at least, have already decided that the rules were written by the timid, and we'll get on well for it." },
+          text = "I smell the Nether on you. You, at least, have already decided that the rules were written by the timid, and we'll get on well for it." },
       },
       again = {
         { id = "h_again", text = "Something more? Ask; I don't promise to answer, and I seldom do." },

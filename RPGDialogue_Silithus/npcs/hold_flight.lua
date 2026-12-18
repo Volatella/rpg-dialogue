@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The wind rider flies whoever pays. Don't take it to mean I'm happy to see you." },
     { id = "o_cc_distrust", when = { gossip = { topic = "cenarion_circle", stance = "distrust" } }, text = "Windcaller Proudhorn says you think the Circle asks everyone else to bleed. The wind riders bleed too, traveller, and they don't complain about it." },
     { id = "g_default", text = "The riders are rested and the sky is clear, for now, as the Earth Mother wills it. Where are you bound?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The riders know your smell by now, which is a kind of welcome." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back, little traveller. The riders know your smell by now, which is a kind of welcome." },
   },
 
   notice = {

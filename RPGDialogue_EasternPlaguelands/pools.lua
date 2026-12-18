@@ -24,7 +24,7 @@ P:Pool {
   lines = {
     { id = "yl_orc", when = { race = "Orc" }, text = "An orc at Light's Hope. Leave your war at the gate, friend. In here, Horde and Alliance share the same latrines and the same dead." },
     { id = "yl_dwarf", when = { race = "Dwarf" }, text = "A dwarf, good. The medics are always short of hands that don't shake. Ask for Packmaster Stonebruiser if you've strength to carry crates." },
-    { id = "yl_paladin", when = { class = "PALADIN" }, text = "A paladin, on holy ground. Pray at the chapel before you head out. The Light hears better here than anywhere else in this land." },
+    { id = "yl_paladin", when = { class = "PALADIN" }, text = "Holy ground suits a paladin. Pray at the chapel before you head out. The Light hears better here than anywhere else in this land." },
     { id = "xl_dead", when = { race = "Scourge" }, text = "Forsaken, on hallowed ground. The Light's not burning you, so the Dawn says you're welcome, and I'll take its word." },
     { id = "xl_tyrosus", text = "Lord Maxwell Tyrosus keeps us fed, armed and hopeful, which is two more things than most commanders manage out here." },
     { id = "l_default", text = "The Scourge holds most of this land, but not this chapel. We dig the latrines deep and the graves deeper, and we're short of shovels for both." },

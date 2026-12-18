@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.33.0 (2026-12-18): Many Mouths
+- Class lines open in each NPC's own voice instead of 'A <class>.'
+
 ## 1.32.0 (2026-12-18): Loose Threads
 - Gated questions get their own answer instead of hijacking the plain one.
 

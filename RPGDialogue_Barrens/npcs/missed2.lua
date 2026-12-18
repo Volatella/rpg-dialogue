@@ -935,7 +935,7 @@ P:NPC {
     third = "{name} met Heggin Stonewhisker, the chief engineer who keeps Bael Modan's crane and flying machines working.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again! Stand clear, but stay a moment, friend. She's holding today." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Mind yer head, friend! Stand clear, but stay a moment. She's holding today." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand clear of the hoist! Now!" },
     { id = "g_default", text = "Stand clear of the hoist, {class}! She's lifting four tons of rock on a chain I've mended twice this week." },
     { id = "g_eng", when = { profession = "Engineering" }, text = "Is that grease under yer nails? Thank the forge, somebody who'll understand me when I complain." },

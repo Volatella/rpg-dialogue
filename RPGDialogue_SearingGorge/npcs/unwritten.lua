@@ -321,7 +321,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back down into the pit for me! The League will hear of it, I swear, if I ever see daylight again." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, and still nae key in your hand. Leave me be before the overseers notice you standing there." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still nae key in your hand? Leave me be before the overseers notice you standing there." },
     { id = "g_default", text = "Quiet, quiet! If the overseers see me talkin', they'll take it out of my hide." },
   },
   start = "hello",

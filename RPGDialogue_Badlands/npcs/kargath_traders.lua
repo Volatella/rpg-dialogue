@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You come back, and your beast looks well fed and watered. I like you, {class}, so bring it here to the deep trough." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, and your beast looks thirsty. I'll care for it, but I won't say a kind word to you." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back with that beast, and it looks thirsty. I'll care for it, but I won't say a kind word to you." },
     { id = "g_default", text = "Bring the beast into the shade, and let it drink before you do, because out here the beast comes first." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and your beast's still alive, so you're doing something right." },
     { id = "g_noon", when = { timeOfDay = "day" }, text = "The sun's high, so keep the beast out of it, or you'll be carrying it home." },
@@ -29,7 +29,7 @@ P:NPC {
     { id = "n_pet", cat = "pet", when = { pet = { type = "Beast" } },
       text = "Your {pet}'s tongue is hanging out a mile, so let it at the trough before we say anything else." },
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter, and you'll want your beast kept cool while you're off in the canyons. I've got the shade for it." },
+      text = "You'll want your beast kept cool while you're off in the canyons. I've got the shade for it." },
   },
 
   start = "hello",
@@ -347,7 +347,7 @@ P:NPC {
         { id = "h_default", key = true,
           text = "Sranda, and I sell light armor and weapons, the kind that won't cook you inside it when the sun's at its height. The heavy plate's for fools in the Badlands, and I've buried a few of them." },
         { id = "h_rogue", when = { class = "ROGUE" },
-          text = "A rogue, and I've got daggers and leather for you, and I won't ask what you'll be doing with them. Just pay before you vanish." },
+          text = "I can always tell a rogue, and I've got daggers and leather for you, and I won't ask what you'll be doing with them. Just pay before you vanish." },
         { id = "h_forsaken", when = { race = "Scourge" },
           text = "One of the Forsaken, and the heat doesn't bother you, I suppose, since you don't sweat. You still need armor, though, because the Dark Irons still have axes." },
       },

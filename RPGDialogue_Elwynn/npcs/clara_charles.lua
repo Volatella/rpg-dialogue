@@ -90,7 +90,7 @@ P:NPC {
         { id = "h_rogue", when = { class = "ROGUE" },
           text = "You've a careful way of looking at the hedges, as if you know what's in them. Most folk walk right past." },
         { id = "h_paladin", when = { class = "PALADIN" },
-          text = "A paladin, out here! Markus will want to touch your armour, so I apologise now for his sticky hands." },
+          text = "Oh, a paladin, out here! Markus will want to touch your armour, so I apologise now for his sticky hands." },
       },
       again = {
         { id = "h_again", text = "Anything else, dear? I've the washing to see to." },

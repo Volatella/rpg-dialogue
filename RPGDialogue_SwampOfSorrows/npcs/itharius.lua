@@ -71,7 +71,7 @@ P:NPC {
         { id = "h_words", tags = { "news" }, when = { questActive = TODO_QUEST("In Eranikus' Own Words") },
           text = "Seek Umbranse the Spiritspeaker in the east of Winterspring, a human medium who speaks for the dead. Eranikus is not dead, but he is near enough to it that Umbranse may reach him." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid. The Cenarion Circle answered my call once, when the temple fell to madness, and I have not forgotten it. Speak freely, child of the Dream." },
+          text = "You walk the path of the Dream, druid. The Cenarion Circle answered my call once, when the temple fell to madness, and I have not forgotten it. Speak freely, child of the Dream." },
       },
       again = {
         { id = "h_again", text = "Choose your question carefully, mortal." },

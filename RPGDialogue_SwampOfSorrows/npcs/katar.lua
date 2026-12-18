@@ -24,7 +24,7 @@ P:NPC {
 
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman. Don't speak to me of the spirits of water, because whatever spirits live in that sea, they're as cruel as the sea itself." },
+      text = "Spare me your talk of spirits, shaman. Don't speak to me of the spirits of water, because whatever spirits live in that sea, they're as cruel as the sea itself." },
     { id = "n_kit", cat = "kit", when = { durability = { max = 0.3 } },
       text = "Your armor's been chewed, and I'd know the marks of murloc teeth anywhere. Mend it before you go back to the beach." },
   },

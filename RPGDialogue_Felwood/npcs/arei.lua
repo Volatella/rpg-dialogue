@@ -76,7 +76,7 @@ P:NPC {
         { id = "h_free", tags = { "news" }, when = { questActive = TODO_QUEST("Ancient Spirit") },
           text = "Lead me out of this place, little one, toward the east, where the trees are still whole. Once I am free, find the druid Kayneth Stillwind at Forest Song, and tell him what you have done." },
         { id = "h_druid", when = { class = "DRUID" },
-          text = "A druid, come to listen to an old tree. Few of your kind walk Irontree now, and those who do weep, which is right, but it does not heal anything." },
+          text = "So one of Cenarius's own comes to listen to an old tree. Few of your kind walk Irontree now, and those who do weep, which is right, but it does not heal anything." },
         { id = "h_nelf", when = { race = "NightElf" },
           text = "A child of the kaldorei. Your people planted the seeds my kin grew from, long ago, and now the seeds are poisoned, and I do not blame you for it." },
       },

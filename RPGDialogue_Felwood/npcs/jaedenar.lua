@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you have returned, and I confess I am pleased. Come closer; the Council values those who understand its work." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. My servants grow curious about you, and so do I, so speak quickly and spare me your pleasantries." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ah, the mortal returns. My servants grow curious about you, and so do I, so speak quickly and spare me your pleasantries." },
     { id = "g_default", text = "A visitor in the Council's colours, how refreshing and how very unlikely. Speak, before my servants grow curious." },
     { id = "g_warlock", when = { class = "WARLOCK" }, text = "Ah, one of the little warlocks who learned our art without our leave. Come closer, warlock; you smell of Xoroth already, or you wish you did." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Lord Banehollow") }, text = "You'll be Gorzeeki's errand-runner, I presume, and that goblin sends me the most polite murderers in Azeroth." },
@@ -25,7 +25,7 @@ P:NPC {
 
   notice = {
     { id = "n_paladin", cat = "class", when = { class = "PALADIN" },
-      text = "A paladin, in Shadow Hold, wearing my Council's shadow like a borrowed cloak. The Light must be very short of dignity these days." },
+      text = "So a paladin walks into Shadow Hold, wearing my Council's shadow like a borrowed cloak. The Light must be very short of dignity these days." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "A Kaldorei walking freely through Jaedenar. Your forebears built this place, you know, before it was improved." },
     { id = "n_dead", cat = "race", when = { race = "Scourge" },

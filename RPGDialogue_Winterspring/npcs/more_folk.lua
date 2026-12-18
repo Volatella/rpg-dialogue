@@ -17,9 +17,9 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hey, it's you, pal! Good to see a customer who pays on time; come on, step close, my toes are frozen and you're good company." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Either you're here to settle up or you've done somethin' else bad, and either way it'll cost ya extra, pal." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hey, it's the troublemaker. Either you're here to settle up or you've done somethin' else bad, and either way it'll cost ya extra, pal." },
     { id = "g_default", text = "What can I do for ya, pal? Make it quick, I don't have all day, and my toes are gettin' frostbit standing here." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Either you're back to settle up, or you did somethin' else bad, and either way I'm listening." },
+    { id = "g_back", when = { metBefore = true }, text = "Hey, look who's back! Either you're here to settle up, or you did somethin' else bad, and either way I'm listening." },
     { id = "g_active", when = { questActive = TODO_QUEST("Making Amends") }, text = "Runecloth and coal, chum, that's the price. Bring it and we'll talk about your good name." },
     { id = "g_done", when = { questDone = TODO_QUEST("Making Amends") }, text = "Look at you, on the quick path to redemption! Keep the payments comin' and the town'll forget all about it." },
   },

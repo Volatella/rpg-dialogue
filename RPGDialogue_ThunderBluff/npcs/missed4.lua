@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Well met, friend. Stand here as long as you wish. You're welcome among us." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Well met, {class}. Stand here if you wish, but stand quietly." },
     { id = "g_hi", text = "Well met, {class}. Stand here if you wish, but stand quietly, because I am watching that one's footwork." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. They have not improved since you left, if that is what you came to ask." },
+    { id = "g_back", when = { metBefore = true }, text = "Come to ask after them? They have not improved since you left." },
   },
   notice = {
     { id = "n_war", cat = "class", when = { class = "WARRIOR" },
@@ -195,7 +195,7 @@ P:NPC {
   },
   notice = {
     { id = "n_hunter", cat = "class", when = { class = "HUNTER" },
-      text = "A hunter. Tell me what moves on the plain below us, {class}, and I will tell you what you missed." },
+      text = "Tell me what moves on the plain below us, {class}, and I will tell you what you missed." },
   },
   start = "hello",
   nodes = {
@@ -735,7 +735,7 @@ P:NPC {
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "I am on my round. If you have something to say, say it quickly." },
     { id = "g_rep1", when = { rep = { faction = "Thunder Bluff", min = "Honored" } }, text = "The bluff honours you, so I will slow my round a step. Only a step, mind." },
     { id = "g_hi", text = "Walk with me if you want to talk, {class}, because the round does not wait." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Keep pace, then." },
+    { id = "g_back", when = { metBefore = true }, text = "On the trail with me again? Keep pace, then." },
   },
   notice = {
     { id = "n_rogue", cat = "class", when = { class = "ROGUE" },

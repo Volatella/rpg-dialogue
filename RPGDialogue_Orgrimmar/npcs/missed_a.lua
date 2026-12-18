@@ -983,7 +983,7 @@ P:NPC {
   },
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid, and one who has walked in Moonglade, I think. Then you know already that the Circle asks nothing lightly." },
+      text = "You have walked in Moonglade, druid, I think. Then you know already that the Circle asks nothing lightly." },
   },
   start = "hello",
   nodes = {

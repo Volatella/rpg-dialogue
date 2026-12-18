@@ -230,10 +230,10 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, my friend! Sit, sit, you're the only one here who believes me about the forest, and my mug agrees." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "My friend, you're back! Sit, sit, you're the only one here who believes me about the forest, and my mug agrees." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hullo, it's you. You don't believe me about the forest, do you? Nobody does." },
     { id = "g_hic", text = "<He sways, peering at you.> Oh, hullo. Are you real? You look real." },
-    { id = "g_again", when = { metBefore = true }, text = "You again! The only one in this inn who listens to me, aside from my mug." },
+    { id = "g_again", when = { metBefore = true }, text = "Ah, my faithful audience! The only one in this inn who listens to me, aside from my mug." },
   },
 
   notice = {

@@ -20,7 +20,7 @@ P:NPC {
     { id = "g_prej", when = { prejudiced = true }, text = "One of the living. How wonderful. You'll want to tell me your name, and then you'll spell it three different ways, and then you'll ask me why the census is so slow." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, my favourite living visitor. You spelled your name the same way twice, which in my office counts as a kind of friendship." },
     { id = "g_census", text = "The census office. Do state your business, preferably in fewer words than I would use." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. I trust this isn't another inquiry about whether somebody's dead." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at my desk? I trust this isn't another inquiry about whether somebody's dead." },
     { id = "g_jeremiah", when = { questActive = TODO_QUEST("The Jeremiah Blues") }, text = "If it's Payson you want with that parcel, he's near the bank, under one of the walkways. Follow the smell of cockroaches, which in this city narrows it down very little." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and the census has grown by forty-three names in your absence. Not that you asked." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "Your reputation has preceded you into my office, and few people's ever reach it before they do. I've made a note of it." },

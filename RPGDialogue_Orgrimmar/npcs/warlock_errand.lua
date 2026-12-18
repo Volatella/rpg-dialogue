@@ -221,7 +221,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back, warlock. Few return to old Cazul twice, and fewer still are welcome. Sit, then, and let us speak of the debt." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I am blind, not deaf, and I heard you coming. Say what you want, and do not waste an old man's breath." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I know that step. I am blind, not deaf, and I heard you coming. Say what you want, and do not waste an old man's breath." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "Most who come down here want power, and very few of them are willing to pay for it. Come closer, warlock, so I can hear which kind you are." },
     { id = "g_other", text = "My legs are old and my eyes are gone, and I don't care to say how I lost them. What business could you possibly have with a blind old orc, {class}?" },
   },
@@ -366,7 +366,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You came back! Forgive me, I'm glad of any kind face these days, and yours is kinder than most. Is there news from the Crossroads?" },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've no news of Dogran, then I've no time to talk, and I'm sorry, but I don't." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Is it Dogran? No, only you. If you've no news of him, then I've no time to talk, and I'm sorry, but I don't." },
     { id = "g_hi", text = "Have you come from the Barrens? Forgive me, I ask everyone, but I can't help it." },
     { id = "g_news", when = { class = "WARLOCK", questActive = TODO_QUEST("Blind Cazul") }, text = "Have you come with news of Dogran? He was to have returned days ago, and I've heard nothing at all." },
     { id = "g_back", when = { ["not"] = { questDone = TODO_QUEST("Love's Gift") }, metBefore = true }, text = "You came back. Did you hear anything at the Crossroads?" },

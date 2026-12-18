@@ -22,7 +22,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, thank goodness! Get down here behind the rock, pal, you're the only company I've had all week that wasn't a Venture Company foreman." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You're back, and you're standing up in plain sight like a signpost, so either crouch down or go away before the Venture boys spot us both." },
     { id = "g_default", text = "Keep your voice down, would you? Some of us are trying to be invisible out here." },
-    { id = "g_back", when = { metBefore = true }, text = "You again, and still not followed, I hope. Get down behind the rock with me." },
+    { id = "g_back", when = { metBefore = true }, text = "Oh, it's you, and still not followed, I hope. Get down behind the rock with me." },
   },
   start = "hello",
   nodes = {
@@ -928,7 +928,7 @@ P:NPC {
     third = "{name} met Pizznukle, a goblin leather merchant camped west of the Lushwater Oasis.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. I saved some sturdy leather for you." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Back again, pal. Good. I saved some sturdy leather for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Leather. Sturdy, cheap. Buy or don't." },
     { id = "g_default", text = "Leather, here. Sturdy, cheap, and it doesn't fall apart in the rain. What more do you want?" },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Something you bought tear already? No? Then you want more." },
@@ -1207,7 +1207,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You're back, and good. I could use a blade like yours on this rampart, {class}; the Sentinels have been testing us again." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you're here to fight, fight, and if you're here to talk, take it elsewhere; I've a border to keep." },
     { id = "g_default", text = "State your business, and make it quick. The elves don't wait for introductions." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Good, I could use another blade." },
+    { id = "g_back", when = { metBefore = true }, text = "Ready to fight? Good, I could use another blade." },
   },
   start = "hello",
   nodes = {
@@ -2447,7 +2447,7 @@ P:NPC {
     third = "{name} spoke with Cannoneer Smythe at Northwatch Hold.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You again. Good. Stand where you like; you know the kegs." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ah, a friend of the kegs. Good. Stand where you like; you know them." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Mind the powder kegs. Don't stand in front of the barrel." },
     { id = "g_default", text = "Mind the powder kegs, and don't stand in front of the barrel. We've lost enough good boots that way." },
     { id = "g_horde", when = { faction = "Horde" }, text = "Horde on the tower! Somebody sound the bell, and somebody else hand me a fuse!" },

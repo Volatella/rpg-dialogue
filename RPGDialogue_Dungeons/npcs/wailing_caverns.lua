@@ -26,7 +26,7 @@ P:NPC {
 
   notice = {
     { id = "n_druid", cat = "class", when = { class = "DRUID" },
-      text = "A druid. Listen to me, then, as one of the Circle to another: the Dream is not safe anymore. Something in it is sick." },
+      text = "Listen to me, then, as one of the Circle to another: the Dream is not safe anymore. Something in it is sick." },
     { id = "n_nelf", cat = "race", when = { race = "NightElf" },
       text = "One of the Kaldorei, so far from the forest. You'll know my teacher's name, then, for I studied under Malfurion like so many of us." },
     { id = "n_tauren", cat = "race", when = { race = "Tauren" },

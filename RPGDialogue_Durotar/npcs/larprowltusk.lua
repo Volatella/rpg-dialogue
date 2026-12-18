@@ -15,7 +15,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you be back, mon. De ridge be quiet, and it be quiet because of you, so sit a while." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Lower your voice, mon, de wind carry, and I not be in de mood to explain myself twice." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hssh, it be you. Lower your voice, mon, de wind carry, and I not be in de mood to explain myself twice." },
     { id = "g_low", text = "Lower your voice, mon. The wind carry from here to the ridge, and so do careless words." },
     { id = "g_active", when = { questActive = TODO_QUEST("Thwarting Kolkar Aggression") }, text = "Three Kolkar leaders each carry a piece of the plan, mon. Burn all three pieces, or the centaur only lose a little time." },
     { id = "g_done", when = { questDone = TODO_QUEST("Thwarting Kolkar Aggression") }, text = "The ridge be quiet since the Kolkar plans burned, mon, and I like it quiet." },

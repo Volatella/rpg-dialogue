@@ -14,7 +14,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, my friend. The Guild has taken note of you most favourably, and I'd have you at my table again, if you'll sit." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Guild has taken note of you, though not, I fear, in the way you might hope. Walk carefully in my halls." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to Ravenholdt. The Guild has taken note of you, though not, I fear, in the way you might hope. Walk carefully in my halls." },
     { id = "dp_rep_rh_f", when = { rep = { faction = "Ravenholdt", min = "Friendly" } }, text = "The Guild has taken note of you, and favourably. You may walk my halls a little more freely now." },
     { id = "dp_rep_rh_r", when = { rep = { faction = "Ravenholdt", min = "Revered" } }, text = "Few earn the Guild's regard as you have. I'd have you at my table, and I don't say that often." },
     { id = "g_manor", text = "You found the manor, which means either someone sent you or you are better at walking quietly than you look." },
@@ -201,7 +201,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" },
           text = "A paladin under my roof. The last knights of the Silver Hand to pass through Alterac came to root out traitors, and I confess I was glad of them, though they never learned my name." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior at Ravenholdt, and you came up the front path, which none of my guests have done in years. I admire the honesty, though I'd not recommend making a habit of it." },
-        { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter, and you found my house, which most trackers fail to do. I'd ask how, but I suspect your beast deserves the credit." },
+        { id = "h_huntcl", when = { class = "HUNTER" }, text = "You found my house, hunter, which most trackers fail to do. I'd ask how, but I suspect your beast deserves the credit." },
       },
       choices = {
         { text = "Does your house keep this forest, my lord, or only hide in it?", next = "druid_q", when = { class = "DRUID" } },
@@ -292,7 +292,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you again, and the barrier has stopped crackling at you. It seems to have decided you are welcome, and on reflection, so have I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep well back from the barrier, please, and keep your questions brief, since my concentration is spoken for." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back at the walls, I see. Keep well back from the barrier, please, and keep your questions brief, since my concentration is spoken for." },
     { id = "g_dome", text = "Mind the barrier, please. It hums when it is pleased and crackles when it is not, and it has not been pleased in some time." },
     { id = "g_xquarter", when = { origin = "human_mage_quarter" }, text = "A student of Stormwind's Mage Quarter, unless I miss my guess, and your masters will have studied here once. Look well at what's left of the city, apprentice, because they surely told you how it looked before." },
     { id = "g_xdalaran", when = { origin = "forsaken_dalaran_apprentice" }, text = "You studied here once; I can see it in the way you look at the barrier. I'm sorry for what became of you, and I mean that, but I'll still ask you not to come any closer than you are." },
@@ -300,7 +300,7 @@ P:NPC {
 
   notice = {
     { id = "n_mage", cat = "class", when = { class = "MAGE" },
-      text = "A mage. You can feel the wards, then, pressing at the back of your teeth. Good; it means you were taught properly." },
+      text = "You can feel the wards, mage, pressing at the back of your teeth. Good; it means you were taught properly." },
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 10 } },
       text = "I can feel the cold off the crystals in your pack from across the road, and each one hums in a slightly different key. Kel'Thuzad kept a drawer of them in his study, we learned too late, and not one of us thought to ask whose voices they were." },
   },
@@ -454,19 +454,19 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarven shaman, at the walls of Dalaran. The Kirin Tor have spent centuries bending the elements to formula, {class}, and I find myself curious what they'd say if the elements could argue back." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarven shaman, at the walls of Dalaran. The Kirin Tor have spent centuries bending the elements to formula, and I find myself curious what they'd say if the elements could argue back." },
         { id = "h_default", key = true,
           text = "Archmage Ansirem Runeweaver of the Kirin Tor, at your service, within reason. Dalaran is closed while we rebuild, and I keep an eye on those who would rather it stayed broken." },
         { id = "h_cl_sfk", tags = { "news" }, when = { cleared = "Shadowfang Keep", faction = "Alliance" },
           text = "There's a rumour in the camps that Arugal is dead and his keep has gone quiet, and I find I want very badly for it to be true. If you were the one who climbed those stairs, I'd rather hear it from you than from the guards." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue, standing at Dalaran's gate. I'd ask you not to test our wards, because they are less forgiving than I am, and I am not especially forgiving." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "I'd ask a rogue at Dalaran's gate not to test our wards, because they are less forgiving than I am, and I am not especially forgiving." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You carry a chill to Dalaran's very gate. You'll understand if I keep my hand near my staff, because the last man I knew who carried it was Kel'Thuzad, and look what came of him." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" },
           text = "A priest of the Light at Dalaran's gate. The Kirin Tor are not a pious order, I'll admit, but we buried a great many of our own after Archimonde came through, and we were glad of every priest who came to say the words." },
         { id = "h_apaladin", when = { class = "PALADIN" },
-          text = "A paladin, here among the mages. Your order and mine never understood each other, but when Lordaeron burned we found ourselves standing on the same ground." },
+          text = "Your order and mine never understood each other, paladin, but when Lordaeron burned we found ourselves standing on the same ground." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior at the gates of Dalaran. The Kirin Tor learned too late how much we needed people like you on our walls, and I've not forgotten the lesson." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter, out here among the Syndicate's hills. Do keep your arrows pointed away from the towers, because the wards are touchy about anything sharp and fast." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Do keep your arrows pointed away from the towers, hunter, because the wards are touchy about anything sharp and fast." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid of the Cenarion Circle, at the edge of Lordaeron. Your people have little love for arcane magic, I know, but you'll find the Kirin Tor more careful with it than the stories say." },
       },
       choices = {
@@ -654,7 +654,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who calls the spirits? I did not know Ironforge had any shamans, {class}, but I have asked the earth to send help for many nights, and it seems the earth does not care what race it sends." },
+        { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who calls the spirits? I did not know Ironforge had any shamans, but I have asked the earth to send help for many nights, and it seems the earth does not care what race it sends." },
         { id = "h_shamancl", when = { class = "SHAMAN", faction = "Horde" },
           text = "A shaman of the Horde, here in these camps. I have asked the spirits of the earth to break these chains for many nights now, and perhaps they sent you instead." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } },
@@ -751,7 +751,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you've come back to the bench, and with all your fingers. Pull up a stool; I've a reduction simmering that you'll enjoy." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stand off from the bench, touch nothing, and tell me what you want before something boils over." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back in the Mill? Stand off from the bench, touch nothing, and tell me what you want before something boils over." },
     { id = "g_bench", text = "Step lightly near the bench. Some of what's on it is harmless and the rest is labelled, though not always correctly." },
   },
 
@@ -869,7 +869,7 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } },
           text = "A priest at my bench. Whatever you pray to, loa or Light or the shadow between them, please do it after I've finished measuring, because prayer has never once improved a tincture." },
         { id = "h_hmage", when = { class = "MAGE", race = { "Troll", "Scourge" } },
-          text = "A mage. You're welcome to stand and watch, but you'll find alchemy terribly slow after fireballs, since nothing on this bench happens in less than a night." },
+          text = "You're welcome to stand and watch, mage, but you'll find alchemy terribly slow after fireballs, since nothing on this bench happens in less than a night." },
         { id = "h_default", key = true,
           text = "Serge Hinott, alchemist to Tarren Mill. The Apothecary Society does the grand work in the Undercity, and I do the useful work out here, where a draught has to be ready by morning." },
         { id = "h_living", when = { faction = "Alliance" },
@@ -877,7 +877,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. Then you'll want to know which of my bottles will put a man to sleep and which will put him under, and I'll tell you, because the Dark Lady's enemies deserve both." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Your craft and mine aren't so different, warlock: we both mix things that should never meet and hope we're standing back far enough." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "A warrior. You'll want healing draughts, I expect, since your kind treat the front line as a place to stand rather than a place to leave." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "A hunter. Bring me the glands from the Hillsbrad bears and the venom from the Alterac spiders, and I'll pay you better than any tanner in Tarren Mill." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Bring me the glands from the Hillsbrad bears and the venom from the Alterac spiders, hunter, and I'll pay you better than any tanner in Tarren Mill." },
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A tauren druid, and a herbalist too, I'd wager. Tell me, do your people ever cut a root without first asking its pardon, or is that only a story?" },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. You'll mend wounds with a prayer and I'll mend them with a draught, and I suspect mine is cheaper, though yours is quicker." },
       },

@@ -494,7 +494,7 @@ P:NPC {
     third = "{name} spoke with one of the Hammerfall Guardians who hold the gates of the Horde's outpost in Arathi.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. Hammerfall remembers you, and the gate stands open for you, warrior." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Lok'tar. Hammerfall remembers you, and the gate stands open for you, warrior." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. State your business, and keep it short." },
     { id = "g_default", text = "State your business, {class}." },
     { id = "g_back", when = { metBefore = true }, text = "You again. The gate still stands." },
@@ -1657,7 +1657,7 @@ P:NPC {
     third = "{name} spoke with an injured soldier waiting for treatment at Hammerfall.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again. You fight well, and the company remembers it. Sit, and let the doctor work." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hah, there's a face from the line. You fight well, and the company remembers it. Sit, and let the doctor work." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I would not trust you to hold a line, and I will not pretend otherwise." },
     { id = "g_default", text = "If you're a healer, get on with it. If you're not, stop staring." },
     { id = "g_q", when = { questActive = TODO_QUEST("Triage") }, text = "The doctor sent you? Then work fast. Some of us won't last the hour." },

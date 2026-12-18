@@ -165,7 +165,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a capable face. You're welcome at Nethergarde, and I'll see the north road lads hear your name." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Report to the quartermaster if you must be here, and stay out of my soldiers' way." },
     { id = "g_default", text = "You're not one of mine, so you must be a volunteer, a merchant or a fool. Which is it, then?" },
-    { id = "g_back", when = { metBefore = true }, text = "You again. If you're here to help, report to the quartermaster, and if you're here to talk, be brief." },
+    { id = "g_back", when = { metBefore = true }, text = "Back at the Keep, I see. If you're here to help, report to the quartermaster, and if you're here to talk, be brief." },
   },
   notice = {
     { id = "n_warrior", cat = "class", when = { class = { "WARRIOR", "PALADIN" } },
@@ -499,7 +499,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, the one who actually swung a pick! You're welcome on my tally any day, friend, and I'll tell the lads so." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Stay clear of the carts, and stop distracting my miners from their quotas." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back underfoot, are you? Stay clear of the carts, and stop distracting my miners from their quotas." },
     { id = "g_default", text = "If you're here to work, grab a pick, and if you're not, get out of the way of the carts." },
     { id = "g_back", when = { metBefore = true }, text = "Back again, and still not holding a pick, I see. What is it this time?" },
   },

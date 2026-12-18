@@ -28,9 +28,9 @@ P:NPC {
 
   notice = {
     { id = "n_warrior", cat = "class", when = { class = "WARRIOR" },
-      text = "A warrior, with fire in de eyes. You seek a weapon of great power, yes? I can see it before you say it." },
+      text = "Dere be fire in your eyes, warrior. You seek a weapon of great power, yes? I can see it before you say it." },
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
-      text = "A shaman! De elements be talkin' about you as you climb de path, and dey be talkin' kinder than they talk about me." },
+      text = "De elements be talkin' about you as you climb de path, shaman, and dey be talkin' kinder than they talk about me." },
   },
 
   start = "hello",

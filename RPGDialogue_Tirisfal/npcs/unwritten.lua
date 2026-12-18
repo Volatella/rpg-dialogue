@@ -14,10 +14,10 @@ P:NPC {
     third = "{name} met Doreen Beltis, a Forsaken woman who keeps watch over the Brill graveyard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, {class}. Stand with me by the stones a moment, if you like; you're welcome company among the empty graves." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "It's you, {class}. Stand with me by the stones a moment, if you like; you're welcome company among the empty graves." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Mind where you step, and leave the graves alone, because I've no patience for you today." },
     { id = "g_default", text = "Mind where you step, {class}. Half these graves are empty now, and the other half I'd rather you left alone." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. The stones haven't changed since you last came, and neither have I." },
+    { id = "g_back", when = { metBefore = true }, text = "Among the stones again? They haven't changed since you last came, and neither have I." },
   },
   start = "hello",
   nodes = {
@@ -173,7 +173,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Good day, {class}, and welcome back. You've stood out of my light, for once, and I've a bolt of cloth I think you'll like." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. If you've come for cloth, I'll sell it, and if not, stand out of my light." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "In my light again, are you? If you've come for cloth, I'll sell it, and if not, stand out of it." },
     { id = "g_default", text = "Good day, {class}. If you've come for cloth, I have it, and if you've come to stand in my light, I'd ask you to stand somewhere else." },
   },
   notice = {
@@ -333,7 +333,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, {class}. Lean on the wall beside me, if you like; the magistrate's in fine form today." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep your hands where I can see them, and keep your voice down, because I'm listening." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quiet. Keep your hands where I can see them, and keep your voice down, because I'm listening." },
     { id = "g_default", text = "Quietly, {class}. The magistrate's in a mood, and I'd hate to miss whatever he says next." },
     { id = "g_rogue", when = { class = "ROGUE" }, text = "Ah, one of the light-fingered sort. Keep your hands where I can see them, and I'll keep mine where you can see them." },
   },
@@ -637,7 +637,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Afternoon, {class}, or evening, it hardly matters. You've a strong back yourself, I think, and it's good to see you." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The Deathguard need a strong back, and I've work to do, so I'll not stand and talk." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still underfoot? The Deathguard need a strong back, and I've work to do, so I'll not stand and talk." },
     { id = "g_default", text = "Afternoon, {class}. Or evening; it's hard to tell under these clouds, and I've stopped trying." },
   },
   start = "hello",
@@ -760,7 +760,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back to Brill, {class}. You've found your way about without falling in the river, which puts you ahead of most." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. You know where things are by now, so I'll not waste my breath telling you twice." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back already? You know where things are by now, so I'll not waste my breath telling you twice." },
     { id = "g_default", text = "Welcome to Brill, {class}. It isn't much, but it's ours, and the Scourge have to come through a great many Deathguard to take it back." },
   },
   start = "hello",
@@ -902,8 +902,8 @@ P:NPC {
     third = "{name} spoke with an Argent Defender keeping watch against the Scourge.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. The Dawn remembers those who stand against the Scourge, and you've stood well." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pass if you must, but keep your weapon handy, and don't think I've stopped watching you." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well met, friend. The Dawn remembers those who stand against the Scourge, and you've stood well." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt, and let me look at you. Pass if you must, but keep your weapon handy, and don't think I've stopped watching you." },
     { id = "g_default", text = "Hold there. You're not Scourge, so you're welcome to pass, but keep your weapon handy." },
     { id = "g_forsaken", when = { race = "Scourge" }, text = "Forsaken. The Dawn has no quarrel with you, so long as your quarrel is with the Lich King." },
     { id = "g_back", when = { metBefore = true }, text = "Still breathing, or near enough. Good. The line holds a little better with every pair of hands." },
@@ -1041,8 +1041,8 @@ P:NPC {
     third = "{name} spoke with a Wickerman Guardian, one of the Forsaken soldiers who guard the Wicker Man at Hallow's End.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and welcome. Stand by the effigy with me tonight, and we'll watch the Wicker Man burn together." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Keep back from the effigy, and don't touch a torch until the Dark Lady gives the word." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friend returns. Stand by the effigy with me tonight, and we'll watch the Wicker Man burn together." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again? Keep back from the effigy, and don't touch a torch until the Dark Lady gives the word." },
     { id = "g_default", text = "Keep back from the effigy until the burning. The Dark Lady wants it lit properly, not by some fool with a torch." },
     { id = "g_hallows", when = { holiday = "hallowsend" }, text = "Hallow's End, at last. Tonight the Wicker Man burns, and every one of us remembers the day we broke our chains." },
     { id = "g_living", when = { race = "Orc" }, text = "An orc at our festival. Watch and learn what freedom looks like to the dead." },

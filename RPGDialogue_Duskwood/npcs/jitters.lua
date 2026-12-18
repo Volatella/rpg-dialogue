@@ -142,7 +142,7 @@ P:NPC {
           text = "You walk like them, quiet and heel first... please say you're not Brotherhood, please say nobody sent you." },
         { id = "h_sleep", when = { metBefore = true }, text = "I slept two whole hours last night and nobody came for me, and I-I'm almost disappointed... no, no, I'm not, I'm not at all." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior? Oh, thank the Light, a big strong warrior, and you'll not let anything grab me, will you, not with that sword?" },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! You'll see things in the dark, won't you, before they see you, because you're trained for it, and I'm not, and it shows." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You hunters see things in the dark, don't you, before they see you, because you're trained for it, and I'm not, and it shows." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman? Have you any food, please? I'll tell you everything, but food first, because the things in the woods... I keep seeing them." },
       },
       again = {

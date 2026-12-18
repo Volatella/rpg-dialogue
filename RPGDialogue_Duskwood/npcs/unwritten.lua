@@ -490,10 +490,10 @@ P:NPC {
     third = "{name} met Watcher Cutford of the Night Watch on the road toward Twilight Grove.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still in one piece after the grove. The Light keep you, {class}, because you've the nerve I haven't." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Still heading for the grove? Go on, then, and I'll not walk you to the edge." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back, and still in one piece after the grove. The Light keep you, {class}, because you've the nerve I haven't." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Still heading for the grove? Go on, then, and I'll not walk you to the edge." },
     { id = "g_default", text = "Hold, {class}. You're on the grove road, and I'd advise you to turn back unless you've business with the dragons." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still heading for the grove? Light help you." },
+    { id = "g_back", when = { metBefore = true }, text = "Back on the road east, are you? Still heading for the grove? Light help you." },
   },
   start = "hello",
   nodes = {
@@ -980,10 +980,10 @@ P:NPC {
     third = "{name} met Watcher Merant of the Night Watch on the road north of the Rotting Orchard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again! Come to keep me company on the worst post in the Watch? Bless you, {class}, I mean that." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The short straw was bad enough, {class}, without you on top of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, a friendly face! Come to keep me company on the worst post in the Watch? Bless you, {class}, I mean that." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. The short straw was bad enough, {class}, without you on top of it." },
     { id = "g_default", text = "Evening, {class}. Welcome to the worst post in the Watch, which I won fair and square by drawing the short straw." },
-    { id = "g_back", when = { metBefore = true }, text = "You again! Come to keep me company? I'd welcome it." },
+    { id = "g_back", when = { metBefore = true }, text = "Hello again! Come to keep me company? I'd welcome it." },
   },
   start = "hello",
   nodes = {
@@ -1144,10 +1144,10 @@ P:NPC {
     third = "{name} met Watcher Sarys of the Night Watch on the road north of the Rotting Orchard.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You again, and still alive. Good, {class}; I'd taken to watching for you coming up from the orchard." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and still alive. Good, {class}; I'd taken to watching for you coming up from the orchard." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Move along quickly, {class}, and don't expect me to watch your back." },
     { id = "g_default", text = "Move along quickly, {class}, and stay on the road. The orchard's no place to wander." },
-    { id = "g_back", when = { metBefore = true }, text = "You again. Still alive, I see. Good." },
+    { id = "g_back", when = { metBefore = true }, text = "Back from the orchard road? Still alive, I see. Good." },
   },
   start = "hello",
   nodes = {
@@ -1455,7 +1455,7 @@ P:NPC {
   },
   notice = {
     { id = "n_warrior", cat = "kit", when = { class = "WARRIOR" },
-      text = "A warrior. Good, you'll know what to do when it comes, which is more than half this line does." },
+      text = "You've the look of a real soldier. You'll know what to do when it comes, which is more than half this line does." },
   },
   start = "hello",
   nodes = {
@@ -1753,7 +1753,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and nobody followed you, I see. Good. You are one of the few I'd trust to keep our little haunt quiet." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. I'd hoped you'd forgotten the way here, but it seems the dead aren't the only ones who can't stay buried." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back once more. I'd hoped you'd forgotten the way here, but it seems the dead aren't the only ones who can't stay buried." },
     { id = "g_default", text = "Quietly, now. Nobody is supposed to know we're here, and I'd like to keep it that way." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You've wandered somewhere you shouldn't have, living one. Walk away, and we'll both pretend this never happened." },
     { id = "g_back", when = { metBefore = true }, text = "You return. I hope nobody followed you." },
