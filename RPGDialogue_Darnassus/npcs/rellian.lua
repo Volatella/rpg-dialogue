@@ -157,7 +157,7 @@ P:NPC {
     ne_fandral = {
       big = true,
       lines = {
-        { id = "nfd_default", text = "He does, and I hope he is right, and I will keep burning tumors until he is. I owe the Archdruid my place at the Enclave, and I would not say a word against him, but a tree planted without the dragons' blessing may need more help than any of us expected." },
+        { id = "nfd_default", text = "I hope he is right, and I will keep burning tumors until he is. I owe the Archdruid my place at the Enclave, and I would not say a word against him, but a tree planted without the dragons' blessing may need more help than any of us expected." },
       },
       choices = {
         { text = "Then we should tell him plainly, and keep telling him.", next = "BACK", reply = "Denalan does, every season, and gets very little thanks. Perhaps it will sound different from you.", fx = { align = { order = -1 } } },

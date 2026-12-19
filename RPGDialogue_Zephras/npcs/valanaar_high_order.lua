@@ -264,8 +264,8 @@ P:NPC {
         { id = "xg_default", text = "Oh, the type is familiar, and I've used the type, and I've never been sure whose secrets you were really keeping. Tell me now, while it's just the two of us: when the orders quarrelled, whose side were you on?" },
       },
       choices = {
-        { text = "The High Order's, always.", next = "BACK", reply = "Good, that's what I'd hoped. Keep it that way.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "My own. Both orders paid me, and both lied.", next = "BACK", reply = "Honest, at least, and that's rarer than loyalty. I'll be watching you all the same.", fx = { affinity = -2, align = { honor = -1 }, trait = { skeptical = 1 } } },
+        { text = "The High Order's, always.", next = "BACK", reply = "Good, that's what I'd hoped. Long may it last.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "My own. Both orders paid me, and both lied.", next = "BACK", reply = "Honest, at least, and that's rarer than loyalty. I'll be watching you, though.", fx = { affinity = -2, align = { honor = -1 }, trait = { skeptical = 1 } } },
       },
     },
   },
@@ -372,7 +372,7 @@ P:NPC {
     friendship = {
       { id = "fr_1", text = "I do, {name}, and you'd be astonished how few people the Supreme Magister can say that of. Most want something from this chair; you've only ever wanted to help." },
       { id = "fr_2", text = "Yes, a friend, and one I'd trust in my own hall with the wards down. That's rarer on this isle than any windstone." },
-      { id = "fr_horde", when = { faction = "Horde" }, text = "You wear the Horde's colours, and I count you a friend anyway, which I'd have sworn was impossible a year ago. Don't tell the Order I said so." },
+      { id = "fr_horde", when = { faction = "Horde" }, text = "You wear the Horde's colours, and I count you a friend anyway, which I'd have sworn was impossible a year ago. The Order need not hear of it." },
     },
     never_told = {
       { id = "nt_1", text = "I was afraid of the arcane as a child, truly terrified of it, and I joined the Order to prove to myself I wasn't. I'm still not certain I've proved it." },
@@ -621,7 +621,7 @@ P:NPC {
     },
     w8_dng2 = {
       lines = {
-        { id = "w8_dng2_a", text = "I did, and I reorganised the whole workroom twice before I could sleep again. The magisters want it for the ley line studies, and I want to give it to them without anyone going mad, which is proving to be the harder part." },
+        { id = "w8_dng2_a", text = "Me, more's the pity. I reorganised the whole workroom twice before I could sleep again. The magisters want it for the ley line studies, and I want to give it to them without anyone going mad, which is proving to be the harder part." },
       },
       choices = {
         { text = "Get some sleep first.", next = "BACK" },
@@ -866,7 +866,7 @@ P:NPC {
         { text = "A tailor's skill comes from honest hours at the loom.", next = "BACK", reply = "Hours and pricked fingers, yes, and you'll have plenty of both with me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Copy a master's pattern and sell it as your own.", next = "BACK", reply = "People do, and the master always knows, believe me, because I've been that master.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "He was brave to go. Someone had to try for peace.", next = "BACK", reply = "When I pass his empty chair at the hall, I remind myself of it. It helps, a little.", fx = { align = { light = 1 } } },
-        { text = "Talking to Lorthuna was folly, and he paid for it.", next = "BACK", reply = "Perhaps, but don't say it where the Supreme Magister can hear. He sent him, and he hasn't forgiven himself.", fx = { align = { light = -1 } } },
+        { text = "Talking to Lorthuna was folly, and he paid for it.", next = "BACK", reply = "Maybe so, but don't say it where the Supreme Magister can hear. He sent him, and he hasn't forgiven himself.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

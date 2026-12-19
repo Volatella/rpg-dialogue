@@ -99,7 +99,7 @@ P:NPC {
     },
     order = {
       lines = {
-        { id = "or_default", text = "I did, and I found them in ditches and graveyards and burned-out chapels, knights who'd woken dead and couldn't bring themselves to pray. One young man I found sitting at his own grave, a Crusader once, killed by the men he served beside." },
+        { id = "or_default", text = "I found them in ditches and graveyards and burned-out chapels, knights who'd woken dead and couldn't bring themselves to pray. One young man I found sitting at his own grave, a Crusader once, killed by the men he served beside." },
       },
       choices = {
         { text = "A Crusader, among your paladins?", next = "cormack" },
@@ -237,7 +237,7 @@ P:NPC {
     },
     burn = {
       lines = {
-        { id = "bu_default", text = "No, and I've stopped wishing it would. When I was alive the Light came easily and I took it for granted, and now every time it answers it costs me something, so I think I understand it better than I ever did." },
+        { id = "bu_default", text = "Never. I've stopped wishing it would. When I was alive the Light came easily and I took it for granted, and now every time it answers it costs me something, so I think I understand it better than I ever did." },
       },
       choices = {
         { text = "I'll learn to bear it, then.", next = "BACK", fx = { affinity = 1 } },
@@ -570,7 +570,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the pain is worth bearing.", next = "BACK", reply = "I'm glad to hear it from someone else for a change. Some days I need the reminder more than the healing.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A Light that burns you is no friend of yours.", next = "BACK", reply = "Perhaps not, but it's the only friend that ever answered me after I died. I'll take the burning over the silence.", fx = { align = { light = -1 } } },
+        { text = "A Light that burns you is no friend of yours.", next = "BACK", reply = "Maybe it isn't. It's the only friend that ever answered me after I died, though. I'll take the burning over the silence.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -693,7 +693,7 @@ P:NPC {
     },
     w3_ask = {
       lines = {
-        { id = "w3_ask_1", text = "I have, and he said a horse is a horse, dead or not, and walked off whistling. I'll find them nailed to a hoof by morning, and I'll write it in the ledger as \"lost to sentiment,\" which is the only column Ephram ever fills." },
+        { id = "w3_ask_1", text = "Twice. He said a horse is a horse, dead or not, and walked off whistling. I'll find them nailed to a hoof by morning, and I'll write it in the ledger as \"lost to sentiment,\" which is the only column Ephram ever fills." },
       },
       choices = {
         { text = "That's fair accounting. Something else.", next = "BACK" },
@@ -971,7 +971,7 @@ P:NPC {
         { id = "cs_default", text = "Study it? You sound like Hilda. Every scholar who ever studied a necromancer's toy ended up working for the necromancer, and I've no wish to watch it happen again." },
       },
       choices = {
-        { text = "You're right. Some things just need smashing.", next = "BACK", reply = "Some do, and the crystals are one of them. I'll hand you the hammer myself if you'll help me convince Hilda.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You're right. Some things just need smashing.", next = "BACK", reply = "The crystals certainly do. I'll hand you the hammer myself if you'll help me convince Hilda.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Knowing how it works is how we beat it.", next = "BACK", reply = "Hilda says that, word for word, and I suspect she's paying you. Study it from a distance, then, and don't put it in your pack.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1097,7 +1097,7 @@ P:NPC {
       },
     },
     bd_gu_lost = {
-      lines = { { id = "bd_gu_lost_d", text = "Maybe so, and I'd be a fool to wait on him for a rescue. But I knew him when he was nine years old, and I'm not ready to call him an enemy just because he's decided that I'm one." } },
+      lines = { { id = "bd_gu_lost_d", text = "Could be. I'd be a fool to wait on him for a rescue. But I knew him when he was nine years old, and I'm not ready to call him an enemy just because he's decided that I'm one." } },
       choices = {
         { text = "That's more grace than he's shown you.", next = "BACK", reply = "Grace isn't a trade, friend. If it were, I'd have run out long ago.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1293,7 +1293,7 @@ P:NPC {
     hz_pr_for = {
       lines = { { id = "hz_pr_for_l", text = "Not for myself, if that's what you're asking. I pray the trainees stand up when they fall, and that Danitha's knees hold out, and that I never meet a Crusader I knew in life. That last one, I don't think the Light is listening to." } },
       choices = {
-        { text = "I hope it is.", next = "BACK", reply = "So do I, recruit. Don't tell anyone I said so.", fx = { affinity = 1 } },
+        { text = "I hope it is.", next = "BACK", reply = "So do I, recruit. Keep that to yourself.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1354,7 +1354,7 @@ P:NPC {
       },
       choices = {
         { text = "High praise, from you.", next = "w3_praise" },
-        { text = "Does she know you think that?", next = "BACK", reply = "No, and if you tell her, I'll break you like a green colt. Some things a commander doesn't need to hear." },
+        { text = "Does she know you think that?", next = "BACK", reply = "Not a word of it, and if you tell her, I'll break you like a green colt. Some things a commander doesn't need to hear." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1708,7 +1708,7 @@ P:NPC {
         { id = "kf2_default", text = "Hilda the Breaker shouts at the trainees until they stop flinching, and Jorin Croge counts every nail I ask him for. Angus Hammerhand mended my scythe without being asked, though, and Evin Schmidtt saves me the dry corner of the gatehouse when it rains." },
       },
       choices = {
-        { text = "They've made room for you.", next = "BACK", reply = "They have, and I didn't expect it. I suppose people who've been turned away themselves know what a door's worth." },
+        { text = "They've made room for you.", next = "BACK", reply = "I didn't expect it, truly. I suppose people who've been turned away themselves know what a door's worth." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1783,8 +1783,8 @@ P:NPC {
         { id = "wo_default", text = "When some mindless thrall wanders too close. I can kill murlocs all day, but some of the Scourge I've had to destroy were friends of mine, and some were family, and better my hand than some passing adventurer's, though it still stings." },
       },
       choices = {
-        { text = "It's a mercy, Ander. You're giving them rest.", next = "BACK", reply = "I tell myself that every time, and some days it even sounds true. Thank you for saying it, all the same.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They aren't your family any more. They're just corpses.", next = "BACK", reply = "Perhaps, but I knew their faces before the plague, and I can't unknow them. You'll forgive me if I take a moment after each one.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "It's a mercy, Ander. You're giving them rest.", next = "BACK", reply = "I tell myself that every time, and some days it even sounds true. Thank you for saying it, though.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "They aren't your family any more. They're just corpses.", next = "BACK", reply = "Corpses, yes. But I knew their faces before the plague, and I can't unknow them. You'll forgive me if I take a moment after each one.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2014,7 +2014,7 @@ P:NPC {
       },
       choices = {
         { text = "The Forsaken should welcome them. They've earned it.", next = "BACK", reply = "Earned it, aye, and I'll be shouting it in the Gallows' End until someone listens. Falgan's still walking because of them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Caution is wise. The Light burned us once.", next = "BACK", reply = "It did, and I've not forgotten either. But I'll judge these paladins by what they did for Falgan, and that was everything.", fx = { align = { light = -1 } } },
+        { text = "Caution is wise. The Light burned us once.", next = "BACK", reply = "I've not forgotten either. But I'll judge these paladins by what they did for Falgan, and that was everything.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -2052,7 +2052,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and you've wiped your boots without my asking. The old keep likes you, I think, and so do I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and you've wiped your boots without my asking. The old keep likes you, I think, and I'm inclined to agree with it." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back, and in those boots? Wipe them, keep off the north stairs, and try not to track anything in that I'll have to sweep." },
     { id = "g_default", text = "Mind the north stairs; they're older than I am, and I'm dead." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, you again. Wipe your boots, if you would; I've just swept." },
@@ -2256,7 +2256,7 @@ P:NPC {
       lines = { { id = "l_default", text = "It burns, at first, like a fire held too close, and then it steadies, and you remember why you served it in the first place. Some of us never get past the burning, and Hilda says those ones are better off in the ground." } },
       choices = {
         { text = "The Light doesn't turn away from anyone who seeks it.", next = "BACK", reply = "I've come to believe it, and I've the burns to show for the believing.", fx = { align = { light = 1 } } },
-        { text = "Maybe it burns because it wants you gone.", next = "BACK", reply = "Maybe so, but it still comes when I call it, and that's more than the Crusade can say for their own.", fx = { align = { light = -1 } } },
+        { text = "Maybe it burns because it wants you gone.", next = "BACK", reply = "It might. It still comes when I call it, though, and that's more than the Crusade can say for their own.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2273,7 +2273,7 @@ P:NPC {
       },
     },
     life_grain = {
-      lines = { { id = "lg_default", text = "It was, and I stood guard over the granaries while it went out, never knowing what I guarded. Kel'Thuzad's cultists thanked us for our diligence, I remember, and I thanked them back." } },
+      lines = { { id = "lg_default", text = "I stood guard over the granaries while it went out, never knowing what I guarded. Kel'Thuzad's cultists thanked us for our diligence, I remember, and I thanked them back." } },
       choices = {
         { text = "You couldn't have known.", next = "life_fall", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2303,7 +2303,7 @@ P:NPC {
       },
     },
     angus = {
-      lines = { { id = "an_default", text = "He does, and he grumbles about every dent as if we put them there to spite him. Most of our plate is taken off dead Crusaders, so whatever you see shining on these walls was bought with someone else's blood." } },
+      lines = { { id = "an_default", text = "That's Angus, and he grumbles about every dent as if we put them there to spite him. Most of our plate is taken off dead Crusaders, so whatever you see shining on these walls was bought with someone else's blood." } },
       choices = { { text = "Fitting, in its way. Something else.", next = "BACK" } },
     },
     tarn = {
@@ -2315,7 +2315,7 @@ P:NPC {
     },
     tarn_end = {
       big = true,
-      lines = { { id = "te_default", text = "I did, and I buried him, which Hilda says was a waste of an afternoon. He'd been a knight of my own chapter, and I couldn't leave him for the crows, whatever he'd become." } },
+      lines = { { id = "te_default", text = "I did. Then I buried him, which Hilda says was a waste of an afternoon. He'd been a knight of my own chapter, and I couldn't leave him for the crows, whatever he'd become." } },
       choices = {
         { text = "Burying him was right. He was your brother once.", next = "BACK", reply = "I told myself so with every spadeful. Danitha didn't scold me for it, at least.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hilda's right. Traitors don't earn graves.", next = "BACK", reply = "You sound just like her, and maybe she's the wiser of us. I'd still do it again.", fx = { align = { honor = -1 } } },
@@ -2331,7 +2331,7 @@ P:NPC {
     },
     living = {
       big = true,
-      lines = { { id = "lv_default", text = "They would, and some of them did, right before they lit the pyre under me. Tell me honestly, {g:brother|sister}, when you look at me, what do you see?" } },
+      lines = { { id = "lv_default", text = "Some of them did, right before they lit the pyre under me. Tell me honestly, {g:brother|sister}, when you look at me, what do you see?" } },
       choices = {
         { text = "A paladin. The Light answers you, and that settles it.", next = "BACK", reply = "I met few like you in life. Go carefully past the Deathguard; they won't be so generous with you.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "A corpse that the Light hasn't finished with yet.", next = "BACK", reply = "Honest, at least, and I've heard worse said with a torch behind it. Keep your hammer close, then, and I'll keep mine.", fx = { affinity = -1, align = { light = -1 } } },
@@ -2438,7 +2438,7 @@ P:NPC {
       },
     },
     squire_scarlet = {
-      lines = { { id = "ss_default", text = "Yes, and that's the part that frightens me. If he lived, he's likely wearing red now, and one day I'll be on a wall and he'll be at the gate, and neither of us will know the other." } },
+      lines = { { id = "ss_default", text = "That's the part that frightens me. If he lived, he's likely wearing red now, and one day I'll be on a wall and he'll be at the gate, and neither of us will know the other." } },
       choices = {
         { text = "And if you did know him?", next = "squire_stance" },
         { text = "I'd like to talk about something else.", next = "BACK" },

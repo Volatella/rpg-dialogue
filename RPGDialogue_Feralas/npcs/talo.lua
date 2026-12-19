@@ -89,7 +89,7 @@ P:NPC {
     },
     w7_peers3 = {
       lines = {
-        { id = "w7_peers3_l1", text = "Yes, and that is as it should be. The grass grows, and the old grass makes room, and an elder's work is to tell the stories." },
+        { id = "w7_peers3_l1", text = "That is as it should be. The grass grows, and the old grass makes room, and an elder's work is to tell the stories." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },

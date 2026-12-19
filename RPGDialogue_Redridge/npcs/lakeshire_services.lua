@@ -212,7 +212,7 @@ P:NPC {
       },
     },
     q7_erin2 = {
-      lines = { { id = "q7_erin2_l", text = "She did, and I found I'd somehow cut too much of it, so she has enough for a sash as well. Her mother came by after to scold me for spoiling her, and then bought thread for a whole new dress, so I think we're even." } },
+      lines = { { id = "q7_erin2_l", text = "Oh, she did. I found I'd somehow cut too much of it, so she has enough for a sash as well. Her mother came by after to scold me for spoiling her, and then bought thread for a whole new dress, so I think we're even." } },
       choices = {
         { text = "You've a soft heart, Lindsay.", next = "BACK", reply = "Don't tell the watch, dear. They'll all be in asking for ribbon." },
         { text = "Let's talk of something else.", next = "BACK" },
@@ -307,7 +307,7 @@ P:NPC {
     },
 
     far = {
-      lines = { { id = "fa_default", text = "You are, and it's good of you to come so far to help folk you've never met. Take some salt and a spare flint with you, because the hills aren't kind to strangers, and I'd hate to think of you cold." } },
+      lines = { { id = "fa_default", text = "It's good of you to come so far to help folk you've never met. Take some salt and a spare flint with you, because the hills aren't kind to strangers, and I'd hate to think of you cold." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     e3_lunch = {
@@ -371,7 +371,7 @@ P:NPC {
   nodes = {
     dd_crystal_g = {
       lines = {
-        { id = "dd_crystal_g_a", text = "You did, and I'll not have you thinking that's a small thing, because a soldier on an empty stomach makes mistakes. Breanna feeds the whole garrison on scraps, and a good pot of goulash is worth three swords on the wall." },
+        { id = "dd_crystal_g_a", text = "I heard, and I'll not have you thinking that's a small thing, because a soldier on an empty stomach makes mistakes. Breanna feeds the whole garrison on scraps, and a good pot of goulash is worth three swords on the wall." },
       },
       choices = {
         { text = "A good stew takes its time, and there's no rushing it.", next = "BACK", reply = "Finally, someone who understands! Hours on the fire, and not a minute less.", fx = { align = { honor = 1 } } }, -- dp_stance

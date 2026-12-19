@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Hello, friend. Dadanga's glad to see you, I can tell, and so am I. Come and say hello to her." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hello. Stash the torch, please, and stay back a little. Dadanga's wary of you, and she's often right." },
     { id = "g_default", text = "Hello there. If you're carrying a lit torch, stash it, please; Dadanga dislikes smoke." },
-    { id = "g_fed", when = { questDone = TODO_QUEST("Dadanga is Hungry!") }, text = "Dadanga's been watching the path for you since you fed her. She remembers kindness, and so do I." },
+    { id = "g_fed", when = { questDone = TODO_QUEST("Dadanga is Hungry!") }, text = "Dadanga's been watching the path for you since you fed her. She remembers kindness, and I'm no different." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away}, and Dadanga's put on a little weight while you were away. Don't tell her I said so." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "The camp's taken a shine to you. That's good; out here, friends are the only shelter worth having." },
   },
@@ -117,7 +117,7 @@ P:NPC {
       },
     },
     smoke = {
-      lines = { { id = "s_default", text = "There's fire in the ground here, and the mountain to the south smokes day and night, and she's never got used to it. A torch near her face and she'll sulk for a week." } },
+      lines = { { id = "s_default", text = "There's fire in the ground here, and the mountain to the south smokes day and night, and she's never got used to it. A torch near her face and she'll sulk for days." } },
       choices = {
         { text = "She sounds like she has opinions.", next = "smoke_op" },
         { text = "I had something else on my mind.", next = "BACK" },

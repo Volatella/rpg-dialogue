@@ -1012,7 +1012,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, ye're back, an' wi' clean bandages this time, I'd wager. Sit down; it's always a pleasure teachin' ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "I'll teach ye tae bind a wound, for I'd let nobody bleed for want o' learnin'. That's as far as my kindness goes today." },
     { id = "g_default", text = "Sit down if ye're bleedin', an' stand if ye're no'. Which is it?" },
-    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. Good, keep it that way." },
+    { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see. Good, an' mind it stays that way." },
   },
 
   notice = {

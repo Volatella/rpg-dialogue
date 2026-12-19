@@ -115,7 +115,7 @@ P:Rumors {
   lines = {
     { id = "gryphons", when = { faction = "Alliance" }, text = "The Wildhammer at Aerie Peak lost two more gryphons to the trolls. They took it hard; a Wildhammer would sooner lose a brother than a gryphon." },
     { id = "revantusk", when = { faction = "Horde" }, text = "The Revantusk tribe has thrown in with the Horde, and they're glad of the help. The other trolls of the Hinterlands are less glad." },
-    { id = "jintha", when = { minLevel = 45 }, text = "The Vilebranch are doing something up at Jintha'Alor, something with blood and old gods. The drums haven't stopped for a week." },
+    { id = "jintha", when = { minLevel = 45 }, text = "The Vilebranch are doing something up at Jintha'Alor, something with blood and old gods. The drums haven't stopped in days." },
     { id = "tree", text = "There's a great tree deep in the forest where the dragons sleep, they say. Green ones, sleeping, and dreaming bad dreams." },
   },
 }

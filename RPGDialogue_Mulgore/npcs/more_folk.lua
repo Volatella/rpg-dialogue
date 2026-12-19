@@ -20,7 +20,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Bloodhoof is glad to see you again, friend. Rest a while; I'll keep watch for both of us." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, Bloodhoof sees you again. I'll be watching to see that you keep the peace here, as every visitor must." },
     { id = "g_hi", text = "Peace, traveller. If you are lost, I can point the way; if you are trouble, I can point the way out." },
-    { id = "g_back", when = { metBefore = true }, text = "You are back in Bloodhoof. The village is quiet today, and I mean to keep it that way." },
+    { id = "g_back", when = { metBefore = true }, text = "You are back in Bloodhoof. The village is quiet today, and I would see it stay so." },
     { id = "g_malah", when = { questActive = TODO_QUEST("Longwalker Malah") }, text = "Have you found Longwalker Malah yet? A longwalker never stays long in one place, so do not dawdle." },
     { id = "g_enemy", when = { questDone = TODO_QUEST("Our Ancient Enemy") }, text = "Word of what you did has reached every fire in Bloodhoof. The braves speak your name with respect now." },
   },
@@ -107,7 +107,7 @@ P:NPC {
     },
     w7_night2 = {
       lines = {
-        { id = "w7_night2_l1", text = "He does, and I think the High Chieftain did the same when he was young. A leader who has stood a cold watch will not send his braves to stand one lightly." },
+        { id = "w7_night2_l1", text = "Every night. I think the High Chieftain did the same when he was young. A leader who has stood a cold watch will not send his braves to stand one lightly." },
         { id = "w7_night2_l2", when = { class = "WARRIOR" }, text = "He does. You will know, as a warrior, what it means when a chieftain's son stands in the cold with you. I would follow him into the Barrens for that alone." },
       },
       choices = {
@@ -350,7 +350,7 @@ P:NPC {
       lines = { { id = "lf2_default", text = "It is cruel if you waste it, and merciful if it ends the hunt before the beast can suffer worse at your clumsy hands. The young always think the sting is the cruel part, and the old know it is the second arrow, the one that misses." } },
       choices = {
         { text = "Then I'll practise until I never need the second arrow.", next = "l_road", reply = "Good. That is what I wanted to hear, and I will hold you to it at the butts tomorrow.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A hunt is a hunt. I'll use whatever brings it down.", next = "l_road", reply = "You will, and so do I, when I must. Only remember the beast felt every arrow.", fx = { align = { light = -1 } } },
+        { text = "A hunt is a hunt. I'll use whatever brings it down.", next = "l_road", reply = "So do I, when I must. Only remember the beast felt every arrow.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "l_road" },
       },
     },
@@ -964,7 +964,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "I learn as much from the questions as you do from the answers, friend." },
         { id = "h_again", text = "Talk is welcome here. What more would you know?" },
-        { id = "h_again2", text = "Elements are patient, and so am I." },
+        { id = "h_again2", text = "Elements are patient, and the Ring teaches us to match them." },
       },
       choices = {
         { text = "What is the Earthen Ring?", next = "ring" },
@@ -1024,7 +1024,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "They are shamans, as we are, and they owe a debt to the spirits of the wind. The tauren opened Mulgore to them, and the Ring opened its counsel; some say we welcome strangers too easily, but I say the elements made the choice before we did." } },
       choices = {
         { text = "Welcoming them was right. The elements chose.", next = "BACK", reply = "I believe so. You'll find them good neighbours, if a little strange.", fx = { align = { light = 1 } } },
-        { text = "Strangers should earn trust, not be handed it.", next = "BACK", reply = "Perhaps, and they are earning it, day by day. Watch them, and judge for yourself.", fx = { align = { light = -1 } } },
+        { text = "Strangers should earn trust, not be handed it.", next = "BACK", reply = "They are earning it, day by day. Watch them, and judge for yourself.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1408,7 +1408,7 @@ P:NPC {
     },
     wells = {
       lines = {
-        { id = "wells_d", text = "They have, and the water spirits in them are sickened and frightened. Mull Thunderhorn makes cleansing totems for each one, and I have blessed a few of them myself, though the credit is his." },
+        { id = "wells_d", text = "The water spirits in them are sickened and frightened. Mull Thunderhorn makes cleansing totems for each one, and I have blessed a few of them myself, though the credit is his." },
       },
       choices = {
         { text = "Who fouled them?", next = "wells_who" },
@@ -1786,7 +1786,7 @@ P:NPC {
     },
     old = {
       lines = {
-        { id = "old_d", text = "We have, and we honoured the beast by making the hide last. When I was young, a brave's first vest was buried with him, and you could read his whole life in the patches." },
+        { id = "old_d", text = "Since the first herds. We honoured the beast by making the hide last. When I was young, a brave's first vest was buried with him, and you could read his whole life in the patches." },
       },
       choices = {
         { text = "That's worth keeping alive.", next = "BACK", fx = { affinity = 1 } },
@@ -2424,7 +2424,7 @@ P:NPC {
     },
     w7_forge3 = {
       lines = {
-        { id = "w7_forge3_l1", text = "We do, and we learn from orcs and trolls too. The Horde is a forge of many fires, and a smith who only knows one is a poor smith." },
+        { id = "w7_forge3_l1", text = "Of course, and from orcs and trolls besides. The Horde is a forge of many fires, and a smith who only knows one is a poor smith." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -3465,7 +3465,7 @@ P:NPC {
     third = "{name} met Vira Younghoof, the bandage trainer in Bloodhoof Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Stand still, friend, let me look. Good. You've been looking after yourself, and I'm glad of it." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Stand still, friend, let me look. Good. You've been looking after yourself, and that makes my work lighter." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Stand still. Good, nothing is bleeding. I'll teach you, but I'd rather you stopped needing patching." },
     { id = "g_hi", text = "Stand still a moment and let me look at you. Good, nothing is bleeding, so now you may tell me why you have come." },
     { id = "g_back", when = { metBefore = true }, text = "Walking evenly, I see. Either you have been careful, or you have been binding your own wounds as I showed you." },

@@ -354,7 +354,7 @@ P:NPC {
   nodes = {
     x3_mirelle = {
       lines = {
-        { id = "x3_mirelle_1", text = "She does, and she puts a mace through it, and she's the only critic I've ever had who's honest with a mace instead of her mouth. My pieces come back with a dent where others' break, so I've decided to take that as a compliment, though she'd never say it out loud." },
+        { id = "x3_mirelle_1", text = "She hangs it up and puts a mace through it, and she's the only critic I've ever had who's honest with a mace instead of her mouth. My pieces come back with a dent where others' break, so I've decided to take that as a compliment, though she'd never say it out loud." },
       },
       choices = {
         { text = "Has any of yours ever failed?", next = "x3_mirelle2" },
@@ -390,7 +390,7 @@ P:NPC {
     },
     w3_engrave = {
       lines = {
-        { id = "w3_engrave_1", text = "No, and it used to be covered in it, lilies and lions for the Silver Hand, and a little hammer hidden in every piece where only the wearer would find it. I stopped when I came back, because I couldn't remember why anyone would bother." },
+        { id = "w3_engrave_1", text = "None now, though it used to be covered in it, lilies and lions for the Silver Hand, and a little hammer hidden in every piece where only the wearer would find it. I stopped when I came back, because I couldn't remember why anyone would bother." },
       },
       choices = {
         { text = "Engrave something just for yourself.", next = "w3_self" },

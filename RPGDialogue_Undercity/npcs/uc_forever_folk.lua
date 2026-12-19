@@ -738,8 +738,8 @@ P:NPC {
     master = {
       lines = { { id = "ma_default", text = "Old Archmage Tervosh's circle, for a term, before he went off across the sea with Lady Proudmoore, and then a succession of tutors who all taught frost as if fire were a personal failing. Who has you now, Kaelystia or Pierce?" } },
       choices = {
-        { text = "Kaelystia. She's exacting.", next = "BACK", reply = "She is, and she's right nearly every time, which is the tiresome part. Learn her wards and you'll outlive me." },
-        { text = "Pierce. He talks more than he teaches.", next = "BACK", reply = "He does, but listen to the talk. Half of what I know about the Scarlets' priests came out of his grumbling." },
+        { text = "Kaelystia. She's exacting.", next = "BACK", reply = "She's right nearly every time, which is the tiresome part. Learn her wards and you'll outlive me." },
+        { text = "Pierce. He talks more than he teaches.", next = "BACK", reply = "Listen to the talk. Half of what I know about the Scarlets' priests came out of his grumbling." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -857,7 +857,7 @@ P:NPC {
       },
     },
     power_after = {
-      lines = { { id = "pa_default", text = "So you have a view. Take it to Faith, she collects them, and she'll argue with it for a week." } },
+      lines = { { id = "pa_default", text = "So you have a view. Take it to Faith, she collects them, and she'll argue with it until it begs for mercy." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
@@ -1449,7 +1449,7 @@ P:NPC {
       lines = { { id = "a_default", text = "Our glorious commander allied with the Banshee Queen, Sylvanas Windrunner, to purge the undead filth from our homeland. I haven't heard from him since, and so I await his return, dutifully, as a soldier should." } },
       choices = {
         { text = "Trusting the Banshee Queen was a mistake.", next = "BACK", reply = "Mind your tongue! The Grand Marshal knew exactly what he was doing, and he'd have had her head the moment the war was won.", fx = { align = { order = -1 } } },
-        { text = "Then your loyalty does you credit, Captain.", next = "BACK", reply = "It does, and I'll thank you to remember it when you report back to your own commander.", fx = { align = { order = 1 } } },
+        { text = "Then your loyalty does you credit, Captain.", next = "BACK", reply = "I'll thank you to remember it when you report back to your own commander.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -568,10 +568,10 @@ P:NPC {
       },
     },
     sentinels = {
-      lines = { { id = "se_default", text = "They don't, and I can't say I blame them, given what the Horde's lumber camps have done to Ashenvale. They watch my wagons like hawks, and I let them, because a trader with nothing to hide sleeps better." } },
+      lines = { { id = "se_default", text = "Not a bit, and I can't say I blame them, given what the Horde's lumber camps have done to Ashenvale. They watch my wagons like hawks, and I let them, because a trader with nothing to hide sleeps better." } },
       choices = {
         { text = "They're right to guard their forests closely.", next = "BACK", reply = "I'd guard mine the same way if I had any.", fx = { align = { order = 1 } } },
-        { text = "Trade shouldn't need a Sentinel's blessing.", next = "BACK", reply = "Maybe not, but out here it gets one anyway, love, so I smile and pay the toll.", fx = { align = { order = -1 } } },
+        { text = "Trade shouldn't need a Sentinel's blessing.", next = "BACK", reply = "Out here it gets one anyway, love, so I smile and pay the toll.", fx = { align = { order = -1 } } },
       },
     },
     letters = {
@@ -1258,7 +1258,7 @@ P:NPC {
   start = "hello",
   nodes = {
     hello = {
-      lines = { { id = "h_default", text = "Thread and dye for the outpost come from me, and I tend the moonwell when the others are on patrol. It is quiet work, and I am glad of it." } },
+      lines = { { id = "h_default", text = "Thread and dye for the outpost come from me, and I tend the moonwell when the others are on patrol. It is quiet work, and I would not trade it." } },
       again = { { id = "h_again", text = "Softly, if you would, traveller; the moonwell is still, and I like to keep it so." } },
       choices = {
         { text = "Tending the moonwell is sacred work.", next = "BACK", reply = "It is. Thank you for honouring it.", fx = { align = { light = 1 } } },

@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "hd_default", text = "Far, and not far at all. When I lived, there was no Hold, only the sands and our watchtowers. Now the druids have built walls where the Sentinels once stood, and I find I am glad of them. They watch the Scarab Wall as we did, and with less hope of being left in peace." } },
       choices = {
         { text = "What lies behind the Scarab Wall?", next = "hold2" },
-        { text = "The Circle seems determined to stay.", next = "BACK", reply = "They are, and I think they know something they have not told the rest of us." },
+        { text = "The Circle seems determined to stay.", next = "BACK", reply = "I think they know something they have not told the rest of us." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

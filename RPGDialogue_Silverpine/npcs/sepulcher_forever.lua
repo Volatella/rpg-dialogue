@@ -293,7 +293,7 @@ P:NPC {
         { id = "qu_default", text = "She freed us from the Scourge, and without her I'd be shambling through the ruins myself, perhaps past my own son's bones without knowing them. Some say she uses us, and perhaps she does, but I'd rather be used by someone who let me grieve. Do you serve her gladly?" },
       },
       choices = {
-        { text = "Gladly. She gave us back ourselves.", next = "BACK", reply = "She did, and every one of us owes her that. You'll find no argument from me.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Gladly. She gave us back ourselves.", next = "BACK", reply = "Every one of us owes her that. You'll find no argument from me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I serve myself first, and her when it suits.", next = "BACK", reply = "Careful, friend. The Dark Lady has long ears, and she remembers who serves her only when it suits.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

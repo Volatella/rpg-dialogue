@@ -55,7 +55,7 @@ P:NPC {
       },
       choices = {
         { text = "Sound advice for anyone walking that road.", next = "BACK" },
-        { text = "Some would rather fly than bargain with furbolgs.", next = "BACK", reply = "Many would, and that is why the Circle keeps riders like me. Still, the walk teaches things the sky does not." },
+        { text = "Some would rather fly than bargain with furbolgs.", next = "BACK", reply = "That is why the Circle keeps riders like me. Still, the walk teaches things the sky does not." },
       },
     },
 

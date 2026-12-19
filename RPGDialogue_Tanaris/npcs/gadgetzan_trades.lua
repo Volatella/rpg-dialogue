@@ -271,7 +271,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "They bear it badly, and quietly, which is worse. A raptor that stops complaining is a raptor that needs a bucket thrown over it, and the Water Company charges me for every bucket." } },
       choices = {
-        { text = "Then pay it. A keeper's beasts come before his purse.", next = "BACK", reply = "You talk like my conscience, friend, and my conscience is very expensive, but the buckets get thrown all the same.", fx = { align = { honor = 1 } } },
+        { text = "Then pay it. A keeper's beasts come before his purse.", next = "BACK", reply = "You talk like my conscience, friend, and my conscience is very expensive, but the buckets get thrown anyway.", fx = { align = { honor = 1 } } },
         { text = "Ration their water. They'll toughen up soon enough.", next = "BACK", reply = "Toughen up? Pal, out here they dry up, and a dried-up raptor is just a very angry bag of bones, so the buckets keep coming.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

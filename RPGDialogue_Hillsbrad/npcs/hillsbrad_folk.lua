@@ -228,7 +228,7 @@ P:NPC {
       },
     },
     tm_ap_brew = {
-      lines = { { id = "tm_ap_brew_d", text = "No, and I'd thank you not to find out on my account. I've seen them buy rats by the cage, and I've seen the cages come back empty and the rats not come back at all. That's all a stable master needs to know." } },
+      lines = { { id = "tm_ap_brew_d", text = "Haven't the faintest, and I'd thank you not to find out on my account. I've seen them buy rats by the cage, and I've seen the cages come back empty and the rats not come back at all. That's all a stable master needs to know." } },
       choices = {
         { text = "I'll keep my distance, then.", next = "BACK", reply = "Wise of you. Keep your animal's distance too, if you'd be so kind.", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Theodore.", next = "BACK" },
@@ -424,7 +424,7 @@ P:NPC {
       },
     },
     x7_krusk2 = {
-      lines = { { id = "x7_krusk2_l", text = "He does, and he did not, and I tell him so each morning while I sharpen. He listens to the stone more than to me, but by the time the edge is done his shoulders have come down a little." } },
+      lines = { { id = "x7_krusk2_l", text = "He feels it, but he did not, and I tell him so each morning while I sharpen. He listens to the stone more than to me, but by the time the edge is done his shoulders have come down a little." } },
       choices = {
         { text = "That's a good thing you do for him.", next = "BACK", reply = "It is only sharpening. The rest he does himself." },
         { text = "Let me ask you about something else, Ott.", next = "BACK" },
@@ -747,7 +747,7 @@ P:NPC {
           text = "You fell, didn't you? I can always tell, because folk who've fallen to their deaths look up at my gryphons afterwards with a sort of wounded envy." },
       },
       again = {
-        { id = "h_again", text = "Anything else before I send you up? The birds get restless if they're kept waiting, and so do I." },
+        { id = "h_again", text = "Anything else before I send you up? The birds get restless if they're kept waiting, and I'm not much better." },
       },
       choices = {
         { text = "I need a flight.", next = "BUSINESS" },

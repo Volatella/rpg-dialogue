@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A cat got in once, and the guards chased it for an hour before it turned out to be only a cat. I've had the bars narrowed since, so I watch every animal in the hall." } },
       choices = {
         { text = "Watch away. A bank should guard against every shape.", next = "BACK", reply = "Then we're agreed. The bars stay narrow.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "You'll never guard against everything, Olivia, so don't try.", next = "BACK", reply = "Perhaps not, but I'll try anyway. It's what we're paid for.", fx = { align = { order = -1 } } },
+        { text = "You'll never guard against everything, Olivia, so don't try.", next = "BACK", reply = "I'll try anyway. It's what we're paid for.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Good stonework, mostly. The vaults were built by the same stonemasons who built the walls, and they did a very good job before the crown stopped paying them. I do sometimes wonder whether any of them still remember the plans." } },
       choices = {
         { text = "The crown should have paid them. That was dishonourable.", next = "BACK", reply = "Dishonourable, and the masons built the vault anyway. I think of them every morning.", fx = { align = { honor = 1 } } },
-        { text = "The crown pays what it can. Masons are masons.", next = "BACK", reply = "Perhaps, but they built very good vaults. I'd have paid them.", fx = { align = { honor = -1 } } },
+        { text = "The crown pays what it can. Masons are masons.", next = "BACK", reply = "They built very good vaults. I'd have paid them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -103,8 +103,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I couldn't possibly say, but I'll tell you it's very old and very carefully wrapped. Nothing's ever been stolen from the Bank of Stormwind, and I'll not test that with anything holy." } },
       choices = {
-        { text = "Holy things belong in the Cathedral, not a vault.", next = "BACK", reply = "Perhaps, but the Cathedral asked us to keep it. I'll not argue with the Archbishop.", fx = { align = { light = 1 } } },
-        { text = "A vault's safer than any altar. The Church chose well.", next = "BACK", reply = "They did, and we'll keep it safe. Nothing's ever been stolen.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Holy things belong in the Cathedral, not a vault.", next = "BACK", reply = "The Cathedral asked us to keep it, friend. I'll not argue with the Archbishop.", fx = { align = { light = 1 } } },
+        { text = "A vault's safer than any altar. The Church chose well.", next = "BACK", reply = "We'll keep it safe. Nothing's ever been stolen.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -113,7 +113,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Tried, yes, and failed every time, though I'll not tell you how. Nothing's ever been stolen from the Bank of Stormwind, and I'd like to keep saying that until I retire." } },
       choices = {
         { text = "The law protects honest folk's savings. Good.", next = "BACK", reply = "The law and our vault both. Not a single copper has gone missing on my watch.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Any lock can be picked. You're trusting luck, Olivia.", next = "BACK", reply = "Perhaps, but they've tried, and failed. I'll trust the stonemasons.", fx = { align = { order = -1 } } },
+        { text = "Any lock can be picked. You're trusting luck, Olivia.", next = "BACK", reply = "Plenty have tried, and failed. I'll trust the stonemasons.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -218,7 +218,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Everyone's fears, counted out in gold and silver. A shaman's deposit would be interesting, though I'd wager your spirits don't use coin." } },
       choices = {
         { text = "A careful bank keeps a careful kingdom, Newton.", next = "BACK", reply = "This one I'll guard very carefully, I assure you. Thank you.", fx = { align = { order = 1 } } },
-        { text = "Hoarding coin out of fear? That's no way to live, Newton.", next = "BACK", reply = "Perhaps, but fear keeps my vault full. I'll not argue with it.", fx = { align = { order = -1 } } },
+        { text = "Hoarding coin out of fear? That's no way to live, Newton.", next = "BACK", reply = "True enough. Fear keeps my vault full. I'll not argue with it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -229,7 +229,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll treat those boxes with respect, Newton.", next = "BACK", reply = "Appreciated. They're the last of Dalaran in this city, some of them.", fx = { align = { light = 1 } } },
-        { text = "Dalaran's gone. Those things should be studied, not mourned.", next = "BACK", reply = "Perhaps, but not by me. The owners might come back.", fx = { align = { light = -1 } } },
+        { text = "Dalaran's gone. Those things should be studied, not mourned.", next = "BACK", reply = "Not by me. The owners might come back.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Newton.", next = "BACK" },
       },
     },
@@ -258,8 +258,8 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A gentleman from the Mage Quarter tried to deposit a bound box that scratched at night, and we gave it back the next morning. I hope you're not thinking of anything like that, because your demon has been looking at the vault door since you arrived, and I'd rather not hear what scratches back." },
       },
       choices = {
-        { text = "You were right to refuse it. Some things don't belong here.", next = "BACK", reply = "We were, and I'm still glad of it. The night clerk didn't sleep for a week.", fx = { align = { light = 1 } } },
-        { text = "A scratching box is harmless if it's bound properly.", next = "BACK", reply = "Perhaps, but I'd rather not find out. Our vault is for things that stay still.", fx = { align = { light = -1 } } },
+        { text = "You were right to refuse it. Some things don't belong here.", next = "BACK", reply = "I'm still glad of it. The night clerk didn't sleep for days.", fx = { align = { light = 1 } } },
+        { text = "A scratching box is harmless if it's bound properly.", next = "BACK", reply = "I'd rather not find out. Our vault is for things that stay still.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -477,7 +477,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Some of them, about the sick they've healed and the dead they've buried, and some just stand there quietly, which tells its own story. I listen either way, because I think everyone should have somebody at the door." } },
       choices = {
         { text = "Sometimes an ear does more than a bandage, John.", next = "BACK", reply = "Sometimes. I'm glad to be the ear, when it's needed.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some stories are better left untold, John.", next = "BACK", reply = "Some are, and I'll not ask for them. I'll just listen.", fx = { align = { light = -1 } } },
+        { text = "Some stories are better left untold, John.", next = "BACK", reply = "I'll not ask for them. I'll just listen.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -619,7 +619,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Always, and sometimes better than they deserve, because buyers see a glow and stop asking questions. I warn them when I can, but an auctioneer can only call what's put in front of him." } },
       choices = {
-        { text = "Then sellers should be honest about their glow.", next = "BACK", reply = "They should, and some are. I warn the buyers when I can.", fx = { align = { honor = 1 } } },
+        { text = "Then sellers should be honest about their glow.", next = "BACK", reply = "Some are. I warn the buyers when I can.", fx = { align = { honor = 1 } } },
         { text = "If buyers don't ask, that's their own fault.", next = "BACK", reply = "Mostly. Buyer beware, my friend, that's the oldest rule.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -661,7 +661,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Better at auction than in a back alley, where anyone might take them. I keep the bidding honest and the deposits fair, and I like to think the Light approves of a well-run sale." } },
       choices = {
-        { text = "Holy things shouldn't be sold at all, Chilton.", next = "BACK", reply = "Perhaps not, but they'd be sold somewhere. Better here, with rules.", fx = { align = { light = 1 } } },
+        { text = "Holy things shouldn't be sold at all, Chilton.", next = "BACK", reply = "They'd be sold somewhere. Better here, with rules.", fx = { align = { light = 1 } } },
         { text = "A fair sale is fair, whatever's being sold.", next = "BACK", reply = "Exactly so. The Light approves of fair dealing, I'm sure.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -761,7 +761,7 @@ P:NPC {
     third = "{name} met Auctioneer Fitch, the careful keeper of the auction house's book.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. Your name in the book has always been honest, and I'm glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, welcome back. Your name in the book has always been honest, which is more than I can say for most." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Your name is in the book, and so are a few notes in the margin, so let's be careful today." },
     { id = "g_default", text = "Good day. If you'll give me your name for the book, we can begin." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, I have you in the book already. Welcome back." },
@@ -851,7 +851,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I trust the book, and the book trusts no one. That's why it works, and why the Silver Hand's name goes in the same as a goblin's." } },
       choices = {
         { text = "The rules should be the same for everyone. Good.", next = "BACK", reply = "Exactly. The book doesn't care who you are.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A paladin's word should be enough, Fitch.", next = "BACK", reply = "Perhaps, but the book needs ink, not words. I'll write it down anyway.", fx = { align = { order = -1 } } },
+        { text = "A paladin's word should be enough, Fitch.", next = "BACK", reply = "The book needs ink, not words. I'll write it down anyway.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -912,7 +912,7 @@ P:NPC {
       lines = { { id = "c2_default", text = "They are barred from the hall and their names go to the guard, and in a city this size, word gets round. A merchant who can't sell in Stormwind soon has to try his luck in Booty Bay." } },
       choices = {
         { text = "Good. Cheats deserve no second chance.", next = "BACK", reply = "They get none here. The book remembers.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
-        { text = "Everyone deserves a second chance, even a swindler.", next = "BACK", reply = "Perhaps, but not in my hall. They can try in Ironforge.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
+        { text = "Everyone deserves a second chance, even a swindler.", next = "BACK", reply = "Not in my hall. They can try in Ironforge.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1121,7 +1121,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "That you're here to judge them for selling wolf pelts, mostly, and some of them hide their stock under the counter. The rest double their prices, because they think you'll pay anything to set a beast free." } },
       choices = {
-        { text = "Then the ones doubling prices should be reported to the house.", next = "BACK", reply = "They should, and I've reported a few. The house is watching.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then the ones doubling prices should be reported to the house.", next = "BACK", reply = "I've reported a few. The house is watching.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them think what they like. I'll bid however I please.", next = "BACK", reply = "Bid away, love. The house doesn't mind, so long as you pay.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1281,7 +1281,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It promises loyalty, to each other and to the crown. A shaman's guild would be unusual, but promises are promises." } },
       choices = {
-        { text = "Promises made before the crown should be kept, Aldwin.", next = "BACK", reply = "They should, and they are, in this office. Sign here.", fx = { align = { order = 1 } } },
+        { text = "Promises made before the crown should be kept, Aldwin.", next = "BACK", reply = "In this office, they are. Sign here.", fx = { align = { order = 1 } } },
         { text = "Charters are paperwork. Loyalty is earned.", next = "BACK", reply = "Paperwork is how loyalty is recorded, friend. Sign anyway.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1293,7 +1293,7 @@ P:NPC {
       },
       choices = {
         { text = "Ink and law, then. I'll sign it properly.", next = "BACK", reply = "Splendid. Ink and law will serve you well.", fx = { align = { order = 1 } } },
-        { text = "An enchanted charter would keep out traitors, Aldwin.", next = "BACK", reply = "Perhaps, but the crown doesn't recognise enchanted ink. Ink and law it is.", fx = { align = { order = -1 } } },
+        { text = "An enchanted charter would keep out traitors, Aldwin.", next = "BACK", reply = "The crown doesn't recognise enchanted ink. Ink and law it is.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Aldwin.", next = "BACK" },
       },
     },
@@ -1310,7 +1310,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Twice this year, and they always want crests with no animals, no colours and nothing anyone could recognise. I design them anyway, and I sign them properly, because a charter's a charter whoever holds it." } },
       choices = {
-        { text = "A charter should be honest about who signs it.", next = "BACK", reply = "It should, and I sign every one of them myself. That's my honesty.", fx = { align = { order = 1 } } },
+        { text = "A charter should be honest about who signs it.", next = "BACK", reply = "I sign every one of them myself. That's my honesty.", fx = { align = { order = 1 } } },
         { text = "A crest nobody recognises is a sensible crest.", next = "BACK", reply = "Sensible indeed, and I'll design it with pleasure. Nobody will have the faintest idea.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1468,7 +1468,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It tells me everything. A steady stance is steady faith. Your spirits would agree, I think." } },
       choices = {
-        { text = "A weapon is mastered by patient practice, not by tricks.", next = "BACK", reply = "Yes, and patience is the first weapon I teach anyone.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A weapon is mastered by patient practice, not by tricks.", next = "BACK", reply = "Patience is the first weapon I teach anyone.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Throw sand in his eyes; a win is a win.", next = "BACK", reply = "And the next opponent will have sand of his own, and you will have learned nothing.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Steady feet, steady faith. I'll keep that close.", next = "BACK", reply = "Good. Your spirits and your feet will thank you.", fx = { align = { honor = 1 } } },
         { text = "Faith's for priests. I'll fight my own way.", next = "BACK", reply = "Then fight your own way, and fall your own way. I will still be here.", fx = { align = { honor = -1 } } },
@@ -1692,7 +1692,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "He talks about nothing else, and I love him for it, but swords don't sell themselves, and I'm fond of having a roof. Still, he's right: not one sword we've sold has come back because it was badly made." } },
       choices = {
-        { text = "A craftsman who cares is worth listening to.", next = "BACK", reply = "He is, and I'll tell him you said so. He'll be insufferable for a week.", fx = { align = { order = 1 } } },
+        { text = "A craftsman who cares is worth listening to.", next = "BACK", reply = "I'll tell him you said so. He'll be insufferable till the next market day.", fx = { align = { order = 1 } } },
         { text = "Just tell me the price. I don't need a lecture.", next = "BACK", reply = "Right you are. Twelve silver, and I'll spare you the lecture.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1970,7 +1970,7 @@ P:NPC {
       },
     },
     stock2 = {
-      lines = { { id = "s2_default", text = "I could, and I'd sell cheaper glass that cracks in an alchemist's hand. Morgan won't have it in the shop, and frankly, neither will I." } },
+      lines = { { id = "s2_default", text = "I'd only sell cheaper glass that cracks in an alchemist's hand. Morgan won't have it in the shop, and frankly, neither will I." } },
       choices = {
         { text = "I'd rather pay more once than buy the same thing twice.", next = "BACK", reply = "Sensible, and the cheapest in the end. Thank you.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Most buyers would never know the difference.", next = "BACK", reply = "They'd know when it cracked. I'll keep it good.", fx = { align = { honor = -1 }, affinity = -1 } },
@@ -2031,7 +2031,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A paladin once saw what one of yours had bought and followed him all the way to the Mage Quarter, and I lost both customers. Plain paper keeps the peace, but it won't hide that thing at your heel, so I'd ask you to send it off before you leave with your parcel." },
       },
       choices = {
-        { text = "The paladin was only doing his duty, Kyra.", next = "BACK", reply = "He was, and he cost me two customers doing it. Plain paper it is.", fx = { align = { light = 1 } } },
+        { text = "The paladin was only doing his duty, Kyra.", next = "BACK", reply = "He cost me two customers doing it. Plain paper it is.", fx = { align = { light = 1 } } },
         { text = "Plain paper's wise. Paladins should mind their own business.", next = "BACK", reply = "Exactly. I keep my customers, and the paladins keep their peace.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2050,7 +2050,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Only for someone else, usually a mage they're travelling with who's forgotten to stock up. I always tell them to make the mage carry it, because a warrior's pack is full enough." } },
       choices = {
         { text = "I'll carry what my companions need. That's teamwork.", next = "BACK", reply = "Good thinking. Your mage will thank you.", fx = { align = { honor = 1 } } },
-        { text = "The mage can carry their own reagents.", next = "BACK", reply = "They should, but they never do. You'll end up carrying it anyway.", fx = { align = { honor = -1 } } },
+        { text = "The mage can carry their own reagents.", next = "BACK", reply = "They never do, though. You'll end up carrying it anyway.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

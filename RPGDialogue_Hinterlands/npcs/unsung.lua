@@ -121,7 +121,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Ye'll fly, {g:lad|lass}, for ye're Alliance an' that's the rule, but the birds'll smell what ye've been handlin', so dinnae expect a smooth ride." },
       },
       again = {
-        { id = "h_again", text = "Anythin' else? The birds are restless, and so am I." },
+        { id = "h_again", text = "Anythin' else? The birds are restless, and I'm not much better." },
         { id = "h_again2", text = "Louder, friend; the wind's loud up here." },
       },
       choices = {
@@ -510,7 +510,7 @@ P:NPC {
       },
     },
     gz_free = {
-      lines = { { id = "gzfree_default", text = "Well, that is more or less my business model, though I'd never write it down that way. Coin is coin and thread is thread, and a crafter on either side needs both. Just don't tell the Thane at Aerie Peak I said so." } },
+      lines = { { id = "gzfree_default", text = "Well, that is more or less my business model, though I'd never write it down that way. Coin is coin and thread is thread, and a crafter on either side needs both. Just keep that away from the Thane at Aerie Peak, pal." } },
       choices = {
         { text = "Your secret is safe with me.", next = "BACK", reply = "Good! There's a discount for discretion, though it's a small one.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },

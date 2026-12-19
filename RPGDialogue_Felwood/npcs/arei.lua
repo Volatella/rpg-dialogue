@@ -117,7 +117,7 @@ P:NPC {
     },
     fall_kin = {
       lines = {
-        { id = "fk_default", text = "They were, and some still are, in whatever remains of them beneath the bark. The druids at the Emerald Sanctuary have been putting them to rest, one by one, which is a kindness, though it is a hard one to watch." },
+        { id = "fk_default", text = "Kin, yes, and some still are, in whatever remains of them beneath the bark. The druids at the Emerald Sanctuary have been putting them to rest, one by one, which is a kindness, though it is a hard one to watch." },
       },
       choices = {
         { text = "Is it really a kindness?", next = "fall_mercy" },

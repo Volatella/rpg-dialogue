@@ -768,7 +768,7 @@ P:NPC {
       },
     },
     eunice = {
-      lines = { { id = "eunice_1", text = "She does, and has done since I was four and she was nine. She ran our mother's kitchen, then her own cookshop, and now half the Trade Quarter. Dying slowed her down for about a week." } },
+      lines = { { id = "eunice_1", text = "She has since I was four and she was nine. She ran our mother's kitchen, then her own cookshop, and now half the Trade Quarter. Dying slowed her down for about a week." } },
       choices = {
         { text = "Does it wear on you?", next = "eunice2" },
         { text = "She told me she wrote down your mother's recipes.", next = "eunice2", when = { heardLine = "uc_eburch.t2_default" } },
@@ -1058,7 +1058,7 @@ P:NPC {
     },
     d2_care2 = {
       lines = {
-        { id = "d2_care2_1", text = "I have, and that's more than I expected when I woke. There's a cold way of being dead, and most of this city chose it, but the Trade Quarter's a warm sort of place, in its way, so long as you don't look too closely at the green." },
+        { id = "d2_care2_1", text = "The best. That's more than I expected when I woke. There's a cold way of being dead, and most of this city chose it, but the Trade Quarter's a warm sort of place, in its way, so long as you don't look too closely at the green." },
       },
       choices = {
         { text = "I'll try not to look.", next = "BACK" },
@@ -1196,7 +1196,7 @@ P:NPC {
   nodes = {
     x3_hannah = {
       lines = {
-        { id = "x3_hannah_1", text = "I did, and the same week a crate of my candles went up, and I've not laughed at anything of hers since. She has the Magic Quarter's custom and I have the travellers', and we keep to our own, but I'll admit I buy my salt from the same man she does, on the same day of the week." },
+        { id = "x3_hannah_1", text = "Once, and the same week a crate of my candles went up, and I've not laughed at anything of hers since. She has the Magic Quarter's custom and I have the travellers', and we keep to our own, but I'll admit I buy my salt from the same man she does, on the same day of the week." },
       },
       choices = {
         { text = "Do you and Hannah ever talk?", next = "x3_hannah2" },
@@ -2063,7 +2063,7 @@ P:NPC {
       },
       choices = {
         { text = "Is Atwood all right?", next = "d2_odd2" },
-        { text = "Gnomes build strange things.", next = "BACK", reply = "They do, and goblins sell them, which is worse." },
+        { text = "Gnomes build strange things.", next = "BACK", reply = "Goblins sell them, which is worse." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2078,7 +2078,7 @@ P:NPC {
     },
     d2_dwarf = {
       lines = {
-        { id = "d2_dwarf_1", text = "They would, and they'd be welcome to try. These came off the Alliance dead at the Bulwark, or so I was told, and I think a pick that's carried that far deserves a quiet shelf and a good card, not a melting pot." },
+        { id = "d2_dwarf_1", text = "Let them come and try. These came off the Alliance dead at the Bulwark, or so I was told, and I think a pick that's carried that far deserves a quiet shelf and a good card, not a melting pot." },
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },
@@ -2096,7 +2096,7 @@ P:NPC {
         { id = "hello_a3", text = "Yes? Oh, do look at this while you think." },
       },
       choices = {
-        { text = "Learn a foreign weapon properly before you carry it.", next = "BACK", reply = "Yes, and you can't learn it from me, but I'll talk you halfway.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Learn a foreign weapon properly before you carry it.", next = "BACK", reply = "Agreed. You can't learn it from me, but I'll talk you halfway.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Carry anything that looks fierce. You'll figure it out.", next = "BACK", reply = "Ha! That's what the troll who sold me this glaive said. He was bleeding.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your weapons.", next = "BUSINESS" },
         { text = "Tell me about the foreign pieces.", next = "strange" },
@@ -2155,7 +2155,7 @@ P:NPC {
       lines = { { id = "family_1", text = "Her brother. She got the magic and I got the enthusiasm. She's very good, and very stern, and she thinks my trade is beneath a Hartwell. I think a family ought to have one member who's simply fond of things. Am I wrong?" } },
       choices = {
         { text = "No. Fondness is rare here. Keep it.", next = "BACK", reply = "I shall. I'll tell her a customer ruled in my favour.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "She's right. Trinkets won't win the war.", next = "BACK", reply = "Hm. That's exactly her tone, too. I'll keep my axes, all the same.", fx = { align = { light = -1 } } },
+        { text = "She's right. Trinkets won't win the war.", next = "BACK", reply = "Hm. That's exactly her tone, too. I'll keep my axes, thank you.", fx = { align = { light = -1 } } },
         { text = "Let me turn to another matter.", next = "BACK" },
       },
     },
@@ -2213,7 +2213,7 @@ P:NPC {
       },
       choices = {
         { text = "Do any Forsaken stick with it?", next = "d2_buyers2" },
-        { text = "Trolls do love a loud noise.", next = "BACK", reply = "They do, and they pay in good coin, so I've learned to love it too." },
+        { text = "Trolls do love a loud noise.", next = "BACK", reply = "Oh, the louder the better, and they pay in good coin, so I've learned to love it too." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -3047,7 +3047,7 @@ P:NPC {
         { id = "d2_sources2_1", text = "Nothing, mostly! I keep it for the joy of knowing, and now and then I tell a customer which stand will sell their lot fastest. The deathstalkers have asked me twice, and I've told them twice that I only know about frocks and swords." },
       },
       choices = {
-        { text = "Do they believe you?", next = "BACK", reply = "No, and they keep coming to buy frocks, which I take as a compliment." },
+        { text = "Do they believe you?", next = "BACK", reply = "Not a word of it, and they keep coming to buy frocks, which I take as a compliment." },
         { text = "Let me ask you something else, Leeka.", next = "BACK" },
       },
     },
@@ -3202,7 +3202,7 @@ P:NPC {
       },
       choices = {
         { text = "What became of her?", next = "d2_writ2" },
-        { text = "You still followed the law.", next = "BACK", reply = "I did, and I carried her chair out myself. The law asked the first and nothing more." },
+        { text = "You still followed the law.", next = "BACK", reply = "To the letter. I carried her chair out myself. The law asked the first and nothing more." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -3534,7 +3534,7 @@ P:NPC {
     },
     d2_hope2 = {
       lines = {
-        { id = "d2_hope2_1", text = "I will, and I'll lose, because Bethor Iceshard's people will want it for the magic in it. But I'll have held it first, and turned it in the light, and that's the part I'm really after." },
+        { id = "d2_hope2_1", text = "I'll bid, and I'll lose, because Bethor Iceshard's people will want it for the magic in it. But I'll have held it first, and turned it in the light, and that's the part I'm really after." },
       },
       choices = {
         { text = "A magpie's honest wish.", next = "BACK", reply = "I've been called worse, and usually by Leeka." },

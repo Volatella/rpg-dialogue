@@ -127,11 +127,11 @@ P:NPC {
     spirits_gone = {
       big = true,
       lines = {
-        { id = "sg_default", text = "They did, and some of our young ones say a debt to someone who abandons you is no debt at all. I don't believe that, but I'll admit it's harder to teach than it used to be. What do you say?" },
+        { id = "sg_default", text = "Left us, yes. Some of our young ones say a debt to someone who abandons you is no debt at all. I don't believe that, but I'll admit it's harder to teach than it used to be. What do you say?" },
       },
       choices = {
         { text = "A debt is a debt. Honor it, whether they return or not.", next = "BACK", reply = "I believe the same, and it heartens me to hear it from you. I'll keep the old offerings each dawn, whether the spirits come to take them or not.", fx = { align = { honor = 1 } } },
-        { text = "They left. Your people owe them nothing now.", next = "BACK", reply = "Many of our young ones would agree, and I can't fault their hurt. But I'll keep my debts, all the same.", fx = { align = { honor = -1 } } },
+        { text = "They left. Your people owe them nothing now.", next = "BACK", reply = "Many of our young ones would agree, and I can't fault their hurt. But I'll keep my debts, whatever they choose.", fx = { align = { honor = -1 } } },
         { text = "Perhaps they had their reasons for leaving.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
     },
@@ -257,7 +257,7 @@ P:NPC {
       lines = { { id = "ae_corswyn_l", text = "Whatever he asks, and he asks more than I expected of a warchief. He wants to know how our shaman speak to the wind, and Corswyn answers carefully, because she says every word we give here is a promise someone will remember." } },
       choices = {
         { text = "Does she trust the Warchief?", next = "ae_corswyn2" },
-        { text = "Careful words make sense in a new home.", next = "BACK", reply = "They do, and Corswyn chooses hers more carefully than anyone I know." },
+        { text = "Careful words make sense in a new home.", next = "BACK", reply = "Corswyn chooses hers more carefully than anyone I know." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -284,7 +284,7 @@ P:NPC {
       },
     },
     ae_tauren = {
-      lines = { { id = "ae_tauren_l", text = "They did, and I've wanted to thank one of you properly ever since. Your people gave us land when we had none and asked nothing back but that we honour it, and I mean to." } },
+      lines = { { id = "ae_tauren_l", text = "Took us in when no one else would, and I've wanted to thank one of you properly ever since. Your people gave us land when we had none and asked nothing back but that we honour it, and I mean to." } },
       choices = {
         { text = "The Earth Mother welcomes all who honour her.", next = "BACK" },
         { text = "Let me take this in another direction.", next = "BACK" },

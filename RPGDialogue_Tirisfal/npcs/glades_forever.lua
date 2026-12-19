@@ -151,7 +151,7 @@ P:NPC {
       },
       choices = {
         { text = "No mercy for them. They chose the Scourge.", next = "BACK", reply = "They did, with their eyes open and their hearts still beating, and that's what I can't forgive. Strike them down, and don't let them talk you out of it.", fx = { align = { light = -1 } } },
-        { text = "Some were desperate. Stop them, but take prisoners where we can.", next = "BACK", reply = "Perhaps, and a prisoner can tell us where the next cell is hiding, so I'll not argue. Only don't mistake desperation for innocence, {class}.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Some were desperate. Stop them, but take prisoners where we can.", next = "BACK", reply = "A prisoner can tell us where the next cell is hiding, so I'll not argue. Only don't mistake desperation for innocence, {class}.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "How could anyone serve it willingly?", next = "willing" },
       },
     },
@@ -353,7 +353,7 @@ P:NPC {
     },
     rathmael2 = {
       lines = {
-        { id = "r2_default", text = "Perhaps, and perhaps he's only one hand of something larger. Kill him and we'll find out, because if the new Scourge stop appearing, I was right, and if they don't, I'll need to keep pulling on this thread." },
+        { id = "r2_default", text = "He might be, or only one hand of something larger. Kill him and we'll find out, because if the new Scourge stop appearing, I was right, and if they don't, I'll need to keep pulling on this thread." },
       },
       choices = {
         { text = "Then I'll kill him and we'll see.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -638,7 +638,7 @@ P:NPC {
     },
     x3_why2 = {
       lines = {
-        { id = "x3_why2_1", text = "Maybe not, but it matters to me, because the Forsaken don't get rescued often and I'd like to tell it right when I'm back in Brill. \"Somebody passing through\" will have to do, then, and it's a better story than most of mine." },
+        { id = "x3_why2_1", text = "Not to you, maybe. It matters to me, though, because the Forsaken don't get rescued often and I'd like to tell it right when I'm back in Brill. \"Somebody passing through\" will have to do, then, and it's a better story than most of mine." },
       },
       choices = {
         { text = "Tell it however you like. Something else?", next = "BACK" },
@@ -752,7 +752,7 @@ P:NPC {
         { id = "pa_default", text = "Plenty of our people mistrust paladins, and I was one of them. Billmuth went to the priests for help and they turned him away, and it was the knights at Bandarion Keep who came, so I've had to think again about a few things." },
       },
       choices = {
-        { text = "Good. They've earned a second look.", next = "BACK", reply = "They have, and it costs us nothing to give it. I'd rather be wrong about them than wrong about Billmuth.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Good. They've earned a second look.", next = "BACK", reply = "It costs us nothing to give it, either. I'd rather be wrong about them than wrong about Billmuth.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "One good deed doesn't make the Light trustworthy.", next = "BACK", reply = "It doesn't, and I'll not be preaching for them anytime soon. But it made me ask the question, which is more than the priests ever did.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1000,7 +1000,7 @@ P:NPC {
     },
     w3_care = {
       lines = {
-        { id = "w3_care_1", text = "He is, and I don't know what I did to deserve it. Breton Samuels at the Keep says dogs choose the ones who need choosing, and I've decided not to argue with a paladin about it." },
+        { id = "w3_care_1", text = "I don't know what I did to deserve it. Breton Samuels at the Keep says dogs choose the ones who need choosing, and I've decided not to argue with a paladin about it." },
       },
       choices = {
         { text = "I'd not argue either. Something else.", next = "BACK" },
@@ -1372,7 +1372,7 @@ P:NPC {
         { id = "ca_default", text = "It was. When the capital fell, the ones who got out alive were gathered here before they went south, and they say Uther himself stood guard over them. You can still find tent pegs in the ground if you kick about behind the wagons." },
       },
       choices = {
-        { text = "Adelbert's honest with you, even when he's wrong.", next = "BACK", reply = "He is, and he's wrong more than he'll admit, but I'd sooner have an honest fool beside me than a clever liar.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Adelbert's honest with you, even when he's wrong.", next = "BACK", reply = "Honest as a brick, and he's wrong more than he'll admit, but I'd sooner have an honest fool beside me than a clever liar.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Let Adelbert think he's right. A little lie keeps the peace.", next = "BACK", reply = "It would, but Adelbert would know, and then we'd argue for a week about it. Better to tell him.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "And now the dead hold it against the dead.", next = "camp2" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1596,7 +1596,7 @@ P:NPC {
     },
     attack_stance = {
       big = true,
-      lines = { { id = "as_default", text = "They would, and they have. Still, I've heard some of the newly risen grumble that we're becoming what we hated, so tell me where you stand." } },
+      lines = { { id = "as_default", text = "They already have. Still, I've heard some of the newly risen grumble that we're becoming what we hated, so tell me where you stand." } },
       choices = {
         { text = "Whatever keeps the Forsaken safe is justified.", next = "BACK", reply = "That's the Deathguard's creed, near enough, and the Dark Lady's too.", fx = { align = { order = 1 } } },
         { text = "Cruelty for its own sake is the Scourge's way, not ours.", next = "BACK", reply = "Careful who hears you say that, friend, though I won't be the one to repeat it.", fx = { align = { order = -1 } } },
@@ -1640,7 +1640,7 @@ P:NPC {
     third = "{name} met the Knight of Mourning, a ghost bound by his oath to the mushroom ring in the Whispering Forest.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return again, traveller, and the ring feels a little less cold for your coming. I am glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return again, traveller, and the ring feels a little less cold for your coming. That is no small thing." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, and I am still here, as I must be. I would rather you passed on and left me to my vigil." },
     { id = "g_default", text = "My oath binds me to this place. What brings you here, to this Light-forsaken place?" },
     { id = "g_back", when = { metBefore = true }, text = "You return, traveller, and I am still here, as I must be." },
@@ -1688,7 +1688,7 @@ P:NPC {
       lines = { { id = "r_default", text = "Only the one I swore to, I think, or the Light itself, and neither has come. Tell me truly, traveller, would you keep an oath to the dead?" } },
       choices = {
         { text = "An oath is an oath, whoever made it and whoever's left.", next = "BACK", reply = "You understand me, and I am glad of it, though I would not wish my vigil on you.", fx = { align = { honor = 1 } } },
-        { text = "No. The dead can't hold you to anything.", next = "BACK", reply = "Perhaps not, but I cannot unswear it, and so here I remain.", fx = { align = { honor = -1 } } },
+        { text = "No. The dead can't hold you to anything.", next = "BACK", reply = "So the living say. I cannot unswear it, though, and so here I remain.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Something rotted it from the inside, and the worgen and the dead came with the rot, though nobody in Darkshire can tell me what started it. The trees there feel wrong to walk under, and I'd value a druid's opinion more than a scholar's." } },
       choices = {
         { text = "I'll walk those woods and tell Darkshire what I find.", next = "BACK", reply = "Thank you. The Night Watch will be grateful, and so will I, though I'll pray you come back.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A sick forest is best left alone until it heals or dies.", next = "BACK", reply = "Perhaps, but the people living under those trees can't wait for it to decide. I'll pray it heals.", fx = { align = { honor = -1 } } },
+        { text = "A sick forest is best left alone until it heals or dies.", next = "BACK", reply = "That may be. Still, the people living under those trees can't wait for it to decide. I'll pray it heals.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The faces, most often, of the ones they couldn't hold the line for. I tell them the Light remembers every name, so they needn't carry them all alone, and some of them believe me." } },
       choices = {
         { text = "I'll carry them anyway. They deserve to be remembered.", next = "BACK", reply = "Then carry them with care, and come to me when the weight grows too much. The Light shares the load.", fx = { align = { light = 1 } } },
-        { text = "I don't look back. It only slows you down.", next = "BACK", reply = "Perhaps not, but they look back for you, in the quiet hours. I'll pray for you all the same.", fx = { align = { light = -1 } } },
+        { text = "I don't look back. It only slows you down.", next = "BACK", reply = "You may not, yet they look back for you, in the quiet hours. I'll pray for you whether you look back or not.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -449,7 +449,7 @@ P:NPC {
     },
     iron_suffer = {
       big = true,
-      lines = { { id = "is_default", text = "No, and that's where my brothers misread me. Suffering breaks plenty of iron too. What the book says is that it's the smith's care through the fire that makes the difference, and that's the Light's part, and ours, for each other." } },
+      lines = { { id = "is_default", text = "Not at all. That's where my brothers misread me. Suffering breaks plenty of iron too. What the book says is that it's the smith's care through the fire that makes the difference, and that's the Light's part, and ours, for each other." } },
       choices = {
         { text = "Then we're each other's smiths.", next = "BACK", reply = "That's it exactly! I'll make that the closing line, if you'll let me.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Nobody tempered me but me.", next = "BACK", reply = "Hard forging, my friend, and I'm sorry for it. You needn't do it alone now.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
@@ -544,7 +544,7 @@ P:NPC {
     { id = "g_nelf_soft", when = { race = "NightElf", npcFlagBefore = "sarno_nelf_soft" }, priority = 10,
       text = "There you are! I've kept the little lamp lit by the east window, friend, and nobody upstairs has asked me about it yet." },
     { id = "g_welcome", text = "Welcome, welcome, friend, to the Cathedral of Light!" },
-    { id = "g_back", when = { metBefore = true }, text = "Welcome, welcome! The Cathedral's glad of you, and so am I." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome, welcome! The Cathedral's glad of you, and I'm gladder still!" },
     { id = "g_techbot", when = { questActive = TODO_QUEST("Tinkmaster Overspark") }, text = "Have you been to Tinker Town yet? Poor Overspark is waiting." },
   },
 
@@ -566,7 +566,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Every evening, for a city drowned in its own poison and a people sleeping in Ironforge's halls. I wonder whether the earth there mourns too." } },
       choices = {
         { text = "Keep praying, Brother. Gnomeregan will need every voice.", next = "BACK", reply = "I will, every evening, and I'll add your name to it, my friend.", fx = { align = { light = 1 } } },
-        { text = "Prayers won't clear that poison. Engineers and soldiers will.", next = "BACK", reply = "They will, and I'll pray for the engineers too. Prayers and wrenches, side by side.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't clear that poison. Engineers and soldiers will.", next = "BACK", reply = "Then I'll pray for the engineers too. Prayers and wrenches, side by side.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -576,7 +576,7 @@ P:NPC {
         { id = "xmage_default", text = "They need everyone's help, I'm afraid, since Gnomeregan's survivors lost everything to that poison and are still trying to count what's gone. A mage who can read their workings and doesn't laugh at their gadgets is worth more to them than gold, and you'd make their day just by listening." },
       },
       choices = {
-        { text = "Then I'll listen, Brother, and help where I can.", next = "BACK", reply = "Thank you. The gnomes are glad of any kind face, and so am I.", fx = { align = { light = 1 } } },
+        { text = "Then I'll listen, Brother, and help where I can.", next = "BACK", reply = "Thank you. The gnomes are glad of any kind face, and I'm no different.", fx = { align = { light = 1 } } },
         { text = "The gnomes made their own trouble, Brother.", next = "BACK", reply = "Perhaps they did, my friend, but nobody deserves to lose a whole city. I'll pray for them anyway.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Brother.", next = "BACK" },
       },
@@ -773,7 +773,7 @@ P:NPC {
       big = true,
       lines = { { id = "wc_default", text = "Brother Crowley, of the Scarlet Crusade. I greet him too, every morning, though he never greets me back. The Archbishop says the doors stay open, so they do." } },
       choices = {
-        { text = "The Crusade has no place in a church.", next = "BACK", reply = "Perhaps not, but the door's open to everyone, or it's not a church. I'll keep greeting him.", fx = { align = { light = -1 }, learn = { "scarlet_crusade" } } },
+        { text = "The Crusade has no place in a church.", next = "BACK", reply = "Maybe so. Still, the door's open to everyone, or it's not a church. I'll keep greeting him.", fx = { align = { light = -1 }, learn = { "scarlet_crusade" } } },
         { text = "Open doors are right, even for him.", next = "BACK", reply = "That's a comfort to hear, my friend. It's hard sometimes, but I think it's right.", fx = { affinity = 1, align = { light = 1 }, learn = { "scarlet_crusade" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -788,7 +788,7 @@ P:NPC {
     },
     techbot_machine = {
       big = true,
-      lines = { { id = "tm_default", text = "Perhaps, but Overspark made it to be kind, and it was, and now it isn't. I think there's something sad in that whatever it's made of. Besides, the gnomes have lost their whole city, and if they can save one small thing from it, I'd like them to." } },
+      lines = { { id = "tm_default", text = "A machine, yes. But Overspark made it to be kind, and it was, and now it isn't. I think there's something sad in that whatever it's made of. Besides, the gnomes have lost their whole city, and if they can save one small thing from it, I'd like them to." } },
       choices = {
         { text = "Then I'll help them save it.", next = "BACK", reply = "Bless you. The gnomes in Tinker Town will be so glad.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Pity is wasted on gears, Brother.", next = "BACK", reply = "Perhaps, my friend, but I'll pity it anyway. It used to be kind.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
@@ -1154,7 +1154,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "One or two, perhaps, especially a girl who reads everything and sets nothing on fire, which I'm told is rare. The Quarter takes so few orphans, though, because an apprenticeship costs money that nobody here has." } },
       choices = {
-        { text = "The Quarter's rules are there for a reason, Matron.", next = "BACK", reply = "Perhaps, but rules that keep a clever girl out of the Quarter don't serve anyone. I'll keep trying.", fx = { align = { order = 1 } } },
+        { text = "The Quarter's rules are there for a reason, Matron.", next = "BACK", reply = "Rules have reasons, I know. Still, rules that keep a clever girl out of the Quarter don't serve anyone. I'll keep trying.", fx = { align = { order = 1 } } },
         { text = "Talent should matter more than a purse, Matron.", next = "BACK", reply = "Well said. I'll write that in my next letter to the Sanctum, though they won't listen.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

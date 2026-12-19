@@ -44,7 +44,7 @@ P:NPC {
       },
     },
     x7_ring = {
-      lines = { { id = "x7_ring_l", text = "They will, and they should. The weapons in the ring are wood and blunted bone, so the worst they take home is a bruise and a lesson, and I would rather they learn here than in the Barrens." } },
+      lines = { { id = "x7_ring_l", text = "Black, blue and wiser, as they should be. The weapons in the ring are wood and blunted bone, so the worst they take home is a bruise and a lesson, and I would rather they learn here than in the Barrens." } },
       choices = {
         { text = "Has anyone ever been badly hurt?", next = "x7_ring2" },
         { text = "Wood teaches nothing. Let them train with steel.", next = "x7_ring2" },
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Honour in battle is worth more than any win.", next = "BACK", reply = "You would do well among the Ragetotem.", fx = { align = { honor = 1 } } },
-        { text = "The dead don't care how they lost.", next = "BACK", reply = "No, but the living do, and they remember.", fx = { align = { honor = -1 } } },
+        { text = "The dead don't care how they lost.", next = "BACK", reply = "The living do, though, and they remember.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -376,7 +376,7 @@ P:NPC {
   nodes = {
     pwf_fire = {
       lines = {
-        { id = "pwf_fire_l", narr = "She takes a pinch of something grey-green from a pouch at her belt and lets it fall into the smoke.", text = "Sage, mostly, and sweetgrass from the plains below, and sometimes a lock of hair that the living bring me for the ones they miss. My grandmother taught me which herbs carry a name upward and which only make the eyes water. The shamans smile at how seriously I take it, but they come to me for sweetgrass all the same." },
+        { id = "pwf_fire_l", narr = "She takes a pinch of something grey-green from a pouch at her belt and lets it fall into the smoke.", text = "Sage, mostly, and sweetgrass from the plains below, and sometimes a lock of hair that the living bring me for the ones they miss. My grandmother taught me which herbs carry a name upward and which only make the eyes water. The shamans smile at how seriously I take it, but they still come to me for sweetgrass." },
       },
       choices = {
         { text = "Is there something special about sweetgrass?", next = "pwf_grass" },
@@ -758,7 +758,7 @@ P:NPC {
     rt_na_tribes = {
       lines = { { id = "rt_na_tribes_l", text = "They respect us when the centaur ride, and they step around us when the centaur are quiet. The Bloodhoof elders call us useful, which is a polite word. I do not mind, because a spear does not need to be loved to be carried." } },
       choices = {
-        { text = "Useful is no small thing.", next = "BACK", reply = "No, and it is better than being ornamental." },
+        { text = "Useful is no small thing.", next = "BACK", reply = "Indeed not. It is better than being ornamental." },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -772,7 +772,7 @@ P:NPC {
     rt_na_keep = {
       lines = { { id = "rt_na_keep_l", text = "So say the elders, and so say I, most days. A tribe that forgets its chants forgets why it survived, and the plains are never as peaceful as they look from this bridge. The calves can be gentle once the centaur are gone." } },
       choices = {
-        { text = "The plains will need your spears a while yet.", next = "BACK", reply = "They will, and I will be ready when this turn of the season ends." },
+        { text = "The plains will need your spears a while yet.", next = "BACK", reply = "I will be ready when this turn of the season ends." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -932,7 +932,7 @@ P:NPC {
     x7_walk2 = {
       lines = { { id = "x7_walk2_l", text = "My father's, and he took it from the herds, which never graze the same grass twice in a week. The Bluffwatchers laughed at it at first, and now they do the same with their posts." } },
       choices = {
-        { text = "Your father sounds like he noticed everything.", next = "BACK", reply = "He did, and he said the wind did most of the noticing for him." },
+        { text = "Your father sounds like he noticed everything.", next = "BACK", reply = "Everything. He said the wind did most of the noticing for him." },
         { text = "Let me take this another way, hunter.", next = "BACK" },
       },
     },

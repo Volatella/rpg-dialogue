@@ -60,7 +60,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_marcus_default", text = "Look at the levies we raise now: farmers' sons who've never held a line. Too many of our veterans are buried in Lordaeron or guarding the roads to Lakeshire. A pair who already know how to fight together would teach a company more in a week than my sergeants manage in a season." } },
       choices = {
-        { text = "Then perhaps we owe the kingdom a season of service.", next = "BACK", reply = "You do, and I'd welcome you on the wall any season you choose. The farm boys learn faster beside someone who's bled.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then perhaps we owe the kingdom a season of service.", next = "BACK", reply = "Spoken like a soldier. I'd welcome you on the wall any season you choose. The farm boys learn faster beside someone who's bled.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We do more good on the road than drilling farm boys.", next = "BACK", reply = "Perhaps you do, and I'll not argue the bounties. But a road with nobody behind it is only a road to a grave.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I trust Shaw to do his work and my soldiers to do theirs, but I'd rather the two didn't meet in a dark street. An army needs to know who's standing beside it, and SI:7 never tells anyone." } },
       choices = {
-        { text = "Then SI:7 should sign the book like everyone else.", next = "BACK", reply = "They should, and they won't, because Shaw would sooner sign nothing at all. It's an old argument.", fx = { align = { order = 1 } } },
+        { text = "Then SI:7 should sign the book like everyone else.", next = "BACK", reply = "They won't, because Shaw would sooner sign nothing at all. It's an old argument.", fx = { align = { order = 1 } } },
         { text = "SI:7 works best when nobody knows it's there, General.", next = "BACK", reply = "Maybe it does, but my soldiers would still like to know who's at their back. I'll keep asking.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -252,7 +252,7 @@ P:NPC {
       choices = {
         { text = "Whose voices?", next = "voices", fx = { trait = { curious = 1 } } },
         { text = "What did you write to Solomon?", next = "army_letter", when = { any = { { questActive = TODO_QUEST("Messenger to Stormwind") }, { questDone = TODO_QUEST("Messenger to Stormwind") }, { heardLine = "solomon.s_default" } } } },
-        { text = "Keep asking.", next = "BACK", reply = "I will, and I'll keep asking until my voice gives out or the orders come. Thank you.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Keep asking.", next = "BACK", reply = "I'll keep asking until my voice gives out or the orders come. Thank you.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Stop asking and march without orders, General.", next = "BACK", reply = "Without orders? That's treason, friend, and I'll not hear it in my own gate. I'll keep asking.", fx = { align = { order = -1 } } },
       },
     },
@@ -371,7 +371,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     dwarves = {
-      lines = { { id = "dwarves_l", text = "They would, and Magni has said so himself. But Ironforge has the Dark Irons at its back door and troggs in Gnomeregan, and I'll not ask a friend to bleed for our neglect when he's busy with his own." } },
+      lines = { { id = "dwarves_l", text = "Magni has said so himself. But Ironforge has the Dark Irons at its back door and troggs in Gnomeregan, and I'll not ask a friend to bleed for our neglect when he's busy with his own." } },
       choices = {
         { text = "That's pride talking, General.", next = "BACK", reply = "Pride, perhaps, but it's my pride and Stormwind's, and I'd sooner owe Ironforge less than more.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "That's how allies should treat each other.", next = "BACK", reply = "Exactly, and Magni would say the same. A friend who never asks for help is the kind you keep.", fx = { affinity = 1, align = { order = 1 } } },
@@ -833,7 +833,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I guard the throne room, and the young king sits in it, so yes, near enough. Highlord Fordragon is a paladin like you, and I'll serve him to the end, but I sleep better knowing the Keep's doors are mine." } },
       choices = {
-        { text = "Order in the Keep keeps the kingdom safe. Your work matters.", next = "BACK", reply = "Thank you. Most paladins I meet don't see it that way.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Order in the Keep keeps the kingdom safe. Your work matters.", next = "BACK", reply = "Thank you. Most paladins I meet think order in the Keep beneath their notice.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A paladin answers to the Light, Major, not to court rules.", next = "BACK", reply = "And the Light answers to the Regent in this room. I'd keep that in mind.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -901,7 +901,7 @@ P:NPC {
     leave_varian = {
       lines = { { id = "lv_default", text = "A guard who answers that in this room is a fool. I keep the room ready, and that's my answer." } },
       choices = {
-        { text = "A ready room is answer enough for me.", next = "BACK", reply = "Good. Then you know where you're standing, and so do I.", fx = { align = { order = 1 } } },
+        { text = "A ready room is answer enough for me.", next = "BACK", reply = "Good. Then we both know where you're standing.", fx = { align = { order = 1 } } },
         { text = "A guard who won't answer is hiding something.", next = "BACK", reply = "Everyone in this room is hiding something. My job is to make sure it isn't a knife.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

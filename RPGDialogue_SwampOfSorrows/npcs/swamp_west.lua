@@ -106,10 +106,10 @@ P:NPC {
     },
     survive_guilt = {
       lines = {
-        { id = "sg_default", text = "Maybe, and some days I can believe it. But I was the watcher, you see, and the watcher's job is to see them coming, and I didn't." },
+        { id = "sg_default", text = "Some days I can believe it. But I was the watcher, you see, and the watcher's job is to see them coming, and I didn't." },
       },
       choices = {
-        { text = "No one could have seen them in those reeds.", next = "BACK", reply = "Maybe not, and you're kind to say it. I'll keep telling myself so until I believe it.", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
+        { text = "No one could have seen them in those reeds.", next = "BACK", reply = "You're kind to say it. I'll keep telling myself so until I believe it.", fx = { align = { light = 1 }, affinity = 2, trait = { kind = 1 } } },
         { text = "Then learn from it, and watch better next time.", next = "BACK", reply = "I will, believe me, every night for the rest of my life. That's a lesson I'll not forget.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -380,7 +380,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep hoping. Your people need you whole.", next = "BACK", reply = "I will, for as long as I can. Thank you for understanding.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Mercy for them may cost your people their lives.", next = "BACK", reply = "It may, and I know it, and I carry that every day. But if I stop seeing them as people, I fear what we would become.", fx = { align = { light = -1 } } },
+        { text = "Mercy for them may cost your people their lives.", next = "BACK", reply = "I know it, and I carry that every day. But if I stop seeing them as people, I fear what we would become.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -471,8 +471,8 @@ P:NPC {
         { id = "so_default", text = "They are loud, and they are strong, and they have not tried to drive us out, which is more than the swamp itself can say. I do not forget whose gate it was, but I have also seen what forgetting nothing does to a mind." },
       },
       choices = {
-        { text = "The Horde is not the Horde of the old war.", next = "BACK", reply = "No, and I see that every day, and I am grateful. But I remember all the same.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Some debts should never be forgotten.", next = "BACK", reply = "They should not, and I do not. But I keep my memories quiet, and the Horde keeps its peace.", fx = { align = { order = -1 } } },
+        { text = "The Horde is not the Horde of the old war.", next = "BACK", reply = "I see that every day, and I am grateful. But I remember all the same.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Some debts should never be forgotten.", next = "BACK", reply = "I have forgotten none of them. But I keep my memories quiet, and the Horde keeps its peace.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

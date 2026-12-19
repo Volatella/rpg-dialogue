@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Faster, yes, but Stormwind reads gryphon post just as slowly as the ordinary sort. Lord Ebonlocke has me fly his petitions north twice a week, and the birds come back with nothing but fewer feathers." } },
       choices = {
         { text = "Keep sending them. Stormwind must answer in time.", next = "BACK", reply = "I will, as long as Lord Ebonlocke asks. The birds don't mind the flight, only the empty return.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Stop asking Stormwind. Darkshire must save itself.", next = "BACK", reply = "Maybe it must, though I don't know what with. I'll keep flying the letters, all the same.", fx = { align = { order = -1 } } },
+        { text = "Stop asking Stormwind. Darkshire must save itself.", next = "BACK", reply = "Maybe it must, though I don't know what with. Till then, I'll keep flying the letters.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Felicia.", next = "BACK" },
       },
     },
@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They're hill birds, bred under open sky, and this forest keeps the sun out from dawn to dusk, so they never properly wake up. They sleep badly too, because the wolves howl right under the roost." } },
       choices = {
-        { text = "Keep them on their schedule. They'll adjust in time.", next = "BACK", reply = "Maybe, but they've had three years and they're still sleepy. Patience has its limits, even for a gryphon.", fx = { align = { order = 1 } } },
+        { text = "Keep them on their schedule. They'll adjust in time.", next = "BACK", reply = "They've had three years and they're still sleepy. Patience has its limits, even for a gryphon.", fx = { align = { order = 1 } } },
         { text = "Fly them out to the open hills each week for the sun.", next = "BACK", reply = "Oh, a lovely thought, and I'd do it if I had the hours. Maybe in the spring, when the roads are quieter.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -260,7 +260,7 @@ P:NPC {
       },
       choices = {
         { text = "One good knife, well kept. That's all a hunter needs.", next = "BACK", reply = "A real hunter talking, and one who's been at arm's length before. I'll pick you a good one.", fx = { align = { order = 1 } } },
-        { text = "I'll take three. You never know which one you'll lose.", next = "BACK", reply = "Three, and you'll still lose one, I'd wager. Wise choice, all the same.", fx = { align = { order = -1 } } },
+        { text = "I'll take three. You never know which one you'll lose.", next = "BACK", reply = "Three, and you'll still lose one, I'd wager. Still a wise choice.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Gavin.", next = "BACK" },
       },
     },

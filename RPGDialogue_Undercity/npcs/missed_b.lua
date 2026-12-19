@@ -127,7 +127,7 @@ P:NPC {
       },
     },
     reuben = {
-      lines = { { id = "re_default", text = "I do not, and I've stopped turning over helmets to find out. If he lives, he would not thank me for knocking at his door looking as I do, and if he doesn't, then he's somebody else's soldier now." } },
+      lines = { { id = "re_default", text = "No. I've stopped turning over helmets to find out. If he lives, he would not thank me for knocking at his door looking as I do, and if he doesn't, then he's somebody else's soldier now." } },
       choices = { { text = "I'm sorry I asked. Something else.", next = "BACK" } },
     },
     jw_quarter = {
@@ -670,7 +670,7 @@ P:NPC {
     },
     x3_feet = {
       lines = {
-        { id = "x3_feet_1", text = "I did, and I meant it, for I'd not call the Undercity mine until I could walk the ring with my eyes shut. What about you, then: which place do your feet know best, wherever you've come from?" },
+        { id = "x3_feet_1", text = "I meant every word, for I'd not call the Undercity mine until I could walk the ring with my eyes shut. What about you, then: which place do your feet know best, wherever you've come from?" },
       },
       choices = {
         { text = "Orgrimmar. I could walk the Drag in my sleep.", next = "BACK", when = { race = { "Orc", "Troll" } }, reply = "The Drag! Edrick's heard of it from the zeppelin folk and says it sounds like a mine shaft with stalls. Is it all red rock, truly?" },

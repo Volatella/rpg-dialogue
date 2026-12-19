@@ -395,13 +395,13 @@ P:NPC {
       },
       choices = {
         { text = "The living owe the dead a full life, archmage.", next = "BACK", reply = "Perhaps they do, and I have heard it said before, but it is far easier to say over a grave that is not filled with your own people.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then keep your grief. It's yours to carry.", next = "BACK", reply = "I will, and I thank you for not trying to lift it from me, because I think I would only take it back the moment you looked away.", fx = { align = { light = -1 } } },
+        { text = "Then keep your grief. It's yours to carry.", next = "BACK", reply = "I thank you for not trying to lift it from me, because I think I would only take it back the moment you looked away.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     grave_spirits = {
       lines = {
-        { id = "gp_default", text = "Some do, and most of those mean no harm; they walk where they walked in life and nod to me as if it were any other evening. It is the ones near the frozen lake in Winterspring I grieve for, because they are not resting, they are suffering." },
+        { id = "gp_default", text = "Some walk, and most of those mean no harm; they walk where they walked in life and nod to me as if it were any other evening. It is the ones near the frozen lake in Winterspring I grieve for, because they are not resting, they are suffering." },
       },
       choices = {
         { text = "Can nothing be done for them?", next = "anguished" },
@@ -529,7 +529,7 @@ P:NPC {
     xnelf = {
       big = true,
       lines = {
-        { id = "xn_default", text = "They were, and I will not insult you by arguing it. We loved the Well and the power in it, and your people paid for our hunger with their homes and their dead, and with a law against the arcane that you keep to this day." },
+        { id = "xn_default", text = "I will not insult you by arguing it. We loved the Well and the power in it, and your people paid for our hunger with their homes and their dead, and with a law against the arcane that you keep to this day." },
       },
       choices = {
         { text = "Should I believe the Highborne have changed?", next = "xnelf2" },
@@ -699,7 +699,7 @@ P:NPC {
         { id = "xd_default", text = "I will grant Malfurion that much, though I have not forgiven him. He turned your people from the arcane to the wilds and cast mine out for refusing, and I sometimes wonder which of us had the harder road." },
       },
       choices = {
-        { text = "The wilds don't destroy the world. Magic did.", next = "BACK", reply = "Perhaps not, but they have their own hungers, druid, and I have seen what an angry forest can do to those who wander into it.", fx = { align = { order = -1 } } },
+        { text = "The wilds don't destroy the world. Magic did.", next = "BACK", reply = "They have their own hungers, druid, and I have seen what an angry forest can do to those who wander into it.", fx = { align = { order = -1 } } },
         { text = "There's room for both, if both are kept in check.", next = "BACK", reply = "Wisdom, and rarer than you know, and if Malfurion had said it to us ten thousand years ago, perhaps we would not be strangers now.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -325,7 +325,7 @@ P:NPC {
     },
     fariel = {
       lines = {
-        { id = "fa_default", text = "She does, and Elune bless her for it, because left to me the festival would be very solemn and very quiet and nobody would come back the next year. Fariel lights the sky, and I try to make sure people remember why it's lit." },
+        { id = "fa_default", text = "Elune bless her, she does, because left to me the festival would be very solemn and very quiet and nobody would come back the next year. Fariel lights the sky, and I try to make sure people remember why it's lit." },
       },
       choices = {
         { text = "Do the two of you ever disagree?", next = "fariel_disagree" },

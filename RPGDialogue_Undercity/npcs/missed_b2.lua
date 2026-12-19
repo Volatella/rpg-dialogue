@@ -136,7 +136,7 @@ P:NPC {
       lines = { { id = "rg_h_default", text = "The roof fell in the winter after the prince came home, and the Scourge used the garden for a graveyard, which I thought rather unimaginative of them. I walked past it once, after I rose. The roses had done quite well, considering." } },
       choices = {
         { text = "Did anyone else of your family survive?", next = "rg_family" },
-        { text = "I imagine a noble house kept a good library.", next = "BACK", when = { class = { "MAGE", "WARLOCK", "PRIEST" } }, reply = "It did, and the Apothecaries have most of it now. I've stopped asking for it back." },
+        { text = "I imagine a noble house kept a good library.", next = "BACK", when = { class = { "MAGE", "WARLOCK", "PRIEST" } }, reply = "A fine one. The Apothecaries have most of it now. I've stopped asking for it back." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -538,7 +538,7 @@ P:NPC {
     },
     w3_against = {
       lines = {
-        { id = "w3_against_1", text = "Never, and I never will, friend, not if he faced the Lich King himself with a broken spoon. A man doesn't bet against his own, and Tyler's my own, whether he knows my name or not." },
+        { id = "w3_against_1", text = "Not once, friend, and I never will, not if he faced the Lich King himself with a broken spoon. A man doesn't bet against his own, and Tyler's my own, whether he knows my name or not." },
       },
       choices = {
         { text = "Never even been tempted?", next = "w3_tempted" },

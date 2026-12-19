@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "horde_default", text = "Some of them do, quietly, and I have shared bread with an orc who hated the dead as much as I. Not everyone in Ironforge likes to hear that, so I mention it only to those who ask." } },
       choices = {
         { text = "The plague makes allies of anyone who fights it.", next = "BACK", reply = "The Dawn could use more who think that, and some who wear its tabard don't.", fx = { align = { order = -1 } } },
-        { text = "An orc is an orc, whatever he fights.", next = "BACK", reply = "Perhaps, but I would still rather he fought beside me than against me.", fx = { align = { order = 1 } } },
+        { text = "An orc is an orc, whatever he fights.", next = "BACK", reply = "Even so, I would still rather he fought beside me than against me.", fx = { align = { order = 1 } } },
         { text = "Back to what we were saying.", next = "BACK" },
       },
     },
@@ -273,7 +273,7 @@ P:NPC {
       },
     },
     troggs = {
-      lines = { { id = "troggs_default", text = "They have, and that's the worry nobody wants to say aloud. Troggs come up from deep places when somethin' disturbs them, and the League would very much like to know what that somethin' is." } },
+      lines = { { id = "troggs_default", text = "That's the worry nobody wants to say aloud. Troggs come up from deep places when somethin' disturbs them, and the League would very much like to know what that somethin' is." } },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -335,7 +335,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, still in one piece! The Light's been kind to ye, and I'm right glad of it, traveller." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The Light keep ye, as it keeps everyone. Stay clear of the cuttin' face, and stay clear of me, if ye please." },
     { id = "g_default", text = "The Light keep ye, traveller. Stay clear of the cuttin' face." },
-    { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again. Still in one piece, I see, and glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again. Still in one piece, I see, and the Light be thanked for it." },
   },
   start = "hello",
   nodes = {
@@ -345,7 +345,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you bless the picks?", next = "q4_miners2" },
-        { text = "They trust you now.", next = "BACK", reply = "They do, and I bless every pick they bring, though I doubt the Light cares much for picks. It is the hands that hold them I pray for." },
+        { text = "They trust you now.", next = "BACK", reply = "Now I bless every pick they bring, though I doubt the Light cares much for picks. It is the hands that hold them I pray for." },
       },
     },
     q4_miners2 = {
@@ -369,7 +369,7 @@ P:NPC {
     q4_titans2 = {
       lines = {
         { id = "q4_titans2_l", text = "Some would, in the cathedral in Stormwind, where the walls are made by men. Up here, with the mountain all around, it's harder to believe that the Light is the only hand that ever built anything worth keeping." },
-        { id = "q4_titans2_pa", when = { class = "PALADIN" }, text = "Some would, and you'll have heard them, {class}, in the chapels. Up here, with the mountain all around, it's harder to believe the Light is the only hand that ever built anything worth keeping." },
+        { id = "q4_titans2_pa", when = { class = "PALADIN" }, text = "Some already do, and you'll have heard them, {class}, in the chapels. Up here, with the mountain all around, it's harder to believe the Light is the only hand that ever built anything worth keeping." },
       },
       choices = {
         { text = "The mountain has its own sermon.", next = "BACK", reply = "Never runs long, either." },
@@ -684,7 +684,7 @@ P:NPC {
       },
     },
     troggs = {
-      lines = { { id = "troggs_default", text = "Some, and Grumnal swears they come up through old tunnels we've not mapped. I keep my pick sharp and my back to the wall, and I'd advise ye to do the same." } },
+      lines = { { id = "troggs_default", text = "A few, aye, an' Grumnal swears they come up through old tunnels we've not mapped. I keep my pick sharp and my back to the wall, and I'd advise ye to do the same." } },
       choices = {
         { text = "Back to what we were saying.", next = "BACK" },
       },
@@ -1584,7 +1584,7 @@ P:NPC {
       },
       choices = {
         { text = "What word does he usually say?", next = "q4_snowfall2" },
-        { text = "Sounds like he knows his soldiers.", next = "BACK", reply = "He does, and he never needs to say much. One word over Fizzlebolt's board each morning, usually \"More,\" and the whole ward works harder for it." },
+        { text = "Sounds like he knows his soldiers.", next = "BACK", reply = "Knows them by name, and he never needs to say much. One word over Fizzlebolt's board each morning, usually \"More,\" and the whole ward works harder for it." },
       },
     },
     q4_snowfall2 = {
@@ -2152,7 +2152,7 @@ P:NPC {
     },
     xc_gnome = {
       lines = {
-        { id = "xcgn_default", text = "For kin, a ribbon free with every purchase, and I'll wrap it myself. That's as far as I go, mind, because Smokywood counts every copper and so do I." },
+        { id = "xcgn_default", text = "For kin, a ribbon free with every purchase, and I'll wrap it myself. That's as far as I go, mind, because Smokywood counts every copper, and I'm the one who hands them the count." },
       },
       choices = {
         { text = "That's fair. Something else.", next = "BACK" },
@@ -2334,7 +2334,7 @@ P:NPC {
       },
     },
     dwarves = {
-      lines = { { id = "dwarves_default", text = "Louder, thirstier and better at buyin', bless every beard in this city. I move more Winter Veil brew here in a week than I do in Orgrimmar all season, and don't tell my Orgrimmar guy I said so." } },
+      lines = { { id = "dwarves_default", text = "Louder, thirstier and better at buyin', bless every beard in this city. I move more Winter Veil brew here in a week than I do in Orgrimmar all season, and my Orgrimmar guy never hears that from me." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
     },
     horde = {
@@ -2544,7 +2544,7 @@ P:NPC {
       },
       choices = {
         { text = "Then Ironforge has given you something.", next = "BACK", reply = "It has. I will tell the dwarves, one day, when I can say it without sounding strange." },
-        { text = "I hope you see Moonglade again.", next = "BACK", reply = "I will. The moon is patient, and so am I." },
+        { text = "I hope you see Moonglade again.", next = "BACK", reply = "I will. The moon is patient, and Elune has taught me patience too." },
       },
     },
     w2_after = {
@@ -2926,7 +2926,7 @@ P:NPC {
       },
       choices = {
         { text = "Then fight. Stromgarde's land is Stromgarde's.", next = "BACK", reply = "Good. We need folk who see it plainly.", fx = { align = { light = -1 } } },
-        { text = "Fighting forever won't save the basin.", next = "BACK", reply = "Maybe not, but neither will talking, not yet.", fx = { align = { light = 1 } } },
+        { text = "Fighting forever won't save the basin.", next = "BACK", reply = "Talking won't either, not yet.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -3291,7 +3291,7 @@ P:NPC {
     },
     yask = {
       lines = {
-        { id = "ysarahs_yask_d", text = "Maybe, but if he's poaching from some protected herd, I'd have to stop buying it, and then the soldiers would eat worse. Some say not knowing is as bad as doing. I'm not so sure." },
+        { id = "ysarahs_yask_d", text = "And if he's poaching from some protected herd, I'd have to stop buying it, and then the soldiers would eat worse. Some say not knowing is as bad as doing. I'm not so sure." },
       },
       choices = {
         { text = "Ask him. You'd want to know the truth.", next = "BACK", reply = "Hm. You're right, and I dislike it. I'll ask next shipment.", fx = { align = { honor = 1 } } },
@@ -3866,7 +3866,7 @@ P:NPC {
       },
     },
     enough = {
-      lines = { { id = "enough_default", text = "Never, but it's more than we had last year, and that's what I count. A wee bit better each year is how a city survives." } },
+      lines = { { id = "enough_default", text = "Never enough, dearie, but it's more than we had last year, and that's what I count. A wee bit better each year is how a city survives." } },
       choices = {
         { text = "Every little bit helps.", next = "BACK", reply = "Aye, ye understand it perfectly.", fx = { align = { light = 1 } } },
         { text = "Charity never solves anything.", next = "BACK", reply = "Hmph, then ye've never been cold in a mine.", fx = { align = { light = -1 } } },
@@ -4032,7 +4032,7 @@ P:NPC {
       },
     },
     unkind = {
-      lines = { { id = "unkind_default", text = "Maybe, but the elf can take it, he's had a thousand years of practice. We'll share a drink when the war's done, and I'll stop gloatin' then." } },
+      lines = { { id = "unkind_default", text = "Och, the elf can take it, he's had a thousand years of practice. We'll share a drink when the war's done, and I'll stop gloatin' then." } },
       choices = {
         { text = "Friendly rivalry keeps morale up.", next = "BACK", reply = "Exactly! That's what I keep tellin' the Marshal.", fx = { align = { order = -1 } } },
         { text = "A soldier shouldn't mock his allies.", next = "BACK", reply = "Hmph, maybe ye're right, but I'll not stop.", fx = { align = { order = 1 } } },
@@ -5186,7 +5186,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "Indeed they do. Greatfather Winter visits Orgrimmar as well, and on the night of the Feast, a child of the Horde wishes for the same warm hearth that a child of the Alliance does." } },
       choices = {
         { text = "Then the season belongs to everyone.", next = "BACK", reply = "Ho ho! Now that is the true spirit of Winter Veil.", fx = { align = { order = -1 } } },
-        { text = "Gifts for the Horde seem a mistake to me.", next = "BACK", reply = "Perhaps, but I'll go on hoping you see it differently someday.", fx = { align = { order = 1 } } },
+        { text = "Gifts for the Horde seem a mistake to me.", next = "BACK", reply = "Ho, ho. I'll go on hoping you see it differently someday.", fx = { align = { order = 1 } } },
       },
     },
   
@@ -5383,7 +5383,7 @@ P:NPC {
     },
     ycaptain = {
       lines = {
-        { id = "yironfo_ycaptain_d", text = "The Guard answers to the King through his captains, and mine's a hard old dwarf who's never once let me sit down on watch. I'd follow him into Blackrock all the same." },
+        { id = "yironfo_ycaptain_d", text = "The Guard answers to the King through his captains, and mine's a hard old dwarf who's never once let me sit down on watch. I'd still follow him into Blackrock without a second thought." },
         { id = "yironfo_ycaptain_v0", when = { race = "Dwarf" }, text = "A hard old Bronzebeard, {g:lad|lass}, and ye'll know the type. Never sits, never smiles, and ye'd follow him into Blackrock without askin' why." },
       },
       choices = {

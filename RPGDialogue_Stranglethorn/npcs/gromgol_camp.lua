@@ -86,7 +86,7 @@ P:NPC {
       },
     },
     w8_wr = {
-      lines = { { id = "w8_wr_a", text = "No, and I am glad of it. Thysta keeps the wind riders on the tower, and a wyvern in this damp is a sour beast, with a sting that weeps and wings that will not dry." } },
+      lines = { { id = "w8_wr_a", text = "Not the wind riders, and I am glad of it. Thysta keeps the wind riders on the tower, and a wyvern in this damp is a sour beast, with a sting that weeps and wings that will not dry." } },
       choices = {
         { text = "What does Thysta do about the damp?", next = "w8_wr2" },
         { text = "A wyvern is no harder than a raptor, surely.", next = "BACK", reply = "A raptor bites and is done with it, but a wyvern remembers who was rough with it for a long time. Ask Thysta, if you doubt me." },
@@ -114,7 +114,7 @@ P:NPC {
     },
 
     d6_mok = {
-      lines = { { id = "d6_mok_a", text = "He does, and I pay for it in bandages. Mok'thardin sends them out for crocolisk skins and stalker feathers for his enchantments, and the beasts come back to me with bites the hunters never noticed them take." } },
+      lines = { { id = "d6_mok_a", text = "And I pay for it in bandages. Mok'thardin sends them out for crocolisk skins and stalker feathers for his enchantments, and the beasts come back to me with bites the hunters never noticed them take." } },
       choices = {
         { text = "Which beast here do you fear most?", next = "d6_mok2" },
         { text = "The Far Seer's work matters more than a few bites.", next = "BACK", reply = "It matters, yes, but it is not the Far Seer's arm in my bandages. A small bite in this jungle turns bad by morning." },
@@ -157,7 +157,7 @@ P:NPC {
 
     dd_durik_b = {
       lines = {
-        { id = "dd_durik_b_a", text = "Maybe, and maybe he'd have taken my arm off, which is how most taming begins. A beast like that respects strength and patience both, and the humans at their camp only bring strength, so they come back with skins instead of friends." },
+        { id = "dd_durik_b_a", text = "Perhaps. Or he'd have taken my arm off, which is how most taming begins. A beast like that respects strength and patience both, and the humans at their camp only bring strength, so they come back with skins instead of friends." },
       },
       choices = {
         { text = "A beast that kills raptors deserves death, not a collar.", next = "dd_durik_b2", fx = { align = { order = 1 } } },

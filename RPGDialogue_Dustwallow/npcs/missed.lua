@@ -89,7 +89,7 @@ P:NPC {
         { text = "A marsh seems a hard place to settle.", next = "marsh" },
         { text = "What work do you do in town?", next = "ywork" },
         { text = "Do you fear for Theramore?", next = "yfear" },
-        { text = "Could you use a blessing on the house?", next = "BACK", when = { class = { "PALADIN", "PRIEST" } }, reply = "I would, and Amie would be glad of it. Say it by the children's door, if you would." },
+        { text = "Could you use a blessing on the house?", next = "BACK", when = { class = { "PALADIN", "PRIEST" } }, reply = "We'd welcome it. Amie would be glad of it. Say it by the children's door, if you would." },
         { text = "What is the house like at night?", next = "ynight" },
         { text = "What are you building at the moment?", next = "w7_build" },
         { text = "Light keep your family.", next = "END" },
@@ -1117,7 +1117,7 @@ P:NPC {
       lines = { { id = "ktj_default", text = "I made bows for the Admiral's marines for twenty years, and I made them for his daughter's guard after he fell, so you can guess how often I've chewed on that. She chose the right side, I think, but I'll never understand how she could watch her own father go down and still call it the right side." } },
       choices = {
         { text = "Watch a father die? She should have stopped it.", next = "BACK", reply = "Aye, that's the part I can't get past either. A daughter ought to have found some other way.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
-        { text = "She chose peace over a war he couldn't win.", next = "BACK", reply = "Maybe so, and the marsh is quieter for it. I'll keep stringing her guards' bows and keep my thoughts to myself.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
+        { text = "She chose peace over a war he couldn't win.", next = "BACK", reply = "Maybe she did. The marsh is quieter for it. I'll keep stringing her guards' bows and keep my thoughts to myself.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1177,7 +1177,7 @@ P:NPC {
       },
       choices = {
         { text = "Do they ever stop here?", next = "x7_ships2" },
-        { text = "Kul Tiras has every right to be angry.", next = "BACK", reply = "Perhaps, but the tide doesn't care whose daughter the Lady is, and neither do I. The last Kul Tiran ship that stopped here wouldn't let its sailors past the end of the pier." },
+        { text = "Kul Tiras has every right to be angry.", next = "BACK", reply = "Every right, maybe. The tide doesn't care whose daughter the Lady is, and neither do I. The last Kul Tiran ship that stopped here wouldn't let its sailors past the end of the pier." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -1206,7 +1206,7 @@ P:NPC {
       },
       choices = {
         { text = "Go and see him. He's your father.", next = "BACK", reply = "Maybe I will. Next season, when the tides are kinder. I always say that, mind.", fx = { align = { honor = 1 } } },
-        { text = "Stay. You chose this place for a reason.", next = "BACK", reply = "I did, and some days I even remember what it was. Thank you for that.", fx = { align = { honor = -1 } } },
+        { text = "Stay. You chose this place for a reason.", next = "BACK", reply = "Some days I even remember what it was. Thank you for that.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

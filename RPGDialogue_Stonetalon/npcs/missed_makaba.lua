@@ -124,7 +124,7 @@ P:NPC {
       choices = { { text = "I'm glad of it. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     alone = {
-      lines = { { id = "al_default", text = "Perhaps not, and Sun Rock would take me in gladly. But the dead of Aparaje are not yet properly mourned, and I will not turn my back on this road while the ones who lit the fire still camp beside it." } },
+      lines = { { id = "al_default", text = "Sun Rock would take me in gladly. But the dead of Aparaje are not yet properly mourned, and I will not turn my back on this road while the ones who lit the fire still camp beside it." } },
       choices = { { text = "I had something else on my mind, Makaba.", next = "BACK" } },
     },
   },

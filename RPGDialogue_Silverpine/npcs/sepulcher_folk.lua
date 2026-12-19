@@ -56,7 +56,7 @@ P:NPC {
         { id = "h_again", text = "Something else, dear? Mind the green jars, and the blue, and keep your hands behind your back." },
       },
       choices = {
-        { text = "Every poison jar should be labelled truthfully, whoever buys it.", next = "BACK", reply = "They should, and mine are! The apothecaries sneer all they like, but they've never caught me with a wrong label.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every poison jar should be labelled truthfully, whoever buys it.", next = "BACK", reply = "Mine are! The apothecaries sneer all they like, but they've never caught me with a wrong label.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mislabel a jar or two. It keeps the apothecaries guessing.", next = "BACK", reply = "Ha! It would, right up until a rogue poisons himself and his friends come looking for me.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your stock.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "Do the apothecaries mind your trade?", next = "apoth" },

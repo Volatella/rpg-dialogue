@@ -56,7 +56,7 @@ P:NPC {
       },
     },
     eldre = {
-      lines = { { id = "eldre_d", text = "They did, and some of them still do, shut up behind their walls in the forest with magic they would not give up even after it broke the world. Every enchanter on this isle can see those ruins on a clear day, and I think that is a good thing for a student." } },
+      lines = { { id = "eldre_d", text = "Some of them still do, shut up behind their walls in the forest with magic they would not give up even after it broke the world. Every enchanter on this isle can see those ruins on a clear day, and I think that is a good thing for a student." } },
       choices = {
         { text = "A warning in stone, then.", next = "eldre_lesson" },
         { text = "What could keep anyone behind those walls?", next = "eldre_why" },
@@ -578,7 +578,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "I trust what I see, and I see a great deal from this dock. Shandris says the isle must be open to our allies, and I obey, but I count the boats that come and the boats that leave." } },
       choices = {
         { text = "Caution keeps a stronghold standing. Count away.", next = "BACK", reply = "Not everyone on this isle agrees, but the sea has taught me to watch.", fx = { align = { order = 1 } } },
-        { text = "Allies who are counted don't feel like allies.", next = "BACK", reply = "Perhaps not, but they leave alive, and so do we. I will keep counting.", fx = { align = { order = -1 } } },
+        { text = "Allies who are counted don't feel like allies.", next = "BACK", reply = "Maybe not. They leave alive, and so do we. I will keep counting.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -868,7 +868,7 @@ P:NPC {
     w7_rare2 = {
       lines = {
         { id = "w7_rare2_l1", text = "No. I sat beside it for an evening without speaking, and when I stood to go, it opened for me. I left it where it grew, because some things are given to be seen and not to be carried." },
-        { id = "w7_rare2_l2", when = { class = "DRUID" }, text = "No, and you will understand why. I sat beside it in silence, and it opened, and the spirit in it was older than any I have felt in a plant. Some things the forest shows you once, as a gift, and you leave them." },
+        { id = "w7_rare2_l2", when = { class = "DRUID" }, text = "I left it, and you will understand why. I sat beside it in silence, and it opened, and the spirit in it was older than any I have felt in a plant. Some things the forest shows you once, as a gift, and you leave them." },
       },
       choices = {
         { text = "That was wise.", next = "BACK" },
@@ -1306,7 +1306,7 @@ P:NPC {
     },
     moonglade = {
       lines = {
-        { id = "b_moonglade_default", text = "I have, and I sat among the kaldorei there without a harsh word passing between us. The Cenarion Circle asks only that you serve the wild, and it does not ask whose banner you were born under." },
+        { id = "b_moonglade_default", text = "Many times. I sat among the kaldorei there without a harsh word passing between us. The Cenarion Circle asks only that you serve the wild, and it does not ask whose banner you were born under." },
       },
       choices = {
         { text = "That's rare in this world.", next = "BACK", reply = "Rare, and it should be guarded. Go there when you can, and take your quarrels off at the gate." },
@@ -1428,7 +1428,7 @@ P:NPC {
     stone_use = {
       narr = "He rests one hand on the sleeping cat while he considers the question.",
       lines = {
-        { id = "stone_use_default", text = "It would, and that is where my wife and I disagree. Angelas holds that the stone belongs with the Sentinels, to warn them of famine and flood, and I hold that it must be understood before anyone leans upon it." },
+        { id = "stone_use_default", text = "That is where my wife and I disagree. Angelas holds that the stone belongs with the Sentinels, to warn them of famine and flood, and I hold that it must be understood before anyone leans upon it." },
       },
       choices = {
         { text = "Understand it first. Half-knowledge is how ruins are made.", next = "BACK", reply = "So I tell her, and she tells me that I have been understanding things for three hundred years. We are both right, which is the difficulty.", fx = { align = { order = 1 } } },
@@ -2035,7 +2035,7 @@ P:NPC {
     power = {
       big = true,
       lines = {
-        { id = "power_default", text = "It could, and that is the oldest temptation of my craft. A draught may make a soldier stronger, faster and deaf to pain for an hour, and afterwards it sends the reckoning." },
+        { id = "power_default", text = "That is the oldest temptation of my craft. A draught may make a soldier stronger, faster and deaf to pain for an hour, and afterwards it sends the reckoning." },
       },
       choices = {
         { text = "Then brew them. Soldiers' lives are worth the cost.", next = "BACK", reply = "So the commanders say, and I do brew them. I only ask that each one be told what she is drinking.", fx = { align = { order = -1 } } },
@@ -2094,7 +2094,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Quietly, friend, but welcome. The fish know you now; they don't flee your shadow." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Quietly. Mind your shadow. The fish don't like you, and neither do I." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Quietly. Mind your shadow. The fish don't like you, and I've yet to make up my mind." },
     { id = "g_default", text = "Quietly, friend, and mind your shadow on the water. The fish here have learned to fear anything that moves." },
     { id = "g_2", when = { metBefore = true }, text = "Back to the dock, are you? Sit, then. There is room on this plank for two, if neither of us talks too much." },
   },
@@ -2144,7 +2144,7 @@ P:NPC {
     w7_spot2 = {
       lines = {
         { id = "w7_spot2_l1", text = "You may, if you keep still and say nothing for the length of one tide. Most cannot manage it; the last who tried was Latronicus Moonspear, and he lasted until the first gull landed beside him." },
-        { id = "w7_spot2_l2", when = { profession = "Fishing" }, text = "You may, and you will catch something, since you know how to wait. Cast under the piling, not beside it, and let the line drift. Then tell me what you caught, and I will tell you how big it really was." },
+        { id = "w7_spot2_l2", when = { profession = "Fishing" }, text = "Sit, and you will catch something, since you know how to wait. Cast under the piling, not beside it, and let the line drift. Then tell me what you caught, and I will tell you how big it really was." },
       },
       choices = {
         { text = "I'll keep still.", next = "BACK", reply = "The plank is yours, friend, until the tide turns." },
@@ -2478,7 +2478,7 @@ P:NPC {
       lines = { { id = "mojache_d", text = "Krueg Skullsplitter leads us, and he is an orc who listens before he strikes, which is rarer than it ought to be. Shyrka Wolfrunner keeps the beasts, and Innkeeper Greul keeps everyone else fed, and between them this camp has held against the ogres longer than anyone in Orgrimmar expected." } },
       choices = {
         { text = "The ogres trouble you here?", next = "mojache_ogres" },
-        { text = "An orc who listens is worth following.", next = "BACK", reply = "He is, and I have told him so, which embarrassed us both." },
+        { text = "An orc who listens is worth following.", next = "BACK", reply = "I have told him so, which embarrassed us both." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2761,7 +2761,7 @@ P:NPC {
     advice = { { id = "tp_advice", text = "Unstring your bow when the rain comes. A bow left strung in this damp is firewood by morning." } },
     grimtotem = { { id = "tp_grimtotem", text = "They buy no bows from me, and I would not sell them one. I have seen what they hunt." } },
     thrall = { { id = "tp_b_thrall", text = "The Warchief's people brought us rifles and friendship both. I have kept the friendship and I sell the rifles." } },
-    rumors = { { id = "tp_b_rumors", text = "The braves say that the Woodpaw gnolls have been stealing arrows from the dead. I count my stock each night, all the same." } },
+    rumors = { { id = "tp_b_rumors", text = "The braves say that the Woodpaw gnolls have been stealing arrows from the dead. I count my stock each night now." } },
     _none = { { id = "tp_none", text = "I do not know. Ask me about a bow, and I will have more to say." } },
   },
 }

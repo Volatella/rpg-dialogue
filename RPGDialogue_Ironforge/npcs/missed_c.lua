@@ -112,7 +112,7 @@ P:NPC {
       },
     },
     horde = {
-      lines = { { id = "ho_default", text = "It is not, and I have kin in Ashenvale who would be ashamed to hear me speak well of any who march under that banner. Yet the silithid do not ask whose forest they devour, and so the Circle does not ask whose hands defend it." } },
+      lines = { { id = "ho_default", text = "It is not. I have kin in Ashenvale who would be ashamed to hear me speak well of any who march under that banner. Yet the silithid do not ask whose forest they devour, and so the Circle does not ask whose hands defend it." } },
       choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     forge = {

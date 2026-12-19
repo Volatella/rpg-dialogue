@@ -137,7 +137,7 @@ P:NPC {
       big = true,
       lines = { { id = "sp_default", text = "It troubles me every time, and I teach it anyway. It was done to us first, and I see a kind of justice in handing it back to the ones who spread it, though I'd rather not look at that justice too closely." } },
       choices = {
-        { text = "They earned it. Give it back twice over.", next = "BACK", reply = "They did, and that is why I teach it. Only don't learn to like it, or you'll become what they fear.", fx = { align = { honor = -1 } } },
+        { text = "They earned it. Give it back twice over.", next = "BACK", reply = "That is why I teach it. Only don't learn to like it, or you'll become what they fear.", fx = { align = { honor = -1 } } },
         { text = "A weapon like that should stay a last resort.", next = "BACK", reply = "It should, and it is, in my teaching at least. Keep it at the bottom of the bag.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -407,7 +407,7 @@ P:NPC {
     },
     lk_sc_answer = {
       lines = {
-        { id = "lksa_default", text = "Always, and that troubled me for a long time, until I understood that the Light was never a prize for the righteous. It answers those who ask, and it leaves the judging to us, which is the cruellest gift it gives." },
+        { id = "lksa_default", text = "It always answers. That troubled me for a long time, until I understood that the Light was never a prize for the righteous. It answers those who ask, and it leaves the judging to us, which is the cruellest gift it gives." },
       },
       choices = {
         { text = "That's a hard faith, Father.", next = "BACK", reply = "There is no other kind worth keeping.", fx = { affinity = 1 } },
@@ -457,7 +457,7 @@ P:NPC {
       },
       choices = {
         { text = "Then keep praying, Father.", next = "BACK", reply = "I shall, without your leave or anyone's.", fx = { align = { light = 1 } } },
-        { text = "Prayer won't break Abernathy's hold. Steel might.", next = "BACK", reply = "Perhaps, and the Dark Lady would not thank either of us for it. Prayer first, child. Steel can wait.", fx = { align = { light = -1 } } },
+        { text = "Prayer won't break Abernathy's hold. Steel might.", next = "BACK", reply = "Steel might, and the Dark Lady would not thank either of us for it. Prayer first, child. Steel can wait.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -714,7 +714,7 @@ P:NPC {
       lines = { { id = "fo_default", text = "Baltus takes blows on his face that belong on his shield, and then he laughs about it, and the recruits think that's the lesson. I like him well enough, but I'd not put him on a gate." } },
       choices = {
         { text = "A good soldier blocks the blow. You're right.", next = "BACK", reply = "Exactly, and you'll live longer than Baltus for knowing it. Keep your shield up.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Fighting's not a drill, Angela. Let him brawl.", next = "BACK", reply = "It isn't, but it's how you survive the fight, and Baltus only laughs because he hasn't lost one yet. He will.", fx = { align = { order = -1 } } },
+        { text = "Fighting's not a drill, Angela. Let him brawl.", next = "BACK", reply = "Drill is how you survive the fight, though, and Baltus only laughs because he hasn't lost one yet. He will.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

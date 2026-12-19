@@ -77,7 +77,7 @@ P:NPC {
       },
     },
     xnaga = {
-      lines = { { id = "xnaga_default", text = "Further up the coast, near the Cliffspring. I've seen their wake in the water at dawn, and I pulled my line in very quickly. They didn't come ashore here, and I'd like to keep it that way." } },
+      lines = { { id = "xnaga_default", text = "Further up the coast, near the Cliffspring. I've seen their wake in the water at dawn, and I pulled my line in very quickly. They didn't come ashore here, and I pray it stays so." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xtip = {
@@ -498,7 +498,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Starweave, and once I wove the starlight into songs for the Sisters of Elune. Now each year the moon lets me return to these shores I loved." } },
       again = {
-        { id = "h_again", text = "The tide is patient, child, and so am I." },
+        { id = "h_again", text = "The tide is patient, child, and age has made me the same." },
         { id = "h_again2", text = "What more would you ask an elder who has seen so many festivals?" },
       },
       choices = {

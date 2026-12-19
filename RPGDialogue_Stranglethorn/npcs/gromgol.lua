@@ -96,7 +96,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "The old ones remember, and they don't talk about it much, because the warlocks led us to the demon's blood and called it strength. Thrall brought the shamans back so we'd never need that sort of strength again, and I mean to keep it that way." } },
+      lines = { { id = "xhsham_default", text = "The old ones remember, and they don't talk about it much, because the warlocks led us to the demon's blood and called it strength. Thrall brought the shamans back so we'd never need that sort of strength again, and I mean to see we never do." } },
       choices = {
         { text = "The elements give strength without that price. That's the better way.", next = "BACK", reply = "Thrall proved it when he walked out of the camps with the storm at his back. We will not drink that blood again, not while I command.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Strength is strength, Commander, however it's bought.", next = "BACK", reply = "No, shaman, and you should know better than any of us. We bought our strength once with demon blood, and we are still paying the debt.", fx = { align = { honor = -1 } } },
@@ -354,7 +354,7 @@ P:NPC {
         { id = "om_default", text = "The last orcs who played with that kind of power turned our skin green and our homeland to dust, so yes, it troubles me. But if your fire lands on ogres and not on my caravans, I'll keep my troubles to myself." },
       },
       choices = {
-        { text = "My fire knows where to land.", next = "BACK", reply = "See that it does, young one, or the whole camp will remember the day it didn't. I'll keep an eye on you all the same.", fx = { align = { light = -1 }, affinity = 1, trait = { proud = 1 } } },
+        { text = "My fire knows where to land.", next = "BACK", reply = "See that it does, young one, or the whole camp will remember the day it didn't. I'll be keeping an eye on you regardless.", fx = { align = { light = -1 }, affinity = 1, trait = { proud = 1 } } },
         { text = "It troubles me too, sometimes.", next = "BACK", reply = "Wiser than most who carry it, then. Keep that trouble close, and it will keep you honest.", fx = { affinity = 2, align = { light = 1 } } },
       },
     },
@@ -1120,7 +1120,7 @@ P:NPC {
     k_scourge = {
       big = true,
       lines = {
-        { id = "xsc_default", text = "Plenty, and none of it nice, so Kin'weelay keep it short. The loa don't like the dead who still walk, mon, but they like the ones who made you walk even less, and the loa of the dead might laugh to see you on your feet." },
+        { id = "xsc_default", text = "Oh, de loa have plenty to say, and none of it nice, so Kin'weelay keep it short. The loa don't like the dead who still walk, mon, but they like the ones who made you walk even less, and the loa of the dead might laugh to see you on your feet." },
       },
       choices = {
         { text = "Let him laugh. I chose this second life.", next = "BACK", reply = "Ha! Dat be the right answer, mon, and Bwonsamdi laugh even harder. Walk your second life proud.", fx = { align = { light = -1 }, affinity = 1 } },
@@ -1217,7 +1217,7 @@ P:NPC {
     },
     xcl_zg = {
       big = true,
-      lines = { { id = "xcl_zg_default", text = "Some do, and some never will, because blood spilled for a false god does not sink back into the earth quietly. The Gurubashi bent the jungle's power to feed their Soulflayer, and it will take the shaman of the Horde many years to coax it back to its own nature." } },
+      lines = { { id = "xcl_zg_default", text = "A few have found rest. Others never will, because blood spilled for a false god does not sink back into the earth quietly. The Gurubashi bent the jungle's power to feed their Soulflayer, and it will take the shaman of the Horde many years to coax it back to its own nature." } },
       choices = {
         { text = "Then we coax it gently. The land deserves patience.", next = "BACK", reply = "Patience is the shaman's oldest gift, and I am glad to see it in you. The land will not thank us quickly, but it will thank us.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burn the old shrines and let the jungle heal itself.", next = "BACK", reply = "Fire scars the ground and does not heal it, and our people learned that on Draenor. Let the vines take the old shrines slowly, and the spirits will quiet with them.", fx = { align = { order = -1 } } },
@@ -1340,7 +1340,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "The Light in one of the Forsaken. I have listened to this land a long time, but I did not expect to hear that." },
       },
       again = {
-        { id = "h_again", text = "There's more you wish to know? The fire has time, and so do I." },
+        { id = "h_again", text = "There's more you wish to know? The fire has time, and I can spare some." },
         { id = "h_again2", text = "The elements are in no hurry tonight, and neither am I." },
       },
       choices = {
@@ -1548,7 +1548,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I would, and so would every grunt in this camp, so tell it loud. A dead soldier who woke with the Light still in their hands is a better tale than any ogre story I've heard, and I've heard a great many ogre stories." } },
+      lines = { { id = "xfpala_default", text = "I'd welcome one, and so would every grunt in this camp, so tell it loud. A dead soldier who woke with the Light still in their hands is a better tale than any ogre story I've heard, and I've heard a great many ogre stories." } },
       choices = {
         { text = "I'll tell it true, Thulbek, every word.", next = "BACK", reply = "Good, because honest stories are scarce out here, and the grunts can smell a lie through the smoke. Tell it true and they will remember your name.", fx = { align = { honor = 1 } } },
         { text = "I'll make it grander than it was. Stories need it.", next = "BACK", reply = "Ha! Now you talk like an innkeeper, and I like you for it. Make it grand enough and the grunts will drink to you until dawn.", fx = { align = { honor = -1 } } },
@@ -1577,8 +1577,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "One of the far seer's students told me how Thrall broke open the internment camps with the elements at his side, and nobody touched their stew till he finished. I'd give a month's bed for another story that good." } },
       choices = {
-        { text = "Thrall freed us with honor. Those stories should be told.", next = "BACK", reply = "They should, and I tell them every night to anyone who'll sit still. Thrall gave us back our freedom, and we owe him every telling.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Old stories don't win new fights, Thulbek.", next = "BACK", reply = "Maybe not, but they remind the grunts why they hold this wall in the rain. Without Thrall's story, Grom'gol is just a muddy fort.", fx = { align = { honor = -1 } } },
+        { text = "Thrall freed us with honor. Those stories should be told.", next = "BACK", reply = "I tell them every night to anyone who'll sit still. Thrall gave us back our freedom, and we owe him every telling.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Old stories don't win new fights, Thulbek.", next = "BACK", reply = "They remind the grunts why they hold this wall in the rain. Without Thrall's story, Grom'gol is just a muddy fort.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1605,7 +1605,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "It grows over the walls, it creeps under the doors, and something big screams out there every other night. The orcs say a fire keeps it off, but I've seen your druids sit outside the walls in the dark and come back calm, so maybe you know better." } },
       choices = {
         { text = "The jungle isn't an enemy. Grom'gol should learn to live with it.", next = "BACK", reply = "Maybe it should, but the grunts don't listen to an innkeeper about trees. Teach them yourself, druid, and I'll pour you something for the trouble.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Keep the fires lit, Thulbek. The jungle will take what it can.", next = "BACK", reply = "I will, and I'll keep them lit until dawn if I have to. The jungle never sleeps, and in this inn neither do I.", fx = { align = { order = 1 } } },
+        { text = "Keep the fires lit, Thulbek. The jungle will take what it can.", next = "BACK", reply = "Until dawn, if I have to. The jungle never sleeps, so in this inn nobody does.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1682,7 +1682,7 @@ P:NPC {
     },
     keepers_nezraz = {
       lines = {
-        { id = "kn_default", text = "Never, and he comes down from his tower to eat here just to have someone new to talk at. He loves the sun on this coast more than any goblin has a right to, so let him tell you about it, and he'll be happy for a week." },
+        { id = "kn_default", text = "Not ever. He comes down from his tower to eat here just to have someone new to talk at. He loves the sun on this coast more than any goblin has a right to, so let him tell you about it, and he'll be happy for days." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1700,8 +1700,8 @@ P:NPC {
     xhhunt = {
       big = true,
       lines = {
-        { id = "xhhunt_default", text = "Always, hunter, always. The tigers and raptors are plentiful here, and the grunts eat as though they're feeding three mouths apiece. Bring meat and I'll be your friend for a week." },
-        { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Always, hunter, and by the look of {pet}'s muzzle it's been doing some of the hunting already. Bring meat back for the grunts, save a bone for your friend, and I'll be your friend for a week." },
+        { id = "xhhunt_default", text = "Always, hunter, always. The tigers and raptors are plentiful here, and the grunts eat as though they're feeding three mouths apiece. Bring meat and I'll be your friend for life, or near enough." },
+        { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Always, hunter, and by the look of {pet}'s muzzle it's been doing some of the hunting already. Bring meat back for the grunts, save a bone for your friend, and you'll never want for a hot meal here." },
       },
       choices = {
         { text = "I'll hunt for the camp, then.", next = "BACK", reply = "The grunts will sing your name, hunter, or at least chew it. Bring me the meat and I'll have it in the pot before the sun's down.", fx = { affinity = 1, align = { order = 1 } } },

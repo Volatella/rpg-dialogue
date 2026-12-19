@@ -325,7 +325,7 @@ P:NPC {
     },
     dw_feud2 = {
       lines = {
-        { id = "dw_feud2_default", text = "It did, and serves them right. Thaurissan called up the Firelord himself to win the war, and Ragnaros burned the land to the south into ash and made the Dark Irons his slaves. They've been mad as hornets ever since, and I'd be too." },
+        { id = "dw_feud2_default", text = "Nearly, and serves them right. Thaurissan called up the Firelord himself to win the war, and Ragnaros burned the land to the south into ash and made the Dark Irons his slaves. They've been mad as hornets ever since, and I'd be too." },
       },
       choices = {
         { text = "Can we turn to something else, Motley?", next = "BACK" },
@@ -732,7 +732,7 @@ P:NPC {
       },
       choices = {
         { text = "Ironforge is the right place for it, Whelgar.", next = "BACK", reply = "Right enough, an' the scholars there will make sense o' it, which I cannae. I'm glad tae hear ye say so, if I'm honest.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Scholars hoard what they fear. I'd put it to use.", next = "BACK", reply = "Put it tae use? No' while I'm prospector here, ye'll no'. The League's careful wi' what it finds, an' so am I.", fx = { align = { order = -1 } } },
+        { text = "Scholars hoard what they fear. I'd put it to use.", next = "BACK", reply = "Put it tae use? No' while I'm prospector here, ye'll no'. The League's careful wi' what it finds, an' I'm twice as careful.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Whelgar.", next = "BACK" },
       },
     },

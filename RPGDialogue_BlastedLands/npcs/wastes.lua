@@ -272,7 +272,7 @@ P:NPC {
       },
     },
     orc = {
-      lines = { { id = "or_default", text = "They did, and before that they came to my people with axes, and before that they were something else entirely. You have changed, I am told; so have I, and neither of us for the better." } },
+      lines = { { id = "or_default", text = "I know it. Before that they came to my people with axes, and before that they were something else entirely. You have changed, I am told; so have I, and neither of us for the better." } },
       choices = {
         { text = "Do you hate the orcs, Collector?", next = "op_orcs" },
         { text = "My people are free now. We've changed.", next = "BACK", reply = "Perhaps you have, and perhaps it will last. Kum'isha has seen orcs change before, and not for the better.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -719,7 +719,7 @@ P:NPC {
       big = true,
       lines = { { id = "hp_default", text = "My people need strength more than they need comfort just now, and strength is what I can bottle. My sister would say they need their minds kept whole, and so she studies what she does, and perhaps we're both right, though I'd never tell her so." } },
       choices = {
-        { text = "Comfort heals a people. Strength alone only hardens them.", next = "BACK", reply = "Perhaps, and Lynnore would agree with you. But my people need strength first, and comfort after.", fx = { align = { order = -1 } } },
+        { text = "Comfort heals a people. Strength alone only hardens them.", next = "BACK", reply = "Lynnore would agree with you. But my people need strength first, and comfort after.", fx = { align = { order = -1 } } },
         { text = "Strength first. Grief can wait until they're safe.", next = "BACK", reply = "Exactly, and that's what I keep telling my sister. Grief will keep, and the trolls will not.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -793,7 +793,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Perhaps not, but you can't tell me how it works either, only that it does, and I find that a very poor argument from people who call my work blasphemy. I'll keep my brains in jars and you keep your prayers, and we'll see which of us learns more." } },
+      lines = { { id = "xapala_default", text = "You can't tell me how it works either, only that it does, and I find that a very poor argument from people who call my work blasphemy. I'll keep my brains in jars and you keep your prayers, and we'll see which of us learns more." } },
       choices = {
         { text = "The Light asks for faith, not proof. That's its strength.", next = "BACK", reply = "Faith, yes, and I'll grant it works, somehow. I'd just like to know how, and so would you, I think.", fx = { align = { light = 1 } } },
         { text = "Keep your jars, then. Results will settle it.", next = "BACK", reply = "Results, yes, and I'm patient. My jars and your Light, and we'll see which helps more people.", fx = { affinity = 1, align = { light = -1 } } },

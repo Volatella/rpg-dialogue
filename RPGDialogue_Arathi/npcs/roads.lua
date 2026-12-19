@@ -140,12 +140,12 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "It might, but the Forsaken down there keep dark company of their own, I'd wager, and they'd know a summoned thing the moment it crept past the fence. Phin taught us that the best way to watch is to be boring, and I've never met anything from the dark that knew how to be boring." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It might, but the Forsaken have warlocks of their own, and they'd know a summoned thing the moment it crept past the fence. Phin taught us that the best way to watch is to be boring, and your demon has been staring down at that farm like it wants to be anything but, so keep it low behind the ridge." },
+        { id = "xlock_default", text = "Maybe so. Still, the Forsaken down there keep dark company of their own, I'd wager, and they'd know a summoned thing the moment it crept past the fence. Phin taught us that the best way to watch is to be boring, and I've never met anything from the dark that knew how to be boring." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Clever, but the Forsaken have warlocks of their own, and they'd know a summoned thing the moment it crept past the fence. Phin taught us that the best way to watch is to be boring, and your demon has been staring down at that farm like it wants to be anything but, so keep it low behind the ridge." },
       },
       choices = {
         { text = "Boring it is. I'll keep my creature back.", next = "BACK", reply = "Thank you. Boring keeps us alive, and I've grown very fond of boring since I came up this ridge.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them notice. What I keep could clear that farm alone.", next = "BACK", reply = "It could, and it might bring every Forsaken in Arathi down on our heads. Please, not yet.", fx = { align = { order = -1 } } },
+        { text = "Let them notice. What I keep could clear that farm alone.", next = "BACK", reply = "And bring every Forsaken in Arathi down on our heads. Please, not yet.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Quae.", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Moving papers and crates, and the crates smell of the apothecaries' work, so Phin wants the names on those papers. I watch who comes and goes, but someone who could get inside the farm would learn more in a night than I have in a month." } },
       choices = {
-        { text = "If the Forsaken brew plague, they have to be stopped.", next = "BACK", reply = "They must, and they will be, if we learn enough before they move. So we watch, and we write down everything.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "If the Forsaken brew plague, they have to be stopped.", next = "BACK", reply = "They will be, if we learn enough before they move. So we watch, and we write down everything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whatever they're brewing could be turned to our use.", next = "BACK", reply = "Turned to our use? I'd sooner see it burned, and so would Phin. Don't let him hear you say that.", fx = { align = { light = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },

@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Mostly it is, and I've no shame in it. The wind and I have walked a long way together, so perhaps your spirits and I are old friends already." } },
       choices = {
         { text = "A good rest earns a good road tomorrow, Sam.", next = "BACK", reply = "That's exactly what I tell myself every morning, and it's lovely to hear somebody agree. Pull up a log, there's tea in the kettle.", fx = { align = { honor = 1 } } },
-        { text = "Real adventurers don't sit by fires all day, Sam.", next = "BACK", reply = "Maybe not, but the real ones are mostly dead or limping, and I'm neither. I'll keep my fire, thanks.", fx = { align = { honor = -1 } } },
+        { text = "Real adventurers don't sit by fires all day, Sam.", next = "BACK", reply = "Ha! The real ones are mostly dead or limping, and I'm neither. I'll keep my fire, thanks.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Mostly, though Marshal McBride says there are strangers on the road in red bandanas, and I've started sleeping with my kettle where I can reach it. I'm not much of a fighter, I'll admit, but nobody's ever robbed a man who offered them tea first." } },
       choices = {
         { text = "Then I'll keep watch tonight, so you can rest.", next = "BACK", reply = "You'd do that for a stranger? Then I'll make you the best cup of tea you've ever had.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A man who can't defend himself shouldn't sleep on the road.", next = "BACK", reply = "Maybe not, but I like the road too much to give it up. I'll take my kettle and my chances.", fx = { align = { light = -1 } } },
+        { text = "A man who can't defend himself shouldn't sleep on the road.", next = "BACK", reply = "Could be. Still, I like the road too much to give it up. I'll take my kettle and my chances.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Sam.", next = "BACK" },
       },
     },

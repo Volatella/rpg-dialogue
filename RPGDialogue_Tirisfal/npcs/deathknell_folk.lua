@@ -244,7 +244,7 @@ P:NPC {
       },
       choices = {
         { text = "A tailor should say where his cloth came from, Scarlet or not.", next = "BACK", reply = "Always, and I unpick the red myself. Folk deserve to know they're wearing a dead Crusader's coat.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Leave the red on and sell the coats as disguises. They'd pay more.", next = "BACK", reply = "They would, and then the Deathguard would hang them for spies, and me beside them. No, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Leave the red on and sell the coats as disguises. They'd pay more.", next = "BACK", reply = "Oh, they'd pay. Then the Deathguard would hang them for spies, and me beside them. No, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armor.", next = "BUSINESS" },
         { text = "Where do your clothes come from?", next = "source" },
         { text = "Do the dead care how they look?", next = "look" },
@@ -296,7 +296,7 @@ P:NPC {
       },
     },
     shroud2 = {
-      lines = { { id = "s2_default", text = "Some do, and I let them, and I don't ask why. One fellow wears his under his armour as a sort of shirt, and says it reminds him he's had the worst day he'll ever have already." } },
+      lines = { { id = "s2_default", text = "A few, and I let them, and I don't ask why. One fellow wears his under his armour as a sort of shirt, and says it reminds him he's had the worst day he'll ever have already." } },
       choices = {
         { text = "That's one way to keep your courage.", next = "shroud3" },
         { text = "I'd like to talk about something else.", next = "BACK" },

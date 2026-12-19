@@ -191,7 +191,7 @@ P:NPC {
     },
     agmond_knew = {
       lines = {
-        { id = "ak_default", text = "No, but I've slept near his bones, so we're acquainted in a way. Prospector Ironband in Loch Modan sent folk looking for him, and they found more of him than they wanted, so I'd not mention him to Ironband's people." },
+        { id = "ak_default", text = "Never met him, but I've slept near his bones, so we're acquainted in a way. Prospector Ironband in Loch Modan sent folk looking for him, and they found more of him than they wanted, so I'd not mention him to Ironband's people." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },

@@ -150,8 +150,8 @@ P:NPC {
         { id = "satyrs2_default", text = "Like a drunkard hearing a tavern door, they hear the old magic call, and I think they always will. Some say we should forgive them their shape, and some say we should finish what the war began." },
       },
       choices = {
-        { text = "Whatever they were, they chose this. Drive them out.", next = "BACK", reply = "They did, and I cannot forgive them for it. Drive them out, and I will help however a shade can.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "They were our people once. Pity them, at least.", next = "BACK", reply = "They were, and some nights I pity them. Then I hear their picks in the cellars, and the pity goes.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Whatever they were, they chose this. Drive them out.", next = "BACK", reply = "I cannot forgive them for it. Drive them out, and I will help however a shade can.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "They were our people once. Pity them, at least.", next = "BACK", reply = "Some nights I pity them. Then I hear their picks in the cellars, and the pity goes.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Let them dig. Dead cities are no one's business.", next = "BACK", reply = "It is my business, and it was my people's home. I will not let them dig.", fx = { align = { order = -1 } } },
       },
     },
@@ -485,7 +485,7 @@ P:NPC {
     },
     league = {
       lines = {
-        { id = "league_default", text = "The whole history of the world, {g:lad|lass}, and Darkshore has more of it lying about than most. Brann Bronzebeard himself would give his beard to see this coast, though don't tell him I said so." },
+        { id = "league_default", text = "The whole history of the world, {g:lad|lass}, and Darkshore has more of it lying about than most. Brann Bronzebeard himself would give his beard to see this coast, though you'll not hear me say it to his face." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -686,8 +686,8 @@ P:NPC {
     },
     xlock = {
       lines = {
-        { id = "xwl_default", text = "You could, and I think whatever stirs there would welcome you, and that is exactly why I do not want you near it. The Twilight cultists gather at the Glaive, and they would find someone like you very useful." },
-        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "You could, and I think whatever stirs there would welcome you. Your servant has been looking toward the Glaive since you came up the road, as if it already knows the way, and that is exactly why I do not want either of you near the cultists who gather there." },
+        { id = "xwl_default", text = "I don't doubt it. I think whatever stirs there would welcome you, and that is exactly why I do not want you near it. The Twilight cultists gather at the Glaive, and they would find someone like you very useful." },
+        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "That is what worries me. I think whatever stirs there would welcome you. Your servant has been looking toward the Glaive since you came up the road, as if it already knows the way, and that is exactly why I do not want either of you near the cultists who gather there." },
       },
       choices = {
         { text = "Then I'll go and burn them out.", next = "BACK", reply = "Then my roots will be glad of it. Burn them out, and do not linger to hear what they offer you.", fx = { align = { light = 1 } } },
@@ -785,7 +785,7 @@ P:NPC {
         { id = "glaive_kronn2_default", text = "He let Soggoth take him in its tendrils, and held still while it lifted him up, until he was close enough to its skull to strike. That one blow is the sword you see standing there now. I would like to think I would have the courage to be caught on purpose, but I am glad I was never asked." },
       },
       choices = {
-        { text = "That took more courage than most have.", next = "BACK", reply = "It did, and the stone remembers him for it, even if the world forgot. Honour him by finishing what he began.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That took more courage than most have.", next = "BACK", reply = "The stone remembers him for it, even if the world forgot. Honour him by finishing what he began.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Courage, or he had nothing left to lose.", next = "BACK", reply = "Perhaps both. The last of twenty has very little left to lose, and still he chose to spend it well.", fx = { align = { honor = -1 } } },
         { text = "What is the cult digging for?", next = "glaive_cult" },
       },
@@ -1013,7 +1013,7 @@ P:NPC {
       },
       choices = {
         { text = "We go quietly. Revenge can wait.", next = "BACK", reply = "That is wisdom, and I am ashamed of the other part of me. Quietly, then, and let the Sentinels judge the Blackwood.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
-        { text = "They've earned a fight. We go through them.", next = "BACK", reply = "They have, and I will not hold you back. But do not ask me to cheer, because I knew some of them by name.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "They've earned a fight. We go through them.", next = "BACK", reply = "I will not hold you back. But do not ask me to cheer, because I knew some of them by name.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
     furbolg = {
@@ -1116,7 +1116,7 @@ P:NPC {
     },
     xmage = {
       lines = {
-        { id = "xma_default", text = "Perhaps, but I am a druid, and the Dream is not something to fight with a spell. It calls to all of us who walked it, and I would rather wake slowly than be torn from it." },
+        { id = "xma_default", text = "A spell might, for a night. I am a druid, and the Dream is not something to fight with a spell. It calls to all of us who walked it, and I would rather wake slowly than be torn from it." },
       },
       choices = {
         { text = "Then we'll do it your way.", next = "BACK", reply = "The Dream is a delicate thing and does not like to be hurried, so I am glad you understand. We will get there, slowly.", fx = { affinity = 1, align = { order = 1 } } },

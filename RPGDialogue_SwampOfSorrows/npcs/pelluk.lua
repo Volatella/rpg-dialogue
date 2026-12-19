@@ -105,7 +105,7 @@ P:NPC {
         { id = "hh_default", text = "Perhaps once something could have been done, and perhaps one day again. For now we keep our own minds as best we can, and we grieve for theirs." },
       },
       choices = {
-        { text = "They're still your kin. Don't give up on them.", next = "BACK", reply = "We do not, and we never will, but we cannot reach them either. Thank you for seeing them as kin, stranger.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "They're still your kin. Don't give up on them.", next = "BACK", reply = "We never will, but we cannot reach them either. Thank you for seeing them as kin, stranger.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If they attack you, defend yourselves.", next = "BACK", reply = "We do, when we must, and it is a sorrow every time. They were our friends once.", fx = { align = { light = -1 } } },
       },
     },
@@ -114,8 +114,8 @@ P:NPC {
         { id = "hw_default", text = "Mostly, because we have nothing either of them wants. Stonard trades with us, and the Alliance travellers on the road nod and keep walking, and that suits us very well." },
       },
       choices = {
-        { text = "Neutrality is wise. Stay out of their quarrels.", next = "BACK", reply = "We do, and we have so far. It is a small and quiet life, but it is ours.", fx = { align = { honor = -1 } } },
-        { text = "Sooner or later, you'll have to choose a side.", next = "BACK", reply = "Perhaps, and I fear the day. But until it comes, we will keep our heads down and our baskets full.", fx = { align = { honor = 1 } } },
+        { text = "Neutrality is wise. Stay out of their quarrels.", next = "BACK", reply = "So far we have. It is a small and quiet life, but it is ours.", fx = { align = { honor = -1 } } },
+        { text = "Sooner or later, you'll have to choose a side.", next = "BACK", reply = "I fear the day. But until it comes, we will keep our heads down and our baskets full.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

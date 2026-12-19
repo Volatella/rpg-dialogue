@@ -557,7 +557,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Mining is honest work, and it doesn't care whether your heart still beats. I can teach you the basics, and I sell picks and packs, and a blacksmith's hammer if you mean to do something with the ore once you've got it." },
-        { id = "h_tauren", when = { race = "Tauren" }, text = "A tauren! I'm told your people don't care much for digging in the earth, so I'm curious what brings you to a mining trainer, though you're welcome all the same." },
+        { id = "h_tauren", when = { race = "Tauren" }, text = "A tauren! I'm told your people don't care much for digging in the earth, so I'm curious what brings you to a mining trainer, though you're welcome whatever the reason." },
       },
       again = {
         { id = "h_again", text = "I could talk shop all day, you know." },
@@ -912,7 +912,7 @@ P:NPC {
       lines = { { id = "lw_default", text = "The Dark Lady gave me my will back, and I've decided to spend it standing here. Some call that duty and some call it a rut, so which do you call it?" } },
       choices = {
         { text = "Duty. Someone has to hold the gate.", next = "BACK", reply = "There's a Deathguard in you yet. Mind you don't end up holding a gate yourself.", fx = { align = { order = 1 } } },
-        { text = "A rut. You were freed to do more than this.", next = "BACK", reply = "Maybe so, but a free man can choose a rut, and I've chosen mine.", fx = { align = { order = -1 } } },
+        { text = "A rut. You were freed to do more than this.", next = "BACK", reply = "Maybe. A free man can choose a rut, though, and I've chosen mine.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -961,7 +961,7 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with the real gate?", next = "w3_gate" },
-        { text = "A mason never stops measuring.", next = "BACK", reply = "He doesn't, and I'll tell you a secret: the chapel wall's leaning two fingers to the east. Nobody's noticed but me." },
+        { text = "A mason never stops measuring.", next = "BACK", reply = "Never stops. I'll tell you a secret: the chapel wall's leaning two fingers to the east. Nobody's noticed but me." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1052,7 +1052,7 @@ P:NPC {
     patch = {
       lines = {
         { id = "pt_default", text = "Kind of you, but your sort of mending tends to sting the dead, and I've had enough stinging for one week. A needle and a bit of embalming fluid will do me, thank you all the same." },
-        { id = "pt_scourge", when = { race = "Scourge", class = "PRIEST" }, text = "A shadow priest's hand would do me no harm, though I'd still rather wait for the needle. Thank you all the same." },
+        { id = "pt_scourge", when = { race = "Scourge", class = "PRIEST" }, text = "A shadow priest's hand would do me no harm, though I'd still rather wait for the needle. Thank you for the offer." },
       },
       choices = { { text = "As you like. Something else.", next = "BACK" } },
     },

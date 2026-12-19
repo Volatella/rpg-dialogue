@@ -140,7 +140,7 @@ P:NPC {
         { id = "wo_default", text = "One stray knight proves nothing to the Dark Lady's people; alone in Forsaken lands, a paladin is a curiosity at best and a threat at worst. Together we're an order with a purpose, and an order can prove to them that the Light in us serves them." },
       },
       choices = {
-        { text = "The Forsaken need protectors. Your order should serve them.", next = "order", fx = { affinity = 1, align = { order = 1 } }, reply = "They do, and that is exactly the work we mean to take up." },
+        { text = "The Forsaken need protectors. Your order should serve them.", next = "order", fx = { affinity = 1, align = { order = 1 } }, reply = "That is exactly the work we mean to take up." },
         { text = "Faith shouldn't need an order. Each must find their own way.", next = "order", fx = { align = { order = -1 } }, reply = "Some can walk alone, and the Light will find them there. Most of us were alone long enough in the grave, though." },
         { text = "Let me ask you about something else.", next = "order" },
       },
@@ -234,7 +234,7 @@ P:NPC {
         { id = "sh_default", text = "I didn't ask you to have one. The Dark Lady freed us so that we could choose, and you've chosen differently from me, and that's what freedom looks like. I only ask that you don't stand in my way while I help people." },
       },
       choices = {
-        { text = "I won't. We serve the same queen.", next = "BACK", reply = "We do, and she gave us all the freedom to walk different roads, mine with the Light and yours without it. Go well, and come to me if you're ever hurt.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I won't. We serve the same queen.", next = "BACK", reply = "The same queen, who gave us all the freedom to walk different roads, mine with the Light and yours without it. Go well, and come to me if you're ever hurt.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll be watching you all the same, paladin.", next = "BACK", reply = "Watch all you like, because you'll only see me bandaging deathguards and praying over the fallen. I'd rather be watched than ignored, if I'm honest.", fx = { align = { honor = -1 } } },
       },
     },
@@ -297,7 +297,7 @@ P:NPC {
     },
     d2_renee = {
       lines = {
-        { id = "d2_renee_1", text = "She does, and she runs it the way I'd run a kitchen if anyone let me, with a list for everything and a place for every key. She lets me have the hearth and doesn't ask why I'm forever adding pepper, and I've never had a kinder employer, living or otherwise." },
+        { id = "d2_renee_1", text = "Busy and tidy. She runs it the way I'd run a kitchen if anyone let me, with a list for everything and a place for every key. She lets me have the hearth and doesn't ask why I'm forever adding pepper, and I've never had a kinder employer, living or otherwise." },
       },
       choices = {
         { text = "Who stays at the Gallows' End?", next = "d2_renee2" },

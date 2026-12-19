@@ -157,7 +157,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     curse_blame_hard = {
-      lines = { { id = "ch_default", text = "I did, and I will not argue with you. Saying it plainly is a kind of honesty, and I have had little enough of that from myself." } },
+      lines = { { id = "ch_default", text = "I will not argue with you. Saying it plainly is a kind of honesty, and I have had little enough of that from myself." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     cenarius = {

@@ -669,7 +669,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hunter_kodo = {
-      lines = { { id = "hk_default", text = "No, and I would thank you not to try. A kodo may walk beside a hunter for a while out of kindness, but it belongs to the herd, and the herd will always call it home." } },
+      lines = { { id = "hk_default", text = "A kodo? I would thank you not to try. A kodo may walk beside a hunter for a while out of kindness, but it belongs to the herd, and the herd will always call it home." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     fk = {

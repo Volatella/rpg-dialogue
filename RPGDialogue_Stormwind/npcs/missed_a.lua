@@ -74,7 +74,7 @@ P:NPC {
       },
     },
     plants = {
-      lines = { { id = "p_default", text = "They did, and I'm not ashamed to say I ran until I reached the Darkshire road. I was made for catalogues and quiet rooms, and I've promised Master Mazen I'll never volunteer for an errand again." } },
+      lines = { { id = "p_default", text = "Chased is the word. I'm not ashamed to say I ran until I reached the Darkshire road. I was made for catalogues and quiet rooms, and I've promised Master Mazen I'll never volunteer for an errand again." } },
       choices = { { text = "Stay with the catalogues, then. Something else.", next = "BACK" } },
     },
     mazen = {

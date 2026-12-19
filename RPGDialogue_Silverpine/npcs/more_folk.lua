@@ -296,7 +296,7 @@ P:NPC {
     },
     d2_orc = {
       lines = {
-        { id = "d2_orc_1", text = "They would, and they would be half right. An orcish hammer moves more iron in a stroke, but it moves the iron where the arm wants it and not always where the work does, and I would rather strike twice and strike true." },
+        { id = "d2_orc_1", text = "They'd be half right. An orcish hammer moves more iron in a stroke, but it moves the iron where the arm wants it and not always where the work does, and I would rather strike twice and strike true." },
       },
       choices = {
         { text = "We strike once and it stays struck.", next = "BACK", reply = "So I have seen, on the gates of Orgrimmar. I concede the gates." },
@@ -533,7 +533,7 @@ P:NPC {
       },
     },
     custom2 = {
-      lines = { { id = "cu2_default", text = "They pass below, at dusk and again before dawn, when the Pyrewood folk change their skins. I light no fire and I do not smell of meat, and so far they have looked up the hill and seen nothing worth the climb. I keep a ward ready all the same." } },
+      lines = { { id = "cu2_default", text = "They pass below, at dusk and again before dawn, when the Pyrewood folk change their skins. I light no fire and I do not smell of meat, and so far they have looked up the hill and seen nothing worth the climb. Still, I keep a ward ready." } },
       choices = {
         { text = "You've nerve, to sit so close to them.", next = "BACK", reply = "I have very little to lose, which is often mistaken for nerve. But thank you.", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Leo.", next = "BACK" },
@@ -608,7 +608,7 @@ P:NPC {
     },
     d2_small = {
       lines = {
-        { id = "d2_small_1", text = "A big trade needs a boat, and a boat goes out where the Rot Hide can reach it, and they've a taste for boats. A man with one dock and two barrels isn't worth a gnoll's time, and I'd like to keep it that way." },
+        { id = "d2_small_1", text = "A big trade needs a boat, and a boat goes out where the Rot Hide can reach it, and they've a taste for boats. A man with one dock and two barrels isn't worth a gnoll's time, and I mean to stay beneath their notice." },
       },
       choices = {
         { text = "And the Deathguard don't protect you?", next = "d2_small2" },
@@ -627,7 +627,7 @@ P:NPC {
     },
     d2_living = {
       lines = {
-        { id = "d2_living_1", text = "They don't, and I'll admit I'm glad to see a warm face buying fish, since it means I'm doing it right. The orcs who stop at the Sepulcher eat everything I bring up, scales and all, and never once ask where it swam." },
+        { id = "d2_living_1", text = "Not long at all. I'll admit I'm glad to see a warm face buying fish, since it means I'm doing it right. The orcs who stop at the Sepulcher eat everything I bring up, scales and all, and never once ask where it swam." },
       },
       choices = {
         { text = "We've eaten worse on the road.", next = "BACK", reply = "I believe you, and I'd rather not hear the list." },

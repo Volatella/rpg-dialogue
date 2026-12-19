@@ -354,7 +354,7 @@ P:NPC {
     sf_fi_teach = {
       lines = { { id = "sf_fi_teach_l", text = "Thrall did, when he came through the camps breaking locks, with Drek'Thar's teaching still fresh in him. He looked at the burns on my hands and laughed, and told me the fire had only been waiting for me to stop being stubborn." } },
       choices = {
-        { text = "The Warchief laughed at you?", next = "BACK", reply = "He did, and I deserved it. I had been burning my hands for three years rather than ask anyone what was happening.", fx = { affinity = 1 } },
+        { text = "The Warchief laughed at you?", next = "BACK", reply = "Laughed out loud, and I deserved it. I had been burning my hands for three years rather than ask anyone what was happening.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -419,7 +419,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "Every day, and every day the Warchief tells me they're useful, and every day I swallow my words. I don't trust them, but I trust Thrall, so I watch and I wait." } },
       choices = {
         { text = "The Warchief knows best. Trust his judgement.", next = "BACK", reply = "I tell myself the same every morning when I pass the Cleft. Thrall's judgment has carried us this far, so I'll trust it.", fx = { align = { order = 1 } } },
-        { text = "Some dangers shouldn't be tolerated, whatever the Warchief says.", next = "BACK", reply = "Perhaps, and I've thought it more than once. But I'll not go against the Warchief, so I watch.", fx = { align = { order = -1 } } },
+        { text = "Some dangers shouldn't be tolerated, whatever the Warchief says.", next = "BACK", reply = "I've thought it more than once. But I'll not go against the Warchief, so I watch.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -529,7 +529,7 @@ P:NPC {
     ak_ba_worst = {
       lines = { { id = "ak_ba_worst_l", text = "That's the only rule I keep on this bench, and I've made a captain wait behind a peon for it. He shouted, and the peon lived, and I would do it again tomorrow." } },
       choices = {
-        { text = "The captain will live with the shouting.", next = "BACK", reply = "He did, and he brought me his wounds the next week all the same." },
+        { text = "The captain will live with the shouting.", next = "BACK", reply = "He did, and he still brought me his wounds the next week." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
@@ -583,7 +583,7 @@ P:NPC {
       lines = { { id = "ev_default", text = "I've asked Overlord Runthak a dozen times, and he says the grunts have enough to learn already. I say they'd learn faster if they weren't bleeding all the time, but nobody listens to the bandage man." } },
       choices = {
         { text = "Make it law. Every grunt should know first aid.", next = "BACK", reply = "At last, someone who agrees with the bandage man. Tell Runthak that, would you, because he won't listen to me.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let each grunt choose. Nobody likes being told.", next = "BACK", reply = "They don't, but they like bleeding even less. I'll keep asking, and you keep your bandages handy.", fx = { align = { order = -1 } } },
+        { text = "Let each grunt choose. Nobody likes being told.", next = "BACK", reply = "Nobody likes it. They like bleeding even less. I'll keep asking, and you keep your bandages handy.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

@@ -104,7 +104,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I wouldn't say no, because the Greymist come up the beach at night and the Sentinels can't watch every net. A paladin on the shore would let us fish without one eye on the waterline." } },
       choices = {
         { text = "I'll stand guard while you fish, then.", next = "BACK", reply = "You'd stand guard over a fisherman? Well, I'll not argue, and the Greymist will think twice with you on the beach.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The fishers chose the coast. Let them guard it.", next = "BACK", reply = "We did, and we'll keep doing it, as we always have. A bit of help wouldn't go amiss, though.", fx = { align = { order = -1 } } },
+        { text = "The fishers chose the coast. Let them guard it.", next = "BACK", reply = "We'll keep doing it, as we always have. A bit of help wouldn't go amiss, though.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -122,7 +122,7 @@ P:NPC {
     },
     dd_murk = {
       lines = {
-        { id = "ddm_default", text = "No, and I wrote to Nessa across the water the same night to tell her so. She'll have the news all over Rut'theran by now, and she'll tell it better than I can, because she always does." },
+        { id = "ddm_default", text = "Not a one. I wrote to Nessa across the water the same night to tell her so. She'll have the news all over Rut'theran by now, and she'll tell it better than I can, because she always does." },
       },
       choices = {
         { text = "A friendly rivalry keeps the fish fresh.", next = "BACK", reply = "Ha! You're right. Nessa keeps me honest, in her way.", fx = { align = { honor = 1 } } },
@@ -396,7 +396,7 @@ P:NPC {
     },
     worry2 = {
       lines = {
-        { id = "wo2_default", text = "Perhaps, but courage doesn't fill a stomach. Let the brave ones be brave, and let me make sure they have bread when they're done being brave." },
+        { id = "wo2_default", text = "Courage doesn't fill a stomach. Let the brave ones be brave, and let me make sure they have bread when they're done being brave." },
       },
       choices = {
         { text = "Smart. Someone has to think ahead.", next = "BACK", reply = "It's usually me who does. Nobody ever thanks the one who packed the bread.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -536,7 +536,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "I'm Taldan, and I sell drinks in Auberdine: water, milk and the juices from the groves. Nothing strong, I'm afraid, because the Sentinels prefer the docks quiet, and so do I." },
+        { id = "h_default", text = "I'm Taldan, and I sell drinks in Auberdine: water, milk and the juices from the groves. Nothing strong, I'm afraid, because the Sentinels prefer the docks quiet, and frankly I'm with them." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Thirsty, warrior? A cold cup of moonberry juice, perhaps, before you go and hit something?" },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Hunter, you'll want water for your skin, and something for the companion, I suppose." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "Priest, sit a moment! Have a cup of moonberry juice before you go, because I've yet to meet a priest who remembers to drink." },
@@ -590,7 +590,7 @@ P:NPC {
       },
       choices = {
         { text = "Moderation is wisdom.", next = "BACK", reply = "I wish the sailors off the Bravery believed it. Moonberry, then?", fx = { align = { order = 1 }, learn = { "highborne" } } },
-        { text = "A little ale never drowned anyone.", next = "BACK", reply = "Perhaps not, but the Highborne would disagree. Moderation, friend.", fx = { align = { order = -1 }, trait = { witty = 1 }, learn = { "highborne" } } },
+        { text = "A little ale never drowned anyone.", next = "BACK", reply = "Tell that to the Highborne. They would disagree. Moderation, friend.", fx = { align = { order = -1 }, trait = { witty = 1 }, learn = { "highborne" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -644,9 +644,9 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "The Circle teaches that steel should come last, and I suppose a bear doesn't need a sword. I respect that, though I've seen enough of the Blackwood to keep a blade by my bed all the same." } },
+      lines = { { id = "xdruid_default", text = "The Circle teaches that steel should come last, and I suppose a bear doesn't need a sword. I respect that, though I've seen enough of the Blackwood to keep a blade by my bed nonetheless." } },
       choices = {
-        { text = "The Circle's right. Steel should come after every other way.", next = "BACK", reply = "It should, and I respect the Circle for it. But a bear can't always reach the enemy.", fx = { align = { honor = 1 } } },
+        { text = "The Circle's right. Steel should come after every other way.", next = "BACK", reply = "I respect the Circle for it. But a bear can't always reach the enemy.", fx = { align = { honor = 1 } } },
         { text = "Whatever wins the fight is the right weapon.", next = "BACK", reply = "A smith's answer, and I agree with it. Keep it quiet in Darnassus, though.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -885,8 +885,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Some do, and the elves glare at the noise as if it had personally insulted them. Me, I say a good rifle's an honest tool, but I'll admit the bears hereabouts don't seem to care what shot them." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some do, and the elves glare at the noise as if it had personally insulted them. Your {pet} doesn't care much for my forge smoke, I see, because it's sneezing. Stand upwind, the pair of you, and we'll get on fine." },
+        { id = "xhuntcl_default", text = "When they do, the elves glare at the noise as if it had personally insulted them. Me, I say a good rifle's an honest tool, but I'll admit the bears hereabouts don't seem to care what shot them." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Now and again. The elves glare at the noise as if it had personally insulted them. Your {pet} doesn't care much for my forge smoke, I see, because it's sneezing. Stand upwind, the pair of you, and we'll get on fine." },
       },
       choices = {
         { text = "Out of respect, I'll keep things quiet here.", next = "BACK", reply = "That's kind of ye, and the elves'll appreciate it. They're very sensitive about noise.", fx = { align = { order = 1 } } },
@@ -1006,7 +1006,7 @@ P:NPC {
       },
       choices = {
         { text = "The forest has to come first.", next = "BACK", reply = "Aye, it does, and I'd never argue it in their hearing. But the orcs in Ashenvale aren't waitin' on the forest.", fx = { align = { order = -1 } } },
-        { text = "They'll need forges to win this war.", next = "BACK", reply = "They will, and I'll be here when they do, with the coal already burnin'.", fx = { align = { order = 1 }, affinity = 1, learn = { "warsong" } } },
+        { text = "They'll need forges to win this war.", next = "BACK", reply = "Aye, they'll need forges, and I'll be here when they do, with the coal already burnin'.", fx = { align = { order = 1 }, affinity = 1, learn = { "warsong" } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

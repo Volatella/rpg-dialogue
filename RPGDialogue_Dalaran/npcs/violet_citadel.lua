@@ -221,7 +221,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 65 } }, { questDone = TODO_QUEST("Friend of the Kirin Tor") }, { class = "MAGE" } } } },
           fail = { next = "secret_no", fx = { affinity = -1 } } },
         { text = "You were right to break their silence.", next = "BACK", reply = "Kind of you to say, though I'd ask you not to say it too loudly in the Citadel, because the council has long memories and I need their votes next season.", fx = { align = { order = -1 } } },
-        { text = "A council's word should be kept. They had their reasons.", next = "BACK", reply = "They did, and I don't doubt they believed them, but reasons are cold comfort to the people of Southshore who'd have died waiting for us to stay quiet.", fx = { align = { order = 1 } } },
+        { text = "A council's word should be kept. They had their reasons.", next = "BACK", reply = "I don't doubt they believed them, but reasons are cold comfort to the people of Southshore who'd have died waiting for us to stay quiet.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -852,7 +852,7 @@ P:NPC {
       { id = "wy_2", text = "That we're rebuilding the city exactly as it was, with all the same mistakes. Antonidas would have told us to build it better, and nobody's listening." },
     },
     hopes = {
-      { id = "hp_1", text = "Give me one day when I can lower the wards and not lie awake wondering what's coming through. I'd sleep for a week." },
+      { id = "hp_1", text = "Give me one day when I can lower the wards and not lie awake wondering what's coming through. I'd sleep straight through to spring." },
       { id = "hp_2", text = "I hope to take up my own research again some day, the work I set aside when Antonidas died. I'll know the city is truly safe when I can." },
     },
     favor = {

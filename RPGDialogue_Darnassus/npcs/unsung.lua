@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Very like, because both are trust held for others, and both require care. Your spirits might understand that." } },
       choices = {
         { text = "Trust kept carefully is honourable, Garryeth.", next = "BACK", reply = "I have kept it so for longer than most of your kind have kept records at all. Your spirits and my ledgers would get along, I think.", fx = { align = { order = 1 } } },
-        { text = "Coin is not prayer.", next = "BACK", reply = "No, but both are kept by someone who promised to keep them. I would ask you not to make light of either in my vault.", fx = { align = { order = -1 } } },
+        { text = "Coin is not prayer.", next = "BACK", reply = "Indeed not. Both are kept by someone who promised to keep them. I would ask you not to make light of either in my vault.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Now and then, mostly offerings to be held until the Temple decides how to spend them. They leave everything in perfect order, unlike the adventurers coming back from Ashenvale with mud on every coin." } },
       choices = {
-        { text = "Offerings given in faith should go to the needy.", next = "BACK", reply = "They should, and they do, once the Temple decides who is needy. I only keep the coin safe while the priestesses argue about it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Offerings given in faith should go to the needy.", next = "BACK", reply = "They go there once the Temple decides who is needy. I only keep the coin safe while the priestesses argue about it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Offerings are coin like any other, better kept than given away.", next = "BACK", reply = "A banker's answer, priest, and I am not sure whether to be pleased or alarmed. Elune may have her own opinion on it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -63,7 +63,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A shield with a Warsong axe still stuck in it, which its owner wished to keep exactly as it was. I listed it as one shield, kaldorei, with one axe, orcish, attached, and it remains the only item in my vault that unsettles Lairn." } },
       choices = {
-        { text = "Keep that shield safe. Such things should be remembered.", next = "BACK", reply = "I will, and its owner may collect it whenever she likes. It came back from Ashenvale split nearly in two, and I will not be the one who loses what is left of it.", fx = { align = { honor = 1 } } },
+        { text = "Keep that shield safe. Such things should be remembered.", next = "BACK", reply = "Safe as the roots. Its owner may collect it whenever she likes. It came back from Ashenvale split nearly in two, and I will not be the one who loses what is left of it.", fx = { align = { honor = 1 } } },
         { text = "A broken shield is scrap. Melt it down.", next = "BACK", reply = "Its owner did not think so, and it is her shield. I keep what I am given, exactly as it was given.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -75,7 +75,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Once, a crate of webwood spider eggs that the owner insisted were dormant, and they were not. Your {pet} is welcome to wait by the door, where it can't be mistaken for a deposit." },
       },
       choices = {
-        { text = "Those eggs should have been burned in Shadowglen.", next = "BACK", reply = "They should have, and I have said so to the owner, at length. The smell lingered for a week.", fx = { align = { order = 1 } } },
+        { text = "Those eggs should have been burned in Shadowglen.", next = "BACK", reply = "They should have, and I have said so to the owner, at length. The smell lingered for days.", fx = { align = { order = 1 } } },
         { text = "I'd have tried it too. Spider eggs fetch good coin.", next = "BACK", reply = "You'll want a better vault than mine to keep them in. I am still finding webs in the corners.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Keeping your shield up when your arm is shaking, because that's when the Warsong hit hardest and it's when most of you drop it. Arias'ta will talk to you about spirit, and I'll make sure your shield is still up while you listen." } },
       choices = {
         { text = "Drill me until the shield stays up.", next = "BACK", reply = "We will drill until your arm forgets how to drop it. It is the only lesson that matters in Ashenvale.", fx = { align = { order = 1 } } },
-        { text = "I'd rather hit first than hide behind a shield.", next = "BACK", reply = "Many do, and the Warsong are very glad of it. I have carried some of them home from Ashenvale myself.", fx = { align = { order = -1 } } },
+        { text = "I'd rather hit first than hide behind a shield.", next = "BACK", reply = "The Warsong are very glad of fighters like that. I have carried some of them home from Ashenvale myself.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -283,14 +283,14 @@ P:NPC {
       },
       choices = {
         { text = "Fair point. I'll plan for being caught.", next = "BACK", reply = "Good, because you will be caught, rogue, sooner or later. The ones who planned for it are the ones who walk away.", fx = { align = { order = 1 } } },
-        { text = "If I'm caught, a shield wouldn't save me anyway.", next = "BACK", reply = "Perhaps not, but knowing how to fall back might. Plan for it anyway.", fx = { align = { order = -1 } } },
+        { text = "If I'm caught, a shield wouldn't save me anyway.", next = "BACK", reply = "Knowing how to fall back might. Plan for it anyway.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Some do, but not me, because a good mage ends a fight before my arm tires. Just remember who's taking the blows, and don't set my students on fire while you're at it." },
+        { id = "xmage_default", text = "Not I, because a good mage ends a fight before my arm tires. Just remember who's taking the blows, and don't set my students on fire while you're at it." },
       },
       choices = {
         { text = "I'll remember, and I'll aim with care.", next = "BACK", reply = "My students will be grateful, mage, and so am I. Nothing is worse than being singed by a friend.", fx = { align = { honor = 1 } } },
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "When they come back from patrol with Horde arrows in their flanks, yes, and I've sat up through many nights with them. The priestesses will pray over a saber as readily as over a Sentinel, because both serve, and both bleed." } },
       choices = {
         { text = "Any creature that serves deserves healing, and I'll help.", next = "BACK", reply = "The sabers will remember your kindness, priest. They do not forget.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers are for people, and a saber needs a druid.", next = "BACK", reply = "Perhaps, but a saber does not mind who mends her, only that she is mended. Any help is welcome.", fx = { align = { light = -1 } } },
+        { text = "Prayers are for people, and a saber needs a druid.", next = "BACK", reply = "A saber does not mind who mends her, only that she is mended. Any help is welcome.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -892,7 +892,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "More than you'd think, because you won't treat her like a chair, which is the mistake most riders make. The trouble is that your companion will want to run alongside, and a saber hates being raced by something smaller than she is." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It does, because you won't treat her like a chair, which is the mistake most riders make. Your {pet} will want to keep up when you ride, I can see it already, so let it, but don't let it win, or my sabers will sulk for a week." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It does, because you won't treat her like a chair, which is the mistake most riders make. Your {pet} will want to keep up when you ride, I can see it already, so let it, but don't let it win, or my sabers will sulk till the next moon." },
       },
       choices = {
         { text = "I'll let her set the pace and learn it.", next = "BACK", reply = "Then she will teach you more than I could. Most of my students only learn that after their third fall.", fx = { align = { order = 1 } } },
@@ -930,7 +930,7 @@ P:NPC {
       },
       choices = {
         { text = "Teach me. I'll learn the saber's way.", next = "BACK", reply = "She will forgive you the rest, if you learn her way. Come back tomorrow.", fx = { align = { order = 1 } } },
-        { text = "I'll have a steed of my own soon, and it won't sulk.", next = "BACK", reply = "You will, and I hope it is patient with you. Sabers are not the only creatures who sulk.", fx = { align = { order = -1 } } },
+        { text = "I'll have a steed of my own soon, and it won't sulk.", next = "BACK", reply = "Then I hope it is patient with you. Sabers are not the only creatures who sulk.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
@@ -1128,7 +1128,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Many do, and I don't think the Circle minds as long as you remember which oath came first. A band of companions is a promise too, so be sure you can keep both before you take them on." } },
+      lines = { { id = "xdruid_default", text = "I don't think the Circle minds as long as you remember which oath came first. A band of companions is a promise too, so be sure you can keep both before you take them on." } },
       choices = {
         { text = "The Circle's oath comes first, and any guild comes after.", next = "BACK", reply = "The Circle will be glad to hear it. A guild can be a fine thing for a druid.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My companions will need me more than the Circle ever will.", next = "BACK", reply = "Perhaps they will, but the Circle will still be there when they are gone. Remember which oath came first.", fx = { align = { order = -1 } } },
@@ -1197,7 +1197,7 @@ P:NPC {
       },
       choices = {
         { text = "A guild should have rules and ranks, or it's a mob.", next = "BACK", reply = "Rules and ranks are fine things, and many guilds have both. But a guild without friendship is no better than a mob.", fx = { align = { order = 1 } } },
-        { text = "Friends shouldn't need a charter to stand together.", next = "BACK", reply = "They should not, and the best ones do not. But a charter helps them remember why they stood together in the first place.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "Friends shouldn't need a charter to stand together.", next = "BACK", reply = "The best ones never do. But a charter helps them remember why they stood together in the first place.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1320,7 +1320,7 @@ P:NPC {
       },
       choices = {
         { text = "Gentle, then. The colors should speak for themselves.", next = "BACK", reply = "Gentle it is, then, and the Temple will be glad of it. Colours have a voice of their own.", fx = { align = { order = 1 } } },
-        { text = "A little lightning never hurt a tabard.", next = "BACK", reply = "It would, and the Temple would never let me hear the end of it. I will leave the lightning to you.", fx = { align = { order = -1 } } },
+        { text = "A little lightning never hurt a tabard.", next = "BACK", reply = "Oh, it would. The Temple would never let me hear the end of it. I will leave the lightning to you.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1329,7 +1329,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Have you ever seen a tabard on a bear? I'm told a druid spends much of the day as one, or as a cat, and it looks ridiculous. I still think the Enclave would look splendid in proper colors, and I've told them so twice." } },
       choices = {
         { text = "The Circle should wear its colors proudly, like any guild.", next = "BACK", reply = "It should, and I would be delighted to stitch one for them. Even a bear can wear a little colour.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A druid needs no colors to show what they serve.", next = "BACK", reply = "Perhaps not, but colours make it easier for friends to find you. Even druids have friends.", fx = { align = { order = -1 } } },
+        { text = "A druid needs no colors to show what they serve.", next = "BACK", reply = "Colours make it easier for friends to find you. Even druids have friends.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1668,7 +1668,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Better together than either alone, I've always thought, because a bandage holds while the prayer works and a prayer reaches what a bandage can't. The priestesses agree, mostly, though they don't like to hear it from a man with linen in his pockets." } },
       choices = {
         { text = "Prayer reaches deeper, but I'll carry linen as well.", next = "BACK", reply = "The wounded will thank you for both. I keep a roll in every pocket, and the priestesses laugh at me for it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A good bandage is surer than any prayer.", next = "BACK", reply = "Surer, and quicker, and it does not ask anything of you. But do not tell the Temple I said so.", fx = { align = { light = -1 } } },
+        { text = "A good bandage is surer than any prayer.", next = "BACK", reply = "Surer, and quicker, and it does not ask anything of you. But you did not hear that from me.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1721,7 +1721,7 @@ P:NPC {
       },
       choices = {
         { text = "Linen it is. I'll heal the slow, plain way.", next = "BACK", reply = "Welcome at my table, then. Linen is the honest way.", fx = { align = { light = 1 } } },
-        { text = "I'll learn it, though my own means work faster.", next = "BACK", reply = "They may, but I would rather you knew both. Learn the knots, at least.", fx = { align = { light = -1 } } },
+        { text = "I'll learn it, though my own means work faster.", next = "BACK", reply = "Faster, maybe. Still, I would rather you knew both. Learn the knots, at least.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1881,10 +1881,10 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Some do, and they make good students, because they understand that healing takes patience. The impatient ones blow up my cauldrons, but priests usually wait for the brew to settle." } },
+      lines = { { id = "xapriest_default", text = "A few. Priests make good students, because they understand that healing takes patience. The impatient ones blow up my cauldrons, but priests usually wait for the brew to settle." } },
       choices = {
         { text = "Then I'll learn to wait, and pray while I do.", next = "BACK", reply = "A patient alchemist is a fine one. Prayer is a good companion for a simmering pot.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Potions are surer than prayer, so I'd like to learn.", next = "BACK", reply = "They are surer, in their way, and I am glad to teach you. But do not tell the Temple I said so.", fx = { align = { light = -1 } } },
+        { text = "Potions are surer than prayer, so I'd like to learn.", next = "BACK", reply = "They are surer, in their way, and I am glad to teach you. But if the Temple asks, I never said it.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2013,7 +2013,7 @@ P:NPC {
     },
     danger = {
       lines = {
-        { id = "da_default", text = "Only to the careless. The worst I've seen was a student who boiled a flask dry and filled the Terrace with green smoke, and Lysheana didn't speak to me for a week." },
+        { id = "da_default", text = "Only to the careless. The worst I've seen was a student who boiled a flask dry and filled the Terrace with green smoke, and Lysheana didn't speak to me for a month." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK", fx = { trait = { witty = 1 } } },

@@ -195,7 +195,7 @@ P:NPC {
       },
     },
     light_elune = {
-      lines = { { id = "le_default", text = "No, and I won't. Elune watched over me long before Delgren came, and I still say her prayers when the moon rises. But I've started saying his when it sets, and some nights I can't tell where one prayer ends and the other begins. If that makes me half a convert, I'm not ashamed of it." } },
+      lines = { { id = "le_default", text = "Never. Elune watched over me long before Delgren came, and I still say her prayers when the moon rises. But I've started saying his when it sets, and some nights I can't tell where one prayer ends and the other begins. If that makes me half a convert, I'm not ashamed of it." } },
       choices = {
         { text = "Two lights are better than one in the dark.", next = "BACK", reply = "Most nights it feels exactly so. When the tower's fires burn, I'll take every light I can find.", fx = { align = { light = 1 } } },
         { text = "A divided heart serves neither well.", next = "BACK", reply = "My elders say exactly that, and perhaps they're right. But my heart was never so whole that the Light had to break it open.", fx = { align = { order = 1 } } },

@@ -113,7 +113,7 @@ P:NPC {
       },
       choices = {
         { text = "It stays close, Janice. Nothing will harm you here.", next = "BACK", reply = "Do keep it away from the window, though. John's coat is out there, and I can't bear to look.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My demon has seen far worse than your ghouls, Janice.", next = "BACK", reply = "I'm sure it has, and I'm sure you mean to comfort me, but please, keep it close all the same.", fx = { align = { light = -1 } } },
+        { text = "My demon has seen far worse than your ghouls, Janice.", next = "BACK", reply = "I'm sure it has, and I'm sure you mean to comfort me, but please, keep it close anyway.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Janice.", next = "BACK" },
       },
     },
@@ -281,7 +281,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "No, for the plague has left them nothing but pain, and a clean blow is a mercy. What grieves me is how few who swing the blade ever stop to think of the wolf it was before the Scourge came." } },
       choices = {
         { text = "Then I'll strike cleanly and remember what they were.", next = "BACK", reply = "Thank you. That is all the hunter's way asks, and it is more than most give.", fx = { align = { light = 1 } } },
-        { text = "A beast is a beast. I can't mourn every wolf I kill.", next = "BACK", reply = "No, and I would not ask you to mourn them all. But think of one, now and then, as you walk on.", fx = { align = { light = -1 } } },
+        { text = "A beast is a beast. I can't mourn every wolf I kill.", next = "BACK", reply = "I would not ask you to mourn them all. But think of one, now and then, as you walk on.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -549,7 +549,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Only that it feels cold and still from here, and the birds won't fly over it. I've not found the courage to walk east since, but some nights I hear Pamela singing, very far away, and I'd give anything to know whether she's really out there." } },
       choices = {
         { text = "I'll ask the spirits, and I'll find her.", next = "BACK", reply = "Thank you. If she's singing, I want to know where, and if she isn't, I want to know why.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some answers are worse than silence, Marlene.", next = "BACK", reply = "Perhaps, but silence has had me long enough. Please, if you're willing.", fx = { align = { light = -1 } } },
+        { text = "Some answers are worse than silence, Marlene.", next = "BACK", reply = "Silence has had me long enough. Please, if you're willing.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Marlene?", next = "BACK" },
       },
     },
@@ -558,7 +558,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "All I know is that the dead came down the road from Corin's Crossing, and Joseph took his soldiers to the square to hold them, and I took Pamela and hid her in the house. After that I ran, and I've been on this hill ever since, waiting for word." } },
       choices = {
         { text = "Joseph held the square bravely. I'll find what remains.", next = "BACK", reply = "He'd want it known that he held, and I'd want her found.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The truth would only hurt you, Marlene.", next = "BACK", reply = "It might, but I've been hurting for years without knowing. I'd rather hurt with the truth.", fx = { align = { honor = -1 } } },
+        { text = "The truth would only hurt you, Marlene.", next = "BACK", reply = "Let it. I've been hurting for years without knowing. I'd rather hurt with the truth.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Marlene.", next = "BACK" },
       },
     },
@@ -936,7 +936,7 @@ P:NPC {
       lines = { { id = "xcl_scholo_default", text = "Then the house is only a house again, or as near as it can be with so much wrong in its walls. Lucien and I were made to bow to the students as they came and went, and somehow that galled me most, considering everything else they did to us." } },
       choices = {
         { text = "You and Lucien deserve your rest, as much as anyone.", next = "BACK", reply = "Thank you. Lucien would say we deserve nothing, but I think we might deserve a little rest.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The house got what it bargained for. The Barovs built it on bargains.", next = "BACK", reply = "It did, and so did we, for keeping its doors. I'll not argue with you, {g:sir|madam}.", fx = { align = { light = -1 } } },
+        { text = "The house got what it bargained for. The Barovs built it on bargains.", next = "BACK", reply = "So did we, for keeping its doors. I'll not argue with you, {g:sir|madam}.", fx = { align = { light = -1 } } },
         { text = "Will you and Lucien be able to rest now?", next = "xcl_scholo2" },
       },
     },

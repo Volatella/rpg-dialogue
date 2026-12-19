@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Show them mercy where we can. They're still shen'dorei.", next = "BACK", reply = "I'd like to believe that's still possible, and I'm glad someone else does. Rorian will want to hear it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They chose the cult. They answer for it.", next = "BACK", reply = "They did, and some days I can't argue with that. I only wish it didn't feel so much like cutting off our own hand.", fx = { align = { light = -1 } } },
+        { text = "They chose the cult. They answer for it.", next = "BACK", reply = "Some days I can't argue with that. I only wish it didn't feel so much like cutting off our own hand.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -462,7 +462,7 @@ P:NPC {
     },
     w8_rng2 = {
       lines = {
-        { id = "w8_rng2_a", text = "It isn't, and we know every path because we have to. I don't blame anyone for going below the clouds, but I'd be lying if I said I didn't count the empty bunks some nights." },
+        { id = "w8_rng2_a", text = "Not many at all. We know every path because we have to. I don't blame anyone for going below the clouds, but I'd be lying if I said I didn't count the empty bunks some nights." },
       },
       choices = {
         { text = "The grove is well guarded, even so.", next = "BACK" },
@@ -499,7 +499,7 @@ P:NPC {
     },
     val_xy3 = {
       lines = {
-        { id = "val_xy3_1", text = "We do, and that's what makes it so tiresome. We've agreed that he tries first if there's time, and I draw if there isn't, and neither of us is happy with it, which I suppose makes it fair." },
+        { id = "val_xy3_1", text = "That's what makes it so tiresome. We've agreed that he tries first if there's time, and I draw if there isn't, and neither of us is happy with it, which I suppose makes it fair." },
       },
       choices = {
         { text = "That sounds like a good bargain. Something else.", next = "BACK" },

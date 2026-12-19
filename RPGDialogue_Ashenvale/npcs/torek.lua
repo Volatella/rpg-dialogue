@@ -138,7 +138,7 @@ P:NPC {
     why_forest = {
       big = true,
       lines = {
-        { id = "wf_default", text = "Maybe not, but the Horde needs timber and the elves won't sell it, so here we are. I didn't start this, {class}; I just mean to finish my part of it well." },
+        { id = "wf_default", text = "The Horde needs timber and the elves won't sell it, so here we are. I didn't start this, {class}; I just mean to finish my part of it well." },
       },
       choices = {
         { text = "Then we'll finish it together.", next = "BACK", reply = "Together, then, and we'll make a song of it. Lok'tar, {class}.", fx = { align = { light = -1 } } },

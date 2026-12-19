@@ -561,7 +561,7 @@ P:NPC {
     },
     hu_spirit = {
       big = true,
-      lines = { { id = "hsp_default", text = "Some would, and I'm a shaman, so I don't laugh at it. But spirits don't drag caravan drivers into the grass, and if he is one, he can take it up with the elements after I've had his hide nailed to my wall." } },
+      lines = { { id = "hsp_default", text = "I'm a shaman, so I don't laugh at it. But spirits don't drag caravan drivers into the grass, and if he is one, he can take it up with the elements after I've had his hide nailed to my wall." } },
       choices = {
         { text = "Then I'll hunt him, and thank him when he falls.", next = "hunter", reply = "Thank him all you like, so long as he falls. The tauren will like you for it, and so will I.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Spirit or beast, he dies the same.", next = "hunter", reply = "That's an orc's answer, and it's mine too, on most days. Go and get him.", fx = { align = { light = -1 } } },
@@ -575,7 +575,7 @@ P:NPC {
     hu_raptor = {
       lines = {
         { id = "hra_default", text = "Worse than ever, the Sunscale and the scytheclaws both, and they've started raiding the camps for eggs and goods. I'll send you after them when you're ready, but don't go into their dens alone, because a raptor pack fights like a war band and thinks faster than most of my grunts." },
-        { id = "hra_troll", when = { race = "Troll" }, text = "They are, and you'll know raptors better than any orc here, since your people raised them on the islands. Tell me plainly, can the scytheclaws be tamed, or have I got to kill every one of them?" },
+        { id = "hra_troll", when = { race = "Troll" }, text = "Bolder by the week. You'll know raptors better than any orc here, since your people raised them on the islands. Tell me plainly, can the scytheclaws be tamed, or have I got to kill every one of them?" },
       },
       choices = {
         { text = "Tame the young ones, and kill the leaders.", next = "hunter", reply = "The Darkspear handle them that way, I hear. I'll leave the taming to you.", fx = { affinity = 1, trait = { practical = 1 } } },
@@ -891,7 +891,7 @@ P:NPC {
     { id = "g_druid", when = { class = "DRUID" }, text = "Druid-kin, good. I need eyes that see the land the way the Earth Mother does, so sit, and I'll tell you what's wrong with it." },
     { id = "g_away", when = { away = 14 }, text = "Welcome, child. In {away} the land has not healed, I'm sorry to say. Grass is slow to forgive. Sit, and I'll tell you what has changed." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I heard you left someone here angry not long ago. The land is troubled enough, friend, so I'd ask you not to add to it." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone at the Crossroads spoke warmly of you, and warm words are rare enough out here. The Earth Mother notices kindness, and so do I." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone at the Crossroads spoke warmly of you, and warm words are rare enough out here. The Earth Mother notices kindness, and I am not far behind her." },
   },
 
   notice = {
@@ -917,7 +917,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_tonga_default", text = "The Druids of the Fang went into the Wailing Caverns to heal the land and came out wrong, and the water rose with them, poisoned with their dreams. A druid in your company should feel it near the Lushwater and the Stagnant Oasis, and should be careful not to sleep there." } },
       choices = {
-        { text = "They were healers once, and they deserve a chance to be saved.", next = "BACK", reply = "They were, and some part of them may still be. If you find one who wakes from it, bring him to me, and I will try.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "They were healers once, and they deserve a chance to be saved.", next = "BACK", reply = "Some part of them may still be. If you find one who wakes from it, bring him to me, and I will try.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Stop them before they poison any more of the land.", next = "BACK", reply = "Then stop them, though it grieves me to say it. The land must come first, even before those who once tended it.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Tonga.", next = "BACK" },
       },
@@ -926,7 +926,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_wc_default", text = "Then the nightmare under the Barrens may finally be loosening its grip. Naralex went down to make this land green again, but his dream turned sour and poisoned the oases from below, and that was the power Thunder Bluff sent me to find. I'll write to Hamuul tonight; a stranger's hand did what the Circle's could not." } },
       choices = {
-        { text = "Naralex meant well. He deserves to be saved, not blamed.", next = "BACK", reply = "He did, and I believe he can still be saved. Go into the caverns, and bring his dream back to the waking world.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Naralex meant well. He deserves to be saved, not blamed.", next = "BACK", reply = "I believe he can still be saved. Go into the caverns, and bring his dream back to the waking world.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "His good intentions poisoned the Barrens. He should answer for it.", next = "BACK", reply = "He may yet answer for it, but not to us. Save him first, and let the Earth Mother judge him after.", fx = { align = { light = -1 } } },
         { text = "The oases should begin to heal now, I'd think.", next = "xcl_wc2" },
       },
@@ -1062,7 +1062,7 @@ P:NPC {
     },
     druid = {
       lines = {
-        { id = "dr_default", text = "You can, and you should, but carefully. The druids in those caverns were trying to heal the land too, and they walked into the Dream and didn't come out themselves. Heal from the waking world first." },
+        { id = "dr_default", text = "Gladly, but carefully. The druids in those caverns were trying to heal the land too, and they walked into the Dream and didn't come out themselves. Heal from the waking world first." },
         { id = "dr_pupil", when = { origin = "tauren_hamuul_pupil" },
           text = "You studied under Hamuul as I did, so you've heard his warning about the Dream already. Those druids under the Barrens heard it too, and went anyway." },
       },
@@ -1297,10 +1297,10 @@ P:NPC {
       big = true,
       lines = {
         { id = "xrogue_default", text = "Naturally, and the Society has never pretended otherwise, whatever it tells the tauren. The spiders and serpents of the Barrens carry venoms that would interest anyone with a blade, though I'd rather not write it all down where our hooved friends might read it." },
-        { id = "xrogue_scourge", when = { race = "Scourge" }, text = "They do, and you'll know as well as I do that the Dark Lady values both. The spiders and serpents of the Barrens carry venoms that would interest anyone with a blade, though I'd rather not write it all down where our hooved friends might read it." },
+        { id = "xrogue_scourge", when = { race = "Scourge" }, text = "You'll know as well as I do that the Dark Lady values both. The spiders and serpents of the Barrens carry venoms that would interest anyone with a blade, though I'd rather not write it all down where our hooved friends might read it." },
       },
       choices = {
-        { text = "Better the tauren don't know everything. Secrets keep us strong.", next = "BACK", reply = "Strong and quiet, yes, the Society's two favourite qualities. I'll trust you to keep it that way.", fx = { align = { order = -1 } } },
+        { text = "Better the tauren don't know everything. Secrets keep us strong.", next = "BACK", reply = "Strong and quiet, yes, the Society's two favourite qualities. I'll trust you to stay both.", fx = { align = { order = -1 } } },
         { text = "The Horde should know what its allies are brewing.", next = "BACK", reply = "They do know, mostly, in the reports. Whether they read past the first page is another question entirely.", fx = { align = { order = 1 } } },
         { text = "You seem to be studying everything that grows out here.", next = "study" },
       },
@@ -1703,7 +1703,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Most of them, and they look at me sideways when I don't, so lately I mutter a word over every kodo before the cleaver comes down. I don't know who's listening, but the meat tastes no worse for it." } },
       choices = {
         { text = "Thanking the beast is a good habit. Keep it.", next = "BACK", reply = "I will, though I'll never say it out loud to the tauren. The kodo don't seem to mind it either.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Meat is meat. Prayers won't make it any tenderer.", next = "BACK", reply = "No, but they don't make it tougher, either, and the tauren like it. I'll keep muttering, and you keep eating.", fx = { align = { light = -1 } } },
+        { text = "Meat is meat. Prayers won't make it any tenderer.", next = "BACK", reply = "True enough. They don't make it tougher, either, and the tauren like it. I'll keep muttering, and you keep eating.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Zargh.", next = "BACK" },
       },
     },
@@ -1893,7 +1893,7 @@ P:NPC {
       lines = { { id = "xpt_boorand_default", text = "Every day, and I can tell which ones will last by how they order their supper. The ones who share a pot come back in a month, and the ones where each grunt eats alone with his back to the others usually don't come back at all." } },
       choices = {
         { text = "A company that shares a pot shares the danger too.", next = "BACK", reply = "Together is how they come home. Eat together tonight, and I'll keep the pot hot for you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A grunt who can't eat alone won't last out here.", next = "BACK", reply = "Maybe so, but the grunts who eat alone usually die alone too. I'll set you a bowl anyway, just in case.", fx = { align = { honor = -1 } } },
+        { text = "A grunt who can't eat alone won't last out here.", next = "BACK", reply = "Could be. The grunts who eat alone usually die alone too. I'll set you a bowl anyway, just in case.", fx = { align = { honor = -1 } } },
         { text = "Thanks, Boorand.", next = "BACK" },
       },
     },
@@ -1928,7 +1928,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "I'm glad of it, because the supply kodos are slow and the travellers are hungry. Zhevra makes a fine stew and plainstrider makes a poor one, but I'll cook either if a hunter brings it in clean." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and your {pet} can sleep by the fire tonight while I cook whatever you bring in. The tauren snore loud enough to scare off anything else that might come in." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every week, and your {pet} can sleep by the fire tonight while I cook whatever you bring in. The tauren snore loud enough to scare off anything else that might come in." },
       },
       choices = {
         { text = "I'll share my game with the inn, Boorand.", next = "BACK", reply = "Bless you, then, and the travellers will eat well tonight. Bring it in clean, and I'll give it pride of place in the pot.", fx = { align = { honor = 1 } } },
@@ -1941,7 +1941,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Not the way they speak to you, but I hear them in the wind riders' grumbling and in the dust before the rains. My grandmother said the oases ran sweeter when she was young, and lately the water tastes wrong, so the spirits must feel it worse than we do." } },
       choices = {
         { text = "Then the oases must be healed, and the spirits with them.", next = "BACK", reply = "You speak as my grandmother did, and I'll pour you a drink to it. May the Earth Mother guide your hands to that healing.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The Barrens have always been harsh. Let them be.", next = "BACK", reply = "They have, but not like this, I think. Still, I'll keep the stew hot, and we'll see who's right when the rains come.", fx = { align = { light = -1 } } },
+        { text = "The Barrens have always been harsh. Let them be.", next = "BACK", reply = "Never like this, I think. Still, I'll keep the stew hot, and we'll see who's right when the rains come.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -55,7 +55,7 @@ P:Views { topic = "background", views = {
   } },
   { id = "bored", text = "Everyone's got a sad story. Yours isn't the worst.", fx = { align = { light = -1 }, trait = { cruel = 1 } }, replies = {
     { id = "a", text = "I never said it was the worst. You asked, {class}, and next time I'll remember not to answer.", fx = { affinity = -1 } },
-    { id = "b", text = "That's a cold thing to say to someone's face, and it may be true, but it's cold all the same.", fx = { affinity = -1 } },
+    { id = "b", text = "That's a cold thing to say to someone's face, and it may be true, but it's cold even so.", fx = { affinity = -1 } },
   } },
 } }
 

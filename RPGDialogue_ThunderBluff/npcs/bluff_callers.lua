@@ -19,7 +19,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The fire leaps a little higher when you come, {class}. Sit with me again, and let us talk of what the elements have shown you." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back to my fire. Sit if you must, but the elements are quiet around you today, and so am I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've come back to my fire. Sit if you must, but the elements are quiet around you today, and I have nothing to add to them." },
     { id = "g_hi", text = "Sit by the fire a while, {class}. It has been burning since morning and it likes company." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "The earth is steady under you now, I can see it in the way you stand. Come, let us talk about what comes next." },
   },
@@ -106,7 +106,7 @@ P:NPC {
       },
     },
     thrall_ways = {
-      lines = { { id = "thrall_ways_d", text = "He did, and the elements were glad of it. The orcs forgot the spirits when the demons came to them, and Thrall brought them back, and now orc and tauren sit by the same fire and learn the same lessons." } },
+      lines = { { id = "thrall_ways_d", text = "The elements were glad of it when he did. The orcs forgot the spirits when the demons came to them, and Thrall brought them back, and now orc and tauren sit by the same fire and learn the same lessons." } },
       choices = {
         { text = "The spirits forgive, then.", next = "BACK", reply = "They forgive those who return. That is all they have ever asked." },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -302,7 +302,7 @@ P:NPC {
     },
     org = {
       lines = {
-        { id = "org_d", text = "Always, and it comes in faster than I can call it. The Warchief's riders say the city grows by the week, and that there is work for every pair of hands in the Barrens and beyond, so nobody up here need sit idle." },
+        { id = "org_d", text = "Word comes in faster than I can call it. The Warchief's riders say the city grows by the week, and that there is work for every pair of hands in the Barrens and beyond, so nobody up here need sit idle." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

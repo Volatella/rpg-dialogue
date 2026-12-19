@@ -317,8 +317,8 @@ P:Pool {
         { id = "mo_orc", when = { race = "Orc" }, text = "Your great-grandfathers, master, the ones who learned from Gul'dan and drank the blood and turned your people green. Thrall's Horde calls them traitors now, and the Burning Blade still hides in the Barrens calling my sisters up, so you're in mixed company." },
       },
       choices = {
-        { text = "Gul'dan was a traitor to his people.", next = "past", reply = "He was, and the most interesting man I ever served. Traitors usually are.", fx = { align = { honor = 1 } } },
-        { text = "Gul'dan knew what power costs, and paid.", next = "past", reply = "He did, and he died for it, torn apart in a tomb. I hope you're keeping better accounts, master.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Gul'dan was a traitor to his people.", next = "past", reply = "A traitor, and the most interesting man I ever served. Traitors usually are.", fx = { align = { honor = 1 } } },
+        { text = "Gul'dan knew what power costs, and paid.", next = "past", reply = "He paid, all right. He died for it, torn apart in a tomb. I hope you're keeping better accounts, master.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Back to your past.", next = "past" },
       },
     },
@@ -866,7 +866,7 @@ P:Pool {
     dalaran = {
       lines = {
         { id = "da_default", text = "They would. The Kirin Tor banned your art years ago, and they'd love an excuse to make an example of you, though half of them have read the same books you have behind locked doors, and the other half would faint at the sight of me." },
-        { id = "da_gnome", when = { race = "Gnome" }, text = "They would, and the Kirin Tor took gnomes in so generously after your city fell. Imagine how betrayed they'd feel, finding one of their little tinkers keeping a succubus. I'd love to see their faces." },
+        { id = "da_gnome", when = { race = "Gnome" }, text = "In a heartbeat. The Kirin Tor took gnomes in so generously after your city fell. Imagine how betrayed they'd feel, finding one of their little tinkers keeping a succubus. I'd love to see their faces." },
       },
       choices = {
         { text = "Their laws are made by cowards.", next = "BACK", reply = "Every law is, master. That's what laws are for, and why breaking them is such fun.", fx = { affinity = 1, align = { order = -1 } } },

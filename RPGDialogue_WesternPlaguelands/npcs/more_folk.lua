@@ -593,7 +593,7 @@ P:NPC {
     bm_la_duty = {
       lines = { { id = "bm_la_duty_l", text = "In my father's day, he'd have marched round to the farm with a switch. But a lad who's poorly is poorly, and an apprentice's indenture doesn't cover fevers. He'll come back to his post when he's well, and not a day before." } },
       choices = {
-        { text = "Fair enough. Duty can wait on a fever.", next = "BACK", reply = "It can, and the dough can wait on him. I'll knead for two until then." },
+        { text = "Fair enough. Duty can wait on a fever.", next = "BACK", reply = "The dough can wait on him too. I'll knead for two until then." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -617,7 +617,7 @@ P:NPC {
       },
       choices = {
         { text = "A baker should never short a customer's loaf.", next = "BACK", reply = "Never! My father would have boxed my ears, and Lord Barov would have done worse.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Use a bit less flour. Nobody in Caer Darrow would notice.", next = "BACK", reply = "They would, and Mother Darrow at the well would tell the whole town by supper.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Use a bit less flour. Nobody in Caer Darrow would notice.", next = "BACK", reply = "Oh, they'd notice, and Mother Darrow at the well would tell the whole town by supper.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your bread.", next = "BUSINESS" },
         { text = "Do you have an apprentice to help with the ovens?", next = "bm_lad" },
         { text = "Who buys from you these days?", next = "customers" },
@@ -1271,7 +1271,7 @@ P:NPC {
   nodes = {
     x3_mag = {
       lines = {
-        { id = "x3_mag_1", text = "He has, and that's the strangest thing of all, because he used to shout at us every single day about the square not being a racetrack. Now he just stands by the well with his book open, and the page never turns, because I've watched it." },
+        { id = "x3_mag_1", text = "That's the strangest thing of all, because he used to shout at us every single day about the square not being a racetrack. Now he just stands by the well with his book open, and the page never turns, because I've watched it." },
       },
       choices = {
         { text = "Have you tried talking to him?", next = "x3_mag2" },

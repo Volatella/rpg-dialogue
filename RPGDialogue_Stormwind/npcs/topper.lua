@@ -817,7 +817,7 @@ P:NPC {
     },
     n_king_stance = {
       big = true,
-      lines = { { id = "nks_default", text = "A good man, yes, and a tired one, friend, and the nobles talk over him in council, or so the footmen tell me when they've had a drink. I'd sooner a tired good man than a rested bad one, but I'd like to see the king home all the same." } },
+      lines = { { id = "nks_default", text = "A good man, yes, and a tired one, friend, and the nobles talk over him in council, or so the footmen tell me when they've had a drink. I'd sooner a tired good man than a rested bad one, but I'd like to see the king home, for all that." } },
       choices = {
         { text = "The Crown will hold. Stormwind always holds.", next = "BACK", reply = "It always has, friend, though some years it's held by its fingernails. I'll hope with you.", fx = { align = { order = 1 }, opinion = { stormwind_mood = "trust_crown" } } },
         { text = "The nobles are running this city into the ground.", next = "BACK", reply = "No argument from me, friend, though the guard behind you might have one. Mind your voice in the square.", fx = { align = { order = -1 } } },
@@ -1192,7 +1192,7 @@ P:NPC {
       },
     },
     xrogue2 = {
-      lines = { { id = "xr2_default", text = "Well, I'll tell you one thing for nothing, friend, since you're in the trade: the cheese shop on the corner gets a great many visitors who don't care for cheese. I've no idea what that means, and I'd like to keep it that way." } },
+      lines = { { id = "xr2_default", text = "Well, I'll tell you one thing for nothing, friend, since you're in the trade: the cheese shop on the corner gets a great many visitors who don't care for cheese. I've no idea what that means, and I'd sooner not find out." } },
       choices = {
         { text = "Wise of you, Topper.", next = "BACK" },
         { text = "Tell me more about these visitors.", next = "d_cheese2" },

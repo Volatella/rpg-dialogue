@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Sometimes a problem needs only to be hit, and I am too busy to hit it myself. Morganth's gnolls in Redridge are such a problem, and you are, I suppose, such a solution." } },
       choices = {
         { text = "I'll solve your problem, and gladly.", next = "BACK", reply = "Splendid, and do try to be quick about it. Morganth won't wait on your convenience.", fx = { align = { order = 1 } } },
-        { text = "Find someone else to hit things for you.", next = "BACK", reply = "I have, and you're what turned up. Do close the door on your way out.", fx = { align = { order = -1 } } },
+        { text = "Find someone else to hit things for you.", next = "BACK", reply = "I tried. You're what turned up. Do close the door on your way out.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -152,7 +152,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Studied it, yes, and given it up, because it refuses to be measured and I refuse to work with anything I can't measure. The priests at the Cathedral find this terribly sad, and I find their certainty terribly convenient, so we're even." } },
       choices = {
-        { text = "Some things aren't meant to be measured, Theocritus.", next = "BACK", reply = "Perhaps not, but they're terribly inconvenient for a man of my habits. I'll leave them to the Cathedral.", fx = { align = { light = 1 } } },
+        { text = "Some things aren't meant to be measured, Theocritus.", next = "BACK", reply = "Quite possibly. They're also terribly inconvenient for a man of my habits. I'll leave them to the Cathedral.", fx = { align = { light = 1 } } },
         { text = "Then you're wise. Faith without proof is a crutch.", next = "BACK", reply = "A sensible view, and rarely heard in this kingdom. You may tell the priests I agree.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

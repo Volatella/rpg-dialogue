@@ -62,7 +62,7 @@ P:NPC {
       },
       choices = {
         { text = "Is there anyone you can send home first?", next = "x6_finest2" },
-        { text = "She sounds like a soldier worth following.", next = "BACK", reply = "She is, and she would follow me into the sand again tomorrow. When this is finished, I will order her home first." },
+        { text = "She sounds like a soldier worth following.", next = "BACK", reply = "The best I have. She would follow me into the sand again tomorrow. When this is finished, I will order her home first." },
       },
     },
     x6_finest2 = {

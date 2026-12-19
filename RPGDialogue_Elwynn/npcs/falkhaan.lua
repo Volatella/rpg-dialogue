@@ -230,7 +230,7 @@ P:NPC {
     },
     farley = {
       lines = {
-        { id = "fa_default", text = "He's loud and kind, and he's never let a guest leave hungry in his life. Don't tell him I said kind, or he'll be unbearable for a week." },
+        { id = "fa_default", text = "He's loud and kind, and he's never let a guest leave hungry in his life. Don't tell him I said kind, or he'll be unbearable till harvest." },
       },
       choices = {
         { text = "I'm surprised you don't work at the inn with him.", next = "farley_why" },

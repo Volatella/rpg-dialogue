@@ -302,7 +302,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect the graves. They're not mine to use.", next = "BACK", reply = "Half the men in my company buried family in those graves, and they'll fight easier knowing you mean it.", fx = { align = { order = 1 } } },
-        { text = "War doesn't stop at a gravestone, emissary.", next = "BACK", reply = "Maybe not, but my men's grandfathers lie under those stones, and if you raise so much as a whisper there, you'll find the League's swords turned the wrong way.", fx = { align = { order = -1 } } },
+        { text = "War doesn't stop at a gravestone, emissary.", next = "BACK", reply = "Perhaps it doesn't. My men's grandfathers lie under those stones, and if you raise so much as a whisper there, you'll find the League's swords turned the wrong way.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

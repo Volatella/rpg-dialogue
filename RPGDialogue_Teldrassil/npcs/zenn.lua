@@ -107,7 +107,7 @@ P:NPC {
 
     council = {
       lines = {
-        { id = "co_default", text = "Let? Nobody lets a satyr do anything, little one. The Council of the Forest finds me tiresome rather than dangerous, and I work very hard to keep it that way." },
+        { id = "co_default", text = "Let? Nobody lets a satyr do anything, little one. The Council of the Forest finds me tiresome rather than dangerous, and I work very hard to stay tiresome." },
       },
       choices = {
         { text = "Tiresome? You're a satyr. You should be driven out.", next = "BACK", reply = "Driven out, by whom, little one, you? I have been driven out by better kaldorei than you, and here I am, still smiling.", fx = { align = { order = 1 } } },
@@ -126,7 +126,7 @@ P:NPC {
     },
     council_tell = {
       lines = {
-        { id = "cl_default", text = "You could, and she'd thank you, and then she'd ask why you know so much about my business. That's how I keep friends in this forest, little one: I make sure they have something to lose." },
+        { id = "cl_default", text = "Go on, then. She'd thank you, and then she'd ask why you know so much about my business. That's how I keep friends in this forest, little one: I make sure they have something to lose." },
       },
       choices = {
         { text = "That sounds like a threat.", next = "BACK", fx = { trait = { brave = 1 } } },

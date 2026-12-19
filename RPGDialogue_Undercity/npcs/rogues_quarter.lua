@@ -65,7 +65,7 @@ P:NPC {
       },
     },
     purse = {
-      lines = { { id = "pu_default", text = "I was, and the best in the Merchants' Row, if I say so myself, and I do. The watch caught me twice in ten years, and the second time I'd already spent the money." } },
+      lines = { { id = "pu_default", text = "The best cutpurse in the Merchants' Row, if I say so myself, and I do. The watch caught me twice in ten years, and the second time I'd already spent the money." } },
       choices = {
         { text = "Do you regret it?", next = "purse_regret" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -287,7 +287,7 @@ P:NPC {
     },
     noble_fail = {
       big = true,
-      lines = { { id = "nf_default", text = "Perhaps not, but I was paid to keep him breathing, and he stopped. I serve the Dark Lady now with the same care, and I intend to finish the job this time." } },
+      lines = { { id = "nf_default", text = "Maybe it wasn't. I was still paid to keep him breathing, and he stopped. I serve the Dark Lady now with the same care, and I intend to finish the job this time." } },
       choices = {
         { text = "Loyalty like that is rare. Hold to it.", next = "BACK", reply = "I intend to, and I'll ask the same of you. A sworn blade is worth twenty bought ones.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Serve yourself first. Lords never repay it.", next = "BACK", reply = "Lords never did, that much is true, but the Dark Lady is no lord. I'll take my chances with her.", fx = { align = { honor = -1 } } },
@@ -327,7 +327,7 @@ P:NPC {
     },
 
     slip = {
-      lines = { { id = "sl_default", text = "You might, and I should be glad to see you try, because the attempt would teach me something about you and nothing about me. Just bear in mind that the last student who tried it is now posted to the Scarlet camps, and very happy there, I'm told." } },
+      lines = { { id = "sl_default", text = "You might. I'd be glad to see it, because the attempt would teach me something about you and nothing about me. Just bear in mind that the last student who tried it is now posted to the Scarlet camps, and very happy there, I'm told." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     mennet = {

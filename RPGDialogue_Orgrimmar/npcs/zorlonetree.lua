@@ -44,7 +44,7 @@ P:NPC {
       },
     },
     w2thrall2 = {
-      lines = { { id = "w2th2_default", text = "Often, and he does not always heed them, which is as it should be. A warchief who obeys every whisper is a puppet, and Thrall weighs what I tell him against what his people need. I would not have it otherwise." } },
+      lines = { { id = "w2th2_default", text = "Often enough. He does not always heed them, which is as it should be. A warchief who obeys every whisper is a puppet, and Thrall weighs what I tell him against what his people need. I would not have it otherwise." } },
       choices = { { text = "That is a wise balance.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
     hu_view = {
@@ -132,7 +132,7 @@ P:NPC {
       big = true,
       lines = { { id = "aw_default", text = "A warrior learns his enemy's sword arm. A far seer learns his enemy's heart. The Warchief seeks peace with some of them, and peace is built on knowing what the other side fears." } },
       choices = {
-        { text = "Knowing them may yet save lives.", next = "BACK", reply = "They may, and that is the hope I carry into every council. A heart understood is a war that may never need fighting.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Knowing them may yet save lives.", next = "BACK", reply = "That is the hope I carry into every council. A heart understood is a war that may never need fighting.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their hearts don't matter. Their walls do.", next = "BACK", reply = "Walls fall, and hearts remain, young one. Learn both, and you'll see further than most warriors ever do.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

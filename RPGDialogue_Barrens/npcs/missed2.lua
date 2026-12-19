@@ -290,7 +290,7 @@ P:NPC {
       choices = { { text = "Then it must work. Something else.", next = "BACK" } },
     },
     okla = {
-      lines = { { id = "ok_default", text = "She is, and it's taking forever, because every rock has to be the right rock. She says she'll make one for me too, but she always says that and then gives the good ones away to Gruk for his spear." } },
+      lines = { { id = "ok_default", text = "It's taking forever, because every rock has to be the right rock. She says she'll make one for me too, but she always says that and then gives the good ones away to Gruk for his spear." } },
       choices = {
         { text = "Who's Gruk?", next = "okla2" },
         { text = "Maybe this time she'll keep her promise.", next = "BACK", reply = "Maybe! But Gruk's spear needs an awful lot of rocks, so I'm not counting on it." },
@@ -953,7 +953,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to him?", next = "x4_gnome2" },
-        { text = "The gnomes lost everything there.", next = "BACK", reply = "They did, and plenty of them still came out here to help us dig. That says a good deal about gnomes." },
+        { text = "The gnomes lost everything there.", next = "BACK", reply = "Lost the lot, and plenty of them still came out here to help us dig. That says a good deal about gnomes." },
         { text = "I'll not pry into his grief. Something else.", next = "BACK" },
       },
     },
@@ -1219,7 +1219,7 @@ P:NPC {
     },
     yduty = {
       lines = {
-        { id = "yyduty_d", text = "Some do, and I pour them small and water it, though I'll deny that to my grave. Captain Hammertoe says I'm a menace, and I say a sober guard is a frightened guard." },
+        { id = "yyduty_d", text = "A few, aye. I pour them small and water it, though I'll deny that to my grave. Captain Hammertoe says I'm a menace, and I say a sober guard is a frightened guard." },
       },
       choices = {
         { text = "Watering their drinks is honest work. Keep doing it.", next = "BACK", reply = "Thank ye! A Morale Officer's got to be a bit of a mother too.", fx = { align = { order = 1 } } },

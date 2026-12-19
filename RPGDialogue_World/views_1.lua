@@ -140,7 +140,7 @@ P:Views { topic = "lions_pride", views = {
     { id = "b", text = "Thinking's overrated in an inn. You go there to forget, not to think." },
   } },
   { id = "ears", text = "You hear everything in that common room, if you sit quietly.", fx = { opinion = { lions_pride = "curious" }, trait = { discreet = 1 } }, replies = {
-    { id = "a", text = "You do, and not all of it's meant for honest ears. Plenty of the Defias talk in Elwynn starts at that bar." },
+    { id = "a", text = "Plenty, and not all of it's meant for honest ears. Plenty of the Defias talk in Elwynn starts at that bar." },
     { id = "b", text = "Spoken like someone who's done it. Just don't let them catch you listening." },
   } },
 } }
@@ -325,7 +325,7 @@ P:Views { topic = "keeshan", views = {
 
 P:Views { topic = "westfall", views = {
   { id = "abandoned", text = "Stormwind turned its back on Westfall. The farmers were left to starve.", fx = { opinion = { westfall = "abandoned" }, align = { order = -1 }, trait = { honest = 1 } }, replies = {
-    { id = "a", text = "They were, and Gryan Stoutmantle's militia is the only answer anyone gave them. The House of Nobles sent letters.", fx = { affinity = 1 } },
+    { id = "a", text = "Gryan Stoutmantle's militia is the only answer anyone gave them. The House of Nobles sent letters.", fx = { affinity = 1 } },
     { id = "b", when = { faction = "Alliance" }, text = "Hard words, and not all wrong. Still, the regent has a whole kingdom to feed, not one province." },
   } },
   { id = "patience", text = "The crown will set it right in time. People need patience.", fx = { opinion = { westfall = "patience" }, align = { order = 1 }, trait = { patient = 1 } }, replies = {
@@ -551,7 +551,7 @@ P:Views { topic = "carevins", views = {
 
 P:Views { topic = "ladimore", views = {
   { id = "rest", text = "A good knight broken by grief. He deserves to be laid to rest.", fx = { opinion = { ladimore = "pity" }, align = { light = 1 }, trait = { kind = 1 } }, replies = {
-    { id = "a", text = "He does, and those who knew him before the war say so too. Sirra Von'Indi, the town's historian, still keeps his story.", fx = { affinity = 1 } },
+    { id = "a", text = "Those who knew him before the war say so too. Sirra Von'Indi, the town's historian, still keeps his story.", fx = { affinity = 1 } },
     { id = "b", text = "Laid to rest, aye. He's killed watchmen since, though, so don't let pity slow your hand." },
   } },
   { id = "murderer", text = "Grief or not, he killed, and that makes him a murderer.", fx = { opinion = { ladimore = "condemn" }, align = { light = -1 }, trait = { stern = 1 } }, replies = {
@@ -580,7 +580,7 @@ P:Views { topic = "gnomeregan", views = {
     { id = "b", text = "Don't say it in Tinker Town. They know it better than you do." },
   } },
   { id = "traitor", text = "Thermaplugg sold out his own people. He should answer for that.", fx = { opinion = { gnomeregan = "hate" }, align = { order = 1 }, trait = { stern = 1 } }, replies = {
-    { id = "a", text = "He should, and the gnomes say so every day. Some of them would give their right hand for a shot at him." },
+    { id = "a", text = "The gnomes say so every day. Some of them would give their right hand for a shot at him." },
     { id = "b", text = "Answer for it he will, one day. The question is whether there'll be any city left to save by then." },
   } },
 } }

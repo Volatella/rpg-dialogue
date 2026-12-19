@@ -253,12 +253,12 @@ P:NPC {
     },
     war_allies = {
       lines = {
-        { id = "wal_default", text = "No, and it still sits strangely with some of us. Humans held the first line on the mountain, and orcs the second, and the orcs fought like they had something to prove, which I suppose they did." },
-        { id = "wal_horde", when = { faction = "Horde" }, text = "No, and you'd know that if you've heard your own elders. Your people held the second line on the mountain, and whatever's happened in Ashenvale since, I saw them hold it." },
+        { id = "wal_default", text = "Not at Hyjal, and it still sits strangely with some of us. Humans held the first line on the mountain, and orcs the second, and the orcs fought like they had something to prove, which I suppose they did." },
+        { id = "wal_horde", when = { faction = "Horde" }, text = "Far from it. You'd know that if you've heard your own elders. Your people held the second line on the mountain, and whatever's happened in Ashenvale since, I saw them hold it." },
       },
       choices = {
         { text = "The orcs earned some trust that day.", next = "BACK", reply = "Some, perhaps, and Ashenvale is spending it quickly. I hold to what I saw.", fx = { align = { light = 1 } } },
-        { text = "They fought to save their own skins, nothing more.", next = "BACK", reply = "Perhaps, but they stood, and that is more than some did. I'll not argue further.", fx = { align = { light = -1 } } },
+        { text = "They fought to save their own skins, nothing more.", next = "BACK", reply = "They stood, all the same, and that is more than some did. I'll not argue further.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll hold it still, like a drawn bow.", next = "BACK", reply = "Good. Elune does not ask us to feel nothing, only to master what we feel.", fx = { align = { order = 1 } } },
-        { text = "Perhaps our people fear passion too much.", next = "BACK", reply = "Perhaps, and you are not the first young kaldorei to say it. Say it carefully in Darnassus.", fx = { align = { order = -1 } } },
+        { text = "Perhaps our people fear passion too much.", next = "BACK", reply = "You are not the first young kaldorei to say it. Say it carefully in Darnassus.", fx = { align = { order = -1 } } },
         { text = "How did you learn to hold it?", next = "rage_how" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You found me again. That's talent, friend, and I'm glad of it." },
+    { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "You found me again. That's talent, friend, and I'll not complain." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You found me. That's luck, I think. Don't count on it twice." },
     { id = "g_hello", text = "You found me. That's either talent or luck, and I'll want to know which." },
     { id = "g_back", when = { metBefore = true }, text = "I heard you coming. You walked louder this time, so practise." },
@@ -402,7 +402,7 @@ P:NPC {
       lines = { { id = "ns_default", text = "Tell that to the satyrs, who never once fought cleanly. I'll teach you both ways, and you can decide which one keeps you alive." } },
       choices = {
         { text = "I'll fight with honor, whatever the satyrs do.", next = "BACK", reply = "Better than the satyr, and I respect you for it. Only do not let your honour get you killed.", fx = { align = { honor = 1 } } },
-        { text = "Whatever works. The dead don't complain.", next = "BACK", reply = "They do not, and neither do the ones who left them. I will teach you whatever keeps you breathing, rogue.", fx = { align = { honor = -1 } } },
+        { text = "Whatever works. The dead don't complain.", next = "BACK", reply = "True enough. Neither do the ones who left them. I will teach you whatever keeps you breathing, rogue.", fx = { align = { honor = -1 } } },
       },
     },
     after = {
@@ -601,7 +601,7 @@ P:NPC {
       choices = { { text = "That's a kind tradition. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     guns = {
-      lines = { { id = "gu_default", text = "Never, and the sabers would never forgive us the noise. But I've seen a dwarf drop a bear at a hundred paces, so I'll teach you what I know and you can keep your thunder-stick." } },
+      lines = { { id = "gu_default", text = "Not once, and the sabers would never forgive us the noise. But I've seen a dwarf drop a bear at a hundred paces, so I'll teach you what I know and you can keep your thunder-stick." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     hr_road = {
@@ -648,7 +648,7 @@ P:NPC {
     },
     hr_aspect2 = {
       lines = {
-        { id = "hra2_default", text = "No, and don't say so in Dolanaar, or Athridas will explain the difference at length. A druid becomes the bear; a hunter only borrows the way the bear stands, and gives it back when the fight is done." },
+        { id = "hra2_default", text = "Not a bit, and don't say so in Dolanaar, or Athridas will explain the difference at length. A druid becomes the bear; a hunter only borrows the way the bear stands, and gives it back when the fight is done." },
       },
       choices = { { text = "Borrow it and give it back. I understand.", next = "hr_road" } },
     },
@@ -831,7 +831,7 @@ P:NPC {
       },
       choices = {
         { text = "Simple questions matter.", next = "BACK", fx = { align = { light = 1 } }, reply = "The Goddess hears them more gladly than the grand ones, I think." },
-        { text = "The Temple needs you more.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps, but the Temple has many voices already. This glade has mine." },
+        { text = "The Temple needs you more.", next = "BACK", fx = { align = { light = -1 } }, reply = "The Temple has many voices already. This glade has mine." },
         { text = "Let me ask you about something else, Shanda.", next = "BACK" },
       },
     },

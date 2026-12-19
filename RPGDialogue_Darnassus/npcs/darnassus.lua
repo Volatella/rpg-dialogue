@@ -117,9 +117,9 @@ P:NPC {
     },
     xpt_tyrande = {
       big = true,
-      lines = { { id = "xpt_tyrande_default", text = "Some do, and some remember that the outsiders who stood beside us at Hyjal came only because their own lands had fallen. I choose to remember that they stood, whatever the reason, and I would ask the same of you." } },
+      lines = { { id = "xpt_tyrande_default", text = "Some of them do. Others remember that the outsiders who stood beside us at Hyjal came only because their own lands had fallen. I choose to remember that they stood, whatever the reason, and I would ask the same of you." } },
       choices = {
-        { text = "They stood when it counted, High Priestess.", next = "BACK", reply = "They did, and I have not forgotten a single one who fell beneath the World Tree. That memory is why I choose to keep my door open.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They stood when it counted, High Priestess.", next = "BACK", reply = "I have not forgotten a single one who fell beneath the World Tree. That memory is why I choose to keep my door open.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your kin are right to be wary. Alliances are convenient things.", next = "BACK", reply = "Convenient things, yes, and sometimes they are also the only things standing between a people and the Legion. I will stay wary, but I will not stay alone.", fx = { align = { honor = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -155,7 +155,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "They always have. In Ashenvale the Warsong cut deeper every season, and a hunter who reads the forest can find their scouts before they find us; Shandris Feathermoon would tell you the same, and more sharply." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and they always have, for a hunter who reads the forest can find the Warsong scouts before they find us. Your {pet} watches me as the Sentinels' nightsabers do, calmly and missing nothing, so keep it close." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Always, and they always will, for a hunter who reads the forest can find the Warsong scouts before they find us. Your {pet} watches me as the Sentinels' nightsabers do, calmly and missing nothing, so keep it close." },
       },
       choices = {
         { text = "I'll serve where the Sentinels place me.", next = "BACK", reply = "The Sentinels will be glad of you, and they will put you where the Warsong least expect a hunter. Elune guide your arrows.", fx = { align = { order = 1 } } },
@@ -253,7 +253,7 @@ P:NPC {
       lines = { { id = "xcl_bfd2_default", text = "I do not know the name of what they served, and I am not certain I want to. The cultists speak of old powers sleeping beneath the world, and whatever they fed in that deep water answered them, which is reason enough to keep watch on Blackfathom long after you have gone." } },
       choices = {
         { text = "Then I'll keep watch too, whenever my road passes Ashenvale.", next = "BACK", reply = "You have my gratitude, and Elune keep your eyes sharp along the coast. Sleeping things should be watched by those who wake easily.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Old powers can sleep. I have enough living enemies.", next = "BACK", reply = "You do, and I would not burden you with more than you can carry. Only mention it to me if you see the cultists again.", fx = { align = { order = -1 } } },
+        { text = "Old powers can sleep. I have enough living enemies.", next = "BACK", reply = "Then I would not burden you with more than you can carry. Only mention it to me if you see the cultists again.", fx = { align = { order = -1 } } },
         { text = "I'll leave the deep water to your Sentinels, then.", next = "BACK" },
       },
     },
@@ -518,7 +518,7 @@ P:NPC {
       narr = "A priestess crosses behind her with a silver ewer from the moonwell, and Tyrande waits until the girl has passed before she answers.",
       lines = { { id = "mi_default", text = "Pride, and magic hoarded by the few, and leaders so certain they knew best that no one could tell them otherwise. We drowned half a continent learning that lesson once." } },
       choices = {
-        { text = "Fandral would call you too cautious.", next = "BACK", narr = "The corner of her mouth tightens, and she smooths a fold of violet silk at her sleeve before she answers.", reply = "He would, and he has, and I have heard it many times over the years. I would rather be too cautious than rebuild a world from its ashes.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
+        { text = "Fandral would call you too cautious.", next = "BACK", narr = "The corner of her mouth tightens, and she smooths a fold of violet silk at her sleeve before she answers.", reply = "He has said so to my face, many times over the years. I would rather be too cautious than rebuild a world from its ashes.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
         { text = "Then I'll watch for pride. Mine too.", next = "BACK", reply = "Wisdom few find in a long life, let alone a short one. Watch it most closely in yourself, for that is where it hides.", fx = { affinity = 2, align = { light = 1 }, trait = { cautious = 1 } } },
       },
     },
@@ -734,7 +734,7 @@ P:NPC {
     ne_illidan = {
       narr = "For a moment her face closes entirely, and then she opens it again by an effort you can almost see.",
       lines = {
-        { id = "nei_default", text = "He had, and he loved me, and he chose power over both of us. After the Sundering he carried the Well's water up the mountain and poured it into the lake at Hyjal, and Malfurion locked him away beneath the earth for ten thousand years for it." },
+        { id = "nei_default", text = "Illidan. He loved me, and he chose power over both of us. After the Sundering he carried the Well's water up the mountain and poured it into the lake at Hyjal, and Malfurion locked him away beneath the earth for ten thousand years for it." },
       },
       choices = {
         { text = "And now?", next = "ne_illidan2" },
@@ -757,7 +757,7 @@ P:NPC {
       },
       choices = {
         { text = "Then pride is the enemy we must watch for most.", next = "ne_old", reply = "And it has a hundred faces, and one of them is always our own. I am glad you see it.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Azshara's people chose her. They earned the sea.", next = "ne_old", reply = "Some did, and some only kept their heads down because they had children. I buried enough of both to stop judging them.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
+        { text = "Azshara's people chose her. They earned the sea.", next = "ne_old", reply = "Some of them, yes. Others only kept their heads down because they had children. I buried enough of both to stop judging them.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
         { text = "What did you do, after?", next = "ne_after" },
       },
     },
@@ -792,7 +792,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we make every year count, as the humans do.", next = "BACK", reply = "As the humans do, yes, and I have begun to admire them for it. It is a strange thing to learn from children.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Fandral's tree may give us back what we lost.", next = "BACK", reply = "It may, and many of our people pray it will. I would rather we earned our years than took them back without asking.", fx = { align = { light = -1 }, opinion = { teldrassil_tree = "hope" } } },
+        { text = "Fandral's tree may give us back what we lost.", next = "BACK", reply = "Many of our people pray that it will. I would rather we earned our years than took them back without asking.", fx = { align = { light = -1 }, opinion = { teldrassil_tree = "hope" } } },
         { text = "Was the sacrifice worth it?", next = "ne_years2" },
       },
     },
@@ -808,7 +808,7 @@ P:NPC {
         { id = "nesh_default", text = "The Shen'dralar, yes, and I have heard what their prince did to keep his magic: he fed his own people to a demon's appetite, one by one, and called it preservation. If you have been among them, you have seen what the Highborne become when no one tells them no." },
       },
       choices = {
-        { text = "The ones left have repented. They deserve a hearing.", next = "BACK", reply = "Perhaps, and Elune forgives more readily than I do. Bring me proof of it, and I will listen.", fx = { align = { light = 1 }, learn = { "dire_maul" } } },
+        { text = "The ones left have repented. They deserve a hearing.", next = "BACK", reply = "Perhaps they have. Elune forgives more readily than I do. Bring me proof of it, and I will listen.", fx = { align = { light = 1 }, learn = { "dire_maul" } } },
         { text = "Leave them to their ruins. They chose that city.", next = "BACK", reply = "That is what I chose ten thousand years ago, and I cannot say it has served us badly.", fx = { align = { light = -1 }, learn = { "dire_maul" } } },
         { text = "Was Eldre'Thalas always theirs?", next = "ne_shen2" },
       },
@@ -1180,8 +1180,8 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_wc2_default", text = "Cobrahn, Anacondra, Pythas and Serpentis were druids of the Circle, and capable ones, before they went down to wake their master. The nightmare got into them instead, and now they believe themselves masters of the serpent and of the land above it, and I will hear no more pleading on their behalf." } },
       choices = {
-        { text = "They were your kin once. I'm sorry it came to blades.", next = "BACK", reply = "They were, and I mourn them in my own way. But the Circle cannot be kind to those who betray it.", fx = { align = { light = 1 } } },
-        { text = "They reached for that power. They got what they reached for.", next = "BACK", reply = "They did, and a druid who reaches too far deserves what he grasps. Remember that, if you ever feel the same urge.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "They were your kin once. I'm sorry it came to blades.", next = "BACK", reply = "Kin, yes. I mourn them in my own way. But the Circle cannot be kind to those who betray it.", fx = { align = { light = 1 } } },
+        { text = "They reached for that power. They got what they reached for.", next = "BACK", reply = "Exactly so. A druid who reaches too far deserves what he grasps. Remember that, if you ever feel the same urge.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll leave the Fang to the Circle's judgment, Archdruid.", next = "BACK" },
       },
     },
@@ -1532,7 +1532,7 @@ P:NPC {
     },
     ne_claw_lost = {
       lines = {
-        { id = "ncll_default", text = "Some do, and Oben Rageclaw in Teldrassil's own woods is the proof of it, for the bear's rage took him and the Gnarlpine took the rest. The form is a gift, and like every gift Cenarius gave us, it is also a test of whether we can put it down again." },
+        { id = "ncll_default", text = "It happens. Oben Rageclaw in Teldrassil's own woods is the proof of it, for the bear's rage took him and the Gnarlpine took the rest. The form is a gift, and like every gift Cenarius gave us, it is also a test of whether we can put it down again." },
       },
       choices = { { text = "Then I'll learn to put it down. Something else.", next = "ne_claw" } },
     },
@@ -1897,8 +1897,8 @@ P:NPC {
         { id = "cw2_default", text = "The good ones already have it, the ones who can stop swinging when the fight is done. Watch yourself after a battle and see how long your hands shake; that is your rage telling you how much of you it owns." },
       },
       choices = {
-        { text = "My rage serves me, not the other way.", next = "BACK", reply = "Control is what the Claw teaches. Watch it after the battle all the same.", fx = { align = { order = 1 } } },
-        { text = "I'd rather let it run and ride it.", next = "BACK", reply = "Many have, and some never came back down from the ride. I hope you are not one of them, warrior.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "My rage serves me, not the other way.", next = "BACK", reply = "Control is what the Claw teaches. Even so, watch it after the battle.", fx = { align = { order = 1 } } },
+        { text = "I'd rather let it run and ride it.", next = "BACK", reply = "Many warriors have tried. Some never came back down from the ride. I hope you are not one of them, warrior.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
     xrogue = {
@@ -2371,7 +2371,7 @@ P:NPC {
     ne_trees = {
       big = true,
       lines = {
-        { id = "ntr_default", text = "No, and it would be strange if it did. Nordrassil was planted with the blessing of the Aspects and it gave us our long years, while Teldrassil was planted with our own hands and our own hope, and the forest on its branches has not yet decided what it thinks of us." },
+        { id = "ntr_default", text = "It would be strange if it did. Nordrassil was planted with the blessing of the Aspects and it gave us our long years, while Teldrassil was planted with our own hands and our own hope, and the forest on its branches has not yet decided what it thinks of us." },
       },
       choices = {
         { text = "It will be ours in time. Every tree is young once.", next = "BACK", reply = "Spoken like the Archdruid himself, and he may be right. I pray he is.", fx = { align = { order = -1 } } },
@@ -2436,7 +2436,7 @@ P:NPC {
     { id = "g_away", when = { away = 14 }, text = "Oh, little star, you were gone {away}, and the pool has missed your reflection. Come and sit, and rest your tired feet." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown brighter since I last saw you, little star, and Elune sees it too. You've grown thinner too, so eat something before you go." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Word has reached the pool that someone in the city is troubled with you, little star. Sit by the pool a while, then go gently and make it right." },
-    { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone has spoken warmly of you in the Temple, little star. The moon remembers kindness, and so do I." },
+    { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone has spoken warmly of you in the Temple, little star. The moon remembers kindness, and I remember it with her." },
   },
 
   notice = {
@@ -2457,7 +2457,7 @@ P:NPC {
       lines = { { id = "xpt_amoora_default", text = "She watches over whoever walks under her light, little star, which is everyone who walks at night, and I think that includes your friends whether they pray or not. The faithful only notice it more." } },
       choices = {
         { text = "Then I'll pray for them, whether they ask or not.", next = "BACK", reply = "Then Elune hears you, little star, whether they do or not. Prayers have a way of finding the ones who need them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They'd rather trust their blades than any goddess, Priestess.", next = "BACK", reply = "Many do, and Elune does not mind it in the least. She will still light their way home.", fx = { align = { light = -1 } } },
+        { text = "They'd rather trust their blades than any goddess, Priestess.", next = "BACK", reply = "Elune does not mind it in the least. She will still light their way home.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -2622,7 +2622,7 @@ P:NPC {
       },
       choices = {
         { text = "That's beautiful.", next = "BACK", reply = "Yours to keep, little star. Let it shine in you when the dark comes.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Gentle light won't stop an orc's axe, Priestess.", next = "BACK", reply = "No, but it might stop the hand that swings it. Even a little light makes people think again.", fx = { align = { light = -1 } } },
+        { text = "Gentle light won't stop an orc's axe, Priestess.", next = "BACK", reply = "It might stop the hand that swings it. Even a little light makes people think again.", fx = { align = { light = -1 } } },
         { text = "Is she only gentle, then?", next = "elune_war" },
       },
     },
@@ -2749,7 +2749,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Some of them are only mostly dead, so perhaps they do. The southern deserts frighten me; something lives there that I cannot name. Your spirits might know." } },
       choices = {
         { text = "Study it carefully, Gracina. Knowledge guards us.", next = "BACK", reply = "I shall, and with great care, I promise you. Knowledge guards us, but only if we do not drop it.", fx = { align = { order = 1 } } },
-        { text = "Some things should be left unnamed.", next = "BACK", reply = "Perhaps, but unnamed things are usually the most dangerous of all. I would rather know what is waiting for us.", fx = { align = { order = -1 } } },
+        { text = "Some things should be left unnamed.", next = "BACK", reply = "Unnamed things are usually the most dangerous of all. I would rather know what is waiting for us.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2758,7 +2758,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I don't yet know whether they are evil or only hungry, and I would rather understand them before your order decides. But if the reports from the south are true, there will be a great many of them, and I would want paladins standing between them and Kalimdor." } },
       choices = {
         { text = "Understand them first, then, and I'll wait on your word.", next = "BACK", reply = "Your patience is a gift, paladin, and I will try to be quick about it. I would hate to be wrong, and I would hate even more to be slow.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Anything that swarms like that must be stopped now.", next = "BACK", reply = "Perhaps, and I may come round to your view before the end. Only bring me one whole specimen before you burn the rest.", fx = { align = { order = -1 } } },
+        { text = "Anything that swarms like that must be stopped now.", next = "BACK", reply = "You may be right. I may come round to your view before the end. Only bring me one whole specimen before you burn the rest.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2824,7 +2824,7 @@ P:NPC {
         { id = "xrogue_default", text = "Anything that oughtn't to exist, preserved and intact, and you'd be amazed how hard that is to come by from a Temple terrace. The southern deserts trouble me most, because what crawls out of Silithus is like nothing I've ever catalogued." },
       },
       choices = {
-        { text = "Some things are better left unfound, Gracina.", next = "BACK", reply = "Some are, and I would know which ones before I decide. That is rather the point of studying them.", fx = { align = { light = 1 } } },
+        { text = "Some things are better left unfound, Gracina.", next = "BACK", reply = "Then I would know which ones before I decide. That is rather the point of studying them.", fx = { align = { light = 1 } } },
         { text = "Name your price, and I'll fetch anything.", next = "BACK", reply = "Anything is a very large word, friend. Bring me something that oughtn't to exist and we will talk.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -3166,7 +3166,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You've come up the stairs without a sound, so either you're a rogue or the boards have finally stopped creaking. Shall I give you the room by the back window?" },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A human mage or a gnome one, I can never quite tell from the stairs, but you're both welcome here. Just don't light the candles with a spell, because the last one who tried singed my curtains." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "You've the look of someone who sleeps with one hand on a hilt, warrior. My beds don't bite, I promise, though the branches do creak." },
-        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Please don't bring anything you've skinned upstairs, hunter, because the last guest who did left the room smelling of wet wolf for a week." },
+        { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Please don't bring anything you've skinned upstairs, hunter, because the last guest who did left the room smelling of wet wolf for a whole season." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! You'll be the one guest who doesn't mind the branches swaying at night, I expect, so long as you don't turn into a bear on my good linen." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You'll get a room like anyone else, but whatever trails you sleeps out on the branch. It smells of brimstone, and I wish it luck." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Welcome, shaman. Please don't look down from the terrace, for my inn rocks gently with the World Tree, and I suspect your spirits will enjoy it more than your stomach." },

@@ -384,7 +384,7 @@ P:NPC {
       },
       choices = {
         { text = "Use whatever works, whoever made it.", next = "BACK", reply = "Whatever works, yes, and I'll admit the Dark Iron smiths knew their craft. I'd only ask that you keep your eyes open while you use it.", fx = { align = { honor = -1 } } },
-        { text = "Tools made by evil hands carry their taint.", next = "BACK", reply = "They may, and I have wondered the same thing on long nights. Still, I'd rather see those two bound by a tainted chain than loose in the sky.", fx = { align = { honor = 1 } } },
+        { text = "Tools made by evil hands carry their taint.", next = "BACK", reply = "I have wondered the same thing on long nights. Still, I'd rather see those two bound by a tainted chain than loose in the sky.", fx = { align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

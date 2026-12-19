@@ -125,7 +125,7 @@ P:NPC {
       },
     },
     shade = {
-      lines = { { id = "sh_default", text = "No, and I thank the builders for it every summer. The canyon walls keep it cool enough that food does not spoil by noon, which is why the traders settled here and left the open valleys to the warriors." } },
+      lines = { { id = "sh_default", text = "Hardly a ray, and I thank the builders for it every summer. The canyon walls keep it cool enough that food does not spoil by noon, which is why the traders settled here and left the open valleys to the warriors." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xhow = {
@@ -186,7 +186,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Reagents for every art, and for you, the purest I have on the shelf." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Reagents for every art practised here, {class}. Please don't practise any of yours in my shop." },
     { id = "g_default", text = "Reagents for every art practised in Orgrimmar, {class}. Tell me what you mean to cast, and I will tell you what it burns." },
-    { id = "g_back", when = { metBefore = true }, text = "Are they all used up already? Then they worked, and I am glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Are they all used up already? Then they worked, and that is all a reagent is for." },
   },
   notice = {
     { id = "n_shaman", cat = "class", when = { class = "SHAMAN" },
@@ -319,7 +319,7 @@ P:NPC {
       },
     },
     cast = {
-      lines = { { id = "c_default", text = "I do not, and I have made my peace with it. The spirits never spoke to me and the arcane never answered, but I found I could learn what every spell needs and have it ready, and that is its own kind of service." } },
+      lines = { { id = "c_default", text = "Not a spark of it. I have made my peace with it. The spirits never spoke to me and the arcane never answered, but I found I could learn what every spell needs and have it ready, and that is its own kind of service." } },
       choices = {
         { text = "Does it trouble you, selling to mages?", next = "mages" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -557,7 +557,7 @@ P:NPC {
   nodes = {
     kp_price = {
       lines = {
-        { id = "kp_price_l", narr = "He sets a vial down very carefully before he answers.", text = "No, and Yelmak scolds me for it. A grunt bound for the Barrens with a cut on his arm pays what the glass cost me, and a goblin trader buying in bulk pays what the shelf says. I keep it written in a little book, so it is not soft-heartedness. It is a rule, only a rule of my own making." },
+        { id = "kp_price_l", narr = "He sets a vial down very carefully before he answers.", text = "Not on your life, and Yelmak scolds me for it. A grunt bound for the Barrens with a cut on his arm pays what the glass cost me, and a goblin trader buying in bulk pays what the shelf says. I keep it written in a little book, so it is not soft-heartedness. It is a rule, only a rule of my own making." },
       },
       choices = {
         { text = "What does Yelmak say about it?", next = "kp_pr_yelmak" },
@@ -735,7 +735,7 @@ P:NPC {
   nodes = {
     jw_road = {
       lines = {
-        { id = "jw_road_l", narr = "He glances toward Godan's back and lowers his voice.", text = "I have thought about it every night this season. A caravan driver told me there are tauren in Thunder Bluff who carve runes into totems, and Forsaken in the Undercity who study magic older than any orc's. Godan says I should finish what he teaches before I go chasing what others teach, and he is probably right, but my feet itch all the same." },
+        { id = "jw_road_l", narr = "He glances toward Godan's back and lowers his voice.", text = "I have thought about it every night this season. A caravan driver told me there are tauren in Thunder Bluff who carve runes into totems, and Forsaken in the Undercity who study magic older than any orc's. Godan says I should finish what he teaches before I go chasing what others teach, and he is probably right, but my feet itch anyway." },
       },
       choices = {
         { text = "What would you hope to learn out there?", next = "jw_ro_learn" },
@@ -864,7 +864,7 @@ P:NPC {
       },
     },
     destroy = {
-      lines = { { id = "d_default", text = "Yes, and it troubled me at first, because my father was a smith and I had been taught never to waste good work. Godan told me that a blade nobody carries is already wasted, and that I was only moving its strength to where it would fight." } },
+      lines = { { id = "d_default", text = "That troubled me at first, because my father was a smith and I had been taught never to waste good work. Godan told me that a blade nobody carries is already wasted, and that I was only moving its strength to where it would fight." } },
       choices = {
         { text = "What did your father say?", next = "father" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -881,7 +881,7 @@ P:NPC {
     orcs = {
       lines = {
         { id = "o_shaman", when = { class = "SHAMAN" }, text = "You would understand it better than most, shaman. It is not the warlocks' way, because nothing is summoned and nothing is owed; the strength was already in the world, and we only move it." },
-        { id = "o_default", text = "We are not, and some of the old warriors frown at the shop when they pass it. Then they hear what a rune does for an axe, and they come in frowning and leave without the frown." },
+        { id = "o_default", text = "True enough. Some of the old warriors frown at the shop when they pass it. Then they hear what a rune does for an axe, and they come in frowning and leave without the frown." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },

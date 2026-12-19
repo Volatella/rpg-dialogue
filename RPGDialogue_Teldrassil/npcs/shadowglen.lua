@@ -181,7 +181,7 @@ P:NPC {
     },
     dd_iverron = {
       lines = {
-        { id = "ddi_default", text = "Perhaps, but the young of Shadowglen must learn the glade's dangers somehow, and the Webwood spiders teach hard lessons. I have asked the Sentinels to post a watch by the cave, though I doubt it will keep the curious away for long." },
+        { id = "ddi_default", text = "The young of Shadowglen must learn the glade's dangers somehow, and the Webwood spiders teach hard lessons. I have asked the Sentinels to post a watch by the cave, though I doubt it will keep the curious away for long." },
       },
       choices = {
         { text = "Forbid the cave outright. Rules would have spared him.", next = "BACK", reply = "A conservator's word carries weight here, and I may yet give it. You think like one who has seen what disorder costs.", fx = { align = { order = 1 } } },
@@ -447,7 +447,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_balance", when = { questDone = TODO_QUEST("The Balance of Nature") }, text = "Ilthalaine says you thinned the nightsabers and boars as he asked, and the glade breathes easier for it. Some would call that killing, but a druid calls it tending, and so do I." },
+        { id = "h_dd_balance", when = { questDone = TODO_QUEST("The Balance of Nature") }, text = "Ilthalaine says you thinned the nightsabers and boars as he asked, and the glade breathes easier for it. Some would call that killing, but a druid calls it tending, and I'll not argue with a druid." },
         { id = "h_dd_iverron", tags = { "news" }, when = { questDone = TODO_QUEST("Iverron's Antidote") }, text = "Iverron came out to the glade this morning, pale but walking, and he told everyone who would listen that you brought the cure. I am glad the antidote worked, {class}." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest at Aldrassil's roots! I've often wondered whether a prayer does a tree any good, and now I can ask someone who would know." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "I've only read of your order, paladin, and I confess I imagined you taller, though perhaps that's the armor making me expect it." },
@@ -642,7 +642,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Nothing they would ask for, because they are proud, as all young kaldorei are. Show them what it is to fight beside someone for no reward but the fighting, though, and they'll carry it longer than any lesson of mine." } },
       choices = {
         { text = "Then I'll set them an example worth following.", next = "BACK", reply = "They will watch you more closely than you think, paladin, for pride learns best by example. Show them what a steady heart looks like.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "They aren't my people, so I'll mind my own road.", next = "BACK", reply = "They are not, but they will remember you either way. I would rather they remembered someone kind.", fx = { align = { honor = -1 } } },
+        { text = "They aren't my people, so I'll mind my own road.", next = "BACK", reply = "True. They will remember you either way. I would rather they remembered someone kind.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -653,7 +653,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect your tree and your history.", next = "BACK", reply = "Some of us are still slow to trust your kind, stranger, and I am one of them. You have made it a little easier today.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Not every mage is a Highborne.", next = "BACK", reply = "No, but every Highborne began as a mage. Forgive me if I am slow to believe the difference.", fx = { align = { order = -1 } } },
+        { text = "Not every mage is a Highborne.", next = "BACK", reply = "Every Highborne began as a mage. Forgive me if I am slow to believe the difference.", fx = { align = { order = -1 } } },
         { text = "What can you see from up here?", next = "view" },
       },
     },
@@ -918,7 +918,7 @@ P:NPC {
     },
     ne_were2 = {
       lines = {
-        { id = "nwr2_default", text = "We do, but we tell it gently, because the young ones were not there and the old ones were, and the old ones still wake some nights to the sound of the sea. Ask the High Priestess in Darnassus when you are older; she remembers it better than any of us." },
+        { id = "nwr2_default", text = "We tell it, but gently, because the young ones were not there and the old ones were, and the old ones still wake some nights to the sound of the sea. Ask the High Priestess in Darnassus when you are older; she remembers it better than any of us." },
       },
       choices = { { text = "I'll ask her one day.", next = "BACK", fx = { learn = { "highborne" } } } },
     },
@@ -1085,7 +1085,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Iverron, first, though he'd never say it, and then any young elf foolish enough to wander toward Shadowthread Cave. The spiders have grown bold this season, and I'd sleep easier knowing someone in armor walked those paths." } },
       choices = {
         { text = "Then I'll walk those paths until they're safe.", next = "BACK", reply = "Iverron will be glad to hear it, and so will the young ones who have to walk those paths after dark. Go carefully, paladin.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Fools who wander into spider caves get what they find.", next = "BACK", reply = "Perhaps, but Iverron is my friend, and I would rather he lived. Please help him anyway.", fx = { align = { honor = -1 } } },
+        { text = "Fools who wander into spider caves get what they find.", next = "BACK", reply = "But Iverron is my friend, and I would rather he lived. Please help him anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1147,7 +1147,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go myself. Iverron's had enough fright.", next = "BACK", reply = "Oh, he will be so glad of it. He has had a very bad week.", fx = { align = { honor = 1 } } },
-        { text = "My companion will go. Iverron can faint.", next = "BACK", reply = "He will, and then he will tell the whole of Shadowglen about it. Please go yourself.", fx = { align = { honor = -1 } } },
+        { text = "My companion will go. Iverron can faint.", next = "BACK", reply = "Iverron will faint, and then he will tell the whole of Shadowglen about it. Please go yourself.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1171,7 +1171,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_dd_egg", when = { questDone = TODO_QUEST("Webwood Egg") }, text = "Gilshalan says you brought a Webwood egg out of the spiders' den, which was braver than it was wise. Every nest disturbed is one less brood of the venom that nearly took Iverron, so I am glad of it all the same." },
+        { id = "h_dd_egg", when = { questDone = TODO_QUEST("Webwood Egg") }, text = "Gilshalan says you brought a Webwood egg out of the spiders' den, which was braver than it was wise. Every nest disturbed is one less brood of the venom that nearly took Iverron, so I'll forgive the recklessness." },
         { id = "h_apriest", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "PRIEST", faction = "Alliance" }, text = "Oh, a priest, I'm glad, for my friend Iverron lies poisoned near the Webwood and I can't stop thinking of him, so perhaps you'll go and see him for me." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, here in Shadowglen? Then perhaps you'll understand why I worry so, because your order swears to stand by those who can't stand alone." },
         { id = "h_default", key = true,

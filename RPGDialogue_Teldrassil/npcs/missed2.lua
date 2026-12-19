@@ -307,7 +307,7 @@ P:NPC {
       choices = { { text = "May you be bored soon. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     hunter = {
-      lines = { { id = "hu_default", text = "It should, and if you look you will see claw marks high on the trunks where they climb. Read those as you would a deer trail, and you will know where the next ambush waits before it knows you." } },
+      lines = { { id = "hu_default", text = "Look closely and you will see claw marks high on the trunks where they climb. Read those as you would a deer trail, and you will know where the next ambush waits before it knows you." } },
       choices = { { text = "I see them now. Something else.", next = "BACK" } },
     },
     w_quiet = {
@@ -617,7 +617,7 @@ P:NPC {
       },
     },
     faeryn = {
-      lines = { { id = "fa_default", text = "She might, and I've told myself so every hour since. But that tunnel runs deep into the den, and I can't go after her with one good leg and half a quiver." } },
+      lines = { { id = "fa_default", text = "I've told myself so every hour since. But that tunnel runs deep into the den, and I can't go after her with one good leg and half a quiver." } },
       choices = {
         { text = "Once you're safe, I'll look for her.", next = "BACK", reply = "Then look carefully, and don't make me mourn two of you.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -650,14 +650,14 @@ P:NPC {
       choices = { { text = "Lean on me when we move, then.", next = "BACK", reply = "I'll lean on my bow, thank you, and on you only if I fall.", fx = { affinity = 1 } } },
     },
     druid = {
-      lines = { { id = "dr_default", text = "They were, and some of them still hold a bit of the old courtesy before the moss takes them. If the Circle can cure them, I'd be glad, but tonight I need you to get me past them, not to save them." } },
+      lines = { { id = "dr_default", text = "Some of them still hold a bit of the old courtesy before the moss takes them. If the Circle can cure them, I'd be glad, but tonight I need you to get me past them, not to save them." } },
       choices = {
         { text = "They're victims, and I'll spare who I can.", next = "BACK", fx = { align = { honor = 1 } } },
         { text = "If they come at us, they fall like any foe.", next = "BACK", fx = { align = { honor = -1 } } },
       },
     },
     outsider = {
-      lines = { { id = "ou_default", text = "We don't, and you'll hear plenty of grumbling in Dolanaar about it. But I'm in a hole full of angry furbolgs, so I'm not choosing my rescuers by the shape of their ears." } },
+      lines = { { id = "ou_default", text = "Hardly ever. You'll hear plenty of grumbling in Dolanaar about it. But I'm in a hole full of angry furbolgs, so I'm not choosing my rescuers by the shape of their ears." } },
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     w_joke = {

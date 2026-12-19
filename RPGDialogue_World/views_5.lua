@@ -89,7 +89,7 @@ P:Views { topic = "magni", views = {
     { id = "b", text = "There's truth in that, for the gates of Ironforge stay open to the Alliance, but the vaults stay very firmly shut." },
   } },
   { id = "foe", when = { faction = "Horde" }, text = "The Bronzebeards fought the Horde hard. They'll do it again someday.", fx = { opinion = { magni = "respect" }, trait = { cautious = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "They will, and they'll do it well, because dwarves don't forget a grudge or a wall. Better to meet them as foes we respect than ones we underestimate." },
+    { id = "a", text = "They'll do it well, too, because dwarves don't forget a grudge or a wall. Better to meet them as foes we respect than ones we underestimate." },
     { id = "b", text = "Let them come. Thrall's Horde isn't the one they broke at Grim Batol." },
   } },
   { id = "plunder", when = { faction = "Horde" }, text = "A dwarf king sitting on a mountain of gold. Ripe for the taking.", fx = { opinion = { magni = "hate" }, trait = { greedy = 1 }, align = { light = -1 } }, replies = {
@@ -268,7 +268,7 @@ P:Views { topic = "nordrassil", views = {
 
 P:Views { topic = "aviana", views = {
   { id = "honor", text = "Aviana gave her life against the Legion. She deserves to be remembered.", fx = { opinion = { aviana = "admire" }, trait = { pious = 1 }, align = { order = 1 } }, replies = {
-    { id = "a", text = "She does, and the druids of the Talon keep her shrine on Hyjal so that nobody forgets. Few outsiders even know her name.", fx = { affinity = 1 } },
+    { id = "a", text = "The druids of the Talon keep her shrine on Hyjal so that nobody forgets. Few outsiders even know her name.", fx = { affinity = 1 } },
     { id = "b", when = { race = "NightElf" }, text = "Every night elf child learns how the demons surrounded her and brought her down. It's good to hear it said aloud.", fx = { affinity = 1 } },
     { id = "c", when = { class = "DRUID" }, text = "The Talon would welcome you for saying so. Her gift is in every druid who has ever taken wing." },
   } },
@@ -550,7 +550,7 @@ P:Views { topic = "holy_light", views = {
     { id = "b", text = "Careful, {class}. The Church held this kingdom together when the crown couldn't, and it deserves better than that.", fx = { affinity = -1 } },
   } },
   { id = "camps", when = { race = "Orc" }, text = "The humans prayed to their Light while they built our camps.", fx = { opinion = { holy_light = "distrust" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
-    { id = "a", text = "They did, and called it mercy. Whatever their Light is, it looked away when your people needed it." },
+    { id = "a", text = "They called it mercy, too. Whatever their Light is, it looked away when your people needed it." },
     { id = "b", text = "And Thrall chose not to hate them for it. Hold your anger if you must, but don't let it decide for you." },
   } },
   { id = "respect", when = { faction = "Horde" }, text = "Human faith or not, I've seen their paladins stand firm. I respect that.", fx = { opinion = { holy_light = "respect" }, trait = { honest = 1 }, align = { honor = 1 } }, replies = {
@@ -616,7 +616,7 @@ P:Views { topic = "the_elements", views = {
     { id = "b", text = "Good. The elements remember a polite voice, {class}, and they remember a rude one longer." },
   } },
   { id = "return", when = { race = "Orc" }, text = "The spirits turned from us once. Thrall brought them back.", fx = { opinion = { the_elements = "respect" }, trait = { proud = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "He did, and your people owe him for it. A Horde that listens to the spirits is a Horde that won't drink demon blood again.", fx = { affinity = 1 } },
+    { id = "a", text = "Your people owe him for it. A Horde that listens to the spirits is a Horde that won't drink demon blood again.", fx = { affinity = 1 } },
     { id = "b", text = "They came back, aye, but they're watching us. One more betrayal and they may not return a second time." },
   } },
   { id = "wary", when = { faction = "Alliance" }, text = "Spirits in every stone and flame. I'd rather trust the Light.", fx = { opinion = { the_elements = "distrust" }, trait = { cautious = 1 }, align = { order = 1 } }, replies = {

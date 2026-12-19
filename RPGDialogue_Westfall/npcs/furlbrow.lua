@@ -46,7 +46,7 @@ P:NPC {
     },
     dd_blanchy_f2 = {
       lines = {
-        { id = "dd_blanchy_f2a", text = "Maybe, but who'd buy a tired old mare in Westfall these days, and what would Verna say? No, she stays with us, and when we get the farm back she'll be the first one through the gate." },
+        { id = "dd_blanchy_f2a", text = "Besides, who'd buy a tired old mare in Westfall these days, and what would Verna say? No, she stays with us, and when we get the farm back she'll be the first one through the gate." },
       },
       choices = { { text = "I hope that day comes soon. Something else.", next = "BACK" } },
     },
@@ -242,7 +242,7 @@ P:NPC {
       lines = { { id = "fg_default", text = "To copy, so they could forge their own deeds and call our farms theirs, all neat and legal. Paper's a weapon too, in the wrong hands." } },
       choices = {
         { text = "Then the deed's worth fighting for.", next = "BACK", reply = "I'll keep it under my shirt where it belongs. Thank you for understanding, friend.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Paper's only paper. Hold the land and let them forge all they like.", next = "BACK", reply = "Easy to say when they haven't forged your name on a deed. I'll keep mine close, all the same.", fx = { align = { order = -1 } } },
+        { text = "Paper's only paper. Hold the land and let them forge all they like.", next = "BACK", reply = "Easy to say when they haven't forged your name on a deed. I'll keep mine close, thank you.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

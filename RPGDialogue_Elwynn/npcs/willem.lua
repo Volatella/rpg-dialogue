@@ -19,7 +19,7 @@ P:NPC {
       text = "Another face from Elwynn! You'll know the valley, then, or you will by sundown, and I'm glad of someone who doesn't need the Abbey pointed out." },
     { id = "g_morning", when = { timeOfDay = { "dawn", "day" } }, text = "Morning! Keep to the road and you'll keep your purse." },
     { id = "g_tally", when = { questObjective = { TODO_QUEST("Brotherhood of Thieves"), left = { min = 1 } } }, text = "More bandanas for the tally? You're short a few yet." },
-    { id = "g_piece", text = "Still in one piece? Good, see that you keep it that way." },
+    { id = "g_piece", text = "Still in one piece? Good, see that it stays so." },
     { id = "g_away", when = { away = 14 }, text = "Gone {away} and back in one piece! I'd heard nothing, and I hear about everything in this valley, so you must have been well out of it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've come up in the world since you were collecting bandanas for my tally! I'll bet the Defias run when they see you coming now." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Somebody in the valley says they caught you telling a fib. I keep careful count of things like that, friend, so mind yourself." },
@@ -380,7 +380,7 @@ P:NPC {
     knows = {
       { id = "tp_knows", text = "The Abbey gate's my post, so I see everyone who comes and goes, and I count them too. Ask me about any of this." },
     },
-    background = { { id = "tp_bg", text = "A Stormwind guard, deputized and stuck at a door when I'd rather be out on patrol. Don't tell the Marshal I said so.", next = "beat" } },
+    background = { { id = "tp_bg", text = "A Stormwind guard, deputized and stuck at a door when I'd rather be out on patrol. That stays between us and the door, mind.", next = "beat" } },
     advice = { { id = "tp_ad", text = "Stay on the road after dark. The wolves don't, and neither do the Defias, so be where they aren't." } },
     northshire_abbey = { { id = "tp_abbey", text = "The Marshal's inside, the brothers are inside, and I'm outside. That's the order of things." } },
     defias = { { id = "t_defias", text = "The Defias wear red so we know who to chase, which is very considerate of them." } },

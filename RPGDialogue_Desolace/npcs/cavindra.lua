@@ -187,7 +187,7 @@ P:NPC {
     zaetar_kin = {
       big = true,
       lines = {
-        { id = "zk_default", text = "They did, and so the centaur are my cousins, which I've never been able to make sense of. Some of the keepers say the centaur should all be driven out of Desolace for it, and some say they never chose to be what they are." },
+        { id = "zk_default", text = "Their own father, Zaetar. That makes the centaur my cousins, which I've never been able to make sense of. Some of the keepers say the centaur should all be driven out of Desolace for it, and some say they never chose to be what they are." },
       },
       choices = {
         { text = "They're your kin. They deserve a chance.", next = "BACK", reply = "I've always thought so, though it's not a popular opinion among the keepers.", fx = { align = { order = -1 } } },

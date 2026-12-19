@@ -46,7 +46,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "I have, but the gryphon masters fly where the King tells them, an' a soldier's wife isnae the King. I'd go myself if I knew how tae ride one wi'out fallin' off." } },
+      lines = { { id = "xdruid_default", text = "Aye, often, but the gryphon masters fly where the King tells them, an' a soldier's wife isnae the King. I'd go myself if I knew how tae ride one wi'out fallin' off." } },
       choices = {
         { text = "Ask the gryphon masters properly. They may grant it.", next = "BACK", reply = "I'll try again, then, an' wear my good shawl, an' maybe the gryphon master will take pity on a soldier's wife this time.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Don't wait for permission, Sara. Find a rider who'll go.", next = "BACK", reply = "Och, don't tempt me, for I've half a mind tae do it, an' Sully would be furious, but at least he'd be furious in person.", fx = { align = { order = -1 } } },
@@ -85,7 +85,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "It can, but the roads through the Wetlands are thick wi' Dark Iron raiders, an' a good third o' the post never arrives. I know a spell's no' the King's mail, but a worried wife will try anythin' twice." } },
+      lines = { { id = "xmage_default", text = "Och, it tries, but the roads through the Wetlands are thick wi' Dark Iron raiders, an' a good third o' the post never arrives. I know a spell's no' the King's mail, but a worried wife will try anythin' twice." } },
       choices = {
         { text = "Use the King's post, Sara. It'll get there in time.", next = "BACK", reply = "Aye, I know it, an' I'll wait like everyone else, but I'll be checkin' the postbox twice a day while I do.", fx = { align = { order = 1 } } },
         { text = "Rules be hanged. I'd find a faster way for you.", next = "BACK", reply = "Ye're kind tae say it, an' I'd take ye up on it if I could, but I'll no' have ye in trouble wi' the guards for my sake.", fx = { align = { order = -1 } } },
@@ -820,7 +820,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll drill until it's gone.", next = "calib_drill" },
-        { text = "A diagram won't win a fight, Bilban.", next = "BACK", reply = "No, but a diagram will tell you why you lost it, and that's worth something, so I'll draw you one anyway and you can frame it later.", fx = { align = { order = -1 } } },
+        { text = "A diagram won't win a fight, Bilban.", next = "BACK", reply = "Ah, but a diagram will tell you why you lost it, and that's worth something, so I'll draw you one anyway and you can frame it later.", fx = { align = { order = -1 } } },
         { text = "Your method works. I'll follow it to the letter.", next = "BACK", reply = "Splendid, and I'll check your timings again next week, because a method followed to the letter is a method I can finally measure.", fx = { align = { order = 1 }, affinity = 2 } },
       },
     },

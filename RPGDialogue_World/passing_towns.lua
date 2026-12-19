@@ -80,7 +80,7 @@ P:Pool {
   barks = {
     { id = "b_lakeshire_g1", text = "Keep your eyes on the hills, {class}; the Blackrock scouts have been spotted near Render's Valley." },
     { id = "b_lakeshire_g2", text = "Report to Marshal Marris if you've news of the gnolls; Redridge Militia needs every scrap of it." },
-    { id = "b_lakeshire_g3", text = "The bridge is ours for now, and we mean to keep it that way." },
+    { id = "b_lakeshire_g3", text = "The bridge is ours for now, and we mean to hold it." },
     { id = "b_lakeshire_g4", when = { timeOfDay = "night" }, text = "Night watch is the worst of it; you never know if that's a wolf or a Blackrock scout out there." },
     { id = "b_lakeshire_g5", when = { class = "HUNTER" }, text = "A {class}, good. If you can track a gnoll, the militia would take any help you give." },
     { id = "b_lakeshire_g6", when = { maxLevel = 15 }, text = "You're young for Redridge, so don't go near Stonewatch Keep alone." },
@@ -273,7 +273,7 @@ P:Pool {
   barks = {
     { id = "b_kharanos_g1", text = "The troggs keep spillin' out of Gnomeregan, {class}, so watch yer step on the roads." },
     { id = "b_kharanos_g2", text = "Report any Frostmane sightings to the Mountaineers at the Thunderbrew." },
-    { id = "b_kharanos_g3", text = "Dun Morogh's quiet, but only because we keep it that way." },
+    { id = "b_kharanos_g3", text = "Dun Morogh's quiet, but only because we see to it." },
     { id = "b_kharanos_g4", when = { timeOfDay = "night" }, text = "Cold night for a watch, but I've had worse in the Ironforge tunnels." },
     { id = "b_kharanos_g5", when = { class = "WARRIOR" }, text = "A {class}? Good, the troggs could use a lesson in dwarven steel." },
     { id = "b_kharanos_g6", when = { maxLevel = 10 }, text = "Ye're green, {g:lad|lass}, so stick to the road an' mind the wolves." },

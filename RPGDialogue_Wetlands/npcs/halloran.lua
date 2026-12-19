@@ -38,7 +38,7 @@ P:NPC {
   nodes = {
     x6_smell = {
       lines = {
-        { id = "x6_smell_l0", text = "They don't, and they've told me so in every way a harbour town can, from letters to the harbormaster to a dead fish nailed to my door. I moved the vats out to the edge of the marsh years ago, downwind of everyone but the crocolisks, and they've never once complained." },
+        { id = "x6_smell_l0", text = "Love it? They've told me otherwise in every way a harbour town can, from letters to the harbormaster to a dead fish nailed to my door. I moved the vats out to the edge of the marsh years ago, downwind of everyone but the crocolisks, and they've never once complained." },
       },
       choices = {
         { text = "A dead fish on the door? Who did that?", next = "x6_smell2" },

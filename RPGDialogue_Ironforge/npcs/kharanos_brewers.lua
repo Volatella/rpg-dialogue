@@ -182,7 +182,7 @@ P:NPC {
           reply = "Ha! Fair enough, an' a Barleybrew can take no for an answer, so long as the barrel still gets swapped.",
           fx = { trait = { reserved = 1 }, npcFlag = { set = { "fl_no" } } } },
         { text = "I'd sooner court a Thunderbrew, Marleth.", next = "BACK",
-          reply = "Ach, that's a low blow, {g:lad|lass}, an' I'll be thinkin' o' a reply tae it for a week.",
+          reply = "Ach, that's a low blow, {g:lad|lass}, an' I'll be chewin' on a reply tae it for days.",
           fx = { trait = { witty = 1 }, npcFlag = { set = { "fl_no" } } } },
       },
     },

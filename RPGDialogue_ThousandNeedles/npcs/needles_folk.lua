@@ -60,12 +60,12 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Many have, and most came away with bites to show for it, because a wind rider chooses its rider or chooses no one. The young ones from Highperch are the wildest, and I wouldn't let anyone near them without me standing beside them." },
+        { id = "xhuntcl_default", text = "Most came away with bites to show for it, because a wind rider chooses its rider or chooses no one. The young ones from Highperch are the wildest, and I wouldn't let anyone near them without me standing beside them." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Many have tried, and {pet} looks as if it would like to try too, the way it eyes the roost. Keep it on the ground, friend, because my riders have sharp tails and short tempers." },
       },
       choices = {
         { text = "A wild creature should choose its rider freely.", next = "BACK", reply = "You speak as a tauren speaks, and the young ones of Highperch would like you for it, if they ever let you close.", fx = { align = { light = 1 } } },
-        { text = "Any beast can be tamed, with enough patience and will.", next = "BACK", reply = "Perhaps, but I have the scars of the ones who disagreed, and I would show you, if you have the stomach for it.", fx = { align = { light = -1 } } },
+        { text = "Any beast can be tamed, with enough patience and will.", next = "BACK", reply = "So they say. I have the scars of the ones who disagreed, and I would show you, if you have the stomach for it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -147,7 +147,7 @@ P:NPC {
       lines = { { id = "mc_default", text = "I don't know. Cliffwatcher Longhorn doesn't think so, and he's buried more of our people than I have, but I'd like to think the Earth Mother wants something better for us all." } },
       choices = {
         { text = "Peace is worth hoping for.", next = "BACK", reply = "We hope together, and perhaps the Earth Mother hears two voices louder than one.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The centaur only understand the spear.", next = "BACK", reply = "The spear is all they've ever been shown, so how would we know? I will keep hoping all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "The centaur only understand the spear.", next = "BACK", reply = "The spear is all they've ever been shown, so how would we know? I will keep hoping, whatever you say.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -337,7 +337,7 @@ P:NPC {
         { id = "t_hunter", when = { class = "HUNTER" }, text = "Some of you try the wind serpents from the dens below the cliffs. I'll board one if you tame it, but it'll crackle with lightning at night and keep the others awake." } },
       choices = {
         { text = "Wild things should stay wild.", next = "BACK", reply = "You speak as the elders speak, and the needles' creatures are better left where the Earth Mother set them.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "A good hunter can tame anything.", next = "BACK", reply = "Perhaps, but a wind serpent tamed is a wind serpent that never sees its den again, so think on that before you try.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "A good hunter can tame anything.", next = "BACK", reply = "Anything, maybe. But a wind serpent tamed is a wind serpent that never sees its den again, so think on that before you try.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -489,7 +489,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Once a day, give or take, and some days twice. Most walk away with a sore head and a bent fender, but the Flats are hard as stone when you hit them fast, and I've seen a few carried off on boards." } },
       choices = {
         { text = "I'll tend the injured, whatever team they race for.", next = "BACK", reply = "Oh, that's wonderful, because the crews won't tend each other, and I've run out of bandages twice this week.", fx = { align = { light = 1 } } },
-        { text = "They chose to race. The risk is theirs to carry.", next = "BACK", reply = "They did, and they'll keep choosing it, so I'll keep the bandages near the bolts and hope for a quiet day.", fx = { align = { light = -1 } } },
+        { text = "They chose to race. The risk is theirs to carry.", next = "BACK", reply = "Sure they did, and they'll keep choosing it, so I'll keep the bandages near the bolts and hope for a quiet day.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

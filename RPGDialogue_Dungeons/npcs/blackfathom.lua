@@ -120,7 +120,7 @@ P:NPC {
       lines = { { id = "w_default", text = "I've asked that of the ones I've caught, and they smile as though I were a child. They say the old powers whisper to them in their sleep, and that the whispers promise them a place when everything else is gone." } },
       choices = {
         { text = "Then there's no reasoning with them.", next = "BACK", reply = "No, there isn't. Kill them cleanly, and burn whatever they write down.", fx = { align = { light = -1 }, learn = { "twilights_hammer" } } },
-        { text = "Some of them might still be saved.", next = "BACK", reply = "Perhaps, and the Dawn would want me to say so. But not the ones down here, not anymore.", fx = { align = { light = 1 }, learn = { "twilights_hammer" } } },
+        { text = "Some of them might still be saved.", next = "BACK", reply = "The Dawn would want me to say so. But not the ones down here, not anymore.", fx = { align = { light = 1 }, learn = { "twilights_hammer" } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "twilights_hammer" } } },
       },
     },
@@ -172,7 +172,7 @@ P:NPC {
       { id = "dp_rg", text = "You carry yourself like one of the Dawn, whether you wear our colours or not. I'm glad to fight beside you." },
     },
     grievance = {
-      { id = "dp_gv", text = "You've been careless with me and with this place. The Dawn expects better, and so do I." },
+      { id = "dp_gv", text = "You've been careless with me and with this place. The Dawn expects better of you, as did I." },
     },
     twilights_hammer = { { id = "tp_th", text = "The Twilight's Hammer, cultists who pray for the end of the world.", next = "hammer" } },
     _none = { { id = "tp_none", text = "Not now, friend; my mind is on the water. Ask me again somewhere drier." } },

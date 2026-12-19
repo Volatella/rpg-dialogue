@@ -123,7 +123,7 @@ P:NPC {
     },
     fs_half = {
       lines = {
-        { id = "fs_half_1", text = "It isn't, and I tell him so, and he tells me to make do. So I melt down every broken blade and every dented helm, and I make them into something new, which is the only way to keep the Vigil armed." },
+        { id = "fs_half_1", text = "I tell him so, and he tells me to make do. So I melt down every broken blade and every dented helm, and I make them into something new, which is the only way to keep the Vigil armed." },
       },
       choices = {
         { text = "A smith who wastes nothing.", next = "BACK", fx = { affinity = 1 } },
@@ -136,7 +136,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight with a shield. Any advice?", next = "fs_shield", when = { class = { "WARRIOR", "PALADIN" } } },
-        { text = "The Firegut ogres sound dangerous.", next = "BACK", reply = "They are, and they hit like falling rock. Oralius has taken more ogre clubs than any man in the Vigil." },
+        { text = "The Firegut ogres sound dangerous.", next = "BACK", reply = "Dangerous? They hit like falling rock. Oralius has taken more ogre clubs than any man in the Vigil." },
       },
     },
     fs_shield = {
@@ -322,7 +322,7 @@ P:NPC {
       },
       choices = {
         { text = "Beetles? Why beetles?", next = "gu_beetle" },
-        { text = "Goblins will sell anything.", next = "BACK", reply = "They will, and they'll call it a bargain." },
+        { text = "Goblins will sell anything.", next = "BACK", reply = "And call it a bargain." },
       },
     },
     gu_beetle = {

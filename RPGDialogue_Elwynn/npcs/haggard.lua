@@ -51,7 +51,7 @@ P:NPC {
     },
     dd_haggard_def2 = {
       lines = {
-        { id = "dd_haggard_def2a", text = "Maybe so, and maybe not, and it's all the same to the farmer who's lost his barn. Keep your blade sharp and your head clear, and you'll do better than most who've come through Eastvale." },
+        { id = "dd_haggard_def2a", text = "Answer for it they will, but that's cold comfort to the farmer who's lost his barn. Keep your blade sharp and your head clear, and you'll do better than most who've come through Eastvale." },
       },
       choices = { { text = "I'll keep that in mind. Something else.", next = "BACK" } },
     },
@@ -73,7 +73,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember it, Marshal, and use it against our enemies.", next = "BACK", reply = "Good, that's what I'd hoped you'd say. Turn it on the orcs if they ever come back.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Power isn't to blame for who used it.", next = "BACK", reply = "Maybe not, but I watched what it did in careless hands the year Goldshire burned, so be careful with yours.", fx = { align = { honor = -1 } } },
+        { text = "Power isn't to blame for who used it.", next = "BACK", reply = "I watched what it did in careless hands the year Goldshire burned, so be careful with yours.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },
     },
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "Every warlock in Elwynn should answer to the Guard.", next = "BACK", reply = "Aye, and to a rope, in my day. We hanged a few after the war, and it never brought back the dead.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "A warlock who harms no one should be left alone.", next = "BACK", reply = "Perhaps, but I've yet to meet one who harmed no one, and my eyes are poor for looking.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "A warlock who harms no one should be left alone.", next = "BACK", reply = "In theory, aye. I've yet to meet one who harmed no one, and my eyes are poor for looking.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "I've fought a good many Defias, Marshal.", next = "dd_haggard_def", when = { killed = { name = "Defias", min = 40 } } },
 
         { text = "What happened to your badge?", next = "jack" },

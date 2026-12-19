@@ -137,7 +137,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll face their casters openly, and let the Syndicate see who came.", next = "BACK", reply = "Then they'll certainly see you, and so will their archers. I hope your announcement is worth what it costs.", fx = { align = { honor = 1 } } },
-        { text = "I'll strike their casters from behind. They've earned nothing better.", next = "BACK", reply = "They haven't, and a knife in the back is a fitting end for men who hide behind hirelings. You think like one of mine.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll strike their casters from behind. They've earned nothing better.", next = "BACK", reply = "Nothing at all, and a knife in the back is a fitting end for men who hide behind hirelings. You think like one of mine.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -153,7 +153,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "We hide in it, and in return we keep it free of the Syndicate's woodcutters and smugglers, which I suspect suits the forest well enough. Alterac's nobles stripped these hills for coin once, and I do not intend to let their hirelings finish the work." } },
       choices = {
-        { text = "A true guardian shouldn't need to hide.", next = "BACK", reply = "Perhaps not, but the guardians who stood in the open in Alterac were cut down by their own king. I'll keep to the trees, thank you.", fx = { align = { honor = 1 } } },
+        { text = "A true guardian shouldn't need to hide.", next = "BACK", reply = "In a kinder kingdom, perhaps. The guardians who stood in the open in Alterac were cut down by their own king. I'll keep to the trees, thank you.", fx = { align = { honor = 1 } } },
         { text = "An unseen guardian is the best kind.", next = "BACK", reply = "Exactly so, and the forest has never once complained. You understand my house better than most who walk through it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "The nobles who lead them must be the worse lot.", next = "perenolde" },
-        { text = "Thieves are thieves. You're no different, my lord.", next = "BACK", reply = "Perhaps, but I choose my contracts and they choose their kings, and that's all the difference in the world. Mine has never sold a kingdom.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "Thieves are thieves. You're no different, my lord.", next = "BACK", reply = "A thief I may be. But I choose my contracts and they choose their kings, and that's all the difference in the world. Mine has never sold a kingdom.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Every trade needs a few rules. I'll respect yours.", next = "BACK", reply = "Welcome, then, and you'll leave with all the fingers you came in with. Ravenholdt has a long memory for polite guests, and a longer one for the other kind.", fx = { affinity = 2, align = { order = -1 } } },
       },
     },
@@ -494,7 +494,7 @@ P:NPC {
       big = true,
       lines = { { id = "mf_default", text = "I sealed the eastern gate with my own hands, so you needn't tell me. We could not save Lordaeron and we dared not let the plague inside, and every mage who died outside these walls is a name I can recite, though I doubt you'll find much comfort in that." } },
       choices = {
-        { text = "I don't forgive it, but I understand it.", next = "BACK", reply = "That's more than I'd have offered in your place. Thank you, and keep your distance all the same.", fx = { align = { light = 1 } } },
+        { text = "I don't forgive it, but I understand it.", next = "BACK", reply = "That's more than I'd have offered in your place. Thank you. Keep your distance, though.", fx = { align = { light = 1 } } },
         { text = "Then recite mine, when we meet in battle.", next = "BACK", reply = "If it comes to that, I will, and I'll say it properly. I hope it doesn't.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Archmage.", next = "BACK" },
       },
@@ -630,7 +630,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "They keep watch at night when the guards are drunk, and they question the prisoners when the guards grow bored of beating us. One of them asked me about Durotar for three days running, and his questions left marks the whip never did." } },
       choices = {
         { text = "Point him out to me, brother. I'll face him openly.", next = "BACK", reply = "Gladly. He wears a grey hood and talks softly, and I want to watch his face when he sees who is coming for him.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll catch him asleep. He's earned no fair fight.", next = "BACK", reply = "He hasn't, and I will not weep if he never wakes. Let him learn what it is to be questioned in the dark.", fx = { align = { honor = -1 } } },
+        { text = "I'll catch him asleep. He's earned no fair fight.", next = "BACK", reply = "I will not weep if he never wakes. Let him learn what it is to be questioned in the dark.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -846,7 +846,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Mostly the plain ones: a little nightshade for the blade, a little something stronger for the wells in Hillsbrad Fields. The Apothecary Society prefers the grand plagues, but out here a rogue with a good vial wins more fields than a cauldron." } },
       choices = {
         { text = "Poison the blades, not the wells. Spare the farmers.", next = "BACK", reply = "The blades it is, then, though Lydon won't like it. I'll put the stronger bottles back on the high shelf.", fx = { align = { light = 1 } } },
-        { text = "Use it all. The living gave us no mercy.", next = "BACK", reply = "They didn't, and they'll get none from my shelf. Take it, and mind your fingers when you open it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Use it all. The living gave us no mercy.", next = "BACK", reply = "Not a drop, and they'll get none from my shelf. Take it, and mind your fingers when you open it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else, Serge?", next = "BACK" },
       },
     },

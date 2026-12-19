@@ -168,8 +168,8 @@ P:NPC {
         { id = "re2_default", text = "I'd let them keep what they've already cut, I'd shoot every foreman who crosses the river, and I'd hold to the treaty that keeps Orgrimmar's warchief at home. Tyrande has seen one war that ended the world, and she weighs her Sentinels' lives more carefully than her Sentinels do." },
       },
       choices = {
-        { text = "That's wisdom. A wider war would drown Ashenvale.", next = "BACK", reply = "It would, and I'd be the one writing the names to Darnassus. I'm glad someone sees it who isn't wearing a Sentinel's cloak.", fx = { align = { honor = 1 }, opinion = { peace = "peace" } } },
-        { text = "Half-measures. The Warsong read restraint as weakness.", next = "BACK", reply = "They might, and Raene would tell you so before I'd finished my sentence. I still think our dead count for more than our pride.", fx = { align = { honor = -1 }, opinion = { peace = "war" } } },
+        { text = "That's wisdom. A wider war would drown Ashenvale.", next = "BACK", reply = "Drown it, and I'd be the one writing the names to Darnassus. I'm glad someone sees it who isn't wearing a Sentinel's cloak.", fx = { align = { honor = 1 }, opinion = { peace = "peace" } } },
+        { text = "Half-measures. The Warsong read restraint as weakness.", next = "BACK", reply = "Raene would tell you so before I'd finished my sentence. I still think our dead count for more than our pride.", fx = { align = { honor = -1 }, opinion = { peace = "war" } } },
         { text = "Does Raene agree with you?", next = "restraint3" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
 
     pridewings = {
       lines = {
-        { id = "pr_default", text = "No, and dressing it up wouldn't make you feel any better. A pridewing doesn't know which side it's on; it only knows its nest, and we took that from it for the sake of our own." },
+        { id = "pr_default", text = "I don't, and dressing it up wouldn't make you feel any better. A pridewing doesn't know which side it's on; it only knows its nest, and we took that from it for the sake of our own." },
       },
       choices = {
         { text = "Your heart's in the right place.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -224,7 +224,7 @@ P:NPC {
     },
     kal_ruins = {
       big = true,
-      lines = { { id = "kru_d", text = "They were, and that is why I do not like the naga sitting in them. The Zoram Strand was a Highborne harbour before the Sundering pulled the sea over it, and the naga walk through those drowned halls as if they remembered them, which frightens my sisters more than any blade." } },
+      lines = { { id = "kru_d", text = "Highborne, yes. That is why I do not like the naga sitting in them. The Zoram Strand was a Highborne harbour before the Sundering pulled the sea over it, and the naga walk through those drowned halls as if they remembered them, which frightens my sisters more than any blade." } },
       choices = {
         { text = "Then they are Azshara's people, come home.", next = "BACK", reply = "Do not say her name so lightly, but yes, that is the fear. Whatever they are, they are not welcome on our shore.", fx = { learn = { "highborne" } } },
         { text = "Ruins are only stone. Let them have the stones.", next = "BACK", reply = "Stone and whatever lies under it, and the Highborne buried a great deal. I would rather not find out what they are digging for.", fx = { trait = { cautious = 1 } } },

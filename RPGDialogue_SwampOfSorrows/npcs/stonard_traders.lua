@@ -41,7 +41,7 @@ P:NPC {
     },
     w8_wst2 = {
       lines = {
-        { id = "w8_wst2_a", text = "They did, and they still call it 'Thultash's revenge' when they want to get under my skin. Don't you go repeating that to Karakul, because he'd put it on a sign over the great hall." },
+        { id = "w8_wst2_a", text = "Eventually. They still call it 'Thultash's revenge' when they want to get under my skin. Don't you go repeating that to Karakul, because he'd put it on a sign over the great hall." },
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
@@ -234,7 +234,7 @@ P:NPC {
       lines = { { id = "w8_care_a", text = "Rogvar's students, every one of them, who come in with wet hands and leave with cracked vials and then blame my glass. Rogvar himself is the worst, but he pays for his breakages without complaint, so I forgive him a little." } },
       choices = {
         { text = "How does Rogvar break so much?", next = "w8_care2" },
-        { text = "You could charge a deposit.", next = "BACK", reply = "I could, and the students would pay it in cracked vials. Rogvar's the worst of them, so I keep a low, padded shelf just for him, and he thinks it's a mark of respect." },
+        { text = "You could charge a deposit.", next = "BACK", reply = "The students would pay it in cracked vials. Rogvar's the worst of them, so I keep a low, padded shelf just for him, and he thinks it's a mark of respect." },
         { text = "I'm an alchemist. Wet hands are the enemy.", next = "w8_care2_g", when = { profession = "Alchemy" } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -270,7 +270,7 @@ P:NPC {
     },
     thz_ank2 = {
       lines = {
-        { id = "thz_ank2_1", text = "He does, and he never says it, which is how you know it's true. He tells them the water is patient, and then he comes to my stall and buys more ankhs than any patient teacher should need." },
+        { id = "thz_ank2_1", text = "He never says it, which is how you know it's true. He tells them the water is patient, and then he comes to my stall and buys more ankhs than any patient teacher should need." },
       },
       choices = {
         { text = "He knows what the swamp is.", next = "thz_ank3" },
@@ -702,7 +702,7 @@ P:NPC {
     },
     thralosh_truth = {
       lines = {
-        { id = "tt_default", text = "No, and don't tell him I said so, because the argument's good for business. We drink together at Karakul's once a week and argue about it there as well, and neither of us has ever lost." },
+        { id = "tt_default", text = "Ha! Not a bit, and don't tell him I said so, because the argument's good for business. We drink together at Karakul's once a week and argue about it there as well, and neither of us has ever lost." },
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", fx = { affinity = 1 } },
@@ -889,7 +889,7 @@ P:NPC {
 
     grimnal = {
       lines = {
-        { id = "gr_default", text = "He would, and he's been saying it for years, and he'll keep saying it until the swamp swallows his shop. Plate keeps you alive if you stand and fight, but out here half the fighting is getting away from what you can't fight." },
+        { id = "gr_default", text = "He's been saying it for years, and he'll keep saying it until the swamp swallows his shop. Plate keeps you alive if you stand and fight, but out here half the fighting is getting away from what you can't fight." },
       },
       choices = {
         { text = "A soldier stands his ground. Running isn't fighting.", next = "BACK", reply = "He'd say the same, and so would I, some days. But a soldier who stands in this swamp sinks.", fx = { align = { honor = 1 } } },

@@ -150,7 +150,7 @@ P:NPC {
       lines = { { id = "kp_default", text = "Old, and kind, and much harder to move than the mountain he keeps. Keeper Albagorm is an ancient, and he speaks slowly, and the druids hang on every word. I asked him once what he thought of the goblins, and he answered me three days later." } },
       choices = {
         { text = "What did he say?", next = "keeper2" },
-        { text = "An ancient has all the time in the world.", next = "BACK", reply = "He has, and he told me goblins are a fire in summer grass, gone before the roots notice. I'm not a root, though, and I'd like them gone sooner." },
+        { text = "An ancient has all the time in the world.", next = "BACK", reply = "All the time in the world, and he told me goblins are a fire in summer grass, gone before the roots notice. I'm not a root, though, and I'd like them gone sooner." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -554,7 +554,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "tr_default", text = "You shouldn't, pal, not all the way, because I'm a goblin and I'd sell my own boots for the right price. But right now the right price is Gerenzo's head on a plate, and you and me want the same plate." },
-        { id = "tr_tauren", when = { race = "Tauren" }, text = "You shouldn't, and I know your people have good reason not to, after what the company did to these mountains. But I'm swinging a pick against my will, same as the trees are coming down against theirs, and that's got to count for a copper or two." },
+        { id = "tr_tauren", when = { race = "Tauren" }, text = "Fair question, pal. I know your people have good reason not to, after what the company did to these mountains. But I'm swinging a pick against my will, same as the trees are coming down against theirs, and that's got to count for a copper or two." },
       },
       choices = {
         { text = "Good enough. We want the same thing.", next = "BACK", reply = "Good enough for me, pal, and that's a deal. Same plate, same goal, and we split the gravy.", fx = { align = { order = -1 } } },
@@ -728,7 +728,7 @@ P:NPC {
   topics = {
     moonglade = { { id = "ytp_moonglade", text = "Moonglade is the heart of the Cenarion Circle. My samples go there to be studied." } },
     venture_company = { { id = "ytp_venture_company", text = "The Venture Company cuts and burns and calls it business. I call it murder." } },
-    background = { { id = "tp_bg", text = "A druid of the Cenarion Circle, set to study the peak. It is quiet work, and I am glad of it." } },
+    background = { { id = "tp_bg", text = "A druid of the Cenarion Circle, set to study the peak. It is quiet work, and it suits me." } },
     _none = { { id = "tp_none", text = "I could not say, stranger. Ask the trees, and be patient for their answer." } },
   },
 }
@@ -997,7 +997,7 @@ P:NPC {
     },
     xsame = {
       lines = {
-        { id = "x_xsame", text = "No, but the forest cannot tell the difference between a careless axe and a cruel one. I must guard against both, even if it seems unkind." },
+        { id = "x_xsame", text = "You are not. But the forest cannot tell the difference between a careless axe and a cruel one. I must guard against both, even if it seems unkind." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

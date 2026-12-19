@@ -167,7 +167,7 @@ P:NPC {
     },
     w_north = {
       lines = {
-        { id = "w_north_default", text = "I did, and the journey taught me how little the north knows of Kalimdor. In Hearthglen they think of the night elves as a rumour, and here the Sentinels think of the Plaguelands as a human quarrel that has spilled its banks." },
+        { id = "w_north_default", text = "Far indeed. The journey taught me how little the north knows of Kalimdor. In Hearthglen they think of the night elves as a rumour, and here the Sentinels think of the Plaguelands as a human quarrel that has spilled its banks." },
         { id = "w_north_w1", when = { race = "Human" }, text = "You are from the Eastern Kingdoms yourself, so you know what I mean. Tell your people the Scourge is real when you go home, because the Sentinels will not take my word for it." },
       },
       choices = {
@@ -300,7 +300,7 @@ P:NPC {
       },
     },
     thaelrid2 = {
-      lines = { { id = "t2_default", text = "He did, and so did I, and that doesn't make the waiting any lighter. If you go, look for him in the deeper halls past the first pools, where the naga gather." } },
+      lines = { { id = "t2_default", text = "So did I. That doesn't make the waiting any lighter. If you go, look for him in the deeper halls past the first pools, where the naga gather." } },
       choices = {
         { text = "A good commander carries that weight. You did right.", next = "BACK", reply = "Perhaps, though I'd carry it more easily if he were standing here. Thank you for saying so.", fx = { align = { order = 1 } } },
         { text = "Then you shouldn't have sent him alone.", next = "BACK", reply = "No, I shouldn't have, and I'll not make the same mistake twice. You're blunt, but you're not wrong.", fx = { align = { order = -1 } } },
@@ -416,7 +416,7 @@ P:NPC {
   start = "hello",
   nodes = {
     rivals = {
-      lines = { { id = "rv_default", text = "No, and thank Elune for it, or I'd never sleep. Telonis teaches the craft across the way and sends me his best students when he has more than he can watch. Eladriel teaches skinning beside him, and between the two of them every hide that reaches my bench has been argued over twice already." } },
+      lines = { { id = "rv_default", text = "Thank Elune I'm not, or I'd never sleep. Telonis teaches the craft across the way and sends me his best students when he has more than he can watch. Eladriel teaches skinning beside him, and between the two of them every hide that reaches my bench has been argued over twice already." } },
       choices = {
         { text = "So you three keep each other honest.", next = "rivals2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -573,7 +573,7 @@ P:NPC {
       },
     },
     spice = {
-      lines = { { id = "sp_default", text = "They did, and I am not too old to admit it. There is a hot red powder that the human traders carry, and a sweet brown bark, and I spent a month ruining good venison with both before I learned how little is enough. Now the Sentinels ask for the red stew by name." } },
+      lines = { { id = "sp_default", text = "Completely, and I am not too old to admit it. There is a hot red powder that the human traders carry, and a sweet brown bark, and I spent a month ruining good venison with both before I learned how little is enough. Now the Sentinels ask for the red stew by name." } },
       choices = {
         { text = "Ten thousand years, and a new taste still surprises you.", next = "spice2" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -941,7 +941,7 @@ P:NPC {
       choices = { { text = "Between you, they're well served. Something else.", next = "BACK", fx = { learn = { "sentinels" } } } },
     },
     xnelf = {
-      lines = { { id = "xn_default", text = "The Sentinel issue is sound and a hundred years out of date. It was cut for a war against demons, who strike high, and the Warsong strike low, at the thigh, from wolfback. Have your greaves lengthened before you go south, and tell your captain I said so." } },
+      lines = { { id = "xn_default", text = "The Sentinel issue is sound and a hundred years out of date. It was cut for a war against demons, who strike high, and the Warsong strike low, at the thigh, from wolfback. Have your greaves lengthened before you go south, and if your captain objects, send them to me." } },
       choices = { { text = "I'll carry the word to her. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xsmith = {
@@ -1470,7 +1470,7 @@ P:NPC {
       },
       choices = {
         { text = "How did that go?", next = "w_older2" },
-        { text = "Age doesn't make anyone a better alchemist.", next = "BACK", reply = "No, and she would be the first to say so. A cauldron does not care who stood at the Well of Eternity." },
+        { text = "Age doesn't make anyone a better alchemist.", next = "BACK", reply = "She would be the first to say so. A cauldron does not care who stood at the Well of Eternity." },
       },
     },
     w_older2 = {
@@ -1529,7 +1529,7 @@ P:NPC {
   nodes = {
     x5_vaean = {
       lines = {
-        { id = "x5_vaean_default", text = "She does, and I am grateful for it. Vaean counts every shard and every rod that leaves her stall, and she writes the count in a ledger the Temple may read at any hour, so that no one can say an enchanter of Darnassus hoards what he unmakes." },
+        { id = "x5_vaean_default", text = "Thank Elune, someone must. Vaean counts every shard and every rod that leaves her stall, and she writes the count in a ledger the Temple may read at any hour, so that no one can say an enchanter of Darnassus hoards what he unmakes." },
       },
       choices = {
         { text = "Has the Temple ever asked to read it?", next = "x5_vaean2" },
@@ -1662,7 +1662,7 @@ P:NPC {
     },
     xnelf = {
       lines = {
-        { id = "xnelf_default", text = "Many do, and I do not resent it. The Arch Druid's people look down on this terrace from the Enclave and see the first step on an old road. It is my task to show them, year upon year, that we do not take the second. So far they have let me go on showing it." },
+        { id = "xnelf_default", text = "Plenty of them, and I do not resent it. The Arch Druid's people look down on this terrace from the Enclave and see the first step on an old road. It is my task to show them, year upon year, that we do not take the second. So far they have let me go on showing it." },
       },
       choices = {
         { text = "Year upon year. That's patience. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } },
@@ -1784,7 +1784,7 @@ P:NPC {
     },
     sew2 = {
       lines = {
-        { id = "sew2_default", text = "The druids wear what the forest gives and call it humility. Arch Druid Staghelm's robes, however, are mine, and he sent the first set back because the antlers on the mantle were not precisely even. I measured them. They were. I altered them all the same." },
+        { id = "sew2_default", text = "The druids wear what the forest gives and call it humility. Arch Druid Staghelm's robes, however, are mine, and he sent the first set back because the antlers on the mantle were not precisely even. I measured them. They were. I altered them anyway." },
       },
       choices = {
         { text = "Wise, with an Arch Druid. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1843,7 +1843,7 @@ P:NPC {
     },
     w_elynna = {
       lines = {
-        { id = "w_elynna_default", text = "She does, and I rely on it. I have sewn for so long that I can no longer see whether a colour is lovely or only familiar, and Elynna sees it at once and says so, often in front of the customer." },
+        { id = "w_elynna_default", text = "Constantly, and I rely on it. I have sewn for so long that I can no longer see whether a colour is lovely or only familiar, and Elynna sees it at once and says so, often in front of the customer." },
       },
       choices = {
         { text = "Doesn't that embarrass you?", next = "w_elynna2" },
@@ -2208,7 +2208,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss being a Sentinel?", next = "w_glaive2" },
-        { text = "Some battles are better left.", next = "BACK", reply = "Some are, and I have left mine. The lake asks nothing of me but patience, and I am glad to give it." },
+        { text = "Some battles are better left.", next = "BACK", reply = "I have left mine. The lake asks nothing of me but patience, and I am glad to give it." },
       },
     },
     w_glaive2 = {
@@ -2948,7 +2948,7 @@ P:NPC {
     },
     w_well = {
       lines = {
-        { id = "w_well_default", text = "Never, and do not let anyone tell you otherwise. A novice tried to drop a darter into the Temple's well once, to see if it would glow, and I have never seen Priestess Alathea move so quickly." },
+        { id = "w_well_default", text = "Not one, and do not let anyone tell you otherwise. A novice tried to drop a darter into the Temple's well once, to see if it would glow, and I have never seen Priestess Alathea move so quickly." },
       },
       choices = {
         { text = "Did the fish glow?", next = "w_well2" },
@@ -3222,13 +3222,13 @@ P:NPC {
       },
       choices = {
         { text = "No. Warn them, then let them choose.", next = "BACK", reply = "My view exactly. They are grown elves, most of them.", fx = { align = { order = -1 } } },
-        { text = "Yes. Sell it only to those who can use it.", next = "BACK", reply = "Perhaps you are right. I have not the heart to refuse them, all the same.", fx = { align = { order = 1 } } },
+        { text = "Yes. Sell it only to those who can use it.", next = "BACK", reply = "Perhaps you are right. Even so, I have not the heart to refuse them.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     pair = {
       lines = {
-        { id = "pair_default", text = "We do, and it works. She believes sewing is a devotion and speaks of it as a priestess would. I believe it is thread and cloth, and that a crooked hem is crooked however devoutly it was sewn. Her students need both of us, though they like her better." },
+        { id = "pair_default", text = "Odd, but it works. She believes sewing is a devotion and speaks of it as a priestess would. I believe it is thread and cloth, and that a crooked hem is crooked however devoutly it was sewn. Her students need both of us, though they like her better." },
       },
       choices = {
         { text = "Does she mind your bluntness?", next = "pair2" },
@@ -3542,7 +3542,7 @@ P:NPC {
         { id = "x5_faldron2_default", text = "His are happier and mine are better, and both of us know it. We send each other the students who need the other's way, and we have not quarrelled about it in a thousand years." },
       },
       choices = {
-        { text = "That sounds like a good partnership.", next = "BACK", reply = "It is. Do not tell him I said so." },
+        { text = "That sounds like a good partnership.", next = "BACK", reply = "It is. But that stays between us." },
         { text = "I'd like to talk about something else, Telonis.", next = "BACK" },
       },
     },
@@ -3635,7 +3635,7 @@ P:NPC {
     },
     hurry2 = {
       lines = {
-        { id = "hurry2_default", text = "No, and I know it. I am ten thousand years old and I am being asked to hurry by people who will live for sixty, and they are not wrong to ask. So I have begun teaching a quick seam as well as a true one. I tell my students which is which, and I do not let them confuse the two." },
+        { id = "hurry2_default", text = "I know it. I am ten thousand years old and I am being asked to hurry by people who will live for sixty, and they are not wrong to ask. So I have begun teaching a quick seam as well as a true one. I tell my students which is which, and I do not let them confuse the two." },
       },
       choices = {
         { text = "That's wisdom, and no surrender. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -3817,7 +3817,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still have it?", next = "w_first2" },
-        { text = "Telonis must have been harsh about it.", next = "BACK", reply = "He was, and he was right. I wore it anyway to spite him, and I think he respected that." },
+        { text = "Telonis must have been harsh about it.", next = "BACK", reply = "Harsh and right, both. I wore it anyway to spite him, and I think he respected that." },
       },
     },
     w_first2 = {
@@ -3840,7 +3840,7 @@ P:NPC {
     },
     w_tel2 = {
       lines = {
-        { id = "w_tel2_default", text = "Probably, but I have never seen a student learn anything while she was crying. Telonis learned his craft under a harder master than himself, and he will not say so, but I think he envies my students a little." },
+        { id = "w_tel2_default", text = "Probably. Still, I have never seen a student learn anything while she was crying. Telonis learned his craft under a harder master than himself, and he will not say so, but I think he envies my students a little." },
         { id = "w_tel2_w1", when = { profession = "Leatherworking" }, text = "You have cut leather of your own, so tell me: who taught you, and were they kind? I collect the answers." },
       },
       choices = {
@@ -4397,7 +4397,7 @@ P:NPC {
     background = { { id = "tp_background", text = "I teach enchanting in Darnassus, under Taladan. The journeymen are mine." } },
     highborne = { { id = "tp_highborne", text = "We practise a small tame art that drinks from their well. I teach my students to remember whose well it is." } },
     sisterhood_of_elune = { { id = "tp_sisterhood_of_elune", text = "The Temple permits us on conditions, and Vaean keeps the ledger. I have never found the conditions unjust." } },
-    elune = { { id = "tp_elune", text = "I ask Her pardon before each large working. I have been told it is unnecessary, and I do it all the same." } },
+    elune = { { id = "tp_elune", text = "I ask Her pardon before each large working. I have been told it is unnecessary, and I do it regardless." } },
     advice = { { id = "tp_advice", text = "Ask of every working what it costs and who pays. And when the work feels easy, put the rod down." } },
     _none = { { id = "tp_none", text = "I do not know, and I should not like to mislead you. Taladan may, if you ask him plainly." } },
   },

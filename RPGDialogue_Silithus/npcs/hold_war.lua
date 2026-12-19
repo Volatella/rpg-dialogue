@@ -234,7 +234,7 @@ P:NPC {
       },
       choices = {
         { text = "What makes Venoxis's venom better?", next = "x8_scorp2" },
-        { text = "A disappointed poisoner. That's a frightening thing.", next = "BACK", reply = "Only to troll priests, friend, and I mean to keep it that way." },
+        { text = "A disappointed poisoner. That's a frightening thing.", next = "BACK", reply = "Only to troll priests, friend, and that's not about to change." },
       },
     },
     x8_scorp2 = {
@@ -442,7 +442,7 @@ P:NPC {
       lines = { { id = "hi_default", text = "Scorpid shell, sand worm hide if you're very brave, and the odd silithid plate, which won't take a stitch to save your life. Some of the Circle druids don't like me buying from the hives at all. They say it only teaches hunters to go back for more." },
       },
       choices = {
-        { text = "Hunt the hives dry. They'd do it to us.", next = "BACK", reply = "They would, and they do, so I'll not argue, but bring me hides with fewer holes in them, because the holes don't sell.", fx = { align = { light = -1 } } },
+        { text = "Hunt the hives dry. They'd do it to us.", next = "BACK", reply = "They do already, so I'll not argue, but bring me hides with fewer holes in them, because the holes don't sell.", fx = { align = { light = -1 } } },
         { text = "The druids are right. Take only what you need.", next = "BACK", reply = "I'll buy what I need and grumble about the rest, which is the only thing in Silithus I never run short of.", fx = { align = { light = 1 } } },
         { text = "Sand worm hide? How big are these worms?", next = "worms" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -453,7 +453,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     weary = {
-      lines = { { id = "we_default", text = "I don't, but I'm good at it, and that's what a craftsman learns to settle for. I worked hides in Ashenvale once, soft deer and saber pelts, and every so often I take one out of my pack just to remember what leather is supposed to feel like." } },
+      lines = { { id = "we_default", text = "Not much, but I'm good at it, and that's what a craftsman learns to settle for. I worked hides in Ashenvale once, soft deer and saber pelts, and every so often I take one out of my pack just to remember what leather is supposed to feel like." } },
       choices = {
         { text = "Then why not go back to Ashenvale?", next = "weary_why" },
         { text = "Let me take this in another direction.", next = "BACK" },

@@ -91,7 +91,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I trust their honesty, which is not the same thing as trusting their judgement. A paladin will tell me exactly what he saw, and then he'll want to arrest everyone in it, which is usually the moment my work ends." } },
       choices = {
-        { text = "Justice should be done in the open, Master Shaw.", next = "BACK", reply = "It should, and most days it is. My work is making sure there's an open left to do it in.", fx = { align = { honor = 1 } } },
+        { text = "Justice should be done in the open, Master Shaw.", next = "BACK", reply = "Most days it is. My work is making sure there's an open left to do it in.", fx = { align = { honor = 1 } } },
         { text = "Some work can't be done in daylight. I understand that.", next = "BACK", reply = "Rarer than most paladins, then. Keep that to yourself, or the Cathedral will start to worry about you.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -384,7 +384,7 @@ P:NPC {
       lines = { { id = "skyfile_l", text = "Very little: where your High Order is housed, which of the Kirin Tor speak for you, and a note in my own hand that says find out more. You could save my agents some walking." } },
       choices = {
         { text = "I'll tell you what I'd tell a friend.", next = "BACK", reply = "Then we may get along better than my file suggests. Come by when you've a moment to spare.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Your agents can keep walking.", next = "BACK", reply = "They will, and they'll learn what they learn. You'd have saved us both the trouble.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
+        { text = "Your agents can keep walking.", next = "BACK", reply = "They'll learn what they learn. You'd have saved us both the trouble.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
         { text = "What's wrong with a thin file?", next = "skyfile_thin" },
       },
     },
@@ -623,7 +623,7 @@ P:NPC {
       big = true,
       lines = { { id = "jeh_default", text = "So did mine, and I disappointed them very thoroughly, and they still keep a portrait of me on the stairs. Stormwind needs mages more than it admits, because the last time it was short of them a Horde walked through the gates, so you may tell your family that, from me." } },
       choices = {
-        { text = "Then I'll serve Stormwind with spells instead of a sword.", next = "BACK", reply = "And serve it better, I'd wager, though don't tell the Champions' Hall I said so.", fx = { align = { order = 1 } } },
+        { text = "Then I'll serve Stormwind with spells instead of a sword.", next = "BACK", reply = "And serve it better, I'd wager, though the Champions' Hall needn't hear me say it.", fx = { align = { order = 1 } } },
         { text = "I didn't become a mage for Stormwind's sake.", next = "BACK", reply = "No, nor did I, at first. The city has a way of claiming you anyway, so be ready for it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Magus.", next = "BACK" },
       },
@@ -648,7 +648,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Old magic confuses them, I think. They were built to recognise arcane power, and yours is something older that they've no word for. The kaldorei put the arcane aside long ago, I'm told, and the wards seem to know it." } },
       choices = {
-        { text = "My people put the arcane aside for good reason, Magus.", next = "BACK", reply = "They did, and I've read the histories of the Highborne. I'd still rather understand a fire than bury it.", fx = { align = { order = 1 } } },
+        { text = "My people put the arcane aside for good reason, Magus.", next = "BACK", reply = "With cause. I've read the histories of the Highborne. I'd still rather understand a fire than bury it.", fx = { align = { order = 1 } } },
         { text = "Every power has its use. My people were too quick to fear it.", next = "BACK", reply = "A rare thing for a kaldorei to say, and I'll remember it. Come to the Sanctum some evening and we'll argue properly.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -666,7 +666,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not dislike, exactly, but cold iron dulls a ward the way a wet rag dulls a flame. It's why Dalaran's battlemages always fought behind a line of soldiers and never among them." } },
       choices = {
-        { text = "Then mages and soldiers belong together, each in their place.", next = "BACK", reply = "Yes, and the best battlemages always knew it. A soldier is the finest ward I've ever met.", fx = { align = { order = 1 } } },
+        { text = "Then mages and soldiers belong together, each in their place.", next = "BACK", reply = "The best battlemages always knew it. A soldier is the finest ward I've ever met.", fx = { align = { order = 1 } } },
         { text = "Mages should learn to stand on their own, without us.", next = "BACK", reply = "Some of them do, and they die young, usually alone and very proud. I'd rather my students had a line in front.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -774,7 +774,7 @@ P:NPC {
       choices = { { text = "Better you than them. Something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     recluse = {
-      lines = { { id = "re_default", text = "A mana rift opened in the cellar of the Blue Recluse, a tavern in the middle of the Mage Quarter, and invisible things wandered among the tables. The regulars blamed the ale for a week." } },
+      lines = { { id = "re_default", text = "A mana rift opened in the cellar of the Blue Recluse, a tavern in the middle of the Mage Quarter, and invisible things wandered among the tables. The regulars blamed the ale for the rest of the season." } },
       choices = {
         { text = "Where did they come from?", next = "recluse_from" },
         { text = "I would rather hear about something else.", next = "BACK" },

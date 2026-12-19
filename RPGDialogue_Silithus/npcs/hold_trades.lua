@@ -36,7 +36,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Both take something unseen and bind it into the world, perhaps, but I'm only an enchanter, and I sell rods and dust, not theology." } },
       choices = {
-        { text = "The Light is faith, not a craft. They aren't alike.", next = "BACK", reply = "Perhaps not, and I meant no offence to your faith, though I'll admit I've seen paladins polish a hammer much as I polish a rod.", fx = { align = { light = 1 } } },
+        { text = "The Light is faith, not a craft. They aren't alike.", next = "BACK", reply = "I meant no offence to your faith, though I'll admit I've seen paladins polish a hammer much as I polish a rod.", fx = { align = { light = 1 } } },
         { text = "Power is power. I'll bind whatever pays.", next = "BACK", reply = "Find another partner, then, because I sell what I sell to those I'd trust with it, and pay alone doesn't earn that.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -290,7 +290,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Poison is only a plant that has learned to defend itself, druid, and I sell it to those who fight the swarm. The Circle knows what I keep, and they have never told me to stop." } },
       choices = {
         { text = "A tool is a tool. The swarm deserves every venom.", next = "BACK", reply = "You speak as a hunter speaks, druid, and I think the Circle would agree with you, though some of them will not say so.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Poison has no place among healers.", next = "BACK", reply = "Nor has the scorpion, druid, but she keeps her young alive with what she carries, and so do I.", fx = { align = { light = 1 } } },
+        { text = "Poison has no place among healers.", next = "BACK", reply = "Nor has the scorpion, druid, but she keeps her young alive with what she carries, and I do no differently.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -479,7 +479,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand. I'll keep it well away.", next = "BACK", reply = "Oh, thank goodness, because they'd panic the moment they smelled it, and I'd be up all night mending stalls.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My companion is as worthy as any beast here.", next = "BACK", reply = "Perhaps, but the beasts don't think so, and they'd tell you as much, very loudly, if you brought it inside.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "My companion is as worthy as any beast here.", next = "BACK", reply = "The beasts don't think so, and they'd tell you as much, very loudly, if you brought it inside.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Sorry about that.", next = "BACK" },
       },
     },
@@ -497,7 +497,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Poorly, and the wolves worst of all. I keep wet cloths over the cages at midday and walk them only at dusk, and still they pine for forests they've never seen, which seems a cruel thing to be born with." } },
       choices = {
         { text = "Send them north. No beast should suffer here.", next = "BACK", reply = "I'd send them all north if I could, truly, but their riders need them here, and so I'll keep them as cool as I can.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're fighting animals. Hardship will make them stronger.", next = "BACK", reply = "Perhaps, but they're still creatures, and I'll not stop caring for them because they're meant for fighting.", fx = { align = { light = -1 } } },
+        { text = "They're fighting animals. Hardship will make them stronger.", next = "BACK", reply = "Stronger, maybe. They're still creatures, and I'll not stop caring for them because they're meant for fighting.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -544,7 +544,7 @@ P:NPC {
       lines = { { id = "sq_default", text = "Ask anyone in the Hold what they serve, and they will name something greater than themselves. I serve too. A stable master can be a squire, if he keeps the beasts as well as a squire keeps his knight's arms." } },
       choices = {
         { text = "That's a fine way to see your work.", next = "BACK", reply = "It's how my teacher saw it too, and it makes the long afternoons with the shovel a little easier.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A stable's a stable, whatever you call it.", next = "BACK", reply = "Maybe, but I'd like to think I'm more than the shovel, and some days the beasts seem to agree with me.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "A stable's a stable, whatever you call it.", next = "BACK", reply = "True enough, but I'd like to think I'm more than the shovel, and some days the beasts seem to agree with me.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

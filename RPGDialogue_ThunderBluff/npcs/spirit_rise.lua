@@ -35,7 +35,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Tigor Skychaser, and the Skychaser tribe has kept the spirits' ways on this rise since the Bluff was raised. If you would speak with earth, fire, water and air, you must first learn to listen to them." },
-        { id = "h_notsham", when = { ["not"] = { class = "SHAMAN" } }, text = "The spirits did not call you, but you may stand here. Only don't shout on Spirit Rise; the spirits dislike it, and so do I." },
+        { id = "h_notsham", when = { ["not"] = { class = "SHAMAN" } }, text = "The spirits did not call you, but you may stand here. Only don't shout on Spirit Rise; the spirits dislike it, and I like it even less." },
       },
       again = { { id = "h_again", text = "Something more? Ask it plainly, as the earth answers." } },
       choices = {
@@ -123,7 +123,7 @@ P:NPC {
       },
     },
     orc_thrall = {
-      lines = { { id = "ot_default", text = "He did, and he found them waiting, which tells you how patient the spirits are. Your warlocks poisoned the land of your old world, and still the elements took back the orcs who asked properly, so remember that the next time you are tempted to hurry them." } },
+      lines = { { id = "ot_default", text = "Thrall found them waiting, which tells you how patient the spirits are. Your warlocks poisoned the land of your old world, and still the elements took back the orcs who asked properly, so remember that the next time you are tempted to hurry them." } },
       choices = { { text = "I'll remember. Something else.", next = "BACK" } },
     },
     holy_ground = {
@@ -176,7 +176,7 @@ P:NPC {
       },
     },
     x7_siln2 = {
-      lines = { { id = "x7_siln2_l", text = "No, but a cracked totem fails in a fight, and the spirits don't patch it for you. Siln knows that perfectly well; she just likes to see my ears go back when she says it." } },
+      lines = { { id = "x7_siln2_l", text = "They don't judge it. A cracked totem fails in a fight, though, and the spirits don't patch it for you. Siln knows that perfectly well; she just likes to see my ears go back when she says it." } },
       choices = {
         { text = "She sounds like a good friend to have.", next = "BACK", reply = "The best on the rise, though I'll deny it if you tell her." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -803,7 +803,7 @@ P:NPC {
       lines = { { id = "de_default", text = "They'd never let me, and I'm not sure I'd want to see what it's become. The Dark Lady gave us something to do with our second lives, and I think I'd rather look forward than back." } },
       choices = {
         { text = "Look forward. The past is dead.", next = "BACK", reply = "That's my thinking, mostly, though it comes back to me on quiet nights. The Violet Citadel is gone to me either way, so I may as well study here.", fx = { align = { order = -1 } } },
-        { text = "Remember the past. It made you.", next = "BACK", reply = "It did, and I suppose it made me rather good at mathematics. I'll remember it, then, but gently, the way you remember a house you can't go back to.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Remember the past. It made you.", next = "BACK", reply = "It made me rather good at mathematics, I suppose. I'll remember it, then, but gently, the way you remember a house you can't go back to.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
     o_dal = {
@@ -1259,7 +1259,7 @@ P:NPC {
     },
     x_ta2 = {
       lines = {
-        { id = "xt2", text = "Some do, and some pity us, which is worse. The Grimtotem would see us thrown from the cliffs, and Cairne keeps us here as a promise to Thrall. I do not ask whether he likes the promise." },
+        { id = "xt2", text = "Some. Others pity us, which is worse. The Grimtotem would see us thrown from the cliffs, and Cairne keeps us here as a promise to Thrall. I do not ask whether he likes the promise." },
       },
       choices = {
         { text = "Do you like being here?", next = "x_ta3" },
@@ -1566,7 +1566,7 @@ P:NPC {
     pain = {
       lines = {
         { id = "p_default", text = "Each time, and I have stopped hiding it. A paladin who pretends his burdens weigh nothing teaches his students to lie, and I would rather teach them to carry things." },
-        { id = "p_scourge", when = { race = "Scourge" }, text = "It does, and if you walk this path it will hurt you too. I won't pretend otherwise, but I will tell you the pain grows quieter as the will grows louder." },
+        { id = "p_scourge", when = { race = "Scourge" }, text = "Every hour. If you walk this path it will hurt you too. I won't pretend otherwise, but I will tell you the pain grows quieter as the will grows louder." },
       },
       choices = {
         { text = "Then why not stop?", next = "BACK", reply = "I stopped once already, in a cold grave in Lordaeron, and I did not care for who I was then." },
@@ -1585,7 +1585,7 @@ P:NPC {
       lines = { { id = "bf2_default", text = "No, but I could have asked, and I didn't. The Light does not ask me to forgive myself, friend, only to do better with what I have left. Some of my brothers in the Undercity would say guilt is a living man's luxury, and the dead should shed it." } },
       choices = {
         { text = "Carry it. Guilt keeps a paladin honest.", next = "BACK", reply = "Honest, and humble, which is harder. Thank you for not pretending it away.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Shed it. Lordaeron is gone and guilt won't bring it back.", next = "BACK", reply = "That's what the apothecaries say, and perhaps you are wiser than I am. I find I cannot put it down all the same.", fx = { align = { light = -1 } } },
+        { text = "Shed it. Lordaeron is gone and guilt won't bring it back.", next = "BACK", reply = "That's what the apothecaries say, and perhaps you are wiser than I am. I find I cannot put it down, even so.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1623,7 +1623,7 @@ P:NPC {
       choices = { { text = "I'll remember. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     shaman = {
-      lines = { { id = "sh_default", text = "You do, and beautifully; I have watched the tauren shaman close wounds with water and earth that I could not close with prayer. I do not think the Light is the only answer, friend. I only think it is mine." } },
+      lines = { { id = "sh_default", text = "Beautifully, too; I have watched the tauren shaman close wounds with water and earth that I could not close with prayer. I do not think the Light is the only answer, friend. I only think it is mine." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
@@ -1632,7 +1632,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "In Lordaeron I served as a paladin, then I was dead, and now I am a paladin again, though the second time has been much harder than the first." } },
     advice = { { id = "tp_ad", text = "Whatever you are, ask the Light for help anyway. The worst it can do is refuse, and in my experience it rarely does." } },
     scarlet_crusade = { { id = "tp_scarlet", text = "They wear the Light like a butcher's apron, and they would burn me for daring to touch it. I pray for them, which they would find far more insulting than any sword." } },
-    sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady gave us back our wills, and for that I owe her my loyalty. She has not asked for my prayers, but she has them all the same." } },
+    sylvanas = { { id = "tp_sylvanas", text = "The Dark Lady gave us back our wills, and for that I owe her my loyalty. She has not asked for my prayers, but she has them nonetheless." } },
     _none = { { id = "tp_none", text = "I don't know, friend, and I won't pretend to. Ask the mages beside me; they pretend to know everything." } },
   },
 }

@@ -63,7 +63,7 @@ P:NPC {
           text = "That's why I won't cut a bow from Azshara's wood, {class}. A bow should be quiet in the hand, and I'd not trust one grown from that soil to stay quiet when it mattered." },
       },
       choices = {
-        { text = "Peace with the orcs is worth trying for.", next = "BACK", reply = "The young ones would agree with you. I'll keep my arrows fletched all the same.", fx = { align = { light = 1 } } },
+        { text = "Peace with the orcs is worth trying for.", next = "BACK", reply = "The young ones would agree with you. Still, I'll keep my arrows fletched.", fx = { align = { light = 1 } } },
         { text = "The orcs will never change. We should drive them out.", next = "BACK", reply = "Perhaps. But talk like that has filled a lot of graves already. Pick your arrows.", fx = { align = { light = -1 } } },
         { text = "The dead deserved rest, even the Highborne.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The Highborne earned their torment. I did it for you.", next = "BACK", fx = { align = { light = -1 } } },

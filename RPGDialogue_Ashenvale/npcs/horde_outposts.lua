@@ -23,7 +23,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you come back, mon, an' da water be calmer for it. Come, stand by me an' listen; da spirits be glad of you too." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come back. Da water be uneasy around you today, mon, so say what you need an' let it settle." },
     { id = "g_hello", text = "Da water be uneasy today, mon. Come, stand by me and listen to it a while." },
-    { id = "g_back", when = { metBefore = true }, text = "Walk in peace, friend. Da spirits remember you, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "Walk in peace, friend. Da spirits remember you, mon, and dis troll does too." },
     { id = "g_mastok", when = { questDone = TODO_QUEST("Je'neu of the Earthen Ring") },
       text = "Mastok sent you all dis way from Splintertree? He be a hard orc, but he know when a thing need a shaman and not an axe." },
     { id = "g_alli", when = { faction = "Alliance" }, text = "You be far from your own people, stranger, and closer to mine than is wise. Speak, then go." },
@@ -182,7 +182,7 @@ P:NPC {
     },
     moon_loa = {
       lines = {
-        { id = "ml_default", text = "Maybe, and maybe a loa be just a troll's name for somet'ing older. My grandmother would slap me for sayin' it, but da spirits don't argue about names, mon, only people do." },
+        { id = "ml_default", text = "Could be, mon. And maybe a loa be just a troll's name for somet'ing older. My grandmother would slap me for sayin' it, but da spirits don't argue about names, mon, only people do." },
       },
       choices = {
         { text = "Then we've less to fight over than we think.", next = "BACK", reply = "Less over gods, ya, but still plenty over trees. One fight at a time, mon, and maybe dat one get easier.", fx = { align = { light = 1 }, opinion = { night_elves = "mixed" } } },
@@ -489,7 +489,7 @@ P:NPC {
       },
       choices = {
         { text = "We'll hold the beach together.", next = "BACK", reply = "Dat be good to hear, mon.", fx = { align = { honor = 1 } } },
-        { text = "Maybe the elves have a point.", next = "BACK", reply = "Maybe, but dey still shoot at us.", fx = { align = { honor = -1 } } },
+        { text = "Maybe the elves have a point.", next = "BACK", reply = "Point or no point, dey still shoot at us.", fx = { align = { honor = -1 } } },
         { text = "Tell me more about the post, then.", next = "BACK" },
       },
     },
@@ -713,7 +713,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "She took a boat from Zoram'gar the first season we were here, and my shield-brother was in it. I heard him shouting all the way down, and I swore on the beach that night that she'd die by my hand." } },
       choices = {
         { text = "A blood oath must be kept. I'll stand with you.", next = "BACK", reply = "Horde in your blood! I'm glad of you. We'll find her together, and the sea will give my brother back his name.", fx = { align = { honor = 1 } } },
-        { text = "Oaths made in grief are foolish. Still, I'll help.", next = "BACK", reply = "Foolish, maybe, but an oath is an oath, and I'll keep it. Glad of your help all the same.", fx = { align = { honor = -1 } } },
+        { text = "Oaths made in grief are foolish. Still, I'll help.", next = "BACK", reply = "Foolish, maybe, but an oath is an oath, and I'll keep it. Your help is welcome, whatever you think of it.", fx = { align = { honor = -1 } } },
         { text = "Tell me about your shield-brother.", next = "brother" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1126,7 +1126,7 @@ P:NPC {
     },
     guests_tauren = {
       big = true,
-      lines = { { id = "gt_default", text = "They don't, and they're polite about it, which is worse. One sat at that table for an hour last week and told me the forest was crying, and I told him the forest could cry all it liked, so long as my roof had beams. Maybe I was hard on him." } },
+      lines = { { id = "gt_default", text = "Hate it, and they're polite about it, which is worse. One sat at that table for an hour last week and told me the forest was crying, and I told him the forest could cry all it liked, so long as my roof had beams. Maybe I was hard on him." } },
       choices = {
         { text = "He's right. We take too much from this forest.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The Horde needs the wood. Tears won't build walls.", next = "BACK", fx = { align = { light = -1 } } },
@@ -1205,7 +1205,7 @@ P:NPC {
     },
     x5_kaylisk = {
       lines = {
-        { id = "x5_kaylisk_default", text = "She does, and she spoils them, and they love her more than they love me. She brings them scraps from the inn and talks to them like children, and the old grey one follows her around the post." },
+        { id = "x5_kaylisk_default", text = "Feeds them and spoils them, and they love her more than they love me. She brings them scraps from the inn and talks to them like children, and the old grey one follows her around the post." },
       },
       choices = {
         { text = "Doesn't that make them soft?", next = "x5_kaylisk2" },
@@ -1216,7 +1216,7 @@ P:NPC {
         { id = "x5_kaylisk2_default", text = "It makes them loyal, which is better than tough. A bird that loves the post will fly back to it through anything, and that's what I need when I'm carrying the wounded." },
       },
       choices = {
-        { text = "Love makes a strong bond.", next = "BACK", reply = "Strong as rope, and don't tell Kaylisk I said so.", fx = { align = { light = 1 } } },
+        { text = "Love makes a strong bond.", next = "BACK", reply = "Strong as rope, though Kaylisk won't hear that from me.", fx = { align = { light = 1 } } },
         { text = "Discipline makes a better beast.", next = "BACK", reply = "Discipline makes a scared beast, and scared beasts drop riders.", fx = { align = { light = -1 } } },
         { text = "Back to the birds. Something else.", next = "BACK" },
       },
@@ -1259,7 +1259,7 @@ P:NPC {
       lines = { { id = "cl_default", text = "My riders are hungrier than their birds, and they know it. I don't pick those fights, but I don't forbid them either." } },
       choices = {
         { text = "Good. The sky is ours to hold as well.", next = "BACK", reply = "Aye, and my riders would agree with you. I'll not hold them back.", fx = { align = { order = -1 } } },
-        { text = "Better to keep the peace up there.", next = "BACK", reply = "Maybe, and I'd not argue it. But you try telling a hungry rider that.", fx = { align = { order = 1 } } },
+        { text = "Better to keep the peace up there.", next = "BACK", reply = "I'd not argue it. But you try telling a hungry rider that.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1297,7 +1297,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "cairne" } } } },
     },
     wolves = {
-      lines = { { id = "wl_default", text = "They are. A wolf runs with you, but a wind rider carries you, and it can drop you any time it likes. The first time up, every orc grips too hard and shouts, and the bird remembers it for a week." } },
+      lines = { { id = "wl_default", text = "They are. A wolf runs with you, but a wind rider carries you, and it can drop you any time it likes. The first time up, every orc grips too hard and shouts, and the bird remembers it for a season." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     w_names = {

@@ -99,7 +99,7 @@ P:NPC {
         { id = "mh_orc", when = { race = "Orc" }, text = "It troubles my council a great deal. The last orcs who studied magic seriously opened the Dark Portal, and we've not forgotten, but you're standing at my lake with arcane on your hands and not fel, and that interests me more than it frightens me." },
       },
       choices = {
-        { text = "I'll help because it's right, whatever banner I fly.", next = "BACK", reply = "Better than half the Six, then. Don't tell them I said so.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll help because it's right, whatever banner I fly.", next = "BACK", reply = "Better than half the Six, then, though you'll not repeat that in Dalaran.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll help because the Horde profits by it.", next = "BACK", reply = "Honest, at least. The Kirin Tor have done worse things for less honest reasons.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -143,7 +143,7 @@ P:NPC {
     },
     sewers2 = {
       lines = {
-        { id = "s2_default", text = "No, and I'd rather you didn't mention it to anyone in a violet robe. Dalaran's pride has survived worse than an adventurer climbing out of a drain, but only just." },
+        { id = "s2_default", text = "Hardly. I'd rather you didn't mention it to anyone in a violet robe. Dalaran's pride has survived worse than an adventurer climbing out of a drain, but only just." },
       },
       choices = {
         { text = "My lips are sealed.", next = "BACK", fx = { affinity = 1 } },

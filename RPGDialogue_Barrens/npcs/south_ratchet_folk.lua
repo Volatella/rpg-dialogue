@@ -107,7 +107,7 @@ P:NPC {
         { id = "wt_paladin", when = { class = "PALADIN" }, text = "The Legion's servants are still loose in this world, and your order would rather burn them than understand them. I chose to understand them, and I stopped asking permission long ago. It was never going to be the Silver Hand." },
       },
       choices = {
-        { text = "Some knowledge should stay unlearned, Strahad.", next = "BACK", reply = "Some should, and I've buried a few things myself that I wish I hadn't learned. But ignorance has never once stopped a demon at the door, and I'd rather know its name.", fx = { align = { light = 1 } } },
+        { text = "Some knowledge should stay unlearned, Strahad.", next = "BACK", reply = "I've buried a few things myself that I wish I hadn't learned. But ignorance has never once stopped a demon at the door, and I'd rather know its name.", fx = { align = { light = 1 } } },
         { text = "Know your enemy's tools. That's reason enough.", next = "BACK", reply = "Half my students never understand that much. Learn their tools, and you'll see the next cult coming long before the paladins notice.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "A polished excuse is still an excuse.", next = "BACK", fx = { trait = { skeptical = 1 } } },
       },
@@ -195,7 +195,7 @@ P:NPC {
     },
     felsteed = {
       lines = {
-        { id = "fs_default", text = "You will, and you'll love it for a week, until you notice it never tires and never sleeps and watches you while you do both. A felsteed is a demon with a saddle on it, so treat it like a demon and not like a horse." },
+        { id = "fs_default", text = "You'll love it for a week, until you notice it never tires and never sleeps and watches you while you do both. A felsteed is a demon with a saddle on it, so treat it like a demon and not like a horse." },
         { id = "fs_orc", when = { race = "Orc" }, text = "You will, and every orc who sees you ride past on a burning horse will remember the warlocks of the old Horde riding just like you. Hold your head up, but don't expect them to cheer." },
       },
       choices = { { text = "A demon with a saddle. I'll remember. Something else.", next = "BACK" } },
@@ -539,7 +539,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Pal! I got armor that fits you perfect, saved just for you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Armor, shields. Buy something that fits." },
     { id = "g_shop", text = "Armor, shields, the works, pal, and all of it fits better than what you're wearing." },
-    { id = "g_back", when = { metBefore = true }, text = "Still alive! See, that's my armor working, pal, and you can tell your friends I said so." },
+    { id = "g_back", when = { metBefore = true }, text = "Still alive! See, that's my armor working, pal, and you can tell your friends where you got it." },
   },
 
   notice = {

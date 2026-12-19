@@ -707,7 +707,7 @@ P:NPC {
     },
     x_fs = {
       lines = {
-        { id = "xf1", text = "Some do, and they keep well back from the flames. I don't blame them. One told me fire is the only thing he still fears, and then he bought a garland anyway." },
+        { id = "xf1", text = "A few come, and they keep well back from the flames. I don't blame them. One told me fire is the only thing he still fears, and then he bought a garland anyway." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },
@@ -835,7 +835,7 @@ P:NPC {
     },
     x_track3 = {
       lines = {
-        { id = "xt3", text = "He did, and now he guards the cloth for me. The Earth Mother teaches lessons in strange ways, and that brave learned his well." },
+        { id = "xt3", text = "Oh, he did. Now he guards the cloth for me. The Earth Mother teaches lessons in strange ways, and that brave learned his well." },
       },
       choices = {
         { text = "A good lesson. Something else.", next = "BACK" },

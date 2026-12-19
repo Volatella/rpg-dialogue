@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Hold it, first, for there is nothing to heal while the dead still march out of Stratholme and the Plaguewood. When they stop rising, I'll hand you every acre of this ground gladly and pray you know what to do with it." } },
       choices = {
         { text = "Hold the line first. Healing follows victory.", next = "BACK", reply = "Then hold with us, and the healing will have a place to stand.", fx = { align = { order = 1 } } },
-        { text = "The land can't wait for your war to end.", next = "BACK", reply = "It may not, and I'll grieve for every acre we lose. But it can't heal under the dead's feet.", fx = { align = { order = -1 } } },
+        { text = "The land can't wait for your war to end.", next = "BACK", reply = "I know, and I'll grieve for every acre we lose. But it can't heal under the dead's feet.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -204,7 +204,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "A hunter at Light's Hope. My scouts tell me the beasts of the Eastweald have gone strange, and I'd value an expert's eye on what it means." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "Welcome to Light's Hope, shaman. The Dawn asks no one which crown they serve, and we've learned that the spirits of the land are as much the Scourge's enemy as the Light is." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. I left the Silver Hand when it became the Crusade, and I never imagined the Light would still answer the dead it failed to save, but here you stand, and I'm glad of it." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. I left the Silver Hand when it became the Crusade, and I never imagined the Light would still answer the dead it failed to save, but here you stand, and I thank the Light for it." },
       },
       again = { { id = "h_again", text = "The chapel keeps no secrets from its own, so say what you will." } },
       choices = {
@@ -626,7 +626,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "It feels like kinship, which is the cruellest thing the Scourge left me. The plague in the soil and the plague in my bones answer to the same masters, and I mean to see both cut off from them." } },
       choices = {
         { text = "Then turn what you are against it.", next = "BACK", reply = "Every day. If the Scourge made me, then I'll be its undoing.", fx = { align = { light = 1 } } },
-        { text = "What's made of plague can never cleanse it.", next = "BACK", reply = "Perhaps not, but I'll try all the same. The Light has worked stranger things.", fx = { align = { light = -1 } } },
+        { text = "What's made of plague can never cleanse it.", next = "BACK", reply = "I'll try all the same. The Light has worked stranger things.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -666,7 +666,7 @@ P:NPC {
         { id = "h_dd_zael", when = { questDone = TODO_QUEST("Zaeldarr the Outcast") },
           text = "Alen tells me his pit is quiet at night now, and that you were the reason. The dead who lie there were people once, and I'm grateful someone made sure they stayed where we laid them." },
         { id = "o_tlaband", tags = { "news" }, when = { opinion = { topic = "the_light", stance = "abandoned" } }, text = "They tell me you've decided the Light abandoned the dead. I won't argue with you; I'll only ask you to watch what happens at this altar." },
-        { id = "o_fkdistrust", tags = { "news" }, when = { gossip = { topic = "forsaken", stance = "distrust" } }, text = "I'm told you'd rather the dead kept away from the Dawn. I understand, and I'll try to be useful all the same." },
+        { id = "o_fkdistrust", tags = { "news" }, when = { gossip = { topic = "forsaken", stance = "distrust" } }, text = "I'm told you'd rather the dead kept away from the Dawn. I understand, and I'll try to be useful nonetheless." },
         { id = "h_pt_priest", tags = { "news" }, when = { party = { class = "PRIEST" } },
           text = "{companion} has the look of a priest, and you've brought them to the one chapel in all of Lordaeron where the Scourge has never set foot. Kneel a while, both of you, if you've the time; this ground has a way of mending more than wounds." },
         { id = "h_druidcl", when = { class = "DRUID" },

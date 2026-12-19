@@ -243,7 +243,7 @@ P:NPC {
         { id = "fn_default", text = "You're the one who walks in, for somebody else. The clerics did the same in the First War, unarmed, and they never once hung back." },
       },
       choices = {
-        { text = "Then I'll be the one who walks in.", next = "BACK", reply = "The Light will be glad of you, and so will I. Walk in carefully, all the same.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
+        { text = "Then I'll be the one who walks in.", next = "BACK", reply = "The Light will be glad of you, and so will I. Walk in carefully, though.", fx = { align = { light = 1 }, trait = { brave = 1 } } },
         { text = "Walking unarmed into a war sounds like foolishness to me.", next = "BACK", reply = "Foolish, I suppose, and they did it anyway. And we still light a candle for each of them every autumn.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

@@ -189,7 +189,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Nightwind, and in life I walked these woods when they were green and whole. Now the festival brings me back to see them poisoned, and still I come." } },
       again = {
-        { id = "h_again", text = "What more, traveller? The river does not sleep, and neither do I." },
+        { id = "h_again", text = "What more, traveller? The river does not sleep, and I sleep little more than it does." },
         { id = "h_again2", text = "Quietly, now. The demons have long ears in these woods." },
       },
       choices = {

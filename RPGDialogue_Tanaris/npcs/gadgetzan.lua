@@ -437,7 +437,7 @@ P:NPC {
       },
     },
     slowfall = {
-      lines = { { id = "sl_default", text = "Yes, and you have to learn it, pal, for years, unpaid! Mine comes in a bottle, and anybody can drink a bottle, so that's the whole business right there." } },
+      lines = { { id = "sl_default", text = "Sure, and you have to learn it, pal, for years, unpaid! Mine comes in a bottle, and anybody can drink a bottle, so that's the whole business right there." } },
       choices = { { text = "Fair point.", next = "BACK", fx = { affinity = 1 } } },
     },
     noggy = {
@@ -446,7 +446,7 @@ P:NPC {
     },
     secret = {
       lines = {
-        { id = "se_default", text = "She did? She never tells anyone! Well, then you know the truth: without Sprinkle's little something from when she was a girl, the elixir tastes like a boot, and I'd be selling boot water to thirsty people and going broke doing it, so don't tell her I said so." },
+        { id = "se_default", text = "She did? She never tells anyone! Well, then you know the truth: without Sprinkle's little something from when she was a girl, the elixir tastes like a boot, and I'd be selling boot water to thirsty people and going broke doing it, so not a word of it to her." },
         { id = "se_taste", when = { questDone = TODO_QUEST("In Good Taste") },
           text = "Oh, of course she did, you helped her with it! Then you know that without her secret the elixir tastes like a boot, and the whole fortune's really half hers, which I'll deny if you repeat it." },
       },
@@ -740,7 +740,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Cactus apples, mostly, and a little of what grows in the shade near the Gaping Chasm, though the bugs there bite through gloves. Everything out here's bitter, so you get out at dawn and pick before the sun ruins it." } },
       choices = {
-        { text = "Share your recipes. Good food keeps people alive here.", next = "BACK", reply = "I share them with anyone who asks nicely, sweetie, though nobody ever makes it taste the same, and I like it that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Share your recipes. Good food keeps people alive here.", next = "BACK", reply = "I share them with anyone who asks nicely, sweetie, though nobody ever makes it taste the same, and that suits me fine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Keep your secrets. A cook's recipes are her living.", next = "BACK", reply = "You're sweet to think of my living, sweetie, but I'd rather the whole town ate well than keep a recipe nobody gets to taste.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1838,7 +1838,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Well, it's good for me, pal, and that's a start. The goods move, the coin moves, and the coin keeps Gadgetzan's lights on, so I'd say I'm doing the town a favor, even if I take a small cut for my trouble, or a medium one." } },
       choices = {
-        { text = "Charity doesn't take a cut, Tran'rek.", next = "BACK", reply = "No, but charity doesn't keep a goblin fed either, friend, so I'll leave charity to the priests.", fx = { align = { light = 1 } } },
+        { text = "Charity doesn't take a cut, Tran'rek.", next = "BACK", reply = "Sure doesn't, and it doesn't keep a goblin fed either, friend, so I'll leave charity to the priests.", fx = { align = { light = 1 } } },
         { text = "Coin keeps the town alive. That's charity enough.", next = "BACK", reply = "Everybody hears it from me, pal, and now you're saying it too, so it must be true.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2672,7 +2672,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "I pour arrowheads by the thousand and shot by the barrel, and I'll bet you go through both faster than you'd like, which is exactly how I like it." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "You don't wear much metal, so I'm guessing you're here for a friend, or you're lost, and either way, pal, there's no charge for directions today." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I pour molds for anyone who pays, but I won't pour anything with a demon's face on it, because the last one gave me nightmares for a week." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I pour molds for anyone who pays, but I won't pour anything with a demon's face on it, because the last one gave me nightmares clear through the next payday." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, in a smithy? I don't make censers, if that's what you're after, though I could for the right price." },
       },
       again = {

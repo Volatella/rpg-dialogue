@@ -162,7 +162,7 @@ P:NPC {
       lines = { { id = "ht_default", text = "Badly, and I'll thank ye not to tell the marshal. A dwarf's built for a cold mountain and a warm tunnel, not for standing in a furnace with a rifle that gets too hot to hold by noon. I wet my beard every hour and pretend it's Dun Morogh snow." } },
       choices = {
         { text = "Does it work?", next = "heat2" },
-        { text = "Ironforge must miss its riflemen.", next = "BACK", reply = "Ironforge misses its beer more, I'd wager, and so do I." },
+        { text = "Ironforge must miss its riflemen.", next = "BACK", reply = "Ironforge misses its beer more, I'd wager, and I'm no exception." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -789,7 +789,7 @@ P:NPC {
       },
       choices = {
         { text = "What happened to the dwarf?", next = "w9_ally2" },
-        { text = "The grunts were right to grumble.", next = "BACK", reply = "Mebbe, but de spirits don't check banners, and neither do I." },
+        { text = "The grunts were right to grumble.", next = "BACK", reply = "Mebbe, but de spirits don't check banners, and neither does dis priestess, mon." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

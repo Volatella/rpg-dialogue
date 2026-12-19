@@ -612,7 +612,7 @@ P:NPC {
     },
     shizzle = {
       lines = {
-        { id = "s_default", text = "I did, and he owes me a sword for it, which he will never pay, because the sword's in the propeller now, sorta. I like the kid, though, and if that flyer ever gets off the ground, I want it in writing that I was an investor." },
+        { id = "s_default", text = "Sure did, and he owes me a sword for it, which he will never pay, because the sword's in the propeller now, sorta. I like the kid, though, and if that flyer ever gets off the ground, I want it in writing that I was an investor." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },

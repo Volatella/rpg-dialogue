@@ -41,7 +41,7 @@ P:NPC {
   nodes = {
     dd_tz_rock = {
       lines = {
-        { id = "dd_tz_rock1", text = "Yes, and they will rise again, because the sickness under Blackrock keeps calling them up angry. Killing them is like cutting the grass in a burning field. Still, a shaman cannot calm a spirit that is tearing his arm off, so I am grateful for the quiet you bought." },
+        { id = "dd_tz_rock1", text = "They will rise again, because the sickness under Blackrock keeps calling them up angry. Killing them is like cutting the grass in a burning field. Still, a shaman cannot calm a spirit that is tearing his arm off, so I am grateful for the quiet you bought." },
       },
       choices = {
         { text = "Then the sickness itself must be ended.", next = "BACK", reply = "Yes. When you are strong enough to go below the mountain, come and find me.", fx = { align = { order = 1 } } },
@@ -109,7 +109,7 @@ P:NPC {
     },
     sick_binders = {
       lines = {
-        { id = "sb_default", text = "Yes, and that is why Kargath sends warriors as well as shamans. But a binder dies and another takes his place, so we must also mend what they have broken, or the land will never heal." },
+        { id = "sb_default", text = "That is why Kargath sends warriors as well as shamans. But a binder dies and another takes his place, so we must also mend what they have broken, or the land will never heal." },
       },
       choices = {
         { text = "Fight first. Healing can come later.", next = "BACK", reply = "Then fight, and I will come behind you with water and herbs. Only do not walk away before the mending, young one.", fx = { align = { order = -1 } } },
@@ -314,7 +314,7 @@ P:NPC {
       },
       choices = {
         { text = "They chose their side. Show them no mercy.", next = "BACK", reply = "They chose, and they will answer for it, though I take no joy in the hunting. My arrows will at least be quick.", fx = { align = { light = -1 }, learn = { "blackrock_spire" } } },
-        { text = "Some of them might still be saved.", next = "BACK", reply = "Perhaps, and I would like to believe it. But the black dragon's whip has kept them a long time.", fx = { align = { light = 1 }, learn = { "blackrock_spire" } } },
+        { text = "Some of them might still be saved.", next = "BACK", reply = "I would like to believe it. But the black dragon's whip has kept them a long time.", fx = { align = { light = 1 }, learn = { "blackrock_spire" } } },
         { text = "I have another question for you.", next = "BACK", fx = { learn = { "blackrock_spire" } } },
       },
     },
@@ -368,7 +368,7 @@ P:NPC {
       },
       choices = {
         { text = "Every beast can be tamed with patience.", next = "BACK", reply = "Patience, yes, and a very long arm. I have tamed many, but I will not try with a worg.", fx = { align = { order = 1 } } },
-        { text = "Some beasts are meant to stay wild.", next = "BACK", reply = "Some are, and Halycon is one of them. Kill her if you must, but don't go reaching for her pups.", fx = { align = { order = -1 } } },
+        { text = "Some beasts are meant to stay wild.", next = "BACK", reply = "Halycon is one of them. Kill her if you must, but don't go reaching for her pups.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -396,7 +396,7 @@ P:NPC {
         { id = "gt_default", text = "He's an orc who'd rather be fighting than watching, and the Warchief has set him to watch. He hates every hour of it and does it well regardless, and I respect him for that." },
       },
       choices = {
-        { text = "A leader should bend to his orders.", next = "BACK", reply = "He does, and he bends better than I would. Respect him for it, as I do.", fx = { align = { order = 1 } } },
+        { text = "A leader should bend to his orders.", next = "BACK", reply = "He bends better than I would. Respect him for it, as I do.", fx = { align = { order = 1 } } },
         { text = "A warlord wasted on watching. He should attack.", next = "BACK", reply = "He thinks so too, every night. But the Warchief knows what he does, and Goretooth obeys.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

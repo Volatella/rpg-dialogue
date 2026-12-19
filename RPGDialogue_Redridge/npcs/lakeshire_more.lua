@@ -223,7 +223,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "A Barleybrew, a warrior and a dwarf a long way from home, and only the first one matters to my mother." } },
     advice = { { id = "tp_ad", text = "Run west o' town past the herb garden before ye turn north, and ye'll miss most o' the gnolls." } },
     redridge_gnolls = { { id = "tp_gnolls", text = "They're big an' angry an' always in the way, which makes them perfect for a Gauntlet." } },
-    _none = { { id = "tp_none", text = "I've nae idea, friend, but I'll drink to it all the same." } },
+    _none = { { id = "tp_none", text = "I've nae idea, friend, but I'll drink to it, for all that." } },
   },
 }
 
@@ -262,7 +262,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Locks are honest, and people lie. Your spirits might be honest too, but I'd not bet on it." } },
       choices = {
-        { text = "Some people are honest, Lucius. Give them a chance.", next = "BACK", reply = "Some are, and I've met maybe three, and one of them robbed me later. I'll give them a chance, but I'll lock my door.", fx = { align = { honor = 1 } } },
+        { text = "Some people are honest, Lucius. Give them a chance.", next = "BACK", reply = "I've met maybe three, and one of them robbed me later. I'll give them a chance, but I'll lock my door.", fx = { align = { honor = 1 } } },
         { text = "You're right. Locks don't betray anyone.", next = "BACK", reply = "Exactly, and a lock tells you what it is the moment you touch it. People take longer, and they're usually worse.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -424,7 +424,7 @@ P:NPC {
         { id = "ho_default", text = "Honest? It's useful, and useful is better than honest when the Blackrock are across the lake. A lock between a good man and an orc's battle plans is a lock I want opened." },
       },
       choices = {
-        { text = "Useful today, criminal tomorrow. Honesty matters.", next = "BACK", reply = "Maybe, but tomorrow's tomorrow and the orcs are today. I'll worry about honesty later.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "Useful today, criminal tomorrow. Honesty matters.", next = "BACK", reply = "Could be. Tomorrow's tomorrow, though, and the orcs are today. I'll worry about honesty later.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "Agreed. A clever hand serves the kingdom too.", next = "BACK", reply = "Exactly. My friends in Stormwind would agree with you, though they'd never say so out loud.", fx = { align = { honor = -1 }, affinity = 2 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -447,7 +447,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "You see a dwarf on a dock, and that's as much as anyone gets, friend." } },
     advice = { { id = "tp_ad", text = "Never pick a lock you haven't looked at twice, and never trust a door that's already open." } },
     si7 = { { id = "tp_si7", text = "Never heard of it, and you didn't hear me say that." } },
-    _none = { { id = "tp_none", text = "Not my business, and I like to keep it that way." } },
+    _none = { { id = "tp_none", text = "Not my business, and I prefer it so." } },
   },
 }
 
@@ -893,7 +893,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Daniels serves ale; I serve food. People forget, and I remind them with good humour, mostly." } },
       choices = {
         { text = "Fair food at a fair price keeps a hungry town going.", next = "BACK", reply = "That's my thinking. With the roads cut, nobody in Lakeshire can afford to be robbed at the counter.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "With the roads cut, you could charge triple for bread.", next = "BACK", reply = "I could, and then I'd be the most hated man in Lakeshire. I'll leave that honour to the orcs.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "With the roads cut, you could charge triple for bread.", next = "BACK", reply = "Then I'd be the most hated man in Lakeshire. I'll leave that honour to the orcs.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Good humour's a virtue, Wental. Keep it.", next = "BACK", reply = "I will, friend, it's the only virtue I've got left. Bread and cheese?", fx = { align = { honor = 1 } } },
         { text = "Just serve the ale. People want it.", next = "BACK", reply = "I'd love to, friend, but ale's Daniels's trade, and he hasn't got any. Bread and milk it is.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -959,7 +959,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Sleep, mostly, and a letter from home, and something to eat that isn't goulash. I can manage the last one, and I'd gladly manage the others if I knew how." } },
       choices = {
         { text = "Then I'll carry letters for them when I travel.", next = "BACK", reply = "That'd be kind, and they'd thank you more than they'd say. Ask at the barracks.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Soldiers knew the life when they signed on.", next = "BACK", reply = "They did, but they didn't know it'd be this long. I'll keep feeding them.", fx = { align = { honor = -1 } } },
+        { text = "Soldiers knew the life when they signed on.", next = "BACK", reply = "Not for this long, they didn't. I'll keep feeding them.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Wental.", next = "BACK" },
       },
     },
@@ -1121,7 +1121,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll gather gently and leave the roots.", next = "BACK", reply = "Gently is best, and the hills will thank you. Leave a little for next year.", fx = { align = { order = 1 } } },
-        { text = "I'll gather what I need. The hills can regrow.", next = "BACK", reply = "They can, but slower than you'd think. Take what you need, and no more.", fx = { align = { order = -1 } } },
+        { text = "I'll gather what I need. The hills can regrow.", next = "BACK", reply = "Slower than you'd think. Take what you need, and no more.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Alma.", next = "BACK" },
       },
     },
@@ -1320,7 +1320,7 @@ P:NPC {
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "You could, and I'd be grateful, because I hate feeling eyes on my back while I'm hauling. Every night there's a fire on the far bank where there wasn't one before, and Oslow says not to look at it." } },
+      lines = { { id = "xro_default", text = "Would you? I'd be grateful, because I hate feeling eyes on my back while I'm hauling. Every night there's a fire on the far bank where there wasn't one before, and Oslow says not to look at it." } },
       choices = {
         { text = "I'll find who lit it, and quietly.", next = "BACK", reply = "Quietly, aye, and come back and tell me. Oslow needn't know.", fx = { align = { honor = -1 } } },
         { text = "I'll stand guard here, where they can see me.", next = "BACK", reply = "That's good of you, and the crew will be glad to see you there. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -1348,7 +1348,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They should, but they won't, and Oslow says a bridge built with our own hands is worth two built under guard. I'd still like a guard, mind, because I'm not as proud as the foreman." } },
       choices = {
-        { text = "Stormwind should send soldiers. That's what the crown is for.", next = "BACK", reply = "They should, and they don't, so here we are, masons playing soldier with a trowel in one hand.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Stormwind should send soldiers. That's what the crown is for.", next = "BACK", reply = "Fat chance of that. So here we are, masons playing soldier with a trowel in one hand.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Don't wait on Stormwind. Arm the crew yourselves.", next = "BACK", reply = "With what, hammers? We'd do it if we could. Oslow would lead the charge.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Trent.", next = "BACK" },
       },

@@ -74,7 +74,7 @@ P:NPC {
       },
       choices = {
         { text = "Kaldorei land must be defended, even from allies.", next = "BACK",
-          reply = "Yes, and I'll do it gently while I can and less gently when I must.",
+          reply = "Often. I'll do it gently while I can and less gently when I must.",
           fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
         { text = "Theramore is a refuge, not a conquest. Give them room.", next = "BACK",
           reply = "A refuge with walls and harbours, but I hear you. I'll try to remember what they fled from.",
@@ -147,7 +147,7 @@ P:NPC {
     },
     op_tyrande_r1 = {
       lines = {
-        { id = "op_tyrande_r1", text = "She is, and it is good to hear an outsider say it plainly. Remember it when you see her in the Temple of the Moon." },
+        { id = "op_tyrande_r1", text = "It is good to hear an outsider say so plainly. Remember it when you see her in the Temple of the Moon." },
       },
       choices = {
         { text = "Can we turn to something else, General?", next = "BACK" },
@@ -321,7 +321,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" },
           text = "You walk like a Sentinel on the hunt, which I'll take as a compliment to whoever trained you. The naga on the coast are sly, and I have use for anyone who can match them." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin of the Silver Hand on Feathermoon. Pratt McGrubben once wore that tabard, and he tells me your order stands its ground, which is the only praise I give." },
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Hatecrest", min = 30 } }, text = "My Sentinels report fewer Hatecrest on the shore at night, and they tell me it was you who thinned them. Elune favors those who do the work, and so do I." },
+        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Hatecrest", min = 30 } }, text = "My Sentinels report fewer Hatecrest on the shore at night, and they tell me it was you who thinned them. Elune favors those who do the work, and Feathermoon does not forget it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman at Feathermoon. The High Priestess teaches that all things answer to Elune in time, and I am curious what you believe answers you." },
         { id = "h_dd_shalzaru", tags = { "news" }, when = { questDone = TODO_QUEST("Against Lord Shalzaru") }, text = "Latronicus tells me Lord Shalzaru is dead in his hole at Isle of Dread, and that you were the blade that did it. The Hatecrest will choose another royal soon enough, but they'll think twice before they look toward this isle again." },
       },
@@ -451,7 +451,7 @@ P:NPC {
       lines = { { id = "pe_default", text = "My priestesses would say yes, and argue for a week. I've seen both close the same wound on the same Sentinel. I don't argue with what works." } },
       choices = {
         { text = "Nor do I, General.", next = "BACK", reply = "We agree on more than I expected, it seems. I will not argue with you either.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Prayer doesn't close wounds. Skill does.", next = "BACK", reply = "Perhaps, but I have seen the priestesses close wounds no skill could reach, so I will keep both close.", fx = { align = { light = -1 } } },
+        { text = "Prayer doesn't close wounds. Skill does.", next = "BACK", reply = "Skill helps, I grant you. I have also seen the priestesses close wounds no skill could reach, so I will keep both close.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -779,7 +779,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I patched a few in the war, when SI:7 lads came through our camps needing their kit mended in a hurry. They never said where they'd been, and I never asked, and I got rather good at sewing quiet." } },
       choices = {
-        { text = "SI:7 did the dirty work that kept us safe.", next = "BACK", reply = "They did, and they paid for it in ways nobody saw, so I sewed their kit as quietly as they wore it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "SI:7 did the dirty work that kept us safe.", next = "BACK", reply = "They paid for it in ways nobody saw, so I sewed their kit as quietly as they wore it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Spies and cutthroats, the lot of them.", next = "BACK", reply = "Some were, I won't deny it, but the ones I mended bled for the kingdom same as any knight.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Pratt.", next = "BACK" },
       },
@@ -942,7 +942,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Too much, and the Gordunni do most of it, though the naga on the coast take their share. The Sentinels bring them in at every hour, and I keep the kettle hot, because a warm cup steadies a hand that's held a shield all night." } },
       choices = {
         { text = "Rest is part of the fight. Your kindness keeps us standing.", next = "BACK", reply = "I will keep the kettle on, then; I have never yet seen a Sentinel come in from the rain and refuse a cup.", fx = { align = { light = 1 } } },
-        { text = "A soldier shouldn't need comfort. Hardship makes us stronger.", next = "BACK", reply = "Perhaps, but even the hardest Sentinel takes a cup from me before her watch, and none of them are weak.", fx = { align = { light = -1 } } },
+        { text = "A soldier shouldn't need comfort. Hardship makes us stronger.", next = "BACK", reply = "Elune knows hardship has its uses. Even the hardest Sentinel takes a cup from me before her watch, and none of them are weak.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1066,7 +1066,7 @@ P:NPC {
       },
       choices = {
         { text = "It wasn't his fault. The coast is dangerous.", next = "BACK", reply = "I've told him so, and so has the General, but grief doesn't listen to Sentinels any more than to innkeepers. Perhaps he'll hear it from you.", fx = { align = { light = 1 } } },
-        { text = "He'll want whoever did it found and punished.", next = "BACK", reply = "He does, and he's said as much to Quintis. Feathermoon doesn't forget its dead, and the gnolls of the south may learn that the hard way.", fx = { align = { light = -1 } } },
+        { text = "He'll want whoever did it found and punished.", next = "BACK", reply = "He's said as much to Quintis. Feathermoon doesn't forget its dead, and the gnolls of the south may learn that the hard way.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Shyria.", next = "BACK" },
       },
     },
@@ -1213,7 +1213,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Not much, I admit, but a forest full of angry beasts is harder to march through. Break enough Gordunni and the woods will quiet down, and then you can tend them however you like." } },
       choices = {
         { text = "Then break them. The forest needs them gone.", next = "BACK", reply = "I mean to, and I'll send for you when we march north again.", fx = { align = { honor = 1 } } },
-        { text = "The woods need healing, not just more killing.", next = "BACK", reply = "Maybe so, but healing starts when the wound stops opening, and the Gordunni are the wound.", fx = { align = { honor = -1 } } },
+        { text = "The woods need healing, not just more killing.", next = "BACK", reply = "Maybe. Healing starts when the wound stops opening, though, and the Gordunni are the wound.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1538,7 +1538,7 @@ P:NPC {
       { id = "tp_knows", text = "These ogres and this land I know better than I'd like. Ask, and be brief." },
     },
     grimtotem = { { id = "tp_grimtotem", text = "The Grimtotem are tauren trouble. The tauren here watch for them, and I watch for ogres." } },
-    background = { { id = "tp_ba", text = "A warrior of the Horde, sent from Orgrimmar to break ogres. There's no more to it, and I like it that way.", next = "belgrom" } },
+    background = { { id = "tp_ba", text = "A warrior of the Horde, sent from Orgrimmar to break ogres. There's no more to it, and I need no more.", next = "belgrom" } },
     advice = { { id = "tp_ad", text = "Never fight a Gordunni on a slope where it's above you. Ogres fall downhill, and they don't much care who's underneath when they do." } },
     thrall = { { id = "tp_thrall", text = "Thrall led us out of the camps, and every orc in Camp Mojache would die for him. I would die for him twice and complain about the first time." } },
     cairne = { { id = "tp_cairne", text = "The tauren of Mojache follow Cairne, and Cairne follows the Warchief, and that is why we share a camp. The old bull is wiser than me, so I let him do the thinking." } },
@@ -2015,8 +2015,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhrogue_default", text = "Travelers ask strange questions all the time, and it's half of why I like the job. Lately a few goblins have been asking about Dire Maul's old treasures, and I told them the ruins aren't for selling." } },
       choices = {
-        { text = "Good. Some places should stay untouched.", next = "BACK", reply = "They should, and I hope the goblins take the hint.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The goblins have the right idea, if you ask me.", next = "BACK", reply = "Perhaps, but I have heard what lives in those halls, and I do not think it wants to be sold.", fx = { align = { order = -1 } } },
+        { text = "Good. Some places should stay untouched.", next = "BACK", reply = "I hope the goblins take the hint.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The goblins have the right idea, if you ask me.", next = "BACK", reply = "The spirits might disagree. I have heard what lives in those halls, and I do not think it wants to be sold.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2024,7 +2024,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not that I've seen, and the elders say the forest drinks so deeply because it's older than almost anything else in Kalimdor. The braves complain about wet boots, and I tell them to take it up with the water spirits, and then I send them to you." } },
       choices = {
-        { text = "The rain feeds the forest. We should be grateful for it.", next = "BACK", reply = "We should, and I am, though my boots are not as grateful as I am.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The rain feeds the forest. We should be grateful for it.", next = "BACK", reply = "I am, though my boots are not as grateful as I am.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The forest could stand to dry out. I'm sick of mud.", next = "BACK", reply = "So are the braves, little one, but the forest is older than all of us, and it likes its mud.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

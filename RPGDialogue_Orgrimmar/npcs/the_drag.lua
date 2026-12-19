@@ -602,7 +602,7 @@ P:NPC {
       lines = { { id = "te_default", text = "Volunteers, yes, and sometimes they even know they're volunteering. I always pay them, though, and nobody's ever died, so I think that makes it fair." } },
       choices = {
         { text = "The apothecaries in the Undercity don't bother paying.", next = "apothecaries", when = { race = "Scourge" } },
-        { text = "They should always know what they're drinking.", next = "BACK", reply = "They should, and I tell them, mostly. The blue usually wears off by morning, and if it doesn't, it's a feature.", fx = { align = { light = 1 } } },
+        { text = "They should always know what they're drinking.", next = "BACK", reply = "Mostly I tell them. The blue usually wears off by morning, and if it doesn't, it's a feature.", fx = { align = { light = 1 } } },
         { text = "Knowledge costs something. A blue grunt is cheap.", next = "BACK", reply = "Ha! Now there's a scientist after my own heart. The blue's temporary, the knowledge isn't.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -879,7 +879,7 @@ P:NPC {
     fk_su_late = {
       lines = { { id = "fk_su_late_l", text = "Then I ration, and I hate rationing, because it means selling people one of something. The last time the Kolkar hit a caravan near the Crossroads, I had crafters queued round the corner, and I sold vials two at a time instead of five." } },
       choices = {
-        { text = "Two at a time? You must have suffered.", next = "BACK", reply = "I did, and I made sure everyone in the queue heard about it. Never again, if I can help it.", fx = { affinity = 1 } },
+        { text = "Two at a time? You must have suffered.", next = "BACK", reply = "Suffered loudly, and I made sure everyone in the queue heard about it. Never again, if I can help it.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

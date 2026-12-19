@@ -443,7 +443,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     fought = {
-      lines = { { id = "f_default", text = "No, and don't smirk at me for it. I know exactly what should be done down there, and I know just as well that my arms wouldn't do it, which is more self-knowledge than Andrew has ever managed." } },
+      lines = { { id = "f_default", text = "Never once, so don't smirk at me for it. I know exactly what should be done down there, and I know just as well that my arms wouldn't do it, which is more self-knowledge than Andrew has ever managed." } },
       choices = { { text = "Knowing it is half of it. Something else.", next = "BACK" } },
     },
     right = {
@@ -585,7 +585,7 @@ P:NPC {
       },
     },
     walk = {
-      lines = { { id = "w_default", text = "We do, and I'll thank you not to sound so shocked. We used to take the air in the palace gardens above, and since the gardens are ash and the air is no use to us, we've kept the walking and dropped the rest." } },
+      lines = { { id = "w_default", text = "All day, every day. I'll thank you not to sound so shocked. We used to take the air in the palace gardens above, and since the gardens are ash and the air is no use to us, we've kept the walking and dropped the rest." } },
       choices = {
         { text = "The Dark Lady has no task for you?", next = "task" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -858,7 +858,7 @@ P:NPC {
     ylife = {
       lines = { { id = "ylife_x", text = "A footman in Lordaeron's army, posted on the walls at Andorhal. Tyler was a deserter from the same garrison. I never told the captains, and he's never let me forget that he owes me." } },
       choices = {
-        { text = "A soldier keeps his oath, even when his friend breaks his.", next = "BACK", reply = "I didn't, and I don't regret it. That's a soldier's trouble, though.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A soldier keeps his oath, even when his friend breaks his.", next = "BACK", reply = "I broke mine, and I don't regret it. That's a soldier's trouble, though.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Oaths to a dead king mean nothing. Look after your friends.", next = "BACK", reply = "That's how I've lived since Andorhal, and Tyler's still beside me.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why didn't you turn him in?", next = "yturnin" },
         { text = "I'd like to talk about something else.", next = "BACK" },

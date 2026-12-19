@@ -308,7 +308,7 @@ P:NPC {
   },
 
   topics = {
-    gnomeregan = { { id = "tp_gnomeregan", text = "Home, once. I won't talk about it here, if it's all the same." } },
+    gnomeregan = { { id = "tp_gnomeregan", text = "Home, once. I won't talk about it here, if you don't mind." } },
     kirin_tor = {
       { id = "tp_kirin_tor", text = "The Kirin Tor let me fix things, and they let me keep my cats, which are not mine. I'm happy here, mostly." },
     },
@@ -451,7 +451,7 @@ P:NPC {
     },
     human = {
       lines = {
-        { id = "hu_default", text = "They did, and a good many of them walked this street once, on their way to lessons or the market. I keep a list in my head of the faces I don't see any more, and I'd sooner keep it there than say it aloud." },
+        { id = "hu_default", text = "Everything, and a good many of them walked this street once, on their way to lessons or the market. I keep a list in my head of the faces I don't see any more, and I'd sooner keep it there than say it aloud." },
       },
       choices = {
         { text = "Then I won't ask you to.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },

@@ -342,7 +342,7 @@ P:NPC {
 
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "She's eaten every last cabbage, and that pig's an insult. If your spirits have a word for her, I'd be glad of it." } },
+      lines = { { id = "xdsham_default", text = "She's eaten every last cabbage, and that pig's an insult. If your spirits have a word for her, I'll not say no to it." } },
       choices = {
         { text = "I'll deal with the pig fairly, Ma. You'll have your crop back.", next = "BACK", reply = "That's all I'm asking, and I'll be grateful. She's by the Brackwell patch, eating somebody else's cabbages now.", fx = { align = { honor = 1 } } },
         { text = "A pig's a pig. Make bacon of it.", next = "BACK", reply = "Bacon, aye, and the best bacon in Elwynn, I'd wager. Just don't let the Brackwells see you do it.", fx = { align = { honor = -1 } } },
@@ -351,7 +351,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "You could, and I'd thank you for it, for that prize pig is the cause of all my troubles this year. Turn it into a sheep and it'll eat the grass instead of my crop, and the Brackwells will never know the difference." } },
+      lines = { { id = "xmage_default", text = "Spoil it? Not a bit, and I'd thank you for it, for that prize pig is the cause of all my troubles this year. Turn it into a sheep and it'll eat the grass instead of my crop, and the Brackwells will never know the difference." } },
       choices = {
         { text = "I'd sooner catch it and return it properly.", next = "BACK", reply = "That's more decent than I'd manage, I'll admit. Do it however you like, so long as she stays off my field.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A sheep it is. The Brackwells won't miss a pig.", next = "BACK", reply = "Ha! I like the way you think. The Brackwells will never know the difference, I promise.", fx = { align = { honor = -1 } } },

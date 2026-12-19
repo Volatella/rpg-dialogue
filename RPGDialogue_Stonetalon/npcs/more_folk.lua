@@ -141,7 +141,7 @@ P:NPC {
     },
     dordanil_elves = {
       big = true,
-      lines = { { id = "de_default", text = "They will not, and they may try to stop you before you reach it. They guard their forests as if no one else had a claim to the land, and they forget that the Horde, too, must eat and build." } },
+      lines = { { id = "de_default", text = "Not a chance. They may try to stop you before you reach it. They guard their forests as if no one else had a claim to the land, and they forget that the Horde, too, must eat and build." } },
       choices = {
         { text = "Their forest is theirs. I'll go carefully.", next = "BACK", reply = "A gentle answer, and perhaps a wise one. Go carefully, then, and go quickly.", fx = { align = { order = 1 } } },
         { text = "If they stand in my way, they'll fall.", next = "BACK", reply = "More pain, then, added to what I spoke of. I will not stop you, but I will remember it.", fx = { align = { order = -1 } } },
@@ -152,7 +152,7 @@ P:NPC {
       big = true,
       lines = { { id = "bl_default", text = "There is blame enough for everyone. The Forsaken and the orcs are not the only ones who have wounded Kalimdor and Lordaeron, and anyone who says otherwise is selling you something, most likely a goblin." } },
       choices = {
-        { text = "Then the Horde must own its share.", next = "BACK", reply = "It must, and the strongest of us do. That is the beginning of wisdom.", fx = { align = { honor = 1 } } },
+        { text = "Then the Horde must own its share.", next = "BACK", reply = "The strongest of us do. That is the beginning of wisdom.", fx = { align = { honor = 1 } } },
         { text = "The Horde did what it had to do.", next = "BACK", reply = "So does everyone, in their own telling. That is exactly the trouble.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

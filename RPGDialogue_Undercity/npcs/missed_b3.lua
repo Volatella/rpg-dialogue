@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "It counts for something. Something else, Silas.", next = "BACK" },
-        { text = "Let him have it. Belief doesn't last.", next = "BACK", reply = "Perhaps not, but neither does a warlock, in my experience, and the medal will outlast us both." },
+        { text = "Let him have it. Belief doesn't last.", next = "BACK", reply = "Maybe so. Neither does a warlock, in my experience, and the medal will outlast us both." },
       },
     },
     x3_charm = {
@@ -385,7 +385,7 @@ P:NPC {
     },
     w3_shout = {
       lines = {
-        { id = "w3_shout_1", text = "I did, and I'll go on doing it. In the woods the Scourge came to noise like flies to a carcass, and I learned to hate a raised voice the way you'd hate the sound of a trap snapping." },
+        { id = "w3_shout_1", text = "Did I? I'll go on doing it. In the woods the Scourge came to noise like flies to a carcass, and I learned to hate a raised voice the way you'd hate the sound of a trap snapping." },
       },
       choices = {
         { text = "Did you lose anyone that way?", next = "w3_lost" },
@@ -708,7 +708,7 @@ P:NPC {
     },
     w3_eldin = {
       lines = {
-        { id = "w3_eldin_1", text = "He does, and he hums while he does it, and once he told me I'd have a better chance if I only stopped swinging so hard. The Sergeant heard and shouted at both of us, so I don't think Eldin will help me again for a while." },
+        { id = "w3_eldin_1", text = "Everything, and he hums while he does it, and once he told me I'd have a better chance if I only stopped swinging so hard. The Sergeant heard and shouted at both of us, so I don't think Eldin will help me again for a while." },
       },
       choices = {
         { text = "Swing a bit softer, Bosk. Something else.", next = "BACK" },
@@ -1118,7 +1118,7 @@ P:NPC {
     },
     w3_richard = {
       lines = {
-        { id = "w3_richard_1", text = "Never, and he says that every warlock who did came to regret it, since a demon with a name begins to believe it's a person. I agree with him, though I'd sooner swallow my own quill than tell him so." },
+        { id = "w3_richard_1", text = "Not one of them. He says that every warlock who did came to regret it, since a demon with a name begins to believe it's a person. I agree with him, though I'd sooner swallow my own quill than tell him so." },
       },
       choices = {
         { text = "Your secret's safe. Something else.", next = "BACK" },

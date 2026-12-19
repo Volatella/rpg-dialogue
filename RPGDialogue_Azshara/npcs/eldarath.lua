@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Very little that a healer can give, I fear, for the Highborne ghosts there do not want healing. But Felwood still waits for the Circle's medicines, and every herb gathered here goes south to the sick woods." } },
       choices = {
         { text = "Then I'll gather for Felwood, and pray it helps.", next = "BACK", reply = "Then Felwood will be grateful, and so will Ogtinc. Prayer and gathering both help.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Felwood isn't my concern. Let it fend for itself.", next = "BACK", reply = "Ogtinc understands, but Felwood cannot fend for itself, and so Ogtinc will gather for it all the same.", fx = { align = { light = -1 } } },
+        { text = "Felwood isn't my concern. Let it fend for itself.", next = "BACK", reply = "Ogtinc understands, but Felwood cannot fend for itself, and so Ogtinc will gather for it anyway.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "wsv_default", text = "The Timbermaw in Felwood kept their minds, so it is not hopeless. I tell myself that every morning, and most mornings I believe it." } },
       choices = {
         { text = "Hold on to that hope.", next = "BACK", reply = "Ogtinc will, and Ogtinc is glad of your company in it. Hope is easier with two.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Hope won't save them. Steel might.", next = "BACK", reply = "Perhaps, but steel alone made the Deadwood what they are. Ogtinc will hope a little longer.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Hope won't save them. Steel might.", next = "BACK", reply = "Steel alone made the Deadwood what they are. Ogtinc will hope a little longer.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
 
@@ -549,7 +549,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Every name, every night, and I'm not a praying man, so I hope the Light makes allowances for a leatherworker who mumbles. Most of them knew the risk and went anyway, which is either brave or daft, and I've never settled which." } },
       choices = {
-        { text = "Brave. They chose the danger knowing what it cost.", next = "BACK", reply = "They did, and that's what I tell myself when I say the names. Brave is the kindest word I've got.", fx = { align = { honor = 1 } } },
+        { text = "Brave. They chose the danger knowing what it cost.", next = "BACK", reply = "That's what I tell myself when I say the names. Brave is the kindest word I've got.", fx = { align = { honor = 1 } } },
         { text = "Daft. Courage without cunning just fills your list.", next = "BACK", reply = "Some did, and I'll not argue. But I say their names all the same, every night.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -568,7 +568,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Only for the names on my list, and the list grows every season. I'm a Stormwind man and I was raised to the Light, but if your loa, or whatever the Forsaken pray to, will take a few of those names off my hands, I won't argue." } },
       choices = {
         { text = "Give me the names, and I'll say the words.", next = "BACK", reply = "You don't know what that means to me, friend. I'll write them out for you, and you can say them however your people say them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fools who hunt dragons dig their own graves.", next = "BACK", reply = "I tell them so before they go. But someone should say their names, all the same.", fx = { align = { light = -1 } } },
+        { text = "Fools who hunt dragons dig their own graves.", next = "BACK", reply = "I tell them so before they go. But someone should still say their names.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -62,7 +62,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
-      lines = { { id = "op_r4_default", text = "She does, and I hunt the beasts of this forest anyway, because the Horde needs meat as well as wood. We are not so clean, you and I." } },
+      lines = { { id = "op_r4_default", text = "I hear her weep, and I hunt the beasts of this forest anyway, because the Horde needs meat as well as wood. We are not so clean, you and I." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xdruid = {
@@ -94,7 +94,7 @@ P:NPC {
     },
     xhrogue = {
       big = true,
-      lines = { { id = "xhrogue_default", text = "I have, and they have seen me, and so far we have each pretended not to. They take only what they need from the deer, the same as I do, so I leave them to their watching, though the Warsong would call that treason." } },
+      lines = { { id = "xhrogue_default", text = "Many times. They have seen me too, and so far we have each pretended not to. They take only what they need from the deer, the same as I do, so I leave them to their watching, though the Warsong would call that treason." } },
       choices = {
         { text = "Leave them be. Your truce keeps arrows out of us.", next = "BACK", reply = "The truce is small, but it is the only one in this forest, and I would keep it. I am glad you see that.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll report them to the Warsong. That's my duty.", next = "BACK", reply = "That is your duty, I know, and I will not stop you. But you may find fewer deer on the path afterwards.", fx = { align = { order = 1 } } },
@@ -184,7 +184,7 @@ P:NPC {
     elves_s = {
       lines = { { id = "es_default", text = "They tame these beasts; Ursangous's paw bears a crescent that I believe is their mark. To them we are poachers in their home, and I understand why they hate us, even when I cannot agree." } },
       choices = {
-        { text = "That's generous.", next = "BACK", reply = "Perhaps, but I have hunted long enough to know why a creature fights for its home. I would do the same.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's generous.", next = "BACK", reply = "I have hunted long enough to know why a creature fights for its home. I would do the same.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They'd do the same to us.", next = "BACK", reply = "They would, and perhaps they already do. But I would rather understand them than hate them.", fx = { align = { honor = -1 }, trait = { stern = 1 } } },
       },
     },
@@ -201,7 +201,7 @@ P:NPC {
       choices = { { text = "The bear, then.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } } },
     },
     mother = {
-      lines = { { id = "mo_default", text = "She would, and I think she does, every time an axe bites. But she also made both the hunter and the hunted, and I try to honour them both." } },
+      lines = { { id = "mo_default", text = "I think she does already, every time an axe bites. But she also made both the hunter and the hunted, and I try to honour them both." } },
       choices = { { text = "May she watch over us.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } } },
     },
     hnt_tamed = {
@@ -277,7 +277,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Kaldorei druids do, because a wagon tips over awful easy when a bear walks into the ox team. I've lost four that way this season, and I've written each one down, so I'll know who to be angry at." } },
       choices = {
-        { text = "They're defending their home. I'd do the same in their place.", next = "BACK", reply = "Maybe, but I'm not in their place, I'm in mine, and mine has four dead oxen in it. Still, I'll not argue.", fx = { align = { honor = 1 } } },
+        { text = "They're defending their home. I'd do the same in their place.", next = "BACK", reply = "Fine words, but I'm not in their place, I'm in mine, and mine has four dead oxen in it. Still, I'll not argue.", fx = { align = { honor = 1 } } },
         { text = "Then the wagons need guards who'll put those bears down.", next = "BACK", reply = "Exactly what I've begged for, and nobody listens. Maybe they'll listen to you.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -326,7 +326,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Wagons break and kodos go lame, and once a whole load of timber rolled off a cart on a flat road with no wind at all. The grunts blamed the elves' spirits and I blamed the driver, and I'm still not sure which of us was right." } },
       choices = {
         { text = "Respect the forest, and your wagons might roll easier, Mastok.", next = "BACK", reply = "Maybe I should, and the grunts would agree with you. I'll leave a little salt by the road, just in case.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Spirits don't tip wagons. Sack the driver.", next = "BACK", reply = "I did, and the next one tipped too. Maybe there's something to it after all.", fx = { align = { honor = -1 } } },
+        { text = "Spirits don't tip wagons. Sack the driver.", next = "BACK", reply = "Sacked him. The next one tipped too. Maybe there's something to it after all.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

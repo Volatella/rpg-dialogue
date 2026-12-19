@@ -283,7 +283,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Winds guide you. The spirits are quiet today, and I am not much inclined to talk either." },
     { id = "g_default", text = "Winds guide you. Sit a moment, if you can spare it." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "Winds guide you, initiate. Shall we see how far you've come?" },
-    { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "High Order, and still you come to a Windshaper. Winds guide you all the same." },
+    { id = "g_ho", when = { race = "Skyborne", faction = "Alliance" }, text = "High Order, and still you come to a Windshaper. Winds guide you, whatever your order." },
   },
 
   notice = {
@@ -930,7 +930,7 @@ P:NPC {
     },
     des_fev1 = {
       lines = {
-        { id = "des_fev1_1", text = "He does, and he's loud about it, with the hammer going from dawn till dusk. We send customers to each other, because a sword without a shield is half a fighter, and he makes the other half." },
+        { id = "des_fev1_1", text = "Loudly, with the hammer going from dawn till dusk. We send customers to each other, because a sword without a shield is half a fighter, and he makes the other half." },
       },
       choices = {
         { text = "Do you ever work together?", next = "des_fev2" },

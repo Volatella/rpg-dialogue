@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Some nights, when the wind howls through the camp and there's nobody to curse it with. But a city's full of folk who know your business, and out here only the buzzards know mine, and they've never told a soul." } },
       choices = {
         { text = "Better alone and free than watched in a city.", next = "BACK", reply = "Free, that's the word for it. The wind's a poor companion, but it never gossips.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Exile or not, everyone needs their own people.", next = "BACK", reply = "Maybe, and maybe I'll find mine again someday. Until then, the anvil is company enough.", fx = { align = { order = 1 } } },
+        { text = "Exile or not, everyone needs their own people.", next = "BACK", reply = "Someday I may find mine again. Until then, the anvil is company enough.", fx = { align = { order = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },

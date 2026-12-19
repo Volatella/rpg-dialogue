@@ -175,7 +175,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The wolves know your scent now, and they're glad of it, and so am I. Come into the yard, {class}, and give them a scratch." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Near my wolves again? Keep your hands to yourself and away from them; they remember who treats them poorly, and so do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Near my wolves again? Keep your hands to yourself and away from them; they remember who treats them poorly, and so does their keeper." },
     { id = "g_hi", text = "Easy around the wolves, {class}. They know you're new, and they like to see if you'll flinch, the way any orc would." },
     { id = "g_back", when = { metBefore = true }, text = "The wolves remember you. That's either a good thing or a bad one, depending on how you smelled last time." },
     { id = "g_mounted", when = { mounted = true }, text = "Off the beast before you come into my yard, if you please. The wolves don't like strangers riding in on their own territory." },
@@ -316,7 +316,7 @@ P:NPC {
       big = true,
       lines = { { id = "wd_default", text = "A debt we can't repay, and the Warchief knows it better than anyone, since the Frostwolves took him in when he had nothing. I tell every orc I teach that he's riding on someone else's kindness, and the good ones remember it." } },
       choices = {
-        { text = "A debt like that should be repaid with loyalty.", next = "BACK", reply = "It should, and the good ones repay it every time they ride. The wolves remember who's grateful.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A debt like that should be repaid with loyalty.", next = "BACK", reply = "The good ones repay it every time they ride. The wolves remember who's grateful.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll pay for my wolf in gold. That settles it.", next = "BACK", reply = "Gold buys the wolf, aye, but not his loyalty. Remember that, or he'll throw you in the first river.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

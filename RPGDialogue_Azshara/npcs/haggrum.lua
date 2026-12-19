@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever tell him?", next = "w_boys2" },
-        { text = "A good brother.", next = "BACK", reply = "The best I've got, and the only one. Don't tell him I said so." },
+        { text = "A good brother.", next = "BACK", reply = "The best I've got, and the only one. He hears none of that from me." },
       },
     },
     w_boys2 = {

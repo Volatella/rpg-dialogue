@@ -123,7 +123,7 @@ P:NPC {
       lines = { { id = "f2_default", text = "That pride is a long fall, and the Atal'ai learned it here when the Green Dragonflight drowned their temple. Remember them, and remember your own ancestors, and you will not repeat their folly." } },
       choices = {
         { text = "The old ways keep us humble.", next = "BACK", reply = "Humility has saved more lives than any sword.", fx = { align = { order = 1 } } },
-        { text = "The future matters more than the past.", next = "BACK", reply = "Perhaps, but the future is built on the past, whether we wish it or not.", fx = { align = { order = -1 } } },
+        { text = "The future matters more than the past.", next = "BACK", reply = "The future is built on the past, whether we wish it or not.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

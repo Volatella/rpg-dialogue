@@ -47,7 +47,7 @@ P:NPC {
   nodes = {
     dd_anduin_e = {
       lines = {
-        { id = "dd_anduin_e_a", text = "He does, and so does Lady Prestor, though she says it differently, and I can never tell if she means it kindly. I try to listen to what people do rather than what they say, which my father told me once, before he went away." },
+        { id = "dd_anduin_e_a", text = "All the time! So does Lady Prestor, though she says it differently, and I can never tell if she means it kindly. I try to listen to what people do rather than what they say, which my father told me once, before he went away." },
       },
       choices = {
         { text = "Your father was right. Deeds matter more than words.", next = "dd_anduin_e2", fx = { align = { honor = 1 } } },

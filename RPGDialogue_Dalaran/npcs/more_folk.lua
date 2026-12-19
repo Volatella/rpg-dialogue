@@ -553,7 +553,7 @@ P:NPC {
       },
       choices = {
         { text = "This valley is the Frostwolves'. Drive them out.", next = "BACK", reply = "Lok'tar! That is the answer I hoped for. Go and show them.", fx = { align = { honor = 1 } } },
-        { text = "Take what ore we can, whoever's home it is.", next = "BACK", reply = "Hm. Spoken like a goblin, but I will take your sword all the same.", fx = { align = { honor = -1 } } },
+        { text = "Take what ore we can, whoever's home it is.", next = "BACK", reply = "Hm. Spoken like a goblin, but a sword is a sword, and I will take it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -821,7 +821,7 @@ P:NPC {
       },
       choices = {
         { text = "And the orcs trust your sums?", next = "jek_led3" },
-        { text = "I'd hate to be in the second column.", next = "BACK", reply = "Most would, and they work very hard to leave it, which is the point of the column." },
+        { text = "I'd hate to be in the second column.", next = "BACK", reply = "Everyone would. They work very hard to leave it, which is the point of the column." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -865,7 +865,7 @@ P:NPC {
       },
       choices = {
         { text = "The clan's stores should be shared out by honest reckoning.", next = "BACK", reply = "Honest reckoning is the only kind I keep, and the clan sleeps better for it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A sharp quartermaster always skims a little for himself.", next = "BACK", reply = "Some do, and I have watched the clan deal with them. It is not a pleasant thing to see.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A sharp quartermaster always skims a little for himself.", next = "BACK", reply = "A few have tried, and I have watched the clan deal with them. It is not a pleasant thing to see.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me the clan's stores.", next = "BUSINESS" },
         { text = "A Forsaken, keeping stores for orcs?", next = "forsaken" },
         { text = "How do I earn the clan's regard?", next = "regard" },

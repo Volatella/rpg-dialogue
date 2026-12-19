@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "It chews them, friend, and spits out the ones too stubborn to swallow, which is how I'm still here. I've watched good expeditions go down that path singing and come back carried, and I've buried more of them up on this ridge than I'll ever tell Williden." } },
       choices = {
         { text = "Then let me bless the ones who still go down.", next = "BACK", reply = "Aye, they could use it, every one, and I'd stand wi' ye while ye do. The crater doesnae care, but they might.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Folk who go down there singing chose their own end.", next = "BACK", reply = "Chose it, maybe, but they didnae know what they were choosing. I'll mourn them all the same.", fx = { align = { light = -1 } } },
+        { text = "Folk who go down there singing chose their own end.", next = "BACK", reply = "Chose it, maybe, but they didnae know what they were choosing. I'll mourn them just the same.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

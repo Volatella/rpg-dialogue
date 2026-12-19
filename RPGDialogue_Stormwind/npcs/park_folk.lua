@@ -168,7 +168,7 @@ P:NPC {
     },
 
     park = {
-      lines = { { id = "pk_default", text = "I have, and I'm fond of most of them. Sheldras teaches his druids beneath the old oaks, Shylamiir guards her herbs as if they were her children, and the Grant sisters argue by the well loudly enough to wake Malfurion." } },
+      lines = { { id = "pk_default", text = "I'm fond of most of them. Sheldras teaches his druids beneath the old oaks, Shylamiir guards her herbs as if they were her children, and the Grant sisters argue by the well loudly enough to wake Malfurion." } },
       choices = {
         { text = "Tell me about Sheldras.", next = "park_sheldras" },
         { text = "Who's the elf who walks the paths in circles?", next = "park_shailiea" },
@@ -236,7 +236,7 @@ P:NPC {
     },
     practise_shadow = {
       big = true,
-      lines = { { id = "ps_default", text = "Some do, and it's a path I've never understood. My people knew a hunger for power that drowned a continent, and I see a little of that hunger in priests who learn to wound with their prayers, though Laurena tells me the Light allows it, and she's no fool." } },
+      lines = { { id = "ps_default", text = "Some do. It's a path I've never understood. My people knew a hunger for power that drowned a continent, and I see a little of that hunger in priests who learn to wound with their prayers, though Laurena tells me the Light allows it, and she's no fool." } },
       choices = {
         { text = "Shadow is a tool. A wise priest uses every tool.", next = "BACK", reply = "A tool can cut the hand that holds it, and shadow cuts deeper than most. I will not forbid it, but I will pray for you.", fx = { align = { light = -1 } } },
         { text = "A priest's prayers should mend, never wound.", next = "BACK", reply = "We see this alike, and Elune is glad of it. Come and sit with me when the Park is quiet.", fx = { align = { light = 1 } } },

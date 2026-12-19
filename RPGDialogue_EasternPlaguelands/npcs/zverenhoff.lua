@@ -40,10 +40,10 @@ P:NPC {
   start = "hello",
   nodes = {
     prej = {
-      lines = { { id = "prej_default", text = "I do, and I'm sorry for it. I lost a brother and two cousins in Stratholme, and the last time I saw them they were walking, so when one of your people walks into the chapel, my heart sees them before my head can argue." } },
+      lines = { { id = "prej_default", text = "Forgive me for it. I lost a brother and two cousins in Stratholme, and the last time I saw them they were walking, so when one of your people walks into the chapel, my heart sees them before my head can argue." } },
       choices = {
         { text = "I'm not your brother, and I'm not the Lich King's.", next = "BACK", reply = "No, you're not, and I'll remind myself of that each time you walk in. Forgive an old man his eyes.", fx = { align = { honor = 1 } } },
-        { text = "Some Forsaken would deserve that look. Keep it handy.", next = "BACK", reply = "Some would, and I'll keep it, but I'll try to aim it more carefully. Thank you for your honesty.", fx = { align = { honor = -1 } } },
+        { text = "Some Forsaken would deserve that look. Keep it handy.", next = "BACK", reply = "Fair enough. I'll keep it, but I'll try to aim it more carefully. Thank you for your honesty.", fx = { align = { honor = -1 } } },
         { text = "Your head will win the argument. Give it time.", next = "prej_ok", fx = { affinity = 1 } },
         { text = "Have you looked for them among the Forsaken?", next = "prej_why" },
         { text = "Can we turn to something else, Duke?", next = "BACK" },
@@ -190,10 +190,10 @@ P:NPC {
 
     balnazzar_believe = {
       big = true,
-      lines = { { id = "bb_default", text = "Some will, and those are the ones worth saving, if the Crusade's ranks break. The rest will call it a lie of the Dawn's and burn the messenger. Should we reach out to the ones who doubt, do you think, or simply let the Crusade rot?" } },
+      lines = { { id = "bb_default", text = "A few will. Those are the ones worth saving, if the Crusade's ranks break. The rest will call it a lie of the Dawn's and burn the messenger. Should we reach out to the ones who doubt, do you think, or simply let the Crusade rot?" } },
       choices = {
         { text = "Reach out. Frightened men can still be redeemed.", next = "BACK", reply = "Then we'll reach out, and some will take our hand. The rest we'll grieve for later.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Let it rot. They chose their masters.", next = "BACK", reply = "Some did, and some were led there blind. I'd rather we found out which before we let it rot.", fx = { align = { light = -1 } } },
+        { text = "Let it rot. They chose their masters.", next = "BACK", reply = "Some chose. Others were led there blind. I'd rather we found out which before we let it rot.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -221,7 +221,7 @@ P:NPC {
     },
 
     horde = {
-      lines = { { id = "ho_default", text = "Most do, and the rest are learning, slowly, the way old soldiers learn anything. There's a knight inside who still lowers his voice when an orc walks past, and I've asked him to stop, twice." } },
+      lines = { { id = "ho_default", text = "Most of them. The rest are learning, slowly, the way old soldiers learn anything. There's a knight inside who still lowers his voice when an orc walks past, and I've asked him to stop, twice." } },
       choices = {
         { text = "And you? You don't mind us?", next = "horde_you" },
         { text = "I have another question for you.", next = "BACK" },

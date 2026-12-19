@@ -27,7 +27,7 @@ P:NPC {
     { id = "g_glade", text = "Be welcome in Moonglade, little one. Every creature that comes in peace may rest here." },
     { id = "g_druid", when = { class = "DRUID" }, text = "A child of the Circle. Come, walk with me a little, for the glade is glad of you." },
     { id = "g_initiate", when = { origin = "nightelf_druid_initiate" }, text = "One of the Circle's sleepers, newly woken, and still rubbing the Dream from your eyes. Come, little one, for the glade is the one place in this world that stayed as you left it." },
-    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. The trees remember your step, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. The trees remember your step, and I'm glad to see it again." },
     { id = "g_away", when = { away = 14 }, text = "Moonglade has waited {away} for you, little one, as it waits for everything, patiently. Rest here, and tell me what the world has done to you." },
     { id = "g_away_long", when = { away = { min = 60, levels = 10 } }, text = "The long roads are in your step, little one, and you have grown much in {away}. Rest awhile, for Moonglade is patient with all who return to it." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown since we last spoke, as a sapling grows between one spring and the next, so take care that you grow straight, little one, for strength bends easily." },
@@ -103,7 +103,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_rmh_default", text = "The desert was green once, little one, before an old war burned it, and something sleeps beneath those sands that the Circle swore long ago to watch. Cenarion Hold is that oath kept, by tauren and kaldorei shoulder to shoulder. There the Circle's quarrels are forgotten, for there is no time for them." } },
       choices = {
-        { text = "The Hold should mend the desert, not only fight it.", next = "d_road", reply = "It should, and its druids would like nothing better. But you cannot plant a grove while the ground is still moving under you, little one.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Hold should mend the desert, not only fight it.", next = "d_road", reply = "Its druids would like nothing better. But you cannot plant a grove while the ground is still moving under you, little one.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then send claws, Keeper, not healers. It's a war.", next = "d_road", reply = "Commander Mar'alith would agree with you, and he has buried more of his druids than I like to count. Go to him, if that is your heart.", fx = { align = { light = -1 } } },
         { text = "What sleeps beneath the sands?", next = "d_hold2" },
         { text = "I had something else on my mind, Keeper.", next = "d_road" },
@@ -474,7 +474,7 @@ P:NPC {
     },
     staghelm = {
       lines = {
-        { id = "st_default", text = "No, and the Archdruid and I agree least of all. He did not want the tauren taught our secrets, and I taught them. He raised a new World Tree without the Aspects' blessing, and I told him it was a selfish thing, done to win back what we lost." },
+        { id = "st_default", text = "Hardly, little one. The Archdruid and I agree least of all. He did not want the tauren taught our secrets, and I taught them. He raised a new World Tree without the Aspects' blessing, and I told him it was a selfish thing, done to win back what we lost." },
       },
       choices = {
         { text = "That's a hard thing to say to an Archdruid.", next = "BACK", fx = { trait = { curious = 1 }, learn = { "teldrassil" } } },
@@ -614,7 +614,7 @@ P:NPC {
     },
     tauren = {
       lines = {
-        { id = "ta_default", text = "I did, and I taught them secrets the Circle had guarded closely, because they had listened to the land all that while without being taught. Some in Darnassus have not forgiven me for it, and I find I do not need them to." },
+        { id = "ta_default", text = "I taught them secrets the Circle had guarded closely, because they had listened to the land all that while without being taught. Some in Darnassus have not forgiven me for it, and I find I do not need them to." },
       },
       choices = {
         { text = "My people remember it.", next = "BACK", fx = { affinity = 3, standing = { nighthaven = 1 } } },
@@ -648,7 +648,7 @@ P:NPC {
       choices = {
         { text = "Then someone should go into the Dream and find him.", next = "kal_malf2" },
         { text = "He woke once when we needed him. He'll wake again.", next = "BACK", reply = "I believe it, little one, and I hold to it on the nights the Dream feels coldest.", fx = { align = { order = 1 } } },
-        { text = "Our people can't wait forever for one sleeping druid.", next = "BACK", reply = "No, and Fandral says the same in Darnassus, with less patience. I only ask that you do not stop waiting entirely.", fx = { align = { order = -1 } } },
+        { text = "Our people can't wait forever for one sleeping druid.", next = "BACK", reply = "Fandral says the same in Darnassus, with less patience. I only ask that you do not stop waiting entirely.", fx = { align = { order = -1 } } },
       },
     },
     kal_malf2 = {
@@ -805,7 +805,7 @@ P:NPC {
     { id = "bl_3", text = "The green dragons who guard the Dream have been seen at the great trees in Ashenvale, Feralas, Duskwood and the Hinterlands. Something troubles them, and it is not the mortal world." },
   },
   confides = {
-    { id = "cnf_1", text = "The Timbermaw tunnel out of Felwood is the one road into Moonglade the satyrs have never found, and the Timbermaw mean to keep it that way." },
+    { id = "cnf_1", text = "The Timbermaw tunnel out of Felwood is the one road into Moonglade the satyrs have never found, and the Timbermaw guard that secret closely." },
     { id = "cnf_2", text = "The barrow dens beneath the glade are where the druids sleep when they walk the Dream, so tread softly on the stairs and do not wake them." },
     { id = "cnf_3", text = "The druids bring the sick of Felwood to rest on the lakeshore at Nighthaven, because nothing fel has ever lived long in that water." },
   },
@@ -931,7 +931,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I couldn't say yet, but nobody finds the road through Timbermaw Hold by accident. Perhaps you've come to learn that strength can be gentle, which the Keeper teaches, or perhaps you've come to find something you didn't know was missing, and either way I'll be watching to see which." } },
       choices = {
         { text = "I came because I was meant to. I'll trust that.", next = "BACK", reply = "Likely you'll learn why soon enough. Moonglade has a way of showing people what they came for.", fx = { align = { order = 1 } } },
-        { text = "I came because I chose to. Nothing sent me.", next = "BACK", reply = "Perhaps, and choice is no bad reason. But I'll be curious to see whether you leave the same way.", fx = { align = { order = -1 } } },
+        { text = "I came because I chose to. Nothing sent me.", next = "BACK", reply = "Choice is no bad reason. But I'll be curious to see whether you leave the same way.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1131,7 +1131,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help when I'm strong enough.", next = "BACK", reply = "Then I'll keep your name on the list, and send word when you're ready. The Felvine won't wait forever.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Burn the Felvine, then, because memories won't save anyone.", next = "BACK", reply = "Burn it if you can, and I'll not stop you. But Millicent's work deserves remembering, all the same.", fx = { align = { light = -1 } } },
+        { text = "Burn the Felvine, then, because memories won't save anyone.", next = "BACK", reply = "Burn it if you can, and I'll not stop you. But Millicent's work still deserves remembering.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1687,7 +1687,7 @@ P:NPC {
     },
     d_travel = {
       big = true,
-      lines = { { id = "dr_lgtr_default", text = "You don't, and that's the danger of it, because a druid who never walks stops seeing what's passing by. The swift shape is a gift for the urgent days, when someone's waiting at the far end, and I'd ask you to walk the other days, so the land learns your feet." } },
+      lines = { { id = "dr_lgtr_default", text = "That's the danger of it, because a druid who never walks stops seeing what's passing by. The swift shape is a gift for the urgent days, when someone's waiting at the far end, and I'd ask you to walk the other days, so the land learns your feet." } },
       choices = {
         { text = "You're right. I'll walk when nothing's burning.", next = "d_road", reply = "The land will know you, and you'll know it, and that's worth more than any hour saved on the road.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Out there, something is always burning, Loganaar.", next = "d_road", reply = "Perhaps it is, for you, and I've been sitting by this lake a long while. Only promise me you'll stop and look about you sometimes.", fx = { align = { order = -1 } } },
@@ -1778,7 +1778,7 @@ P:NPC {
       },
     },
     d_tau2 = {
-      lines = { { id = "dr_lgta2_default", text = "Some didn't, and the Arch Druid spoke against it, but the Keeper taught your people anyway, because he said they'd been listening to the land for ages without anyone teaching them. That's the story as I heard it in this glade, and I've never had reason to doubt it." } },
+      lines = { { id = "dr_lgta2_default", text = "A few didn't. The Arch Druid spoke against it, but the Keeper taught your people anyway, because he said they'd been listening to the land for ages without anyone teaching them. That's the story as I heard it in this glade, and I've never had reason to doubt it." } },
       choices = { { text = "Back to the road.", next = "d_road" } },
     },
     d_sky = {
@@ -1850,7 +1850,7 @@ P:NPC {
         { id = "dlg_default", text = "The Archdruid does, I know, and he says it loudly enough to be heard from here. I came to Moonglade because I wanted to teach where the Circle is whole, Horde and Alliance both, and if that makes me a fool then I'm a contented one." },
       },
       choices = {
-        { text = "Fandral built our home. He's earned his say.", next = "BACK", reply = "He did, and I'll not take that from him. But a home can be built by one hand and kept by many.", fx = { align = { order = 1 } } },
+        { text = "Fandral built our home. He's earned his say.", next = "BACK", reply = "I'll not take that from him. But a home can be built by one hand and kept by many.", fx = { align = { order = 1 } } },
         { text = "The Circle should be whole. You're right.", next = "BACK", reply = "Then you and I agree. I'll keep teaching tauren and kaldorei side by side for as long as the Keeper lets me, and he shows no sign of stopping me.", fx = { align = { order = -1 }, affinity = 2 } },
       },
     },
@@ -2002,7 +2002,7 @@ P:NPC {
     },
     kin_narianna = {
       lines = {
-        { id = "kn_default", text = "She does, and she has every right; she stood two hundred years in Ashenvale while I sat by this lake. But I'd rather teach a tauren to feel what an axe does to a forest than leave the Horde with nobody who knows it." },
+        { id = "kn_default", text = "She has every right to say it; she stood two hundred years in Ashenvale while I sat by this lake. But I'd rather teach a tauren to feel what an axe does to a forest than leave the Horde with nobody who knows it." },
       },
       choices = {
         { text = "You're planting seeds in the Horde, then.", next = "BACK",
@@ -2463,7 +2463,7 @@ P:NPC {
       },
     },
     moon2 = {
-      lines = { { id = "mn2_default", text = "She does, and she does not mind when I chase her reflection, which is more than I can say for the bear. You see, little claw, the moon is the best hunter of all. She never moves, and every night the whole world comes to her." } },
+      lines = { { id = "mn2_default", text = "Every night, and she does not mind when I chase her reflection, which is more than I can say for the bear. You see, little claw, the moon is the best hunter of all. She never moves, and every night the whole world comes to her." } },
       choices = {
         { text = "I'm a night elf. Elune watches us from that same lake.", next = "BACK", reply = "Ah, so you know her better than I do, little one, and I am a little jealous. Go and sit by her a while.", when = { race = "NightElf" } },
         { text = "I'd like to talk about something else, great cat.", next = "BACK" },
@@ -2545,13 +2545,13 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Better than I do, though they've never told me so in words. They grow restless before storms and calm when the lake is still, and you've the same feeling about you as a clear morning, so they're curious, and they're not often curious about anyone." } },
       choices = {
         { text = "Then I'll speak gently with them, and leave them be.", next = "BACK", reply = "That's kind of you, and they'll notice, even if they pretend not to. The old one might even bow to you, which she's never once done for me.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're just birds. Don't read too much into it.", next = "BACK", reply = "Perhaps, but they've never once been wrong about a storm. I'd rather read too much than too little.", fx = { align = { light = -1 } } },
+        { text = "They're just birds. Don't read too much into it.", next = "BACK", reply = "Maybe I do. They've never once been wrong about a storm, though. I'd rather read too much than too little.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "It's a shame, since you've come so far, but I couldn't make them carry you if I tried. The Circle bred them to carry its own, and they've grown proud about it, as birds do, and the old one would sulk at me for a week." } },
+      lines = { { id = "xapala_default", text = "It's a shame, since you've come so far, but I couldn't make them carry you if I tried. The Circle bred them to carry its own, and they've grown proud about it, as birds do, and the old one would sulk at me all season." } },
       choices = {
         { text = "I understand. I'll respect their pride, and yours.", next = "BACK", reply = "That's gracious, and they'll think better of you for it. Perhaps one day they'll change their minds.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Pride in a bird? Then they're spoiled, Silva.", next = "BACK", reply = "Oh, terribly spoiled, and the druids are to blame for it. Still, they're mine, and I'd not change them.", fx = { align = { order = -1 } } },
@@ -2639,7 +2639,7 @@ P:NPC {
         { id = "h_night", when = { timeOfDay = "night" }, text = "Night flights are the best. Teldrassil's lights come up out of the sea like someone's left a lantern for you." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde! My birds only fly for druids, I'm afraid, but you're welcome to sit with them, because they like a quiet voice and priests usually have one." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue, sneaking up on my hippogryphs? They'll hear you long before you hear them, I promise, and the old one bites." },
-        { id = "h_magecl", when = { class = "MAGE" }, text = "Please, mage, could you not conjure anything near the perches, please? The last spark that flew over here put the birds off their feed for a week." },
+        { id = "h_magecl", when = { class = "MAGE" }, text = "Please, mage, could you not conjure anything near the perches, please? The last spark that flew over here put the birds off their feed for days." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Oh, would you mind standing a little further off? The birds can smell the fel on you, and it makes them very cross." },
       },
       again = {
@@ -2782,7 +2782,7 @@ P:NPC {
       },
       choices = {
         { text = "Every beast deserves the open sky it was born to.", next = "BACK", reply = "Every beast does, friend, and I'm glad you see it. I'll take them out over the lake again tonight.", fx = { align = { light = 1 } } },
-        { text = "Beasts go where they're needed. Missing home is for people.", next = "BACK", reply = "Perhaps, but the riders have hearts as well as wings. I'd not tell them they can't miss the Bluff.", fx = { align = { light = -1 } } },
+        { text = "Beasts go where they're needed. Missing home is for people.", next = "BACK", reply = "The riders have hearts as well as wings, friend. I'd not tell them they can't miss the Bluff.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2809,7 +2809,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "By me, on a cold night, yes, though the druids might frown if it got out of hand. The Circle remembers the Highborne and their burning, and a tauren knows better than most that a small fire on the plains can be a big one by morning." } },
       choices = {
         { text = "A small fire, well tended, then. I'll be careful.", next = "BACK", reply = "That's all I ask, friend, and the druids will thank you too. A small fire warms as well as a big one.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A fire that's never let loose is barely a fire.", next = "BACK", reply = "Perhaps, but a fire let loose is a burned forest, and the Circle remembers. Keep it small here, please.", fx = { align = { order = -1 } } },
+        { text = "A fire that's never let loose is barely a fire.", next = "BACK", reply = "A fire let loose is a burned forest, and the Circle remembers. Keep it small here, please.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2852,7 +2852,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more, friend? The riders can wait a little, as the herd waits for the slowest calf." },
-        { id = "h_again2", text = "Wind riders aren't much for conversation, so I'm glad of it." },
+        { id = "h_again2", text = "Wind riders aren't much for conversation, so I'm glad of yours." },
       },
       choices = {
         { text = "The Circle's riders fly for druids alone?", next = "rule" },

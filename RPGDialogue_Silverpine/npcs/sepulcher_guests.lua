@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. The roots under the Sepulcher grow a little easier when you walk here, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. The roots under the Sepulcher grow a little easier when you walk here, and my heart rests easier too." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome again, traveler. Walk softly here, and speak softly too, because the roots are tired, and so, today, am I." },
     { id = "g_default", text = "Walk softly here, friend. The roots under the Sepulcher are older than its stones, and they are very tired." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "Earth Mother keep you, child of the plains. It does my heart good to hear hooves on this soil that aren't my own." },
@@ -102,10 +102,10 @@ P:NPC {
     },
     why_tauren = {
       big = true,
-      lines = { { id = "wt_default", text = "No, and I'd be lying to you if I said otherwise. Some at the Bluff think the Forsaken are a wound in the world that should be allowed to close, and some think as I do, that a wound is exactly where a healer ought to be." } },
+      lines = { { id = "wt_default", text = "Not all. I'd be lying to you if I said otherwise. Some at the Bluff think the Forsaken are a wound in the world that should be allowed to close, and some think as I do, that a wound is exactly where a healer ought to be." } },
       choices = {
         { text = "Then you're right to be here. Healers go where it hurts.", next = "BACK", reply = "I told the elders at the Bluff the same, though more slowly. Thank you; it is good to hear it from another.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Your kin may be right. Some things shouldn't be mended.", next = "BACK", reply = "Perhaps, and I have wondered it on the cold nights. But I have never yet walked past a wounded thing, and I will not start here.", fx = { align = { light = -1 } } },
+        { text = "Your kin may be right. Some things shouldn't be mended.", next = "BACK", reply = "I have wondered it on the cold nights. But I have never yet walked past a wounded thing, and I will not start here.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -334,7 +334,7 @@ P:NPC {
       big = true,
       lines = { { id = "ln_default", text = "Never, on my honour as a messenger. A courier who reads the mail is a courier who ends up in the lake, and I've been dead once already and didn't care for it." } },
       choices = {
-        { text = "An honest courier is worth his weight in silver.", next = "BACK", reply = "He is, and I'd thank you to mention it to whoever hires next. Silver's very welcome.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "An honest courier is worth his weight in silver.", next = "BACK", reply = "I'd thank you to mention it to whoever hires next. Silver's very welcome.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A courier who doesn't read is wasting his chances.", next = "BACK", reply = "Wasting my chances, perhaps, but keeping my neck, which I've grown fond of. I'll stay ignorant.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

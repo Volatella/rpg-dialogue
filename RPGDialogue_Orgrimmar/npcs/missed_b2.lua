@@ -48,7 +48,7 @@ P:NPC {
     },
     x4_kiro = {
       lines = {
-        { id = "x4_kiro_1", text = "She does, and she sends warriors into battle wearing straps and pride and very little else. Her leather is good and her stitching is better, I will grant her that, but a harness turns no blade." },
+        { id = "x4_kiro_1", text = "Kiro sends warriors into battle wearing straps and pride and very little else. Her leather is good and her stitching is better, I will grant her that, but a harness turns no blade." },
       },
       choices = {
         { text = "Some say harness is the true orcish way.", next = "x4_kiro2" },
@@ -199,7 +199,7 @@ P:NPC {
       choices = { { text = "A good thought to hold.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     ox_okothos = {
-      lines = { { id = "ox_okothos_l", text = "He does, and the forge answers him as a herd answers its strongest bull. Okothos Ironrager is the finest armorsmith in Orgrimmar, and the Order sent me to stand beside him so that his best students would not have to search for us." } },
+      lines = { { id = "ox_okothos_l", text = "The forge answers him as a herd answers its strongest bull. Okothos Ironrager is the finest armorsmith in Orgrimmar, and the Order sent me to stand beside him so that his best students would not have to search for us." } },
       choices = {
         { text = "Does he welcome the Order?", next = "ox_okothos2" },
         { text = "So you wait for his students.", next = "BACK", reply = "I do, and he sends me the best of them without a word. I take that as praise." },
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a small thing that saves lives.", next = "BACK", reply = "Most things that save lives are small. The big ones only get songs." },
-        { text = "A grunt should bear a little discomfort.", next = "BACK", reply = "He should, and he will, but he should not have to bear it from my work." },
+        { text = "A grunt should bear a little discomfort.", next = "BACK", reply = "Bear it he will, but he should not have to bear it from my work." },
       },
     },
     x4_ash = {
@@ -399,7 +399,7 @@ P:NPC {
       lines = { { id = "w2ar_default", text = "I don't, so I swap hands. Saru made me strike left-handed for a whole summer when I was young, until I could set a rivet with either fist, and I cursed him for every day of it." } },
       choices = {
         { text = "Was he right to make you?", next = "w2arm2" },
-        { text = "A whole summer sounds cruel.", next = "BACK", reply = "It was, and it worked, which I find even harder to forgive." },
+        { text = "A whole summer sounds cruel.", next = "BACK", reply = "Cruel, yes. It also worked, which I find even harder to forgive." },
         { text = "I'd like to talk about something else, Shayis.", next = "BACK" },
       },
     },
@@ -931,7 +931,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever lose a fight there?", next = "x4_pit2" },
-        { text = "The guards made beasts of you for sport.", next = "BACK", reply = "They did, and some of us learned to fight like beasts because of it." },
+        { text = "The guards made beasts of you for sport.", next = "BACK", reply = "Aye. Some of us learned to fight like beasts because of it." },
         { text = "I'll not ask you to remember more. Something else.", next = "BACK" },
       },
     },
@@ -973,7 +973,7 @@ P:NPC {
       },
     },
     w2gift2 = {
-      lines = { { id = "w2gf2_default", text = "He did, and he has paid me every winter since, with the tale of whatever that axe has killed. It is a grunt's axe still, but it has more of a legend in it now than half the blades I sell." } },
+      lines = { { id = "w2gf2_default", text = "Every winter since, he has paid me, with the tale of whatever that axe has killed. It is a grunt's axe still, but it has more of a legend in it now than half the blades I sell." } },
       choices = { { text = "That is a legend worth selling.", next = "BACK" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hello = {
@@ -1177,7 +1177,7 @@ P:NPC {
     orcs = {
       lines = {
         { id = "or_orc", when = { race = "Orc" }, text = "Ya do, and no offence meant, you swing them well. I just like to watch an orc's face the first time a little troll knife goes past his ear and into the post." },
-        { id = "or_default", text = "Always, and they swing them well, I'm not saying otherwise. But I've sold more throwing axes to orcs dis year than last, so somebody in this valley is learning from the Darkspear." },
+        { id = "or_default", text = "Ha! Always. They swing them well, I'm not saying otherwise. But I've sold more throwing axes to orcs dis year than last, so somebody in this valley is learning from the Darkspear." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },

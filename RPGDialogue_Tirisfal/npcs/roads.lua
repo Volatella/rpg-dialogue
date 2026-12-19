@@ -131,7 +131,7 @@ P:NPC {
     },
     xhwar = {
       big = true,
-      lines = { { id = "xhwar_default", text = "Always, and yours looks sharper than mine. The Scourge come in from the east in ones and twos, and you put them down before they turn into threes and fours." } },
+      lines = { { id = "xhwar_default", text = "Gladly. Yours looks sharper than mine. The Scourge come in from the east in ones and twos, and you put them down before they turn into threes and fours." } },
       choices = {
         { text = "Then I'll stand watch here and keep them in ones.", next = "BACK", reply = "Ones and twos, aye, and I'll sleep better knowing it. Shout if it turns into fours.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll hunt them down on my own terms, not stand about.", next = "BACK", reply = "Your terms, then, so long as the Scourge ends up in pieces. Don't make me come and find you.", fx = { align = { order = -1 } } },
@@ -154,7 +154,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "Grow what, and for whom? Joshua Kien, who keeps our stores, gets his bread from Brill and the apothecaries want only the weeds, but if you can coax a few rows of something useful out of that soil, I'll set a guard on it, though I'll not set three." } },
       choices = {
-        { text = "One guard will do. I'll make the rows worth guarding.", next = "BACK", reply = "Make them worth guarding and I'll find you two guards, though don't tell the Executor I said so.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "One guard will do. I'll make the rows worth guarding.", next = "BACK", reply = "Make them worth guarding and I'll find you two guards, though the Executor needn't hear about that.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Guard it or don't. I'll plant what I like.", next = "BACK", reply = "Plant your weeds, then, and I'll save my guard for something useful. Let the beetles have it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -224,7 +224,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "That maybe the Light didn't abandon us so much as lose sight of us for a while. I put the mindless ones to rest with shadow because it's what I've been taught, but I wonder sometimes whether you'd do it more gently." } },
       choices = {
         { text = "The Light can be gentle with them. I'll show you.", next = "BACK", reply = "Would you? I'd like to see that, very much, though I'll not tell Sarvis I asked.", fx = { align = { light = 1 } } },
-        { text = "Shadow or Light, rest is rest. Sarvis teaches you well.", next = "BACK", reply = "He does, and I'm grateful for it, but I'm glad to hear someone else say rest is rest. It makes it easier to do.", fx = { align = { light = -1 } } },
+        { text = "Shadow or Light, rest is rest. Sarvis teaches you well.", next = "BACK", reply = "I'm grateful to him, but I'm glad to hear someone else say rest is rest. It makes it easier to do.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -337,7 +337,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "I'd like to think so, though Sarvis laughs when I say it. The Damned walk the fields because nobody let them lie down properly, and I wonder sometimes whether the earth misses them, or whether it's only me." } },
       choices = {
         { text = "Then let the earth have them back, gently.", next = "BACK", reply = "Gently, yes, and I'll leave a word with each one. Perhaps the earth will like that.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Sentiment won't help them. Cut them down and move on.", next = "BACK", reply = "Sarvis would put it the same way, and I'll take that as advice rather than a scolding. I'll keep my sentiment all the same.", fx = { align = { light = -1 } } },
+        { text = "Sentiment won't help them. Cut them down and move on.", next = "BACK", reply = "Sarvis would put it the same way, and I'll take that as advice rather than a scolding. I'll keep my sentiment, though.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -357,7 +357,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "Sarvis says much the same, and I nod when he says it, but shadow at least comes from inside you, and a demon comes from somewhere else entirely. I'd keep a close eye on anything that wants to be invited in." },
-        { id = "xwarlock_scourge", when = { race = "Scourge" }, text = "We were all slaves to one master already, and now you've chosen to bargain with another sort of thing. I don't judge you for it, but I'll say a quiet word for you all the same." },
+        { id = "xwarlock_scourge", when = { race = "Scourge" }, text = "We were all slaves to one master already, and now you've chosen to bargain with another sort of thing. I don't judge you for it, but I'll say a quiet word for you anyway." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Sarvis says much the same, and I nod when he says it, but shadow at least comes from inside you, and your demon is watching me as you say it. I'd keep a close eye on anything that wants to be invited in, and that one looks as if it's only waiting for the invitation." },
       },
       choices = {

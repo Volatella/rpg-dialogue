@@ -76,14 +76,14 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, a whole cask, rolled down the canal steps in the middle of the night by two boys who couldn't have been fifteen. Suzetta caught them at the bottom, and now they work for her, and I swear they're the best barrel men we've ever had." } },
       choices = {
-        { text = "They should've gone to the Stockade. A thief's a thief.", next = "BACK", reply = "Perhaps, but they were only boys, friend, and the cask survived. Suzetta made them sweep the cellar for a month.", fx = { align = { order = 1 } } },
+        { text = "They should've gone to the Stockade. A thief's a thief.", next = "BACK", reply = "They were only boys, friend, and the cask survived. Suzetta made them sweep the cellar for a month.", fx = { align = { order = 1 } } },
         { text = "Good of her. A second chance beats the Stockade.", next = "BACK", reply = "Suzetta only pretended to argue the point. They sweep our cellar still.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Oh, they drink more than the soldiers, and the soldiers drink like sponges, so you can imagine. Every tower in the Sanctum sends down for a bottle each week, though I'd thank you not to tell them I said so." } },
+      lines = { { id = "xmage_default", text = "Oh, they drink more than the soldiers, and the soldiers drink like sponges, so you can imagine. Every tower in the Sanctum sends down for a bottle each week, though that stays between us, if you please." } },
       choices = {
         { text = "A mage should keep a clear head. I'll pass.", next = "BACK", reply = "A clear head and a dry throat, friend. I'll respect it, but I'll pity it too.", fx = { align = { order = 1 } } },
         { text = "Study goes better with a glass of red, Renato.", next = "BACK", reply = "Exactly! Half the Sanctum agrees with you, friend, though they'd never say so in public.", fx = { align = { order = -1 } } },
@@ -233,7 +233,7 @@ P:NPC {
     },
 
     priest = {
-      lines = { { id = "pr_default", text = "A priest will understand me when I say a good red is a small kindness of the Light. Not a sermon, mind, I leave those to you, but a kindness all the same." } },
+      lines = { { id = "pr_default", text = "A priest will understand me when I say a good red is a small kindness of the Light. Not a sermon, mind, I leave those to you, but a kindness just the same." } },
       choices = {
         { text = "A small kindness, in moderation.", next = "BACK", reply = "In moderation, yes, friend. The Light and I agree on that, mostly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd rather keep my kindnesses sober.", next = "BACK", reply = "Then keep them sober, friend, and I'll keep mine in the cask. Both are kindness.", fx = { align = { light = -1 } } },
@@ -319,8 +319,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Mostly the soft ones, because they forget to eat until midnight and then complain that the Sanctum's kitchens have closed. Elling says if the Quarter spent less on books and more on bread, the city would have fewer hungry scholars and more grateful ones." } },
       choices = {
-        { text = "The city should feed its scholars, and everyone else too.", next = "BACK", reply = "It should, and it doesn't, so they come here. I'll not complain about the custom.", fx = { align = { light = 1 } } },
-        { text = "Scholars can buy their own bread like anyone else.", next = "BACK", reply = "They can, and they do, at midnight, from me. It's good for business.", fx = { align = { light = -1 } } },
+        { text = "The city should feed its scholars, and everyone else too.", next = "BACK", reply = "It doesn't, so they come here. I'll not complain about the custom.", fx = { align = { light = 1 } } },
+        { text = "Scholars can buy their own bread like anyone else.", next = "BACK", reply = "They do, at midnight, from me. It's good for business.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1617,7 +1617,7 @@ P:NPC {
       },
       choices = {
         { text = "Then sell to the guard first, Harlan, not to the Lamb.", next = "BACK", reply = "When they ask, I do. The Lamb gets what's left.", fx = { align = { order = 1 } } },
-        { text = "Sell to whoever pays, Harlan. That's business.", next = "BACK", reply = "Maybe so, but it doesn't make me sleep any better.", fx = { align = { order = -1 } } },
+        { text = "Sell to whoever pays, Harlan. That's business.", next = "BACK", reply = "It doesn't make me sleep any better, though.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Harlan.", next = "BACK" },
       },
     },
@@ -1643,8 +1643,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Better than good, because every apprentice in the Quarter seems to be heading out of the gates this year, and they all need a robe that won't tear on the first bramble. I don't know where they're all going, and I've stopped asking." } },
       choices = {
-        { text = "A mage should finish their studies before roaming.", next = "BACK", reply = "Perhaps, but they're in a hurry. I just sell them the robes.", fx = { align = { order = 1 } } },
-        { text = "A mage belongs out in the world, not in a library.", next = "BACK", reply = "Perhaps, and the world's buying. I'll keep the robes stocked.", fx = { align = { order = -1 } } },
+        { text = "A mage should finish their studies before roaming.", next = "BACK", reply = "Try telling them. They're in a hurry. I just sell them the robes.", fx = { align = { order = 1 } } },
+        { text = "A mage belongs out in the world, not in a library.", next = "BACK", reply = "Well, the world's buying. I'll keep the robes stocked.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1726,7 +1726,7 @@ P:NPC {
       lines = { { id = "bo_default", text = "Everyone wants armor and good sturdy clothes, all at once, like they're expecting a hard season. I've no complaint about the coin, but I'd sleep better if somebody told me what they're bracing for." } },
       choices = {
         { text = "What do you think it is?", next = "boom_guess" },
-        { text = "War's coming. People can feel it.", next = "BACK", reply = "They can, and so can I. I just wish someone would say it aloud.", fx = { align = { order = -1 }, opinion = { stormwind_mood = "war_coming" } } },
+        { text = "War's coming. People can feel it.", next = "BACK", reply = "So can I, friend. I just wish someone would say it aloud.", fx = { align = { order = -1 }, opinion = { stormwind_mood = "war_coming" } } },
         { text = "The crown would tell us if there were danger.", next = "BACK", reply = "I hope so. But I'm not sure they would.", fx = { align = { order = 1 }, opinion = { stormwind_mood = "trust_crown" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

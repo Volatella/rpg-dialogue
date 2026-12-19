@@ -579,7 +579,7 @@ P:NPC {
     vk_paid = {
       lines = { { id = "vkpaid_default", text = "A month ago I'd have nodded along. It's funny how a hole in your belly changes what you think is worth the coin. Still, you're right that it paid, and look where it got me." } },
       choices = {
-        { text = "Fair enough. Rest easy, Valik.", next = "BACK", reply = "Easy's a strong word. But thank you all the same.", fx = { affinity = 1 } },
+        { text = "Fair enough. Rest easy, Valik.", next = "BACK", reply = "Easy's a strong word. But thank you for it.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -623,7 +623,7 @@ P:NPC {
     },
     d2_raven = {
       lines = {
-        { id = "d2_raven_1", text = "They would, and I'd have had a better class of employer and a quieter death. But Ravenholdt doesn't come looking for farm boys who can barely pick a lock, and the Syndicate does, and that's the whole of my story." },
+        { id = "d2_raven_1", text = "No doubt, and I'd have had a better class of employer and a quieter death. But Ravenholdt doesn't come looking for farm boys who can barely pick a lock, and the Syndicate does, and that's the whole of my story." },
       },
       choices = {
         { text = "Bad luck, then, more than bad character.", next = "BACK" },
@@ -684,7 +684,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     left = {
-      lines = { { id = "l_default", text = "They did, and I'd have done the same to any of them. That's the trouble with a brotherhood of thieves, friend, for nobody comes back for you." } },
+      lines = { { id = "l_default", text = "Course they did. I'd have done the same to any of them. That's the trouble with a brotherhood of thieves, friend, for nobody comes back for you." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
@@ -1364,7 +1364,7 @@ P:NPC {
     third = "{name} met the ghost of Tamra Stormpike, still standing her watch inside Dun Garok.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've come back tae me again. I'd near forgotten what it was like tae have a friend stop by the hall, an' I'm glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've come back tae me again. I'd near forgotten what it was like tae have a friend stop by the hall, an' it warms my old bones." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye again. Ye may pass, since ye're nae one o' the dead, but I'll keep this rifle pointed where it is." },
     { id = "g_default", text = "Who goes there? Ah, ye're nae one o' the dead, so ye may pass, though ye'll forgive me if I dinnae lower the rifle." },
     { id = "g_back", when = { metBefore = true }, text = "Ye've come again. Few do, an' fewer speak tae me when they see what I am." },

@@ -2,7 +2,7 @@ RPGDialogueAPI:RegisterPack {
   id = "rpgd.elwynn",
   name = "Elwynn Forest",
   author = "RPG Dialogue",
-  version = "1.62.0",            -- this pack's own version: see CHANGELOG.md here
+  version = "1.63.0",            -- this pack's own version: see CHANGELOG.md here
   format = 1,
   priority = 0,
   requires = { "rpgd.world" },

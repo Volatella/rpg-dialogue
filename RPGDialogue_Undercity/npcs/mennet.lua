@@ -55,7 +55,7 @@ P:NPC {
     },
     x3_friend = {
       lines = {
-        { id = "x3_friend_1", text = "Always, and it's the part of the work I like least, though nobody believes me when I say so. Here's a question for you, then, since you've been talking to Andron's sort: if you learned a friend was selling secrets to the Syndicate, what would you do?" },
+        { id = "x3_friend_1", text = "Every day of the year. It's the part of the work I like least, though nobody believes me when I say so. Here's a question for you, then, since you've been talking to Andron's sort: if you learned a friend was selling secrets to the Syndicate, what would you do?" },
       },
       choices = {
         { text = "Report them. The Forsaken come before friends.", next = "BACK", reply = "A correct answer, and a cold one. I'd trust you with a great deal, and I'd never turn my back on you.", fx = { align = { order = 1 } } },

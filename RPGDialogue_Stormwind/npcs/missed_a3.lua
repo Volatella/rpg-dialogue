@@ -103,7 +103,7 @@ P:NPC {
       },
       choices = {
         { text = "A tavern should keep its secrets.", next = "BACK", reply = "That's Reese's rule, and we keep to it.", fx = { align = { order = -1 } } },
-        { text = "Loose talk should go to the guard, for the kingdom's sake.", next = "BACK", reply = "Maybe, but then nobody would drink here, and I'd be out of a job.", fx = { align = { order = 1 } } },
+        { text = "Loose talk should go to the guard, for the kingdom's sake.", next = "BACK", reply = "Then nobody would drink here, and I'd be out of a job.", fx = { align = { order = 1 } } },
       },
     },
     x_dwarf = {

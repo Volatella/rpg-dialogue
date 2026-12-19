@@ -97,7 +97,7 @@ P:NPC {
       },
     },
     ap_zal = {
-      lines = { { id = "apz_default", text = "He did, and Gadrin carry it like a stone in his belly. So when you ask why old Vornal be choosy, remember that the worst thing on those islands once sat by a good teacher's fire and stirred the pot very nicely." } },
+      lines = { { id = "apz_default", text = "Gadrin carry it like a stone in his belly. So when you ask why old Vornal be choosy, remember that the worst thing on those islands once sat by a good teacher's fire and stirred the pot very nicely." } },
       choices = {
         { text = "That's a hard lesson.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
         { text = "One bad student shouldn't damn the rest.", next = "BACK", fx = { trait = { kind = 1 } } },

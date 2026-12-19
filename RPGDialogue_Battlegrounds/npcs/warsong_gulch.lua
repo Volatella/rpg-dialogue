@@ -54,7 +54,7 @@ P:NPC {
     },
     w2_off = {
       lines = {
-        { id = "w2_off_l", text = "I tend the moonwell in the lower court and pray for the sisters who did not come back from the mill. It is a small well, carried here in a stone basin from Astranaar, but Elune's light fills it all the same." },
+        { id = "w2_off_l", text = "I tend the moonwell in the lower court and pray for the sisters who did not come back from the mill. It is a small well, carried here in a stone basin from Astranaar, but Elune's light fills it no less than the great wells." },
       },
       choices = {
         { text = "Did you lose someone close?", next = "w2_off2" },
@@ -333,7 +333,7 @@ P:NPC {
     },
     grom_cenarius = {
       lines = {
-        { id = "gc_default", text = "He did, and that is why the elves hate us more than any other clan. Cenarius fell while Hellscream still had the demon in him, and he paid for every wrong he ever did when he killed Mannoroth." },
+        { id = "gc_default", text = "That is why the elves hate us more than any other clan. Cenarius fell while Hellscream still had the demon in him, and he paid for every wrong he ever did when he killed Mannoroth." },
       },
       choices = {
         { text = "Let me take this another way, Outrider.", next = "BACK" },
@@ -487,8 +487,8 @@ P:NPC {
       narr = "She does not turn her head, but her grip on her glaive tightens.",
       lines = { { id = "xor_default", text = "For timber, they say, and to remind us that the forest is theirs for the taking. They killed Cenarius, and the Warsong under Hellscream were the ones who did it, so you will forgive me if I do not listen to their reasons." } },
       choices = {
-        { text = "Then fight them until not one remains.", next = "BACK", reply = "So the Sentinels fight. Elune watches, and so do I.", fx = { align = { honor = -1 } } },
-        { text = "Even orcs can change. Thrall seeks peace.", next = "BACK", reply = "Perhaps, but the Warsong do not, and they are the ones at our door.", fx = { align = { honor = 1 } } },
+        { text = "Then fight them until not one remains.", next = "BACK", reply = "So the Sentinels fight. Elune watches, and I watch beside her.", fx = { align = { honor = -1 } } },
+        { text = "Even orcs can change. Thrall seeks peace.", next = "BACK", reply = "Some, perhaps. The Warsong do not, and they are the ones at our door.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

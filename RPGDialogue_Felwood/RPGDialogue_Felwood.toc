@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Felwood |cff8a8a8a1.49.0|r
+## Title: RPG Dialogue: Felwood |cff8a8a8a1.50.0|r
 ## Notes: A poisoned forest and the druids trying to heal it: the Emerald Circle's sanctuary, a laughing Forsaken alchemist at Bloodvenom Post, and a hooded druid trainer at Talonbranch Glade.
 ## Author: RPG Dialogue
-## Version: 1.49.0
+## Version: 1.50.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.felwood

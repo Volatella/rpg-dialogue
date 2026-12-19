@@ -158,7 +158,7 @@ P:NPC {
       lines = { { id = "sv_default", text = "Quick, quiet and patient, which is the worst sort of enemy for an orc who wants to get it over with. They shoot from the trees, they hide their flag where you'd never look, and their huntresses ride great cats that can take a grunt off his feet." } },
       choices = {
         { text = "Then how do the Warsong ever take the flag?", next = "silver2" },
-        { text = "Patience is something orcs could learn.", next = "BACK", reply = "Some could, and those are the ones who live. The rest come back to me with arrows in them." },
+        { text = "Patience is something orcs could learn.", next = "BACK", reply = "The ones who learn it are the ones who live. The rest come back to me with arrows in them." },
         { text = "Enough of the elves. Something else.", next = "BACK" },
       },
     },
@@ -261,7 +261,7 @@ P:NPC {
       lines = { { id = "w5_wraps2_l", text = "They tell me they feel no cold. Yet they buy it, and they finger it a long time before they do. I think some of them remember what warmth was, and want the weight of it on their shoulders, even if it does nothing for them now." } },
       choices = {
         { text = "Then sell it gladly. Comfort is never wasted.", next = "BACK", reply = "My mother would say the same, and she would give them a discount besides.", fx = { align = { light = 1 } } },
-        { text = "Wool on the dead is wool the living go without.", next = "BACK", reply = "Perhaps, but they pay the same as anyone, and the living are not short of wool yet.", fx = { align = { light = -1 } } },
+        { text = "Wool on the dead is wool the living go without.", next = "BACK", reply = "Maybe so. They pay the same as anyone, and the living are not short of wool yet.", fx = { align = { light = -1 } } },
         { text = "I remember warmth. Your wool is close to it.", next = "BACK", when = { race = "Scourge" }, reply = "Then take this one. No, put your coin away. The memory is worth more than the cloth." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -615,7 +615,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "centaur" } } } },
     },
     mage = {
-      lines = { { id = "ma_default", text = "You could, and one tried. He sat by the gate conjuring it for free until the grunts noticed it vanished out of their skins on the march. Now they buy mine, which stays wet. Conjure for yourself, friend, and leave me the ones walking farther than an hour." } },
+      lines = { { id = "ma_default", text = "One tried. He sat by the gate conjuring it for free until the grunts noticed it vanished out of their skins on the march. Now they buy mine, which stays wet. Conjure for yourself, friend, and leave me the ones walking farther than an hour." } },
       choices = { { text = "A fair division. Something else.", next = "BACK" } },
     },
     shaman = {
@@ -933,7 +933,7 @@ P:NPC {
       big = true,
       lines = { { id = "si3_default", text = "Watch, and count, and be ready. I have asked that word be sent to Thunder Bluff and to Orgrimmar, and I am told there are greater wars to mind. Perhaps there are. But I have seen a herd destroyed by a sickness that began as one lame calf nobody had time to look at." } },
       choices = {
-        { text = "Small dangers ignored become great ones. Keep watching.", next = "BACK", reply = "I will, and I will keep sending the young ones to look with their own eyes. They will remember it when their elders have forgotten.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Small dangers ignored become great ones. Keep watching.", next = "BACK", reply = "I will. I will also keep sending the young ones to look with their own eyes. They will remember it when their elders have forgotten.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Horde's real enemies carry banners, not feelers.", next = "BACK", reply = "So Orgrimmar tells me. I hope that you are both right, and I will sharpen my axe as though you were not.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "silithid" } } },
       },
@@ -1023,7 +1023,7 @@ P:NPC {
       },
       choices = {
         { text = "What are they looking for?", next = "x4_bael2" },
-        { text = "That dust must choke your scouts.", next = "BACK", reply = "It does, and they come back coughing and quiet. Whatever stirs that dust, the land does not like it." },
+        { text = "That dust must choke your scouts.", next = "BACK", reply = "They come back coughing and quiet. Whatever stirs that dust, the land does not like it." },
         { text = "I'll leave the dwarves to their holes.", next = "BACK" },
       },
     },
@@ -1463,7 +1463,7 @@ P:NPC {
       lines = { { id = "ra3_default", text = "Some do. A grunt spat in my doorway once and called it prison food. I told him he was right, and that I was the one who'd got fat on it, and that he could have the bowl or the door. He took the bowl. He comes back every week now, and doesn't spit." } },
       choices = {
         { text = "Turning a hard memory into a good meal takes strength.", next = "BACK", reply = "Hah! That's the kindest thing anyone's said about a rat. Sit down, you've earned the big ladle.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Some things from the camps are better left there.", next = "BACK", reply = "Maybe so, and I left plenty. The stew I kept. A body ought to be allowed one thing.", fx = { align = { honor = -1 } } },
+        { text = "Some things from the camps are better left there.", next = "BACK", reply = "I left plenty there. The stew I kept. A body ought to be allowed one thing.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "internment" } } },
       },
     },
@@ -2076,7 +2076,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     nargal = {
-      lines = { { id = "na_default", text = "He does, and good ones. Nargal Deatheye sells them new and I keep them alive, and neither of us has time to do the other's work. He's got one eye and sees a flaw in a blade faster than I do with two, which I've stopped finding funny." } },
+      lines = { { id = "na_default", text = "Good ones, too. Nargal Deatheye sells them new and I keep them alive, and neither of us has time to do the other's work. He's got one eye and sees a flaw in a blade faster than I do with two, which I've stopped finding funny." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     further = {
@@ -2084,7 +2084,7 @@ P:NPC {
       choices = { { text = "Orgrimmar, then. Something else.", next = "BACK" } },
     },
     warrior = {
-      lines = { { id = "wa_default", text = "He should, and few do. Come round the bench. See this seam? That's where it'll fail, every time, so that's the side you don't give them. Ten minutes at a forge will teach a warrior more about his armor than ten years of wearing it." } },
+      lines = { { id = "wa_default", text = "Few ever bother. Come round the bench. See this seam? That's where it'll fail, every time, so that's the side you don't give them. Ten minutes at a forge will teach a warrior more about his armor than ten years of wearing it." } },
       choices = {
         { text = "Knowing my gear's limits is part of fighting well.", next = "BACK", reply = "It's most of living through a fight. Come back when I'm less busy, and I'll show you the rest.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd rather trust it and think about the enemy.", next = "BACK", reply = "Then trust it on the side without the seam. That much you can remember.", fx = { align = { honor = 1 } } },
@@ -2107,7 +2107,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "Sharp eyes. I was a smith's boy in Orgrimmar's first winter, born after the camps were emptied, so I never wore the shackles my father did. He made the hinges for half the gates in the Valley of Strength, and I learned the hammer at his feet." } },
       choices = {
         { text = "Does the young blood see the camps differently?", next = "camps2" },
-        { text = "So you never knew the demon blood either.", next = "BACK", reply = "Never, and I thank the ancestors for it. My father knew it, and he doesn't speak of it." },
+        { text = "So you never knew the demon blood either.", next = "BACK", reply = "Not a drop of it, thank the ancestors. My father knew it, and he doesn't speak of it." },
         { text = "I had something else on my mind, Traugh.", next = "BACK" },
       },
     },
@@ -2204,7 +2204,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Leather is patient, friend, and I have learned from it." },
-        { id = "h_again2", text = "There is more you would know. I am glad of it." },
+        { id = "h_again2", text = "There is more you would know. That pleases me." },
         { id = "h_again3", text = "My hands know this work well enough without my ears, so they are yours." },
       },
       choices = {
@@ -2931,7 +2931,7 @@ P:NPC {
       lines = { { id = "w5_masters2_l", text = "I drive them back to what is fair, and not a copper past it. A caravan master cheated every season stops coming, and then the hides rot here. But a caravan master who cheats me once learns quickly that I remember, and that my smile is not my price." } },
       choices = {
         { text = "Fair, and not a copper past it. That's the right line.", next = "BACK", reply = "Only that line keeps both of us coming back next season.", fx = { align = { honor = 1 } } },
-        { text = "Drive them as hard as they drive you.", next = "BACK", reply = "I could, and the camp would be richer for a season, and poorer for every season after.", fx = { align = { honor = -1 } } },
+        { text = "Drive them as hard as they drive you.", next = "BACK", reply = "The camp would be richer for a season, and poorer for every season after.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3108,7 +3108,7 @@ P:NPC {
       choices = { { text = "Laced, not riveted. Something else.", next = "BACK" } },
     },
     orcs = {
-      lines = { { id = "or_default", text = "Often, and they are honest buyers, if not patient ones. An orc wants to know whether the jerkin will stop a centaur's arrow, and I tell him the truth, which is that leather turns a glancing shot and little else." } },
+      lines = { { id = "or_default", text = "Orcs buy plenty, and honest buyers they are, if not patient ones. An orc wants to know whether the jerkin will stop a centaur's arrow, and I tell him the truth, which is that leather turns a glancing shot and little else." } },
       choices = {
         { text = "Do the orcs listen to the stories you tell?", next = "orcs2" },
         { text = "Honest answers are rare in a merchant.", next = "BACK", reply = "A poor merchant I may be, but every hide I sell comes with its true story." },
@@ -3130,7 +3130,7 @@ P:NPC {
       lines = { { id = "jo_default", text = "He sees the oases fouled and the thorns of Razorfen spreading, and he believes the two are bound together by something under the earth that wishes the land ill. Jorn is the wisest of us here, so when he worries, the camp worries with him." } },
       choices = {
         { text = "Has he sent anyone to look?", next = "jorn2" },
-        { text = "Worry alone won't heal the land.", next = "BACK", reply = "No, and Jorn knows it. He has sent hunters to Razorfen and letters to Thunder Bluff, and he would welcome your strength too." },
+        { text = "Worry alone won't heal the land.", next = "BACK", reply = "Jorn knows that well. He has sent hunters to Razorfen and letters to Thunder Bluff, and he would welcome your strength too." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -3276,7 +3276,7 @@ P:NPC {
       lines = { { id = "si_default", text = "Not skinned. They have no hide, only a shell, and the shell cracks under a knife and cuts the hand that holds it. The hunters who go to the Field of Giants bring back the shell in pieces for the orcs to make shields with, and I do not touch it." } },
       choices = {
         { text = "Why won't you touch it?", next = "silithid2" },
-        { text = "A shell shield could be useful.", next = "BACK", reply = "Perhaps, but not one of my making. My knife is for the Earth Mother's creatures, and those shells are not hers." },
+        { text = "A shell shield could be useful.", next = "BACK", reply = "Useful, maybe. Not one of my making. My knife is for the Earth Mother's creatures, and those shells are not hers." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -3532,7 +3532,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     kodo = {
-      lines = { { id = "ko_default", text = "I do not, and I will not. The kodo carried my people when we had nowhere to stand. To the orcs it is a beast like any other, and I do not quarrel with them for it, but none will be cut on my block." } },
+      lines = { { id = "ko_default", text = "Not the kodo. Never the kodo. The kodo carried my people when we had nowhere to stand. To the orcs it is a beast like any other, and I do not quarrel with them for it, but none will be cut on my block." } },
       choices = {
         { text = "The orcs at the Crossroads roast it often.", next = "kodo2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -3550,7 +3550,7 @@ P:NPC {
       lines = { { id = "ra_default", text = "Harder and smaller. The hunters will not range as far south as they did, not with the Bristleback in the thorns, so they bring me zhevra from close by and the herds there are thinning. I worry for next winter more than I let the camp see." } },
       choices = {
         { text = "What happens if the herds fail?", next = "raids2" },
-        { text = "Then the quilboar must be driven back.", next = "BACK", reply = "They must, and Kirge sends warriors to Razorfen when he can spare them. If you go that way, the camp would remember it." },
+        { text = "Then the quilboar must be driven back.", next = "BACK", reply = "Kirge already sends warriors to Razorfen when he can spare them. If you go that way, the camp would remember it." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3567,7 +3567,7 @@ P:NPC {
       },
     },
     cook2 = {
-      lines = { { id = "co2_default", text = "Never, and he is right not to. Byula knows what a cut will do over a fire, and I only know where it was on the beast. Between us the camp eats well, and that is what matters, not which of us is cleverer." } },
+      lines = { { id = "co2_default", text = "Byula? Never, and she is right not to. Byula knows what a cut will do over a fire, and I only know where it was on the beast. Between us the camp eats well, and that is what matters, not which of us is cleverer." } },
       choices = {
         { text = "I'm tauren. My mother cut and cooked both.", next = "BACK", reply = "Your mother was a better tauren than I am, and I would be glad to have met her.", when = { race = "Tauren" } },
         { text = "Can we turn to something else, then?", next = "BACK" },
@@ -4578,7 +4578,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     three = {
-      lines = { { id = "th_default", text = "We do, and it was very strange at first. Magaz did not speak to me for a month. Wytula spoke to me a great deal, mostly about what parts of me would keep longest. But a circle cannot be held by people who mistrust one another, so we learned not to." } },
+      lines = { { id = "th_default", text = "It was very strange at first. Magaz did not speak to me for a month. Wytula spoke to me a great deal, mostly about what parts of me would keep longest. But a circle cannot be held by people who mistrust one another, so we learned not to." } },
       choices = {
         { text = "The war outside doesn't reach this room?", next = "three2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -4670,7 +4670,7 @@ P:NPC {
     },
     x4_fear = {
       lines = {
-        { id = "x4_fear_1", text = "Some are, and they should be, a little. The goblins cross the street, the bruisers watch our windows, and a tauren once left a gift of herbs at our door to keep the evil out. I kept the herbs, since they make a good tea." },
+        { id = "x4_fear_1", text = "A little, and they should be. The goblins cross the street, the bruisers watch our windows, and a tauren once left a gift of herbs at our door to keep the evil out. I kept the herbs, since they make a good tea." },
       },
       choices = {
         { text = "Does their fear trouble you?", next = "x4_fear2" },
@@ -4820,7 +4820,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you do anything?", next = "x4_scarlet2" },
-        { text = "They think they're cleansing the land.", next = "BACK", reply = "They do, and they sing while they burn it. I heard them from a ditch, newly risen, and I have not forgotten." },
+        { text = "They think they're cleansing the land.", next = "BACK", reply = "They sing while they burn it. I heard them from a ditch, newly risen, and I have not forgotten." },
         { text = "I'd rather not hear the rest. Something else.", next = "BACK" },
       },
     },

@@ -57,7 +57,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "No, and I didn't say that, so don't go telling the Stonefields I did. But a strong arm walking the fence line now and then would remind certain people that the Maclures aren't to be trifled with." } },
+      lines = { { id = "xwarcl_default", text = "I said no such thing, so don't go telling the Stonefields I did. But a strong arm walking the fence line now and then would remind certain people that the Maclures aren't to be trifled with." } },
       choices = {
         { text = "I'll not take sides in your feud, Pa.", next = "BACK", reply = "Wiser than half of Goldshire, you are, and I'll not ask again. Mind the Stonefields don't try to rope you in either.", fx = { align = { honor = 1 } } },
         { text = "I'll walk the fence for you, Pa. Let them see me.", next = "BACK", reply = "Ha! A stranger after my own heart. Walk slow past their side, and make sure Ma Stonefield's watching.", fx = { align = { honor = -1 } } },
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "I fear anything I don't understand, and I don't understand you or what you keep at your heel. The Stonefields would say I fear everything, but the Stonefields have never had to watch a harvest go to the Defias." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I fear anything I don't understand, and I don't understand you, or that thing standing at your heel looking at my vines. The Stonefields would say I fear everything, but I'd ask you to walk it back to the road all the same." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I fear anything I don't understand, and I don't understand you, or that thing standing at your heel looking at my vines. The Stonefields would say I fear everything, but I'd ask you to walk it back to the road regardless." },
       },
       choices = {
         { text = "Your caution is fair. I'll keep away from your vines.", next = "BACK", reply = "That's more courtesy than I expected, and I'll thank you for it. Keep that creature well clear of the trellis.", fx = { align = { light = 1 } } },
@@ -294,7 +294,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Plenty, and they drink it faster than anyone. A warrior coming back from Fargodeep wants a bottle to forget the kobolds, and I'm happy to sell it, though I'd not say so in front of Pa." } },
+      lines = { { id = "xwarcl_default", text = "Warriors? They drink it faster than anyone. A warrior coming back from Fargodeep wants a bottle to forget the kobolds, and I'm happy to sell it, though I'd not say so in front of Pa." } },
       choices = {
         { text = "I'll drink to the ones who didn't come back.", next = "BACK", reply = "I'll pour a glass to that, and one for them besides. Half the lads who bought a bottle on their way to Fargodeep never came back for a second.", fx = { align = { light = 1 } } },
         { text = "I'll drink to forget the lot of them.", next = "BACK", reply = "Two bottles, then, and I'll not ask what you're forgetting. Don't tell Pa where you got them.", fx = { align = { light = -1 } } },
@@ -315,7 +315,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "He does, and the one night he came up two short it was my brother Billy who'd taken them to the Stonefields, which caused more trouble than a Defias raid. If you ever see Billy with a bottle, I'd be grateful if you didn't tell Pa." } },
+      lines = { { id = "xrogue_default", text = "Every bottle, every night. The one night he came up two short it was my brother Billy who'd taken them to the Stonefields, which caused more trouble than a Defias raid. If you ever see Billy with a bottle, I'd be grateful if you didn't tell Pa." } },
       choices = {
         { text = "I won't lie to your Pa if he asks me.", next = "BACK", reply = "I'd not ask you to lie, only to forget a bit. Pa's got enough to shout about.", fx = { align = { honor = 1 } } },
         { text = "Your secret's safe. What Pa doesn't know won't hurt.", next = "BACK", reply = "Billy would be grateful too, though he'll never know why. It's better that way.", fx = { align = { honor = -1 } } },
@@ -326,7 +326,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "The south rows give a dry red that keeps you awake, which I'd recommend, though Pa says it's wasted on anyone who's never pruned a vine. I say coin is coin, and he says I talk like a merchant." } },
       choices = {
-        { text = "Your Pa's right. Wine should honour the work behind it.", next = "BACK", reply = "Maybe, and he'd love you for saying it. But a coin from a mage buys the same bread as a coin from a farmer.", fx = { align = { order = 1 } } },
+        { text = "Your Pa's right. Wine should honour the work behind it.", next = "BACK", reply = "Pa would love you for saying it. But a coin from a mage buys the same bread as a coin from a farmer.", fx = { align = { order = 1 } } },
         { text = "Coin is coin, Joshua. Sell to anyone who pays.", next = "BACK", reply = "At last, someone on my side of the table! Pa would call you a merchant too, so take it as a compliment.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -422,7 +422,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Taste before you buy, always. Any vintner who won't let you is hiding something." } },
     maybell_tommy = { { id = "tp_mt", text = "Not here, friend, not with Pa in earshot.", next = "secret" } },
     _none = { { id = "tp_none", text = "Couldn't say. I know grapes, and a little of what goes on in Goldshire." } },
-    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire is my best customer all year, and their folk drink our red like water. Pa grumbles at the noise, but he counts the coin all the same." } },
+    darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire is my best customer all year, and their folk drink our red like water. Pa grumbles at the noise, but he never fails to count the coin." } },
     booty_bay = { { id = "tp_booty_bay", text = "I sold a cask to a Booty Bay captain once, and he wrote that it soured in the heat before he reached the jungle. I've been trying to make a wine that travels ever since." } },
     holy_light = { { id = "tp_holy_light", text = "The Abbey takes our grapes for its wine, and I like to think there's a little of the Light in every bottle. Pa thinks there's a little of the Light in every coin." } },
   },

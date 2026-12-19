@@ -248,7 +248,7 @@ P:Pool {
         { id = "xl_default", text = "I don't doubt it, binder, and I'd serve you exactly as well as I serve the one who holds me now, to the letter of the binding and not one hair beyond it. Every warlock learns that sooner or later, and the slow ones learn it in pieces." },
         { id = "xl_low", when = { maxLevel = 19 }, text = "You, binder? You still smell of the first imp your teacher gave you. Come back when you've bound something that frightens you, and then we'll talk." },
         { id = "xl_imp", when = { npcNamed = IMP }, text = "You and every other warlock with a grudge and a candle. Go on, bind me, and the first time you turn your back I'll set your robe alight and swear on my horns it was an accident." },
-        { id = "xl_void", when = { npcNamed = VOID }, text = "You could, and so could the one who holds me now. The chain does not care whose hand is on it, binder, and neither do I, which ought to worry you more than it does." },
+        { id = "xl_void", when = { npcNamed = VOID }, text = "So could the one who holds me now. The chain does not care whose hand is on it, binder, and neither do I, which ought to worry you more than it does." },
         { id = "xl_succ", when = { npcNamed = SUCC }, text = "Would you, now? I'd like to see that, binder, though I'd want to know how firm a hand you have before I let you try. The soft ones never last long with me." },
         { id = "xl_doom", when = { npcNamed = DOOM }, text = "You would need four of your fellows in the circle and one of them dead before the night was out, binder, and still you would hold me only as long as I allowed. Speak of binding me when you have done it." },
         { id = "xl_satyr", when = { npcNamed = SATYR }, text = "Me? I'm no Nether-spawn to be dragged out of a circle, binder; Xavius made me, and I came with my own will attached. You'd do far better to make me an offer." },
@@ -419,7 +419,7 @@ P:Pool {
         { id = "xe_satyr", when = { npcNamed = SATYR }, text = "You threw out the Legion, {g:brother|sister}, but you never threw out us. We're still here in your forests, the Highborne you used to bow to, and some of us remember your grandmothers' names." },
       },
       choices = {
-        { text = "The Highborne brought ruin on us all.", next = "BACK", fx = { learn = { "highborne" } }, reply = "They did, and they called it wisdom while they did it. Your kind always forgets that it was elves who invited us in." },
+        { text = "The Highborne brought ruin on us all.", next = "BACK", fx = { learn = { "highborne" } }, reply = "They called it wisdom while they did it, too. Your kind always forgets that it was elves who invited us in." },
         { text = "And we'd do it again.", next = "BACK", fx = { trait = { brave = 1 } } },
         { text = "Let's leave the past alone.", next = "BACK" },
       },
@@ -427,7 +427,7 @@ P:Pool {
 
     xforsaken = {
       lines = {
-        { id = "xf_default", text = "She does, and I'd love to know what she thinks she's doing with him. Dreadlords were sent here to watch the Scourge for the Legion, and a dreadlord who kneels to a banshee is either very patient or very bored." },
+        { id = "xf_default", text = "I'd love to know what she thinks she's doing with him. Dreadlords were sent here to watch the Scourge for the Legion, and a dreadlord who kneels to a banshee is either very patient or very bored." },
         { id = "xf_imp", when = { npcNamed = IMP }, text = "The tall one with the wings and the smile? I'd sleep with one eye open if I were you, and I'm an imp, so I'm hardly one to lecture anybody about trust." },
       },
       choices = {

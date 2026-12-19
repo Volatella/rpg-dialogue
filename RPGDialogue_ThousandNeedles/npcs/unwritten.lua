@@ -516,7 +516,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever sleep well?", next = "x8_sleep2" },
-        { text = "Sleeping with a spear in hand sounds restless.", next = "BACK", reply = "It is, but a runner learns to rest in pieces, an hour here and an hour there." },
+        { text = "Sleeping with a spear in hand sounds restless.", next = "BACK", reply = "Very. But a runner learns to rest in pieces, an hour here and an hour there." },
       },
     },
     x8_sleep2 = {
@@ -868,7 +868,7 @@ P:NPC {
     },
     w7_zamek3 = {
       lines = {
-        { id = "w7_zamek3_l1", text = "He did, and I'll admit it was a very well-built smoke bomb. I've kept the casing to study, purely for defensive purposes." },
+        { id = "w7_zamek3_l1", text = "Got me good, and I'll admit it was a very well-built smoke bomb. I've kept the casing to study, purely for defensive purposes." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1956,7 +1956,7 @@ P:NPC {
     },
     w7_salt3 = {
       lines = {
-        { id = "w7_salt3_l1", text = "No, but they tell me what lived, and what lived once can live again. That is all my work is, really: reading what was, so I can guess what will be." },
+        { id = "w7_salt3_l1", text = "They tell me what lived, though, and what lived once can live again. That is all my work is, really: reading what was, so I can guess what will be." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -2313,7 +2313,7 @@ P:NPC {
       lines = { { id = "g_default2", text = "Magatha Grimtotem's people want the tauren apart from the Horde, and they treat other races as enemies. Cairne has offered them peace more times than I can count, and they answer with spears." } },
       choices = {
         { text = "Then they should be driven from the needles.", next = "BACK", reply = "Many here agree with you, {class}. Bring their spears down, and the post will remember it.", fx = { align = { honor = 1 } } },
-        { text = "Cairne is right. Keep offering peace.", next = "BACK", reply = "The High Chieftain's patience is greater than mine, and perhaps that is why he leads. I will keep my spear ready all the same.", fx = { align = { honor = -1 } } },
+        { text = "Cairne is right. Keep offering peace.", next = "BACK", reply = "The High Chieftain's patience is greater than mine, and perhaps that is why he leads. I will keep my spear ready, just the same.", fx = { align = { honor = -1 } } },
       },
     },
     lifts = {

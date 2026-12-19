@@ -250,7 +250,7 @@ P:NPC {
       },
     },
     rharen = {
-      lines = { { id = "r_default", text = "We get along like a forge and a bucket of water, which is to say loudly. He's a good dwarf in a fight, mind, and I'd not trade him, though I'll deny I said so." } },
+      lines = { { id = "r_default", text = "We get along like a forge and a bucket of water, which is to say loudly. He's a good dwarf in a fight, mind, and I'd not trade him, though if ye repeat that, I'll call ye a liar." } },
       choices = {
         { text = "What do you argue about?", next = "argue" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -361,7 +361,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Anythin' else, friend? There's always time for one more, an' Grugelm's no' listenin'." } },
       choices = {
-        { text = "Grugelm's right. The orders keep this pass in dwarven hands.", next = "BACK", reply = "Don't tell him ye said that, or he'll be unbearable for a week.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Grugelm's right. The orders keep this pass in dwarven hands.", next = "BACK", reply = "Don't tell him ye said that, or he'll be unbearable till the snows come.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Rules are for Grugelm. A guard can bend them now and then.", next = "BACK", reply = "Ha! That's the spirit, though I'd keep it quiet within earshot o' the old grump.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What's the road north like?", next = "north" },
         { text = "Grugelm says you drank the last stout.", next = "stout" },
@@ -534,7 +534,7 @@ P:NPC {
     xhorde = {
       lines = { { id = "xho_default", text = "Not a chance, friend. The Maiden's Virtue's an Alliance ship, and Lady Proudmoore may talk peace with the orcs, but the captain hasn't heard about it." } },
       choices = {
-        { text = "Peace with the orcs is the right course.", next = "BACK", reply = "Perhaps, but tell it to the lads who lost family in the Second War.", fx = { align = { honor = 1 } } },
+        { text = "Peace with the orcs is the right course.", next = "BACK", reply = "Tell it to the lads who lost family in the Second War.", fx = { align = { honor = 1 } } },
         { text = "Good. Orcs shouldn't set foot on our ships.", next = "BACK", reply = "Most of the crew sees it that way, and the captain too.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -644,7 +644,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Aman. I was set to watch over what lies beneath, long before your kingdoms raised their walls. I do not speak of what I guard, so do not ask it." },
       },
       again = {
-        { id = "h_again", text = "The earth has patience, and so do I." },
+        { id = "h_again", text = "The earth has patience, and it lends me some." },
         { id = "xh_again2", text = "The stones are listening, small one. Ask, if you must." },
       },
       choices = {

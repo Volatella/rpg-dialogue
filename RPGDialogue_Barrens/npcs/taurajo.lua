@@ -61,7 +61,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They see a stranger, because the tauren never needed the Light; we live by the Earth Mother and the hunt. But you are very still, as the dead are, and perhaps the Light is something like that, a stillness inside you that waits." } },
       choices = {
-        { text = "Perhaps. I'll learn your stillness, Jorn.", next = "BACK", reply = "Then sit with me at dusk and watch the plains, and we'll see who learns more from whom. The Earth Mother is patient with strangers, and so am I.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Perhaps. I'll learn your stillness, Jorn.", next = "BACK", reply = "Then sit with me at dusk and watch the plains, and we'll see who learns more from whom. The Earth Mother is patient with strangers, and I try to be.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light isn't stillness. It's a weapon.", next = "BACK", reply = "Perhaps it is, in your hands. But even a spear is still before it flies, and the hunter who forgets that misses more than he hits.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -219,7 +219,7 @@ P:NPC {
     },
     j_hawk2 = {
       big = true,
-      lines = { { id = "jh2_default", text = "Not always, and the young ones never believe me. A hunter can learn the hawk by watching it for a season, but the Barrens are short of seasons and long on Kolkar, so I send you after the old ones, who have lived long enough and taught us much." } },
+      lines = { { id = "jh2_default", text = "Not every time, though the young ones never believe me. A hunter can learn the hawk by watching it for a season, but the Barrens are short of seasons and long on Kolkar, so I send you after the old ones, who have lived long enough and taught us much." } },
       choices = {
         { text = "Then I'll take only the old ones, and give thanks.", next = "hunter", reply = "You speak the way of Taurajo, and you walk it well. The Earth Mother sees.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A lesson that kills nothing is soon forgotten.", next = "hunter", reply = "Sometimes, young one, and that is why I send you. But I hope you remember the watching too.", fx = { align = { light = -1 } } },
@@ -238,7 +238,7 @@ P:NPC {
     },
     j_ash = {
       big = true,
-      lines = { { id = "jas_default", text = "It will, and they have reason, for the forest is sacred to them as Mulgore is to us. But the Horde needs the timber and the game, and the night elves would rather we starved, so we hunt there carefully, and I teach my hunters to take only what they need, even there." } },
+      lines = { { id = "jas_default", text = "They have reason, for the forest is sacred to them as Mulgore is to us. But the Horde needs the timber and the game, and the night elves would rather we starved, so we hunt there carefully, and I teach my hunters to take only what they need, even there." } },
       choices = {
         { text = "Their forest is theirs. We should hunt elsewhere.", next = "hunter", reply = "There are tauren who say the same, and I respect them. But the Horde must eat, young one, and the Barrens are not enough.", fx = { align = { order = -1 } } },
         { text = "The Horde must eat. We hunt where we must.", next = "hunter", reply = "So we do, and quietly, and with thanks. Remember that the elves are watching, and so is the Earth Mother.", fx = { align = { order = 1 } } },
@@ -565,17 +565,17 @@ P:NPC {
       },
       choices = {
         { text = "Ending a fight fast is the only victory that matters.", next = "BACK", reply = "That's Shattered Hand talk, and they had a point. I'll write it down, though I'd still not want to meet you in a dark camp.", fx = { align = { honor = -1 } } },
-        { text = "I'd still rather win it to their faces.", next = "BACK", reply = "More warrior than rogue at heart, and that's rarer than you'd think. I'll note it, and I'll keep an eye on your hands all the same.", fx = { align = { honor = 1 } } },
+        { text = "I'd still rather win it to their faces.", next = "BACK", reply = "More warrior than rogue at heart, and that's rarer than you'd think. I'll note it, and I'll keep an eye on your hands anyway.", fx = { align = { honor = 1 } } },
         { text = "What have you learned so far out here?", next = "learned" },
       },
     },
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "I will, and gladly, because a mage's staff tells me more than a rack of swords. The wood is soft and the grip is worn where you rest on it, which means you lean on it to think and never mean to swing it, and that's the most honest weapon I've seen this week." },
+        { id = "xmage_default", text = "Gladly, because a mage's staff tells me more than a rack of swords. The wood is soft and the grip is worn where you rest on it, which means you lean on it to think and never mean to swing it, and that's the most honest weapon I've seen this week." },
       },
       choices = {
-        { text = "A mage needn't swing anything. Clever spells win wars.", next = "BACK", reply = "Clever spells, maybe, but I've buried clever mages who ran out of mana. Keep a dagger in your belt, just in case, and don't tell the Kirin Tor I said so.", fx = { align = { honor = -1 } } },
+        { text = "A mage needn't swing anything. Clever spells win wars.", next = "BACK", reply = "Clever spells, maybe, but I've buried clever mages who ran out of mana. Keep a dagger in your belt, just in case, and not a word of it to the Kirin Tor.", fx = { align = { honor = -1 } } },
         { text = "I'd swing it if I had to, face to face.", next = "BACK", reply = "*chuckles* That staff would break on the first swing, and you'd learn something from the splinters. I'll still write it down, because I like an honest answer.", fx = { align = { honor = 1 } } },
         { text = "What have you learned on your travels?", next = "learned" },
       },
@@ -640,7 +640,7 @@ P:NPC {
       },
     },
     w5_pages2 = {
-      lines = { { id = "w5_pages2_l", text = "Last moon they asked how the tauren arm themselves, and whether a kodo can be taught to charge a wall. I am an orc writing down the habits of our allies for the Warchief, and I know how that sounds. I write it all the same." } },
+      lines = { { id = "w5_pages2_l", text = "Last moon they asked how the tauren arm themselves, and whether a kodo can be taught to charge a wall. I am an orc writing down the habits of our allies for the Warchief, and I know how that sounds. I write it regardless." } },
       choices = {
         { text = "A wise chieftain knows his friends' weapons as well as his foes'.", next = "BACK", reply = "I tell myself the same when the braves catch me measuring their spears.", fx = { align = { order = 1 } } },
         { text = "Some things between allies should stay unwritten.", next = "BACK", reply = "Perhaps. But a thing unwritten is a thing forgotten, and the Horde has forgotten too much already.", fx = { align = { order = -1 } } },

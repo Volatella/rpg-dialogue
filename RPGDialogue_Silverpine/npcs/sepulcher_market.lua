@@ -175,7 +175,7 @@ P:NPC {
       },
     },
     worgen = {
-      lines = { { id = "w_default", text = "No, and don't ask me twice. Whatever they are now, they were men once, and I'll not sew a man's skin into a coat, whatever the apothecaries think of my squeamishness." } },
+      lines = { { id = "w_default", text = "Never. Don't ask me twice. Whatever they are now, they were men once, and I'll not sew a man's skin into a coat, whatever the apothecaries think of my squeamishness." } },
       choices = {
         { text = "Why not, if they're only beasts now?", next = "worgen_stance" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -368,7 +368,7 @@ P:NPC {
     third = "{name} met Sebastian Meloche, the Sepulcher's armorer.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you, and hardly a dent on you this time. I'm almost disappointed, but come in all the same." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you, and hardly a dent on you this time. I'm almost disappointed. Come in, though." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again, and dented again, I expect. Put it on the bench and keep your opinions about my work to yourself." },
     { id = "g_default", text = "Mind the anvil, and mind the hammer, and while you're at it mind me. What do you need?" },
     { id = "g_plate", when = { class = { "WARRIOR", "PALADIN" } }, text = "Plate on your back, good. Now come here and let me see what you've done to it." },
@@ -675,7 +675,7 @@ P:NPC {
       },
       choices = {
         { text = "What will become of her?", next = "w3_become" },
-        { text = "She knows you now.", next = "BACK", reply = "She does, and she lets me feed her by hand. I don't think she's given up waiting, mind; she's only decided to wait sitting down." },
+        { text = "She knows you now.", next = "BACK", reply = "She lets me feed her by hand now. I don't think she's given up waiting, mind; she's only decided to wait sitting down." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

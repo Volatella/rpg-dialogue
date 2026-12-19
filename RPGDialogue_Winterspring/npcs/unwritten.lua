@@ -135,7 +135,7 @@ P:NPC {
     },
     yname = {
       lines = {
-        { id = "yyname_d", text = "I did, and it was a beautiful name, sung at court. I have forgotten it. The water took it with my breath, and I have spent ten thousand years trying to remember the sound." },
+        { id = "yyname_d", text = "Once. It was a beautiful name, sung at court. I have forgotten it. The water took it with my breath, and I have spent ten thousand years trying to remember the sound." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -624,7 +624,7 @@ P:NPC {
     third = "{name} spoke with a Priestess of Elune in the snows of Winterspring.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Elune's light on you, friend. The moon shines kindly on you, and so do I." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Elune's light on you, friend. The moon shines kindly on you, and I'll look kindly on you too." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Elune's light on you, traveller. The moon watches all, and it sees what you've done." },
     { id = "g_default", text = "Elune's light on you, traveller. Winterspring is cold, but the moon is bright here." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The moon is up. On nights like this, I can almost hear her singing over the snow." },

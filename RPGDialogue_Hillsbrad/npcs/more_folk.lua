@@ -397,7 +397,7 @@ P:NPC {
       },
       choices = {
         { text = "Did it hum a tune?", next = "w3_tune" },
-        { text = "Lydon takes everything interesting, I hear.", next = "BACK", reply = "He does, and he never brings anything back. I've started hiding the odd ones under a sack until they've gone quiet." },
+        { text = "Lydon takes everything interesting, I hear.", next = "BACK", reply = "Lydon takes the lot, and never brings anything back. I've started hiding the odd ones under a sack until they've gone quiet." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -617,7 +617,7 @@ P:NPC {
         { id = "h_again3", text = "There's no haste on my end." },
       },
       choices = {
-        { text = "A tailor should never pass off coarse linen as fine.", next = "BACK", reply = "No, and I never have, though I've been tempted when the Deathguard pay me in promises.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A tailor should never pass off coarse linen as fine.", next = "BACK", reply = "I never have, though I've been tempted when the Deathguard pay me in promises.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If they can't tell the difference, charge for silk.", next = "BACK", reply = "They can't, it's true, but I can, and I've to look at my own work every evening.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me what you know.", next = "BUSINESS" },
         { text = "Mallen Swain says you're wasted here.", next = "wasted", when = { heardLine = "hb_mallen_swain.tn2_default" } },
@@ -750,14 +750,14 @@ P:NPC {
       lines = { { id = "x7_south_l", text = "I bought my fish at the Southshore market every week for twenty years. The fishmonger's wife used to put a crab in the basket for nothing, because she said I looked too thin to be a cook." } },
       choices = {
         { text = "Is she still there?", next = "x7_south2" },
-        { text = "Southshore would shoot you now.", next = "BACK", reply = "They would, and I'd not blame them. The living have long memories, and so do I." },
+        { text = "Southshore would shoot you now.", next = "BACK", reply = "On sight, and I'd not blame them. The living have long memories, and the dead have longer." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_south2 = {
       lines = {
         { id = "x7_south2_l", text = "She is, I'm told, and so are her sons, who'd put an arrow in me on sight. I don't blame them for it. I only wonder sometimes whether she still puts crabs in other men's baskets." },
-        { id = "x7_south2_a", when = { faction = "Alliance" }, text = "She is, and you've likely walked past her stall, so you'll know she's not changed much. Her sons would put an arrow in me on sight, and I don't blame them, but I do wonder whether she still puts crabs in other men's baskets." },
+        { id = "x7_south2_a", when = { faction = "Alliance" }, text = "Still there. You've likely walked past her stall, so you'll know she's not changed much. Her sons would put an arrow in me on sight, and I don't blame them, but I do wonder whether she still puts crabs in other men's baskets." },
       },
       choices = {
         { text = "Maybe she remembers you kindly.", next = "BACK", reply = "Maybe. The dead are allowed one comforting lie, I think." },
@@ -1005,7 +1005,7 @@ P:NPC {
       lines = { { id = "a2_default", text = "I taught children their letters in this valley before the plague, and some of those children carry pikes against us now. I don't know how it sits. I pick the flower, and what's done with it is done by other hands. Is that enough to keep mine clean?" } },
       choices = {
         { text = "No. You know what it's for.", next = "BACK", reply = "I do. I've known every morning for a year, and I've gone out with the sickle regardless. Thank you for not pretending.", fx = { align = { light = 1 } } },
-        { text = "Yes. They'd do worse to us without a thought.", next = "BACK", reply = "They would, and they have. I'll take that tonight, and see if it still holds in the morning.", fx = { align = { light = -1 } } },
+        { text = "Yes. They'd do worse to us without a thought.", next = "BACK", reply = "They have done, many times. I'll take that tonight, and see if it still holds in the morning.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1650,7 +1650,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Mind the barrel, the lid's loose." },
       },
       choices = {
-        { text = "A shopkeeper shouldn't gossip about what her customers buy.", next = "BACK", reply = "No, and I don't, though you'd be amazed what a shopping list says about a person.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A shopkeeper shouldn't gossip about what her customers buy.", next = "BACK", reply = "I don't, I promise, though you'd be amazed what a shopping list says about a person.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell the magistrate who's buying travel rations. Someone's deserting.", next = "BACK", reply = "Then they've their reasons, love, and the north road's reason enough. I'll not be the one who tells.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see what you have.", next = "BUSINESS" },
         { text = "You must know everyone's business here.", next = "business" },
@@ -2082,7 +2082,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Returned, and you crossed the hall without a sound. The house is pleased with you, and so, in my measured way, am I." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You may speak, though briefly, for the house remembers your last visit and so do I." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You may speak, though briefly, for the house remembers your last visit, as do I." },
     { id = "g_1", text = "You may speak, though I would ask you to do it quietly, for this house hears everything twice." },
     { id = "g_2", when = { class = "ROGUE" }, text = "You crossed the hall on the third board from the wall, which is the one that does not creak. Either you were taught well or you were fortunate." },
     { id = "g_3", when = { metBefore = true }, text = "Again you come back, and this time you closed the door behind you without a sound this time. I noticed, and I thank you." },
@@ -3757,7 +3757,7 @@ P:NPC {
       lines = { { id = "church2_1", text = "I say the words. Whether anything hears them, I couldn't tell you. The priests in the Undercity teach that the Light abandoned us and the Shadow is our portion. They may be right. But the Light never told me so itself, and I'd want to hear it from the source." } },
       choices = {
         { text = "Keep asking. Silence isn't an answer.", next = "BACK", reply = "I've held to that. It's thin, but it holds.", fx = { trait = { kind = 1 } } },
-        { text = "The Shadow answers. The Light never did.", next = "BACK", reply = "Then perhaps I'm a fool with a broom. I'll sweep, all the same." },
+        { text = "The Shadow answers. The Light never did.", next = "BACK", reply = "Then perhaps I'm a fool with a broom. I'll keep sweeping, for all that." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -3999,7 +3999,7 @@ P:NPC {
       lines = { { id = "x7_beasts_l", text = "They give me a wide berth, the way they would a dead thing in the road. The deer go round me by fifty paces, and a fox I watched for a whole week never once stopped looking at me sideways." } },
       choices = {
         { text = "Does that trouble a trapper?", next = "x7_beasts2" },
-        { text = "Animals know what's natural.", next = "BACK", reply = "They do, and I've learned to make use of it. They're the best sentries I have." },
+        { text = "Animals know what's natural.", next = "BACK", reply = "Better than we do. I've learned to make use of it. They're the best sentries I have." },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -4029,7 +4029,7 @@ P:NPC {
     },
     x7_bow2_g = {
       lines = {
-        { id = "x7_bow2_h", when = { class = "HUNTER" }, text = "It is, and you'll know the rest: be where they'll be, before they think to look. A long shot is a guess, and I've no more patience for guesses than the deer have." },
+        { id = "x7_bow2_h", when = { class = "HUNTER" }, text = "Honest enough. Then you'll know the rest: be where they'll be, before they think to look. A long shot is a guess, and I've no more patience for guesses than the deer have." },
       },
       choices = {
         { text = "Patience over distance. I'll remember.", next = "BACK" },

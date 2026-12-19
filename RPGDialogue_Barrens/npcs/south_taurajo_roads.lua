@@ -216,7 +216,7 @@ P:NPC {
       },
     },
     pendant = {
-      lines = { { id = "pe_default", text = "She did, and I wore it under my armour where nobody could see it, so the quilboar never found it; they only took what shone. It's dirty now, caked in Barrens mud, but it's the only thing I've got left that's hers." } },
+      lines = { { id = "pe_default", text = "I wore it under my armour where nobody could see it, so the quilboar never found it; they only took what shone. It's dirty now, caked in Barrens mud, but it's the only thing I've got left that's hers." } },
       choices = { { text = "I have another question for you, Dogran.", next = "BACK" } },
     },
     raid = {
@@ -265,7 +265,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "razorfen" } } } },
     },
     watch = {
-      lines = { { id = "wa_default", text = "I have, and I've made what use of it I can. Two guards on this hut, changed at dusk and again at moonrise. The geomancers sleep in the far hut and wake slow. If Logmar ever gets his reinforcements, tell him to come at moonrise, from the east, with the wind." } },
+      lines = { { id = "wa_default", text = "Every hour of them, and I've made what use of it I can. Two guards on this hut, changed at dusk and again at moonrise. The geomancers sleep in the far hut and wake slow. If Logmar ever gets his reinforcements, tell him to come at moonrise, from the east, with the wind." } },
       choices = { { text = "I'll carry that to him. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     healer = {
@@ -380,7 +380,7 @@ P:NPC {
       big = true,
       lines = { { id = "ta_default", text = "I walked into their camp with my hands open and asked them to leave the burial hills alone, and their prospector laughed and offered to sell me a map of my own land. That was the last time I walked in with my hands open." } },
       choices = {
-        { text = "Then they've earned what comes. Drive them out.", next = "BACK", reply = "They have, and the spirits of my ancestors will not rest until the hills are quiet again. Walk with me in this, and the dwarves will learn what the Earth Mother's anger looks like.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then they've earned what comes. Drive them out.", next = "BACK", reply = "The spirits of my ancestors will not rest until the hills are quiet again. Walk with me in this, and the dwarves will learn what the Earth Mother's anger looks like.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Try once more, with the Horde behind you.", next = "BACK", reply = "The Horde stands behind me already, and the dwarves still laughed. I respect a peaceful heart, young one, but some ground has been walked over too many times to forgive.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

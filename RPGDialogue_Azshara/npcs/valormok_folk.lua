@@ -185,7 +185,7 @@ P:NPC {
       lines = { { id = "gj_default", text = "Jediga thanks nobody for anything, so I'm in good company. She can drink all she likes when she's back in Orgrimmar, and from what she says, that's all she ever thinks about." } },
       choices = {
         { text = "You're right. Sober camps survive.", next = "BACK", reply = "The ones who live long enough will drink in Orgrimmar. Glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Warriors have earned a drink.", next = "BACK", reply = "They have, and they'll get it, back home. Not here, not while the naga watch the shore.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Warriors have earned a drink.", next = "BACK", reply = "They'll get it, back home. Not here, not while the naga watch the shore.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -276,7 +276,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I blame the elf who did it, but I watch every mage the same way now. You're Horde, so I'll sell to you, but don't expect me to turn my back while you're casting." } },
       choices = {
-        { text = "I understand. Rimtori will answer for it.", next = "BACK", reply = "She will, and every orc in this camp will see to it. Glad you understand.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I understand. Rimtori will answer for it.", next = "BACK", reply = "Every orc in this camp will see to it. Glad you understand.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Your fear makes you weak, smith.", next = "BACK", reply = "Maybe, but I'm alive, and the ones who trusted her aren't. Weak and alive suits me fine.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll take a dagger.", next = "BACK" },
       },
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Arrows, tauren. That's how the elves in these woods speak for the forest, and they've been picking off orcs ever since that mage led us out here and turned on us. I'd sooner give you something sharp than hear you defend them." } },
       choices = {
         { text = "Not every elf betrayed you. Judge the mage, not her kind.", next = "BACK", reply = "Maybe not, tauren, but they all walk the same woods. I'll judge the mage first and the rest after.", fx = { align = { light = 1 } } },
-        { text = "They chose their side. Sharpen the axes, Gruul.", next = "BACK", reply = "They did, and the axes are always sharp. Lok'tar, tauren.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "They chose their side. Sharpen the axes, Gruul.", next = "BACK", reply = "The axes are always sharp. Lok'tar, tauren.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this another way, Gruul.", next = "BACK" },
       },
     },

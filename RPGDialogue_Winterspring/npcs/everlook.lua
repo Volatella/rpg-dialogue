@@ -86,7 +86,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Never, and I didn't mind at first, because bugs hate the cold even more than I do! But now there's the beetle, and the furbolgs gone mean out past the springs, and the wind howls so loud at night I swear it's saying something. You'd know better than me whether it's angry, wouldn't you?" } },
+      lines = { { id = "xhsham_default", text = "Not once! I didn't mind at first, because bugs hate the cold even more than I do! But now there's the beetle, and the furbolgs gone mean out past the springs, and the wind howls so loud at night I swear it's saying something. You'd know better than me whether it's angry, wouldn't you?" } },
       choices = {
         { text = "I'll speak to the wind for you. That's what I'm for.", next = "BACK", reply = "Oh, would you, sugar? Tell it to blow somewhere else for a week, and tell it I've been very good, and maybe mention the beetle while you're at it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "For a hot bowl of soup, I'll tell it anything you like.", next = "BACK", reply = "Ha! You're a cheeky one, sugar, but I like you, and I'll ladle you the thick part from the bottom of the pot. Tell the wind I said hello.", fx = { align = { honor = -1 } } },
@@ -127,7 +127,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Mostly I see priests when somebody's come down off the mountain half frozen and the Light's the only thing keeping them breathing. So I keep the back room warm for that, and I keep the soup on, and I don't ask what they were doing up there." } },
       choices = {
-        { text = "That's good work, Vizzie. A warm room saves lives.", next = "BACK", reply = "Aw, sugar, it's the priests who do the hard part, I just keep the coals going. Still, nobody's died in my back room yet, and I'd like to keep it that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's good work, Vizzie. A warm room saves lives.", next = "BACK", reply = "Aw, sugar, it's the priests who do the hard part, I just keep the coals going. Still, nobody's died in my back room yet, and I'm not about to start a tally now.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Anyone who climbs Winterspring unprepared has earned their frostbite.", next = "BACK", reply = "Oh, that's a hard thing to say, sugar, and you wouldn't say it if you'd seen them come in. Nobody earns frostbite, they just get unlucky with the weather.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -443,7 +443,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "I can, and Legacki laughed at me, and you don't laugh at an engineer unless you want a furry metal monster waiting by your door. Magic's all very well, but nothing beats a good gear train when you want to scare someone properly." } },
       choices = {
-        { text = "Engineering beats magic for a good prank, I'll grant you.", next = "BACK", reply = "Ha! I'll write that down, because no mage has ever said it to me before. A fireball's over in a second, but a mechanical yeti haunts you for a week.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Engineering beats magic for a good prank, I'll grant you.", next = "BACK", reply = "Ha! I'll write that down, because no mage has ever said it to me before. A fireball's over in a second, but a mechanical yeti haunts you all winter.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Scaring people isn't much of a goal for a craftsman.", next = "BACK", reply = "Not much of a goal? It's the best goal! The whole world's gone grey since the Scourge came, and if I can't make somebody laugh, what was all that engineering for?", fx = { align = { order = 1 } } },
         { text = "I'll keep my sparks to myself.", next = "BACK" },
       },
@@ -558,7 +558,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Always build an off switch, then hide it somewhere you'll remember." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "The gnomes lost their whole city to their own machines, and I just want to frighten a few people, on a small, responsible scale." } },
     everlook = { { id = "tp_everlook", text = "Everlook's the perfect place for an inventor, because nobody comes up here to tell you not to build things. Well, Legacki does, but she doesn't count." } },
-    dalaran = { { id = "tp_dalaran", text = "Dalaran's mages build everything with magic and nothing with gears, which I think is very lazy of them. I'd love a look at their workshops all the same." } },
+    dalaran = { { id = "tp_dalaran", text = "Dalaran's mages build everything with magic and nothing with gears, which I think is very lazy of them. Not that I'd turn down a look at their workshops." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Darkmoon Faire has the best mechanical wonders in the world, and I'm going to have something on display there one day. It'll be furry, and someone will scream." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are big and furry and very polite, and they'd make a wonderful test subject for my latest work. They said no, rather firmly." } },
     _none = { { id = "tp_none", text = "Can't say I have, but does it have gears? If it has gears, I can probably make it louder by at least a third." } },
@@ -620,7 +620,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r3 = {
-      lines = { { id = "op_r3_default", text = "Some are, and the Dawn takes them in when they come to their senses. More come every season than you'd guess." } },
+      lines = { { id = "op_r3_default", text = "The Dawn takes them in when they come to their senses. More come every season than you'd guess." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r4 = {

@@ -53,7 +53,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I went in alone and quiet, which is fine for a rogue an' daft for a dwarf. If I'd had a warrior at my back, makin' noise at the front door, I'd have walked out the back with Gazin an' all." } },
       choices = {
         { text = "Next time, call for help before you go in.", next = "BACK", reply = "Aye, I've learned that lesson the hard way. Dead's a terrible teacher, but a memorable one.", fx = { align = { order = 1 } } },
-        { text = "Alone was brave, Henze. That counts for something.", next = "BACK", reply = "Brave an' daft are close cousins, an' I've met them both. Kind of ye tae say so all the same.", fx = { align = { order = -1 } } },
+        { text = "Alone was brave, Henze. That counts for something.", next = "BACK", reply = "Brave an' daft are close cousins, an' I've met them both. Kind o' ye tae say so, for all that.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -101,7 +101,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Is that a paladin? Ah, now, I said I'd bring one next time, an' here ye are, a mite late but welcome all the same." },
+        { id = "h_apaladin", when = { class = "PALADIN" }, text = "Is that a paladin? Ah, now, I said I'd bring one next time, an' here ye are, a mite late but no less welcome." },
         { id = "h_default", text = "Henze Faulk. Gazin an' me were watchin' the Defias for the king's advisors, an' when they near enough caught Gazin, I went in after him, an' they caught me properly." },
         { id = "h_after", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Symbol of Life"), days = 3 } },
           text = "I was dead, I know I was: cold an' quiet an' nothin'. Then there was you, an' a light, an' a terrible taste in my mouth, so thank ye, an' I mean it." },

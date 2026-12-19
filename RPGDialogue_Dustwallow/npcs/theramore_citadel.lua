@@ -360,7 +360,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "Gnomish engineer, accidental smith, and the man the harbor crane forgot.", next = "how" } },
     gnomeregan = { { id = "tp_gnomer", text = "I'd rather not talk about it, if that's all the same, because I had friends there." } },
     theramore = { { id = "tp_b_theramore", text = "It's a brave little city built on the worst ground in Kalimdor. As an engineer I disapprove, and as a resident I'm rather proud of it." } },
-    jaina = { { id = "tp_b_jaina", text = "The Lady reads every work order herself, you know. She once sent one back with a correction to my arithmetic, and she was right, which stung for a week." } },
+    jaina = { { id = "tp_b_jaina", text = "The Lady reads every work order herself, you know. She once sent one back with a correction to my arithmetic, and she was right, which stung for days." } },
     _none = { { id = "tp_none", text = "No idea! But if it has moving parts, bring it here and I'll find out." } },
   },
 }

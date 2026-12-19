@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "xlo_default", text = "You weren't meant to know that, friend, and I'll ask you not to tell the crew either, since they're nervous enough with orcs across the water. Every stone on this bridge I've laid true and clean, and that's how it'll stay." } },
       choices = {
         { text = "Clean stone is good stone. I'll leave it be.", next = "BACK", reply = "I'll sleep better for hearing it. Thirty years of clean stone, and I'd like to make it thirty-one.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A cursed stone or two would keep the orcs off.", next = "BACK", reply = "They would, and they'd keep my crew off as well, I'd wager. Clean stone, friend, or none at all.", fx = { align = { light = -1 } } },
+        { text = "A cursed stone or two would keep the orcs off.", next = "BACK", reply = "They'd keep my crew off as well, I'd wager. Clean stone, friend, or none at all.", fx = { align = { light = -1 } } },
         { text = "Who's on the crew?", next = "crew" },
       },
     },

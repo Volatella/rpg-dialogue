@@ -130,7 +130,7 @@ P:NPC {
       },
     },
     tower2 = {
-      lines = { { id = "tw2_default", text = "I did, and I was awake that night, which makes it worse. The thing came up the outside of the tower like a lizard up a wall and went out the window before I'd got my axe. Thork says I did nothing wrong, and I don't believe him." } },
+      lines = { { id = "tw2_default", text = "On top of it, and I was awake that night, which makes it worse. The thing came up the outside of the tower like a lizard up a wall and went out the window before I'd got my axe. Thork says I did nothing wrong, and I don't believe him." } },
       choices = { { text = "Thork's probably right. Something else.", next = "BACK" } },
     },
     grounds = {

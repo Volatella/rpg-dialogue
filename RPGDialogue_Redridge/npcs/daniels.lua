@@ -317,7 +317,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Twice a week, lately, and every time it's gnolls on the south road or orcs on the far shore. The guards do their best, but half of them are farm boys, and they'd stand a little taller with a real warrior beside them." } },
       choices = {
         { text = "I'll answer the bell while I'm here.", next = "BACK", reply = "Ta, love, the guards will be glad of you. The bell's on the corner post, you'll hear it.", fx = { align = { honor = 1 } } },
-        { text = "I paid for a room, Brianna. The guards can answer it.", next = "BACK", reply = "You did, and I'll not argue with a paying guest. I'll send the stable boy to bang on the guardhouse door instead.", fx = { align = { honor = -1 } } },
+        { text = "I paid for a room, Brianna. The guards can answer it.", next = "BACK", reply = "Fair enough. I'll not argue with a paying guest. I'll send the stable boy to bang on the guardhouse door instead.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Brianna.", next = "BACK" },
       },
     },

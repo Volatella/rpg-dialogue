@@ -172,7 +172,7 @@ P:NPC {
         { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A tauren druid, in Tirisfal. The Crusade calls us unnatural, and I expect they'll call you the same, in between the arrows." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Hunter, listen. The Crusade's scouts creep through the woods north of Brill, and I would rather they were tracked than merely counted." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, then. The Crusade burns priests of every kind but their own, so you'll be high on their lists, and I'd sooner you were high on mine." },
-        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Scarlet", min = 40 } }, text = "The Scarlet patrols near Brill have grown thin and nervous, and my Deathguards tell me you're the reason. The Dark Lady values that kind of work, and so do I." },
+        { id = "h_kills", tags = { "news" }, when = { killed = { name = "Scarlet", min = 40 } }, text = "The Scarlet patrols near Brill have grown thin and nervous, and my Deathguards tell me you're the reason. The Dark Lady values that kind of work, and I value it no less." },
         { id = "h_cl_sm", tags = { "news" }, when = { cleared = "Scarlet Monastery", faction = "Horde" },
           text = "The Monastery's leaders are dead, and my Deathguards report Scarlet patrols on the north road wandering without orders. That is your doing, I'm told, and it is good work." },
       },
@@ -267,7 +267,7 @@ P:NPC {
     },
     ne_zygand_knew = {
       lines = {
-        { id = "nk_default", text = "Perhaps not, and perhaps a prophet did come to King Terenas and tell him to flee west, and the king had him turned out of court. I know that story as well as you do, and I also know where I was standing when the plague came to Brill." },
+        { id = "nk_default", text = "Maybe they didn't. And maybe a prophet did come to King Terenas and tell him to flee west, and the king had him turned out of court. I know that story as well as you do, and I also know where I was standing when the plague came to Brill." },
       },
       choices = {
         { text = "Blame the Lich King, Executor, and leave the elves be.", next = "BACK",
@@ -646,7 +646,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "The same thing that happened to everything else, I'm afraid: the plague got into the roots, and the trees came up grey. The Deathguard cut half of it for palisades and the apothecaries asked for the rest, so the deeds are worth rather less than the paper." } },
       choices = {
         { text = "Let me tend what's left. Something may still grow there.", next = "BACK", reply = "Tend it, then, with my blessing, though I'll warn you the deed's a mess. If anything green comes up, I'll put it in the accounts.", fx = { align = { light = 1 } } },
-        { text = "The palisades were the better use. The town comes first.", next = "BACK", reply = "They were, and I'm glad someone sees it that way. Trees are lovely, but palisades keep the Scourge out.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "The palisades were the better use. The town comes first.", next = "BACK", reply = "Exactly, and I'm glad someone sees it that way. Trees are lovely, but palisades keep the Scourge out.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -733,7 +733,7 @@ P:NPC {
     op_new_plague = {
       big = true,
       lines = {
-        { id = "opnp_default", text = "Some do, and they look at my bottles the way they used to look at the grain carts out of Andorhal. You've gathered half my reagents yourself, though, so I'm curious: should the Society be making this plague at all?" },
+        { id = "opnp_default", text = "The wiser ones do. They look at my bottles the way they used to look at the grain carts out of Andorhal. You've gathered half my reagents yourself, though, so I'm curious: should the Society be making this plague at all?" },
       },
       choices = {
         { text = "No. We of all people know what a plague does.", next = "op_new_plague_r1", fx = { affinity = -1, align = { light = 1 }, opinion = { new_plague = "wrong" } } },
@@ -743,7 +743,7 @@ P:NPC {
       },
     },
     op_new_plague_r1 = {
-      lines = { { id = "opnp_r1", text = "We do, and that's why we're the only ones who could make it properly. I'll note your concern, and then I'll go on working." } },
+      lines = { { id = "opnp_r1", text = "That's why we're the only ones who could make it properly. I'll note your concern, and then I'll go on working." } },
       choices = { { text = "Can we turn to something else, Apothecary?", next = "BACK" } },
     },
     op_new_plague_r2 = {
@@ -812,7 +812,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "o_npkeen", tags = { "news" }, when = { opinion = { topic = "new_plague", stance = "necessary" } }, text = "Ah, the one who wants the plague finished yesterday! The Apothecarium has a long memory for its friends, and so do I." },
+        { id = "o_npkeen", tags = { "news" }, when = { opinion = { topic = "new_plague", stance = "necessary" } }, text = "Ah, the one who wants the plague finished yesterday! The Apothecarium has a long memory for its friends, and mine is longer still." },
         { id = "h_default", key = true,
           text = "Apothecary Johaan, of the Royal Apothecary Society. Our work here matters more than you'd guess from the smell." },
         { id = "h_plague", tags = { "news" }, when = { questActive = TODO_QUEST("A New Plague") },
@@ -1070,7 +1070,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "Wild, and thorny, and full of crows, if you please. They kept that orchard better than they ever kept us mill hands, and I stood guard over it the night the Scourge came, while Gregor locked the manor door behind him." } },
       choices = {
-        { text = "I'll leave the trees be. They never wronged you.", next = "BACK", reply = "They didn't, and I'm glad you see it. Some nights I fancy I can still smell the apples, though I know I can't.", fx = { align = { honor = 1 } } },
+        { text = "I'll leave the trees be. They never wronged you.", next = "BACK", reply = "Never once, and I'm glad you see it. Some nights I fancy I can still smell the apples, though I know I can't.", fx = { align = { honor = 1 } } },
         { text = "Brambles it is, then. Let the manor choke on them.", next = "BACK", reply = "Let it choke, then, and let Gregor feel every thorn of it. That's a fine thought to sleep on.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1245,7 +1245,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "That's kind of you, though the trouble on my old farm comes on six legs, beetles mostly, and they don't fear an axe. Still, a warrior standing at the fence does wonders for my nerves." } },
       choices = {
         { text = "Then I'll stand there a while, for your nerves.", next = "BACK", reply = "That's very good of you, dear, and the beetles will think twice with you standing there. I'll bring you a cup of tea, though I can't promise it's hot.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll clear the beetles if the work's worth my time.", next = "BACK", reply = "It's worth exactly what Brill can pay, which isn't much, but the beetles aren't fussy about pay. I'd be very grateful all the same.", fx = { align = { honor = -1 } } },
+        { text = "I'll clear the beetles if the work's worth my time.", next = "BACK", reply = "It's worth exactly what Brill can pay, which isn't much, but the beetles aren't fussy about pay. I'd be very grateful for the help.", fx = { align = { honor = -1 } } },
       },
     },
     miss = {
@@ -1259,7 +1259,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Would you? Only a little, dear, by the hearth where nobody will mind. I won't feel it, I expect, but I'd like to see the frost creep over my teacup, and I'd like to pretend for a moment." } },
       choices = {
         { text = "I'll call it gently. Pretending is no sin.", next = "BACK", reply = "Gently, yes, dear, and I'll watch every bit of it. Pretending is all some of us have left.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "It won't help, Gretchen. Better to let the cold go.", next = "BACK", reply = "Perhaps, but I've let go of so much already. I'd like to keep just one small thing, if you don't mind.", fx = { align = { light = -1 } } },
+        { text = "It won't help, Gretchen. Better to let the cold go.", next = "BACK", reply = "You may be right. I've let go of so much already, though. I'd like to keep just one small thing, if you don't mind.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1349,7 +1349,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_maggot = {
-      lines = { { id = "dd_maggot_default", text = "They were, and you'd think it was a wedding. Half the folk in that graveyard were somebody's mother before the plague, and the gnolls were dragging them off like mutton, so to Brill you did a kindness, not a chore." } },
+      lines = { { id = "dd_maggot_default", text = "You'd think it was a wedding. Half the folk in that graveyard were somebody's mother before the plague, and the gnolls were dragging them off like mutton, so to Brill you did a kindness, not a chore." } },
       choices = {
         { text = "The dead deserve their rest, whatever they are now.", next = "BACK", reply = "A soft thing to say in Brill, love, and I'll not tell anyone you said it. Come back when you want a quiet corner.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I did it for Zygand's bounty. Kindness didn't come into it.", next = "BACK", reply = "Well, the gravediggers needn't know that, and I won't spoil their evening by telling them. Coin's honest enough, I suppose.", fx = { align = { light = -1 } } },
@@ -1426,7 +1426,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "More often than they ask for drinks, though they never call it praying. They sit at the bar and tell me who they lost, and I listen, which is what I'd want a priest to do, and I'll leave the shadows and the Light to you." } },
       choices = {
         { text = "Listening is holy work, Renee. You do it well.", next = "BACK", reply = "That's kind, love, though I'm only doing what any good barkeep would do. The dead have a lot of talking to catch up on.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Grief keeps them weak. They should let it go.", next = "BACK", reply = "Perhaps, but they'll do it here first, over a drink, and I'd rather they did it in company than alone in the dark. Grief doesn't keep forever.", fx = { align = { light = -1 } } },
+        { text = "Grief keeps them weak. They should let it go.", next = "BACK", reply = "In time, love. They'll do it here first, over a drink, and I'd rather they did it in company than alone in the dark. Grief doesn't keep forever.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

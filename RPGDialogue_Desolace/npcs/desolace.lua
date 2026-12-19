@@ -103,7 +103,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "The alternative is to stand here with a handful of soldiers and wait for the clans to notice us. The Kolkar and the Magram and the Gelkis hate each other more than they hate us, and I mean to keep it that way." } },
+      lines = { { id = "dq_default", text = "The alternative is to stand here with a handful of soldiers and wait for the clans to notice us. The Kolkar and the Magram and the Gelkis hate each other more than they hate us, and I'll do all I can to keep them at each other's throats." } },
       choices = {
         { text = "There's no honor in playing them like cards.", next = "BACK", reply = "There isn't, and I've never pretended there was, but there's a great deal of honour in bringing my men home.", fx = { align = { honor = 1 } } },
         { text = "Let them bleed each other. It saves our soldiers.", next = "BACK", reply = "That's my thinking exactly, and I'll sleep easier knowing someone else sees the arithmetic of it.", fx = { align = { honor = -1 } } },
@@ -200,7 +200,7 @@ P:NPC {
       },
       choices = {
         { text = "Clever.", next = "BACK", reply = "Clever enough to keep my men alive this long, which is the only kind of clever that matters out here.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Turning them on each other is a coward's way to win.", next = "BACK", reply = "Maybe so, but the cowards are still breathing on my ridge, and the brave ones are buried in the pass.", fx = { align = { honor = 1 } } },
+        { text = "Turning them on each other is a coward's way to win.", next = "BACK", reply = "Call it what you like. The cowards are still breathing on my ridge, and the brave ones are buried in the pass.", fx = { align = { honor = 1 } } },
         { text = "And when they find out?", next = "clans_after" },
       },
     },
@@ -541,7 +541,7 @@ P:NPC {
       },
       choices = {
         { text = "The Circle should guard Maraudon now, so nothing takes her place.", next = "BACK", reply = "Agreed, and I have already asked Moonglade to send keepers, though they are slow to answer.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let the place be. The Circle can't wall off every cave.", next = "BACK", reply = "Perhaps not, but this one held a princess of the earth, and I would not leave it empty for long.", fx = { align = { order = -1 } } },
+        { text = "Let the place be. The Circle can't wall off every cave.", next = "BACK", reply = "This one held a princess of the earth, and I would not leave it empty for long.", fx = { align = { order = -1 } } },
         { text = "What becomes of the centaur, now that she's gone?", next = "xcl_mara2" },
       },
     },
@@ -741,7 +741,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "Soul shards I'll not touch, an' I'll thank ye not to leave any lyin' about, but I've candles, chalk an' good thick string, which is more than ye'll find down in the valley. The Burning Blade at Thunder Axe have their own suppliers, an' I'd like to keep it that way." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Soul shards I'll not touch, an' I'll thank ye to keep yer demon from pokin' at my shelves, for it's had its nose in the candles twice already. I've chalk an' good thick string besides, but the Burning Blade at Thunder Axe have their own suppliers, an' I'd like to keep it that way." } },
+      lines = { { id = "xlock_default", text = "Soul shards I'll not touch, an' I'll thank ye not to leave any lyin' about, but I've candles, chalk an' good thick string, which is more than ye'll find down in the valley. The Burning Blade at Thunder Axe have their own suppliers, an' I'd like to keep it that way." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Soul shards I'll not touch, an' I'll thank ye to keep yer demon from pokin' at my shelves, for it's had its nose in the candles twice already. I've chalk an' good thick string besides, but the Burning Blade at Thunder Axe have their own suppliers, an' I'm happy tae leave them to it." } },
       choices = {
         { text = "I'll buy honestly and keep my business tidy.", next = "BACK", reply = "That's all I ask, an' I'll throw in an extra candle for the courtesy.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My business is mine. Sell me the chalk and ask nothing.", next = "BACK", reply = "Suit yerself, friend, but I'll still be watchin' for soul shards, an' I'll not be shy about askin' then.", fx = { align = { order = -1 } } },
@@ -1208,7 +1208,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Twice, on the worst storm nights, when the wind came up from the Kodo Graveyard and filled the chimney with grit. I sat everyone round a single lamp and told stories until morning, and I'd choose that over any spell, though I'm glad to see a mage all the same." } },
+      lines = { { id = "xmage_default", text = "Twice, on the worst storm nights, when the wind came up from the Kodo Graveyard and filled the chimney with grit. I sat everyone round a single lamp and told stories until morning, and I'd choose that over any spell, though I'm glad to see a mage, mind you." } },
       choices = {
         { text = "A good story warms better than any fire I could conjure.", next = "BACK", reply = "The guests seemed to agree, because not one of them complained about the cold.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Next storm, let a mage keep the hearth lit. Power is for using.", next = "BACK", reply = "Perhaps next time I will ask, and perhaps you will be here, and the stories will be warmer for it.", fx = { align = { light = -1 } } },
@@ -1263,7 +1263,7 @@ P:NPC {
         { id = "h_night", key = true, when = { timeOfDay = "night" }, text = "The centaur drums carry a long way at night. You stop hearing them after a week, though I haven't stopped yet." },
         { id = "h_druidcl", when = { class = "DRUID" },
           text = "A druid, come down to Desolace. Most of your kind take one look at the dust and go straight back to Feralas, and I can't say I blame them." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Walk as softly as you like, but my floorboards have learned every trick, and they'll tell me if you come down for a midnight snack. Sit, and I'll bring you something all the same." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "Walk as softly as you like, but my floorboards have learned every trick, and they'll tell me if you come down for a midnight snack. Sit, and I'll bring you something anyway." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "Ah, a mage, by the look of you. Could you warm the hearth a little? I'm only joking, though the dust does make the fire sulk, and I'd not say no." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin of the Silver Hand, at the edge of Desolace. Sit, and let me feed you before you go down, because I've seen what that dust does to armour, and to the people inside it." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You're welcome at my hearth like anyone else, but leave whatever follows you outside, please. The soldiers here have seen what the Burning Blade do with theirs." },
@@ -1370,7 +1370,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hunt the cultists, but satyrs who keep away can live.", next = "BACK", reply = "Agreed. My quarrel is with the Blade, and the satyrs who stay in their hills are not my concern today.", fx = { align = { honor = 1 } } },
-        { text = "Every satyr dies. They chose their company.", next = "BACK", reply = "They did, and I'll not argue, but finish the Blade first and the satyrs after.", fx = { align = { honor = -1 } } },
+        { text = "Every satyr dies. They chose their company.", next = "BACK", reply = "I'll not argue. Finish the Blade first and the satyrs after.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1596,7 +1596,7 @@ P:NPC {
     },
     taint_admit = {
       lines = {
-        { id = "tad_default", text = "Some do, and the Sentinels in Ashenvale kill satyrs with more hate than they spend on us, which tells me they know whose children those satyrs are. The rest pretend the Highborne never happened and call every orc a demon's dog." },
+        { id = "tad_default", text = "A few. The Sentinels in Ashenvale kill satyrs with more hate than they spend on us, which tells me they know whose children those satyrs are. The rest pretend the Highborne never happened and call every orc a demon's dog." },
       },
       choices = {
         { text = "Then we share an enemy with them. That's worth something.", next = "BACK", reply = "It was worth a truce at Hyjal, once. It hasn't been worth one since, but I'll grant you it's a better start than an axe.", fx = { align = { honor = 1 }, opinion = { night_elves = "mixed" } } },
@@ -1648,7 +1648,7 @@ P:NPC {
 
     warlock = {
       lines = {
-        { id = "w_default", text = "Maybe not, and Maurin is proof of it, but every one of the Blade said the same thing once. Show me with deeds, and I'll stop counting you." },
+        { id = "w_default", text = "Maurin is proof of that, but every one of the Blade said the same thing once. Show me with deeds, and I'll stop counting you." },
       },
       choices = {
         { text = "Then watch me.", next = "BACK", fx = { affinity = 1, trait = { proud = 1 } } },
@@ -1831,7 +1831,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Some do, if they stay long enough to stop listening for centaur hooves. I fought the Kolkar when I first came to Desolace, and now I fish, and I'm not sure which of the two takes more patience." } },
       choices = {
         { text = "Patience is a warrior's strength too. I'll sit awhile.", next = "BACK", reply = "Sit, then, and fish with me. We will see whose patience is greater, though I warn you, the fish have been winning.", fx = { align = { light = 1 } } },
-        { text = "A warrior who sits too long goes soft.", next = "BACK", reply = "Perhaps, but I have sat a long while, and I can still swing an axe when the centaur come.", fx = { align = { light = -1 } } },
+        { text = "A warrior who sits too long goes soft.", next = "BACK", reply = "I have sat a long while, and I can still swing an axe when the centaur come.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1879,7 +1879,7 @@ P:NPC {
       big = true,
       lines = { { id = "xlock_default", text = "Ground where nothing grows, and kodos that will not walk past the fortress walls even when I lead them by the horn. My elders say the land remembers wounds, and Desolace has more of them than any place I know, so I ask you to add no new ones." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Ground where nothing grows, and kodos that will not walk past the fortress walls, and mine are pulling at their tethers now that your servant has come close. My elders say the land remembers wounds, and Desolace has more than any place I know, so I ask you to add no new ones." } },
       choices = {
-        { text = "Their fire is a tool. I don't answer to the Legion.", next = "BACK", reply = "Perhaps not, but the land does not know that, and it will remember you all the same.", fx = { align = { light = -1 } } },
+        { text = "Their fire is a tool. I don't answer to the Legion.", next = "BACK", reply = "The land does not know that, and it will remember you all the same.", fx = { align = { light = -1 } } },
         { text = "I'll leave the land as I found it. You have my word.", next = "BACK", reply = "The land will thank you, in its slow way, which is by not getting worse.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's speak of something else, Nataka.", next = "BACK" },
       },

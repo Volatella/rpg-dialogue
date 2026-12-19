@@ -291,7 +291,7 @@ P:NPC {
     },
     count = {
       lines = {
-        { id = "count_default", text = "I had, and I do not take it as a reproach. A figure means one thing and goes on meaning it. A person may say three things in one sentence and intend a fourth. I leave people to Cazarez, who likes puzzles of that sort." },
+        { id = "count_default", text = "Gladly, and I do not take it as a reproach. A figure means one thing and goes on meaning it. A person may say three things in one sentence and intend a fourth. I leave people to Cazarez, who likes puzzles of that sort." },
       },
       choices = {
         { text = "Numbers are the more honest company.", next = "BACK", reply = "You understand me, then, which I did not expect before noon.", fx = { align = { order = 1 } } },
@@ -507,7 +507,7 @@ P:NPC {
     },
     other = {
       lines = {
-        { id = "other_default", text = "No, and they are very patient about it. Tolon believes that an auction house should be like a temple, and Golothas believes that it should be like an abacus. I think it ought to be a little like an inn. We have settled on a temple with one talkative corner." },
+        { id = "other_default", text = "Not in the least. They are very patient about it. Tolon believes that an auction house should be like a temple, and Golothas believes that it should be like an abacus. I think it ought to be a little like an inn. We have settled on a temple with one talkative corner." },
       },
       choices = {
         { text = "Every house needs one such corner. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -878,7 +878,7 @@ P:NPC {
     },
     judge = {
       lines = {
-        { id = "judge_default", text = "Always, and I am seldom wrong. A notched edge that has never been honed tells me that its owner is lazy. One honed to a razor that has never met a bone tells me they are vain. Yours has been used and cared for in fair proportion. I have no complaint to make." },
+        { id = "judge_default", text = "Everyone, and I am seldom wrong. A notched edge that has never been honed tells me that its owner is lazy. One honed to a razor that has never met a bone tells me they are vain. Yours has been used and cared for in fair proportion. I have no complaint to make." },
       },
       choices = {
         { text = "And what does your own blade say?", next = "judge2" },
@@ -924,7 +924,7 @@ P:NPC {
         { id = "w_once2_w1", when = { class = "ROGUE" }, text = "You fight from the shadows, so I suspect you argue the same way I did, only more quietly. Be careful with it." },
       },
       choices = {
-        { text = "Your captain did you a kindness.", next = "BACK", fx = { align = { order = 1 } }, reply = "She did, and I have told her so, though not graciously. I am working on graciously." },
+        { text = "Your captain did you a kindness.", next = "BACK", fx = { align = { order = 1 } }, reply = "I have told her so, though not graciously. I am working on graciously." },
         { text = "A fighter should fight her own way.", next = "BACK", fx = { align = { order = -1 } }, reply = "She should, until her way buries her. I was lucky enough to be told before it did." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1025,7 +1025,7 @@ P:NPC {
     },
     ki_bless = {
       lines = {
-        { id = "ki_bless_1", text = "I do not, but the priestesses of the Temple will, if you ask them kindly and bring an offering. I tell the outlanders that, and they go off to the Temple happier than if I had blessed the blade myself." },
+        { id = "ki_bless_1", text = "Not I. The priestesses of the Temple will, if you ask them kindly and bring an offering. I tell the outlanders that, and they go off to the Temple happier than if I had blessed the blade myself." },
       },
       choices = {
         { text = "Send them to the Temple. Sensible.", next = "BACK" },
@@ -1236,7 +1236,7 @@ P:NPC {
         { id = "glaive_default", text = "Three blades, for ten thousand years. I once said two would fly truer, and I was right, and I still am. But it has had three blades since before Zin-Azshari fell, I was told, and it would have three for ten thousand more, and I should stay with my knives." },
       },
       choices = {
-        { text = "If two blades fly truer, they should hear it.", next = "BACK", reply = "So I said, and I was younger then. I have a two-bladed one under the counter, all the same.", fx = { align = { order = -1 } } },
+        { text = "If two blades fly truer, they should hear it.", next = "BACK", reply = "So I said, and I was younger then. Still, I keep a two-bladed one under the counter.", fx = { align = { order = -1 } } },
         { text = "Some things aren't ours to improve.", next = "BACK", reply = "The Sentinel captain told me the same, a little less gently.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1378,7 +1378,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something more? Mind your fingers near the rack; the bearded ones are newly honed." },
         { id = "h_again2", text = "No question is beneath me! I am not proud." },
-        { id = "h_again3", text = "My axes are patient listeners, friend, and so am I." },
+        { id = "h_again3", text = "My axes are patient listeners, friend, and I have learned patience from them." },
       },
       choices = {
         { text = "An axe is a fine weapon for anyone.", next = "BACK", reply = "It is! You understand.", fx = { align = { honor = 1 } } },
@@ -1410,7 +1410,7 @@ P:NPC {
       },
       choices = {
         { text = "You were right. A tool is no sin by itself.", next = "BACK", reply = "So I think. It is the hand and the tree that make the difference.", fx = { align = { order = -1 } } },
-        { text = "She had a point. Symbols matter to a people.", next = "BACK", reply = "She did, and it is why I keep a quiet stall and hang no axe above the door.", fx = { align = { order = 1 } } },
+        { text = "She had a point. Symbols matter to a people.", next = "BACK", reply = "A fair one. It is why I keep a quiet stall and hang no axe above the door.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1487,7 +1487,7 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_background", text = "I sell axes on the Tradesmen's Terrace. I know how that sounds, here, and I do it all the same." } },
+    background = { { id = "tp_background", text = "I sell axes on the Tradesmen's Terrace. I know how that sounds, here, and I do it without apology." } },
     warsong = { { id = "tp_warsong", text = "I have seen the stumps in Ashenvale, and I have seen orcs fight at Hyjal. I sell axes to those who go to stop them." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "A druid inspects my edges for sap each season and finds none. We drink tea, and we do not discuss it." } },
     burning_legion = { { id = "tp_burning_legion", text = "At Hyjal the axe held the line as well as the glaive did. I remember that when the matrons frown at my stall." } },
@@ -1598,7 +1598,7 @@ P:NPC {
     },
     edge2 = {
       lines = {
-        { id = "edge2_default", text = "She does, and she led the Sentinels for ten thousand years, so nobody has ever cared to raise it with her. The custom is for the novices and those who serve in the Temple. Those who go out with the army take what the army needs. I sell to the first kind, and I pray for the second." },
+        { id = "edge2_default", text = "True enough, but she led the Sentinels for ten thousand years, so nobody has ever cared to raise it with her. The custom is for the novices and those who serve in the Temple. Those who go out with the army take what the army needs. I sell to the first kind, and I pray for the second." },
       },
       choices = {
         { text = "A custom that bends is the wiser for it.", next = "BACK", reply = "So the High Priestess has shown us, by her own example.", fx = { align = { order = -1 } } },
@@ -1743,7 +1743,7 @@ P:NPC {
       },
       choices = {
         { text = "Remembrance is a duty we owe each other.", next = "BACK", reply = "A good apprentice would say so. If only you had a steadier hand.", fx = { align = { order = 1 } } },
-        { text = "A life should speak for itself.", next = "BACK", reply = "Perhaps, but lives are quiet and wood is not.", fx = { align = { order = -1 } } },
+        { text = "A life should speak for itself.", next = "BACK", reply = "It should. But lives are quiet and wood is not.", fx = { align = { order = -1 } } },
         { text = "I'll come back when I have a story.", next = "BACK" },
       },
     },
@@ -1782,7 +1782,7 @@ P:NPC {
     },
     carve2 = {
       lines = {
-        { id = "carve2_default", text = "I did, and it is the best thing I have made. I have thought about that drop for two hundred years. It might have been a grief, or a birth, or the day the Well was lost. A staff is permitted to keep a secret from its maker, I have decided." },
+        { id = "carve2_default", text = "With these hands. It is the best thing I have made. I have thought about that drop for two hundred years. It might have been a grief, or a birth, or the day the Well was lost. A staff is permitted to keep a secret from its maker, I have decided." },
       },
       choices = {
         { text = "What would you guess, if pressed?", next = "carve3" },
@@ -1993,7 +1993,7 @@ P:NPC {
     },
     made3 = {
       lines = {
-        { id = "made3_default", text = "He does, and I learned my trade at his bench before I came up to the city. He makes the shield a child can afford to break. I make the one they buy when they have stopped breaking them. I send him a rim-strip each spring, and he sends it back with corrections." },
+        { id = "made3_default", text = "Andiss taught me too. I learned my trade at his bench before I came up to the city. He makes the shield a child can afford to break. I make the one they buy when they have stopped breaking them. I send him a rim-strip each spring, and he sends it back with corrections." },
       },
       choices = {
         { text = "Still his apprentice, then. Something else.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -2043,7 +2043,7 @@ P:NPC {
     },
     w_teach2 = {
       lines = {
-        { id = "w_teach2_default", text = "I did, and then I did not, and now I am not sure. I have stood behind a counter for a long time and sold my shields to people going where I am not. Some days that feels like wisdom, and some days it feels like hiding." },
+        { id = "w_teach2_default", text = "Once. Then I did not, and now I am not sure. I have stood behind a counter for a long time and sold my shields to people going where I am not. Some days that feels like wisdom, and some days it feels like hiding." },
         { id = "w_teach2_w1", when = { class = "WARRIOR" }, text = "You stand in the line, warrior. Tell me honestly, would you rather your shieldmaker were beside you, or safe at home making the next one?" },
       },
       choices = {
@@ -2864,7 +2864,7 @@ P:NPC {
         { id = "x5_ask2_default", text = "Then I shall be glad either way, because you thought to ask. Most people only ask me where the bank is, and I don't mind telling them, but it's nice to be asked about something else for a change." },
       },
       choices = {
-        { text = "Kindness costs nothing to give.", next = "BACK", reply = "No, and I wish more people knew it.", fx = { align = { light = 1 } } },
+        { text = "Kindness costs nothing to give.", next = "BACK", reply = "Nothing at all. I wish more people knew it.", fx = { align = { light = 1 } } },
         { text = "Don't get your hopes up.", next = "BACK", reply = "Hope is free too, dear.", fx = { align = { light = -1 } } },
         { text = "Thank you, dear. One more thing.", next = "BACK" },
       },
@@ -3471,7 +3471,7 @@ P:NPC {
     },
     cy_students = {
       lines = {
-        { id = "cy_students_1", text = "Many, and I forgive them all, for a mistake with a reagent is only a small promise broken. Denatharion's students come to me in tears when they have wasted a seed, and I give them another and tell them to be more careful." },
+        { id = "cy_students_1", text = "Dozens a week. I forgive them all, for a mistake with a reagent is only a small promise broken. Denatharion's students come to me in tears when they have wasted a seed, and I give them another and tell them to be more careful." },
       },
       choices = {
         { text = "You're a kind teacher.", next = "cy_kind" },
@@ -3746,7 +3746,7 @@ P:NPC {
       },
       choices = {
         { text = "Did they find someone else?", next = "w_worst2" },
-        { text = "That's harsh for a tabard maker.", next = "BACK", reply = "Perhaps, but a tabard tells the world what you are sworn to. I will not stitch a lie onto anyone's chest." },
+        { text = "That's harsh for a tabard maker.", next = "BACK", reply = "A tabard tells the world what you are sworn to. I will not stitch a lie onto anyone's chest." },
       },
     },
     w_worst2 = {

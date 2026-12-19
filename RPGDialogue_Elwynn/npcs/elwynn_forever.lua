@@ -276,7 +276,7 @@ P:NPC {
       lines = { { id = "hpl_default", text = "Feed it what it likes, before it asks, and bring it back from the dead as rarely as you can manage. A beast's trust grows slowly and drains quickly, and if you let it go hungry too long it'll simply leave, and you'll deserve it." } },
       choices = {
         { text = "My beast's needs come before mine.", next = "BACK", reply = "Good. You'd be amazed how many say that and then eat the last of the meat themselves.", fx = { align = { light = 1 } } },
-        { text = "It's a beast. It can learn to wait.", next = "BACK", reply = "It can, and then it can learn to leave, and I won't tame you another.", fx = { align = { light = -1 } } },
+        { text = "It's a beast. It can learn to wait.", next = "BACK", reply = "Oh, it'll learn. Then it can learn to leave, and I won't tame you another.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "Being plain with people is a kindness.", next = "BACK", reply = "Finally, somebody who understands. I'd sooner hurt a recruit's feelings than watch a boar open up their leg because I was too polite to correct them.", fx = { align = { honor = 1 } } },
-        { text = "A little courtesy would cost you nothing either.", next = "BACK", reply = "It might not, but I've buried a few people who were treated too gently. You'll get my courtesy when you've earned my respect, and not before.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "A little courtesy would cost you nothing either.", next = "BACK", reply = "Courtesy is cheap, I grant you. Still, I've buried a few people who were treated too gently. You'll get my courtesy when you've earned my respect, and not before.", fx = { affinity = -1, align = { honor = -1 } } },
       },
     },
 
@@ -1095,7 +1095,7 @@ P:NPC {
     },
     sa_bread = {
       lines = {
-        { id = "sa_bread_a", text = "It is, and I'd not trade it for silver. The brothers set my arm one winter when a wolf got the better of me, and they never asked a copper for it, so boots for their recruits is the least I can do." },
+        { id = "sa_bread_a", text = "Fair and then some. I'd not trade it for silver. The brothers set my arm one winter when a wolf got the better of me, and they never asked a copper for it, so boots for their recruits is the least I can do." },
       },
       choices = { { text = "That's a good trade.", next = "BACK" } },
     },
@@ -1183,7 +1183,7 @@ P:NPC {
     },
     eagan_wolves = {
       lines = {
-        { id = "ew_default", text = "He does, and he's right to. They've come down from across the border and they're not afraid of people anymore, so the young recruits get bitten and I get the hides." },
+        { id = "ew_default", text = "Eagan's right to worry. They've come down from across the border and they're not afraid of people anymore, so the young recruits get bitten and I get the hides." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1202,7 +1202,7 @@ P:NPC {
     },
     craft_respect = {
       lines = {
-        { id = "crr_default", text = "Maybe not, but the buyers in Goldshire care, and so do I. A hide with knife holes in it is worth half as much as a clean one, so respect pays as well." },
+        { id = "crr_default", text = "Respect for the beast is only half of it. The buyers in Goldshire care, and so do I. A hide with knife holes in it is worth half as much as a clean one, so respect pays as well." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1590,7 +1590,7 @@ P:NPC {
         { id = "pr_default", text = "Worse every season. There's wolves and gnolls, and the odd fellow in a red bandana watching from the trees. I keep my head down and my horse moving, and most days that's enough." },
       },
       choices = {
-        { text = "Stormwind should patrol these roads.", next = "BACK", reply = "They should, and I'll say so to anybody who'll listen. A few more guards on the road would do more good than all the posters in Goldshire.", fx = { align = { order = 1 } } },
+        { text = "Stormwind should patrol these roads.", next = "BACK", reply = "I'll say so to anybody who'll listen. A few more guards on the road would do more good than all the posters in Goldshire.", fx = { align = { order = 1 } } },
         { text = "Carry a weapon. Don't wait for the guard.", next = "BACK", reply = "I've a cudgel under the seat for that very reason, though I've never had the stomach to swing it. Still, maybe the next fellow in a bandana won't know that.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

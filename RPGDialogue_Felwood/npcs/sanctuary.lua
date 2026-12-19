@@ -100,7 +100,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I plant a seed every morning, and some mornings one of them sprouts, and that's all the proof I need. The Jadefire satyrs and the corruption in the streams fight me every step, but your Light shows that a dark place can hold something bright, and I think the forest is the same." } },
       choices = {
-        { text = "I believe you. The Light and the land can both heal.", next = "BACK", reply = "They can, and they will, I'm sure of it. Come and see the oak by the well; it put out two green leaves last week.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I believe you. The Light and the land can both heal.", next = "BACK", reply = "They will, I'm sure of it. Come and see the oak by the well; it put out two green leaves last week.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some things are too far gone. Burn the rot away.", next = "BACK", reply = "Burning is the satyrs' way, not ours, and I won't follow them into it. Give the seeds a little more time.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -228,10 +228,10 @@ P:NPC {
     xorig_satyr = {
       big = true,
       lines = {
-        { id = "xsa_default", text = "They were, and that is what makes it so hard, because every Jadefire you bring down was somebody's ancestor long before it was a beast. I won't ask you to stop, for the forest needs them thinned, but do you ever wonder whether any of them remember who they were?" },
+        { id = "xsa_default", text = "That is what makes it so hard, because every Jadefire you bring down was somebody's ancestor long before it was a beast. I won't ask you to stop, for the forest needs them thinned, but do you ever wonder whether any of them remember who they were?" },
       },
       choices = {
-        { text = "They chose the Legion. They're owed no pity.", next = "BACK", reply = "Some did, and some were dragged along, and I can't tell which from here. Strike them down, but I'll grieve them anyway.", fx = { align = { light = -1 } } },
+        { text = "They chose the Legion. They're owed no pity.", next = "BACK", reply = "Some chose it. Some were dragged along, and I can't tell which from here. Strike them down, but I'll grieve them anyway.", fx = { align = { light = -1 } } },
         { text = "I hope some part of them is glad to be freed.", next = "BACK", reply = "So do I. I like to think there's an elf in there somewhere, glad to finally rest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Only the satyrs, and they don't steal so much as spoil. When the Shadow Council were at Jaedenar, though, they sent creeping folk to watch every road, so I keep an ear open for footsteps that are softer than they ought to be." } },
       choices = {
         { text = "Better to watch the roads yourself, then.", next = "BACK", reply = "Good advice, and I'll take it. My ears are getting old, and the Deadwood are getting bolder.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A good rogue would slip past you anyway.", next = "BACK", reply = "Perhaps, but I've caught a few, and they've not come back. I'd not try it.", fx = { align = { order = -1 } } },
+        { text = "A good rogue would slip past you anyway.", next = "BACK", reply = "A good one might try. I've caught a few, and they've not come back. I'd not try it.", fx = { align = { order = -1 } } },
         { text = "I'll make some noise next time.", next = "BACK" },
       },
     },
@@ -405,7 +405,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Demons, and the power that comes with them, which they poured into the ground at Jaedenar until the trees grew teeth. They thought themselves wise the whole while, so any priest who leans on shadow should look long at that place before calling it a tool." } },
       choices = {
         { text = "No power is worth what was done to this forest.", next = "BACK", reply = "No, it is not, and I'm glad to hear you say it. Too many young priests come here curious instead of sorry.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is only as foul as the hand that holds it.", next = "BACK", reply = "Perhaps, but the hand changes, too. I've seen it happen more times than I'd like.", fx = { align = { light = -1 } } },
+        { text = "Power is only as foul as the hand that holds it.", next = "BACK", reply = "Spoken like a warlock. The hand changes, too. I've seen it happen more times than I'd like.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -764,7 +764,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_ba", text = "A tauren of the Emerald Circle, who came to Felwood to heal what she could. I'll leave when it's healed, or when I'm too old to carry the salve." } },
     advice = { { id = "tp_ad", text = "Don't drink from any stream in Felwood, however clear it looks. The poison here is patient, and it doesn't always show itself." } },
-    earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother made this forest, and the demons hurt it, and I'm here to heal what I can. She'd want that, and so do I." } },
+    earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother made this forest, and the demons hurt it, and I'm here to heal what I can. She'd want that, and I want it too." } },
     cairne = { { id = "tp_cairne", text = "Cairne is a good chief, and he trusts the Circle. I trust him, so here I am." } },
     thrall = { { id = "tp_thrall", text = "The Warchief gave my people a place among the Horde, and he honours the Earth Mother. He'd understand why I'm here healing trees instead of fighting." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw let me pass through their tunnels, because I carry salve and not axes. I wish more people did." } },
@@ -802,7 +802,7 @@ P:NPC {
   start = "hello",
   nodes = {
     pj_arath = {
-      lines = { { id = "pj_arath_default", text = "No, but the ones who did spoke with demons as easily as you do, and they thought they had them leashed as well. I've seen what fel does to roots, and I can't make myself trust anyone who carries it on purpose." } },
+      lines = { { id = "pj_arath_default", text = "You're not. The ones who did spoke with demons as easily as you do, and they thought they had them leashed as well. I've seen what fel does to roots, and I can't make myself trust anyone who carries it on purpose." } },
       choices = {
         { text = "What did you see it do?", next = "pj_arath2" },
         { text = "A leash is all it takes. I master what I summon.", next = "BACK", reply = "They all thought so, warlock, right up until the leash snapped. I'll be watching yours.", fx = { align = { order = 1 } } },
@@ -891,7 +891,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I have seen SI:7's sort in Talonbranch Glade from time to time, though they never say so and I never ask. Their business is the Shadow Council and the Horde, I suppose, and mine is the land, which is slower work but more honest." } },
       choices = {
         { text = "Your work is the more honest of the two.", next = "BACK", reply = "Kind of you to say, and I'll not argue. The forest doesn't need spies, only gardeners.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Spies keep the Alliance alive. Honesty doesn't.", next = "BACK", reply = "Perhaps, but they don't grow anything. I'll leave the spying to them and keep my salves.", fx = { align = { honor = -1 } } },
+        { text = "Spies keep the Alliance alive. Honesty doesn't.", next = "BACK", reply = "Spies don't grow anything. I'll leave the spying to them and keep my salves.", fx = { align = { honor = -1 } } },
         { text = "I wouldn't know anything about that.", next = "BACK" },
       },
     },
@@ -900,7 +900,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Tired, mostly, because the work is slow and the poison never sleeps, and Jaedenar's fires light the sky to the south every night. They won't complain to me, but they might talk to a priest, and I would count that a kindness." } },
       choices = {
         { text = "I'll sit with them a while. Healing isn't only for wounds.", next = "BACK", reply = "That is kind of you. They won't say so, but some of them haven't slept a whole night since spring.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Tired hands still work. They can rest when the forest's clean.", next = "BACK", reply = "They will, but a short rest now keeps them working longer. Still, I'll not argue with you.", fx = { align = { light = -1 } } },
+        { text = "Tired hands still work. They can rest when the forest's clean.", next = "BACK", reply = "Aye, but a short rest now keeps them working longer. Still, I'll not argue with you.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -917,7 +917,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The curse is older than your Horde and my Alliance both, and it will happily outlast our quarrels if we let it. I'll take any honest help, though I'll be watching the shadow in you as closely as I watch the shadow in these trees." } },
       choices = {
-        { text = "Watch all you like. My help is honest.", next = "BACK", reply = "I will, and I hope you prove me wrong to have watched. I've been wrong about the Horde before, more than once.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Watch all you like. My help is honest.", next = "BACK", reply = "I'll watch, and I hope you prove me wrong to have watched. I've been wrong about the Horde before, more than once.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help where it profits the Horde, and nowhere else.", next = "BACK", reply = "That's honest, at least, and I'll take it. Mend what helps the Horde, and the forest will take the rest.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -982,7 +982,7 @@ P:NPC {
         { text = "Will you accept a Forsaken paladin's help, Arathandris?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Does the curse here go deeper than the trees?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'm not the one who poisoned Felwood, Arathandris.", next = "pj_arath", when = { prejudiced = true } },
-        { text = "I'll leave the salving to you, because it isn't my fight.", next = "END", reply = "As you like, and the forest will manage without you. Go well, all the same.", fx = { align = { light = -1 } } },
+        { text = "I'll leave the salving to you, because it isn't my fight.", next = "END", reply = "As you like, and the forest will manage without you. Still, go well.", fx = { align = { light = -1 } } },
       },
     },
     years = {

@@ -59,7 +59,7 @@ P:NPC {
     },
     op_trolls_hate = {
       lines = {
-        { id = "opth_default", text = "Some did, and dat is why I am here asking for your blades. But speak carefully, little one; de Zandalar remember every word, and we have very long lives to remember dem in." },
+        { id = "opth_default", text = "Some of dem, yes. Dat is why I am here asking for your blades. But speak carefully, little one; de Zandalar remember every word, and we have very long lives to remember dem in." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
@@ -126,7 +126,7 @@ P:NPC {
     },
     zandalar_rank = {
       big = true,
-      lines = { { id = "zr_default", text = "Some do, and dat is dere foolishness to carry. A child may resent his grandfather, but it is still de grandfather who remembers where de family buried its dead, and which gods it must never wake." } },
+      lines = { { id = "zr_default", text = "Let dem. Dat is dere foolishness to carry. A child may resent his grandfather, but it is still de grandfather who remembers where de family buried its dead, and which gods it must never wake." } },
       choices = {
         { text = "Then the elders should lead, and the younger tribes should listen.", next = "BACK", reply = "You speak with more sense than many trolls I could name. De young tribes will listen, I think, once Hakkar has finished teaching dem why dey should.", fx = { align = { order = 1 } } },
         { text = "No tribe owes another obedience, however old it is.", next = "BACK", reply = "Dat is a young tribe's answer, and I have heard it from every one of dem. Obedience, no, but a wise child still asks his grandfather where de snakes sleep.", fx = { align = { order = -1 } } },

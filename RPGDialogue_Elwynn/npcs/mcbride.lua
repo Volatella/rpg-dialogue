@@ -57,7 +57,7 @@ P:NPC {
     },
     dd_rolf_2 = {
       lines = {
-        { id = "dd_rolf_2a", text = "Maybe so, and I've said both of those things myself on different nights. Keep him in mind the next time you're tempted to rush something, recruit, because I'd rather not write to Dughan about you." },
+        { id = "dd_rolf_2a", text = "There's honour in it, recruit. There's waste in it too, and I've said both of those things myself on different nights. Keep him in mind the next time you're tempted to rush something, recruit, because I'd rather not write to Dughan about you." },
       },
       choices = { { text = "I'll remember, Marshal. Something else.", next = "BACK" } },
     },
@@ -132,7 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "They chose the mask, Marshal. They're traitors now.", next = "BACK",
-          reply = "They did, and the law will treat them so. I only find I can't hate a man I might have stood beside at a christening, which is a poor habit in a marshal.",
+          reply = "The law will treat them so. I only find I can't hate a man I might have stood beside at a christening, which is a poor habit in a marshal.",
           fx = { align = { order = 1 } } },
         { text = "They're our own, Marshal. Someone failed them first.", next = "BACK",
           reply = "Somebody did, and it wasn't the brothers. Say so in the valley if you like, but take the bounty anyway, because failed men still put knives in farmers.",
@@ -446,7 +446,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood, Marshal.", next = "BACK", reply = "Good. Off you go, then.", fx = { align = { order = 1 } } },
-        { text = "Someone in the city should hear about this.", next = "BACK", reply = "They should, and you're welcome to be the one who tells them. Mind you go through the proper channels, recruit.", fx = { trait = { stern = 1 }, align = { order = -1 } } },
+        { text = "Someone in the city should hear about this.", next = "BACK", reply = "Then you're welcome to be the one who tells them. Mind you go through the proper channels, recruit.", fx = { trait = { stern = 1 }, align = { order = -1 } } },
         { text = "You've already asked the Keep, haven't you, Marshal?", tag = "Persuade", next = "garrison_letters",
           check = { pass = { any = { { disposition = { min = 65 } }, { origin = "human_abbey_novice" }, { questDone = TODO_QUEST("Skirmish at Echo Ridge") } } } },
           fail = { next = "garrison_drop", fx = { affinity = -1 } } },
@@ -617,10 +617,10 @@ P:NPC {
     warlock = {
       big = true,
       narr = "He folds his arms across his tabard and doesn't step any closer.",
-      lines = { { id = "warlock_l", text = "It did, and I wrote it anyway, because the kingdom asked me to send every recruit to their teacher, and Drusilla La Salle is yours. I don't have to like it, recruit, and I don't." } },
+      lines = { { id = "warlock_l", text = "It did. I wrote it anyway, because the kingdom asked me to send every recruit to their teacher, and Drusilla La Salle is yours. I don't have to like it, recruit, and I don't." } },
       choices = {
         { text = "You'll be glad of me when the Defias come.", next = "BACK", reply = "Maybe I will, recruit, and I'll be the first to say so if it happens. Until then, mind how you go in my valley.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "I don't need your approval, Marshal.", next = "BACK", reply = "You don't, and I'll not offer it. Do your work and stay out of the Abbey after dark.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "I don't need your approval, Marshal.", next = "BACK", reply = "Good, because I'll not offer it. Do your work and stay out of the Abbey after dark.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Why does the kingdom allow us at all?", next = "warlock2" },
       },
     },

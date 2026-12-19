@@ -109,7 +109,7 @@ P:NPC {
     },
     x_ld = {
       lines = {
-        { id = "xl1", text = "The Silverwing outposts answer to their own captains, and through them to the High Priestess. Our captains are harder than Ashenvale's winters, and every Sentinel who serves under them is glad of it." },
+        { id = "xl1", text = "The Silverwing outposts answer to their own captains, and through them to the High Priestess. Our captains are harder than Ashenvale's winters, and every Sentinel who serves under them is the better for it." },
       },
       choices = {
         { text = "And who leads the Warsong?", next = "x_ld2" },
@@ -568,7 +568,7 @@ P:NPC {
         { id = "x5_owls2_default", text = "Twice. Once it was a pair of young Sentinels sneaking back from a dare, and once it was a man in a dark cloak who said he was lost and was not, and whom the Sentinels walked to the portal. I have never learned what he wanted." },
       },
       choices = {
-        { text = "You should have held him for questioning.", next = "BACK", reply = "Perhaps, but the Sentinels made that choice, not I, and I trust them.", fx = { align = { order = 1 } } },
+        { text = "You should have held him for questioning.", next = "BACK", reply = "The Sentinels made that choice, not I, and I trust them.", fx = { align = { order = 1 } } },
         { text = "Some people do just get lost.", next = "BACK", reply = "Some do. He did not, but I hope I am wrong.", fx = { align = { order = -1 } } },
         { text = "Good owls. Let me ask about something else.", next = "BACK" },
       },
@@ -1049,7 +1049,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     light = {
-      lines = { { id = "li_default", text = "Perhaps not, and I'd never preach it here. But Elune's priestesses and my own share an enemy, and that is enough to stand together." } },
+      lines = { { id = "li_default", text = "I'd never preach it here. But Elune's priestesses and my own share an enemy, and that is enough to stand together." } },
       choices = { { text = "That I can accept.", next = "BACK" } },
     },
     w_priest = {
@@ -1058,7 +1058,7 @@ P:NPC {
       },
       choices = {
         { text = "What does she ask about?", next = "w_priest2" },
-        { text = "Courtesy is a start.", next = "BACK", reply = "It was, and it grew into something better. Courtesy is how strangers begin to stop being strangers." },
+        { text = "Courtesy is a start.", next = "BACK", reply = "It was a start that grew into something better. Courtesy is how strangers begin to stop being strangers." },
       },
     },
     w_priest2 = {
@@ -1068,7 +1068,7 @@ P:NPC {
       },
       choices = {
         { text = "Faith speaks the same in any tongue.", next = "BACK", fx = { align = { light = 1 } }, reply = "I've begun to believe the same, friend, and I believed it least of anyone when I arrived." },
-        { text = "Their goddess isn't your Light.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps not. But I'll keep drinking her tea, all the same." },
+        { text = "Their goddess isn't your Light.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps not. But I'll keep drinking her tea, for all that." },
         { text = "Let me take this another way, Dawnwatcher.", next = "BACK" },
       },
     },
@@ -1307,7 +1307,7 @@ P:NPC {
       },
     },
     mind = {
-      lines = { { id = "m_default", text = "Some do, and they watch my horns as if I might trample their gardens. But the Priestess allows the festival heralds in the city, and the moon shines on everyone alike, so I bear the looks gladly." } },
+      lines = { { id = "m_default", text = "A few mind. They watch my horns as if I might trample their gardens. But the Priestess allows the festival heralds in the city, and the moon shines on everyone alike, so I bear the looks gladly." } },
       choices = { { text = "That's generous of you. Something else.", next = "BACK" } },
     },
     travel = {
@@ -1612,7 +1612,7 @@ P:NPC {
       },
       choices = {
         { text = "Elune hears the faithful. I believe it.", next = "BACK", reply = "Yes. I need say no more.", fx = { align = { light = 1 } } },
-        { text = "A watch is a watch. Prayers don't hold a gate.", next = "BACK", reply = "They don't, but they hold the one who holds it.", fx = { align = { light = -1 } } },
+        { text = "A watch is a watch. Prayers don't hold a gate.", next = "BACK", reply = "A gate, no. But they hold the one who holds it.", fx = { align = { light = -1 } } },
         { text = "Thank you. I'll ask something else.", next = "BACK" },
       },
     },
@@ -1873,7 +1873,7 @@ P:NPC {
     },
     w_lantern2 = {
       lines = {
-        { id = "w_lantern2_default", text = "I did, and it lay on the bottom glowing like a fallen star until a tauren druid swam down for it. He laughed so hard he nearly drowned, and now every year at the festival he asks if I have brought my lake lantern, and I always have." },
+        { id = "w_lantern2_default", text = "Straight in. It lay on the bottom glowing like a fallen star until a tauren druid swam down for it. He laughed so hard he nearly drowned, and now every year at the festival he asks if I have brought my lake lantern, and I always have." },
         { id = "w_lantern2_w1", when = { class = "DRUID" }, text = "You are of the Circle, so you may meet him in Nighthaven, a big Runetotem with braids. Tell him the lantern says hello." },
       },
       choices = {

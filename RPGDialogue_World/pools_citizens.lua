@@ -26,7 +26,7 @@ P:Pool {
     { id = "g5", when = { timeOfDay = "dawn" }, text = "You're up early. Either you've work to do or you haven't been to bed, and I won't ask which." },
     { id = "g_away", when = { away = 7 }, text = "I knew I hadn't seen your face about. That'd be {away}, wouldn't it?" },
     { id = "g_word_helped", when = { word = "helped" }, text = "Folk round here say you've done the town a good turn, so I'm glad to meet you properly." },
-    { id = "g_word_caughtlying", when = { word = "caughtLying" }, text = "I've heard someone caught you out in a lie. I'll mind what you tell me, then, if it's all the same." },
+    { id = "g_word_caughtlying", when = { word = "caughtLying" }, text = "I've heard someone caught you out in a lie. I'll mind what you tell me, then, if you'll pardon me." },
   },
   lines = {
     { id = "l1", text = "My day's the same as everyone's, really. Nothing much to tell, I'm afraid." },
@@ -371,7 +371,7 @@ P:Pool {
     { id = "l_h_love1", when = { holiday = "love_is_in_the_air" }, text = "My cousin bought a bottle of cologne for Love is in the Air, and now the kodo follow him around the village. I think he likes it." },
     { id = "l_h_noble1", when = { holiday = "noblegarden" }, text = "Noblegarden is a strange custom, but the young ones love the hunt for eggs. I hid one in a cactus this year, and I still feel a little guilty." },
     { id = "l_h_kids1", when = { holiday = "childrens_week" }, text = "The war left more orphans than anyone counts. Children's Week is the one week the Horde remembers them all at once, and it should be more." },
-    { id = "l_h_lunar1", when = { holiday = "lunar" }, text = "For the Lunar Festival the druids open the way to Moonglade, and our elders are honored there beside the night elves'. It is a rare peace, and I'm glad of it." },
+    { id = "l_h_lunar1", when = { holiday = "lunar" }, text = "For the Lunar Festival the druids open the way to Moonglade, and our elders are honored there beside the night elves'. It is a rare peace, and I treasure it." },
     { id = "l_h_lunar2", when = { holiday = "lunar" }, text = "They say if you find an elder's resting place during the Lunar Festival, they'll give you a coin of good fortune. I have three, and my luck is still terrible." },
     { id = "l_h_ta", when = { holiday = "harvest", npcRace = "Tauren" }, text = "Harvest or not, the Earth Mother provides. Still, I like that the festivals give us a reason to stop and thank her together." },
     { id = "l_nr_or1", when = { npcRace = "Orc" }, text = "I was born in the internment camps, and I learned to walk behind human fences. Now I walk where I please, and I thank Thrall for it every day." },
@@ -484,7 +484,7 @@ P:Pool {
       { id = "t_ad1", text = "Share your fire and your water on the road. One day you'll be the one asking." },
     },
     humans = {
-      { id = "w_humans", text = "They built the camps and called it mercy, and some of them would build them again tomorrow. The Warchief keeps his truce with the woman at Theramore, and I keep my axe sharp all the same." },
+      { id = "w_humans", text = "They built the camps and called it mercy, and some of them would build them again tomorrow. The Warchief keeps his truce with the woman at Theramore. Even so, I keep my axe sharp." },
       { id = "w_humans_ud", when = { race = "Scourge" }, text = "You'd know them better than any orc, since you were one of them. Do the living still burn your kind on sight up north, or have they found something crueller?" },
     },
     _none = { { id = "t_none", text = "That's past my knowing. Ask a shaman; they know things the rest of us don't." } },
@@ -687,7 +687,7 @@ P:Pool {
     prestor = { { id = "w_prestor", text = "Lady Prestor's at every council and every ball, and the nobles hang on her every word. She's from Alterac, they say, though I've never met anyone who knew her family before she came to court." } },
     holy_light = { { id = "w_holy_light", text = "The Cathedral bells ring the hours and the Light rings in all of us, my mother used to say. I go to the Cathedral every week and light a candle, and I feel better for it, even when nothing changes." } },
     second_war = { { id = "w_second_war", text = "This whole city was ash after the First War, and the Second War was fought so it would never happen again. The stonemasons rebuilt every street you're standing on, and look how we paid them for it." } },
-    magni = { { id = "w_magni", text = "The dwarf king sends good steel and better beer, and Stormwind would be poorer without either. Every time Ironforge sends an envoy, the taverns in the Dwarven District don't close for a week." } },
+    magni = { { id = "w_magni", text = "The dwarf king sends good steel and better beer, and Stormwind would be poorer without either. Every time Ironforge sends an envoy, the taverns in the Dwarven District don't close till the envoy's gone home." } },
     knows = {
       { id = "t_kn1", text = "You hear everything in the market if you stand still long enough, and some of it's even true. Here's what people are talking about." },
       { id = "t_kn_warm", when = { disposition = { min = 65 } }, text = "You've done right by this city, so I'll tell you the lot, even the gossip from the Keep's kitchens." },
@@ -2162,7 +2162,7 @@ P:Pool {
     { id = "g_xsaber", when = { origin = "nightelf_nightsaber_rider" }, text = "You found your first cub near here, didn't you? I remember the cat, and I remember the scratches on your arms that whole season." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Elune's light on you. The forest is quiet tonight, and I hope it stays that way." },
     { id = "g_away", when = { away = { min = 7, max = 44 } }, text = "For {away} the moonwell has been quiet without you. Be welcome back." },
-    { id = "g_away_long", when = { away = 45 }, text = "It has been {away}, and you are not the same traveler who left Dolanaar. Teldrassil will be glad of you, and so am I." },
+    { id = "g_away_long", when = { away = 45 }, text = "It has been {away}, and you are not the same traveler who left Dolanaar. Teldrassil will be glad of you, as I am." },
     { id = "g_word_pleased", when = { word = "pleased" }, text = "Someone in the village was greatly pleased by what you said to them; I heard it at the moonwell. Kind words grow well here." },
     { id = "g_word_caughtlying", when = { word = "caughtLying" }, text = "Someone saw through a falsehood of yours, I hear. Teldrassil is young, and we would rather it grew up honest." },
   },
@@ -2309,7 +2309,7 @@ P:Pool {
       text = "A gnome out here! Mind the Kodo Graveyard to the south; the great beasts go there to die, and some of those bones are big enough to make a gnome a house." },
   },
   lines = {
-    { id = "l_centaur", text = "The centaur clans fight one another more than they fight us, thank the Light. The Kolkar, the Gelkis and the Magram all hate each other, and we do our best to keep it that way." },
+    { id = "l_centaur", text = "The centaur clans fight one another more than they fight us, thank the Light. The Kolkar, the Gelkis and the Magram all hate each other, and we do nothing to discourage it." },
     { id = "l_supplies", text = "The supply wagons from Stonetalon come once a month, if they come at all. We ration everything out here, even the good stories." },
     { id = "l_land", text = "Nothing grows in Desolace, nothing at all. The old soldiers say there was a terrible battle here long ago, and the ground never forgave anyone for it." },
     { id = "l_home", text = "I came out here to make my fortune hauling ore, and so far I've made a sunburn and a very good friend who's a mule. Stormwind feels further away every week." },
@@ -2672,7 +2672,7 @@ P:Pool {
     { id = "g_away_long", when = { away = 45 }, text = "It's been {away}! I figured the Wastewander bandits got you, buddy, and I'd already started tellin' the story at the bar for drinks." },
     { id = "g_word_persuaded", when = { word = "persuaded" }, text = "I had it from {source} that you talked 'em into seein' things your way. You'd make a fine salesman, pal, and around here that's the highest compliment there is." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Word around the bank is you got somebody real steamed, chum. The bruisers notice that sort of thing, and a bruiser's bill is the one bill nobody in this town argues with." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "They're sayin' you did the town a good turn, pal. The Cartel likes folks who keep the peace, 'cause peace is cheaper than repairs, and so do I." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "They're sayin' you did the town a good turn, pal. The Cartel likes folks who keep the peace, 'cause peace is cheaper than repairs, and so does yours truly." },
   },
   notice = {
     { id = "n_xbombs", cat = "origin", when = { origin = "gnome_goblin_bombmaker" },
@@ -3041,7 +3041,7 @@ P:Pool {
     druids = { { id = "w_druids", text = "Tauren druids are welcome here, mostly, because they heal. But we all saw what came out of the caves when Naralex's druids went wrong, so the welcome comes with one eye open." } },
     centaur = { { id = "w_centaur", text = "The Kolkar raid our caravans and ride off before we can answer them, and the Crossroads is the first place they hit. We keep the walls manned day and night." } },
     quilboar = { { id = "w_quilboar", text = "The Razormane are south of us, behind their thorns, and they've been bold this season. If you're heading that way, take a sharp axe and a friend." } },
-    thrall = { { id = "w_thrall", text = "The Warchief built this outpost to hold the Barrens, and we hold it in his name. He passes through now and then, and the grunts stand taller for a week." } },
+    thrall = { { id = "w_thrall", text = "The Warchief built this outpost to hold the Barrens, and we hold it in his name. He passes through now and then, and the grunts stand taller for days after." } },
     razorfen = { { id = "w_razorfen", text = "The quilboar's great warrens are in the far south of the Barrens, under a mountain of thorns. The tauren say a demigod died there, and the thorns grew from his blood." } },
     knows = {
       { id = "t_kn1", text = "Every caravan stops at the Crossroads, and every caravan has a story to trade for water. Here's what I've heard." },
@@ -3450,7 +3450,7 @@ P:Pool {
   },
   topics = {
     sunken_temple = { { id = "w_sunken_temple", text = "The Sunken Temple's out in the swamp, half under water, and the trolls who worship Hakkar still live there. The swamp's bad enough without them, and I don't go near it." } },
-    second_war = { { id = "w_second_war", text = "This swamp was full of the old Horde's camps after the First War, and some of the old ones here remember it. It's still Horde land now, and we'll keep it that way." } },
+    second_war = { { id = "w_second_war", text = "This swamp was full of the old Horde's camps after the First War, and some of the old ones here remember it. It's still Horde land now, and it will stay Horde land while Stonard stands." } },
     thrall = { { id = "w_thrall", text = "The Warchief's far across the sea, but Stonard's his as much as Orgrimmar is. We hold the Swamp of Sorrows for the Horde, and we'll hold it till we're told otherwise." } },
     knows = {
       { id = "t_kn1", text = "News reaches Stonard slowly through the mud, but it does reach us. Here's what I've heard." },

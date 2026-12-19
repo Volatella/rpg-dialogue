@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Our shamans hear the earth crying under the Deadwood camps, where the corruption soaked in deepest. The spirits there no longer answer the Deadwood, and Grazle thinks that is how the madness took them: they stopped listening, and something else began to talk. You understand this, shaman, though Grazle's elders still argue over what can be done." } },
       choices = {
         { text = "Your elders should decide what's done here, not outsiders.", next = "BACK", reply = "Grazle agrees, and the elders will be glad you said so. Most outsiders want the answer before they finish asking.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Waiting on elders heals nothing. Someone has to act.", next = "BACK", reply = "Perhaps, but outsiders who act without the elders have made things worse before. Grazle would ask you to be patient.", fx = { align = { order = -1 } } },
+        { text = "Waiting on elders heals nothing. Someone has to act.", next = "BACK", reply = "Outsiders who act without the elders have made things worse before. Grazle would ask you to be patient.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The Deadwood have tried, and one or two outsiders who thought furbolgs were stupid. None of them tried twice, because the Timbermaw remember a face for a very long time, and we remember a broken trust even longer." } },
       choices = {
         { text = "Trust earned openly is worth more. I'll earn it.", next = "BACK", reply = "Hm. Grazle will remember your face for that reason instead. Grazle has a long memory for faces.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Any door can be opened by someone patient enough.", next = "BACK", reply = "Perhaps, but the Timbermaw are very patient too. Grazle would not try it.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "Any door can be opened by someone patient enough.", next = "BACK", reply = "The Timbermaw are very patient too. Grazle would not try it.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll keep that in mind.", next = "BACK" },
       },
     },
@@ -313,7 +313,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They carve them from blackened wood and paint them in the colours of the corruption, and still they pray to them. The spirits will not live in such things, so the Deadwood pray to nothing, or to something worse than nothing. Every totem you bring to Nafien is one less mouth for the corruption to speak through." } },
       choices = {
-        { text = "A defiled totem should be burned with respect, not hoarded.", next = "BACK", reply = "Yes, and Nafien thanks you for knowing it. The shamans will burn them with the old words.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A defiled totem should be burned with respect, not hoarded.", next = "BACK", reply = "Nafien thanks you for knowing it. The shamans will burn them with the old words.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A totem's a trophy. I'll bring you every one I find.", next = "BACK", reply = "Bring them, and the shamans will burn them properly. But they are not trophies, outsider.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

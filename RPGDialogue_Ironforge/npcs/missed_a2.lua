@@ -346,7 +346,7 @@ P:NPC {
   topics = {
     hall_of_arms = { { id = "tp_hall", text = "The Hall has turned out soldiers since before the Second War. I'm proud to sit in it, even on a stool." } },
     grim_batol = { { id = "tp_batol", text = "Dragonmaw country, and worse than that underneath. Stay well clear unless ye've an army behind ye." } },
-    background = { { id = "tp_bg", text = "A soldier of Ironforge, same as my father. There's nae more to tell, and I like it that way." } },
+    background = { { id = "tp_bg", text = "A soldier of Ironforge, same as my father. There's nae more to tell, and that suits me fine." } },
     _none = { { id = "tp_none", text = "I couldnae say, {class}. I know the Hall of Arms and what goes on in it, and little beyond the doors." } },
   },
 }
@@ -965,7 +965,7 @@ P:NPC {
       },
     },
     hatch = {
-      lines = { { id = "h2_default", text = "I have, and in colours ye'd nae believe, for they're nae all that muddy green. Ransin thinks I'm cracked, and he's stood beside me long enough to have earned the opinion." } },
+      lines = { { id = "h2_default", text = "Twice, an' in colours ye'd nae believe, for they're nae all that muddy green. Ransin thinks I'm cracked, and he's stood beside me long enough to have earned the opinion." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     here = {

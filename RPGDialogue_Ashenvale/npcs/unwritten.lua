@@ -618,7 +618,7 @@ P:NPC {
     third = "{name} met Loruk Foreststrider, a tauren at Splintertree Post in Ashenvale.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Peace, friend. The Earth Mother sees you kindly, and so do I." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Peace, friend. The Earth Mother sees you kindly, and I'll not see you otherwise." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Peace, traveler. I have little to say today." },
     { id = "g_default", text = "Peace, traveler. The Earth Mother sees you, even here among the stumps." },
   },
@@ -643,7 +643,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xcenarius = {
-      lines = { { id = "xcenarius_default", text = "We did, and many of us still do. He fell in this forest to Grom Hellscream's axe, when the orcs still carried the demon's curse. I stand among the sons of the ones who killed him, and some nights that sits heavy." } },
+      lines = { { id = "xcenarius_default", text = "Many of us still revere him. He fell in this forest to Grom Hellscream's axe, when the orcs still carried the demon's curse. I stand among the sons of the ones who killed him, and some nights that sits heavy." } },
       choices = {
         { text = "The orcs were cursed. That debt is paid.", next = "BACK", reply = "Thrall would say so, and Grom paid it himself. I try to believe it.", fx = { align = { order = 1 } } },
         { text = "Some debts are never truly paid.", next = "BACK", reply = "No. I fear this forest agrees with you.", fx = { align = { order = -1 } } },
@@ -704,7 +704,7 @@ P:NPC {
     },
     ylor_told = {
       lines = {
-        { id = "yylor_told_d", text = "I have, and they listened, and they nodded, and they cut the next grove anyway. Orgrimmar needs wood, they say, and they are not wrong. But a hunter who takes more than he needs is no hunter at all, and the Warsong take far more." },
+        { id = "yylor_told_d", text = "They listened, and they nodded, and they cut the next grove anyway. Orgrimmar needs wood, they say, and they are not wrong. But a hunter who takes more than he needs is no hunter at all, and the Warsong take far more." },
       },
       choices = {
         { text = "Will you go home to Thunder Bluff?", next = "ylor_home" },
@@ -2350,7 +2350,7 @@ P:NPC {
     yast_horde = {
       lines = {
         { id = "yyast_horde_v0", when = { race = "Tauren" }, text = "The Earth Mother's children honour the forest, I am told. That does not open my bridge, but it softens my glaive a little. Go back south, and tell your Warsong friends to cut less." },
-        { id = "yyast_horde_d", text = "You will not, and you know it. Turn back toward Splintertree before my sisters on the wall notice you, and tell your commanders that Astranaar does not sleep. There will be no second warning." },
+        { id = "yyast_horde_d", text = "Not one step, and you know it. Turn back toward Splintertree before my sisters on the wall notice you, and tell your commanders that Astranaar does not sleep. There will be no second warning." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },

@@ -309,7 +309,7 @@ P:NPC {
     },
     who_late = {
       lines = {
-        { id = "wl_default", text = "They did, and I'll not pretend otherwise, though I'll ask you not to repeat it in Dalaran. You have to understand that the city was half rubble after the demons came, and everyone was afraid of their own spells for a while." },
+        { id = "wl_default", text = "Far too long. I'll not pretend otherwise, though I'll ask you not to repeat it in Dalaran. You have to understand that the city was half rubble after the demons came, and everyone was afraid of their own spells for a while." },
       },
       choices = {
         { text = "Fear doesn't excuse leaving a forest to wolves.", next = "BACK", reply = "It doesn't, and I'll not pretend it does. But you'll find no worse critic of the Kirin Tor than me tonight.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },

@@ -81,7 +81,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 55 } }, { profession = "Engineering" }, { class = "MAGE" } } } },
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Perhaps gnomes shouldn't irradiate their own city.", next = "BACK",
-          reply = "Perhaps not, and perhaps humans shouldn't let orcs burn theirs twice. We all have our little failures.", fx = { affinity = -1 } },
+          reply = "And perhaps humans shouldn't let orcs burn theirs twice. We all have our little failures.", fx = { affinity = -1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -434,7 +434,7 @@ P:NPC {
       choices = {
         { text = "Was she wrong?", next = "ne_balance" },
         { text = "After Gnomeregan, they've a point about haste.", next = "BACK",
-          reply = "They have, and I hate that they have, and I've lain awake doing the sums on it more than once. But a fallen city is a reason to build better, not to stop building.",
+          reply = "I hate that they have, and I've lain awake doing the sums on it more than once. But a fallen city is a reason to build better, not to stop building.",
           fx = { align = { order = 1 }, opinion = { night_elves = "wise" } } },
         { text = "They've never built anything worth a toolbox.", next = "BACK",
           reply = "Oh, now, that's not fair, either, because they grew a tree the size of a mountain and put a city in it, and I'd give my good spanner to know how. They simply won't tell anyone.",
@@ -629,7 +629,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I have, and I've regretted it, for a team of engineers is very good at fixing terminals and very bad at being chased by troggs. A paladin at the front means the engineers can do their work, and that's one less name in my ledger of the lost." } },
       choices = {
         { text = "Then I'll lead the team. The engineers will come home.", next = "BACK", reply = "Oh, would you? That's wonderful, and I'll tell the engineers, and they'll follow you very closely, perhaps a little too closely.", fx = { align = { honor = 1 } } },
-        { text = "Engineers should learn to fight. A paladin can't babysit everyone.", next = "BACK", reply = "They should, and some of them are trying, but most of them still hold their swords like soldering irons, so I'd rather not risk it.", fx = { align = { honor = -1 } } },
+        { text = "Engineers should learn to fight. A paladin can't babysit everyone.", next = "BACK", reply = "Some of them are trying, but most of them still hold their swords like soldering irons, so I'd rather not risk it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Castpipe.", next = "BACK" },
       },
     },
@@ -683,7 +683,7 @@ P:NPC {
     },
     xorig_rear = {
       lines = {
-        { id = "xor_default", text = "You could, and I'd be glad of you, but I have to ask, and the procedure says I must: are you going back for the data, or for the corridor? Because the ones who go back for the corridor tend to stay in it." },
+        { id = "xor_default", text = "I'd be glad of you, but I have to ask, and the procedure says I must: are you going back for the data, or for the corridor? Because the ones who go back for the corridor tend to stay in it." },
       },
       choices = {
         { text = "For the data. The corridor's behind me.", next = "xorig_rear2", fx = { trait = { cautious = 1 } } },
@@ -835,7 +835,7 @@ P:NPC {
       },
       choices = {
         { text = "Do human smiths ever learn from you?", next = "hu_view2" },
-        { text = "Maybe they just don't trust gadgets.", next = "BACK", reply = "Perhaps, but one journeyman from Goldshire trusted them enough to fill a notebook with my quench ratios, and then he never wrote back." },
+        { text = "Maybe they just don't trust gadgets.", next = "BACK", reply = "Oh, they trust them well enough. One journeyman from Goldshire trusted them enough to fill a notebook with my quench ratios, and then he never wrote back." },
         { text = "I had something else on my mind, Klockmort.", next = "BACK" },
       },
     },
@@ -1124,7 +1124,7 @@ P:NPC {
       },
       choices = {
         { text = "Science is worth the risk.", next = "BACK", reply = "Beautifully put! I'll put you down as an honorary researcher, with a little badge and everything.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Experiments should have safeguards.", next = "BACK", reply = "They should, and I've added three new ones since the last experiment, which only melted a very small part of the floor.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
+        { text = "Experiments should have safeguards.", next = "BACK", reply = "Quite right! I've added three new ones since the last experiment, which only melted a very small part of the floor.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
       },
     },
 
@@ -1150,7 +1150,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Metals, mostly, but I hear things over the anvil. Here's what's rattling round my head." } },
-    background = { { id = "tp_bg", text = "Smith, gnome, seeker of harder metals. That's the whole of me, and I like it that way." } },
+    background = { { id = "tp_bg", text = "Smith, gnome, seeker of harder metals. That's the whole of me, and I've no wish to be more." } },
     advice = { { id = "tp_ad", text = "Never trust a metal you haven't broken at least once. It hasn't told you its secrets yet." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "We left everything behind, including every essential artificial in the city.", next = "artificial" } },
     blackrock_depths = { { id = "tp_blackrock_depths", text = "The Dark Irons smelt metals I've never seen before, deep under Blackrock, and I'd give my goggles for a sample. They'd give me a crossbow bolt, most likely, so I'll keep looking elsewhere." } },
@@ -1317,7 +1317,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let's make the troggs pay.", next = "BACK", reply = "Yes, yes, that's exactly it, and every one of them will pay twice over, once for the city and once for my magnificent gnomefro.", fx = { align = { honor = -1 }, affinity = 1, trait = { brave = 1 }, learn = { "troggs" } } },
-        { text = "Vengeance won't grow it back.", next = "BACK", reply = "No, but it'll make me feel much better about the bald patch, and that's worth a great deal on a cold morning in Dun Morogh.", fx = { align = { honor = 1 }, affinity = -1, learn = { "troggs" } } },
+        { text = "Vengeance won't grow it back.", next = "BACK", reply = "Not a hair of it, but it'll make me feel much better about the bald patch, and that's worth a great deal on a cold morning in Dun Morogh.", fx = { align = { honor = 1 }, affinity = -1, learn = { "troggs" } } },
       },
     },
 
@@ -1379,7 +1379,7 @@ P:NPC {
         { id = "xlk_default", text = "A place? Well, I, ah, the movement has a place for every gnome who wants Gnomeregan back, and that's the official position. Unofficially, please don't call up anything in the meeting room, because the plans are on paper and paper burns." },
       },
       choices = {
-        { text = "We'll need every power we have to take it back.", next = "BACK", reply = "We will, and I'll say so at the next meeting, though I'll ask you very politely not to demonstrate during it.", fx = { align = { light = -1 } } },
+        { text = "We'll need every power we have to take it back.", next = "BACK", reply = "Hear, hear! I'll say so at the next meeting, though I'll ask you very politely not to demonstrate during it.", fx = { align = { light = -1 } } },
         { text = "I'll keep what I command out of the meetings.", next = "BACK", reply = "Much appreciated; the meetings will be much calmer for it, which isn't saying much, because they're very loud.", fx = { align = { light = 1 }, affinity = 2 } },
       },
     },

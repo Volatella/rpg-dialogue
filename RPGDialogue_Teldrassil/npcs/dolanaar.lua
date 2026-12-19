@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the wells are still clean. I've stopped counting your steps, friend, and I'm glad of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and the wells are still clean. I've stopped counting your steps, friend, and that's a weight off me." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back by my wells? Stay away from them, and say what you need from a distance; I'll not have them fouled any further." },
     { id = "g_prejlock1", when = { class = "WARLOCK", prejudiced = true }, text = "You'll stay well clear of the moonwells, demon-caller. One of them is fouled already, and I'll not have you near the others." },
     { id = "g_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've walked past my wells many times now and the water stayed clean. I'll stop counting your steps, though I'll keep counting the wells." },
@@ -51,7 +51,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {
-      lines = { { id = "prej_b_default", text = "A better guest than many. Teldrassil remembers who treads softly, and so do I." } },
+      lines = { { id = "prej_b_default", text = "A better guest than many. Teldrassil remembers who treads softly, and I keep a list of my own." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_calm = {
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll wait until there's something to strike.", next = "BACK", reply = "Wise, and patient, which is rarer in a warrior than you might think. I will call you when there is.", fx = { align = { order = 1 } } },
-        { text = "Waiting is how things get worse.", next = "BACK", reply = "Sometimes, and I lie awake fearing it. Still, I cannot strike what I cannot see.", fx = { align = { order = -1 } } },
+        { text = "Waiting is how things get worse.", next = "BACK", reply = "I lie awake fearing it. Still, I cannot strike what I cannot see.", fx = { align = { order = -1 } } },
       },
     },
     xlock = {
@@ -180,7 +180,7 @@ P:NPC {
         { text = "Have the beasts near the moonwells changed, Corithras?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Do you think I had a hand in fouling the moonwells?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Were the moonwells born from the Well of Eternity?", next = "ne_origin", when = { race = "NightElf" } },
-        { text = "Wells go stale, and I doubt the tree's in any danger.", next = "END", reply = "Elune grant you are right, and I would sleep easier if you were. Go, then, and may the Light keep you all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Wells go stale, and I doubt the tree's in any danger.", next = "END", reply = "Elune grant you are right, and I would sleep easier if you were. Go, then, and may the Light keep you either way.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
     wells = {
@@ -234,7 +234,7 @@ P:NPC {
     },
     mortal2 = {
       lines = {
-        { id = "mo2_default", text = "Yes, and I'll admit it to you, though I'd not admit it to the Sentinels. Nordrassil's blessing went into Archimonde's ruin, and this young tree can't give it back, so I watch these wells for a gift that isn't coming while the young ones go off to see the world as if mortality were a holiday." },
+        { id = "mo2_default", text = "I am. I'll admit it to you, though I'd not admit it to the Sentinels. Nordrassil's blessing went into Archimonde's ruin, and this young tree can't give it back, so I watch these wells for a gift that isn't coming while the young ones go off to see the world as if mortality were a holiday." },
       },
       choices = {
         { text = "Who do you mean, the young ones?", next = "mortal3" },
@@ -578,7 +578,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "They were, and the old ones in Dolanaar still remember trading with them. Find what poisoned them, {class}, and you'll do more good than any arrow." } },
+      lines = { { id = "op_r2_default", text = "Friends, yes. The old ones in Dolanaar still remember trading with them. Find what poisoned them, {class}, and you'll do more good than any arrow." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_r3 = {
@@ -647,7 +647,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Both, if you can, though the ones that come at you with madness in their eyes are past healing for today. Protect the groves first and leave the curing to Athridas, because he has a better chance of it than either of us." } },
       choices = {
         { text = "I'll protect the groves first, as you say.", next = "BACK", reply = "Thank you, druid. The groves were planted by hands I knew, and I would not see them trampled.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I won't give up on a furbolg just because it attacks me.", next = "BACK", reply = "Braver than I am, and kinder too. Be careful, all the same.", fx = { align = { order = -1 } } },
+        { text = "I won't give up on a furbolg just because it attacks me.", next = "BACK", reply = "Braver than I am, and kinder too. Do be careful.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -670,7 +670,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep it out of their sight.", next = "BACK", reply = "Thank you. Most of them have never seen such a thing outside a story, and I would keep it that way a little longer.", fx = { align = { order = 1 } } },
-        { text = "Better they see one leashed than one loose.", next = "BACK", reply = "Perhaps, but they would rather see neither. Keep it out of sight, please.", fx = { align = { order = -1 } } },
+        { text = "Better they see one leashed than one loose.", next = "BACK", reply = "They would rather see neither. Keep it out of sight, please.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -679,7 +679,7 @@ P:NPC {
         { id = "ddu_default", text = "Relieved and grieved at once, for Athridas knew Ursal before the fel moss ever touched him. He spoke of him at the well this morning as one speaks of an old friend lost at sea." },
       },
       choices = {
-        { text = "Ursal was too far gone to save. It had to be done.", next = "BACK", reply = "Perhaps, and I think Athridas knows it. Knowing a thing and making peace with it are seldom the same day's work.", fx = { align = { light = -1 } } },
+        { text = "Ursal was too far gone to save. It had to be done.", next = "BACK", reply = "I think Athridas knows that. Knowing a thing and making peace with it are seldom the same day's work.", fx = { align = { light = -1 } } },
         { text = "I wish there had been a way to bring him back.", next = "BACK", reply = "So do I, young one, and it speaks well of you that you say it. Tell Athridas, if you can bear his silence afterward.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1014,7 +1014,7 @@ P:NPC {
     },
     ne_hold = {
       lines = {
-        { id = "nho_default", text = "No, and they haven't since the High Priestess sent the best of them to Ashenvale to stand against the Warsong. So the island is held by Sentinels too young or too old to be anywhere else, and by people like you, which is why I hand out so many orders." },
+        { id = "nho_default", text = "Not nearly. They haven't since the High Priestess sent the best of them to Ashenvale to stand against the Warsong. So the island is held by Sentinels too young or too old to be anywhere else, and by people like you, which is why I hand out so many orders." },
       },
       choices = { { text = "Then hand me some more.", next = "BACK", fx = { affinity = 1, learn = { "sentinels" } } } },
     },

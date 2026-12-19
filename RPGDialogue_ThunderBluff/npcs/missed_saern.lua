@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "w5_foot2_l", text = "It may. The young ones want wings. My nephew asked me last spring why he should learn to run the paths when he could fly over them. I told him a wind rider can be shot from the sky, and a runner in the long grass cannot. He was not convinced." } },
       choices = {
         { text = "Keep the old paths alive. The Horde may need them.", next = "BACK", reply = "Yes. One day the sky will be closed to us, and someone will need to know the way on foot.", fx = { align = { honor = 1 } } },
-        { text = "The wind riders are better. Let the running go.", next = "BACK", reply = "Perhaps you are right. But I will run the paths until my knees refuse me, all the same.", fx = { align = { honor = -1 } } },
+        { text = "The wind riders are better. Let the running go.", next = "BACK", reply = "Perhaps you are right. Even so, I will run the paths until my knees refuse me.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

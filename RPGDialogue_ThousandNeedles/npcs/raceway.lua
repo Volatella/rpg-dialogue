@@ -416,7 +416,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Salty venom burns hot and clean, very efficient! I need dozens of tails a week, though, and I'll admit the scorpids are starting to look at me funny." } },
       choices = {
-        { text = "Take fewer tails. The flats need their scorpids.", next = "BACK", reply = "Okay, okay, I've been rationing, really I have, though the engine's very fond of them and so am I.", fx = { align = { light = 1 } } },
+        { text = "Take fewer tails. The flats need their scorpids.", next = "BACK", reply = "Okay, okay, I've been rationing, really I have, though the engine's very fond of them, and frankly, so's its driver.", fx = { align = { light = 1 } } },
         { text = "There are plenty of scorpids. Keep racing.", next = "BACK", reply = "Wonderful, then I'll keep my order in, though I have noticed the scorpids following me home lately.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

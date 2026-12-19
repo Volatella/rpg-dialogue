@@ -191,7 +191,7 @@ P:NPC {
       },
     },
     knight = {
-      lines = { { id = "k_default", text = "She could, and I'd be proud, but I've seen the boys come home from the wars. I'd rather she baked bread for the knights than rode out beside them, though I'll never tell her so." } },
+      lines = { { id = "k_default", text = "Aye, and I'd be proud, but I've seen the boys come home from the wars. I'd rather she baked bread for the knights than rode out beside them, though I'll never tell her so." } },
       choices = {
         { text = "Let her choose her own path, when it's time.", next = "BACK", reply = "I will, when it's time, and I'll cry about it in the kitchen where she can't see.", fx = { align = { order = -1 } } },
         { text = "A good mother steers her daughter right.", next = "BACK", reply = "Steered me straight into a man who can't mend a fence, my mother did. Still, I'm happy.", fx = { align = { order = 1 } } },
@@ -772,7 +772,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Stamp, of the Thunderhorn clan, and I feed the Faire and all who visit it. There is no Horde or Alliance at a cook's grill, only the hungry and the fed." } },
       again = {
         { id = "h_again", text = "The meat needs turning, but I can listen while I turn it." },
-        { id = "h_again2", text = "Sit by the fire, friend; it is patient, and so am I." },
+        { id = "h_again2", text = "Sit by the fire, friend; it is patient, and I have learned patience from it." },
       },
       choices = {
         { text = "Food should be sold fairly, for hunger touches everyone.", next = "BACK", reply = "Yes. The Earth Mother feeds the herd without counting, and I try to count kindly.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -841,7 +841,7 @@ P:NPC {
         { id = "yc_default", text = "And to you, cousin, far from the grass of home. It warms me to see horns among all these round little heads. Sit, eat, and tell me how the herds fare on the plains." },
         { id = "yc_druid", when = { class = "DRUID" }, text = "And to you, cousin, and a druid besides. Does Hamuul Runetotem still keep the Elder Rise? Sit, eat, and tell me how the herds fare on the plains." },
       },
-      choices = { { text = "The herds are well. Something else.", next = "BACK", reply = "Good. Then the Earth Mother smiles, and so do I." } },
+      choices = { { text = "The herds are well. Something else.", next = "BACK", reply = "Good. Then the Earth Mother smiles, and I smile with her." } },
     },
     e3_frogs = {
       lines = {
@@ -965,7 +965,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Stilts, crocolisks and angry customers, friend, and leather is the first thing to give. Last season the Crocolisk Boy wore out four jerkins in a week, and the Bearded Murloc chewed a fifth." } },
       choices = {
         { text = "Hard work deserves good gear, paid fairly.", next = "BACK", reply = "An honest tradesman talking. Silas would like you; he pays fairly too, after his fashion.", fx = { align = { honor = 1 } } },
-        { text = "Fools who wrestle crocolisks deserve what they get.", next = "BACK", reply = "Perhaps, but fools fill the tents, and full tents keep me in ledgers.", fx = { align = { honor = -1 } } },
+        { text = "Fools who wrestle crocolisks deserve what they get.", next = "BACK", reply = "Deserve it? Possibly. Fools also fill the tents, and full tents keep me in ledgers.", fx = { align = { honor = -1 } } },
       },
     },
     dead = {
@@ -988,7 +988,7 @@ P:NPC {
       choices = { { text = "Remarkable. Something else.", next = "BACK" } },
     },
     lw = {
-      lines = { { id = "lw_default", text = "You can, and gladly. Carnival boots and jerkins are plain enough work, and armour kits plainer still, but the Faire is always short of hands who can make them." } },
+      lines = { { id = "lw_default", text = "Gladly! Carnival boots and jerkins are plain enough work, and armour kits plainer still, but the Faire is always short of hands who can make them." } },
       choices = { { text = "Then I'll get stitching.", next = "BACK", fx = { affinity = 1 } } },
     },
     yfall = {
@@ -1283,7 +1283,7 @@ P:NPC {
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     thin = {
-      lines = { { id = "th_default", text = "Maybe, but the nobles in the city have their own ideas about where the crown's gold goes, and it isn't into my boots. I do my duty, and I don't ask the House of Nobles for anything." } },
+      lines = { { id = "th_default", text = "I wouldn't argue, but the nobles in the city have their own ideas about where the crown's gold goes, and it isn't into my boots. I do my duty, and I don't ask the House of Nobles for anything." } },
       choices = {
         { text = "Duty is enough. The crown knows best.", next = "BACK", reply = "Good to hear someone say it, even if I'm not sure I believe it.", fx = { align = { order = 1 } } },
         { text = "The nobles have failed the common folk.", next = "BACK", reply = "Keep that sort of talk down, friend, though I won't say you're wrong.", fx = { align = { order = -1 } } },

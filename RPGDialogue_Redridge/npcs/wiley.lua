@@ -124,7 +124,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "It shouldn't, and that's why I only tell Gryan, who knows exactly how much to believe. What I know is true, but I don't tell all of it, and the parts I leave out are mine." } },
+      lines = { { id = "xapala_default", text = "Not if it's wise. That's why I only tell Gryan, who knows exactly how much to believe. What I know is true, but I don't tell all of it, and the parts I leave out are mine." } },
       choices = {
         { text = "Then tell the Magistrate too. The law deserves the whole truth.", next = "BACK", reply = "The Magistrate would have me hanged before he finished reading it. Gryan gets the truth, and the law gets whatever Gryan decides it can stomach.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Keep your secrets, Wiley. Some things the law needn't hear.", next = "BACK", reply = "You'd make a poor paladin and a fine friend, and I don't say that often. Leave the parts I keep to me, and we'll both sleep better.", fx = { align = { order = -1 } } },

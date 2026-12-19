@@ -379,7 +379,7 @@ P:NPC {
       choices = {
         { text = "I'd guess she doesn't know.", next = "granddaughter_know" },
         { text = "I'll find him.", next = "BACK", reply = "I knew you would, before you came up the stairs. Go carefully, for Stalvan has been waiting far longer than you have been looking.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I won't hunt a man down on the word of a card.", next = "BACK", reply = "Then don't hunt him on my word; hunt him on what you find in the old pages of Darkshire. The cards are patient, and so am I.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "I won't hunt a man down on the word of a card.", next = "BACK", reply = "Then don't hunt him on my word; hunt him on what you find in the old pages of Darkshire. The cards are patient, child, and I have learned their patience.", fx = { affinity = -1, align = { honor = -1 } } },
       },
     },
     granddaughter_know = {

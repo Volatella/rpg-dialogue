@@ -882,7 +882,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll take the prayer out to them.", next = "BACK", reply = "Then take it, and pray loud, and maybe they'll hear you better than they heard Glorin. I'll be watching from the dock.", fx = { affinity = 2, align = { light = 2 } } },
-        { text = "If the bay didn't answer Glorin, it won't answer me.", next = "BACK", reply = "Maybe not, but they'd know somebody tried, and that's more than most have done. Don't give up on my old shipmates that easy.", fx = { align = { light = -1 } } },
+        { text = "If the bay didn't answer Glorin, it won't answer me.", next = "BACK", reply = "Then at least they'd know somebody tried, and that's more than most have done. Don't give up on my old shipmates that easy.", fx = { align = { light = -1 } } },
         { text = "The Light hears, even underwater.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
       },
     },
@@ -1528,7 +1528,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them.", next = "BACK", reply = "Thank ye. Tell them Harlo sent ye, an' that Dun Modr's still waitin'.", fx = { affinity = 2, align = { order = 1 }, standing = { menethil = 1 } } },
-        { text = "Ironforge has enough to hear about. Hold the line yourselves.", next = "BACK", reply = "We will, but it'd be nice tae know someone remembers. Hard words, those, an' I cannae say they're wrong.", fx = { align = { order = -1 } } },
+        { text = "Ironforge has enough to hear about. Hold the line yourselves.", next = "BACK", reply = "Aye, we'll hold it, but it'd be nice tae know someone remembers. Hard words, those, an' I cannae say they're wrong.", fx = { align = { order = -1 } } },
       },
     },
     priest = {
@@ -1704,7 +1704,7 @@ P:NPC {
           reply = "I'll say as much to anyone on this dock. One bad son doesn't undo a good king.",
           fx = { align = { order = 1 }, opinion = { lordaeron = "remember" } } },
         { text = "Take it down. That name belongs to a murderer now.", next = "BACK",
-          reply = "I've heard that said on these docks, and I can't fault the folk who said it, not after what they'd seen. It stays up for now, all the same.",
+          reply = "I've heard that said on these docks, and I can't fault the folk who said it, not after what they'd seen. But it stays up for now.",
           fx = { align = { order = -1 }, opinion = { lordaeron = "forget" } } },
         { text = "Let's speak of something else, Karl.", next = "BACK" },
       },
@@ -2518,7 +2518,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Some, bound for Theramore, and they're easy to spot, because they're the only ones who look at the books on my shelf instead of the bottles. I knew a few in Stormwind; they were clever, and they talked too much, which is a poor habit in clever people." } },
       choices = {
-        { text = "A mage should know when to keep quiet.", next = "BACK", reply = "They should, and the good ones do. The others talk too much, and they're the ones I remember.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A mage should know when to keep quiet.", next = "BACK", reply = "The good ones do. The others talk too much, and they're the ones I remember.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll say what I like. Secrets rot.", next = "BACK", reply = "Secrets rot, and so do the people who spill them, in my experience. Say what you like, but not in my bar.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2557,8 +2557,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "For the town, let's say, and for some old friends in Stormwind who like to know who comes and goes. It's letters and keyholes and a lot of bad ale in bad taverns, and no paladin I know would enjoy it." } },
       choices = {
-        { text = "Honest work should be done in the open, Mikhail.", next = "BACK", reply = "It should, and in a better world it would be. But the guards in this harbour sell their blind eyes by the hour, and I can't pay their rates.", fx = { align = { honor = 1 } } },
-        { text = "Somebody has to read the letters. I understand.", next = "BACK", reply = "You do, and that tells me more about you than you might like. We'll say no more about it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Honest work should be done in the open, Mikhail.", next = "BACK", reply = "In a better world it would be. But the guards in this harbour sell their blind eyes by the hour, and I can't pay their rates.", fx = { align = { honor = 1 } } },
+        { text = "Somebody has to read the letters. I understand.", next = "BACK", reply = "That tells me more about you than you might like. We'll say no more about it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Mikhail.", next = "BACK" },
       },
     },

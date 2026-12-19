@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll watch them, and harm none needlessly.", next = "BACK", reply = "They will be grateful even if they do not know it. Watch the seeds most of all.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Easier to cut a few open and look inside.", next = "BACK", reply = "You could, and I would learn something, but the timberlings would learn to fear us all the more. Watch first, please.", fx = { align = { light = -1 } } },
+        { text = "Easier to cut a few open and look inside.", next = "BACK", reply = "I would learn something, but the timberlings would learn to fear us all the more. Watch first, please.", fx = { align = { light = -1 } } },
         { text = "What is this lake like?", next = "lake" },
       },
     },
@@ -274,7 +274,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I'd rather you didn't do it for my sake, because I was the one who wandered too near their cave. But the young ones of Shadowglen walk that way every day, so if you go, go for them, and I'll be grateful all the same." } },
+      lines = { { id = "xapala_default", text = "I'd rather you didn't do it for my sake, because I was the one who wandered too near their cave. But the young ones of Shadowglen walk that way every day, so if you go, go for them, and I'll be grateful just the same." } },
       choices = {
         { text = "No one should face that cave alone, so I'll go.", next = "BACK", reply = "The young ones of Shadowglen will thank you, even if they never know it. Go carefully.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Spiders are spiders, and I'll go when it suits me.", next = "BACK", reply = "I hope it suits you soon, for the spiders grow bolder every day. Dirania will be waiting.", fx = { align = { honor = -1 } } },
@@ -548,7 +548,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd only ever ask, Zarrin.", next = "BACK", reply = "Ask, and you will always be welcome, and my spices will always be shared. That is the old way.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I was only testing your lock.", next = "BACK", reply = "*He smiles thinly.* It is not locked at all, only trusted. I would rather keep it that way.", fx = { align = { honor = -1 } } },
+        { text = "I was only testing your lock.", next = "BACK", reply = "*He smiles thinly.* It is not locked at all, only trusted. I would rather it stayed so.", fx = { align = { honor = -1 } } },
         { text = "Who eats here, mostly?", next = "guests" },
       },
     },

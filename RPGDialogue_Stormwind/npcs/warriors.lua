@@ -232,9 +232,9 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     army_nobles = {
-      lines = { { id = "an_default", text = "They should, and they don't, and saying so in Old Town costs nothing, which is exactly what it buys. Train hard instead; you're cheaper than a regiment." } },
+      lines = { { id = "an_default", text = "They don't, and saying so in Old Town costs nothing, which is exactly what it buys. Train hard instead; you're cheaper than a regiment." } },
       choices = {
-        { text = "The crown should make them pay.", next = "BACK", reply = "They should, and it will be a long day before they do. Until then, every recruit I train is one less soldier the crown has to pay for.", fx = { align = { order = 1 } } },
+        { text = "The crown should make them pay.", next = "BACK", reply = "It will be a long day before they do. Until then, every recruit I train is one less soldier the crown has to pay for.", fx = { align = { order = 1 } } },
         { text = "Then the people should stop waiting on nobles.", next = "BACK", reply = "The bravest kind of thinking, and the most tiring. Train hard, and you will be part of what the people do instead.", fx = { align = { order = -1 } } },
       },
     },
@@ -338,7 +338,7 @@ P:NPC {
     ws_islander = {
       big = true,
       lines = {
-        { id = "wsi_default", text = "I have, and it's not mine to give you, because I'm too old and too fond of my students to be honest about them. There's a man called Klannoc Macleod on Fray Island, off the coast of the Barrens, who runs a fighting ring, and he will tell you exactly what you are." },
+        { id = "wsi_default", text = "There is a test, though it's not mine to give you, because I'm too old and too fond of my students to be honest about them. There's a man called Klannoc Macleod on Fray Island, off the coast of the Barrens, who runs a fighting ring, and he will tell you exactly what you are." },
         { id = "wsi_done", when = { questDone = TODO_QUEST("The Affray") }, text = "Fray Island has changed how you stand; Klannoc's Affray has taught you the berserker's stance. Now you must learn when not to use it, which he won't have bothered to teach you." },
       },
       choices = {
@@ -392,7 +392,7 @@ P:NPC {
       choices = {
         { text = "A spirit of the Horde, asking for Alliance warriors?", next = "ws_spirit_why" },
         { text = "You taught me well enough to outgrow you.", next = "BACK", reply = "The only praise a trainer really wants. Thank you, though I'll pretend I didn't hear it.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I taught myself the rest out there.", next = "BACK", reply = "You did, and the field is a harsher teacher than I am. I only hope it didn't teach you to stop listening.", fx = { align = { honor = -1 } } },
+        { text = "I taught myself the rest out there.", next = "BACK", reply = "The field is a harsher teacher than I am. I only hope it didn't teach you to stop listening.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -821,7 +821,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I trust anyone who stays where they're put, and some warlocks do and some don't, and that thing at your side hasn't stopped testing the edges of where you've put it. The provinces need every hand they can get, so I'll take yours, but if your demon breaks the line, I'll hold you to account for it." },
       },
       choices = {
-        { text = "Hold me to account, then. I'll keep it in line.", next = "BACK", reply = "I will, and I'll be watching, but I'll take your word for now. Every hand matters out there.", fx = { align = { order = 1 } } },
+        { text = "Hold me to account, then. I'll keep it in line.", next = "BACK", reply = "I'll be watching, but I'll take your word for now. Every hand matters out there.", fx = { align = { order = 1 } } },
         { text = "What I bring holds a line better than your recruits.", next = "BACK", reply = "Maybe so, until it holds the line pointed at my recruits. Then we'll be having a very different conversation.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Ander.", next = "BACK" },
       },
@@ -961,7 +961,7 @@ P:NPC {
     line_westfall = {
       lines = { { id = "lw_default", text = "Especially them. Stoutmantle holds Westfall with men the crown forgot, and I think about that every time I see the House of Nobles' carriages roll past.", fx = { learn = { "westfall" } } } },
       choices = {
-        { text = "The crown should send soldiers.", next = "BACK", reply = "They should, and they won't, not until the nobles feel it in their own purses. Until then, Stoutmantle holds.", fx = { align = { order = 1 } } },
+        { text = "The crown should send soldiers.", next = "BACK", reply = "They won't, not until the nobles feel it in their own purses. Until then, Stoutmantle holds.", fx = { align = { order = 1 } } },
         { text = "The farmers are better off without the crown.", next = "BACK", reply = "Dangerous words in Old Town, and maybe true ones. Gryan Stoutmantle certainly seems to think so.", fx = { align = { order = -1 } } },
       },
     },
@@ -1024,13 +1024,13 @@ P:NPC {
     },
     ag_dungeon = {
       lines = {
-        { id = "agdn_default", text = "They do, and rightly, because you're the one in the heavy armour and they're the ones in cloth. Go first, then, and remember that in the Deadmines or the Stockade the walls are close and the pulls are thick, so find your corner before you call them to you." },
+        { id = "agdn_default", text = "Rightly so, because you're the one in the heavy armour and they're the ones in cloth. Go first, then, and remember that in the Deadmines or the Stockade the walls are close and the pulls are thick, so find your corner before you call them to you." },
         { id = "agdn_old", when = { minLevel = 40 }, text = "They always do, and they'll keep asking all the way to Blackrock Depths, because a good defender is the rarest thing in any party. Find your corner before you call them, and never pull what you can't see the end of." },
       },
       choices = { { text = "Find my corner first. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     ag_nelf = {
-      lines = { { id = "agn_default", text = "You do, and beautifully, and then the satyrs come out of the trees all at once and someone has to stand still. I'm not asking you to fight like a human, only to know where the line is when it's needed, even if it's only you and a tree." } },
+      lines = { { id = "agn_default", text = "Beautifully, too, and then the satyrs come out of the trees all at once and someone has to stand still. I'm not asking you to fight like a human, only to know where the line is when it's needed, even if it's only you and a tree." } },
       choices = {
         { text = "Then I'll be the one who stands still.", next = "BACK", reply = "Then the trees will be grateful, in whatever way trees are.", fx = { align = { order = 1 } } },
         { text = "Moving is how my people survive, Ander.", next = "BACK", reply = "It's how they've survived for ten thousand years, so I'll not argue. Just don't leave a gap.", fx = { align = { order = -1 } } },

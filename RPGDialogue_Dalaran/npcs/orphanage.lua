@@ -930,7 +930,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     pie = {
-      lines = { { id = "pi_default", text = "Cherry pie, every last one of them, though Liam swears it's the banana bread and Lilly won't touch anything that isn't plain. The cherries come up from Hillsbrad when the roads are kind, and when they aren't, the whole house sulks for a week." } },
+      lines = { { id = "pi_default", text = "Cherry pie, every last one of them, though Liam swears it's the banana bread and Lilly won't touch anything that isn't plain. The cherries come up from Hillsbrad when the roads are kind, and when they aren't, the whole house sulks for days." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     kirin = {

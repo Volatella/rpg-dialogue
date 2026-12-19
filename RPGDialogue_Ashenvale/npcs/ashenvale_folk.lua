@@ -221,7 +221,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hehe, I knew you'd come back; come and sit by the moonwell, it's lovely and clean today." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh! It's only you. Mind the water, please, and don't touch it; it's the only clean moonwell for miles." },
-    { id = "g_hello", text = "Oh, a visitor! Mind the water, it's the only clean moonwell for miles and I like it that way." },
+    { id = "g_hello", text = "Oh, a visitor! Mind the water, it's the only clean moonwell for miles and I mean for it to stay clean." },
     { id = "g_back", when = { metBefore = true }, text = "You came back! Hehe, I hoped you would." },
     { id = "g_done", when = { questDone = TODO_QUEST("Raene's Cleansing") },
       text = "The rod is whole and you're whole, and that's two good things in one day, which is more than this forest usually manages." },
@@ -327,7 +327,7 @@ P:NPC {
       lines = { { id = "tg_default", text = "That's kind of you, and a bit silly, because they won't be gentle with you. But thank you anyway, because nobody else has said it." } },
       choices = {
         { text = "They were good once. They deserve mercy.", next = "BACK", reply = "They were, and I'm so glad you remember it. Be gentle, if you can, and safe, if you can't.", fx = { align = { light = 1 } } },
-        { text = "What they were doesn't matter. They're dangerous now.", next = "BACK", reply = "They are, and I won't ask you to stand still for them. Just, please, don't hate them for it.", fx = { align = { light = -1 } } },
+        { text = "What they were doesn't matter. They're dangerous now.", next = "BACK", reply = "I know, and I won't ask you to stand still for them. Just, please, don't hate them for it.", fx = { align = { light = -1 } } },
       },
     },
 
@@ -467,7 +467,7 @@ P:NPC {
       lines = { { id = "he_default", text = "I don't know. But every satyr that falls is one fewer that can do to someone else what was done to her, and that has to count for something, doesn't it?" } },
       choices = {
         { text = "It counts. Every one stopped saves a life.", next = "BACK", reply = "Doesn't it? Thank you, I needed to hear someone say it.", fx = { align = { light = -1 } } },
-        { text = "Revenge won't heal you. Mourn her instead.", next = "BACK", reply = "Maybe not, and I'll mourn her too, I promise. But I can't sit still while the satyrs are out there.", fx = { align = { light = 1 } } },
+        { text = "Revenge won't heal you. Mourn her instead.", next = "BACK", reply = "I'll mourn her too, I promise. But I can't sit still while the satyrs are out there.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -580,7 +580,7 @@ P:NPC {
       choices = { { text = "Open it carefully, Talen. Something else.", next = "BACK", fx = { learn = { "highborne" } } } },
     },
     xdwarf = {
-      lines = { { id = "xdw_default", text = "They would, and they'd have forty diggers and a brass band on this beach by the next tide. Please, I beg you, let me finish first. I'll write to Ironforge myself once I've opened it, and I'll even spell the League's name correctly." } },
+      lines = { { id = "xdw_default", text = "A fortune, and they'd have forty diggers and a brass band on this beach by the next tide. Please, I beg you, let me finish first. I'll write to Ironforge myself once I've opened it, and I'll even spell the League's name correctly." } },
       choices = {
         { text = "Your secret's safe. For now.", next = "BACK", reply = "For now is all I need. Thank you, truly.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

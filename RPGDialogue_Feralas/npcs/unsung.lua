@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Ishnu-alah, friend. Elune's light is on you, and the birds are eager." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "The hippogryphs are rested. Pay, and be gone." },
     { id = "g_roost", text = "Ishnu-alah. The hippogryphs are rested and the winds are fair, and Elune's light is on the water. Where would you fly?" },
-    { id = "g_back", when = { metBefore = true }, text = "You've returned to the isle. The birds remember you, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "You've returned to the isle. The birds remember you, and I have not forgotten either." },
   },
 
   notice = {
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Every creature deserves a chance to earn trust.", next = "BACK", reply = "Cenarius taught the same, and the hippogryphs would agree, for they gave us their trust slowly too.", fx = { align = { light = 1 } } },
-        { text = "Wild beasts are wild. Trusting them is foolish.", next = "BACK", reply = "Perhaps, but the birds were wild once, and they trusted us in the end, so I would not call it foolish.", fx = { align = { light = -1 } } },
+        { text = "Wild beasts are wild. Trusting them is foolish.", next = "BACK", reply = "So were the birds, once, and they trusted us in the end, so I would not call it foolish.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They were Cenarius's own creatures, raised wild in the forests, and they remember the Sundering in their blood if not in their minds. The old Highborne ruins across the water make them restless even now, and they never fly over Eldre'Thalas if I let them choose." } },
       choices = {
         { text = "I'll keep my magic away from them, then.", next = "BACK", reply = "The birds will be grateful, though they will still flinch a little when you pass.", fx = { align = { order = 1 } } },
-        { text = "They'll have to get used to it. Magic isn't going anywhere.", next = "BACK", reply = "Perhaps not, but they remember the Sundering in their bones, and I will not ask them to forget it for you.", fx = { align = { order = -1 } } },
+        { text = "They'll have to get used to it. Magic isn't going anywhere.", next = "BACK", reply = "They remember the Sundering in their bones all the same, and I will not ask them to forget it for you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -193,7 +193,7 @@ P:NPC {
       },
       choices = {
         { text = "Leave them alone, I'd say.", next = "BACK", reply = "That is my wish too, and I keep my riders' paths well away from the hills where they nest.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "If they attack travellers, they should be culled.", next = "BACK", reply = "Perhaps, but they were here before the travellers, and I would rather we kept to the road.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "If they attack travellers, they should be culled.", next = "BACK", reply = "Some would say so. They were here before the travellers, though, and I would rather we kept to the road.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Nothing of the sort, but the boats bring all kinds to Feathermoon, and some of them have quick hands. I keep my ledger in good order, and if anything goes missing, the Sentinels know where to look first, which is the safest place for an honest rogue to be." } },
       choices = {
         { text = "Stealing from allies is beneath me.", next = "BACK", reply = "I believe you, and I am glad to hear it, because I would rather not trouble the Sentinels.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Your ledger won't stop a real thief.", next = "BACK", reply = "Perhaps not, but the Sentinels will, and they are far less patient than my ledger.", fx = { align = { honor = -1 } } },
+        { text = "Your ledger won't stop a real thief.", next = "BACK", reply = "The Sentinels will, and they are far less patient than my ledger.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -357,7 +357,7 @@ P:NPC {
         { id = "h_again2", text = "A few centuries of keeping stores teaches patience, so I'll answer as best I can." },
       },
       choices = {
-        { text = "Mending keeps the Sentinels ready.", next = "BACK", reply = "It does, and it is kind of you to notice. Most never do.", fx = { align = { order = 1 } } },
+        { text = "Mending keeps the Sentinels ready.", next = "BACK", reply = "It is kind of you to notice. Most never do.", fx = { align = { order = 1 } } },
         { text = "A torn cloak never stopped a Sentinel.", next = "BACK", reply = "It has stopped more than one. Pay, please.", fx = { align = { order = -1 } } },
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "How do goods reach the isle?", next = "boats" },
@@ -491,7 +491,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Less than it did, because the Gordunni strip the groves near their camps and the Grimtotem take whatever they please. I've seen whole hillsides of herbs pulled up by the roots, and they won't grow back for years." } },
       choices = {
-        { text = "Then the Grimtotem must answer for it.", next = "BACK", reply = "They must, and Cairne will hear of it, but I fear the land will be slower to forgive than the elders.", fx = { align = { honor = 1 } } },
+        { text = "Then the Grimtotem must answer for it.", next = "BACK", reply = "Cairne will hear of it, but I fear the land will be slower to forgive than the elders.", fx = { align = { honor = 1 } } },
         { text = "Let the land rest. Anger won't regrow a single root.", next = "BACK", reply = "You speak with an elder's wisdom, and I will try to listen to it, though my heart is still angry.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -579,7 +579,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good way to live, Ruw.", next = "BACK", reply = "My mother's way, and her mother's before her, and I hope it will be yours.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "The land will grow back regardless.", next = "BACK", reply = "Perhaps, but more slowly each time. There is a hill above the Grimtotem camp that was stripped three summers running, and nothing grows on it now but thorns.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
+        { text = "The land will grow back regardless.", next = "BACK", reply = "In time, yes, but more slowly each time. There is a hill above the Grimtotem camp that was stripped three summers running, and nothing grows on it now but thorns.", fx = { align = { light = -1 }, trait = { skeptical = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -712,7 +712,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Respect, and an end that's quick and clean. The Earth Mother gave us the beasts to feed and clothe us, but she didn't give them to us to waste, and I've seen too many hides left to rot in Feralas by hunters who only wanted the trophy." } },
       choices = {
         { text = "Then I'll waste nothing, and take only what I need.", next = "BACK", reply = "The Earth Mother wishes us to hunt so. Bring me your first ironfur pelt and I will show you how to get a cloak and a pair of boots from the same beast.", fx = { align = { light = 1 } } },
-        { text = "A hunt is a hunt. The beasts don't care what's taken.", next = "BACK", reply = "They may not, but the Earth Mother does, and she will remember you when the hunting grows lean.", fx = { align = { light = -1 } } },
+        { text = "A hunt is a hunt. The beasts don't care what's taken.", next = "BACK", reply = "The beasts may not. The Earth Mother does, and she will remember you when the hunting grows lean.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -734,7 +734,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Plainly, now, the way the hunt speaks." },
-        { id = "h_again2", text = "My ancestors who taught me this knife are listening too, and so am I." },
+        { id = "h_again2", text = "My ancestors who taught me this knife are listening too, and I listen with them." },
       },
       choices = {
         { text = "Waste nothing of the beast.", next = "BACK", reply = "That's the old way. You learn well.", fx = { align = { honor = 1 } } },
@@ -971,13 +971,13 @@ P:NPC {
       },
       choices = {
         { text = "The Horde has every right to be here.", next = "BACK", reply = "Good that you think so, because the night elves would have us think otherwise.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "The night elves were here first.", next = "BACK", reply = "They were, and I do not deny it, but the forest is wide, and the Horde needs a place to stand.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "The night elves were here first.", next = "BACK", reply = "I do not deny it, but the forest is wide, and the Horde needs a place to stand.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     trade = {
       lines = {
-        { id = "t_default", text = "Hunters bring hides, the warriors bring cloth from the ogres they've fought, and goblins come through now and again with goods from Gadgetzan. We take what comes, and we're glad of it." },
+        { id = "t_default", text = "Hunters bring hides, the warriors bring cloth from the ogres they've fought, and goblins come through now and again with goods from Gadgetzan. We take what comes, and we're grateful for every bit." },
       },
       choices = {
         { text = "Goblins come all this way?", next = "trade_gnolls" },

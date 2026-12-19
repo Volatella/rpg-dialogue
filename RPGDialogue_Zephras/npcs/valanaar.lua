@@ -441,7 +441,7 @@ P:NPC {
       },
     },
     w8_reg2 = {
-      lines = { { id = "w8_reg2_a", text = "Never, and I hope they never do, because they tip better when they're both sure they're right. As for the refugees, a bed's a bed, and an empty one earns nothing either way, so I'll thank you not to call it soft where Swimmers can hear." } },
+      lines = { { id = "w8_reg2_a", text = "Not in my lifetime, and I hope they never do, because they tip better when they're both sure they're right. As for the refugees, a bed's a bed, and an empty one earns nothing either way, so I'll thank you not to call it soft where Swimmers can hear." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -677,7 +677,7 @@ P:NPC {
     missing2 = {
       big = true,
       lines = {
-        { id = "m2_default", text = "No, and I've made my peace with it. A recipe that never changes is one nobody's cooking anymore, and I want ours to taste of Zephras, not of a place none of us remember." },
+        { id = "m2_default", text = "Not quite, and I've made my peace with it. A recipe that never changes is one nobody's cooking anymore, and I want ours to taste of Zephras, not of a place none of us remember." },
       },
       choices = {
         { text = "Exactly. Let the old ways grow into new ones.", next = "BACK", reply = "That's it exactly, and you'd make a fine cook with that attitude. Have a bite of this.", fx = { affinity = 2, align = { order = -1 } } },

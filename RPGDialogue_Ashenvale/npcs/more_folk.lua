@@ -40,7 +40,7 @@ P:NPC {
   start = "hello",
   nodes = {
     goblin = {
-      lines = { { id = "go_default", text = "He did, and from a long way off. He walked me twice around the shredder, talking the whole time, and when I asked how it worked he slapped the manual in my hand and said every answer was in there. Then he counted the gold before I'd finished counting it myself." } },
+      lines = { { id = "go_default", text = "From a long way off. He walked me twice around the shredder, talking the whole time, and when I asked how it worked he slapped the manual in my hand and said every answer was in there. Then he counted the gold before I'd finished counting it myself." } },
       choices = {
         { text = "Whose gold was it?", next = "goblin2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -106,7 +106,7 @@ P:NPC {
       },
     },
     elves = {
-      lines = { { id = "el_default", text = "They don't, and they let us know it with arrows. But Orgrimmar has to be built and the Barrens has no trees worth the name, so we cut here, and we keep our axes close." } },
+      lines = { { id = "el_default", text = "Hah! They let us know it with arrows. But Orgrimmar has to be built and the Barrens has no trees worth the name, so we cut here, and we keep our axes close." } },
       choices = {
         { text = "The Horde needs timber. That's that.", next = "BACK", reply = "The overseers say the same. I just drive the machine.", fx = { align = { light = -1 } } },
         { text = "This forest was here first. Cut gently.", next = "BACK", reply = "Gently? It's a shredder. But I'll not cut more than I'm told, I promise you that.", fx = { align = { light = 1 } } },
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the overseer like?", next = "w_after2" },
-        { text = "You've earned more than a kind word.", next = "BACK", reply = "Maybe, but a kind word's more than the overseer gives. I'll take it." },
+        { text = "You've earned more than a kind word.", next = "BACK", reply = "A kind word's more than the overseer gives. I'll take it." },
       },
     },
     w_after2 = {
@@ -379,7 +379,7 @@ P:NPC {
     },
     x5_senani2 = {
       lines = {
-        { id = "x5_senani2_default", text = "She does, and she says the elves hunt the same way she does, taking only what they need and thanking the beast. I think she would like to meet one of them, if they were not trying to kill each other." },
+        { id = "x5_senani2_default", text = "Every season. She says the elves hunt the same way she does, taking only what they need and thanking the beast. I think she would like to meet one of them, if they were not trying to kill each other." },
       },
       choices = {
         { text = "Perhaps someday they'll meet in peace.", next = "BACK", reply = "Perhaps, young one. The winds change slowly.", fx = { align = { order = 1 } } },
@@ -839,7 +839,7 @@ P:NPC {
   nodes = {
     x5_ask = {
       lines = {
-        { id = "x5_ask_default", text = "Oh, a question for me for once! If you're passing through Darkshore, I'd love word of whether the Auberdine kelp-dyers have any storm blue left. The last cart came without any, and Aeolynn has been sulking for a week." },
+        { id = "x5_ask_default", text = "Oh, a question for me for once! If you're passing through Darkshore, I'd love word of whether the Auberdine kelp-dyers have any storm blue left. The last cart came without any, and Aeolynn has been sulking ever since." },
       },
       choices = {
         { text = "I'll look for some, if I pass that way.", next = "x5_ask2" },
@@ -882,7 +882,7 @@ P:NPC {
       },
     },
     crafters2 = {
-      lines = { { id = "cr2_default", text = "I can, and better than Raene's scouts some weeks. When Xai'ander doubles his flux, the Sentinels are expecting a fight, and when Aeolynn buys white thread, somebody is sewing shrouds. I would much rather sell her the green." } },
+      lines = { { id = "cr2_default", text = "Better than Raene's scouts some weeks. When Xai'ander doubles his flux, the Sentinels are expecting a fight, and when Aeolynn buys white thread, somebody is sewing shrouds. I would much rather sell her the green." } },
       choices = { { text = "That's a grim ledger. Something else.", next = "BACK", fx = { learn = { "sentinels" } } } },
     },
     war = {
@@ -955,7 +955,7 @@ P:NPC {
       },
       choices = {
         { text = "Why not sell him the lot?", next = "w_refuse2" },
-        { text = "He was hiding something.", next = "BACK", reply = "Perhaps, but strangers often are. I only knew that he wanted far more than any one tailor needs." },
+        { text = "He was hiding something.", next = "BACK", reply = "Strangers often are. I only knew that he wanted far more than any one tailor needs." },
       },
     },
     w_refuse2 = {
@@ -1034,7 +1034,7 @@ P:NPC {
     },
     x5_kimlya = {
       lines = {
-        { id = "x5_kimlya_default", text = "She does, and she counts them, because she knows her guests by how much they eat. She told me once that a traveller who eats nothing is either sick or planning to leave without paying." },
+        { id = "x5_kimlya_default", text = "A dozen, and she counts them, because she knows her guests by how much they eat. She told me once that a traveller who eats nothing is either sick or planning to leave without paying." },
       },
       choices = {
         { text = "Is she ever wrong?", next = "x5_kimlya2" },
@@ -1613,7 +1613,7 @@ P:NPC {
     },
     alone = {
       lines = {
-        { id = "alone_default", text = "I would, and I'd likely die of it, which is why I'm asking instead. A man can be stubborn and still know his arithmetic. One sword and one cart against a dozen cultists doesn't come out well, however much faith goes into it." },
+        { id = "alone_default", text = "And likely die of it, which is why I'm asking instead. A man can be stubborn and still know his arithmetic. One sword and one cart against a dozen cultists doesn't come out well, however much faith goes into it." },
       },
       choices = {
         { text = "Faith and a second sword. That comes out better.", next = "BACK", reply = "Much better! Come along, then, and let's show them the sum.", fx = { align = { honor = 1 } } },
@@ -1623,7 +1623,7 @@ P:NPC {
     },
     xpal = {
       lines = {
-        { id = "xpal_default", text = "It did, and I've stopped wondering at it. I was a stable hand in Elwynn when Delgren found me, and now I'm guarding a cart under trees older than Stormwind. The Light doesn't ask whether you feel ready, in my experience." },
+        { id = "xpal_default", text = "A long way, and I've stopped wondering at it. I was a stable hand in Elwynn when Delgren found me, and now I'm guarding a cart under trees older than Stormwind. The Light doesn't ask whether you feel ready, in my experience." },
       },
       choices = {
         { text = "It never has. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -1641,7 +1641,7 @@ P:NPC {
       lines = { { id = "pu_default", text = "A hard one, and a good one, though not easy to be around. He doesn't sleep much, he prays more than he eats, and he can smell a warlock's leavings in a room an hour after they've gone. I've never seen him afraid, which frightens me a little." } },
       choices = {
         { text = "What drives a man like that?", next = "purifier2" },
-        { text = "Every crusade needs one man who never doubts.", next = "BACK", reply = "Maybe so, and he's ours. The Dark Strand fear him, and that's good enough for me." },
+        { text = "Every crusade needs one man who never doubts.", next = "BACK", reply = "If so, he's ours. The Dark Strand fear him, and that's good enough for me." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2359,7 +2359,7 @@ P:NPC {
     },
     curious = {
       lines = {
-        { id = "curious_default", text = "Always, and most are kind enough to tell me. A druid explained the wild thornroot to me one evening, and a dwarf priest spent an hour on why a candle must be blessed and not merely lit. I write it all in a little book, which nobody but me will ever want to read." },
+        { id = "curious_default", text = "Every time. Most are kind enough to tell me. A druid explained the wild thornroot to me one evening, and a dwarf priest spent an hour on why a candle must be blessed and not merely lit. I write it all in a little book, which nobody but me will ever want to read." },
       },
       choices = {
         { text = "Why keep the book at all?", next = "curious2" },
@@ -2450,7 +2450,7 @@ P:NPC {
   topics = {
     elune = { { id = "tp_elune", text = "The priestesses need no reagent but the moon. I find that beautiful, and bad for business." } },
     highborne = { { id = "tp_highborne", text = "They used arcane dust as I use salt, I am told. I write that in my book as a warning, and not as a recipe." } },
-    satyrs = { { id = "tp_satyrs", text = "A satyr's magic needs no pouch of powder, only malice. I have nothing on my shelves for that, and I am glad of it." } },
+    satyrs = { { id = "tp_satyrs", text = "A satyr's magic needs no pouch of powder, only malice. I have nothing on my shelves for that, and I never will." } },
     background = { { id = "tp_background", text = "I sell reagents in Astranaar, and I ask too many questions about them. Nobody has minded yet." } },
     warsong = { { id = "tp_warsong", text = "The Warsong turn back the carts from Darnassus, and my shelves show it before anyone's. I do not understand a people who would starve a town of candles." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "The druids are my best teachers and my most patient customers. They explain everything twice and never seem to tire of it." } },
@@ -2512,7 +2512,7 @@ P:NPC {
     },
     x5_thenysil = {
       lines = {
-        { id = "x5_thenysil_default", text = "She does, and she knows every face that crosses it, including mine and all my deliveries. She let me open my stall without a word, but she watches it the way a hawk watches a field." },
+        { id = "x5_thenysil_default", text = "Day and night. She knows every face that crosses it, including mine and all my deliveries. She let me open my stall without a word, but she watches it the way a hawk watches a field." },
       },
       choices = {
         { text = "Does it bother you?", next = "x5_thenysil2" },
@@ -3066,7 +3066,7 @@ P:NPC {
     },
     x5_jeneu = {
       lines = {
-        { id = "x5_jeneu_default", text = "From de deep places under de old elf ruins, where Blackfathom go down into de dark. Je'neu say dey be servin' somethin' older dan the loa, and he don't like it, and neither do I." },
+        { id = "x5_jeneu_default", text = "From de deep places under de old elf ruins, where Blackfathom go down into de dark. Je'neu say dey be servin' somethin' older dan the loa, and he don't like it, and me neither, mon." },
       },
       choices = {
         { text = "Older than the loa?", next = "x5_jeneu2" },
@@ -3828,7 +3828,7 @@ P:NPC {
       },
       choices = {
         { text = "Nothing should be wasted.", next = "BACK", reply = "Then we agree, and I am glad of it.", fx = { align = { honor = 1 } } },
-        { text = "The forest will clean up after me.", next = "BACK", reply = "It will, but it will not thank you for the work.", fx = { align = { honor = -1 } } },
+        { text = "The forest will clean up after me.", next = "BACK", reply = "Oh, it will. It will not thank you for the work, though.", fx = { align = { honor = -1 } } },
         { text = "Fair enough. I've another question.", next = "BACK" },
       },
     },
@@ -4189,7 +4189,7 @@ P:NPC {
     },
     x5_kylanna2 = {
       lines = {
-        { id = "x5_kylanna2_default", text = "They are not, and I've told her, and she still uses them. But she's kept this Refuge alive through a hard year, so I bring her new vials and say nothing about her eyebrows." },
+        { id = "x5_kylanna2_default", text = "Not in the least. I've told her, and she still uses them. But she's kept this Refuge alive through a hard year, so I bring her new vials and say nothing about her eyebrows." },
       },
       choices = {
         { text = "Results matter more than rules.", next = "BACK", reply = "So she says, and she has the results.", fx = { align = { order = -1 } } },
@@ -4628,7 +4628,7 @@ P:NPC {
       lines = { { id = "kpr_d", text = "To Elune, before and after, as my mother did and hers before her. Before, I ask that my aim be true, and after, I thank the beast and ask the Goddess to take it into the moonlight, and if that sounds foolish to the young ones from Darnassus, they are welcome to stay foolish in some other teacher's line." } },
       choices = {
         { text = "It doesn't sound foolish. It sounds right.", next = "BACK", reply = "Easy to teach, I think. Come back to me if the hunting ever starts to feel like nothing.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "The beast won't hear the prayer. It's for us.", next = "BACK", reply = "Perhaps, and that is no small reason to say it. A hunter who needs no comfort worries me more than one who does.", fx = { align = { light = -1 } } },
+        { text = "The beast won't hear the prayer. It's for us.", next = "BACK", reply = "It is for us, and that is no small reason to say it. A hunter who needs no comfort worries me more than one who does.", fx = { align = { light = -1 } } },
       },
     },
     hnt_first = {
@@ -4653,7 +4653,7 @@ P:NPC {
     },
     w_stag2 = {
       lines = {
-        { id = "w_stag2_default", text = "He did, and she would not come within fifty paces of me, and she was gone again by the next moon. He stayed. I think he wanted me to meet her, the way a son brings someone home. I am not ashamed to say I wept a little." },
+        { id = "w_stag2_default", text = "A sleek grey she-cat. She would not come within fifty paces of me, and she was gone again by the next moon. He stayed. I think he wanted me to meet her, the way a son brings someone home. I am not ashamed to say I wept a little." },
         { id = "w_stag2_w1", when = { class = "HUNTER" }, text = "A companion walks with you, I see. Has it ever brought you something, a gift, a stone, a friend? They do, sometimes, and it means more than we deserve." },
       },
       choices = {

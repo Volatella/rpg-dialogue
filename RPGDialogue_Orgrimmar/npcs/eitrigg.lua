@@ -46,7 +46,7 @@ P:NPC {
         { id = "dd_de_default", text = "That I'd been fighting for the wrong master. I lay in the dirt with my blood running out and saw that Blackhand's Horde would never have mourned me, and it was a human, Tirion Fordring, who dragged me out of it. A warrior who dies often should ask whether the war he's dying in is worth it, young one." },
       },
       choices = {
-        { text = "The Horde is worth it. I'd die for it again.", next = "BACK", reply = "Then I hope it stays worthy of you, because the Horde I left once wasn't. Thrall's Horde is better, and you keep it that way.", fx = { align = { honor = 1 } } },
+        { text = "The Horde is worth it. I'd die for it again.", next = "BACK", reply = "Then I hope it stays worthy of you, because the Horde I left once wasn't. Thrall's Horde is better, and it falls to you to keep it so.", fx = { align = { honor = 1 } } },
         { text = "I die for my own reasons, not the Horde's.", next = "BACK", reply = "An honest answer, and an orc of my age respects honesty more than speeches. Just know your reasons well, so you can live with them.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Eitrigg.", next = "BACK" },
       },
@@ -180,7 +180,7 @@ P:NPC {
       lines = { { id = "ga_default", text = "She served Gul'dan and the council, and she knew what they were before any of us. Most orcs remember her as a traitor or a tool, and I remember that she told the truth when it could have cost her everything." } },
       choices = {
         { text = "Truth told at a cost is worth the most.", next = "BACK", reply = "She paid for it, more than most will ever know. I hope you'll remember that when you hear her name.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A spy who switches masters is still a spy.", next = "BACK", reply = "Maybe, but a spy who tells the truth at the end is worth more than a loyal liar. I'll not judge her harshly.", fx = { align = { honor = -1 } } },
+        { text = "A spy who switches masters is still a spy.", next = "BACK", reply = "A spy, aye. Still, a spy who tells the truth at the end is worth more than a loyal liar. I'll not judge her harshly.", fx = { align = { honor = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -205,7 +205,7 @@ P:NPC {
         { id = "t3_default", text = "Exiled, last I heard, living alone somewhere in the Plaguelands his kingdom became. I call him my brother, and I mean it as I mean nothing else, and some of my people will never forgive me for that." },
       },
       choices = {
-        { text = "Honor doesn't care what race it's born in.", next = "BACK", reply = "It doesn't, and Tirion proved it to me. I'm glad to hear a young orc say so.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Honor doesn't care what race it's born in.", next = "BACK", reply = "Tirion proved that to me. I'm glad to hear a young orc say so.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Humans killed our people. Debts to them are foolish.", next = "BACK", reply = "Foolish, is it? You'd have me forget the man who saved my life. I won't, and I don't ask you to understand it.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'd guess Thrall shares your view.", tag = "Persuade", next = "thrall_secret",
           check = { pass = { any = { { disposition = { min = 65 } }, { race = "Scourge" }, { trait = "kind" }, { class = "PALADIN" } } } },
@@ -242,7 +242,7 @@ P:NPC {
       lines = { { id = "bb_default", text = "Bound by blood, yes, and that is why their shame is mine to answer. If I could pull one young Blackrock out of that mountain and bring him here, I would trade every battle I won for Blackhand to do it." } },
       choices = {
         { text = "Some of them might still be saved.", next = "BACK", reply = "Some might, and I'll keep hoping it. If you ever find one who wants to leave, bring him to me.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They chose their side. Let them die on it.", next = "BACK", reply = "Many will, and I'll grieve them anyway, because they're still my blood. That's the shame I carry.", fx = { align = { light = -1 } } },
+        { text = "They chose their side. Let them die on it.", next = "BACK", reply = "Many will. I'll grieve them anyway, because they're still my blood. That's the shame I carry.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Eitrigg.", next = "BACK" },
       },
     },

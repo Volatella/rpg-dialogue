@@ -204,7 +204,7 @@ P:NPC {
 
     xlight = {
       big = true,
-      lines = { { id = "xl_default", text = "It would, and then I'd draw it again, and we'd both have wasted an afternoon. Your Light raised no hand when the plague came through these graves, so you'll forgive me if I trust a circle I drew myself." } },
+      lines = { { id = "xl_default", text = "Let it try. Then I'd draw it again, and we'd both have wasted an afternoon. Your Light raised no hand when the plague came through these graves, so you'll forgive me if I trust a circle I drew myself." } },
       choices = {
         { text = "The Light still answers the Forsaken who seek it.", next = "BACK", reply = "Sarvis says much the same, and I've no quarrel with whatever answers him. My circle answers me, and that's the arrangement I prefer.", fx = { align = { light = 1 } } },
         { text = "Fair. The Light did little enough for Lordaeron.", next = "BACK", reply = "There's someone I could talk to. Don't let Sarvis hear you say it.", fx = { align = { light = -1 } } },
@@ -269,7 +269,7 @@ P:NPC {
         { id = "h_again2", text = "Lessons here don't run to schedules, so carry on." },
       },
       choices = {
-        { text = "A rogue should never cut the purse of someone who can't spare it.", next = "BACK", reply = "No, and the best of us never have. There's plenty of rich men left to rob in Lordaeron.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A rogue should never cut the purse of someone who can't spare it.", next = "BACK", reply = "Never. The best of us never have. There's plenty of rich men left to rob in Lordaeron.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A purse is a purse. Rich or poor, I'll take it.", next = "BACK", reply = "Take a beggar's last copper and call it skill, then, and I'll call it something else.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "What do you teach first?", next = "first" },
@@ -432,7 +432,7 @@ P:NPC {
       lines = { { id = "mw_default", text = "I cried, the first time, or did whatever we do instead of crying. Conjuring something out of nothing is the first proof that magic is still yours after everything else was taken, and the orcs who visit the Undercity need the water besides." } },
       choices = {
         { text = "I'll make it for whoever's thirsty, then.", next = "BACK", reply = "Every camp in the Horde will welcome you, which is more than most of us can say.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The living can find their own water.", next = "BACK", reply = "They can, and they'll remember that you made them. The dead need friends more than the living do.", fx = { align = { light = -1 } } },
+        { text = "The living can find their own water.", next = "BACK", reply = "Oh, they can. They'll remember that you made them. The dead need friends more than the living do.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

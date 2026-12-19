@@ -150,7 +150,7 @@ P:NPC {
         { id = "pe_default", text = "Peace? With a thing that eats peons? Thrall made peace with the tauren and the trolls, and that was wise, but the quilboar have never asked, and I'd not believe them if they did." },
       },
       choices = {
-        { text = "Some of them might listen, if anyone tried.", next = "BACK", reply = "Maybe, and maybe the Ravener will take up farming. I've seen what they leave in their pens, and I'd sooner talk peace with the wind.", fx = { align = { honor = 1 } } },
+        { text = "Some of them might listen, if anyone tried.", next = "BACK", reply = "Sure, and the Ravener might take up farming. I've seen what they leave in their pens, and I'd sooner talk peace with the wind.", fx = { align = { honor = 1 } } },
         { text = "Some foes can't be reasoned with. Kill them all.", next = "BACK", reply = "Now you speak like a soldier of the Horde. Some beasts only understand the axe, and the quilboar have taught every grunt at the Crossroads that lesson.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1068,7 +1068,7 @@ P:NPC {
     gm_challenge = {
       lines = { { id = "gmchallenge_default", text = "Hmph. Zan'jo would agree with you. He once told me my axe hafts were too heavy, and I threw him out of the camp for a day. He was right, and I changed them, and I still haven't told him that either." } },
       choices = {
-        { text = "You owe him more than one message, Gor'mak.", next = "BACK", reply = "Hm. Maybe I do. Don't tell him I said so.", fx = { affinity = 1 } },
+        { text = "You owe him more than one message, Gor'mak.", next = "BACK", reply = "Hm. Maybe I do. But that stays between us.", fx = { affinity = 1 } },
         { text = "Back to my other questions, then.", next = "BACK" },
       },
     },
@@ -1148,7 +1148,7 @@ P:NPC {
     },
     camps_stance = {
       big = true,
-      lines = { { id = "cs_default", text = "He does, and I've chewed on that for years. Some grunts call it wisdom, and some call it weakness. Which is it, to you?" } },
+      lines = { { id = "cs_default", text = "Peace with the humans. I've chewed on that for years. Some grunts call it wisdom, and some call it weakness. Which is it, to you?" } },
       choices = {
         { text = "Wisdom. Endless war is how we got the demon blood.", next = "BACK", reply = "Hm. You speak like a shaman. Thrall would say the same, and he carries the Doomhammer while I carry a spear, so I'll not argue.", fx = { align = { order = 1 } } },
         { text = "Weakness. The humans haven't earned peace.", next = "BACK", reply = "My blood boils at it too. But I follow the Warchief, so I'll keep my hammer for raptors.", fx = { align = { order = -1 } } },
@@ -1201,7 +1201,7 @@ P:NPC {
   nodes = {
     x4_dye = {
       lines = {
-        { id = "x4_dye_1", text = "From de land itself, mon, if you know where to look. De red comes from de Barrens dust boiled wit' salt, de blue from a root de tauren dig near de oases, an' de black from burnt thorn bark, which stains your hands for a week." },
+        { id = "x4_dye_1", text = "From de land itself, mon, if you know where to look. De red comes from de Barrens dust boiled wit' salt, de blue from a root de tauren dig near de oases, an' de black from burnt thorn bark, which stains your hands for days, mon." },
       },
       choices = {
         { text = "Which is the hardest to make?", next = "x4_dye2" },
@@ -1529,7 +1529,7 @@ P:NPC {
     },
     x4_mine2 = {
       lines = {
-        { id = "x4_mine2_1", text = "I can, but I will not today, because these boots have a few more miles in them yet. Bring them to me when the sole splits, and I will make them new for you, and tell the leather where you have taken it." },
+        { id = "x4_mine2_1", text = "Not today, little one, because these boots have a few more miles in them yet. Bring them to me when the sole splits, and I will make them new for you, and tell the leather where you have taken it." },
       },
       choices = {
         { text = "I'll bring them when they split.", next = "BACK", reply = "Good. Walk with the Earth Mother until then." },
@@ -1578,7 +1578,7 @@ P:NPC {
       lines = { { id = "hi_default", text = "Zhevra, thunder lizard and plainstrider, mostly, and the odd raptor when the hunters are brave. Every hide was a life, so I say a word for each before the blade goes in, and I make sure none of it is wasted." } },
       choices = {
         { text = "That's the right way to treat the hunt.", next = "BACK", reply = "I was never taught another. I am glad you see it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A hide is a hide. The beast doesn't care anymore.", next = "BACK", reply = "Perhaps not, but I do, and the hide is better for it. Careless hands make careless leather.", fx = { align = { light = -1 } } },
+        { text = "A hide is a hide. The beast doesn't care anymore.", next = "BACK", reply = "The beast doesn't. I do, and the hide is better for it. Careless hands make careless leather.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

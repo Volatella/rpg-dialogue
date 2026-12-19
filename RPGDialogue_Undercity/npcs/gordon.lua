@@ -90,7 +90,7 @@ P:NPC {
     },
     living_warm = {
       lines = {
-        { id = "lw_default", text = "I was, and I was a fool with it. I took in a farm boy and taught him to fold steel, and I'd have given him the forge when my hands went, so don't tell me what the warm are capable of; I've had the lesson." },
+        { id = "lw_default", text = "That I was, and a fool with it. I took in a farm boy and taught him to fold steel, and I'd have given him the forge when my hands went, so don't tell me what the warm are capable of; I've had the lesson." },
       },
       choices = {
         { text = "Who was the farm boy?", next = "davin" },
@@ -187,7 +187,7 @@ P:NPC {
     },
     customers = {
       lines = {
-        { id = "cu_default", text = "Deathguards, mostly, and the Sepulcher out in Silverpine, where Podrig writes me orders in a hand so neat it's nearly rude. The warm ones come in for axes and leave smelling the oil, and I take their coin all the same." },
+        { id = "cu_default", text = "Deathguards, mostly, and the Sepulcher out in Silverpine, where Podrig writes me orders in a hand so neat it's nearly rude. The warm ones come in for axes and leave smelling the oil, and their coin spends just as well." },
         { id = "cu_quest", when = { questDone = TODO_QUEST("Ride to the Undercity") },
           text = "The Sepulcher, for one, and you carried their last order yourself. Podrig loses blades to the worgen faster than I can temper them, and he never once asks what I think of the living, so I like him." },
       },
@@ -232,7 +232,7 @@ P:NPC {
     },
     xdead_decent = {
       lines = {
-        { id = "xdd_default", text = "So had I, and I taught one of them to fold steel. I'll not argue with you, friend, because you're one of ours, but I'll be waiting for the bolt all the same." },
+        { id = "xdd_default", text = "So had I, and I taught one of them to fold steel. I'll not argue with you, friend, because you're one of ours, but I'll be waiting for the bolt, even so." },
       },
       choices = {
         { text = "Who taught you to wait for it?", next = "davin" },
@@ -270,7 +270,7 @@ P:NPC {
 
     xknife = {
       lines = {
-        { id = "xk_default", text = "No, and I won't. I set the tang straight at last, which took me two evenings, and it's under the counter where the warm ones can't see it. If he ever comes for it, I'll know what to say, and if he doesn't, I'll have a good knife." },
+        { id = "xk_default", text = "Never sold it, and I won't. I set the tang straight at last, which took me two evenings, and it's under the counter where the warm ones can't see it. If he ever comes for it, I'll know what to say, and if he doesn't, I'll have a good knife." },
       },
       choices = {
         { text = "I hope he comes, Gordon.", next = "BACK", fx = { affinity = 1 } },

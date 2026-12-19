@@ -151,7 +151,7 @@ P:Pool {
         { id = "r_nightelf", when = { race = "NightElf" }, text = "You come to me as a wisp, like all your people: a little light, insisting." },
         { id = "r_human", when = { race = "Human" }, text = "Your people came here by the thousand the year Lordaeron fell, and I remember every one of them, though I try not to." },
         { id = "r_gnome", when = { race = "Gnome" }, text = "You are already measuring this place, but do not bother, because it changes when no one is looking." },
-        { id = "r_dwarf", when = { race = "Dwarf" }, text = "Your kind always ask whether the stone remembers them. It does, and so do I." },
+        { id = "r_dwarf", when = { race = "Dwarf" }, text = "Your kind always ask whether the stone remembers them. It does, and so, for what it is worth, do I." },
         { id = "r_orc", when = { race = "Orc" }, text = "Your people arrive angry and leave angry, but you arrived curious, so stay that way." },
         { id = "r_tauren", when = { race = "Tauren" }, text = "Your ancestors pass by here on their way somewhere, and they nod to me as they go, though I have never learned where that is." },
         { id = "r_troll", when = { race = "Troll" }, text = "Your loa sniff at the edges of this place but never come in, and I have never asked them why." },
@@ -1457,7 +1457,7 @@ P:Pool {
       },
     },
     c_mage3b = {
-      lines = { { id = "c_mage_3b", text = "You would, and that frightens me more than anything you could cast. The hill is patient with fools, but it is not patient forever." } },
+      lines = { { id = "c_mage_3b", text = "That frightens me more than anything you could cast. The hill is patient with fools, but it is not patient forever." } },
       choices = {
         { text = "Let's talk about something else.", next = "talk" },
         { text = "Return me to life.", next = "BUSINESS" },

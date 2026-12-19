@@ -196,7 +196,7 @@ P:NPC {
     x8_lost = {
       lines = {
         { id = "x8_lost_1", text = "You do, the particular frown of someone who had a fish on the line and lost it at the last moment and has thought about it ever since. Tell me, how big was it?" },
-        { id = "x8_lost_2", when = { profession = "Fishing" }, text = "You do, and every fisher wears it, so I recognised the look at once. You had a fish on the line, lost it at the last, and you have thought about it ever since. How big was it?" },
+        { id = "x8_lost_2", when = { profession = "Fishing" }, text = "Every fisher wears that look, so I knew it at once. You had a fish on the line, lost it at the last, and you have thought about it ever since. How big was it?" },
       },
       choices = {
         { text = "Enormous. As long as my arm, at least.", next = "BACK", reply = "They are always as long as your arm. That is how you know it was real.", fx = { trait = { witty = 1 } } },
@@ -322,7 +322,7 @@ P:NPC {
   },
   topics = {
     auberdine = { { id = "tp_yauberdine", text = "My old home on the Darkshore coast. The water is cold and the fish are slow." } },
-    fishing = { { id = "tp_yfishing", text = "Brannock is the finest fisher I know, and wrong about bait. Do not tell him I said so." } },
+    fishing = { { id = "tp_yfishing", text = "Brannock is the finest fisher I know, and wrong about bait. He must never hear it from me." } },
     background = { { id = "tp_bg", text = "I have kept fishers supplied since the stronghold was a row of tents. The trade is quiet, and I like it so." } },
     _none = { { id = "tp_none", text = "That is beyond my baskets, I fear. Ask at the inn; Shyria hears everything." } },
   },
@@ -634,7 +634,7 @@ P:NPC {
     },
     thin = {
       lines = { { id = "t_default", text = "Thinner every season, and you are observant to see it. There are naga on our own island, ogres in the highlands and gnolls on the road, and only so many glaives to send against all three." } },
-      choices = { { text = "Then they can use my help. Something else.", next = "BACK", reply = "They can, and they will say so less gracefully than I do. Speak with the General's officers.", fx = { affinity = 1 } } },
+      choices = { { text = "Then they can use my help. Something else.", next = "BACK", reply = "They will say so less gracefully than I do. Speak with the General's officers.", fx = { affinity = 1 } } },
     },
     yfar_out = {
       lines = {
@@ -911,7 +911,7 @@ P:NPC {
     },
     x8_cook2 = {
       lines = {
-        { id = "x8_cook2_1", text = "Never, and I do not mind it. I eat the last of whatever is left when the watch has been fed, standing at the pot, and it always tastes better than anything I would cook for myself." },
+        { id = "x8_cook2_1", text = "Not once in years, and I do not mind it. I eat the last of whatever is left when the watch has been fed, standing at the pot, and it always tastes better than anything I would cook for myself." },
       },
       choices = {
         { text = "Then the watch is lucky, Mardrack.", next = "BACK" },
@@ -1367,7 +1367,7 @@ P:NPC {
     },
     ykal_druid = {
       lines = {
-        { id = "yykal_druid_d", text = "I could, and I have been offered before, but I would only have to come back up again in the morning. The Sentinels need someone on this stone, and I have grown used to the climb, or rather, to waiting for it." },
+        { id = "yykal_druid_d", text = "Oh, I have been offered before, but I would only have to come back up again in the morning. The Sentinels need someone on this stone, and I have grown used to the climb, or rather, to waiting for it." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },

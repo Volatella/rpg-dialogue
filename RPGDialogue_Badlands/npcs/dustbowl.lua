@@ -124,13 +124,13 @@ P:NPC {
     },
     op_league_seal = {
       lines = {
-        { id = "opls_default", text = "Maybe ye're right, an' maybe that's the sense I should've had a month ago. Still, a dwarf who leaves a door shut is no' much of a dwarf, an' I'll go back in all the same." },
+        { id = "opls_default", text = "Maybe ye're right, an' maybe that's the sense I should've had a month ago. Still, a dwarf who leaves a door shut is no' much of a dwarf, an' I'll go back in, for all that." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xpt_gnome = {
       big = true,
-      lines = { { id = "xpt_gnome_default", text = "Always, but what it needs most is clever hands and quiet feet, because the troggs come up out of Uldaman whenever we make too much noise. A gnome or two with sense and a few fighters to keep the troggs off them would set the dig forward a month." } },
+      lines = { { id = "xpt_gnome_default", text = "There's never a shortage of work, but what it needs most is clever hands and quiet feet, because the troggs come up out of Uldaman whenever we make too much noise. A gnome or two with sense and a few fighters to keep the troggs off them would set the dig forward a month." } },
       choices = {
         { text = "Knowledge is worth the risk. The League should dig deeper.", next = "BACK", reply = "Deeper, aye, an' carefully, wi' clever hands like yer own. The League would be glad o' ye.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some vaults were sealed for a reason. Leave them shut.", next = "BACK", reply = "Sealed, aye, an' the troggs found the seals anyway. If they're open, I'd rather we saw what's inside first.", fx = { align = { order = 1 } } },
@@ -167,7 +167,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "His notes are full o' discs an' keepers an' a vault o' stone older than Ironforge, an' I cannae make sense o' half of it. The Explorers' League would give their beards for a mage who could, an' maybe they'll get one, if ye're willin'." } },
       choices = {
-        { text = "Some old vaults should stay sealed, Prospector.", next = "BACK", reply = "Maybe, but Hammertoe didnae think so, an' neither do I. Still, I'll no' blame ye for the caution.", fx = { align = { order = 1 } } },
+        { text = "Some old vaults should stay sealed, Prospector.", next = "BACK", reply = "Aye, could be. Hammertoe didnae think so, an' neither do I. Still, I'll no' blame ye for the caution.", fx = { align = { order = 1 } } },
         { text = "Whatever's sealed in Uldaman, I want to see it.", next = "BACK", reply = "So did Hammertoe, an' look where it got him. Go carefully, an' bring back his notes if ye find them.", fx = { align = { order = -1 } } },
         { text = "Let's leave Uldaman for now.", next = "BACK" },
       },
@@ -462,7 +462,7 @@ P:NPC {
     },
     xpriest = {
       big = true,
-      lines = { { id = "xpriest_default", text = "It doesn't, and I can't think why, which is driving me to distraction, because of every reaction I've written down, prayer is the only thing that makes it grind its teeth, if it has teeth. My guess is that anything with a will of its own unsettles it, since it's had nothing but rock and my shackles for company." } },
+      lines = { { id = "xpriest_default", text = "Not one bit, and I can't think why, which is driving me to distraction, because of every reaction I've written down, prayer is the only thing that makes it grind its teeth, if it has teeth. My guess is that anything with a will of its own unsettles it, since it's had nothing but rock and my shackles for company." } },
       choices = {
         { text = "Keep it bound, Lotwil. Rock that thinks is dangerous.", next = "BACK", reply = "Dangerous, yes, but fascinating. Bound it stays, though I may double the shackles tonight.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Perhaps it simply wants to be free, Lotwil.", next = "BACK", reply = "Free? It's a rock! Though I'll admit it does seem to want something, and that's what I'd like to measure.", fx = { align = { order = -1 } } },

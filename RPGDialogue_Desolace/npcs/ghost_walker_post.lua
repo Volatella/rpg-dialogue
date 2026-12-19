@@ -56,7 +56,7 @@ P:NPC {
           text = "The earth under the post is quiet for the first time in my life, and the shaman say the centaur's mother is dead below Maraudon. I don't know whether to give thanks or to brace for what the clans do without her." },
       },
       again = {
-        { id = "h_again", text = "The spirits are patient, {class}, and so am I." },
+        { id = "h_again", text = "The spirits are patient, {class}, and they have taught me the same." },
         { id = "h_again2", text = "Here the wind carries nothing away that it doesn't bring back, so talk freely." },
       },
       choices = {
@@ -301,7 +301,7 @@ P:NPC {
       },
     },
     hn_ce_refuse = {
-      lines = { { id = "hn_ce_refuse_l", narr = "He sets down the ladle and is quiet for a moment.", text = "Perhaps, and I've turned it over many a night. But a centaur who was fed remembers that a tauren once fed him. I would rather plant that memory than another grudge, even in this grey ground." } },
+      lines = { { id = "hn_ce_refuse_l", narr = "He sets down the ladle and is quiet for a moment.", text = "Some of them, I suppose. I've turned it over many a night. But a centaur who was fed remembers that a tauren once fed him. I would rather plant that memory than another grudge, even in this grey ground." } },
       choices = {
         { text = "I hope you're right.", next = "BACK", reply = "So do I, friend. Now eat, while it's warm." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -346,7 +346,7 @@ P:NPC {
     w7_feast2 = {
       lines = {
         { id = "w7_feast2_l1", text = "He did, for nearly the whole meal, which no one at this post has seen before or since. He said nothing at all, but he wiped the bowl with his bread, and from an orc that is as good as a speech." },
-        { id = "w7_feast2_l2", when = { race = "Orc" }, text = "He did, and you'll know what it means when an orc of his years puts down his map to eat. He said nothing, but he wiped the bowl clean, and that is as good as a song from your people." },
+        { id = "w7_feast2_l2", when = { race = "Orc" }, text = "Sat and ate. You'll know what it means when an orc of his years puts down his map to eat. He said nothing, but he wiped the bowl clean, and that is as good as a song from your people." },
       },
       choices = {
         { text = "That's high praise from him.", next = "BACK" },
@@ -377,8 +377,8 @@ P:NPC {
         { id = "ss_default", text = "The drovers weep, but it's the kodo's right to choose where it dies. A young drover from the Barrens once whipped an old one past the graveyard to finish a run, and Gurda had him sent home." },
       },
       choices = {
-        { text = "Gurda was right. The kodo chose.", next = "BACK", reply = "She was, and the drovers know it now, and none of them have whipped a kodo past the graveyard since.", fx = { align = { order = -1 } } },
-        { text = "A drover has a duty to finish the run.", next = "BACK", reply = "Perhaps, but a kodo has walked a long way for us, and I think it has earned the right to stop where it pleases.", fx = { align = { order = 1 } } },
+        { text = "Gurda was right. The kodo chose.", next = "BACK", reply = "The drovers know it now, and none of them have whipped a kodo past the graveyard since.", fx = { align = { order = -1 } } },
+        { text = "A drover has a duty to finish the run.", next = "BACK", reply = "A kodo has walked a long way for us, and I think it has earned the right to stop where it pleases.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -600,7 +600,7 @@ P:NPC {
       },
       choices = {
         { text = "Spoils of war belong to the victors.", next = "BACK", reply = "The Horde agrees, though I still won't buy anything made from the centaur themselves.", fx = { align = { light = -1 } } },
-        { text = "Their things should be left with their dead.", next = "BACK", reply = "Perhaps, but the dead won't wear them, and the living need the thread, so I take what I can use.", fx = { align = { light = 1 } } },
+        { text = "Their things should be left with their dead.", next = "BACK", reply = "The dead won't wear them, and the living need the thread, so I take what I can use.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

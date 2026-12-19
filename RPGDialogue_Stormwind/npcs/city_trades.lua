@@ -26,7 +26,7 @@ P:NPC {
         { text = "The knowledge of herbs should be learned slowly, season by season.", next = "BACK", reply = "Yes, as the druids learned it, one turning of the moon at a time.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strip the field bare; there's always more growing somewhere.", next = "BACK", reply = "The loggers in Ashenvale think so, and the forest weeps for it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Even trimmed earth deserves care and respect, Tannysa.", next = "BACK", reply = "You are kind to say so. I tend these beds as gently as I would a grove, and some mornings they almost answer.", fx = { align = { order = 1 } } },
-        { text = "Tidy gardens are dead gardens. Let them grow wild.", next = "BACK", reply = "They would, and the gardeners would weep, and the nobles would summon the guard. I let them grow a little wild where nobody looks.", fx = { align = { order = -1 } } },
+        { text = "Tidy gardens are dead gardens. Let them grow wild.", next = "BACK", reply = "The gardeners would weep, and the nobles would summon the guard. I let them grow a little wild where nobody looks.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -46,7 +46,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Every morning, a little, because they plant in rows and prune whatever disagrees with them. Still, the roses here have learned to grow crooked when the gardeners aren't looking, and I like them for it." } },
       choices = {
-        { text = "Humans need their rows. It's how they make a city hold together.", next = "BACK", reply = "Perhaps, and I have seen the city hold where forests fell. Still, I would trade a few rows for one honest crooked root.", fx = { align = { order = 1 } } },
+        { text = "Humans need their rows. It's how they make a city hold together.", next = "BACK", reply = "That is so. I have seen the city hold where forests fell. Still, I would trade a few rows for one honest crooked root.", fx = { align = { order = 1 } } },
         { text = "Let the roses grow crooked. Rows are only a cage with flowers.", next = "BACK", reply = "You speak like a druid, and the roses agree with you. I shall leave the next crooked one alone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -126,7 +126,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I'm sorting these cuttings, but the earthroot won't mind waiting." },
-        { id = "h_again2", text = "The trees are patient, and so am I." },
+        { id = "h_again2", text = "The trees are patient; I've learned it from them." },
       },
       choices = {
         { text = "Teach me herbalism.", next = "BUSINESS" },
@@ -602,7 +602,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Plenty, for sweethearts and mothers, and a few for the Cathedral steps. A sergeant buys one red rose from me every time he leaves for Redridge, and he's come back eleven times now." } },
       choices = {
         { text = "Everyone should leave something kind behind before a march.", next = "BACK", reply = "The sergeant thinks so, and he's come home every time so far. I hope it keeps working.", fx = { align = { light = 1 } } },
-        { text = "I don't buy flowers. It's bad luck to say goodbye.", next = "BACK", reply = "Oh, dear, that's terribly sad. I hope you have someone waiting all the same.", fx = { align = { light = -1 } } },
+        { text = "I don't buy flowers. It's bad luck to say goodbye.", next = "BACK", reply = "Oh, dear, that's terribly sad. I do hope you have someone waiting, even so.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -683,7 +683,7 @@ P:NPC {
       lines = { { id = "a2_default", text = "Some of them. They used to buy daisies, cheap and cheerful, until the city stopped paying the men. Now they buy nothing, and I've started leaving a bunch at their doors." } },
       choices = {
         { text = "That's a kindness. The city could learn from you.", next = "BACK", reply = "Thank you, dear. The city's never been one for flowers, but I keep trying.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Giving away stock won't keep your shop open.", next = "BACK", reply = "No, but it keeps me sleeping at night, dear, and that's worth something too.", fx = { align = { light = -1 } } },
+        { text = "Giving away stock won't keep your shop open.", next = "BACK", reply = "Not a copper's worth. It keeps me sleeping at night, dear, and that's worth something too.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -37,7 +37,7 @@ P:NPC {
     },
     x8_broken2 = {
       lines = {
-        { id = "x8_broken2_1", text = "No, and we should not. Our orders are to leave them alone, and most of us are glad of the orders, because what would we say to them? I would not know how to begin an apology for a world." },
+        { id = "x8_broken2_1", text = "Never, nor should we. Our orders are to leave them alone, and most of us are glad of the orders, because what would we say to them? I would not know how to begin an apology for a world." },
       },
       choices = {
         { text = "Perhaps leaving them in peace is the apology.", next = "BACK", reply = "Perhaps. It is a poor one, but it is all we have to give." },
@@ -471,7 +471,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I tend the spirits for Stonard, and in this swamp, the spirits of water outnumber all the rest. They are restless, because something old and wicked sleeps beneath the sunken temple." } },
-      again = { { id = "h_again", text = "The spirits of this swamp are restless, and so am I." } },
+      again = { { id = "h_again", text = "The spirits of this swamp are restless, and they make me restless too." } },
       choices = {
         { text = "What sleeps under the temple?", next = "temple" },
         { text = "How did shamanism return to the orcs?", next = "return" },
@@ -816,7 +816,7 @@ P:NPC {
     },
   },
   topics = {
-    pool_of_tears = { { id = "tp_xpool_of_tears", text = "The blankest spot on my maps, and I would like to keep it that way." } },
+    pool_of_tears = { { id = "tp_xpool_of_tears", text = "The blankest spot on my maps, and I'd rather leave it blank." } },
     stonard = { { id = "tp_xstonard", text = "A fortress on a map that keeps changing under it." } },
     background = { { id = "tp_bg", text = "I'm Stonard's mapmaker, and I know this swamp better on paper than most do on foot." } },
     _none = { { id = "tp_none", text = "It isn't on any of my maps, so I cannot help you." } },

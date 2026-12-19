@@ -40,7 +40,7 @@ P:NPC {
     },
     x8_relic2 = {
       lines = {
-        { id = "x8_relic2_1", text = "No, and that is the trouble with watching from a cliff: I see what is carried, and never what is done with it. I keep a list, written in Darnassian on bark, and if the day comes when Talrendis listens, they will find every piece on it." },
+        { id = "x8_relic2_1", text = "I do not. That is the trouble with watching from a cliff: I see what is carried, and never what is done with it. I keep a list, written in Darnassian on bark, and if the day comes when Talrendis listens, they will find every piece on it." },
       },
       choices = {
         { text = "A careful record. The Sentinels should be grateful.", next = "BACK" },
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you ever find out what it was?", next = "w_hard2" },
-        { text = "Eleven hours is a long time.", next = "BACK", reply = "It was, and my arms shook for most of it. I don't think I'd do it again, and I don't think I'd say no." },
+        { text = "Eleven hours is a long time.", next = "BACK", reply = "My arms shook for most of it. I don't think I'd do it again, and I don't think I'd say no." },
       },
     },
     w_hard2 = {

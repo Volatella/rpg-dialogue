@@ -98,7 +98,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "You could, and you'd learn more in one night than my Sentinels have in a month, because the Forsaken know our footsteps by now. Bring me what they're brewing and who's brewing it, and don't touch anything with your bare hands." } },
+      lines = { { id = "xrogue_default", text = "Closer than my scouts can. You'd learn more in one night than my Sentinels have in a month, because the Forsaken know our footsteps by now. Bring me what they're brewing and who's brewing it, and don't touch anything with your bare hands." } },
       choices = {
         { text = "I'll bring you proof, and spill no blood doing it.", next = "BACK", reply = "Good. A quiet proof is worth more to me than a dozen dead Forsaken.", fx = { align = { honor = 1 } } },
         { text = "I'll bring proof, and leave their brewers dead in the mist.", next = "BACK", reply = "Then bring me the proof first and the rest after, if you must. I want to know what they're brewing.", fx = { align = { honor = -1 } } },
@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "The druids would rather you didn't try, because the last ones who thought they could master Felwood's sickness were the Shadow Council at Jaedenar, and you can see what it made of them. Help me learn what the Forsaken are brewing, and leave the soil to those who can listen to it." } },
       choices = {
         { text = "I'll leave it to the druids, as you ask.", next = "BACK", reply = "Wise, mage. Felwood is warning enough for any of us.", fx = { align = { order = 1 } } },
-        { text = "If the druids can't cleanse it, someone else should try.", next = "BACK", reply = "Perhaps, but someone else tried once already, and look at Jaedenar. I'd ask you to be careful.", fx = { align = { order = -1 } } },
+        { text = "If the druids can't cleanse it, someone else should try.", next = "BACK", reply = "Someone else tried once already, and look at Jaedenar. I'd ask you to be careful.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -567,7 +567,7 @@ P:NPC {
     },
     strand2 = {
       lines = {
-        { id = "strand2_default", text = "They would, and perhaps they are not wrong, but my people need timber and they are not going to freeze for an elf's sake. Some say we should parley with the Sentinels, and some say the axe is the only word they hear." },
+        { id = "strand2_default", text = "Perhaps they are not wrong, but my people need timber and they are not going to freeze for an elf's sake. Some say we should parley with the Sentinels, and some say the axe is the only word they hear." },
       },
       choices = {
         { text = "Talk first. The Horde needs peace more than wood.", next = "BACK", reply = "Some say so, and I'd not argue. But the Warchief decides, and I hold the shore.", fx = { align = { order = 1 }, affinity = 1 } },

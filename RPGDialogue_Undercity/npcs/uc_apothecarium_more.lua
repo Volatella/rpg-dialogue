@@ -91,7 +91,7 @@ P:NPC {
     },
     d2_heal = {
       lines = {
-        { id = "d2_heal_1", text = "You could, and I'd thank you not to, at least not until I've written down how she feels without it. Once I've noted the baseline, you're welcome to try, and I'll note that too." },
+        { id = "d2_heal_1", text = "I'd thank you not to, at least not until I've written down how she feels without it. Once I've noted the baseline, you're welcome to try, and I'll note that too." },
       },
       choices = {
         { text = "You're a hard man, Cuely.", next = "BACK", reply = "I'm a careful one. She'll be glad of it, when the elixir works." },
@@ -480,7 +480,7 @@ P:NPC {
       big = true,
       lines = { { id = "kn_default", text = "Every fool with a sword in Lordaeron died just as quickly as the scholars did, and the scholars at least understood why. Your arm will give out in time; what you know of the world stays useful long after." } },
       choices = {
-        { text = "Understanding why didn't save anyone, Parqual.", next = "BACK", reply = "It didn't, and that's my great failure, I suppose. But it might save the next lot, if they ever listen.", fx = { align = { honor = -1 } } },
+        { text = "Understanding why didn't save anyone, Parqual.", next = "BACK", reply = "No. That's my great failure, I suppose. But it might save the next lot, if they ever listen.", fx = { align = { honor = -1 } } },
         { text = "Then I'll learn the history before I swing again.", next = "BACK", reply = "Splendid, and you'll be the first of my students who ever said so. Sit down, and I'll start with the Second War.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

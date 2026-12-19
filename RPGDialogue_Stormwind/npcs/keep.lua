@@ -18,7 +18,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you. Come in and sit, friend, and keep your voice low, for you're one of the few I trust in this whole Chamber." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Quietly, please. I'll hear what you've to say, but I'll be choosing my words carefully, as you should too." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "I'll not pretend to welcome you in my own chamber. The Church calls what you do a sin, and so do I." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "I'll not pretend to welcome you in my own chamber. The Church calls what you do a sin, and I'll not argue with it." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Every soul the Church has lost to the shadow began by thinking they could master it. Speak, and then go." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've proved more honest than I feared, I'll admit. I still won't bless your work, but you may sit." },
     { id = "g_court", text = "Softly, if you would. The Chamber has more ears than chairs." },
@@ -225,7 +225,7 @@ P:NPC {
     priest_choice = {
       lines = { { id = "pc_default", text = "Most of us would, and the Cathedral needs healers far more than it needs another bishop at court. But if you ever find the people you heal keep coming back with the same wounds, come and see me, and we'll talk about why." } },
       choices = {
-        { text = "The court should hear about those wounds.", next = "BACK", reply = "It should, and I'll make sure it does, if you bring them to me. Come back with names and places.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
+        { text = "The court should hear about those wounds.", next = "BACK", reply = "Then I'll make sure it does, if you bring them to me. Come back with names and places.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
         { text = "I'll trust the court to know its business.", next = "BACK", reply = "May it, for both our sakes. I've seen it make mistakes enough to keep me in this room.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -240,7 +240,7 @@ P:NPC {
     rogue = {
       lines = { { id = "rogue_l", text = "They'd be appalled to hear it, and they'd be very good at it. The Church has its listeners, child, as SI:7 has its knives, and I'd thank you not to compare them in Master Shaw's hearing." } },
       choices = {
-        { text = "Listening is the same work, whoever pays.", next = "BACK", reply = "Perhaps, but the purpose isn't, and that's the whole of it. I'd thank you to remember who we listen for.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
+        { text = "Listening is the same work, whoever pays.", next = "BACK", reply = "The work may be the same. The purpose isn't, and that's the whole of it. I'd thank you to remember who we listen for.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "The Church's way is the honest one.", next = "BACK", reply = "I'd like to think so, and I pray it stays that way. Thank you, child.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd wager the Church has other ears in the city.", next = "rogue2" },
       },

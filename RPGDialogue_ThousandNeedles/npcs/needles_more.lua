@@ -324,7 +324,7 @@ P:NPC {
   topics = {
     knows = { { id = "tp_knows", text = "Thread, salt, dye, and how much rope it takes to lift a crate of each." } },
     centaur = { { id = "tp_ce", text = "The Galak hold the canyon floor. They don't climb well, and I thank the Earth Mother for it daily." } },
-    earth_mother = { { id = "tp_em", text = "She keeps the rope from fraying, I like to think, though I check it myself all the same." } },
+    earth_mother = { { id = "tp_em", text = "She keeps the rope from fraying, I like to think, though I check it myself every morning." } },
     advice = { { id = "tp_ad", text = "Never stand under the lift when it's loaded. Never." } },
     _none = { { id = "tp_none", text = "Not that I've heard. I only know what comes up the lifts." } },
   },

@@ -85,7 +85,7 @@ P:NPC {
         { text = "What do you think of mortals?", next = "y_mortal" },
         { text = "Tell me about the bronze flight.", next = "y_flight" },
         { text = "Should mortals be told what is to come?", next = "y_choose" },
-        { text = "I study the arcane. Can time be bent?", next = "BACK", when = { class = "MAGE" }, reply = "It can, and that is precisely why my flight exists. Study fire, mage, and leave the river alone." },
+        { text = "I study the arcane. Can time be bent?", next = "BACK", when = { class = "MAGE" }, reply = "That is precisely why my flight exists. Study fire, mage, and leave the river alone." },
         { text = "You wear that elf's shape like a heavy coat.", next = "w9_shape" },
         { text = "I'll leave you to your watch.", next = "END" },
       },
@@ -200,7 +200,7 @@ P:NPC {
       },
       choices = {
         { text = "Hand him to the Bruisers. Let the law decide.", next = "BACK", reply = "Fine, fine. The law. It's slower, but I suppose it's fairer.", fx = { align = { order = 1 } } },
-        { text = "Deal with him yourself. He owes you blood.", next = "BACK", reply = "Oh, I'd like that. I'd really like that. Don't tell the Bruisers I said so.", fx = { align = { order = -1 } } },
+        { text = "Deal with him yourself. He owes you blood.", next = "BACK", reply = "Oh, I'd like that. I'd really like that. Just don't let the Bruisers hear it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1032,7 +1032,7 @@ P:NPC {
   },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You walk across the sand to me once more, and I am glad. The ancestors smile on those who return, child." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. The ancestors are patient, and so am I, but I remember your last visit all the same." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You come again. The ancestors are patient, and so am I, but I have not forgotten your last visit." },
     { id = "g_default", text = "Welcome, traveller. The sand is hot and the ancestors are near, so we will both bear it together." },
     { id = "g_done", when = { questDone = TODO_QUEST("Ragetotem the Elder") }, text = "You honoured me already. The desert remembers footprints a short while, but the ancestors remember longer." },
     { id = "yg_0", when = { race = "Troll" }, text = "Darkspear. Your people came to Kalimdor with nothing, as mine once wandered with nothing. Sit with me a moment." },
@@ -1092,7 +1092,7 @@ P:NPC {
     },
     y_mood = {
       lines = {
-        { id = "y_y_mood", text = "Restless. Something stirs far to the south, in Silithus, where the bugs crawl. The sand carries it like a fever. The ancestors are uneasy, and so am I." },
+        { id = "y_y_mood", text = "Restless. Something stirs far to the south, in Silithus, where the bugs crawl. The sand carries it like a fever. The ancestors are uneasy, and their unease is mine." },
         { id = "y_y_mood_v0", when = { class = "SHAMAN" }, text = "Restless, shaman. You will feel it too, if you listen. Something stirs in the south, and the earth spirits do not like it." },
       },
       choices = {

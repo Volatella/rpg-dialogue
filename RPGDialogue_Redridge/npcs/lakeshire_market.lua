@@ -65,7 +65,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I count them every evening, and the children who take them leave the cores on my doorstep, bless them. A rogue would be harder to catch, I'll grant. But you'd have a guilty conscience, and that's worse than being caught." } },
       choices = {
         { text = "I'd pay for every apple, Lamar.", next = "BACK", reply = "I believe you would, and it does me good to hear it. Honest customers are the sweetest fruit in Lakeshire these days.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A guilty conscience never filled a stomach.", next = "BACK", reply = "No, but it sours a full one, I've found. I'll keep counting, all the same.", fx = { align = { honor = -1 } } },
+        { text = "A guilty conscience never filled a stomach.", next = "BACK", reply = "No, but it sours a full one, I've found. I'll keep counting either way.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Lamar.", next = "BACK" },
       },
     },
@@ -92,7 +92,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Some do, and some had them before Stonewatch, and those are the ones I let take a second apple. I polish the best ones and leave them at the end of the cart, where a small hand can reach, and I never look to see whose hand it is." } },
+      lines = { { id = "xapriest_default", text = "Some. Others had them before Stonewatch, and those are the ones I let take a second apple. I polish the best ones and leave them at the end of the cart, where a small hand can reach, and I never look to see whose hand it is." } },
       choices = {
         { text = "That's true kindness, Lamar. Keep leaving them there.", next = "BACK", reply = "I will, as long as there's apples on the cart. It's the least I can do for them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Theft is theft, Lamar. They'll never learn otherwise.", next = "BACK", reply = "Maybe it is, but they've had enough taken from them already. I'll keep looking the other way.", fx = { align = { light = -1 } } },
@@ -167,7 +167,7 @@ P:NPC {
       choices = {
         { text = "Stormwind will come, Lamar. Hold on a little longer.", next = "war_hope" },
         { text = "Lakeshire has to stand on its own now.", next = "BACK", reply = "Maybe it does, and we're trying, apples and all. But I'd still like the fair back.", fx = { align = { order = -1 } } },
-        { text = "The magistrate is right to keep asking.", next = "BACK", reply = "He is, and I hope someone listens soon. Until then, I'll sell apples and keep my curfew.", fx = { align = { order = 1 } } },
+        { text = "The magistrate is right to keep asking.", next = "BACK", reply = "I hope someone listens soon. Until then, I'll sell apples and keep my curfew.", fx = { align = { order = 1 } } },
       },
     },
     war_hope = {
@@ -606,7 +606,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "No, probably not, now I think of it, because the fish would freeze too and then where would I be? But a mage on the shore would make the fishermen braver, and brave fishermen buy tackle." } },
       choices = {
         { text = "I'll stand on the shore while they fish.", next = "BACK", reply = "Would you? Then I'll sell more tackle than I have in a year. Thank you, friend.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'm not here to sell your tackle, Vernon.", next = "BACK", reply = "No, but the fishermen are, and they'd be braver with you there. Think on it.", fx = { align = { honor = -1 } } },
+        { text = "I'm not here to sell your tackle, Vernon.", next = "BACK", reply = "The fishermen are, though, and they'd be braver with you there. Think on it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Vernon.", next = "BACK" },
       },
     },
@@ -623,7 +623,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Ruined it? They've taken it over, and they catch more fish than every man in Lakeshire put together. If a warrior cleared the north shore, my customers might catch something besides a cold." } },
       choices = {
-        { text = "I'll clear the shore. Lakeshire should fish its own lake.", next = "BACK", reply = "It should, and I'll sell hooks to everyone who wants to try. Thank you.", fx = { align = { honor = 1 } } },
+        { text = "I'll clear the shore. Lakeshire should fish its own lake.", next = "BACK", reply = "That it should. I'll sell hooks to everyone who wants to try. Thank you.", fx = { align = { honor = 1 } } },
         { text = "Fishing isn't my trade. The murlocs can keep it.", next = "BACK", reply = "I'll go on selling to the murlocs' leftovers. It's a living.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Vernon.", next = "BACK" },
       },
@@ -653,7 +653,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "If you ask my customers, yes, and if you ask the Marshal, no, and I can't fault him for it. Murlocs take fish and the odd fool, but the Blackrock take whole towns, so I sell hooks and keep my mouth shut." } },
       choices = {
-        { text = "The Marshal's right. The greater threat comes first.", next = "BACK", reply = "He is, and I don't fault him. I'll keep my mouth shut and my hooks sharp.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Marshal's right. The greater threat comes first.", next = "BACK", reply = "I don't fault him for it. I'll keep my mouth shut and my hooks sharp.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Marshal's wrong. Protect the folk right in front of you.", next = "BACK", reply = "My customers say the same. I'll not argue with them either.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Vernon?", next = "BACK" },
       },
@@ -900,7 +900,7 @@ P:NPC {
     meat_spider = {
       lines = { { id = "ms_default", text = "Ask Chef Breanna; she puts it in her goulash and the soldiers have never once complained. I don't tell them, and neither should you." } },
       choices = {
-        { text = "They deserve to know what they're eating.", next = "BACK", reply = "They might, but they'd stop eating it, and then they'd starve. I'll keep my mouth shut.", fx = { align = { honor = 1 } } },
+        { text = "They deserve to know what they're eating.", next = "BACK", reply = "Tell them, and they'd stop eating it, and then they'd starve. I'll keep my mouth shut.", fx = { align = { honor = 1 } } },
         { text = "Meat is meat, and your secret's safe with me.", next = "BACK", reply = "Breanna's grateful. Spider's good meat, once you stop thinking about it.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -965,7 +965,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The ones posted out by Alther's Mill and the ridge past it, and that's not like them, because they always come for supper. I'd go myself, but Chef Breanna would skin me, so I'm asking anyone with a sword." } },
       choices = {
         { text = "I'll check on them, and bring you word.", next = "BACK", reply = "Bless you for it, and come back quick, if you can. They always come for supper.", fx = { align = { honor = 1 } } },
-        { text = "Soldiers go missing in war. I'll not chase them.", next = "BACK", reply = "Maybe so, but these are mine. I'll keep asking.", fx = { align = { honor = -1 } } },
+        { text = "Soldiers go missing in war. I'll not chase them.", next = "BACK", reply = "These are mine, though. I'll keep asking.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Gretchen?", next = "BACK" },
       },
     },
@@ -1027,7 +1027,7 @@ P:NPC {
     hello = {
       lines = {
         { id = "h_default", text = "Gretchen Vogel, and I carry Chef Breanna's food to every soldier who can't come and get it, which lately is most of them. If you're hungry, the kitchen's that way, and if you're not, you've come to the wrong end of town." },
-        { id = "h_priest", when = { class = "PRIEST" }, text = "Priest, could you stop by the barracks before you go? There are a few lads there who'd rather see a priest than another bowl of goulash, though don't tell Chef I said so." },
+        { id = "h_priest", when = { class = "PRIEST" }, text = "Priest, could you stop by the barracks before you go? There are a few lads there who'd rather see a priest than another bowl of goulash, though that's not for Chef's ears." },
         { id = "h_paladin", when = { class = "PALADIN" }, text = "One of the Silver Hand, here! The soldiers will be glad to see you, and so am I; it's been a long while since anyone came from Stormwind who wasn't carrying orders." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Warrior, do you know any of the soldiers out at the watchtowers? I've bowls for six of them and I've not seen half of them in days." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "Out hunting in the hills, are you? Then you'll see the watchtowers, so would you tell me if the soldiers there look well fed?" },

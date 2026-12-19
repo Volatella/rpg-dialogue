@@ -259,8 +259,8 @@ P:NPC {
       big = true,
       lines = { { id = "kle_d", text = "We lead where we have always led, on the borders, and the druids lead in the groves, and the High Priestess decides where the one ends and the other begins. For ten thousand years the men slept and we held Kalimdor, and some of the Circle forget that when they speak of how things ought to be." } },
       choices = {
-        { text = "Then the Sentinels should keep command. They earned it.", next = "BACK", reply = "We did, and Tyrande will not give it up lightly. I am glad you see it.", fx = { align = { order = 1 }, standing = { astranaar = 1 } } },
-        { text = "Both should share it. The old divisions don't serve us.", next = "BACK", reply = "Perhaps not, and the young say so more every year. I only ask that the druids learn to stand a watch first.", fx = { align = { order = -1 } } },
+        { text = "Then the Sentinels should keep command. They earned it.", next = "BACK", reply = "Tyrande will not give it up lightly. I am glad you see it.", fx = { align = { order = 1 }, standing = { astranaar = 1 } } },
+        { text = "Both should share it. The old divisions don't serve us.", next = "BACK", reply = "The young say so more every year. I only ask that the druids learn to stand a watch first.", fx = { align = { order = -1 } } },
       },
     },
   },
@@ -367,7 +367,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Maybe, though that's for Raene and the Sentinels to say, not a flight master. I'd only ask that if you go, you leave my birds out of it, because they don't know about wars." } },
       choices = {
         { text = "We should defend, not strike first.", next = "BACK", reply = "That's my leaning too, and the birds would agree. Defence keeps them out of it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Strike them now, before they cut another grove.", next = "BACK", reply = "Maybe, but leave my birds out of it, please. They don't know about war.", fx = { align = { order = -1 } } },
+        { text = "Strike them now, before they cut another grove.", next = "BACK", reply = "If you must, but leave my birds out of it, please. They don't know about war.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -449,7 +449,7 @@ P:NPC {
     },
     hunter_d = {
       lines = {
-        { id = "hd_default", text = "It can, and Raene's scouts already tell me where the Warsong are thickest. If you see smoke where there shouldn't be any, tell her first and me second, and I'll route the birds around it." },
+        { id = "hd_default", text = "Of course. Raene's scouts already tell me where the Warsong are thickest. If you see smoke where there shouldn't be any, tell her first and me second, and I'll route the birds around it." },
       },
       choices = { { text = "I'll keep watch for smoke.", next = "BACK", fx = { affinity = 2, standing = { astranaar = 1 } } } },
     },

@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad to have you back, friend. The bridge is quieter with you around, and I'm glad of it." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Glad to have you back, friend. The bridge is quieter with you around, and that suits me fine." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Cross the bridge, then, and keep walking." },
     { id = "hum_g1", when = { race = "Human" }, priority = 5,
       text = "A Stormwind citizen. Keep to the road, and if you see anything east of this bridge, report it to me before you tell the inn." },
@@ -50,7 +50,7 @@ P:NPC {
     },
     dd_murloc_t2 = {
       lines = {
-        { id = "dd_murloc_t2a", text = "That's a fine thought, but tell it to the farmers whose nets they cut. Either way, the guards at the bridge sleep a little better for what you did, and so do I." },
+        { id = "dd_murloc_t2a", text = "That's a fine thought, but tell it to the farmers whose nets they cut. Either way, the guards at the bridge sleep a little better for what you did, and I'm one of them." },
       },
       choices = { { text = "Glad to hear it. Something else.", next = "BACK" } },
     },

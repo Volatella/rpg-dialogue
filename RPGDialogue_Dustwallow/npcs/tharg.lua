@@ -140,7 +140,7 @@ P:NPC {
       big = true,
       lines = { { id = "wr_default", text = "Tharg wants revenge, yes, and Tharg wants to go home, and Tharg does not know any more which one Tharg wants more. Maybe they are the same thing, for an old ogre." } },
       choices = {
-        { text = "Revenge is fair. The dragons earned it.", next = "BACK", reply = "They did, and Tharg will smash them for it, if Tharg's legs hold. Thank you, small friend, for not saying Tharg is wrong.", fx = { align = { light = -1 } } },
+        { text = "Revenge is fair. The dragons earned it.", next = "BACK", reply = "Tharg will smash them for it, if Tharg's legs hold. Thank you, small friend, for not saying Tharg is wrong.", fx = { align = { light = -1 } } },
         { text = "Go home for her, Tharg, not for hate.", next = "BACK", reply = "For her, yes, for her. Tharg will think about that, and Tharg does not think quickly, but Tharg will remember it.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -188,7 +188,7 @@ P:NPC {
         { id = "fd_warm", when = { disposition = { min = 70 } }, text = "Keep them close and keep them counted, which is what he does with Magatha, though he would never say so. I'll tell you the part I keep from the council, too: some days I think they're less dangerous than the people who pretend to love them." },
       },
       choices = {
-        { text = "The lost deserve a second chance. Cairne is right.", next = "BACK", reply = "He is, and I'd never say otherwise in his hearing or out of it. A second chance is generous, though, and generosity doesn't mean we close our eyes.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "The lost deserve a second chance. Cairne is right.", next = "BACK", reply = "I'd never say otherwise, in his hearing or out of it. A second chance is generous, though, and generosity doesn't mean we close our eyes.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "You're right to watch them. Trust is earned.", next = "BACK", reply = "Trust earned slowly is the kind that holds. Keep your eyes open on the lower caves, and tell me if you see anything that troubles you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -495,7 +495,7 @@ P:NPC {
       },
     },
     workshop_trad = {
-      lines = { { id = "workshop_trad_d", text = "Perhaps, but tradition is how our people remember what they have forgotten the reasons for. I keep the cedar on the left and the feathers on the right, and nobody has died of it yet." } },
+      lines = { { id = "workshop_trad_d", text = "It may be. Tradition is how our people remember what they have forgotten the reasons for. I keep the cedar on the left and the feathers on the right, and nobody has died of it yet." } },
       choices = {
         { text = "That's a good enough reason.", next = "BACK" },
         { text = "May I ask you something else?", next = "BACK" },
@@ -510,7 +510,7 @@ P:NPC {
       },
     },
     windfury_ruul = {
-      lines = { { id = "windfury_ruul_d", text = "He does, and most of them come back. The ones who do not, I prepare for the ceremony of the dead, and that is the hardest part of my work, for they are always so young." } },
+      lines = { { id = "windfury_ruul_d", text = "Most of them come back. The ones who do not, I prepare for the ceremony of the dead, and that is the hardest part of my work, for they are always so young." } },
       choices = {
         { text = "That's a heavy burden.", next = "BACK", reply = "The wind gave it to me, and I do not argue with the wind. I am glad it is me, and not a stranger." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -693,7 +693,7 @@ P:NPC {
     },
     spirits = {
       lines = {
-        { id = "spirits_d", text = "Always, and that is the trouble with being a shaman who has lost his people. I hear the Stonespire in every wind that comes up from the south, and they do not ask me for peace." },
+        { id = "spirits_d", text = "Without end, and that is the trouble with being a shaman who has lost his people. I hear the Stonespire in every wind that comes up from the south, and they do not ask me for peace." },
       },
       choices = {
         { text = "What do they ask for?", next = "spirits_ask" },
@@ -803,7 +803,7 @@ P:NPC {
       },
     },
     buyers_una = {
-      lines = { { id = "buyers_una_d", text = "She is, and she's right to be. She can tell a hide that was taken badly from across the tent, and she sends those back to me with a look that would curdle milk." } },
+      lines = { { id = "buyers_una_d", text = "Particular is a kind word for it, and she's right to be. She can tell a hide that was taken badly from across the tent, and she sends those back to me with a look that would curdle milk." } },
       choices = {
         { text = "Then you take care with every hide.", next = "BACK", reply = "I do now. Una taught me that, the hard way." },
         { text = "May I ask you something else?", next = "BACK" },

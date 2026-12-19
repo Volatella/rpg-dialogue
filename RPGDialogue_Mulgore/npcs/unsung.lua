@@ -156,7 +156,7 @@ P:NPC {
         { id = "wc_charge", when = { minLevel = 4 }, text = "You have the charge now, so you go to it before it comes to you, and the battleboar stumbles at your weight. Then you rend it and stand your ground, and let it break itself against you like the wind against the mesa." },
       },
       choices = {
-        { text = "A brave strikes first, before the beast can.", next = "BACK", reply = "Sometimes, and the charge is for that. Only be sure it is the beast you mean to strike, and not its whole herd.", fx = { align = { order = -1 } } },
+        { text = "A brave strikes first, before the beast can.", next = "BACK", reply = "Sometimes. The charge is for that. Only be sure it is the beast you mean to strike, and not its whole herd.", fx = { align = { order = -1 } } },
         { text = "A brave waits, and lets the beast spend itself.", next = "BACK", reply = "Like the kodo, and like me. You will make a fine brave.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else, Harutt?", next = "BACK" },
       },
@@ -544,7 +544,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect their warning and use my magic carefully.", next = "BACK", reply = "The beasts will be grateful too. Frost, please, and the grass will stay green.", fx = { align = { order = 1 } } },
-        { text = "Their old fears needn't bind me.", next = "BACK", reply = "Perhaps not, but the grass here burns, and the night elves aren't the only ones who remember fire. Use frost in Mulgore, at least.", fx = { align = { order = -1 } } },
+        { text = "Their old fears needn't bind me.", next = "BACK", reply = "Maybe not. The grass here burns, though, and the night elves aren't the only ones who remember fire. Use frost in Mulgore, at least.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1269,7 +1269,7 @@ P:NPC {
         { text = "Do the tauren mind a paladin's company, Jhawna?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Farewell, Jhawna.", next = "END" },
       },
-      again = { { id = "h_again", text = "Anything else, little one? The ovens are warm, and so am I." } },
+      again = { { id = "h_again", text = "Anything else, little one? The ovens are warm, and so is the bread." } },
     },
     wheat = {
       lines = { { id = "w_default", text = "From the Wheathoof family and the others on the plains, and they work hard for every sack of it. Ahab Wheathoof's dog Kyle runs off whenever there's food about, so hold on to your bread if you pass his farm." } },

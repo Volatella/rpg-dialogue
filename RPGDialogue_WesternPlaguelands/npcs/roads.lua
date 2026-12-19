@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "They earned your hatred. Use it against them.", next = "BACK", reply = "Oh, I do, dearie, every day, and they never see it coming. Hatred makes a very good disguise.", fx = { affinity = 2, align = { light = -1 } } },
-        { text = "Dark arts won't heal what they broke.", next = "BACK", reply = "No, but they'll keep the Crusade from breaking anything else, which is a start. I'm not in the healing trade.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Dark arts won't heal what they broke.", next = "BACK", reply = "Heal? Hardly. They'll keep the Crusade from breaking anything else, which is a start. I'm not in the healing trade.", fx = { affinity = -1, align = { light = 1 } } },
       },
     },
     illusion = {
@@ -217,7 +217,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Long enough for some of the townsfolk to get away, though not nearly long enough for all of them. Captain Redpath held the square to the very end, and what became of him afterwards is a sadder story, which I'd rather tell properly or not at all." } },
       choices = {
         { text = "Holding the square to the last is a warrior's whole duty.", next = "BACK", reply = "He did it, and it cost him everything. I'll make sure it's written down rightly.", fx = { align = { order = 1 } } },
-        { text = "Better to fall back and live to fight another day.", next = "BACK", reply = "Perhaps, and some of the townsfolk who lived would agree. But somebody had to hold the square.", fx = { align = { order = -1 } } },
+        { text = "Better to fall back and live to fight another day.", next = "BACK", reply = "Some of the townsfolk who lived would agree. But somebody had to hold the square.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Chromie.", next = "BACK" },
       },
     },
@@ -343,7 +343,7 @@ P:NPC {
         { id = "dk_default", text = "Books, mostly, and a good memory, and an ear for things nobody else is listening to. Bring me the Annals, and I'll show Carlin something worth the long walk." },
       },
       choices = {
-        { text = "Some stories are kinder left unfinished.", next = "BACK", reply = "Some are, but this one has waited long enough for its ending. I'd like Carlin to have it.", fx = { align = { order = -1 } } },
+        { text = "Some stories are kinder left unfinished.", next = "BACK", reply = "Kinder, sometimes. This one has waited long enough for its ending. I'd like Carlin to have it.", fx = { align = { order = -1 } } },
         { text = "The dead deserve the true account.", next = "BACK", reply = "I've come a long way for exactly that. Bring me the Annals, and we'll give them one.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = "darrowshire" } },
       },

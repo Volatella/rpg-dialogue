@@ -42,7 +42,7 @@ P:NPC {
       choices = { { text = "Turnip. I like that.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     mb_tosamina = {
-      lines = { { id = "mb_tosamina_l", text = "She is, and she is younger than I am, which helps more than she knows. Tosamina chases them over the rooftops while I chase them through their lessons, and between us we lose one child a week for an hour, which is a good record." } },
+      lines = { { id = "mb_tosamina_l", text = "Like a wolf pup, and younger than I am, which helps more than she knows. Tosamina chases them over the rooftops while I chase them through their lessons, and between us we lose one child a week for an hour, which is a good record." } },
       choices = {
         { text = "Only for an hour, thankfully.", next = "BACK", reply = "An hour is long enough to fray an old matron's nerves, I promise you." },
         { text = "Where do they usually end up?", next = "mb_tosamina2" },
@@ -539,7 +539,7 @@ P:NPC {
     },
     w2meal2 = {
       lines = {
-        { id = "w2ml2_cook", when = { profession = "Cooking" }, text = "Never, and you'll know why if you've fed soldiers: they remember a bad stew longer than a good battle. I still hear about that kodo, and it was three years ago." },
+        { id = "w2ml2_cook", when = { profession = "Cooking" }, text = "Not a chance. You'll know why if you've fed soldiers: they remember a bad stew longer than a good battle. I still hear about that kodo, and it was three years ago." },
         { id = "w2ml2_default", text = "Never. Soldiers remember a bad stew longer than a good battle, and they still call it Rawtar's boots at the Valley of Honor fires, three years on." },
       },
       choices = { { text = "Your steaks will make up for it.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
@@ -598,7 +598,7 @@ P:NPC {
       },
     },
     hyjal = {
-      lines = { { id = "hy_default", text = "I was, and I saw the Warsong charge into the demon's shadow with Grom roaring at their head. He bought our freedom with his own blood that day, and I have never once eaten a meal without remembering it." } },
+      lines = { { id = "hy_default", text = "At Grom's back. I saw the Warsong charge into the demon's shadow with Grom roaring at their head. He bought our freedom with his own blood that day, and I have never once eaten a meal without remembering it." } },
       choices = {
         { text = "Grom died well.", next = "gromdeath" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -635,7 +635,7 @@ P:NPC {
     third = "{name} met Chief Sharpclaw, a tauren collecting baked salmon for the war effort.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The old fisherman sees you've returned, {class}. The river is kind to those who return to it, and so am I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The old fisherman sees you've returned, {class}. The river is kind to those who return to it, and this old fisherman tries to be the same." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return, young one. Bring salmon if you have it, and spare me the rest; even my patience has a bottom to it." },
     { id = "g_default", text = "May the Earth Mother guide your steps, {class}. If she guides them toward a river, all the better." },
     { id = "g_quest", when = { questActive = TODO_QUEST("The Horde Needs Baked Salmon!") }, text = "The salmon swim where they will, young one. Take your time, but do not take too much of it." },
@@ -807,7 +807,7 @@ P:NPC {
       lines = { { id = "a_default", text = "I miss sleep, and I miss the taste of wine, but I do not miss the fear of dying. That one fear is gone, and I find the rest of them much easier to bear." } },
       choices = {
         { text = "Death was a mercy for you, then.", next = "BACK", reply = "An unusual view. I shall make a note of it, though I doubt the Lich King intended mercy.", fx = { align = { light = -1 } } },
-        { text = "No one should have to live like that.", next = "BACK", reply = "Perhaps not, but we do, and so I would rather be useful.", fx = { align = { light = 1 } } },
+        { text = "No one should have to live like that.", next = "BACK", reply = "Should or shouldn't, we do, and so I would rather be useful.", fx = { align = { light = 1 } } },
       },
     },
     where = {
@@ -959,7 +959,7 @@ P:NPC {
       lines = { { id = "we_default", text = "Most evenings, friend, when the work is done and the camp is quiet. I sing to the Earth Mother then, and she takes a little of the weight from me so I can carry the rest." } },
       choices = {
         { text = "Mercy is a strength, healer.", next = "BACK", reply = "Thank you. Not every warrior believes that, and I am glad you do.", fx = { align = { light = 1 } } },
-        { text = "You must harden your heart to do this work.", next = "BACK", reply = "Perhaps, but a hard heart makes for rough hands, and I need gentle ones.", fx = { align = { light = -1 } } },
+        { text = "You must harden your heart to do this work.", next = "BACK", reply = "Some say so. A hard heart makes for rough hands, and I need gentle ones.", fx = { align = { light = -1 } } },
       },
     },
     spirits = {
@@ -1064,8 +1064,8 @@ P:NPC {
     stay = {
       lines = { { id = "st_default", text = "Cairne says that a tribe which does not answer its friends will one day have no friends to answer it. The Horde has asked this of us, and the work is here." } },
       choices = {
-        { text = "Cairne is right. We stand together.", next = "BACK", reply = "Yes, and that is why I am here among the orcs and their smoke.", fx = { align = { honor = 1 } } },
-        { text = "Your own home should come first.", next = "BACK", reply = "Perhaps, but I would feel ashamed going home before the work is finished.", fx = { align = { honor = -1 } } },
+        { text = "Cairne is right. We stand together.", next = "BACK", reply = "That is why I am here among the orcs and their smoke.", fx = { align = { honor = 1 } } },
+        { text = "Your own home should come first.", next = "BACK", reply = "It should, and yet I would feel ashamed going home before the work is finished.", fx = { align = { honor = -1 } } },
       },
     },
     mulgore = {
@@ -1083,7 +1083,7 @@ P:NPC {
       lines = { { id = "af_default", text = "And then they bring me flowers, crushed in their great fists, as thanks. I keep every one of them pressed in a book, even the ones that are mostly weeds." } },
       choices = {
         { text = "Every warrior owes the healers a debt.", next = "BACK", reply = "Kindly said, though I would settle for them watching where they step.", fx = { align = { order = -1 } } },
-        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "That is an orc's answer, friend, but I will keep my pressed flowers all the same.", fx = { align = { order = 1 } } },
+        { text = "Gratitude matters less than discipline.", next = "BACK", reply = "That is an orc's answer, friend, but I will keep my pressed flowers anyway.", fx = { align = { order = 1 } } },
       },
     },
     herbs = {
@@ -1204,7 +1204,7 @@ P:NPC {
       },
     },
     took = {
-      lines = { { id = "tk_default", text = "I did, and it died in my hand within the hour, as everything does now. I have not tried to grow anything since, and I do not intend to." } },
+      lines = { { id = "tk_default", text = "It died in my hand within the hour, as everything does now. I have not tried to grow anything since, and I do not intend to." } },
       choices = {
         { text = "Perhaps the soil of Tirisfal would take one.", next = "BACK", reply = "How tiresomely hopeful of you. Still, I may consider it.", fx = { align = { light = 1 } } },
         { text = "Then leave the past buried, my lady.", next = "BACK", reply = "At last, someone who understands me.", fx = { align = { light = -1 } } },
@@ -2329,7 +2329,7 @@ P:NPC {
       lines = { { id = "gm_default", text = "I saw him once, before Hyjal, when he passed through the camps shouting that the Horde would rise again. He was terrible and glorious, and I have not stopped measuring heroes against him since." } },
       choices = {
         { text = "Grom's courage is the measure of a hero.", next = "BACK", reply = "Then may you measure up, {class}.", fx = { align = { honor = 1 } } },
-        { text = "Grom's rage nearly doomed us all.", next = "BACK", reply = "It did, and he paid for it. Do not forget the paying.", fx = { align = { honor = -1 } } },
+        { text = "Grom's rage nearly doomed us all.", next = "BACK", reply = "Nearly, and he paid for it. Do not forget the paying.", fx = { align = { honor = -1 } } },
       },
     },
     shaman = {
@@ -3344,7 +3344,7 @@ P:NPC {
     trolls = {
       lines = { { id = "t_default", text = "We dance, mon, we laugh, and den we kill. De orcs just grunt and swing, and dey think dat be de same thing." } },
       choices = {
-        { text = "Discipline is better than dancing.", next = "BACK", reply = "Maybe, but de dancer lives longer, mon.", fx = { align = { order = 1 } } },
+        { text = "Discipline is better than dancing.", next = "BACK", reply = "Hah! De dancer lives longer, mon.", fx = { align = { order = 1 } } },
         { text = "A little joy makes a fighter better.", next = "BACK", reply = "You get it! Come dance with de Darkspear sometime.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -4308,7 +4308,7 @@ P:NPC {
       choices = {
         { text = "I do. I'd tell them I've kept their name.", next = "BACK", reply = "Then say it aloud at the festival, and the elders will carry it home.", fx = { affinity = 1 } },
         { text = "My ancestors would not be proud of me.", next = "BACK", reply = "Then the festival is a good time to begin changing that. The dead are patient.", fx = { trait = { reserved = 1 } } },
-        { text = "I have no ancestors left to greet.", when = { race = "Undead" }, next = "BACK", reply = "Then perhaps you are an elder yourself, in a way. I will remember you all the same." },
+        { text = "I have no ancestors left to greet.", when = { race = "Undead" }, next = "BACK", reply = "Then perhaps you are an elder yourself, in a way. I will remember you, even so." },
       },
     },
     w2dress = {
@@ -4758,7 +4758,7 @@ P:NPC {
     },
     xwar = {
       lines = {
-        { id = "xwar_default", text = "I did, and we lost, and the humans put me in a camp. When Thrall freed us, the first thing I did was steal a wolf. The second thing was to burn the camp." },
+        { id = "xwar_default", text = "Rode it and lost it, and the humans put me in a camp. When Thrall freed us, the first thing I did was steal a wolf. The second thing was to burn the camp." },
       },
       choices = {
         { text = "Revenge is a warrior's right.", next = "BACK", reply = "It is. Some call it hatred, but I call it justice.", fx = { align = { light = -1 } } },
@@ -4894,7 +4894,7 @@ P:NPC {
     },
     xorcs = {
       lines = {
-        { id = "xorcs_default", text = "Some do, and the Warchief does. But some of the younger orcs still hunger for conquest, and I see it in their eyes when they come for armour." },
+        { id = "xorcs_default", text = "Many of them, and the Warchief most of all. But some of the younger orcs still hunger for conquest, and I see it in their eyes when they come for armour." },
       },
       choices = {
         { text = "Conquest is how the Horde grows strong.", next = "BACK", reply = "So the old Horde thought, and look where that led them.", fx = { align = { light = -1 } } },
@@ -4977,7 +4977,7 @@ P:NPC {
       },
       choices = {
         { text = "That's how a Horde city should be.", next = "BACK", reply = "Aye. Every orc, troll and tauren who lives here holds the wall." },
-        { text = "Sounds like chaos.", next = "BACK", reply = "It was chaos, and it worked. Don't tell the officers I said so." },
+        { text = "Sounds like chaos.", next = "BACK", reply = "It was chaos, and it worked. Just keep that from the officers." },
       },
     },
     x4_scar = {
@@ -4996,7 +4996,7 @@ P:NPC {
         { id = "x4_scar2_1", text = "This one on the jaw is from a centaur at the Crossroads, the year the walls went up, and this one on the arm is from a Burning Blade cultist in the Cleft who didn't want to be arrested. The arm hurt more, because the one holding the knife was an orc." },
       },
       choices = {
-        { text = "An orc's blade cuts deepest.", next = "BACK", reply = "It does, and an orc's blade turned on the Horde cuts deepest of all, so the Warchief wants the Blade gone, every last one." },
+        { text = "An orc's blade cuts deepest.", next = "BACK", reply = "An orc's blade turned on the Horde cuts deepest of all, so the Warchief wants the Blade gone, every last one." },
         { text = "Thanks for the story, grunt.", next = "BACK" },
       },
     },

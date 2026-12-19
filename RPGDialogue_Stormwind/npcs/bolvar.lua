@@ -140,7 +140,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I trust Mathias Shaw, which isn't the same thing, and I've signed orders I'd sooner not have read twice. A kingdom with its king missing can't afford clean hands everywhere, though I pray it keeps them where it can." } },
       choices = {
-        { text = "The crown's work should still be honest work, Highlord.", next = "BACK", reply = "It should, and most of it is. The rest I carry, and I'll answer for it when the king comes home to ask.", fx = { align = { honor = 1 } } },
+        { text = "The crown's work should still be honest work, Highlord.", next = "BACK", reply = "Most of it is, I promise you. The rest I carry, and I'll answer for it when the king comes home to ask.", fx = { align = { honor = 1 } } },
         { text = "Clean hands don't keep a kingdom, Highlord, and Shaw knows it.", next = "BACK", reply = "Shaw would say so too, and he'd be right more often than I'd like. That's exactly why I read every order twice.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -429,7 +429,7 @@ P:NPC {
       },
       choices = {
         { text = "It's more than most have.", next = "BACK", reply = "Perhaps it is. I'll take that, and hold to it on the hard days.", fx = { affinity = 2, align = { order = 1, light = 1 } } },
-        { text = "Faith alone won't stop a knife in the dark, my lord.", next = "BACK", reply = "No, and I've guards at every door for that reason. But if I start eyeing every page and cook in this Keep as an assassin, Anduin will learn to do the same, and I'll not teach him that.", fx = { align = { light = -1 } } },
+        { text = "Faith alone won't stop a knife in the dark, my lord.", next = "BACK", reply = "It won't, which is why I've guards at every door. But if I start eyeing every page and cook in this Keep as an assassin, Anduin will learn to do the same, and I'll not teach him that.", fx = { align = { light = -1 } } },
         { text = "Sometimes suspicion is enough.", next = "suspicion", fx = { trait = { skeptical = 1 } } },
         { text = "You can tell me what it really costs you, Highlord.", tag = "Persuade", next = "bear_true",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "PRIEST" }, { townStanding = { town = "stormwind", min = 55 } } } } },
@@ -522,7 +522,7 @@ P:NPC {
       },
     },
     ironforge_cost = {
-      lines = { { id = "ic_default", text = "Dwarven blood at Grim Batol and on Lordaeron's fields, and dwarven masons' marks on the footings of this very Keep. I'd thank Magni in person if the regency let me leave the Keep for a week." } },
+      lines = { { id = "ic_default", text = "Dwarven blood at Grim Batol and on Lordaeron's fields, and dwarven masons' marks on the footings of this very Keep. I'd thank Magni in person if the regency would spare me from the Keep long enough for the journey." } },
       choices = { { text = "I'll tell him so.", next = "BACK", fx = { affinity = 1 } } },
     },
     gnomeregan = {

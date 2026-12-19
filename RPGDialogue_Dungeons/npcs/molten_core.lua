@@ -125,7 +125,7 @@ P:NPC {
       },
     },
     hydraxian_runes = {
-      lines = { { id = "hr_default", text = "Yes, and I felt every one of them go cold like a wound in my own side. Without them I could not call the Firelord at all, so perhaps your watery masters have done my work for me." } },
+      lines = { { id = "hr_default", text = "Every one, and I felt each of them go cold like a wound in my own side. Without them I could not call the Firelord at all, so perhaps your watery masters have done my work for me." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     shaman = {

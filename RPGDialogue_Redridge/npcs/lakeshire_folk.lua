@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_court", text = "The Court of Lakeshire is in session whenever the Magistrate is at his desk, which is always, so state your matter." },
     { id = "g_back", when = { metBefore = true }, text = "Citizen, the court recognises you. You may approach." },
     { id = "g_away", when = { away = 14 }, text = "Citizen, the court notes your return after {away} away. You may state your matter." },
-    { id = "g_word_lie", when = { word = "caughtLying" }, text = "It has been reported that you were found out in a falsehood here in Lakeshire, citizen. The court has a long memory, and so do I." },
+    { id = "g_word_lie", when = { word = "caughtLying" }, text = "It has been reported that you were found out in a falsehood here in Lakeshire, citizen. The court has a long memory, and I keep its records." },
     { id = "g_word_intim", when = { word = "intimidated" }, text = "Complaints have reached me that you've been threatening the good folk of this town, citizen. I'd advise you not to give me cause to write them down." },
   },
 
@@ -209,7 +209,7 @@ P:NPC {
 
   topics = {
     the_stockade = { { id = "tp_the_stockade", text = "The Stockade holds the worst of Stormwind, and when the Magistrate sentences a man to it, I'm the one who walks him to the cart. Now they tell me the prisoners hold the place, which makes my job look rather pointless." } },
-    syndicate = { { id = "tp_syndicate", text = "We've had letters from the north about a gang of disgraced Alterac nobles called the Syndicate, and the Magistrate wants their faces posted. So far nobody here has seen one, and I'd like to keep it that way." } },
+    syndicate = { { id = "tp_syndicate", text = "We've had letters from the north about a gang of disgraced Alterac nobles called the Syndicate, and the Magistrate wants their faces posted. So far nobody here has seen one, and long may that last." } },
     bolvar = { { id = "tp_bolvar", text = "The Magistrate writes to Highlord Fordragon every week, citizen, and I carry the letters to the gryphon master. I'd like to believe someone in the Keep reads them, and I'd like it in writing." } },
     prestor = { { id = "tp_prestor", text = "Lady Prestor sends very gracious replies to the Magistrate's letters, I'm told, and not one soldier with them. Gracious doesn't hold a bridge, though I'd not say that in her hearing." } },
     second_war = { { id = "tp_second_war", text = "Lakeshire burned in the Second War and was built again from the ground up, and the Magistrate's books go back only that far. Everything before the orcs came is just a story the old folk tell." } },
@@ -280,7 +280,7 @@ P:NPC {
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "You could, and I'd love a proper number for once instead of my guess with fifty added for luck. Come back with the count and your ears still on your head, and I might finally sleep a night through." } },
+      lines = { { id = "xro_default", text = "I'd love a proper number for once instead of my guess with fifty added for luck. Come back with the count and your ears still on your head, and I might finally sleep a night through." } },
       choices = {
         { text = "I'll count them, and cut a few throats while I'm there.", next = "BACK", reply = "Come back with your ears and the count, and I'll ask no questions about the rest. That's the deal.", fx = { align = { honor = -1 } } },
         { text = "I'll count them and come back clean.", next = "BACK", reply = "More careful than I'd be, and I'll sleep easier for it. Bring me a real number.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -300,7 +300,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "More carefully, because the gnolls I can estimate and the fallen I have to spell right. The list goes to Stormwind with the report, and I suspect it's the page they read least." } },
       choices = {
         { text = "Then I'll pray over every name on that list.", next = "BACK", reply = "Someone ought to, and it may as well be you. I'll make sure the names are spelled right.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Counting the dead won't help the living, Deputy.", next = "BACK", reply = "Maybe not, but it's the only thing I can do for them now. I knew every one of their mothers.", fx = { align = { light = -1 } } },
+        { text = "Counting the dead won't help the living, Deputy.", next = "BACK", reply = "Maybe it won't. It's the only thing I can do for them now, though. I knew every one of their mothers.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Deputy?", next = "BACK" },
       },
     },
@@ -317,7 +317,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The Blackrock arm them and drive them ahead like hounds, so they come at us with orc steel and orc courage. Left alone, I think they'd squabble over carrion in the hills and never bother the bridge at all." } },
       choices = {
-        { text = "Spare the gnolls who flee. They're only driven beasts.", next = "BACK", reply = "Maybe, and I'd spare them if they'd stop coming. But they don't flee often.", fx = { align = { honor = 1 } } },
+        { text = "Spare the gnolls who flee. They're only driven beasts.", next = "BACK", reply = "Fair enough. I'd spare them if they'd stop coming. But they don't flee often.", fx = { align = { honor = 1 } } },
         { text = "Show them no mercy. They chose to raid.", next = "BACK", reply = "They keep raiding, too, so I can't fault you. I'll mark them down either way.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -470,7 +470,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "More every week, with gnolls and orcs both and too few guards to watch them. So I ask everyone where they're walking, and your spirits won't stop me asking." } },
       choices = {
-        { text = "Ask all you like, Parker. Order keeps us safe.", next = "BACK", reply = "I will, and I'll keep asking until the last orc's gone. Where are you headed, then?", fx = { align = { order = 1 } } },
+        { text = "Ask all you like, Parker. Order keeps us safe.", next = "BACK", reply = "I'll keep asking until the last orc's gone. Where are you headed, then?", fx = { align = { order = 1 } } },
         { text = "Ask less, guard more. That's what you're for.", next = "BACK", reply = "I do both, friend, and I'll keep doing both. Now, where are you headed?", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -517,7 +517,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every time I walk out of Lakeshire, and every time I walk back in I'm a little surprised. It's not so bad, though, because someone at the inn always leaves me lunch, and a man can face a lot of road for a good lunch." } },
       choices = {
         { text = "Someone's looking out for you, Parker. Trust in that.", next = "BACK", reply = "Someone is, and I'm grateful for it every day. I'll keep walking, then.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Hope won't save you out there. Only your eyes will.", next = "BACK", reply = "Maybe not, but lunch helps. I'll keep my eyes open all the same.", fx = { align = { light = -1 } } },
+        { text = "Hope won't save you out there. Only your eyes will.", next = "BACK", reply = "Maybe not, but lunch helps. I'll keep my eyes open, mind.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Parker.", next = "BACK" },
       },
     },
@@ -535,7 +535,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The quiet stretches, because a gnoll pack never makes a sound until it's on you. I've walked this road eleven years and I still can't tell a bird going silent from a bird that was never there." } },
       choices = {
         { text = "Keep to the road and keep your patrol to schedule.", next = "BACK", reply = "I do exactly that, and it's kept me alive eleven years. The schedule's my friend.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Leave the road sometimes. The trees hide you as well as them.", next = "BACK", reply = "Maybe, but I'd get lost and the Marshal would have my hide. I'll stick to the road.", fx = { align = { order = -1 } } },
+        { text = "Leave the road sometimes. The trees hide you as well as them.", next = "BACK", reply = "Ha! I'd get lost and the Marshal would have my hide. I'll stick to the road.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -629,7 +629,7 @@ P:NPC {
       choices = { { text = "I'll tell her properly.", next = "BACK", fx = { affinity = 2 } } },
     },
     flowers = {
-      lines = { { id = "f_default", text = "She did, and she said so? Daffodils, though... I only asked Martie for something nice, and she picked daffodils. Huh." } },
+      lines = { { id = "f_default", text = "She did? She actually said so? Daffodils, though... I only asked Martie for something nice, and she picked daffodils. Huh." } },
       choices = {
         { text = "Martie's favourites, I hear.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -653,7 +653,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "Stormwind gave me a uniform and a road and told me to watch it, and I'm watching it." } },
     advice = { { id = "tp_ad", text = "Keep your eye on the job, because everything else is how you get jumped." } },
     redridge_gnolls = { { id = "tp_gnolls", text = "They move at dusk and they're getting bolder. Last week one came right down to the road and just looked at me." } },
-    worgen = { { id = "tp_worgen", text = "I've heard them past the line, but never seen one, and I'd like to keep it that way." } },
+    worgen = { { id = "tp_worgen", text = "I've heard them past the line, but never seen one, and I'm in no hurry to change that." } },
     _none = { { id = "tp_none", text = "I just walk the road, friend; ask in Lakeshire." } },
   },
 }
@@ -974,7 +974,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I've always thought so, though nobody in Lakeshire has ever tried it. Flowers want sun and patience, and I can manage the patience, but the sun's been poor this spring and the gnolls trample whatever comes up." } },
       choices = {
         { text = "Patience suits a garden better than spells.", next = "BACK", reply = "I've plenty of patience. The sun I'll leave to the Light.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A little magic would do your flowers good.", next = "BACK", reply = "Perhaps, but I'd like to see them grow on their own. I'll think about it.", fx = { align = { order = -1 } } },
+        { text = "A little magic would do your flowers good.", next = "BACK", reply = "It might. I'd like to see them grow on their own, though. I'll think about it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Martie.", next = "BACK" },
       },
     },
@@ -991,7 +991,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "They would, so I grow them down by the lake where I can see them, not by the road. Alma Jainrose, who teaches herbcraft in town, taught me which ones mend and which ones kill, and she made me promise to sell only the first sort." } },
       choices = {
         { text = "Every blade needs an edge, Martie.", next = "BACK", reply = "Not mine, love, not ever. I made Alma a promise, and I'll keep it.", fx = { align = { honor = -1 } } },
-        { text = "Your promise is a good one. Keep it.", next = "BACK", reply = "I will, and I'm glad you think so. Alma would be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your promise is a good one. Keep it.", next = "BACK", reply = "Every day. I'm glad you think so. Alma would be pleased.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What do you grow here?", next = "grow" },
       },
     },
@@ -1200,7 +1200,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Far too few, and I feed them all, because Stormwind sends promises instead of men. Your spirits might help fill the gap." } },
       choices = {
         { text = "Then I'll fight for Lakeshire, Chef. Count me in.", next = "BACK", reply = "Bless you, and I'll count you among my hungry soldiers. Mind you come back in one piece.", fx = { align = { order = 1 } } },
-        { text = "Stormwind's forgotten you. Look after yourselves.", next = "BACK", reply = "We are, and we have been for a year. Stormwind can come when it remembers.", fx = { align = { order = -1 } } },
+        { text = "Stormwind's forgotten you. Look after yourselves.", next = "BACK", reply = "We have been for a year. Stormwind can come when it remembers.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1208,7 +1208,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Short, and it'll be worse by winter if the gnolls keep the farms. I've had food go missing from the back door twice this month, and I'd lay odds it was hungry children, not soldiers, so I've started leaving a bit out on purpose." } },
       choices = {
-        { text = "That's kind of you. Keep leaving it out.", next = "BACK", reply = "I will, and I'll pretend I don't notice who takes it. It's the least I can do.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's kind of you. Keep leaving it out.", next = "BACK", reply = "Every night, and I'll pretend I don't notice who takes it. It's the least I can do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Lock the door. The soldiers need it more.", next = "BACK", reply = "The soldiers eat first, don't you worry, and the children get the scraps. I'll not lock a hungry child out of my kitchen.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Breanna.", next = "BACK" },
       },
@@ -1270,7 +1270,7 @@ P:NPC {
           text = "Elves eat goulash? Course you do; everyone eats goulash in Lakeshire, because it's that or the lake." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! At last, someone who can bring me something besides complaints, because I've a hundred soldiers to feed and nothing in the pot." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Sit down, paladin, and eat, because I'll not have it said that the Silver Hand left my kitchen hungry." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Druid, if you know where the boar have gone in these hills, tell me, because my soldiers have eaten nothing but lake trout for a week." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "Druid, if you know where the boar have gone in these hills, tell me, because my soldiers have eaten nothing but lake trout since the last full moon." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A rogue in my kitchen. If you're after the pantry, you'll find it empty, because every scrap goes to the soldiers before you could lift it." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down, shaman, and eat, because there aren't nearly enough soldiers in Lakeshire, and I'll feed anyone who fights beside them." },
       },
@@ -1343,7 +1343,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Bless it if you like. Then bless the ones eating from it; they need it more than the pot does." } },
       choices = {
         { text = "I'll bless them both.", next = "BACK", reply = "Bless you, and the soldiers will feel it, I'm sure. Now pass me that ladle.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "A blessing won't fill anyone's stomach.", next = "BACK", reply = "No, but it doesn't hurt either. I'll fill them with stew, and you can do the rest.", fx = { align = { light = -1 } } },
+        { text = "A blessing won't fill anyone's stomach.", next = "BACK", reply = "It doesn't hurt, though. I'll fill them with stew, and you can do the rest.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -62,7 +62,7 @@ P:NPC {
       },
     },
     sentinels2 = {
-      lines = { { id = "se2_default", text = "She does, and so do I, and so we have settled on bracers and a light shield for the ones who go nearest the dens. It is not enough, but it is more than they carried last year, and I count that as winning the argument slowly." } },
+      lines = { { id = "se2_default", text = "So do I, and so we have settled on bracers and a light shield for the ones who go nearest the dens. It is not enough, but it is more than they carried last year, and I count that as winning the argument slowly." } },
       choices = { { text = "Slow is still winning. Something else.", next = "BACK", fx = { learn = { "sentinels" } } } },
     },
     xshield = {
@@ -107,7 +107,7 @@ P:NPC {
     furbolgs = {
       lines = { { id = "fu_default", text = "Corruption, the druids say, though they're still arguing about where it comes from. The Blackwood were good neighbours once, and now Sentinel Glynda sends people to cull them like wolves." } },
       choices = {
-        { text = "It's sad. They were your friends.", next = "BACK", reply = "They were, and I'll not pretend otherwise. But my shields don't know the difference.", fx = { align = { light = 1 } } },
+        { text = "It's sad. They were your friends.", next = "BACK", reply = "I'll not pretend otherwise. But my shields don't know the difference.", fx = { align = { light = 1 } } },
         { text = "A threat is a threat. Cull them.", next = "BACK", reply = "Glynda would agree with you. I'm not sure I do, but I'll sell you the shield.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
     boats2 = {
       lines = { { id = "bo2_default", text = "Sea creatures, great ones, dead on the sand all down the coast, and nobody can say why. Gwennyth has been sending travelers out to take samples from them for the Temple, and they come back rather green and not wanting my fish." } },
       choices = {
-        { text = "Something in the sea is sick. People should be told.", next = "BACK", reply = "They should, and Gwennyth's telling Darnassus as fast as she can. I'll go on telling the boats, then.", fx = { align = { light = 1 } } },
+        { text = "Something in the sea is sick. People should be told.", next = "BACK", reply = "Gwennyth's telling Darnassus as fast as she can. I'll go on telling the boats, then.", fx = { align = { light = 1 } } },
         { text = "Keep it quiet. Frightened travelers don't buy food.", next = "BACK", reply = "Oh, I couldn't keep anything quiet if I tried, friend. And they'd see the beaches for themselves by noon.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -608,7 +608,7 @@ P:NPC {
       choices = { { text = "Then it's doubly blessed. Something else.", next = "BACK" } },
     },
     xherb = {
-      lines = { { id = "xhb_default", text = "We call it moonpetal, though the herbalists have a longer name. It opens only when the White Lady is full and closes at the first grey of dawn, so you must cut it in the dark and by feel. If you find any at Ameth'Aran and live to carry it out, I should be very glad of it." } },
+      lines = { { id = "xhb_default", text = "We call it moonpetal, though the herbalists have a longer name. It opens only when the White Lady is full and closes at the first grey of dawn, so you must cut it in the dark and by feel. If you find any at Ameth'Aran and live to carry it out, I should be very grateful." } },
       choices = { { text = "I'll look when the moon's full. Something else.", next = "BACK" } },
     },
     hello = {
@@ -647,7 +647,7 @@ P:NPC {
     },
 
     claw = {
-      lines = { { id = "cl_default", text = "No, and it isn't meant to. Cloth lets a priestess move her hands and a mage keep his mind clear; the claw is meant to stop before it gets to them. That's what the warriors are for." } },
+      lines = { { id = "cl_default", text = "It isn't meant to. Cloth lets a priestess move her hands and a mage keep his mind clear; the claw is meant to stop before it gets to them. That's what the warriors are for." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     w_fav = {
@@ -1126,7 +1126,7 @@ P:NPC {
       },
       choices = {
         { text = "Then rest, and let me hold for a while.", next = "BACK", reply = "I'll rest when they've stopped coming, and not before.", fx = { align = { honor = 1 } } },
-        { text = "Duty can kill you if you let it.", next = "BACK", reply = "It may, but not today, while you're here.", fx = { align = { honor = -1 } } },
+        { text = "Duty can kill you if you let it.", next = "BACK", reply = "Not today, while you're here.", fx = { align = { honor = -1 } } },
         { text = "Hold on. Something else?", next = "BACK" },
       },
     },
@@ -1299,7 +1299,7 @@ P:NPC {
     },
     x5_sister2 = {
       lines = {
-        { id = "x5_sister2_default", text = "She will, and then she'll be angry, and then she'll make me tea and pretend she isn't. That's how she has always been, and I wouldn't change her for the world." },
+        { id = "x5_sister2_default", text = "Glad first, then angry, and then she'll make me tea and pretend she isn't. That's how she has always been, and I wouldn't change her for the world." },
       },
       choices = {
         { text = "Then let's get you home to her.", next = "BACK" },
@@ -2141,7 +2141,7 @@ P:NPC {
     },
     kin = {
       lines = {
-        { id = "kin_default", text = "We did, and it was his notion. He's the one wi' the patience to teach, and I'm the one who can add. Delfrum the smith takes what the students dig, Elisa sells him his coal, and Gorbold changes the coin. It's a tidy wee circle, and no' an elf in it's been cheated yet." },
+        { id = "kin_default", text = "Came over on the same boat, aye, and it was his notion. He's the one wi' the patience to teach, and I'm the one who can add. Delfrum the smith takes what the students dig, Elisa sells him his coal, and Gorbold changes the coin. It's a tidy wee circle, and no' an elf in it's been cheated yet." },
       },
       choices = {
         { text = "A dwarven corner of an elven town.", next = "kin2" },
@@ -2318,7 +2318,7 @@ P:NPC {
       },
       choices = {
         { text = "They should carry both. Supplies are a town's lifeblood.", next = "BACK", reply = "I have written to say so, very politely. I expect a polite reply by winter.", fx = { align = { order = 1 } } },
-        { text = "People first. Thread can wait.", next = "BACK", reply = "It can, and it does. I only wish it did not have to wait quite so often.", fx = { align = { order = -1 } } },
+        { text = "People first. Thread can wait.", next = "BACK", reply = "Oh, it waits. I only wish it did not have to wait quite so often.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2511,7 +2511,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "xdruid_default", text = "You may, and I should be grateful to hear it. Ask the old saber in the end stall. She came down from Cliffspring last year and will not go near running water since. I have always wanted to know what she saw in it." },
+        { id = "xdruid_default", text = "I should be grateful to hear it. Ask the old saber in the end stall. She came down from Cliffspring last year and will not go near running water since. I have always wanted to know what she saw in it." },
       },
       choices = {
         { text = "I'll sit with her a while. Something else.", next = "BACK", fx = { affinity = 1 } },

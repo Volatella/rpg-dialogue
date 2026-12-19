@@ -494,7 +494,7 @@ P:NPC {
     w7_taught2 = {
       lines = {
         { id = "w7_taught2_l1", text = "It did. I have not lost a trail since that I could not find again. When Krog gave me these hoofprints, the first thing I did was lie down beside them and look at the reeds, and the old tauren would have laughed at me for being slow." },
-        { id = "w7_taught2_l2", when = { race = "Tauren" }, text = "It did, and you know the patience he meant, I think. Your people taught mine to look before we leapt. When this trail is done, I will bring the old one news of it; he will want to know who walks with tauren hooves in a human ruin." },
+        { id = "w7_taught2_l2", when = { race = "Tauren" }, text = "It worked. You know the patience he meant, I think. Your people taught mine to look before we leapt. When this trail is done, I will bring the old one news of it; he will want to know who walks with tauren hooves in a human ruin." },
       },
       choices = {
         { text = "He taught you well.", next = "BACK", reply = "He taught me to be quiet. That is most of it." },

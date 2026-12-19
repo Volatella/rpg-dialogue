@@ -100,7 +100,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They're polite to everyone, which isn't the same as trust, and a knight of the Light reminds them of every Bronzebeard who ever marched on Blackrock. Be civil, mind your tongue around Oilfist, and remember that each of them walked away from Thaurissan with nothing but their hands." } },
       choices = {
-        { text = "They broke free. That earns my respect, Lanie.", next = "BACK", reply = "They'll notice, even if they never say so. Mind Oilfist, all the same.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They broke free. That earns my respect, Lanie.", next = "BACK", reply = "They'll notice, even if they never say so. Mind Oilfist, though.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Broken chains or not, I'll keep an eye on them.", next = "BACK", reply = "Keep watch, then, but keep your hammer down. These ones have done nothing to earn it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -233,7 +233,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Politely, which they do to everyone, and warily, which they do to me. The Brotherhood remembers Bronzebeard paladins marching on their mountain, and you wear the same Light, so don't be surprised if they count your swings." } },
       choices = {
-        { text = "Mercy suits the Light. They broke their chains.", next = "BACK", reply = "They did, and they'll remember a paladin who sees it. Mind your swings all the same.", fx = { align = { light = 1 } } },
+        { text = "Mercy suits the Light. They broke their chains.", next = "BACK", reply = "They did, and they'll remember a paladin who sees it. Mind your swings anyhow.", fx = { align = { light = 1 } } },
         { text = "Free or not, they're Dark Irons. I'll keep my guard up.", next = "BACK", reply = "Then they'll count your swings twice over, paladin. Don't give them a reason to.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Better than the gryphons, but only because they're too stubborn to complain. The ash gets in their wings and the heat makes them cross, and I spend my evenings picking cinders out of their manes." } },
       choices = {
         { text = "They serve the Horde. A little ash won't stop them.", next = "BACK", reply = "Until the ash chokes them. I'll keep picking the cinders out.", fx = { align = { order = 1 } } },
-        { text = "Beasts shouldn't be kept somewhere this foul.", next = "BACK", reply = "Maybe not, but the Horde needs the route, and I go where I'm sent. So do they.", fx = { align = { order = -1 } } },
+        { text = "Beasts shouldn't be kept somewhere this foul.", next = "BACK", reply = "The Horde needs the route, and I go where I'm sent. So do they.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -283,7 +283,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Wind riders came to us in Kalimdor, after the old days, and they never learned to love the fel the way the old Horde did. They've pinned their ears back at your demon, and so have my grunts, and I'll not ask either of them to forgive it, because I remember the blood too." },
       },
       choices = {
-        { text = "That power is a tool, and the Horde will need it again.", next = "BACK", reply = "It might, but my grunts won't thank you for saying so. Keep it far from my riders.", fx = { align = { light = -1 } } },
+        { text = "That power is a tool, and the Horde will need it again.", next = "BACK", reply = "My grunts won't thank you for saying so. Keep it far from my riders.", fx = { align = { light = -1 } } },
         { text = "The old warlocks earned that hatred. I'll do better.", next = "BACK", reply = "Then do better, and they'll see it. Deeds, not words.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -361,7 +361,7 @@ P:NPC {
       lines = { { id = "dp_default", text = "The Blackrock clan, up in the Spire, while the Dark Irons hold the Depths below them, and neither side cares who gets caught in between. They're no friends of Thrall's, but they're orcs, and the Dark Irons won't ask which clan you belong to. The Brotherhood isn't them, but they came from the same place, and I remember that." } },
       choices = {
         { text = "Careful's the right way to be up here.", next = "BACK", reply = "It's kept me breathing here. Mind the Spire.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "You should give them a chance.", next = "BACK", reply = "I have, and they've earned some of it. But I'll keep my axe close.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "You should give them a chance.", next = "BACK", reply = "Already given. They've earned some of it. But I'll keep my axe close.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

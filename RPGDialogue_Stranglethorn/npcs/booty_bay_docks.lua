@@ -425,7 +425,7 @@ P:NPC {
     },
     buyers_anyone = {
       lines = {
-        { id = "ba_default", text = "Anybody the Baron lets through the gate, and the Baron lets in anybody with coin. Booty Bay doesn't care if your money's Horde or Alliance, buddy, so long as it's gold, and neither do I." },
+        { id = "ba_default", text = "Anybody the Baron lets through the gate, and the Baron lets in anybody with coin. Booty Bay doesn't care if your money's Horde or Alliance, buddy, so long as it's gold, and I'm no different." },
       },
       choices = {
         { text = "Fair trade is fair trade.", next = "BACK", reply = "Booty Bay creed, pal, right there. Coin's coin, and the Baron's gate makes everybody a customer.", fx = { align = { order = -1 } } },
@@ -549,7 +549,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Honest work in a dishonest town, that's why. The hunters who come through here need bows that won't fail them, and better they buy one from me than from some goblin who glues the joints. Most days, I find that worth the damp." } },
       choices = {
         { text = "Honest work in a crooked place matters. Keep at it.", next = "BACK", reply = "I needed to hear that today. Some weeks the goblins make me wonder why I bother.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Glue's cheaper. You'd earn more cutting corners like the rest.", next = "BACK", reply = "I would, and then the hunters would die in the jungle, and I'd sleep badly. Let the others cut corners, I'll keep mine square.", fx = { align = { honor = -1 } } },
+        { text = "Glue's cheaper. You'd earn more cutting corners like the rest.", next = "BACK", reply = "More coin, sure. Then the hunters would die in the jungle, and I'd sleep badly. Let the others cut corners, I'll keep mine square.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

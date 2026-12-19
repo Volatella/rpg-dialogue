@@ -307,7 +307,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd come back just to hear that drum.", next = "BACK", reply = "Den you better hope somebody bring her in, mon, 'cause she don't come quiet.", fx = { affinity = 1 } },
-        { text = "Seems a shame to kill something that old.", next = "BACK", reply = "Maybe, but de sea don't waste nothin', an' neither do de Revantusk." },
+        { text = "Seems a shame to kill something that old.", next = "BACK", reply = "De sea don't waste nothin', an' neither do de Revantusk." },
       },
     },
     q4_kin = {
@@ -398,7 +398,7 @@ P:NPC {
       lines = { { id = "xho_default", text = "Fair trade, mon. Da Vilebranch went too far with da dark loa, and we needed friends to stand against dem. Da Horde help us, and we help da Horde." } },
       choices = {
         { text = "The Horde is strong together. You chose well.", next = "BACK", reply = "Ya, mon, da drum agree with you.", fx = { align = { order = 1 } } },
-        { text = "A tribe should stand on its own feet.", next = "BACK", reply = "Maybe, but standin' alone be a fast way to get eaten in dese hills.", fx = { align = { order = -1 } } },
+        { text = "A tribe should stand on its own feet.", next = "BACK", reply = "Standin' alone be a fast way to get eaten in dese hills.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -19,12 +19,12 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and my Sentinels have stopped reaching for their bows when you pass. I will admit that I am glad of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and my Sentinels have stopped reaching for their bows when you pass. I will admit it suits me well." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back on the terrace, are you? My Sentinels have your face and a long memory for it, so say what you came to say and say it quickly." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "My Sentinels have your description and an order to loose at the first sign of a summoning. I would advise you to stand very still while we talk." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I lost a sister of the blade to a felhound in the war, and you keep their kind as pets. Speak quickly." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "My Sentinels report that you have kept your creature leashed on every visit. I have lowered their order from loose to watch, and that is all you will get from me." },
-    { id = "g_watch", text = "State your business on the Terrace. The Sentinels are busy, and so am I." },
+    { id = "g_watch", text = "State your business on the Terrace. The Sentinels are busy, and I am busier." },
     { id = "g_back", when = { metBefore = true }, text = "Back again. Sit, if you've news; stand, if you haven't." },
   },
 
@@ -306,7 +306,7 @@ P:NPC {
       },
       choices = {
         { text = "That was the right thing to do.", next = "BACK", reply = "Perhaps it was, though it did not feel right at the time. Tyrande deserves the truth before anyone else.", fx = { align = { honor = 1 }, affinity = 2 } },
-        { text = "Some news is kinder left unsaid.", next = "BACK", reply = "Perhaps, but the High Priestess has never wanted kindness from me, only truth. I will not start keeping things from her now.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
+        { text = "Some news is kinder left unsaid.", next = "BACK", reply = "Kinder, maybe. But the High Priestess has never wanted kindness from me, only truth. I will not start keeping things from her now.", fx = { align = { honor = -1 }, trait = { kind = 1 } } },
       },
     },
     both = {
@@ -399,7 +399,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Yes, and harder, because your order claims to fight and heal both, and a claim like that wants proving. Go and fight in Ashenvale for a season, and if you come back with your oaths intact, we'll talk about respect." } },
+      lines = { { id = "xapala_default", text = "Harder than most, because your order claims to fight and heal both, and a claim like that wants proving. Go and fight in Ashenvale for a season, and if you come back with your oaths intact, we'll talk about respect." } },
       choices = {
         { text = "Then I'll prove it in Ashenvale.", next = "BACK", reply = "Do, and I will be glad to hear of it when you do. Ashenvale is where every claim is tested.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I've nothing to prove to you, Elanaria.", next = "BACK", reply = "Not to me, perhaps, but the Warsong will ask the same question. I would rather you had the answer ready.", fx = { align = { honor = -1 } } },
@@ -757,7 +757,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you worked with a human smith?", next = "hu_view2" },
-        { text = "Most kaldorei seem to find humans tiresome.", next = "BACK", reply = "Many do, and I can't always blame them. But a tiresome people can still forge an honest blade." },
+        { text = "Most kaldorei seem to find humans tiresome.", next = "BACK", reply = "Most of them, and I can't always blame them. But a tiresome people can still forge an honest blade." },
         { text = "I'd like to talk about something else, Mathiel.", next = "BACK" },
       },
     },
@@ -964,7 +964,7 @@ P:NPC {
         { text = "The Alliance makes your people stronger. They should see it.", next = "BACK",
           reply = "They will, one letter at a time, and I mean to write a great many. Even Raedon nodded at Furen's armor, though he pretended he was only checking the stitching.", fx = { align = { order = 1 } } },
         { text = "Your people may be right to keep their distance.", next = "BACK",
-          reply = "Perhaps, but distance is how we came to be the last to hear that the world had moved on. I'd rather be the first to hear, even if I don't like the news.", fx = { align = { order = -1 } } },
+          reply = "Distance is how we came to be the last to hear that the world had moved on. I'd rather be the first to hear, even if I don't like the news.", fx = { align = { order = -1 } } },
         { text = "What do they say against the outsiders?", next = "allies2" },
       },
     },
@@ -1051,7 +1051,7 @@ P:NPC {
       },
       choices = {
         { text = "The old ways exist for a reason.", next = "BACK", reply = "I respect them. But the new way gave me a blade I could not have made the old way.", fx = { align = { order = 1 } } },
-        { text = "Try the new way. It worked.", next = "BACK", reply = "I did, and it worked better than I expected. Furen will never let me hear the end of it.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Try the new way. It worked.", next = "BACK", reply = "It worked better than I expected. Furen will never let me hear the end of it.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
     anvil = {
@@ -1330,7 +1330,7 @@ P:NPC {
       },
       choices = {
         { text = "Courage can be learned by anyone.", next = "BACK", reply = "Many believe so, and I hope they are right. But I have seen courage come to some and never to others.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Some are born for it. I agree.", next = "BACK", reply = "Some are, and it is a rare gift. But even they must train it, or it withers.", fx = { align = { order = 1 } } },
+        { text = "Some are born for it. I agree.", next = "BACK", reply = "A rare gift, that. But even they must train it, or it withers.", fx = { align = { order = 1 } } },
         { text = "Do you see it in me?", next = "spirit2", when = { class = "WARRIOR" } },
       },
     },
@@ -1415,7 +1415,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go and help Tharnariun with his bears.", next = "BACK", reply = "A hero gone to Darkshore! I will tell the Terrace so, and Tharnariun will be glad of the help.", fx = { align = { honor = 1 } } },
-        { text = "Mad bears are more trouble than they're worth.", next = "BACK", reply = "Perhaps, but they were not born mad, and Tharnariun cannot heal them alone. Think on it, hunter.", fx = { align = { honor = -1 } } },
+        { text = "Mad bears are more trouble than they're worth.", next = "BACK", reply = "They were not born mad, and Tharnariun cannot heal them alone. Think on it, hunter.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -1426,7 +1426,7 @@ P:NPC {
       },
       choices = {
         { text = "If it's worth telling the city, I'll tell you.", next = "BACK", reply = "Bring it to me and I will proclaim it properly. The city deserves to hear good news.", fx = { align = { honor = 1 } } },
-        { text = "Shadow news sells better than shouted news, Herald.", next = "BACK", reply = "It may, but it does not sell in the market, and I am a herald, not a merchant. Keep your shadows, rogue.", fx = { align = { honor = -1 } } },
+        { text = "Shadow news sells better than shouted news, Herald.", next = "BACK", reply = "Not in the market, it doesn't, and I am a herald, not a merchant. Keep your shadows, rogue.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1613,7 +1613,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Each who comes to my stall is a hero in the making, and it is my honour to supply them. A shaman is no different." } },
       choices = {
         { text = "Then I will try to live up to it, Mydrannul.", next = "BACK", reply = "You will, I think, and I will be proud to have supplied you. Come back and tell me where my bread ended up.", fx = { align = { honor = 1 } } },
-        { text = "Some adventurers are only thieves.", next = "BACK", reply = "Some are, and I have met them, but most are only hungry. I sell to them all the same.", fx = { align = { honor = -1 } } },
+        { text = "Some adventurers are only thieves.", next = "BACK", reply = "I've met a few. Most are only hungry. I sell to them regardless.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1648,18 +1648,18 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Proudly: dried meat for the cats, fish for the ones who'll eat it, and bread for the strange ones who won't eat either. A hero's companion is a hero too, as far as I'm concerned." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I do, and I'm proud of it: dried meat for the cats, fish for the ones who'll eat it, and bread for the strange ones. Your {pet} looks like it eats well, so tell me what it favors, and I'll see whether it's on my shelves." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That I do, and proudly: dried meat for the cats, fish for the ones who'll eat it, and bread for the strange ones. Your {pet} looks like it eats well, so tell me what it favors, and I'll see whether it's on my shelves." },
       },
       choices = {
         { text = "My companion eats before I do. Always.", next = "BACK", reply = "A good hunter, and a good friend. Your companion will follow you anywhere for it.", fx = { align = { honor = 1 } } },
-        { text = "It can hunt its own supper.", next = "BACK", reply = "It can, but it will be happier if it does not have to. I keep dried fish under the counter for that very reason.", fx = { align = { honor = -1 } } },
+        { text = "It can hunt its own supper.", next = "BACK", reply = "Of course, but it will be happier if it does not have to. I keep dried fish under the counter for that very reason.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "A little, but conjured bread has no taste to it at all, and you'll want something real after a week in Ashenvale. I sell the hundred small things you can't conjure, so you'll be back, and I'll be glad of it." },
+        { id = "xmage_default", text = "A little, but conjured bread has no taste to it at all, and you'll want something real after a week in Ashenvale. I sell the hundred small things you can't conjure, so you'll be back, and I'll not complain." },
       },
       choices = {
         { text = "You're right. Real food's worth paying for.", next = "BACK", reply = "Exactly so. A week in Ashenvale deserves a real meal at the end of it.", fx = { align = { order = 1 } } },
@@ -1670,8 +1670,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Some would, and the ones who didn't would watch me for a month afterward. It's an honor to supply this Terrace, and I'd hate to lose that honor because someone saw that creature by my stall." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Some would, and two have already wandered off since your demon stopped beside my stall. It's an honor to supply this Terrace, and I'd hate to lose that honor because someone saw that thing lurking by my wares, so I'd ask you to send it a little way off." },
+        { id = "xlock_default", text = "Not I, but plenty here would, and the rest would watch me for a month afterward. It's an honor to supply this Terrace, and I'd hate to lose that honor because someone saw that creature by my stall." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not I, but two of my customers have already wandered off since your demon stopped beside my stall. It's an honor to supply this Terrace, and I'd hate to lose that honor because someone saw that thing lurking by my wares, so I'd ask you to send it a little way off." },
       },
       choices = {
         { text = "I'll keep what follows me away from your stall.", next = "BACK", reply = "The Terrace will be grateful, and so will I. I would hate to lose my regulars.", fx = { align = { order = 1 } } },
@@ -1694,7 +1694,7 @@ P:NPC {
         { id = "xrogue_default", text = "Nobody does, because nobody sees them do the brave thing, so nobody sings about it afterward. I keep a little list in my head of the ones I've supplied who never came back to boast, and I think they're the bravest of the lot." },
       },
       choices = {
-        { text = "A hero shouldn't need a song.", next = "BACK", reply = "No, but a song is a kindness, and kindness is rare. I will remember yours, at least.", fx = { align = { honor = 1 } } },
+        { text = "A hero shouldn't need a song.", next = "BACK", reply = "A song is a kindness, though, and kindness is rare. I will remember yours, at least.", fx = { align = { honor = 1 } } },
         { text = "A song pays nothing. I'd rather have coin.", next = "BACK", reply = "A song pays nothing, but my grandmother's songs have outlived every coin she ever earned. Still, I will take your coin.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -1815,7 +1815,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I fear for him every day, but fear makes me fierce, not weak. If your spirits know where he is, please tell me." } },
       choices = {
         { text = "I will search for him, Treshala. Hold on.", next = "BACK", reply = "Bless you, shaman, and I will hold on as long as I can. Every hand searching gives me hope.", fx = { align = { light = 1 } } },
-        { text = "Prepare yourself for the worst.", next = "BACK", reply = "I have, every night, and it does not get any easier. I will not stop hoping, all the same.", fx = { align = { light = -1 } } },
+        { text = "Prepare yourself for the worst.", next = "BACK", reply = "I have, every night, and it does not get any easier. Still, I will not stop hoping.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1824,7 +1824,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "It might, though I'm never sure whether I'm praying for him or for myself. Say one if you will, and I'll be grateful, because the Barrens is a long way for Elune's light to reach." } },
       choices = {
         { text = "I'll pray for him, and for you as well.", next = "BACK", reply = "Elune knows I need both, priest, and I am grateful for them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayers won't change what happens out there, I'm sorry to say.", next = "BACK", reply = "Perhaps not, but they help me sleep. Say one anyway, if you can.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't change what happens out there, I'm sorry to say.", next = "BACK", reply = "They help me sleep, at least. Say one anyway, if you can.", fx = { align = { light = -1 } } },
         { text = "I'll leave you in peace.", next = "BACK" },
       },
     },
@@ -1842,7 +1842,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "I tell myself it would have, though the Barrens are wide and the quilboar are many. He went with his books and his curiosity and not a single sword, so if you ever travel that way, I'd be grateful if you asked after him in Ratchet." } },
       choices = {
         { text = "If I go south, I'll ask after him in Ratchet.", next = "BACK", reply = "Any word at all, warrior, and I will be grateful. Ratchet is where his last letter came from.", fx = { align = { honor = 1 } } },
-        { text = "A scholar alone in the Barrens chose his fate.", next = "BACK", reply = "He did, and I cannot forgive him for it. But I cannot stop hoping either.", fx = { align = { honor = -1 } } },
+        { text = "A scholar alone in the Barrens chose his fate.", next = "BACK", reply = "I cannot forgive him for it. But I cannot stop hoping either.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1909,7 +1909,7 @@ P:NPC {
       },
       choices = {
         { text = "He was right. Even the quilboar deserve to be understood.", next = "BACK", reply = "He would have been glad to hear you say it, and so am I. He never stopped believing it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some things can't be reasoned with, and the Kraul is one.", next = "BACK", reply = "Perhaps, but he believed otherwise, and he died believing it. I will not say he was wrong.", fx = { align = { light = -1 } } },
+        { text = "Some things can't be reasoned with, and the Kraul is one.", next = "BACK", reply = "He believed otherwise, and he died believing it. I will not say he was wrong.", fx = { align = { light = -1 } } },
         { text = "What did Heralath write about their boar god?", next = "xcl_kraul2" },
       },
     },
@@ -1968,7 +1968,7 @@ P:NPC {
       choices = {
         { text = "Dangerous work for a scholar.", next = "work2" },
         { text = "The Circle should send more than one druid.", next = "BACK", reply = "They should, and I have written to them twice. They answer politely, and send no one.", fx = { align = { order = 1 }, learn = { "cenarion_circle" } } },
-        { text = "Some things are best studied alone.", next = "BACK", reply = "Perhaps, but he would still be alive if he had not been alone. I cannot forgive them for that.", fx = { align = { order = -1 }, learn = { "cenarion_circle" } } },
+        { text = "Some things are best studied alone.", next = "BACK", reply = "He would still be alive if he had not been alone. I cannot forgive them for that.", fx = { align = { order = -1 }, learn = { "cenarion_circle" } } },
       },
     },
     work2 = {
@@ -1995,7 +1995,7 @@ P:NPC {
       },
       choices = {
         { text = "Elune keeps him now. He isn't lost.", next = "BACK", reply = "I want to believe that, and some nights I do. Thank you for saying it.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Then let's make the quilboar pay.", next = "BACK", reply = "They should, and I hope they do, though I cannot ask it of you. Heralath would not want blood for him.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Then let's make the quilboar pay.", next = "BACK", reply = "I hope they pay, though I cannot ask it of you. Heralath would not want blood for him.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "May I pray with you?", next = "pray", when = { class = "PRIEST" } },
       },
     },

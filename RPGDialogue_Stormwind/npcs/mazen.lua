@@ -411,7 +411,7 @@ P:NPC {
         { id = "xdl_default", text = "Then there's hope, and hope will have to do until someone in a violet robe deigns to write back. Dalaran was the reason I took up books in the first place; it's strange to love a city you've never been allowed into." },
       },
       choices = {
-        { text = "Dalaran should share what it knows with Stormwind.", next = "BACK", reply = "They should, and some of their archmages agree with you in private. In public, their letters are very elegant ways of saying no.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Dalaran should share what it knows with Stormwind.", next = "BACK", reply = "Some of their archmages agree with you in private. In public, their letters are very elegant ways of saying no.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Dalaran keeps its secrets for good reason.", next = "BACK", reply = "Good reason or not, it makes for a lonely library. Still, I've read enough of Khadgar to know what careless sharing can open.", fx = { align = { order = 1 } } },
       },
     },
@@ -453,7 +453,7 @@ P:NPC {
     },
     xwarlock = {
       lines = {
-        { id = "xw_default", text = "Perhaps not, and I'm not a jailer by temperament, believe me. But I've seen what one page can do in the wrong hour, and I'd sooner be called a coward by you than be the man who handed over the third fire." },
+        { id = "xw_default", text = "I'm not a jailer by temperament, believe me. But I've seen what one page can do in the wrong hour, and I'd sooner be called a coward by you than be the man who handed over the third fire." },
       },
       choices = {
         { text = "Power belongs to those willing to master it.", next = "BACK", reply = "I've heard that before, from people who weren't here a year later to repeat it. The shelf stays locked, and I'll sleep easier for it.", fx = { affinity = -1, align = { light = -1 } } },
@@ -462,7 +462,7 @@ P:NPC {
     },
     xdone = {
       lines = {
-        { id = "xdn_default", text = "You did, and you didn't lose your hat, which already puts you ahead of my last courier. How did Mahar Ba look? His letters are cheerful, but he writes cheerful the way a man whistles in the dark." },
+        { id = "xdn_default", text = "So you did, without losing your hat, which already puts you ahead of my last courier. How did Mahar Ba look? His letters are cheerful, but he writes cheerful the way a man whistles in the dark." },
       },
       choices = {
         { text = "Tired, but glad. He'd waited a long time.", next = "xdone_tired" },

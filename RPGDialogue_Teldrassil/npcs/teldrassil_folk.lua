@@ -21,7 +21,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. You've kept clear of satyrs, I hear; good, the Council speaks well of you, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. You've kept clear of satyrs, I hear; good, the Council speaks well of you, and I'll add my voice to theirs." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Halt a moment. You again, and the Council still has an eye on you, so mind where you walk in Dolanaar." },
     { id = "g_hello", text = "Halt a moment, {class}. The Council of the Forest has an eye on everyone who passes through Dolanaar." },
     { id = "g_back", when = { metBefore = true }, text = "Back in Dolanaar? I trust you've kept clear of satyrs since we last spoke." },
@@ -520,7 +520,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be more careful.", next = "BACK", fx = { affinity = 1 } },
-        { text = "Fear of death never helped anyone fight.", next = "BACK", reply = "No, but a little of it has kept many alive. Think on it, at least." },
+        { text = "Fear of death never helped anyone fight.", next = "BACK", reply = "A little of it has kept many alive. Think on it, at least." },
       },
     },
     hello = {
@@ -614,7 +614,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     kettle = {
-      lines = { { id = "ke_default", text = "Always, because half my students come back from the Gnarlpine dens shaking, and a cup of moonberry tea does more for that than a prayer does. Don't tell Shanda I said so." } },
+      lines = { { id = "ke_default", text = "Always, because half my students come back from the Gnarlpine dens shaking, and a cup of moonberry tea does more for that than a prayer does. Not a word of that to Shanda, mind." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     light = {
@@ -767,7 +767,7 @@ P:NPC {
       },
     },
     rogue_gnarl = {
-      lines = { { id = "rg_default", text = "No, and I'd not go into those dens now without a blade in each hand. I send my students to Ban'ethil Barrow to practise moving quietly, and some of them come back telling me the furbolgs there have a look in their eyes I don't like." } },
+      lines = { { id = "rg_default", text = "Not anymore. I'd not go into those dens now without a blade in each hand. I send my students to Ban'ethil Barrow to practise moving quietly, and some of them come back telling me the furbolgs there have a look in their eyes I don't like." } },
       choices = { { text = "I'll watch myself. Something else.", next = "BACK", fx = { learn = { "furbolgs" } } } },
     },
     court = {
@@ -918,7 +918,7 @@ P:NPC {
       },
     },
     names_wait = {
-      lines = { { id = "nw_default", text = "Most do, and they're always sorry they were gone so long. The ones who don't, well, I keep them anyway, and nobody ever has to tell the animal why." } },
+      lines = { { id = "nw_default", text = "Most of them. They're always sorry they were gone so long. The ones who don't, well, I keep them anyway, and nobody ever has to tell the animal why." } },
       choices = { { text = "That's kind of you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     care = {
@@ -1117,7 +1117,7 @@ P:NPC {
       lines = { { id = "tm_default", text = "Not as we do, but she knows where the warm sand is and where the sharks wait, and she knew it before the humans built anything up there. That's a kind of history, even if it isn't written down." } },
       choices = {
         { text = "All life holds wisdom. That's worth studying.", next = "BACK", reply = "Someone besides me thinks so, at last! The turtle has seen more of the world than any of us.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
-        { text = "History is what's written. The rest is guessing.", next = "BACK", reply = "Perhaps, but the turtle was there before anyone wrote anything. That seems worth guessing about.", fx = { align = { order = 1 } } },
+        { text = "History is what's written. The rest is guessing.", next = "BACK", reply = "The turtle was there before anyone wrote anything. That seems worth guessing about.", fx = { align = { order = 1 } } },
       },
     },
     travel = {

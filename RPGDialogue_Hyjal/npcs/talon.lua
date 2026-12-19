@@ -67,7 +67,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_ths_default", text = "Some shapes aren't recipes. Nighthaven would have every druid learn every shape like recipes in a book, but Aviana gives this one, not us, and to very few, and the ones who get it spend the rest of their lives looking after her birds." } },
       choices = {
-        { text = "Then it should stay with the Talon. Some gifts must be earned.", next = "d_road", reply = "Finally somebody from Moonglade who understands that, and you can tell Loganaar I said so.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then it should stay with the Talon. Some gifts must be earned.", next = "d_road", reply = "Finally somebody from Moonglade who understands that, and Loganaar may hear it from me himself.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every druid ought to be able to learn every shape.", next = "d_road", reply = "Somebody's never been bitten by an owl. Ask Aviana yourself, if you can find her shrine; I'd love to watch.", fx = { align = { order = -1 } } },
         { text = "Back to the Circle.", next = "d_road" },
       },
@@ -192,7 +192,7 @@ P:NPC {
       },
       choices = {
         { text = "And the World Tree?", next = "aviana_seed" },
-        { text = "Gods die. The living have to carry on.", next = "BACK", reply = "Maybe, but carrying on means remembering her, and I don't think the mountain would let us forget even if we tried.", fx = { align = { order = 1 } } },
+        { text = "Gods die. The living have to carry on.", next = "BACK", reply = "Carrying on means remembering her, and I don't think the mountain would let us forget even if we tried.", fx = { align = { order = 1 } } },
         { text = "Then some of her fury lives on in you.", next = "BACK", reply = "I like to think so, and the elders frown when I say it, but every time a demon crawls out of that gorge, I feel her wings in my own.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -363,7 +363,7 @@ P:NPC {
       },
       choices = {
         { text = "An honest bargain is worth respecting.", next = "BACK", reply = "Azzleby's earned it, though I'd never tell him so, because then he'd find a way to charge me for the compliment.", fx = { align = { honor = 1 } } },
-        { text = "A goblin who asks nothing is hiding something.", next = "BACK", reply = "Maybe, but I've looked, and all I found was a goblin who likes gold more than questions, which is more than I can say for most visitors.", fx = { align = { honor = -1 } } },
+        { text = "A goblin who asks nothing is hiding something.", next = "BACK", reply = "I've looked, and all I found was a goblin who likes gold more than questions, which is more than I can say for most visitors.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -412,7 +412,7 @@ P:NPC {
     xnelf = {
       big = true,
       lines = {
-        { id = "xn_default", text = "Every time I fly over the summit, I think we left our home to strangers and called it patience. The tree was burned and the Shan'do said it needed rest, and Teldrassil was planted far away in the sea. I understand it, all the same." },
+        { id = "xn_default", text = "Every time I fly over the summit, I think we left our home to strangers and called it patience. The tree was burned and the Shan'do said it needed rest, and Teldrassil was planted far away in the sea. I understand it, though, truly I do." },
       },
       choices = {
         { text = "Teldrassil is our home now.", next = "BACK", reply = "Yes, it is, and I try to love it, but the summit was where our grandmothers sang, and Teldrassil still smells of sea to me.", fx = { align = { order = 1 } } },
@@ -468,7 +468,7 @@ P:NPC {
       big = true,
       lines = { { id = "kar_d", text = "That day I flew as a storm crow between the Sentinels' lines, and I saw the wisps rise out of the forest like snow falling upward. When the World Tree gave its strength and the demon came apart, the whole mountain went quiet, and I forgot how to be anything but a bird for three days." } },
       choices = {
-        { text = "The tree's sacrifice cost us our immortality.", next = "BACK", reply = "It did, and I would make the trade again tomorrow. A long life under the Legion is not a life.", fx = { align = { order = 1 } } },
+        { text = "The tree's sacrifice cost us our immortality.", next = "BACK", reply = "I would make the trade again tomorrow. A long life under the Legion is not a life.", fx = { align = { order = 1 } } },
         { text = "We should have found another way to stop him.", next = "BACK", reply = "Tell me what it was, and I will fly it to Malfurion myself. Until then, I will honour the way we had.", fx = { align = { order = -1 } } },
       },
     },

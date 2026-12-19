@@ -124,7 +124,7 @@ P:NPC {
       },
       choices = {
         { text = "Titles matter. You should be treated as one.", next = "BACK", reply = "You're kind to say it, and my mother would agree with you. Mukla, sadly, does not, and he has the key and the bigger arms.", fx = { align = { order = 1 } } },
-        { text = "Titles mean nothing on an island like this.", next = "BACK", reply = "Perhaps not, but they're all I have left out here besides a cage and a bottle, so I'll thank you to let me keep mine. The Earth Mother made me a princess and I intend to stay one.", fx = { align = { order = -1 } } },
+        { text = "Titles mean nothing on an island like this.", next = "BACK", reply = "Nothing! They're all I have left out here besides a cage and a bottle, so I'll thank you to let me keep mine. The Earth Mother made me a princess and I intend to stay one.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

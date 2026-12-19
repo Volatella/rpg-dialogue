@@ -211,7 +211,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Yes, friend? Mind the seedlings by your hoof." },
         { id = "h_again", text = "Gently, friend; the silverleaf by the tent pole has only just decided to bloom." },
-        { id = "h_again2", text = "The plants are patient, and so am I." },
+        { id = "h_again2", text = "The plants are patient, and I try to be." },
       },
       choices = {
         { text = "What grows on the mesa?", next = "herbs" },

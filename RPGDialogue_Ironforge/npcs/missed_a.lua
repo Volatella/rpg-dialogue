@@ -420,7 +420,7 @@ P:NPC {
       },
     },
     lost = {
-      lines = { { id = "l_default", text = "Never, and I'd stake my beard on it. The Vault stood through the War of the Three Hammers and both wars against the orcs, and every box was accounted for when the doors opened again." } },
+      lines = { { id = "l_default", text = "I'd stake my beard on it. The Vault stood through the War of the Three Hammers and both wars against the orcs, and every box was accounted for when the doors opened again." } },
       choices = {
         { text = "What would happen if one were?", next = "ifone" },
         { text = "I have another question for you.", next = "BACK" },
@@ -452,7 +452,7 @@ P:NPC {
     },
     xn_broke = {
       lines = {
-        { id = "xnb_default", text = "One, in my grandfather's time. A cousin borrowed from a box to pay a debt and meant to put it back by morning. He did put it back, every coin, and he was struck from the ledger all the same." },
+        { id = "xnb_default", text = "One, in my grandfather's time. A cousin borrowed from a box to pay a debt and meant to put it back by morning. He did put it back, every coin, and he was struck from the ledger regardless." },
       },
       choices = {
         { text = "That seems harsh, if he repaid it.", next = "xn_harsh" },
@@ -821,7 +821,7 @@ P:NPC {
       },
       choices = {
         { text = "Did you make him one?", next = "q4_gerrig2" },
-        { text = "That's not an encouraging question.", next = "BACK", reply = "It wasn't, and I made him a lovely little bolt anyway and didn't ask what it was for. He pays promptly, which answers a great many questions." },
+        { text = "That's not an encouraging question.", next = "BACK", reply = "I thought the same, and I made him a lovely little bolt anyway and didn't ask what it was for. He pays promptly, which answers a great many questions." },
       },
     },
     q4_gerrig2 = {
@@ -1276,7 +1276,7 @@ P:NPC {
     },
     xm_pal = {
       lines = {
-        { id = "xmp_default", text = "It will, and it'll thank ye for it. Good steel holds the Light the way it holds an edge, and I've had priests of the Cathedral swear our plate glows a touch brighter. I've nae seen it, but I'll nae argue with a priest." },
+        { id = "xmp_default", text = "Aye, an' it'll thank ye for it. Good steel holds the Light the way it holds an edge, and I've had priests of the Cathedral swear our plate glows a touch brighter. I've nae seen it, but I'll nae argue with a priest." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },

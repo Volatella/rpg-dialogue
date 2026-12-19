@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "The humans who kept the camps called on the Light while my people sat in chains, and I learned to hate the sound of it. But you fight for the Horde with it, and a weapon is not guilty of the hand that held it before, so I will judge you by your deeds." } },
       choices = {
         { text = "Then judge me by them. I'll fight for the Horde.", next = "BACK", reply = "I will, paladin, and gladly. An orc learns to watch the hands, not the prayer.", fx = { align = { honor = 1 } } },
-        { text = "The Light's past is not my burden to carry, Krusk.", next = "BACK", reply = "Maybe not, but I carry mine, and the sound of it still makes my shoulders tighten. Show me your axe and I'll forget the rest.", fx = { align = { honor = -1 } } },
+        { text = "The Light's past is not my burden to carry, Krusk.", next = "BACK", reply = "Not yours, no. I carry mine, and the sound of it still makes my shoulders tighten. Show me your axe and I'll forget the rest.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -73,7 +73,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "We did, and he was the first to fall, because the Syndicate knew to aim at the one calling the lightning. If the spirits could not save him, I have to wonder whether these hills are too full of the dead for them to hear us." } },
+      lines = { { id = "xhsham_default", text = "One, and he was the first to fall, because the Syndicate knew to aim at the one calling the lightning. If the spirits could not save him, I have to wonder whether these hills are too full of the dead for them to hear us." } },
       choices = {
         { text = "Then I'll honor him by freeing your brothers.", next = "BACK", reply = "You honor all of us. Drull and Tog'thar are strong, and if they still breathe, they'll fight beside you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time I'll knife the Syndicate before they nock an arrow.", next = "BACK", reply = "Hah, that is how the Syndicate fought us, and I can't say it's wrong. Strike first, and strike for my brother.", fx = { align = { honor = -1 } } },
@@ -168,7 +168,7 @@ P:NPC {
         { id = "a_freed", when = { questDone = TODO_QUEST("The Rescue") }, text = "We went in to look around and they were waiting, more than we'd ever seen outside a war. Drull and Tog'thar are free now, thanks to you, but I still see that courtyard when I sleep." } },
       choices = {
         { text = "Running kept you alive to free them.", next = "BACK", reply = "In the long hours, I try to believe it. It doesn't make the shame lighter, but it makes it useful.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "An orc stands with his brothers, even to the end.", next = "BACK", reply = "Yes, and I will carry that until I bring them home. Do not think I have forgotten it for a single night.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "An orc stands with his brothers, even to the end.", next = "BACK", reply = "To the end. I will carry that until I bring them home. Do not think I have forgotten it for a single night.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "These Syndicate fight like more than common bandits.", next = "syndicate" },
       },
     },
@@ -661,7 +661,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Stuck at this post while everyone else fights, what else would I collect? Skulls are the closest thing I have to a war story. I've got a dozen now, and I've named most of them, which the others find unsettling." } },
       choices = {
-        { text = "Collecting skulls is no way to honor a fight.", next = "BACK", reply = "Maybe not, but it's the only fight I'm allowed. Come back when you've stood at this post for a month.", fx = { align = { honor = 1 } } },
+        { text = "Collecting skulls is no way to honor a fight.", next = "BACK", reply = "Perhaps. It's the only fight I'm allowed, though. Come back when you've stood at this post for a month.", fx = { align = { honor = 1 } } },
         { text = "A trophy is a trophy. I'll bring you more.", next = "BACK", reply = "There's a friend! I'll keep a space on the shelf for whatever you bring.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Samsa.", next = "BACK" },
       },

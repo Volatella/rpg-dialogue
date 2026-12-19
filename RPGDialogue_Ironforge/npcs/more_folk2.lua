@@ -542,7 +542,7 @@ P:NPC {
       lines = { { id = "mt_default", text = "He'll send ye after somethin' dangerous, most likely a troll in the high snows. Some say it's cruel tae send youngsters out like that; what d'ye think?" } },
       choices = {
         { text = "It's how warriors are made. It's right.", next = "BACK", reply = "Aye, I believe it too. Go on, then, when ye're ready.", fx = { align = { order = 1 } } },
-        { text = "It's cruel. Train them more first.", next = "BACK", reply = "Maybe, but a warrior who's never been tested is no warrior at all.", fx = { align = { order = -1 } } },
+        { text = "It's cruel. Train them more first.", next = "BACK", reply = "Cruel or no, a warrior who's never been tested is no warrior at all.", fx = { align = { order = -1 } } },
       },
     },
     brewery = {
@@ -1055,7 +1055,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye've more tae ask, an' I've more tae say. That's the best sort o' conversation." },
-        { id = "h_again", text = "Take yer time; the Light is patient, an' so am I." },
+        { id = "h_again", text = "Take yer time; the Light is patient, an' I've learned tae be." },
         { id = "h_again2", text = "I'll try tae keep my answer shorter than a sermon this time." },
       },
       choices = {
@@ -1247,7 +1247,7 @@ P:NPC {
       big = true,
       lines = { { id = "hb_default", text = "Then they were never a friend, an' ye deal wi' them as ye see fit. What would ye do?" } },
       choices = {
-        { text = "Forgive them, once. Everyone deserves a chance.", next = "BACK", reply = "That's kind, maybe too kind, but I respect it all the same.", fx = { align = { light = 1 } } },
+        { text = "Forgive them, once. Everyone deserves a chance.", next = "BACK", reply = "That's kind, maybe too kind, but I'll respect it for all that.", fx = { align = { light = 1 } } },
         { text = "Make sure they never do it again.", next = "BACK", reply = "There's the rogue in ye. Mind ye don't enjoy it too much.", fx = { align = { light = -1 } } },
       },
     },
@@ -2155,7 +2155,7 @@ P:NPC {
       lines = { { id = "d0ra_default", text = "Aye, for the dwarves come in by that door an' I'd no' like them tae get lost. Swords an' spears are along the back for the humans, an' the wee daggers are behind the counter, where Grenil sells them tae the gnomes." } },
       choices = {
         { text = "The daggers live behind the counter now?", next = "d0_racks_why" },
-        { text = "A dwarf never gets lost looking for an axe.", next = "BACK", when = { race = "Dwarf" }, reply = "No, but he'll stand at the rack an hour arguin' wi' himself, an' that's worse for trade." },
+        { text = "A dwarf never gets lost looking for an axe.", next = "BACK", when = { race = "Dwarf" }, reply = "Lost? Never. He'll stand at the rack an hour arguin' wi' himself, an' that's worse for trade." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -3034,7 +3034,7 @@ P:NPC {
       },
       choices = {
         { text = "A weapon should be priced the same for a dwarf or a stranger.", next = "BACK", reply = "Aye, an' Steelfury's has never done otherwise, whatever the old families grumble about it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Charge the humans more. They're used to Stormwind prices.", next = "BACK", reply = "They're used tae Stormwind's prices, aye, but they're no' used tae bein' cheated by dwarves, an' I'll keep it that way.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Charge the humans more. They're used to Stormwind prices.", next = "BACK", reply = "They're used tae Stormwind's prices, aye, but they're no' used tae bein' cheated by dwarves, an' they'll no' learn it at my counter.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you have.", next = "BUSINESS" },
         { text = "Dolman says you'd sell anyone anything.", next = "dolman" },
         { text = "How is trade in the Commons?", next = "trade" },
@@ -3605,7 +3605,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_default", text = "Skolmin Goldfury, bowyer. Most dwarves think a bow is a thing for elves an' poachers, an' my kinswoman Bretta will tell ye so from across the room. I've kept this counter thirty years all the same." },
+        { id = "h_default", text = "Skolmin Goldfury, bowyer. Most dwarves think a bow is a thing for elves an' poachers, an' my kinswoman Bretta will tell ye so from across the room. Even so, I've kept this counter thirty years." },
         { id = "h_hunter", when = { class = "HUNTER" }, text = "Skolmin Goldfury. Ye'll have heard Bretta already, I expect, most o' the ward has. When ye're ready tae hunt somethin' without tellin' the whole valley, come an' see me." },
       },
       again = {
@@ -4811,7 +4811,7 @@ P:NPC {
       lines = { { id = "d0sk_default", text = "Warmest in the city, an' I've had recruits ask tae sleep in it on cold nights. I say no every time, for a recruit smoked for a night comes out smellin' like a ham, an' the sergeants would never let him forget it." } },
       choices = {
         { text = "Has anyone tried anyway?", next = "d0_smokehouse_try" },
-        { text = "Smelling of ham is no shame for a dwarf.", next = "BACK", when = { race = "Dwarf" }, reply = "Ha! Ye'd fit right in, then. Mind the sergeants all the same." },
+        { text = "Smelling of ham is no shame for a dwarf.", next = "BACK", when = { race = "Dwarf" }, reply = "Ha! Ye'd fit right in, then. Mind the sergeants, though." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -5695,7 +5695,7 @@ P:NPC {
       },
     },
     d0_gretta_awl = {
-      lines = { { id = "d0ga_default", text = "I did, and Bombus told her where it came from, which I asked him not to. I carried it out of Gnomeregan because it was the only tool I couldn't bear to leave, and it seemed right that it should go to the next pair of hands." } },
+      lines = { { id = "d0ga_default", text = "Bombus told her where it came from, which I asked him not to. I carried it out of Gnomeregan because it was the only tool I couldn't bear to leave, and it seemed right that it should go to the next pair of hands." } },
       choices = {
         { text = "She'll treasure it.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else, Fimble?", next = "BACK" },
@@ -5717,7 +5717,7 @@ P:NPC {
       },
     },
     gnomes = {
-      lines = { { id = "gn_default", text = "No, and that's exactly why we're good at it. A dwarf thinks leather is what you wear until you can afford plate. We came to it as engineers, and a jerkin is a machine with forty moving parts that happens to have a person inside." } },
+      lines = { { id = "gn_default", text = "Hardly ever, which is exactly why we're good at it. A dwarf thinks leather is what you wear until you can afford plate. We came to it as engineers, and a jerkin is a machine with forty moving parts that happens to have a person inside." } },
       choices = {
         { text = "A machine with a person inside?", next = "gnomes_machine" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -5841,7 +5841,7 @@ P:NPC {
       },
     },
     d0_owe_bad = {
-      lines = { { id = "d0ob_default", text = "Now and then, and Balthus knows at a glance. He hands it back without a word, and somehow the hunter always comes back the next week with a better one and an apology." } },
+      lines = { { id = "d0ob_default", text = "Now and then. Balthus knows at a glance. He hands it back without a word, and somehow the hunter always comes back the next week with a better one and an apology." } },
       choices = {
         { text = "Balthus's silence works wonders.", next = "BACK" },
         { text = "I have another question for you, Bombus.", next = "BACK" },
@@ -6307,7 +6307,7 @@ P:NPC {
     d0_maeva_blue = {
       lines = { { id = "d0mb_default", text = "She says a mage should wear deep blue for the arcane, an' I say half the mages in Ironforge are too pale for it an' look like drowned fish. We're both right, dear, which is why it never ends." } },
       choices = {
-        { text = "Which blue would you put me in?", next = "BACK", when = { class = "MAGE" }, reply = "Somethin' wi' a touch o' grey, dear, for ye've a cool face. Dinnae tell Maeva I said so." },
+        { text = "Which blue would you put me in?", next = "BACK", when = { class = "MAGE" }, reply = "Somethin' wi' a touch o' grey, dear, for ye've a cool face. But that's between us, an' no' a word tae Maeva." },
         { text = "Drowned fish. I'll remember that.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Let me ask you about something else, Poranna.", next = "BACK" },
       },
@@ -7030,7 +7030,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The blade will wait while I answer, and it will be the better for the rest." },
-        { id = "h_again2", text = "Steel waits well, and so do I." },
+        { id = "h_again2", text = "Steel waits well, and I've learned to wait with it." },
       },
       choices = {
         { text = "A weaponsmith should never sell a blade he wouldn't carry himself.", next = "BACK", reply = "No rule I teach matters more, and you would do well to remember it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -7064,7 +7064,7 @@ P:NPC {
       lines = { { id = "d0sw_default", text = "The heat and I have an understanding. I have stood at fires a long time, and I have learned to let them be what they are rather than fight them, which young smiths take for a trick." } },
       choices = {
         { text = "Is it a trick?", next = "d0_sweat_trick" },
-        { text = "Even Bengus sweats at the Forge.", next = "BACK", when = { race = "Dwarf" }, reply = "He does, and he would say it keeps him honest. Perhaps I am less honest than Bengus." },
+        { text = "Even Bengus sweats at the Forge.", next = "BACK", when = { race = "Dwarf" }, reply = "Bengus would say it keeps him honest. Perhaps I am less honest than Bengus." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -7091,7 +7091,7 @@ P:NPC {
       choices = { { text = "I'll listen for the bell.", next = "BACK", fx = { trait = { curious = 1 } } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     grumnus = {
-      lines = { { id = "gr_default", text = "He does, and he is a good dwarf to believe it. A shield lets a soldier live through the day. But a war that is only endured goes on for as long as both sides have iron, and I have seen what long wars leave behind them." } },
+      lines = { { id = "gr_default", text = "Grumnus is a good dwarf to believe it. A shield lets a soldier live through the day. But a war that is only endured goes on for as long as both sides have iron, and I have seen what long wars leave behind them." } },
       choices = {
         { text = "So a weaponsmith shortens wars?", next = "grumnus_short" },
         { text = "I have another question for you.", next = "BACK" },
@@ -7119,7 +7119,7 @@ P:NPC {
     },
   },
   topics = {
-    grumnus = { { id = "tp_grumnus", text = "Grumnus Steelshaper is the finest armourer in Khaz Modan. His plate has turned my best work more than once, and I am glad of it." } },
+    grumnus = { { id = "tp_grumnus", text = "Grumnus Steelshaper is the finest armourer in Khaz Modan. His plate has turned my best work more than once, and I'd not have it otherwise." } },
     great_forge = { { id = "tp_forge", text = "It has burned for a very long time. I find that restful, in a place where so much else changes." } },
     bengus = { { id = "tp_bengus", text = "Bengus Deepforge lays the foundation. I will not take a student he has not finished with." } },
     background = { { id = "tp_bg", text = "I am a smith. I have been one longer than I usually admit, and there is little else worth telling." } },
@@ -8101,7 +8101,7 @@ P:NPC {
       },
     },
     dk_next = {
-      lines = { { id = "dkn_default", text = "To Stormwind, once you've a few spells firmly in hand. Jennea Cannon keeps the Wizard's Sanctum there, and she sets young mages tasks that teach more than I ever could from a lectern, though don't tell Bink I said so." } },
+      lines = { { id = "dkn_default", text = "To Stormwind, once you've a few spells firmly in hand. Jennea Cannon keeps the Wizard's Sanctum there, and she sets young mages tasks that teach more than I ever could from a lectern, though Bink needn't hear that from you." } },
       choices = { { text = "I'll seek her out. Something else.", next = "BACK" } },
     },
     hello = {
@@ -8242,7 +8242,7 @@ P:NPC {
       big = true,
       lines = { { id = "ww_default", text = "No, you can only hold it down, every hour, for the rest of your life. I consider that an acceptable cost for what I can do against the Burning Legion's own, though others have told me it's a slow way of losing." } },
       choices = {
-        { text = "They're right. No one holds a demon forever.", next = "BACK", reply = "Perhaps, but I've held mine for thirty years, so do tell me when your method has done better.", fx = { align = { light = 1 } } },
+        { text = "They're right. No one holds a demon forever.", next = "BACK", reply = "Do they? I've held mine for thirty years, so do tell me when your method has done better.", fx = { align = { light = 1 } } },
         { text = "It's worth it. Turn their own weapons on them.", next = "BACK", reply = "Exactly so, and you may have the makings of a competent practitioner after all.", fx = { align = { light = -1 } } },
         { text = "I'd rather not take a side on that.", next = "BACK", reply = "One day a demon will ask you, and that's a worse day to decide." },
       },
@@ -8416,9 +8416,9 @@ P:NPC {
       big = true,
       lines = { { id = "lo_default", text = "They stop asking whether a thing is right and ask only whether it works, and after that the demon needn't do anything at all. I've had two students go that way, and Briarthorn and I had to decide what was owed to the city." } },
       choices = {
-        { text = "The city comes first. You did what you had to.", next = "BACK", reply = "We did, and it's kind of you not to ask what, exactly.", fx = { align = { order = 1 } } },
+        { text = "The city comes first. You did what you had to.", next = "BACK", reply = "It's kind of you not to ask what, exactly.", fx = { align = { order = 1 } } },
         { text = "A teacher never gives up on a student.", next = "BACK", reply = "I didn't want to, and I think of them both every time a new one walks in.", fx = { align = { order = -1 } } },
-        { text = "I'd rather not hear the rest of that.", next = "BACK", reply = "No, and I'd rather not tell it, so we're agreed." },
+        { text = "I'd rather not hear the rest of that.", next = "BACK", reply = "Good. I'd rather not tell it, so we're agreed." },
       },
     },
     gentle = {
@@ -8437,7 +8437,7 @@ P:NPC {
       choices = { { text = "I'll remember that, if one starts flattering me.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     gentle_briar = {
-      lines = { { id = "gb_default", text = "He isn't, and he'd be offended if you said he was. But he's never once lost control, and he's never once turned away a student of mine who came to him scared, so I think we make a fair pair between us." } },
+      lines = { { id = "gb_default", text = "Light, no, and he'd be offended if you said he was. But he's never once lost control, and he's never once turned away a student of mine who came to him scared, so I think we make a fair pair between us." } },
       choices = { { text = "A fair pair. Back to my questions.", next = "BACK" } },
     },
     whisper = {

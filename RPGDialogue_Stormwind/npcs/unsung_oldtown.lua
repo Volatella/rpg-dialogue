@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my large, quiet friend away from your axes.", next = "BACK", reply = "Kindly done. I've seen what one of those does to a display rack.", fx = { align = { light = 1 } } },
-        { text = "My friend with an axe would be something to see, Gerik.", next = "BACK", reply = "It would, and I'd sell it the axe, and then I'd lock the door behind it.", fx = { align = { light = -1 } } },
+        { text = "My friend with an axe would be something to see, Gerik.", next = "BACK", reply = "I'd sell it the axe, and then I'd lock the door behind it.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -328,7 +328,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Some do, I'd guess. The spirits might object, but the leather won't skin itself." } },
       choices = {
         { text = "A skinner learns by working every hide, clean and proper.", next = "BACK", reply = "The only way, and I'll not teach any other, so don't ask.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Hack the hide off any way you can; it sells the same.", next = "BACK", reply = "It sells for half, and the tanner curses you for it, and so do I.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Hack the hide off any way you can; it sells the same.", next = "BACK", reply = "It sells for half, and the tanner curses you for it, and I'll curse you louder.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Take only what you need, Maris. Respect the beast.", next = "BACK", reply = "Always, love. Nothing's wasted in my shop, and nothing's taken for sport.", fx = { align = { honor = 1 } } },
         { text = "Leather's leather. The spirits can deal with it.", next = "BACK", reply = "I say the same, though I'd mind the spirits when you say it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -399,7 +399,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Not the work, no, because the beast's already dead and wasting it would be worse. It's the hunters who kill for sport I can't abide, and I'll tell them so to their faces." } },
       choices = {
         { text = "Every life deserves respect, even a beast's.", next = "BACK", reply = "I'll say that to anyone who'll listen. Waste nothing, kill nothing for sport.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A beast is meat and hide. There's no sin in sport.", next = "BACK", reply = "I'll not say a word, but you'll read it plain on my face. I'd rather not teach you, all the same.", fx = { align = { light = -1 } } },
+        { text = "A beast is meat and hide. There's no sin in sport.", next = "BACK", reply = "I'll not say a word, but you'll read it plain on my face. Still, I'd rather not teach you.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -683,7 +683,7 @@ P:NPC {
           fx = { learn = { "defias", "westfall" } } } },
       choices = {
         { text = "The crown should guard the Westfall road properly.", next = "BACK", reply = "They've promised it for a year now, and still one cart in three never reaches me.", fx = { align = { order = 1 } } },
-        { text = "The crown made Westfall what it is. Don't expect help.", next = "BACK", reply = "It did, and it won't be fixing it any time soon. I'll keep buying salt anyway.", fx = { align = { order = -1 } } },
+        { text = "The crown made Westfall what it is. Don't expect help.", next = "BACK", reply = "It won't be fixing it any time soon. I'll keep buying salt anyway.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -817,7 +817,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "On a strap round the neck, of course, with a buckle a paw can manage, and I've been sketching it for a month. Nobody's bought one yet, but your people keep coming in, so I keep hoping." } },
       choices = {
-        { text = "Make it, Alyssa. Every druid could use one.", next = "BACK", reply = "I will, and I'll name it after you if you buy the first one.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Make it, Alyssa. Every druid could use one.", next = "BACK", reply = "I'll name it after you if you buy the first one.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A bear carries nothing, Alyssa. That's the point of being a bear.", next = "BACK", reply = "Ha! Fair point, love, but the bear's friends still need somewhere to put their snacks.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

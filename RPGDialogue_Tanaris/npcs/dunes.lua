@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Near Zul'Farrak they have, aye, and I'll not pretend otherwise. The trolls there don't let their dead lie quiet, so a dwarf with a shovel learns to listen for scratching under the sand before he digs another foot." } },
       choices = {
         { text = "Treat their graves with reverence, even if they're troll graves.", next = "BACK", reply = "I try, and I'll go on trying, because a grave is a grave whatever's lying in it, and the trolls of Zul'Farrak would say the same.", fx = { align = { honor = 1 } } },
-        { text = "The dead won't miss what you take from them.", next = "BACK", reply = "Maybe not, but their kin will, and I've heard what the Sandfury do to those who rob their dead, so I'll thank ye not to tempt fate at my camp.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "The dead won't miss what you take from them.", next = "BACK", reply = "Their kin will, and I've heard what the Sandfury do to those who rob their dead, so I'll thank ye not to tempt fate at my camp.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

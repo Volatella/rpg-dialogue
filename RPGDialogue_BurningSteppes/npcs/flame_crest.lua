@@ -130,7 +130,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_brd_default", text = "Then ye've seen the Grim Guzzler, an' I envy ye, for it's the finest tavern under any mountain an' those Dark Irons brew a stout that'd make a Thunderbrew weep. It's a shame about the rest o' the place, mind, what wi' the lava an' the golems an' the folk who want ye dead." } },
       choices = {
-        { text = "Good ale doesn't excuse a cruel people, John.", next = "BACK", reply = "Maybe not, but it excuses a lot on a cold night. I'll not argue with ye, though.", fx = { align = { light = -1 } } },
+        { text = "Good ale doesn't excuse a cruel people, John.", next = "BACK", reply = "Och, it excuses a lot on a cold night. I'll not argue with ye, though.", fx = { align = { light = -1 } } },
         { text = "A people who brew like that can't be all bad.", next = "BACK", reply = "I've always said so! A stout like that, an' ye cannae hate a fellow entirely.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Were you ever down there yourself, John?", next = "xcl_brd2" },
       },
@@ -1285,7 +1285,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "They're Blackrock worgs, raised to follow a scent across the whole of the Steppes, and the first scent they learn in my shop is mine, which is my theft insurance. Somebody pinched one last spring, my friend, and it walked back in the next morning with his boot in its mouth." } },
       choices = {
         { text = "Then I'll pay for one, like a proper customer.", next = "BACK", reply = "Now that's a proper customer! I'll pick you the best of the litter.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Clever pup. I'd still have tried, Kibler.", next = "BACK", reply = "And you'd have lost a boot, buddy. Opus would have laughed for a week.", fx = { align = { honor = -1 } } },
+        { text = "Clever pup. I'd still have tried, Kibler.", next = "BACK", reply = "And you'd have lost a boot, buddy. Opus would've laughed till next Winter Veil.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Kibler.", next = "BACK" },
       },
     },
@@ -1514,7 +1514,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "To sell it, of course, to someone like me, for more than it is worth to anyone but me. Your kind have picked over the ruins of Quel'Thalas since the Scourge came through, so I know exactly what you are, and I pay accordingly." } },
       choices = {
         { text = "I'd sooner see them returned to your people.", next = "BACK", reply = "Returned to whom? My people are scattered, and most of them are dead. But I thank you for the thought.", fx = { align = { honor = 1 } } },
-        { text = "Then we understand each other. Name your price.", next = "BACK", reply = "We do, and I will pay what it is worth to me, which is a great deal. Bring me what you find.", fx = { align = { honor = -1 } } },
+        { text = "Then we understand each other. Name your price.", next = "BACK", reply = "I will pay what it is worth to me, which is a great deal. Bring me what you find.", fx = { align = { honor = -1 } } },
         { text = "Let's leave that there.", next = "BACK" },
       },
     },
@@ -1532,7 +1532,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Beside the Sunwell everything is small, and I say that without pride, because I no longer have the Sunwell either. Your elements answer when you ask politely, and the arcane answered my people whenever they commanded it, and I sometimes wonder which of us was wiser." } },
       choices = {
         { text = "Asking is wiser than commanding, Mathredis.", next = "BACK", reply = "Perhaps it is, and perhaps that is why your people still have their homes. I will think on it.", fx = { align = { honor = 1 } } },
-        { text = "Command is power. Your people had the right of it.", next = "BACK", reply = "They did, and look where it brought them. I am not so sure anymore.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Command is power. Your people had the right of it.", next = "BACK", reply = "Look where it brought them. I am not so sure anymore.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1652,7 +1652,7 @@ P:NPC {
         { id = "xlk_default", text = "Nothing, you know nothing of it, for mine is a thirst and yours is a bargain. I drink what the librams give and pay for it in my own hands shaking, while you pay in something you will not see the bill for until the end." },
       },
       choices = {
-        { text = "At least I chose my price.", next = "BACK", reply = "You did, and I did not, and perhaps that is the difference. I find I envy you a little, which I dislike.", fx = { align = { light = -1 } } },
+        { text = "At least I chose my price.", next = "BACK", reply = "I did not, and perhaps that is the difference. I find I envy you a little, which I dislike.", fx = { align = { light = -1 } } },
         { text = "Perhaps neither of us should be drinking.", next = "BACK", reply = "Perhaps not, and yet here we both are. Good evening to you.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "The Highborne called demons long before any orc did.", next = "k_lock2" },
       },
@@ -1712,7 +1712,7 @@ P:NPC {
   nodes = {
     op_blackrock = {
       lines = {
-        { id = "opb_default", text = "They were, and Blackhand led us all once, before his son went to the mountain and took the dragon's coin. Some say the Blackrock can be brought home when Rend falls, and some say they should all be put down. What do you say?" },
+        { id = "opb_default", text = "Blackhand led us all once, before his son went to the mountain and took the dragon's coin. Some say the Blackrock can be brought home when Rend falls, and some say they should all be put down. What do you say?" },
       },
       choices = {
         { text = "Some of them could come home, if Rend fell.", next = "op_br_home", fx = { affinity = 1, align = { light = 1 }, opinion = { blackrock_clan = "redeemable" } } },
@@ -1746,7 +1746,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They fight well, and that's what makes it worse, because they fight well for a dragon. The old Horde made warriors like that, all fury and no sense, and Thrall spent years teaching us to be better." } },
       choices = {
-        { text = "Thrall is right. Fury needs a leash.", next = "BACK", reply = "He is, and I'm glad you see it. Fury without sense is how we ended up in the camps.", fx = { align = { order = 1 } } },
+        { text = "Thrall is right. Fury needs a leash.", next = "BACK", reply = "I'm glad you see it. Fury without sense is how we ended up in the camps.", fx = { align = { order = 1 } } },
         { text = "Fury wins battles. The old Horde understood that much.", next = "BACK", reply = "It wins battles and loses wars, warrior. The old Horde learned that in chains.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1754,7 +1754,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "No, but they respect each other, which out here is the same thing. A wind rider sees a wolf the way a wolf sees a rabbit, so I keep them apart, and nobody gets eaten." },
+        { id = "xhuntcl_default", text = "Friends? No, but they respect each other, which out here is the same thing. A wind rider sees a wolf the way a wolf sees a rabbit, so I keep them apart, and nobody gets eaten." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "No, but they respect each other, which out here is the same thing, so I keep them apart. {pet} is watching my riders, and they're watching it back, and out here the first to blink is usually lunch." },
       },
       choices = {
@@ -1776,7 +1776,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Course they do, and they've no Thrall to tell them no, which is the difference that matters. Keep whatever you carry on a short chain while you're at Flame Crest, so nobody mistakes you for one of Rend's." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and they've no Thrall to tell them no, and a demon at your side on this perch looks exactly like one of theirs from the air. Keep it on a short chain while you're at Flame Crest, so nobody mistakes you for one of Rend's and puts a spear through you both." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Rend's warlocks do, and they've no Thrall to tell them no, and a demon at your side on this perch looks exactly like one of theirs from the air. Keep it on a short chain while you're at Flame Crest, so nobody mistakes you for one of Rend's and puts a spear through you both." },
       },
       choices = {
         { text = "I'll never kneel the way Rend's casters do. Mark that.", next = "BACK", reply = "I'll mark it, and I'll take your word on it. The riders will too.", fx = { align = { light = 1 } } },

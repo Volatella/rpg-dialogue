@@ -150,7 +150,7 @@ P:NPC {
     },
     why_everyone = {
       lines = {
-        { id = "we_default", text = "No, but I can save this one, an' this one's the one in front o' me. Ye'll find that's how it always goes, if ye bother tae look." },
+        { id = "we_default", text = "I can save this one, though, an' this one's the one in front o' me. Ye'll find that's how it always goes, if ye bother tae look." },
       },
       choices = {
         { text = "Then I'll help you save him.", next = "BUSINESS", fx = { affinity = 1 } },
@@ -411,7 +411,7 @@ P:NPC {
       hub = true,
       lines = {
         { id = "h_default", key = true, text = "My name's Earthseer Farsen, an' I'm visitin' Dun Morogh from Aerie Peak. As I was travellin' I couldnae help but notice ye've a bit o' a Dark Iron problem, so I've stopped on this hill tae keep an eye on it." },
-        { id = "h_view", text = "On a clear day ye can see Blackrock Mountain from here, all the way south past the Searing Gorge. It's beautiful an' terrible at the same time, an' I've been starin' at it for a week." },
+        { id = "h_view", text = "On a clear day ye can see Blackrock Mountain from here, all the way south past the Searing Gorge. It's beautiful an' terrible at the same time, an' I've been starin' at it since the thaw." },
         { id = "h_watch", when = { questBefore = TODO_QUEST("Farsen's Watch"), questDone = TODO_QUEST("A Visitor to Dun Morogh") },
           text = "If ye've a moment, I can show ye what I mean. I've a bit o' magic that lets the wind carry yer sight, an' it'll show ye more than ye'd like." },
         { id = "h_watched", tags = { "news" }, when = { questRecent = { TODO_QUEST("Farsen's Watch"), days = 2 } },
@@ -423,7 +423,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The fire'll keep a while yet. Sit, an' ask." },
-        { id = "h_again2", text = "The hills are patient, friend, an' so am I." },
+        { id = "h_again2", text = "The hills are patient, friend, an' I've learned tae be the same." },
         { id = "h_again3", text = "Somethin' more? The wind's in no hurry." },
       },
       choices = {

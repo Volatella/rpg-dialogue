@@ -140,7 +140,7 @@ P:NPC {
     },
     uther_arthas = {
       big = true,
-      lines = { { id = "ua_default", text = "He did, and Uther knew him from a boy. I've never decided whether that makes his death more terrible or more holy, for he stood against what his pupil had become, and he didn't step aside." } },
+      lines = { { id = "ua_default", text = "Uther knew him from a boy. I've never decided whether that makes his death more terrible or more holy, for he stood against what his pupil had become, and he didn't step aside." } },
       choices = {
         { text = "Holy. He kept faith to the end.", next = "BACK", reply = "I've come to think so too, on the better days. Kneel a moment, if you like, and he'll have one more visitor.", fx = { align = { light = 1 } } },
         { text = "Terrible. Faith didn't save him.", next = "BACK", reply = "It didn't save him, no, but it kept him standing to the last. I think that's what faith was for, in the end.", fx = { align = { light = -1 } } },
@@ -326,7 +326,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "I hope to see the fields below this hill planted again, and children playing where the plague once spread. Then I'll know Uther's tomb kept its watch for a reason." },
-      { id = "hp_2", text = "Would that I could see the Silver Hand reborn as Uther made it, with mercy at its heart. I may not live to see it, but I hope for it all the same." },
+      { id = "hp_2", text = "Would that I could see the Silver Hand reborn as Uther made it, with mercy at its heart. I may not live to see it, but I hope for it nonetheless." },
     },
     favor = {
       { id = "fv_1", text = "Sit in the garden a while, when you've the time, and remember what the Light is for. That's all Uther ever asked of anyone who came here." },

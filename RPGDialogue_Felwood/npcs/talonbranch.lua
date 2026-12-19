@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "dr_ghm_default", text = "Moonglade has teachers already, and the Keeper, and quiet. Quiet is what a tired druid needs and exactly what a young one doesn't. The ones who come to me want to know what the craft is for, and Felwood answers that faster than any glade." } },
       choices = {
         { text = "Then I'll come here whenever I need reminding.", next = "d_road", reply = "The well will be here, and so will I, though I'd rather the reminding weren't needed. It usually is.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "I'd rather learn in peace and fight afterwards.", next = "d_road", reply = "Many do, and they're not wrong. Only don't be surprised when the first sick forest you meet doesn't care what you learned in peace.", fx = { align = { order = 1 } } },
+        { text = "I'd rather learn in peace and fight afterwards.", next = "d_road", reply = "That's no shame. Only don't be surprised when the first sick forest you meet doesn't care what you learned in peace.", fx = { align = { order = 1 } } },
         { text = "Back to your questions.", next = "d_road" },
       },
     },
@@ -159,7 +159,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll prove myself by keeping my distance.", next = "BACK", reply = "Then I'll watch, and I'll hope you do. Stay on the far side of the well, and my students will stop staring.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Burning is the only thing demons understand.", next = "BACK", reply = "Perhaps, but you were taught to call them, too, and that's where Felwood's sickness started. Burn carefully.", fx = { align = { light = -1 } } },
+        { text = "Burning is the only thing demons understand.", next = "BACK", reply = "They understand it, sure. You were taught to call them, too, and that's where Felwood's sickness started. Burn carefully.", fx = { align = { light = -1 } } },
         { text = "Then I'll be on my way.", next = "BACK" },
       },
     },

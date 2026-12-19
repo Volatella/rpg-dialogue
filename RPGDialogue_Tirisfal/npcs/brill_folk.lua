@@ -20,7 +20,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {name}, back with Scarlet rings in your pockets, I trust. The Dark Lady's lieutenant would approve of you, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, {name}, back with Scarlet rings in your pockets, I trust. The Dark Lady's lieutenant would approve of you, and I'm of the same mind." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "I've seen your face before. Stand straight when you pass the town hall, {class}, because your name is in my book, and not kindly." },
     { id = "g_default", text = "Stand straight when you pass the town hall, {class}. The Dark Lady's lieutenant has eyes in Brill, and I am one pair of them." },
     { id = "g_back", when = { metBefore = true }, text = "Your pockets had better clink, because I've an empty box waiting for Scarlet rings." },

@@ -158,7 +158,7 @@ P:Pool {
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     race_gale = {
-      lines = { { id = "race_gale_l", text = "No, and I'd not try to put one in, from what I've heard of them. A beast that can half fly won't stand for a roof over its head, so I'd sooner you left yours wherever your people leave them." } },
+      lines = { { id = "race_gale_l", text = "Not a chance, and I'd not try to put one in, from what I've heard of them. A beast that can half fly won't stand for a roof over its head, so I'd sooner you left yours wherever your people leave them." } },
       choices = {
         { text = "It goes where I go. Stalls never suited it.", next = "race_gale2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -255,7 +255,7 @@ P:Pool {
       },
     },
     unclaimed_end = {
-      lines = { { id = "ue_default", text = "No, and I stopped asking. I like to think the wolf found them somewhere out on the road, so I keep that stall swept and empty, just in case either of them comes back this way." } },
+      lines = { { id = "ue_default", text = "No word ever came, and I stopped asking. I like to think the wolf found them somewhere out on the road, so I keep that stall swept and empty, just in case either of them comes back this way." } },
       choices = {
         { text = "That's a kind thought.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'll leave you to it.", next = "END" },
@@ -374,7 +374,7 @@ P:Pool {
       },
     },
     race_vault = {
-      lines = { { id = "race_vault_l", text = "It would, and it's deeper, and guarded by dwarves who'd sooner bite you than open up after hours. I once wrote to them asking how they keep the damp out, and they wrote back a single word, which was 'stone'." } },
+      lines = { { id = "race_vault_l", text = "Easily, and it's deeper, and guarded by dwarves who'd sooner bite you than open up after hours. I once wrote to them asking how they keep the damp out, and they wrote back a single word, which was 'stone'." } },
       choices = {
         { text = "That sounds like Ironforge.", next = "BACK", fx = { affinity = 1 } },
         { text = "My vault, please.", next = "BUSINESS" },
@@ -499,7 +499,7 @@ P:Pool {
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     race_fight = {
-      lines = { { id = "race_fight_l", text = "It would, and the house would lose its cut, which is why we don't allow it. Bid high, and if you lose, take it out on a centaur rather than my clerks." } },
+      lines = { { id = "race_fight_l", text = "Faster, and the house would lose its cut, which is why we don't allow it. Bid high, and if you lose, take it out on a centaur rather than my clerks." } },
       choices = {
         { text = "Centaur it is.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "Show me the listings.", next = "BUSINESS" },
@@ -1103,7 +1103,7 @@ P:Pool {
       },
     },
     race_roots = {
-      lines = { { id = "race_roots_l", text = "They were, and I know your people would rather they weren't, because a kaldorei druid told me so for the better part of an hour. I've started asking the herbalists to leave a little behind, though I can't swear they listen." } },
+      lines = { { id = "race_roots_l", text = "Roots and all. I know your people would rather they weren't, because a kaldorei druid told me so for the better part of an hour. I've started asking the herbalists to leave a little behind, though I can't swear they listen." } },
       choices = {
         { text = "Then the hills will thank you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1158,7 +1158,7 @@ P:Pool {
     },
     shards = {
       lines = {
-        { id = "sh_default", text = "No, and I'll thank you not to ask that so loudly. I can guess the sort of work you mean, and I'd rather not know more, so we'll keep to candles and powders between us." },
+        { id = "sh_default", text = "Not that sort, and I'll thank you not to ask so loudly. I can guess the sort of work you mean, and I'd rather not know more, so we'll keep to candles and powders between us." },
       },
       choices = { { text = "Candles and powders it is.", next = "BACK", fx = { trait = { discreet = 1 } } } },
     },
@@ -1245,7 +1245,7 @@ P:Pool {
       },
     },
     sp_pal3 = {
-      lines = { { id = "sp_pal3_l", text = "They should, and the Scourge has given us more than enough wicked to judge. Only remember that righteous anger is still anger." } },
+      lines = { { id = "sp_pal3_l", text = "The Scourge has given us more than enough wicked to judge. Only remember that righteous anger is still anger." } },
       choices = {
         { text = "I strike only those who earn it.", next = "BACK", reply = "Your hammer is in good hands, then. Keep weighing every blow.", fx = { align = { light = 1 } } },
         { text = "I'd rather strike first and pray later.", next = "BACK", reply = "The Light has forgiven worse, but it remembers. So should you.", fx = { align = { light = -1 } } },
@@ -1320,7 +1320,7 @@ P:Pool {
       choices = { { text = "I'll carry it.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } } },
     },
     race_size = {
-      lines = { { id = "race_size_l", text = "No, and the armourers grumble every time, but they manage it. A shield that comes up to your nose still stops a blade, and the Light fills in whatever the smith couldn't." } },
+      lines = { { id = "race_size_l", text = "Not a stitch of it, and the armourers grumble every time, but they manage it. A shield that comes up to your nose still stops a blade, and the Light fills in whatever the smith couldn't." } },
       choices = { { text = "And the hammer?", next = "race_size2" } },
     },
     race_size2 = {
@@ -1347,7 +1347,7 @@ P:Pool {
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     race_earth = {
-      lines = { { id = "race_earth_l", text = "Perhaps not, and I've no wish to quarrel with her. The Light asks you to shelter the weak, and from what I hear the Earth Mother asks the same, so I doubt she'll be jealous of a little extra help." } },
+      lines = { { id = "race_earth_l", text = "They may be closer than either side admits. I've no wish to quarrel with her. The Light asks you to shelter the weak, and from what I hear the Earth Mother asks the same, so I doubt she'll be jealous of a little extra help." } },
       choices = { { text = "She isn't the jealous sort.", next = "BACK", fx = { affinity = 1 } } },
     },
     race_newlight = {
@@ -1517,7 +1517,7 @@ P:Pool {
       },
       choices = {
         { text = "Someone has to fight the Scourge without mercy.", next = "BACK", reply = "Someone does, and I'll not pretend the Scourge deserves mercy, but there's a difference between fighting the dead and burning the living because you're afraid.", fx = { align = { order = 1, light = -1 }, opinion = { scarlet_crusade = "necessary" } } },
-        { text = "They've become as cruel as the dead they hunt.", next = "BACK", reply = "They have, and it grieves me more than I can say, because I knew some of them when their tabards were clean and their prayers were honest.", fx = { align = { light = 1 }, opinion = { scarlet_crusade = "hate" } } },
+        { text = "They've become as cruel as the dead they hunt.", next = "BACK", reply = "It grieves me more than I can say, because I knew some of them when their tabards were clean and their prayers were honest.", fx = { align = { light = 1 }, opinion = { scarlet_crusade = "hate" } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1745,7 +1745,7 @@ P:Pool {
       lines = { { id = "sp_pri1_l", text = "The Light rewards those who work for it. Many think devotion is a feeling, but you've learned it's a practice, and that will carry you far." } },
       choices = {
         { text = "The Light asks for steady hands and humble hearts.", next = "BACK", reply = "You've heard it rightly. Keep both.", fx = { align = { order = 1 } } },
-        { text = "Rules are a crutch for weaker faith.", next = "BACK", reply = "Perhaps, but crutches have kept many a priest upright through dark years.", fx = { align = { order = -1 } } },
+        { text = "Rules are a crutch for weaker faith.", next = "BACK", reply = "Call them crutches if you like. They've kept many a priest upright through dark years.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1804,7 +1804,7 @@ P:Pool {
       },
     },
     race_answer2 = {
-      lines = { { id = "race_answer2_l", text = "Many did, and I can't blame them, because the shadow doesn't burn. You chose the harder road, and I'd ask you to keep choosing it, one cold morning at a time." } },
+      lines = { { id = "race_answer2_l", text = "I can't blame them, because the shadow doesn't burn. You chose the harder road, and I'd ask you to keep choosing it, one cold morning at a time." } },
       choices = { { text = "I'll keep choosing it.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } } },
     },
     race_elune = {
@@ -2074,7 +2074,7 @@ P:Pool {
       choices = { { text = "That would be worth a song in Ironforge.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     race_sworn = {
-      lines = { { id = "race_sworn_l", text = "They did, and the Highborne who wouldn't swear off it were driven across the sea, so I'd say your people had cause. What made you take it up again, after ten thousand years of leaving it alone?" } },
+      lines = { { id = "race_sworn_l", text = "With good reason. The Highborne who wouldn't swear off it were driven across the sea, so I'd say your people had cause. What made you take it up again, after ten thousand years of leaving it alone?" } },
       choices = {
         { text = "Someone ought to learn it who remembers the cost.", next = "race_sworn2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -2085,7 +2085,7 @@ P:Pool {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     race_land = {
-      lines = { { id = "race_land_l", text = "It doesn't, and I'd worry if it did. The land is patient and the arcane is not, so bring your people's patience to it, and you'll have an advantage most of my students would envy." } },
+      lines = { { id = "race_land_l", text = "I'd worry if it did. The land is patient and the arcane is not, so bring your people's patience to it, and you'll have an advantage most of my students would envy." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     practise = {
@@ -2268,7 +2268,7 @@ P:Pool {
     },
     m_never = {
       lines = {
-        { id = "mn_default", text = "No, and anyone who tells you otherwise has stopped learning and doesn't know it yet. Antonidas was still reading on the day the Scourge came to Dalaran's walls, and I'd like to think he was in the middle of a good chapter." },
+        { id = "mn_default", text = "Never. Anyone who tells you otherwise has stopped learning and doesn't know it yet. Antonidas was still reading on the day the Scourge came to Dalaran's walls, and I'd like to think he was in the middle of a good chapter." },
         { id = "mn_elf", when = { race = { "NightElf", "Skyborne" } }, text = "No, and your people's long lives only make it longer. Some of your Highborne ancestors studied for thousands of years and still hadn't reached the bottom of the Well, which ought to comfort you and frighten you in equal measure." },
       },
       choices = {
@@ -2314,7 +2314,7 @@ P:Pool {
     { id = "g_since", when = { levelsSince = 6 }, text = "You've grown stronger since our last lesson, and something has noticed. Let's make certain you stay the master of it." },
     { id = "g_taint", when = { taint = { min = 30 } }, text = "Close the door, and keep your hands where I can see them. Something came in with you, and I'd like to know what it is before we talk." },
     { id = "g_horde", when = { faction = "Horde", class = "WARLOCK" }, text = "Come in out of the light. The Warchief lets us work, but nobody in this city enjoys watching us do it." },
-    { id = "g_alliance", when = { faction = "Alliance", class = "WARLOCK" }, text = "Come in, and quietly. The good people outside have agreed not to know we're here, and I'd like to keep it that way." },
+    { id = "g_alliance", when = { faction = "Alliance", class = "WARLOCK" }, text = "Come in, and quietly. The good people outside have agreed not to know we're here, and I'd rather they never changed their minds." },
     { id = "g_outsider", when = { ["not"] = { class = "WARLOCK" } }, text = "No warlock, then. Say what you came to say, and keep your hands off the books while you say it." },
   },
   notice = {
@@ -2537,7 +2537,7 @@ P:Pool {
     },
     holy = {
       big = true,
-      lines = { { id = "ho_default", text = "It would, and plenty of your kind have tried. Meanwhile the Legion's servants walk the roads in daylight wearing borrowed faces, and I'm the one who knows what they are, so you'll forgive me if I keep my books." } },
+      lines = { { id = "ho_default", text = "Plenty of your kind have tried. Meanwhile the Legion's servants walk the roads in daylight wearing borrowed faces, and I'm the one who knows what they are, so you'll forgive me if I keep my books." } },
       choices = {
         { text = "Then turn what you know on the Legion, and nothing else.", next = "BACK", reply = "That's all I've ever done. Tell your Light that, and tell it I'd welcome its help the day the Legion comes back.", fx = { align = { light = 1 } } },
         { text = "Knowledge is knowledge. I won't judge you for it.", next = "BACK", reply = "From a servant of the Light, that's nearly a kindness. Don't say it too loudly at your temple.", fx = { affinity = 1, align = { light = -1 } } },
@@ -3275,7 +3275,7 @@ P:Pool {
       lines = { { id = "htr2_default", text = "From other beasts. Tame an owl that knows Screech, or a wolf that knows the Furious Howl, and keep it at your side until you've learned the trick from it; then you can teach it to your own companion. It's the oldest way of learning there is, by watching." } },
       choices = {
         { text = "Taming a beast only to learn from it seems cruel.", next = "h_path", reply = "Maybe it is, and I've let a good many of them go with an apology. They go back to the wild with nothing worse than a sore head, which is more than most beasts can say of hunters.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "That's the way of the wild. They'd do the same to me.", next = "h_path", reply = "They would, and a wolf wouldn't waste a minute feeling sorry for it. You've a hunter's heart, at least.", fx = { align = { light = -1 }, trait = { practical = 1 } } },
+        { text = "That's the way of the wild. They'd do the same to me.", next = "h_path", reply = "A wolf wouldn't waste a minute feeling sorry for it. You've a hunter's heart, at least.", fx = { align = { light = -1 }, trait = { practical = 1 } } },
         { text = "Something else about the road.", next = "h_path" },
       },
     },
@@ -3388,8 +3388,8 @@ P:Pool {
     },
     h_mail = {
       lines = {
-        { id = "hml_default", text = "You are, and it'll feel like wearing a cart for the first week. Mail turns a blade that leather won't, though, and you'll be glad of it the first time something gets past your beast and reaches you." },
-        { id = "hml_elf", when = { race = "NightElf" }, text = "You are, and I know your people prize silence, so you'll hate the way it whispers when you move. The Sentinels wear it and still go unheard, though, so learn from them and keep the links oiled." },
+        { id = "hml_default", text = "Then expect it to feel like wearing a cart for the first week. Mail turns a blade that leather won't, though, and you'll be glad of it the first time something gets past your beast and reaches you." },
+        { id = "hml_elf", when = { race = "NightElf" }, text = "Good. I know your people prize silence, so you'll hate the way it whispers when you move. The Sentinels wear it and still go unheard, though, so learn from them and keep the links oiled." },
         { id = "hml_dwarf", when = { race = "Dwarf" }, text = "Aye, and you'll take to it better than most, for you've a mountaineer's shoulders. Keep the links oiled against the snow and they'll turn a troll's spear as well as any plate." },
       },
       choices = {
@@ -3580,7 +3580,7 @@ P:Pool {
     sp_sha3 = {
       lines = { { id = "sp_sha3_l", text = "Many young shamans forget that, chasing lightning and fire. The spirits give life before they give storms, and you've remembered the order." } },
       choices = {
-        { text = "Life always comes before war.", next = "BACK", reply = "The Earth Mother would agree, and so do I.", fx = { align = { light = 1 } } },
+        { text = "Life always comes before war.", next = "BACK", reply = "The Earth Mother would agree, and I'm with her.", fx = { align = { light = 1 } } },
         { text = "I heal so the warriors can keep killing.", next = "BACK", reply = "Honest, at least. The spirits will judge whether it's enough.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -3652,7 +3652,7 @@ P:Pool {
       },
     },
     lost = {
-      lines = { { id = "lt_default", text = "It could, and that's the truth every orc shaman carries. The spirits came back to Thrall because he asked with humility once the demon blood was gone, and they'll leave again the moment the Horde forgets why they left the first time." } },
+      lines = { { id = "lt_default", text = "It could happen. That's the truth every orc shaman carries. The spirits came back to Thrall because he asked with humility once the demon blood was gone, and they'll leave again the moment the Horde forgets why they left the first time." } },
       choices = {
         { text = "Then I'll make sure we don't forget.", next = "BACK", reply = "Remember it for those who'd rather not. That's half of what a shaman is for.", fx = { trait = { stern = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -3944,9 +3944,9 @@ P:Pool {
       lines = {
         { id = "nd_default", text = "The Circle has never asked where a druid comes from, only whether they listen. Some of the elders will frown, but a frown isn't a closed door." },
         { id = "nd_human", when = { race = "Human" }, text = "The Circle has never asked where a druid comes from, only whether they listen. The kaldorei elders may be slower to warm to you than to their own, but slow isn't no." },
-        { id = "nd_dwarf", when = { race = "Dwarf" }, text = "It will, and I suspect the earth will take to you faster than the moon does. Learn the bear first, because you've the shoulders for it already." },
+        { id = "nd_dwarf", when = { race = "Dwarf" }, text = "It will. I suspect the earth will take to you faster than the moon does. Learn the bear first, because you've the shoulders for it already." },
         { id = "nd_gnome", when = { race = "Gnome" }, text = "It will, though I'll admit nobody's quite sure what shape a gnome bear turns out to be, and I'd very much like to find out." },
-        { id = "nd_orc", when = { race = "Orc" }, text = "It will, but some will remember that Grom Hellscream's axe killed Cenarius in Ashenvale, so you'll have more to prove than most. Prove it by what you heal, not by what you say." },
+        { id = "nd_orc", when = { race = "Orc" }, text = "It will have you, though some will remember that Grom Hellscream's axe killed Cenarius in Ashenvale, so you'll have more to prove than most. Prove it by what you heal, not by what you say." },
         { id = "nd_troll", when = { race = "Troll" }, text = "It will, and you'll not be the strangest thing that's ever walked into Moonglade. Speak to the trees as you'd speak to a loa, with respect and something in your hand, and you'll do well." },
       },
       choices = {
@@ -4680,7 +4680,7 @@ P:Pool {
       lines = { { id = "wf_default", text = "Fray Island is where warriors go to be beaten by better ones, and to beat worse ones for the crowd. You step on the grate, Twiggy Flathead sends challengers at you one after another, and if you're still standing at the end, they let Big Will out." } },
       choices = {
         { text = "And if I win?", next = "w_fray2" },
-        { text = "Fighting warriors for sport wastes good blood.", next = "w_path", reply = "Perhaps, but it's better spilled on Fray Island than on a battlefield where it counts. You'll go anyway, if you want what Klannoc teaches.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "Fighting warriors for sport wastes good blood.", next = "w_path", reply = "Wasteful, maybe. Better it's spilled on Fray Island than on a battlefield where it counts. You'll go anyway, if you want what Klannoc teaches.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "A fight for sport is still a fight. I'll go.", next = "w_path", reply = "Ha! Then you'll fit in on that island, and you'll come back with a split lip and a grin on you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
@@ -5502,7 +5502,7 @@ P:Pool {
       },
     },
     w_king_magni = {
-      lines = { { id = "wkm_default", text = "Maybe not, and they say King Magni's never left his for so much as an hour. But Stormwind isn't Ironforge, and we make do with the regent we've got, the same as you'd make do if your king went missing." } },
+      lines = { { id = "wkm_default", text = "I expect you're right. They say King Magni's never left his for so much as an hour. But Stormwind isn't Ironforge, and we make do with the regent we've got, the same as you'd make do if your king went missing." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     w_king_elf = {
@@ -6084,7 +6084,7 @@ P:Pool {
     },
     og_undead = {
       lines = {
-        { id = "ogu_default", text = "No, and they won't learn to. The old ones saw Gul'dan's dead knights in the Second War, and those dead men were no friends of any orc. The Warchief says your Dark Lady broke from the Lich King, and I believe him, but believing a thing and getting used to it are different battles." },
+        { id = "ogu_default", text = "They won't learn to, either. The old ones saw Gul'dan's dead knights in the Second War, and those dead men were no friends of any orc. The Warchief says your Dark Lady broke from the Lich King, and I believe him, but believing a thing and getting used to it are different battles." },
       },
       choices = {
         { text = "Then I'll give them time.", next = "BACK", reply = "That's fair, and more patience than most of them would show you." },
@@ -6112,7 +6112,7 @@ P:Pool {
     },
     tb_orc = {
       lines = {
-        { id = "tbo_default", text = "You did, and Cairne speaks of it still: the young Warchief and his orcs marching beside our caravans until the centaur broke and ran. That is a debt the tauren carry gladly, and these bluffs are yours to walk because of it." },
+        { id = "tbo_default", text = "Cairne speaks of it still: the young Warchief and his orcs marching beside our caravans until the centaur broke and ran. That is a debt the tauren carry gladly, and these bluffs are yours to walk because of it." },
       },
       choices = {
         { text = "The Horde remembers its friends.", next = "BACK", reply = "So do the tauren. Walk with the Earth Mother, friend." },
@@ -6290,7 +6290,7 @@ P:Pool {
     },
     rogue = {
       lines = {
-        { id = "ro_default", text = "Maybe not, but I'd smell you, and so would every wolf in the pens. The ones who boast about it are never the ones I need to worry about, so walk where I can see you." },
+        { id = "ro_default", text = "Maybe I wouldn't. I'd smell you, though, and so would every wolf in the pens. The ones who boast about it are never the ones I need to worry about, so walk where I can see you." },
       },
       choices = {
         { text = "Right, I'll walk where you can see me.", next = "BACK" },
@@ -6344,7 +6344,7 @@ P:Pool {
     pol_peace_said = {
       lines = {
         { id = "pps_default", text = "Hm. That'll be argued at every fire long after you and I are gone." },
-        { id = "pps_for", when = { opinion = { topic = "peace", stance = "for" } }, text = "Spoken like the Warchief himself. I hope you're right, because I've a son who's never seen a camp, and I'd like to keep it that way." },
+        { id = "pps_for", when = { opinion = { topic = "peace", stance = "for" } }, text = "Spoken like the Warchief himself. I hope you're right, because I've a son who's never seen a camp, and I'd like him never to see one." },
         { id = "pps_against", when = { opinion = { topic = "peace", stance = "against" } }, text = "The old grunts would clasp your arm for that. Just remember the Warchief says otherwise, and he's been right far more often than they have." },
       },
       choices = {
@@ -7183,7 +7183,7 @@ P:Pool {
   },
   lines = {
     { id = "l_default", text = "The Apothecarium, the Magic Quarter, the War Quarter and the Rogues' Quarter, all in a ring around the Trade Quarter. The Banshee Queen keeps the Royal Quarter, and you don't." },
-    { id = "l_shaman", when = { class = "SHAMAN" }, text = "Shamans don't come down here much. The elements are a long way from the Undercity, and they seem to like it that way." },
+    { id = "l_shaman", when = { class = "SHAMAN" }, text = "Shamans don't come down here much. The elements are a long way from the Undercity, and few of them seem to miss it." },
     { id = "l_lady", text = "The Dark Lady gave us our wills back, and we stand guard so no one takes them again. That's all the reason a Deathguard needs, and a better one than the living ever gave me." },
     { id = "l_scarlet", text = "The Scarlet Crusade would burn this whole city with us in it, and they'd sing hymns while they did. Keep that in mind when the living tell you we're the monsters." },
   },

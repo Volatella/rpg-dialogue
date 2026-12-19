@@ -18,7 +18,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You've returned to the graves. Walk softly, as you should have before, and say what you've come to say." },
     { id = "g_rocks", text = "Walk softly here, {class}. Every stone on this hill has a name beneath it." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Sacred Burial") }, text = "The Bristleback are among the graves still. Drive them off, and quickly." },
-    { id = "g_done", when = { questDone = TODO_QUEST("A Sacred Burial") }, text = "The hill is quiet again, as it should be. The honored dead thank you, and so do I." },
+    { id = "g_done", when = { questDone = TODO_QUEST("A Sacred Burial") }, text = "The hill is quiet again, as it should be. The honored dead thank you, and I add my thanks to theirs." },
     { id = "g_away", when = { away = 14 }, text = "You have been {away} away, and the hill has kept its peace. I hope your travels did the same for you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You have grown strong since you cleared this hill for an old man. The ancestors watch the strong ones closely, so walk well." },
   },
@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "x7_rite_l", text = "Facing the dawn, {class}, so that An'she is the first thing they see each morning, with their weapon at their side and a token from each of their kin. The lorekeeper speaks the name three times, and then the tribe does not speak it again until the next season's telling." } },
       choices = {
         { text = "The name is never spoken again?", next = "x7_rite2" },
-        { text = "A token from each kin? That's beautiful.", next = "BACK", reply = "It is, and each token is a promise that the one who carried it is remembered." },
+        { text = "A token from each kin? That's beautiful.", next = "BACK", reply = "Each token is a promise that the one who carried it is remembered." },
         { text = "Let me ask about other things.", next = "BACK" },
       },
     },

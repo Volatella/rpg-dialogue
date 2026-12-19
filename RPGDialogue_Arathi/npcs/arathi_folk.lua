@@ -121,7 +121,7 @@ P:NPC {
       lines = { { id = "la_default", text = "Stromgarde left the Alliance after the Second War, and Stormwind has a long memory for slights. I'd not say it so plainly in Stormwind, but in Refuge Pointe we say it every night over supper." } },
       choices = {
         { text = "The Alliance owed Stromgarde. It should have come when called.", next = "BACK", reply = "It should have, and I'll go on saying so in every letter I send. Thank you for agreeing.", fx = { align = { order = -1 } } },
-        { text = "Stromgarde walked away first. The Alliance kept its word.", next = "BACK", reply = "We did, and we've paid for it with every farm in the Highlands. Perhaps you're right, but it's a hard truth to swallow.", fx = { align = { order = 1 } } },
+        { text = "Stromgarde walked away first. The Alliance kept its word.", next = "BACK", reply = "Kept it, aye, and we've paid for it with every farm in the Highlands. Perhaps you're right, but it's a hard truth to swallow.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -245,7 +245,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde stands because it keeps its pacts.", next = "BACK", reply = "An orc's creed, though I'll admit it's not a bad sentiment for the dead to borrow.", fx = { align = { order = 1 } } },
-        { text = "Pacts last until someone stronger breaks them.", next = "BACK", reply = "Yes, and the Dark Lady knows it better than anyone. Say it quietly, though; the orcs have sharp ears.", fx = { align = { order = -1 } } },
+        { text = "Pacts last until someone stronger breaks them.", next = "BACK", reply = "The Dark Lady knows it better than anyone. Say it quietly, though; the orcs have sharp ears.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
       big = true,
       lines = { { id = "wf_default", text = "There are none, only League soldiers in farmers' coats. Those who stay and lay down their arms may live, I suppose, though Undercity would find a use for them either way." } },
       choices = {
-        { text = "Spare whoever surrenders. We're not the Scourge.", next = "BACK", reply = "We are not, and we do not pretend to be. Spare them, then, and I'll put them to work in the stables.", fx = { align = { light = 1 } } },
+        { text = "Spare whoever surrenders. We're not the Scourge.", next = "BACK", reply = "We do not pretend to be. Spare them, then, and I'll put them to work in the stables.", fx = { align = { light = 1 } } },
         { text = "A use either way. That sounds like the Dark Lady's mercy.", next = "BACK", reply = "You understand her mercy precisely. The living ones dig our ditches, and the dead ones go to the apothecaries, and none of it is wasted.", fx = { align = { light = -1 } } },
       },
     },
@@ -1038,7 +1038,7 @@ P:NPC {
       },
     },
     kg_gr_cheat = {
-      lines = { { id = "kg_gr_cheat_l", text = "Always, and she let them, a little, so they would come back. A guard who thinks he is cheating you trades twice as often, she said, and you take your profit on the second trade." } },
+      lines = { { id = "kg_gr_cheat_l", text = "Every week, and she let them, a little, so they would come back. A guard who thinks he is cheating you trades twice as often, she said, and you take your profit on the second trade." } },
       choices = {
         { text = "She sounds shrewder than the guards.", next = "BACK", reply = "She was shrewder than everyone. I am only fast.", fx = { affinity = 1 } },
         { text = "Let me ask about something else.", next = "BACK" },

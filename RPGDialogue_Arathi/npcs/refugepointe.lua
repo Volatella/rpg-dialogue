@@ -279,7 +279,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Is it true your magic draws nothing from the arcane at all? Archmage Malin says all power comes from somewhere, and I can't decide whether yours comes from the trees or from you." } },
       choices = {
         { text = "Magic should be studied and governed, the way yours is.", next = "BACK", reply = "Malin would like you. He's very convincing about it too. I'll keep studying, I think.", fx = { align = { order = 1 } } },
-        { text = "Nature isn't something you study from a tower, Kryten.", next = "BACK", reply = "Perhaps not, but I'd still like to understand it. Could I at least take notes while you do it?", fx = { align = { order = -1 } } },
+        { text = "Nature isn't something you study from a tower, Kryten.", next = "BACK", reply = "Fair, but I'd still like to understand it. Could I at least take notes while you do it?", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -718,7 +718,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Twice, and both times it was a soldier who hadn't eaten in two days, so I let it go and charged the Captain. The Syndicate are the real thieves in these hills, and they'd steal the tent out from under me if they thought it worth the walk." } },
       choices = {
-        { text = "Hunger isn't a crime. You did right.", next = "BACK", reply = "I thought so too, though the Captain grumbled. She paid all the same.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Hunger isn't a crime. You did right.", next = "BACK", reply = "I thought so too, though the Captain grumbled. She paid in the end.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let one thief go and the rest will follow.", next = "BACK", reply = "Maybe they would, but I'd rather a fed soldier than a hungry one in the cells.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Vikki.", next = "BACK" },
       },

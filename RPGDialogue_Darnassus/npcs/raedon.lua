@@ -29,7 +29,7 @@ P:NPC {
     { id = "g_hello", text = "Ishnu-alah, friend, and a moment of your time, if I may. Have you any cloth to spare?" },
     { id = "g_wool", when = { questDone = TODO_QUEST("A Donation of Wool") }, text = "Your wool went to the Sentinels at Astranaar last week. They'll sleep warmer for it." },
     { id = "g_rune", when = { questDone = TODO_QUEST("A Donation of Runecloth") }, text = "Runecloth from you again? I keep a tally, friend, and your name is near the top of it." },
-    { id = "g_away", when = { away = 14 }, text = "Back after {away}, and the shelves are as bare as ever. I'm glad to see you all the same." },
+    { id = "g_away", when = { away = 14 }, text = "Back after {away}, and the shelves are as bare as ever. Even so, I'm glad to see you." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 10 }, text = "You've grown since your first bundle of wool, friend, and I expect your bags have grown with you." },
     { id = "g_word_helped", when = { word = "helped" }, text = "They tell me on the Terrace that you've been helping folk about the city. That's the same work as mine, really, only with fewer bolts of linen." },
     { id = "g_human", when = { race = "Human" }, priority = 5,
@@ -87,7 +87,7 @@ P:NPC {
     },
     shortage_looms = {
       lines = {
-        { id = "sl_default", text = "It could, and it has, but looms need weavers, and too many of our young weavers have taken up a bow instead. I don't blame them, though I'd like a few of them back." },
+        { id = "sl_default", text = "It has. But looms need weavers, and too many of our young weavers have taken up a bow instead. I don't blame them, though I'd like a few of them back." },
       },
       choices = {
         { text = "Then the war comes first.", next = "shortage_war" },

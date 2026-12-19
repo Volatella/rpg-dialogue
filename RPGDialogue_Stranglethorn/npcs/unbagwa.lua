@@ -106,7 +106,7 @@ P:NPC {
     },
     mokk_cruel = {
       lines = {
-        { id = "mr_default", text = "Maybe, but Mokk kill plenty himself, and de jungle always eat somethin' to feed somethin' else. Unbagwa don't judge, Unbagwa just call." },
+        { id = "mr_default", text = "Cruel? Mokk kill plenty himself, and de jungle always eat somethin' to feed somethin' else. Unbagwa don't judge, Unbagwa just call." },
       },
       choices = {
         { text = "The jungle's way is the right way.", next = "BACK", reply = "You hear the jungle talking, mon, Unbagwa can tell. Everything here eat and get eaten in the end, and the smart ones just pick when.", fx = { align = { order = 1 } } },

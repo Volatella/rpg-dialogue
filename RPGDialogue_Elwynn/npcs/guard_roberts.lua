@@ -186,7 +186,7 @@ P:NPC {
 
   topics = {
     regard = {
-      { id = "dp_rg", text = "You're decent, and the Guard could use a few more like you. Don't tell my sergeant I said so." },
+      { id = "dp_rg", text = "You're decent, and the Guard could use a few more like you. Not a word of that to my sergeant, mind." },
     },
     grievance = {
       { id = "dp_gv", text = "You've given me cause to doubt you, and I've not got the ribs for a fight, so keep it civil." },

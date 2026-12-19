@@ -776,7 +776,7 @@ P:NPC {
     third = "{name} met Einris Brightspear, a dwarf who trains hunters in Stormwind's Dwarven District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, an' I barely heard ye on the tram steps this time. Ye're learnin' the quiet way, an' I'm glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There ye are, an' I barely heard ye on the tram steps this time. Ye're learnin' the quiet way, an' about time too." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I heard ye coming a mile off, an' I'd as soon ye'd kept walkin'." },
     { id = "g_default", text = "Well met. Ye walk loud for someone carrying a bow, but we can mend that." },
     { id = "g_2", when = { metBefore = true }, text = "There ye are. I heard ye coming from the tram steps, which is better than last time." },
@@ -824,7 +824,7 @@ P:NPC {
         { id = "hp_default", text = "A tracker learns tae see the beast before it sees ye, and then tae see the man before he sees ye, which is harder. Track Beasts ye'll have from the start, Hunter's Mark comes soon after, and then ye'll learn tae track the humanoids and the undead and the giants as ye go." },
         { id = "hp_low", when = { maxLevel = 12 }, text = "Ye've only just begun, so start with Track Beasts and use it everywhere, even in the city, until ye know what every arrow on the map means. Then put a Hunter's Mark on what ye mean tae kill, and never shoot at the one ye didnae mark." },
       },
-      again = { { id = "hp_again", text = "The quarry's patient, hunter, and so am I." } },
+      again = { { id = "hp_again", text = "The quarry's patient, hunter, so I've learned tae be." } },
       choices = {
         { text = "What's the use of marking a target before shooting?", next = "hp_mark" },
         { text = "How do I hide from what's tracking me?", next = "hp_feign", when = { minLevel = 20 } },
@@ -1032,7 +1032,7 @@ P:NPC {
     hp_hawk = {
       lines = { { id = "hph_default", text = "Worth everythin'! Ye stand in it an' every shot lands harder, an' ye'll never take it off except tae run in the Cheetah or tae dodge in the Monkey when somethin's bitin' ye. Einris says it makes hunters careless, an' I say careless hunters were careless before they learned it." } },
       choices = {
-        { text = "Hit hard and first. That's the whole game.", next = "BACK", reply = "That's my pupil! Einris will scowl at ye for a week.", fx = { align = { order = -1 } } },
+        { text = "Hit hard and first. That's the whole game.", next = "BACK", reply = "That's my pupil! Einris will scowl at ye till midsummer.", fx = { align = { order = -1 } } },
         { text = "Einris has a point. Power makes people careless.", next = "BACK", reply = "Bah, she always has a point, which is the most annoyin' thing about her.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1265,7 +1265,7 @@ P:NPC {
     hp_sky = {
       lines = { { id = "hps_default", text = "So I've heard, though I'll own I didnae believe the tale till now. I'll nae ask what beasts ye hunted up there, for I'd only nod along, but the ones down here bite and claw like any beast, and the lessons I teach hold for all of them." } },
       choices = {
-        { text = "Then teach me, and I'll listen.", next = "BACK", reply = "I will, and I'll start with how ye stand, for ye stand like ye expect the wind tae catch ye.", fx = { affinity = 1 } },
+        { text = "Then teach me, and I'll listen.", next = "BACK", reply = "Right, then. I'll start with how ye stand, for ye stand like ye expect the wind tae catch ye.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1929,7 +1929,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "What more would you know? I have all day and so has the wine." },
-        { id = "hello_again2", text = "Barrels never mind a little talk, and neither do I." },
+        { id = "hello_again2", text = "Barrels never mind a little talk, and I mind it even less." },
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
@@ -2296,7 +2296,7 @@ P:NPC {
     d6_dye = {
       lines = { { id = "d6_dye_a", text = "Blue from a dyer in the canals who won't tell me his recipe, and red from madder grown out past Goldshire. Gold is the dear one, because it's thread and not dye, and a guild that wants gold trim had better have something in its coffers besides ambition." } },
       choices = {
-        { text = "Ironforge guilds want their clan colours, surely.", next = "BACK", reply = "They do, and they bring their own thread, which I respect. A dwarf trusts nobody's dye but his clan's.", when = { race = "Dwarf" } },
+        { text = "Ironforge guilds want their clan colours, surely.", next = "BACK", reply = "Fiercely. They bring their own thread, which I respect. A dwarf trusts nobody's dye but his clan's.", when = { race = "Dwarf" } },
         { text = "What colour do you refuse to sell?", next = "d6_dye2" },
         { text = "Never mind the dyes.", next = "BACK" },
       },
@@ -2314,7 +2314,7 @@ P:NPC {
     d6_best = {
       lines = { { id = "d6_best_a", text = "A small company of healers who wanted a white field and a single green leaf, nothing else. They sent me a letter from Arathi a year later to say the tabards had washed clean every time, and I kept the letter, which I don't do." } },
       choices = {
-        { text = "Simple designs last longest.", next = "BACK", reply = "They do, and they wash cleanest. The grand ones fade by the second winter." },
+        { text = "Simple designs last longest.", next = "BACK", reply = "They wash cleanest, too. The grand ones fade by the second winter." },
         { text = "Do you hear from many guilds after?", next = "d6_best2" },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -3036,7 +3036,7 @@ P:NPC {
     },
     need = {
       lines = {
-        { id = "need_1", text = "Linen, and clean water. I'd have another pair of hands as well, if the Cathedral would spare one. They sent me a novice, who fainted at the first leg wound, and I sent him back with a note saying thank you all the same." },
+        { id = "need_1", text = "Linen, and clean water. I'd have another pair of hands as well, if the Cathedral would spare one. They sent me a novice, who fainted at the first leg wound, and I sent him back with a note saying thank you, but no." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -3667,7 +3667,7 @@ P:NPC {
     third = "{name} met Officer Jaxon of the Stormwind city guard, on patrol in the Trade District.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! You're one of the ones the stallholders speak well of, and I'm glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Hello again! You're one of the ones the stallholders speak well of, and that pleases me no end." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Mind yourself near the fountain, because I'll be watching you closer than the cutpurses." },
     { id = "g_default", text = "Good day, citizen. Mind your purse near the fountain, it's crowded today." },
     { id = "g_2", when = { metBefore = true }, text = "Hello again. Still keeping out of trouble? Good, that saves me the paperwork." },
@@ -3929,7 +3929,7 @@ P:NPC {
     law = {
       big = true,
       lines = {
-        { id = "law_1", text = "They should, and on paper they do. In practice the tower disciplines its own. I'm told a guardsman can't judge whether a thing was an accident of the Art. I've a notion a burned stall is a burned stall." },
+        { id = "law_1", text = "On paper, they do. In practice the tower disciplines its own. I'm told a guardsman can't judge whether a thing was an accident of the Art. I've a notion a burned stall is a burned stall." },
       },
       choices = {
         { text = "One law for all, robe or no robe.", next = "BACK", reply = "I put the same in my reports. I'll underline it next time and say a citizen agreed.", fx = { align = { order = 1 }, affinity = 1 } },

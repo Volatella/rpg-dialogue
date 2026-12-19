@@ -330,7 +330,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Would ye? I know it's daft, but Brother Glorin says I should pray an' wait, an' I've been prayin' an' waitin' till I cannae sleep. If the ground she's walkin' on could tell ye she's still walkin', I'd go on waitin' happy." } },
       choices = {
         { text = "I'll listen, and tell you only what's true.", next = "BACK", reply = "Only what's true, aye, that's all I want. Even if it's no' good news, I'd rather have it than this waitin'.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "She's well, Tarrel. I'm sure of it.", next = "BACK", reply = "Are ye? I wish I could be. Bless ye for sayin' it, all the same.", fx = { align = { honor = -1 } } },
+        { text = "She's well, Tarrel. I'm sure of it.", next = "BACK", reply = "Are ye? I wish I could be. Bless ye for sayin' it, though.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -704,7 +704,7 @@ P:NPC {
       },
       choices = {
         { text = "He did right. A new land needed people.", next = "BACK", reply = "James saw it the same way. I only wish he'd built it a little closer to home.", fx = { align = { order = -1 }, affinity = 2 } },
-        { text = "Lordaeron needed people more. He should have stayed.", next = "BACK", reply = "Perhaps, but Lordaeron's gone, and he'd have gone with it. I'd rather have a brother in Theramore than a grave in the north.", fx = { align = { order = 1 }, affinity = -1 } },
+        { text = "Lordaeron needed people more. He should have stayed.", next = "BACK", reply = "Maybe so. Lordaeron's gone, though, and he'd have gone with it. I'd rather have a brother in Theramore than a grave in the north.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1169,7 +1169,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I've been saving a spot on the pier for you! The bay's in a giving mood, and so am I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There you are, and I've been saving a spot on the pier for you! The bay's in a giving mood, and I'm feeling generous myself." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Morning. I'll teach you, but I won't be sharing my best spot today." },
     { id = "g_default", text = "Come for a lesson? The bay's in a giving mood today, mostly." },
     { id = "g_back", when = { metBefore = true }, text = "Back again! Caught anything worth bragging about?" },
@@ -1223,7 +1223,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the patience lesson gladly.", next = "BACK", reply = "Good on you, and the fish will thank you for your manners. Watch for the crocs on the far bank, though, because they don't have any.", fx = { align = { order = 1 } } },
-        { text = "I prefer prey that runs. Fish don't give much chase.", next = "BACK", reply = "They don't, but they don't bite back either, which is more than I can say for a raptor. Each to his own, I suppose.", fx = { align = { order = -1 } } },
+        { text = "I prefer prey that runs. Fish don't give much chase.", next = "BACK", reply = "True, but they don't bite back either, which is more than I can say for a raptor. Each to his own, I suppose.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1715,7 +1715,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. My horses are calm with your kind about, I find, and so am I." },
+        { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest. My horses are calm with your kind about, I find, and their keeper no less." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Plate and a hammer. A horse in a paladin's hands is a horse well placed, I'd say, and I'd say it to Stormwind too." },
         { id = "h_default", text = "Unger Statforth, horse breeder. Years of careful breeding and plenty of care, and I've the privilege of showing you the results. A horse is a companion for life, friend, so don't choose in a hurry." },
         { id = "h_notrusted", when = { ["not"] = { any = { { race = "Human" }, { reputation = { faction = "Stormwind", min = "exalted" } } } } },

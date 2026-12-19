@@ -5,7 +5,7 @@ local P = RPGDialogueAPI:Pack("rpgd.world")
 
 P:Views { topic = "eldarath", views = {
   { id = "beauty", text = "Even drowned and broken, those ruins are beautiful. The Highborne knew how to build.", fx = { opinion = { eldarath = "admire" }, trait = { curious = 1 } }, replies = {
-    { id = "a", text = "They did, and they built it on the Well's power, which is why so much of it is under the sea now. Beauty was never what they lacked, {class}.", fx = { affinity = 1 } },
+    { id = "a", text = "They built it on the Well's power, which is why so much of it is under the sea now. Beauty was never what they lacked, {class}.", fx = { affinity = 1 } },
     { id = "b", when = { race = "NightElf" }, text = "Beautiful, yes, and every stone of it remembers Azshara's pride. Your people look at Eldarath and see a warning, not an ornament." },
     { id = "c", text = "Admire it from the cliff, then, because the naga swimming through it don't care how pretty the arches are." },
   } },
@@ -60,7 +60,7 @@ P:Views { topic = "xylem", views = {
   } },
   { id = "danger", text = "A man who meddles that close to Highborne magic will wake something.", fx = { opinion = { xylem = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "That's my worry too. Azshara's coast has drowned better wizards than him, and they all thought they were careful.", fx = { affinity = 1 } },
-    { id = "b", text = "Maybe, but he's the one taking the risk, and he's lasted out there longer than anyone expected." },
+    { id = "b", text = "Could be. Still, he's the one taking the risk, and he's lasted out there longer than anyone expected." },
   } },
 } }
 
@@ -89,7 +89,7 @@ P:Views { topic = "rimtori", views = {
     { id = "b", text = "Exactly so. Somebody's paying for that expedition, and I'd like to know who before their next crate of dust ships out." },
   } },
   { id = "understand", text = "They're hungry for magic. I can't entirely blame them for that.", fx = { opinion = { rimtori = "pity" }, trait = { honest = 1 }, align = { honor = -1 } }, replies = {
-    { id = "a", text = "Hungry, aye, and the hungry kill for crumbs. Understand them all you like, but they killed for it all the same.", fx = { affinity = -1 } },
+    { id = "a", text = "Hungry, aye, and the hungry kill for crumbs. Understand them all you like, but they still killed for it.", fx = { affinity = -1 } },
     { id = "b", text = "Neither can I, entirely, but there's a line between hunger and murder, and Rimtori's lot stepped over it." },
   } },
 } }
@@ -178,7 +178,7 @@ P:Views { topic = "silithid_hives", views = {
   } },
   { id = "study", text = "Somebody's guiding those bugs. Learn how the hives work and you'll know who.", fx = { align = { light = 1 }, opinion = { silithid_hives = "doubt" }, trait = { curious = 1 } }, replies = {
     { id = "a", text = "Larksbane at Cenarion Hold is trying exactly that, and she's been in Hive'Ashi with a notebook, which is either very brave or very silly.", fx = { affinity = 1 } },
-    { id = "b", text = "Maybe, but you'll learn it from inside a tunnel, and the tunnel will be learning about you as well." },
+    { id = "b", text = "If you do, you'll learn it from inside a tunnel, and the tunnel will be learning about you as well." },
   } },
   { id = "fear", text = "I've seen those tunnels. I'll not be going back in.", fx = { opinion = { silithid_hives = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "There's no shame in that, because more than one dig team went down there in good spirits and never came up at all." },
@@ -204,7 +204,7 @@ P:Views { topic = "abyssal_council", views = {
 P:Views { topic = "natalia", views = {
   { id = "pity", text = "She wasn't evil. Something got inside her head at that crystal.", fx = { opinion = { natalia = "pity" }, trait = { kind = 1 }, align = { light = 1 } }, replies = {
     { id = "a", text = "Her husband tells himself so, and I hope it's true. She was a good woman before Hive'Regal.", fx = { affinity = 1 } },
-    { id = "b", text = "Maybe, but the cult that has her now doesn't care whose fault it was, and neither do the people they've killed." },
+    { id = "b", text = "Maybe so. The cult that has her now doesn't care whose fault it was, and neither do the people they've killed." },
   } },
   { id = "stop", text = "Whatever she was, she's dangerous now. She has to be stopped.", fx = { opinion = { natalia = "hate" }, trait = { stern = 1 }, align = { light = -1, order = 1 } }, replies = {
     { id = "a", text = "Aye, and that's a hard thing for Commander Mar'alith, her husband, to hear. Say it gently around him, if you say it at all.", fx = { affinity = 1 } },
@@ -233,7 +233,7 @@ P:Views { topic = "southwind", views = {
 
 P:Views { topic = "ortell", views = {
   { id = "redeem", text = "Walking away from the cult took more nerve than joining it.", fx = { opinion = { ortell = "respect" }, trait = { kind = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "It did, and they'd skin him for it if they found him. That's why he jumps at every footstep.", fx = { affinity = 1 } },
+    { id = "a", text = "They'd skin him for it if they found him. That's why he jumps at every footstep.", fx = { affinity = 1 } },
     { id = "b", text = "More nerve, aye, though he left it late. Out here, late still counts." },
   } },
   { id = "suspect", text = "Once a cultist, always a cultist. I'd not turn my back on him.", fx = { opinion = { ortell = "distrust" }, trait = { skeptical = 1 }, align = { honor = -1 } }, replies = {
@@ -368,7 +368,7 @@ P:Views { topic = "arthas", views = {
     { id = "b", when = { race = "Scourge" }, text = "Your people were there for the end of it, one way or another. They remember him better than his statues do.", fx = { affinity = 1 } },
   } },
   { id = "fallen", when = { faction = "Alliance" }, text = "The real tragedy is that he was a paladin once, and a good one.", fx = { opinion = { arthas = "pity" }, trait = { kind = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "He was, and Uther trained him. That's what nobody in the Cathedral wants to say out loud." },
+    { id = "a", text = "He was. Uther trained him himself. That's what nobody in the Cathedral wants to say out loud." },
     { id = "b", text = "Tragedy, maybe, but a million dead don't care how he began. Mourn the prince if you must, but hate the king.", fx = { affinity = -1 } },
   } },
   { id = "stratholme", text = "The day he burned Stratholme, I'd say he was already lost.", fx = { opinion = { arthas = "distrust" }, trait = { honest = 1 }, align = { order = -1 } }, replies = {
@@ -407,7 +407,7 @@ P:Views { topic = "stratholme", views = {
   } },
   { id = "mercy", text = "He killed a city before the Plague could take it. Maybe that was mercy.", fx = { opinion = { stratholme = "doubt" }, trait = { skeptical = 1 }, align = { light = -1, order = 1 } }, replies = {
     { id = "a", text = "He told himself so, I've no doubt. Uther didn't think so, and neither did Jaina.", fx = { affinity = -1 } },
-    { id = "b", text = "Maybe, but there were children in that city who hadn't eaten the grain. Mercy has to be careful about who it kills." },
+    { id = "b", text = "There may be truth in that. There were children in that city who hadn't eaten the grain. Mercy has to be careful about who it kills." },
   } },
   { id = "avoid", text = "There's nothing left in Stratholme worth dying for.", fx = { opinion = { stratholme = "fear" }, trait = { cautious = 1 } }, replies = {
     { id = "a", text = "Except the people trapped in it, alive or dead. The Dawn still hears whispers of survivors." },
@@ -667,7 +667,7 @@ P:Views { topic = "magni", views = {
     { id = "b", text = "The king wants to know where your people came from, and I can't blame him for it. A dwarf who doesn't dig isn't much of a dwarf." },
   } },
   { id = "w2_guns", when = { faction = "Horde" }, text = "Every dwarven rifle aimed at the Horde came from his forges.", fx = { opinion = { magni = "enemy" }, trait = { stern = 1 } }, replies = {
-    { id = "a", text = "It did, and the forges are still hot. Respect the Bronzebeard as you'd respect a bear, {class}, from a long way off with your axe ready." },
+    { id = "a", text = "The forges are still hot. Respect the Bronzebeard as you'd respect a bear, {class}, from a long way off with your axe ready." },
     { id = "b", text = "And every one of them was aimed by a dwarf who remembers the Horde burning Khaz Modan. Grudges run both ways in those mountains." },
   } },
 } }

@@ -753,7 +753,7 @@ P:NPC {
       },
       choices = {
         { text = "A shopkeeper should tell a hunter what they truly need.", next = "BACK", reply = "Ye've the right of it, an' that's how I've kept my customers alive these twenty years.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell them more than they need. They'll lose half anyway.", next = "BACK", reply = "They might, but they'll no' come back here if they think I've fleeced them.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Sell them more than they need. They'll lose half anyway.", next = "BACK", reply = "Mebbe, but they'll no' come back here if they think I've fleeced them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "What do hunters forget most?", next = "forget" },
         { text = "How do supplies reach the Lodge?", next = "carts" },
@@ -1064,7 +1064,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? Take your time; I always do." },
       },
       choices = {
-        { text = "A bowyer's mark should mean a bow that won't fail you.", next = "BACK", reply = "It should, and mine does. I'd sooner burn a bad stave than sell it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A bowyer's mark should mean a bow that won't fail you.", next = "BACK", reply = "Mine does. I'd sooner burn a bad stave than sell it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the warped bows to the rifle crowd. They'd never know.", next = "BACK", reply = "They might not, but I would, and I'd lose sleep over it for a month.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your bows.", next = "BUSINESS" },
         { text = "A bowyer among riflemen.", next = "rifles" },
@@ -1586,7 +1586,7 @@ P:NPC {
       lines = { { id = "mp_default", text = "Ironforge pays for the first set, an' after that it comes out o' the mountaineer's own wage. I've been known tae lose a bill or two for a lad wi' a family, an' Magistrate Bluntnose says I'll ruin myself. What d'ye say tae that?" } },
       choices = {
         { text = "Keep losing them. They guard your town.", next = "BACK", reply = "Right ye are. A mountaineer wi' good mail is a wall I dinnae have tae build.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A debt is a debt. Charge them all the same.", next = "BACK", reply = "The magistrate would shake yer hand. I'll keep my own counsel on it, all the same.", fx = { align = { light = -1 } } },
+        { text = "A debt is a debt. Charge them all the same.", next = "BACK", reply = "The magistrate would shake yer hand. I'll keep my own counsel on it, mind.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

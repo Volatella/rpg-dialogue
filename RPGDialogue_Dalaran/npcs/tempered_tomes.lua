@@ -300,7 +300,7 @@ P:NPC {
         { id = "tr_default", text = "I trust them as far as I can read them, which grows a little every week. Our people hid in the sky for a long time, and I've no wish to trade one set of patrons who wouldn't explain themselves for another." },
       },
       choices = {
-        { text = "They opened their gates to you. Trust them.", next = "BACK", reply = "They did, and I'm grateful, truly, but gratitude and trust are two different columns on my list, and only one of them is filled in yet.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "They opened their gates to you. Trust them.", next = "BACK", reply = "I'm grateful, truly, but gratitude and trust are two different columns on my list, and only one of them is filled in yet.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Keep watching them. Nobody opens their gates for free.", next = "BACK", reply = "Finally, someone with sense, and I'll be adding your name to the short list of people in this city I needn't explain myself to.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

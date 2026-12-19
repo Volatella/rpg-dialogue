@@ -71,7 +71,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "No, but I've learned not to guess, and a wise shopkeeper counts the shelves either way. If you want to be useful, find out which of the Warsong scouts has been watching my carts on the eastern road, and I'll count you a friend." } },
+      lines = { { id = "xrogue_default", text = "I don't, friend, but I've learned not to guess, and a wise shopkeeper counts the shelves either way. If you want to be useful, find out which of the Warsong scouts has been watching my carts on the eastern road, and I'll count you a friend." } },
       choices = {
         { text = "I'll find the scout and drive him off in the open.", next = "BACK", reply = "In the open, the way Astranaar likes. I'm obliged to you.", fx = { align = { honor = 1 } } },
         { text = "I'll find him, and his own camp will lose a cart.", next = "BACK", reply = "Easy now, that's a bit more than I asked for, friend. But I'll not weep over a Warsong cart.", fx = { align = { honor = -1 } } },
@@ -101,7 +101,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I'd not say no, though I can't pay a paladin's worth for it. It's plain work, keeping bread on the shelves, but a village under siege lives or dies by it." } },
       choices = {
         { text = "I'll ride escort. Plain work is still good work.", next = "BACK", reply = "Nobody else has offered. Thank you, paladin.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I didn't come here to guard bread carts.", next = "BACK", reply = "Few do, but someone has to, and the bread doesn't care who guards it. I'll find someone.", fx = { align = { order = -1 } } },
+        { text = "I didn't come here to guard bread carts.", next = "BACK", reply = "Nobody does. Someone has to, though, and the bread doesn't care who guards it. I'll find someone.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -188,7 +188,7 @@ P:NPC {
     },
     helpers2 = {
       lines = {
-        { id = "hp2_default", text = "No, and I understand them. Raene has buried scouts and Xai'ander his brother, and Aeolynn would have the whole forest empty again if she could. But I watched a human carter take a Warsong arrow meant for my driver, and I'll not hear a word against his people in my shop." },
+        { id = "hp2_default", text = "I know it, and I understand them. Raene has buried scouts and Xai'ander his brother, and Aeolynn would have the whole forest empty again if she could. But I watched a human carter take a Warsong arrow meant for my driver, and I'll not hear a word against his people in my shop." },
       },
       choices = {
         { text = "Grief is no excuse for ingratitude.", next = "BACK", reply = "That's harder than I'd put it, but I'll not argue. Gratitude costs nothing, and it buys a great deal.", fx = { align = { honor = 1 }, opinion = { alliance = "trust" } } },
@@ -207,7 +207,7 @@ P:NPC {
     },
     xout_h = {
       lines = {
-        { id = "xo_default", text = "Some do, and they'll be perfectly polite to your face, which is how kaldorei mind things. Me, I'd rather have you on the bridge than not, because the Sentinels can't be everywhere and the Warsong very nearly are." },
+        { id = "xo_default", text = "A few, and they'll be perfectly polite to your face, which is how kaldorei mind things. Me, I'd rather have you on the bridge than not, because the Sentinels can't be everywhere and the Warsong very nearly are." },
       },
       choices = {
         { text = "Glad to hear it, Haljan.", next = "BACK", fx = { affinity = 1 } },
@@ -316,7 +316,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Not much, though the Sentinels tell me I should, since they fight in the open under Elune's eye. The orcs who killed my friends at the lumber camps didn't give them a fair fight, so I won't weep if you don't give them one." } },
       choices = {
         { text = "I'll fight them fairly. That's what separates us from them.", next = "BACK", reply = "A better soul than me, and I'll not argue. Elune would approve.", fx = { align = { honor = 1 } } },
-        { text = "They earned a knife in the dark. I'll give it.", next = "BACK", reply = "They did, and I'll not stop you. Just don't tell the Sentinels I said so.", fx = { align = { honor = -1 } } },
+        { text = "They earned a knife in the dark. I'll give it.", next = "BACK", reply = "I'll not stop you. Just keep the Sentinels out of it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -355,7 +355,7 @@ P:NPC {
       },
       choices = {
         { text = "Then watch me kill orcs, and decide for yourself.", next = "BACK", reply = "Then I'll watch, and I'll decide. Kill orcs well, and I'll forge for you.", fx = { align = { honor = 1 } } },
-        { text = "I don't owe you an explanation, smith.", next = "BACK", reply = "No, you don't, and I'll not ask. But I'll watch you all the same.", fx = { align = { honor = -1 } } },
+        { text = "I don't owe you an explanation, smith.", next = "BACK", reply = "No, you don't, and I'll not ask. But I'll be watching you closely.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -437,7 +437,7 @@ P:NPC {
     },
     war = {
       lines = {
-        { id = "wa_default", text = "Yes, and today, while their camps are still small. Shindrell talks of a fragile peace and Tyrande's orders, and every week we wait another grove comes down, and the Warsong grow bolder because they know we'll wait." },
+        { id = "wa_default", text = "Today, while their camps are still small. Shindrell talks of a fragile peace and Tyrande's orders, and every week we wait another grove comes down, and the Warsong grow bolder because they know we'll wait." },
       },
       choices = {
         { text = "Open war would bring the whole Horde down on Astranaar.", next = "BACK", reply = "Then let it come here, where every tree is ours to fight from. I'd sooner face the whole Horde now than watch it eat us one grove at a time.", fx = { align = { order = 1 }, opinion = { peace = "peace" } } },
@@ -450,7 +450,7 @@ P:NPC {
         { id = "xh_default", text = "Not very, and you may as well hear why. Your kings lost a war to the orcs, kept them as prisoners when they should have made peace or ended it, and when they broke loose they came here, to my brother's lumber camp." },
       },
       choices = {
-        { text = "Lordaeron paid for those camps. The Scourge took it.", next = "BACK", reply = "It did, and I'm not so bitter that I'd wish the Scourge on anyone. But the bill for the camps came to Ashenvale too, and no one in Stormwind has paid it.", fx = { align = { honor = 1 } } },
+        { text = "Lordaeron paid for those camps. The Scourge took it.", next = "BACK", reply = "I'm not so bitter that I'd wish the Scourge on anyone. But the bill for the camps came to Ashenvale too, and no one in Stormwind has paid it.", fx = { align = { honor = 1 } } },
         { text = "Fair. My people left you this mess.", next = "BACK", reply = "No human's said so in my shop before. I'll sell you the good steel, then, and not the second-best.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Then let me fight the debt off beside you.", tag = "Persuade", next = "xhuman_soft",
           check = { pass = { any = { { disposition = { min = 65 } }, { honorKills = { min = 25 } }, { class = "PALADIN" } } } },
@@ -528,7 +528,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I miss it with all my heart, because it was beautiful before the axes came. Your spirits might remember it too." } },
       choices = {
         { text = "It can be beautiful again, Aeolynn.", next = "BACK", reply = "It can, I think, if we're patient, and I'm glad you believe it. Thank you.", fx = { align = { light = 1 } } },
-        { text = "The past is gone. Look forward.", next = "BACK", reply = "Perhaps, but I'll keep remembering, if you don't mind. Someone has to.", fx = { align = { light = -1 } } },
+        { text = "The past is gone. Look forward.", next = "BACK", reply = "I'll keep remembering, if you don't mind. Someone has to.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -558,7 +558,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll help bring those mornings back.", next = "BACK", reply = "Oh, I'd like that. I'd like to see a stag in the market again before I die.", fx = { align = { light = 1 } } },
-        { text = "The past is gone. I hunt what's here now.", next = "BACK", reply = "Gone, and I suppose you're right. But I'll keep hoping, all the same.", fx = { align = { light = -1 } } },
+        { text = "The past is gone. I hunt what's here now.", next = "BACK", reply = "Gone, and I suppose you're right. Still, I'll keep hoping.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -588,7 +588,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "The priestesses come for robes, and the wounded come for linen, and I'd say the second visit is the sadder one. I sew both as well as I can, because both matter." } },
       choices = {
         { text = "Your work matters as much as any healer's.", next = "BACK", reply = "Thank you, that's kind of you to say. I'll sew as well as I can.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Cloth won't save anyone from the Warsong.", next = "BACK", reply = "No, but it might keep someone warm while they heal. That's enough for me.", fx = { align = { light = -1 } } },
+        { text = "Cloth won't save anyone from the Warsong.", next = "BACK", reply = "It might keep someone warm, though, while they heal. That's enough for me.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -597,7 +597,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I try to, because a town that forgets beauty forgets what it's fighting for. You protect the trees with your hammer, and I'll keep a little colour in the market." } },
       choices = {
         { text = "Then I'll protect what's beautiful here, too.", next = "BACK", reply = "I'll keep the colour bright for you, then. Both matter.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Beauty can wait until the war is won.", next = "BACK", reply = "Perhaps, but then what was it all for? I'll keep the colour, if you don't mind.", fx = { align = { honor = -1 } } },
+        { text = "Beauty can wait until the war is won.", next = "BACK", reply = "And then what was it all for? I'll keep the colour, if you don't mind.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -901,7 +901,7 @@ P:NPC {
     },
     stock = {
       lines = {
-        { id = "st_default", text = "Haljan, who keeps the general goods, brings in flour when the carts get through, and the rest I grow or gather on the island. It's not a feast, but nobody in Astranaar has gone hungry yet, and I mean to keep it that way." },
+        { id = "st_default", text = "Haljan, who keeps the general goods, brings in flour when the carts get through, and the rest I grow or gather on the island. It's not a feast, but nobody in Astranaar has gone hungry yet, and none will while I've a garden." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },

@@ -97,13 +97,13 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Healed? I'd settle for held. The apothecaries talk of cleansing the soil with their brews, and your people talk of growing it back, and I'll take whichever works first, so long as the Scourge stays on the other side of the wall." } },
       choices = {
         { text = "Hold the wall first. Healing can wait.", next = "BACK", reply = "Good. Get up on the west parapet, then; that's where they come over first.", fx = { align = { order = 1 } } },
-        { text = "Healing is how you win. Walls only buy time.", next = "BACK", reply = "Perhaps, but a wall buys the time healing needs, and I'm short of both. Grow it back, druid, and I'll hold until you do.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Healing is how you win. Walls only buy time.", next = "BACK", reply = "A wall buys the time healing needs, and I'm short of both. Grow it back, druid, and I'll hold until you do.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "I could, and I'll point it at Andorhal eventually, but not yet. I've watched too many brave living soldiers march down that road and come back to the Bulwark as Scourge, so I'd sooner you learned the ground first and fought second." } },
+      lines = { { id = "xwarcl_default", text = "I'll gladly point it at Andorhal eventually, but not yet. I've watched too many brave living soldiers march down that road and come back to the Bulwark as Scourge, so I'd sooner you learned the ground first and fought second." } },
       choices = {
         { text = "Then I'll learn the ground and take the city properly.", next = "BACK", reply = "Exactly the answer I wanted. Andorhal will still be there when you know it properly.", fx = { align = { order = 1 } } },
         { text = "Waiting breeds rot. I'll go now and cut my own road.", next = "BACK", reply = "I've buried a great many who said that, {class}. I'll keep a place on the wall for you when you come back.", fx = { align = { order = -1 } } },
@@ -211,7 +211,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Every living one, and a few dead ones too, for more than a few of the cultists who poisoned these fields learned their letters in Dalaran's libraries. Burn the Scourge out of Andorhal and I'll forget where you studied, on my word as executor." } },
       choices = {
         { text = "Hold me to account. I'll answer with fire.", next = "BACK", reply = "Good. Fire is the only apology Dalaran owes us that I'll accept.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A mage's teachers don't decide the mage's sins.", next = "BACK", reply = "No, but they taught the cultists their letters, and I'll hold that against them a while yet. Burn Andorhal and we'll talk again.", fx = { align = { order = -1 } } },
+        { text = "A mage's teachers don't decide the mage's sins.", next = "BACK", reply = "They taught the cultists their letters, and I'll hold that against them a while yet. Burn Andorhal and we'll talk again.", fx = { align = { order = -1 } } },
         { text = "Let's speak of the Bulwark instead.", next = "BACK" },
       },
     },
@@ -283,7 +283,7 @@ P:NPC {
     },
     forsaken = {
       lines = {
-        { id = "fo_default", text = "We do, and she freed us both from the same master, so I'll expect more of you than of the living. The Scourge out there was us, once, and they'd make us theirs again given half a chance." },
+        { id = "fo_default", text = "She freed us both from the same master, so I'll expect more of you than of the living. The Scourge out there was us, once, and they'd make us theirs again given half a chance." },
       },
       choices = {
         { text = "Never again.", next = "BACK", fx = { affinity = 2, standing = { bulwark = 1 } } },
@@ -301,11 +301,11 @@ P:NPC {
     },
     x_warlock = {
       lines = {
-        { id = "xw_default", text = "They could, and some of them are already trying, which pleases me rather more than it pleases the Dawn's officers at the gate. I care what works, warlock; bring me a demon that will burn a Scarlet camp, and I'll find it a place on the wall." },
+        { id = "xw_default", text = "Some of them are already trying, which pleases me rather more than it pleases the Dawn's officers at the gate. I care what works, warlock; bring me a demon that will burn a Scarlet camp, and I'll find it a place on the wall." },
       },
       choices = {
         { text = "Then I'll set the Crusade burning, and listen to them scream.", next = "BACK", reply = "Good. Bring me the ashes of a Scarlet camp and I'll buy you a drink you can't taste.", fx = { affinity = 2, align = { honor = -1 } } },
-        { text = "Some weapons cost more than they're worth, Executor.", next = "BACK", reply = "Some do, and the Dawn would agree with you. I'll judge the cost after the camp is ash.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "Some weapons cost more than they're worth, Executor.", next = "BACK", reply = "The Dawn would agree with you. I'll judge the cost after the camp is ash.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -496,7 +496,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The apothecaries mean to turn the plague back on the Scourge, which seems fitting to me. Your Earth Mother might not approve, but your Earth Mother isn't standing at the Bulwark, watching the dead walk the fields." } },
       choices = {
-        { text = "Turn it on them. The Scourge earned the plague.", next = "BACK", reply = "It did, and I'd like to see it choke on its own poison. Let the apothecaries brew.", fx = { align = { light = -1 } } },
+        { text = "Turn it on them. The Scourge earned the plague.", next = "BACK", reply = "I'd like to see it choke on its own poison. Let the apothecaries brew.", fx = { align = { light = -1 } } },
         { text = "Plague has no masters. Don't trust it to choose.", next = "BACK", reply = "It hasn't so far, I'll grant you. I'll keep a close eye on the apothecaries, for once.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1087,7 +1087,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Want it? I'd want to know what it fetched, first, for the Barovs never sold anything cheap. The Dark Lady gave me my mind back, and that's all the soul I need for the business ahead, which is getting my lands out of Weldon's hands and into mine." } },
       choices = {
-        { text = "Your soul matters more than any deed, Barov.", next = "BACK", reply = "Perhaps, but souls don't buy back estates. Shall we talk business?", fx = { align = { light = 1 } } },
+        { text = "Your soul matters more than any deed, Barov.", next = "BACK", reply = "Souls, however, don't buy back estates. Shall we talk business?", fx = { align = { light = 1 } } },
         { text = "Deeds pay better than souls. Let's talk business.", next = "BACK", reply = "There we are, a reasonable person at last. Find me the deeds.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else, Barov.", next = "BACK" },
       },
@@ -1434,7 +1434,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Better than a loud one, for cauldron guards and Scarlet scouts alike die easier when they don't see it coming. I was a loud blade all my life, and I've buried friends who'd still be breathing if we'd learned your way sooner." } },
       choices = {
         { text = "I still fight with honor, even unseen.", next = "BACK", reply = "Good. Honour doesn't need an audience, only a clean blade.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Honor is for the living. The dead get no warning.", next = "BACK", reply = "Maybe not, and maybe that's right out here. I've buried enough honourable friends to stop arguing.", fx = { align = { honor = -1 } } },
+        { text = "Honor is for the living. The dead get no warning.", next = "BACK", reply = "Maybe that's right out here. I've buried enough honourable friends to stop arguing.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, officer.", next = "BACK" },
       },
     },
@@ -1455,7 +1455,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. If I ever fall to it, stop me.", next = "BACK", reply = "I will, and I'll do it cleanly. Fair is fair.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "It's only a weapon, officer. Your fear makes you weak.", next = "BACK", reply = "Perhaps, but I've seen what that weapon did to my people. I'll keep my fear and my axe both.", fx = { align = { light = -1 } } },
+        { text = "It's only a weapon, officer. Your fear makes you weak.", next = "BACK", reply = "Call it weakness. I've seen what that weapon did to my people. I'll keep my fear and my axe both.", fx = { align = { light = -1 } } },
         { text = "Let's talk of other things.", next = "BACK" },
       },
     },

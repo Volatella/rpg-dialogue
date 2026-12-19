@@ -1108,7 +1108,7 @@ P:NPC {
     },
     xmirv = {
       lines = {
-        { id = "xm1", text = "Mirvyna? Ha! She's got the Stormpike side and a nice stove, I'll give her that. But her pies are three parts gravy and one part guesswork, and my roast is the real deal, ask anybody. Between you and me, we split the delivery wagon and keep each other honest, but don't tell her I said so." },
+        { id = "xm1", text = "Mirvyna? Ha! She's got the Stormpike side and a nice stove, I'll give her that. But her pies are three parts gravy and one part guesswork, and my roast is the real deal, ask anybody. Between you and me, we split the delivery wagon and keep each other honest, and if she asks, I never said a word." },
       },
       choices = {
         { text = "Competition keeps you both sharp. Good for her.", next = "BACK", reply = "Hah, yeah, that's what the Cartel says too, while it takes a cut.", fx = { align = { order = -1 } } },
@@ -1632,7 +1632,7 @@ P:NPC {
     },
     xclan = {
       lines = {
-        { id = "xc1", text = "An expedition out o' Ironforge, sent tae dig an' to claim what's under these mountains. We're Bronzebeard's folk, though we've grown a wee bit independent out here, an' Vanndar likes it that way." },
+        { id = "xc1", text = "An expedition out o' Ironforge, sent tae dig an' to claim what's under these mountains. We're Bronzebeard's folk, though we've grown a wee bit independent out here, an' Vanndar's none too sorry about it." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -2083,7 +2083,7 @@ P:NPC {
     truce = {
       lines = { { id = "t_default", text = "Not that I've heard of. Vanndar wants the mines and Drek'Thar wants his home, and both are stubborn as mules." } },
       choices = {
-        { text = "The orcs were there first. They have a claim.", next = "BACK", reply = "Perhaps, but my orders don't mention claims.", fx = { align = { honor = 1 } } },
+        { text = "The orcs were there first. They have a claim.", next = "BACK", reply = "Maybe so. My orders don't mention claims.", fx = { align = { honor = 1 } } },
         { text = "The Alliance needs that iron. Take it.", next = "BACK", reply = "That's how Vanndar sees it, and I serve Vanndar.", fx = { align = { honor = -1 } } },
       },
     },

@@ -219,7 +219,7 @@ P:NPC {
     cruel = {
       big = true,
       lines = {
-        { id = "c_default", text = "Some would, and some do, and I let them. *laughs* Really, all I want is for the Horde to have an advantage over the Alliance, any advantage at all, and is that so terrible?" },
+        { id = "c_default", text = "Oh, plenty do, and I let them. *laughs* Really, all I want is for the Horde to have an advantage over the Alliance, any advantage at all, and is that so terrible?" },
       },
       choices = {
         { text = "It depends on the advantage.", next = "cruel_alliance" },
@@ -354,7 +354,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "No, and it never will, because Orgrimmar sends scouts and wants reports while the forest sends satyrs and wants blood. I'd trade every report I've written for a dozen grunts with sense enough to keep out of the river." } },
+      lines = { { id = "xwarcl_default", text = "Not near enough, and it never will, because Orgrimmar sends scouts and wants reports while the forest sends satyrs and wants blood. I'd trade every report I've written for a dozen grunts with sense enough to keep out of the river." } },
       choices = {
         { text = "Then I'll hold this post and follow your orders, Trull.", next = "BACK", reply = "Glad to have you, and I'll put you where you're needed, which is everywhere. Start with the south road; it's been quiet, and I don't like quiet.", fx = { align = { order = 1 } } },
         { text = "Forget the post. I'll take the fight to Jaedenar myself.", next = "BACK", reply = "Brave, and a fool, and I've buried a few like that. If you go, take a friend and bring back what you see.", fx = { align = { order = -1 } } },
@@ -409,7 +409,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "So did the Shadow Council, once, and look at what they made of Jaedenar, with servants very like the one standing at your elbow. I don't say you're one of them, but I've read enough of what fel does to the people who use it to keep my eyes open, and on both of you." },
       },
       choices = {
-        { text = "The Council were traitors. They earned their end.", next = "BACK", reply = "They did, and I'd be glad to see the rest of them follow. You talk like someone who's seen what I've seen.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Council were traitors. They earned their end.", next = "BACK", reply = "Every bit of it. I'd be glad to see the rest of them follow. You talk like someone who's seen what I've seen.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Council were careless. I know where the line is, and when to cross it.", next = "BACK", reply = "Careless, and so sure of their line, every one of them. Keep yours well marked, because I'll be watching it.", fx = { align = { light = -1 } } },
         { text = "Watch all you like, then.", next = "BACK" },
       },
@@ -563,7 +563,7 @@ P:NPC {
     },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw are the only furbolgs in Felwood worth talking to, and they don't like me much. I don't take it personally; they don't like anyone." } },
     burning_legion = { { id = "tp_burning_legion", text = "Jaedenar's full of Shadow Council warlocks and their demons. Orgrimmar wants to know what they're doing, and I want to know before they do it." } },
-    sylvanas = { { id = "tp_sylvanas", text = "The Forsaken queen is an ally, the Warchief says, and so she's an ally. I read her people's reports twice, all the same." } },
+    sylvanas = { { id = "tp_sylvanas", text = "The Forsaken queen is an ally, the Warchief says, and so she's an ally. I still read her people's reports twice." } },
     _none = { { id = "tp_none", text = "Not in my reports. An orc reports what he has seen with his own eyes, and nothing else." } },
   },
 }

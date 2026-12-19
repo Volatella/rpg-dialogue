@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_priest_default", text = "Tell them to sleep when they can and eat before they pray, because a healer who falls in the road heals nobody, and I've watched good priests burn out in a single season at Hillsbrad. And tell them that the ones they couldn't save were never theirs to save; I wish someone had told me that sooner." } },
       choices = {
-        { text = "Wise words. A healer must look after themselves too.", next = "BACK", reply = "Yes, and it's the hardest lesson of all for the young ones, who think exhaustion is a kind of devotion.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Wise words. A healer must look after themselves too.", next = "BACK", reply = "It's the hardest lesson of all for the young ones, who think exhaustion is a kind of devotion.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A healer's duty doesn't stop for sleep while people bleed.", next = "BACK", reply = "I learned otherwise at the bottom of a ditch with my hands shaking, and so will you. I hope someone's there to pick you up when you do.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -158,7 +158,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Too well, and for the wrong war. They teach you to hold a line against the Scourge, then they teach you the line runs through every village that won't wear the tabard, and by then you're too disciplined to ask why." } },
       choices = {
-        { text = "Discipline is no sin. It depends who's giving the orders.", next = "BACK", reply = "Perhaps, but I gave myself to men who'd long since stopped deserving it, and discipline didn't save a single village from us.", fx = { align = { order = 1 } } },
+        { text = "Discipline is no sin. It depends who's giving the orders.", next = "BACK", reply = "That's the rub. I gave myself to men who'd long since stopped deserving it, and discipline didn't save a single village from us.", fx = { align = { order = 1 } } },
         { text = "A soldier who can't refuse an order is only a weapon.", next = "BACK", reply = "A weapon is what I became, and I'm still learning how to be a man again. Some days it goes better than others.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Raleigh.", next = "BACK" },
       },
@@ -200,7 +200,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They blame Kel'Thuzad, who was one of yours, and from him it's a short walk to blaming every robe in the kingdom. I heard it preached in the Monastery's chapel, and the men around me cheered, and I said nothing, which I'm told is how most terrible things begin." } },
       choices = {
-        { text = "Kel'Thuzad's crimes were his own. Dalaran paid for them too.", next = "BACK", reply = "They did, and I'd forgotten that, which shames me. The Crusade never mentions what Dalaran lost.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Kel'Thuzad's crimes were his own. Dalaran paid for them too.", next = "BACK", reply = "I'd forgotten that, which shames me. The Crusade never mentions what Dalaran lost.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Dalaran did breed Kel'Thuzad. The Crusade isn't entirely wrong.", next = "BACK", reply = "Not entirely, perhaps, but a sermon that blames a whole city for one man's sin will burn the whole city sooner or later.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },

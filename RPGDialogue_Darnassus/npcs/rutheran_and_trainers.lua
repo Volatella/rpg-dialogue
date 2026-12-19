@@ -83,7 +83,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Never, and I'm glad of it, because the hippogryphs are older than any spell for going places. The druids say a road you didn't travel is one you don't understand, and I've come to think they're right about that much." },
+        { id = "xmage_default", text = "Not the old way, and I'm glad of it, because the hippogryphs are older than any spell for going places. The druids say a road you didn't travel is one you don't understand, and I've come to think they're right about that much." },
       },
       choices = {
         { text = "Then I'll fly with you and learn the road.", next = "BACK", reply = "Gladly, and you will see Darkshore the way the birds see it, which no spell can show you. I think you will be glad you came.", fx = { align = { order = 1 } } },
@@ -247,7 +247,7 @@ P:NPC {
     },
     ne_hippo = {
       lines = {
-        { id = "nhp_default", text = "We did, and the Sentinels rode them into battle against the Legion before the Sundering. Their grandmothers' grandmothers flew over the Well of Eternity, and some of them still shy from the sea as if they remember what lies beneath it." },
+        { id = "nhp_default", text = "Long before you were born. The Sentinels rode them into battle against the Legion before the Sundering. Their grandmothers' grandmothers flew over the Well of Eternity, and some of them still shy from the sea as if they remember what lies beneath it." },
       },
       choices = {
         { text = "Do you think they remember?", next = "ne_hippo2" },
@@ -262,7 +262,7 @@ P:NPC {
     },
     hunt_hippo = {
       lines = {
-        { id = "hh_default", text = "No, and please do not try on mine. A hippogryph gives its trust to the Sentinels and to Aviana's line, and it does not follow a hunter home however steady the hand. Tame an owl, if you want wings beside you, and leave my flock to the sky." },
+        { id = "hh_default", text = "Never. Please do not try on mine. A hippogryph gives its trust to the Sentinels and to Aviana's line, and it does not follow a hunter home however steady the hand. Tame an owl, if you want wings beside you, and leave my flock to the sky." },
       },
       choices = { { text = "An owl it is, then. Something else.", next = "BACK" } },
     },
@@ -477,7 +477,7 @@ P:NPC {
     { id = "g_rep1", when = { rep = { faction = "Darnassus", min = "Honored" } }, text = "Darnassus honours you, and the Sentinels know it. Walk these terraces as one of our own." },
     { id = "g_prej", when = { prejudiced = true }, text = "A human, come to learn the bow from me. I'll teach you, {class}, but you'll learn first that a hunter here kills to eat, and not to hang a head over the hearth." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you again. You've never once brought a trophy head back from the hunt, and I've stopped expecting one." },
-    { id = "g_default", text = "Speak softly. The beasts are listening, and so am I." },
+    { id = "g_default", text = "Speak softly. The beasts are listening, and they are not the only ones." },
     { id = "g_back", when = { metBefore = true }, text = "Elune brings you back. Your companion looks well, and so do you." },
   },
   start = "hello",
@@ -508,7 +508,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They trust those who listen, and you seem to. I am more at ease with beasts than with people myself, and you may be the same." } },
       choices = {
-        { text = "A hunter guards the forest.", next = "BACK", reply = "We do, and we do it best when the forest never knows we were there.", fx = { align = { order = 1 } } },
+        { text = "A hunter guards the forest.", next = "BACK", reply = "Every day. We do it best when the forest never knows we were there.", fx = { align = { order = 1 } } },
         { text = "A hunter hunts for himself.", next = "BACK", reply = "Then hunt alone.", fx = { align = { order = -1 } } },
         { text = "Then I will treat them gently, Jeen'ra.", next = "BACK", reply = "Gently is how they best understand us, shaman. The nightsabers will remember you for it, and so will I.", fx = { align = { honor = 1 } } },
         { text = "Beasts are beasts, Jeen'ra. I don't need their trust.", next = "BACK", reply = "Then they will treat you the same way, and a nightsaber that does not trust you is a very bad thing to meet. I hope you learn otherwise.", fx = { align = { honor = -1 } } },
@@ -538,7 +538,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Patience, mostly, and how to read a beast before it moves, because a nightsaber shows you its charge a breath before it comes. Warriors fight the claw they see, and hunters watch the shoulder that throws it." } },
       choices = {
         { text = "I'll learn to watch the shoulder, then.", next = "BACK", reply = "Watch it closely and you will see the charge before it comes. A nightsaber drops its shoulder a heartbeat before it springs, every time.", fx = { align = { order = 1 } } },
-        { text = "I'll take the claw and answer it with steel.", next = "BACK", reply = "You may, and I suppose you will even win, most of the time. But the saber you killed may have only been warning you off its cubs.", fx = { align = { order = -1 } } },
+        { text = "I'll take the claw and answer it with steel.", next = "BACK", reply = "As you like. I suppose you will even win, most of the time. But the saber you killed may have only been warning you off its cubs.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -573,7 +573,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep my distance from your cats.", next = "BACK", reply = "Courteous of you, and the cats will notice it even if they never warm to you. Keep the creature far behind you as well.", fx = { align = { light = 1 } } },
-        { text = "Your cat can get used to it.", next = "BACK", reply = "She will not, and neither will I. The fel does not belong among living things, and a beast knows that before we do.", fx = { align = { light = -1 } } },
+        { text = "Your cat can get used to it.", next = "BACK", reply = "Not in a thousand years, and neither will I. The fel does not belong among living things, and a beast knows that before we do.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -582,7 +582,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Oh, they know. You smell a little of them, I think, and you've walked in their shapes, so they know you won't put a collar on them. My hunters earn that trust slowly, and you arrived with half of it already." } },
       choices = {
         { text = "A beast should only follow someone it has chosen freely.", next = "BACK", reply = "The old way, and the right one, druid. My own cat walked beside me for a week before she let me touch her, and she has never left since.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some beasts need a firm hand before they'll trust anyone.", next = "BACK", reply = "Perhaps, but a firm hand and a cruel one are not the same. Be sure you know which one you are using.", fx = { align = { honor = -1 } } },
+        { text = "Some beasts need a firm hand before they'll trust anyone.", next = "BACK", reply = "A firm hand and a cruel one are not the same. Be sure you know which one you are using.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -642,7 +642,7 @@ P:NPC {
       },
     },
     a2 = {
-      lines = { { id = "a2_default", text = "Some do, and the beasts know it. A hunter who uses a beast like a weapon will lose it the first time he needs it most." } },
+      lines = { { id = "a2_default", text = "It worries the beasts, and they are rarely wrong. A hunter who uses a beast like a weapon will lose it the first time he needs it most." } },
       choices = {
         { text = "A companion deserves respect and care.", next = "BACK", reply = "A hunter who believes that never loses a companion when it counts. I have seen a nightsaber stand over a fallen hunter until the Sentinels came for him.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A beast is a beast. It serves the hunter.", next = "BACK", reply = "It serves, until the day it decides it no longer has to. I hope you are standing somewhere safe that day.", fx = { align = { light = -1 } } },

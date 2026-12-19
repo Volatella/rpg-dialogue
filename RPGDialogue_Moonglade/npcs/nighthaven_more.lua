@@ -70,7 +70,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "A little more, perhaps, because a good hunter knows the land as well as any druid, and cares for it as much. But a bad hunter takes too much and leaves the land poorer, and the Circle remembers that too." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A little more, perhaps, and {pet} speaks well for you, because it's plainly well cared for. The Circle notices such things, and so do I." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A little more, perhaps, and {pet} speaks well for you, because it's plainly well cared for. The Circle notices such things, and I'm no less observant." },
       },
       choices = {
         { text = "I take only what I need. The land deserves that.", next = "BACK", reply = "The Circle welcomes hunters like you. Bring me a clean hide from Winterspring one day, and I'll show you what the druids make of it.", fx = { align = { light = 1 } } },
@@ -122,7 +122,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "By serving where the land is hurting most, in Silithus or Felwood or wherever the Circle sends you. I don't care whether you came from Teldrassil or Thunder Bluff, only whether you've stood and done the work, and I keep careful track of who has." } },
       choices = {
         { text = "Trust should be earned in the field. That's right.", next = "BACK", reply = "From a druid, that means something. The day you've done that work, you'll find your name in my ledger, right beside the elders'.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Any druid should have what the Circle has. We're all its children.", next = "BACK", reply = "We are, and the Circle gives freely to its children, in time. But a child who never helps at home learns nothing, druid.", fx = { align = { honor = -1 } } },
+        { text = "Any druid should have what the Circle has. We're all its children.", next = "BACK", reply = "The Circle gives freely to its children, in time. But a child who never helps at home learns nothing, druid.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Lorelae?", next = "BACK" },
       },
     },
@@ -188,7 +188,7 @@ P:NPC {
     },
     trust = {
       lines = {
-        { id = "trust_default", text = "By helping where the world is sick, in Felwood and Silithus and wherever else the land cries out. The druids remember who came to help, and so do I." },
+        { id = "trust_default", text = "By helping where the world is sick, in Felwood and Silithus and wherever else the land cries out. The druids remember who came to help, and I'll not forget either." },
       },
       choices = {
         { text = "I'll keep that in mind.", next = "BACK" },

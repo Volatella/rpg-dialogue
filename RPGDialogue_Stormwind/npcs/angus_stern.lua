@@ -244,7 +244,7 @@ P:NPC {
 
     -- An observation
     sleep = {
-      lines = { { id = "sl_default", text = "I haven't, and how kind of you to point it out in my own kitchen. A banquet is a battle, my dear, and I'm the general, the quartermaster and the poor fool in the front rank all at once." },
+      lines = { { id = "sl_default", text = "Not a wink. How kind of you to point it out in my own kitchen. A banquet is a battle, my dear, and I'm the general, the quartermaster and the poor fool in the front rank all at once." },
       },
       choices = {
         { text = "Then let someone else carry part of it.", next = "sleep_help" },

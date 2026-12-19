@@ -102,9 +102,9 @@ P:NPC {
       },
     },
     scourge = {
-      lines = { { id = "s_default", text = "Yes, and that should frighten you more than any army in the north. A lich named Amnennar the Coldbringer holds court below, and every quilboar he turns is one more soldier for the Lich King." } },
+      lines = { { id = "s_default", text = "This far, and farther. That should frighten you more than any army in the north. A lich named Amnennar the Coldbringer holds court below, and every quilboar he turns is one more soldier for the Lich King." } },
       choices = {
-        { text = "Then the Horde and Alliance must hear of it.", next = "BACK", reply = "They must, and they will, but by then it may be too late. Better we act first.", fx = { align = { order = 1 }, learn = { "amnennar" } } },
+        { text = "Then the Horde and Alliance must hear of it.", next = "BACK", reply = "They will hear, but by then it may be too late. Better we act first.", fx = { align = { order = 1 }, learn = { "amnennar" } } },
         { text = "Then we strike before anyone else meddles.", next = "BACK", reply = "Bold, and perhaps right. Armies are slow, and plagues are not.", fx = { align = { order = -1 }, learn = { "amnennar" } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "amnennar" } } },
       },

@@ -439,7 +439,7 @@ P:NPC {
   nodes = {
     x6_hurry = {
       lines = {
-        { id = "x6_hurry_l0", text = "No, and the dwarves of this harbor find it maddening. I have watched these reeds grow and rot for forty seasons, and among my people forty seasons is a short conversation, so it is hard to feel that any one afternoon matters very much." },
+        { id = "x6_hurry_l0", text = "The dwarves of this harbor find that maddening. I have watched these reeds grow and rot for forty seasons, and among my people forty seasons is a short conversation, so it is hard to feel that any one afternoon matters very much." },
       },
       choices = {
         { text = "Doesn't it feel lonely, living so long among short lives?", next = "x6_hurry2" },

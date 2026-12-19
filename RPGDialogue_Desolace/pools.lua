@@ -25,14 +25,14 @@ P:Pool {
   lines = {
     { id = "l_y0", when = { class = "PALADIN" }, text = "The Light's thin out here, paladin, but the men still pray. If you've a blessing to spare, the sick bay could use it." },
     { id = "l_xcentaur", text = "The Magram and the Gelkis hate each other more than they hate us, and the Captain says to let them. I'd rather they all went home, but I don't think centaur have one." },
-    { id = "l_default", text = "We hold the pass for the Alliance. The centaur fight each other more than us, and Captain Pentigast likes it that way." },
+    { id = "l_default", text = "We hold the pass for the Alliance. The centaur fight each other more than us, and Captain Pentigast is content to let them." },
   },
   choices = {
     { text = "Talk to them. An ally out here is worth a hundred arrows.", next = "END", reply = "Maybe. Pentigast's tried before, and it didn't end well, but maybe.", fx = { align = { light = 1 } } },
     { text = "Never trust centaur. Keep them at arm's length.", next = "END", reply = "Aye, that's my view too. They've shot too many of us.", fx = { align = { light = -1 } } },
     { text = "How long have you served here?", next = "END", reply = "Three years. Long enough to forget the colour green, and to stop missing it, mostly." },
     { text = "Letting the centaur kill each other is smart.", next = "END", reply = "The Captain thinks the same, and it's kept this wall standing.", fx = { align = { honor = -1 } } },
-    { text = "Playing them against each other is no honourable way to fight.", next = "END", reply = "Maybe not, but honour's thin out here, and we're thinner.", fx = { align = { honor = 1 } } },
+    { text = "Playing them against each other is no honourable way to fight.", next = "END", reply = "Honour's thin out here, and we're thinner.", fx = { align = { honor = 1 } } },
     { text = "Hold fast.", next = "END", fx = { standing = { nijels_point = 1 } } } },
   topics = {
     gizelton = { { id = "t_ygizelton", text = "The Gizelton Caravan runs the road south. Goblins, kodos and a lot of shouting." } },

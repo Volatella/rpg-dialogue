@@ -233,7 +233,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "They operate wherever Stormwind has a worry, and Hearthglen, the Crusade's stronghold, worries someone. Kirsta Deepshadow's out in the Northridge Hills testing the Crusade's defenses now, and if she doesn't come back, I'll want somebody quiet to find out why." } },
       choices = {
-        { text = "Spies win wars that armies can't.", next = "BACK", reply = "Kirsta's won more than her share. I'll want her back, all the same.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Spies win wars that armies can't.", next = "BACK", reply = "Kirsta's won more than her share. I'll want her back before long, though.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Spying on the Crusade shames an honest army.", next = "BACK", reply = "Honest armies don't last long out here, {class}. I'll take any edge Stormwind gives me.", fx = { align = { honor = 1 } } },
         { text = "Let's talk about the camp.", next = "BACK" },
       },
@@ -242,7 +242,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Dalaran's still rebuilding and slow to open its gates, and the Kirin Tor are busy deciding whose fault the plague was. Meanwhile Andorhal sits a day's march from my gate, so I'll take any mage who'll stand on the line." } },
       choices = {
-        { text = "They should have come. That was their duty.", next = "BACK", reply = "They should, and they didn't, and I've written to say so. You came, and that counts for more.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "They should have come. That was their duty.", next = "BACK", reply = "They didn't, and I've written to say so. You came, and that counts for more.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Duty's cheap. Every city looks after itself first.", next = "BACK", reply = "Out here, maybe, and Chillwind Camp is all I've got. Thank you for looking after it with me.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
@@ -982,7 +982,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I've read that the Barovs gave Caer Darrow to the Cult of the Damned, and that the cult teaches necromancy there the way Dalaran once taught arithmetic. They raise the dead as homework, and some of the dead they practise on were knights of your order." } },
       choices = {
-        { text = "Then the place must be cleansed, whatever it costs.", next = "BACK", reply = "It must, and I'd like to be very far away when it happens. Do go carefully.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the place must be cleansed, whatever it costs.", next = "BACK", reply = "Cleansed, by all means, and I'd like to be very far away when it happens. Do go carefully.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Knowing their methods matters more than cleansing their halls.", next = "BACK", reply = "Their methods matter, yes, but so does sleeping at night. I'd cleanse it first and study the ashes.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1054,7 +1054,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's precisely what frightens me, and your demon staring into my alembics doesn't help. The Scourge's cauldrons are alchemy gone wrong in ambitious hands, so please call it back before it learns anything, because I stopped sleeping well somewhere around the second chapter." },
       },
       choices = {
-        { text = "Some books should stay closed, alchemist. I've opened a few.", next = "BACK", reply = "Some should, and I've read most of them anyway. I'll close the next one, I promise.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Some books should stay closed, alchemist. I've opened a few.", next = "BACK", reply = "I've read most of them anyway. I'll close the next one, I promise.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Every book is worth reading once. Even theirs.", next = "BACK", reply = "Once, and then you'll never sleep again. I'd not recommend it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
@@ -1107,7 +1107,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll bless the carriers.", next = "BACK", reply = "Thank you. They'll carry the potions further for it, I think.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "A good potion does more than any blessing.", next = "BACK", reply = "Often, but don't tell MacDonnell I agreed. She has a very heavy hand.", fx = { align = { light = -1 } } },
+        { text = "A good potion does more than any blessing.", next = "BACK", reply = "Oh, quite often, but don't tell MacDonnell I agreed. She has a very heavy hand.", fx = { align = { light = -1 } } },
       },
     },
     alch = {
@@ -1213,7 +1213,7 @@ P:NPC {
       lines = { { id = "xcl_scholo_default", text = "Quiet's a mercy, and more than they ever gave the servants. Father and Mother are still in there, I suppose, in whatever state Kel'Thuzad left them, and my sister Jandice too, and I'll confess I didn't send you in to bring any of them home." } },
       choices = {
         { text = "They were your family. You owe them a proper burial.", next = "BACK", reply = "A proper burial? I'll see to it when the deeds are settled. They'd want the paperwork done first.", fx = { align = { honor = 1 } } },
-        { text = "They chose Kel'Thuzad. They don't deserve your grief.", next = "BACK", reply = "They don't, and I'll confess I agree with you. Still, they were Barovs, and Barovs were never easy to love.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "They chose Kel'Thuzad. They don't deserve your grief.", next = "BACK", reply = "I'll confess I agree with you. Still, they were Barovs, and Barovs were never easy to love.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Did you ever love them, Weldon?", next = "xcl_scholo2" },
       },
     },
@@ -1266,7 +1266,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Caer Darrow, its people and a school full of necromancers, if you must keep accounts. The Barovs were far from blameless, but I'll not claim I could have stopped my father's dealings with a sword I barely knew how to hold." } },
       choices = {
-        { text = "A man of honour would have tried anyway.", next = "BACK", reply = "Perhaps, and perhaps he'd be dead too. I'd rather be cowardly and alive.", fx = { align = { honor = 1 } } },
+        { text = "A man of honour would have tried anyway.", next = "BACK", reply = "And he'd likely be dead too. I'd rather be cowardly and alive.", fx = { align = { honor = 1 } } },
         { text = "No man can answer for his father's sins.", next = "BACK", reply = "Exactly, and I'm glad someone sees it. Father's sins are Father's, and his deeds are mine.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1543,7 +1543,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_strat_default", text = "You've seen what Arthas left behind, and what moved into the rooms after him. The Dawn lost good people trying to map those streets, living and Forsaken both, and I'll be writing to whoever they left behind that the city has answered for them at last." } },
       choices = {
-        { text = "Write their names first. They paid more than I did.", next = "BACK", reply = "I will, and I'm glad you asked. They'd have liked to know someone came back.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Write their names first. They paid more than I did.", next = "BACK", reply = "First, then, and I'm glad you asked. They'd have liked to know someone came back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Write mine first. I'm the one who came back.", next = "BACK", reply = "I'll write you, {class}, and then I'll write them, and they'll still be dead. Mind that.", fx = { align = { honor = -1 } } },
         { text = "Who were they, the ones you lost there?", next = "xcl_strat2" },
       },
@@ -1655,7 +1655,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Sometimes, and I don't care to hear about it, for the Dawn's good name opens doors in Stormwind and the Undercity both. Work against the Scourge however you must, but don't wear our colours while you do the ugly parts." } },
+      lines = { { id = "xrogue_default", text = "Now and then, and I don't care to hear about it, for the Dawn's good name opens doors in Stormwind and the Undercity both. Work against the Scourge however you must, but don't wear our colours while you do the ugly parts." } },
       choices = {
         { text = "I won't do anything I'd hide from the Dawn.", next = "BACK", reply = "Thank you. The Dawn's name is all some of us have.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some ugly work has to be done. I'll do it.", next = "BACK", reply = "Then do it, but don't do it in our tabard. I mean that.", fx = { align = { honor = -1 } } },
@@ -1860,7 +1860,7 @@ P:NPC {
       },
       choices = {
         { text = "Your father's mill will stand. You have my word.", next = "BACK", reply = "I'll hold you to it, and so will he.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If burning it clears the Crusade out, so be it.", next = "BACK", reply = "It might, and I'd rather it didn't. Find another way, if you can.", fx = { align = { honor = -1 } } },
+        { text = "If burning it clears the Crusade out, so be it.", next = "BACK", reply = "Burning might do it. I'd rather it didn't, so find another way, if you can.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Nathaniel.", next = "BACK" },
       },
     },
@@ -1984,7 +1984,7 @@ P:NPC {
       },
       choices = {
         { text = "Turning the wild on people sits ill with me.", next = "BACK", reply = "I'll not ask you to do it, then. I'll find someone with a stronger stomach.", fx = { affinity = -1, align = { light = 1 } } },
-        { text = "The Crusade has earned every last termite.", next = "BACK", reply = "They have, and every one of them is a little gift from the forest. Thank you.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "The Crusade has earned every last termite.", next = "BACK", reply = "Earned them all, and each one is a little gift from the forest. Thank you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2075,7 +2075,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Safe enough, though the birds won't land there and I don't make them. The Scourge keep clear of the tomb too, which is the best thing anyone's ever said about a grave, I think, and I'd like to think Uther would be pleased." } },
       choices = {
-        { text = "Uther's grave should be guarded, not just flown over.", next = "BACK", reply = "It should, and I'd guard it myself if the birds would let me. Talk to Thel'danis.", fx = { align = { honor = 1 } } },
+        { text = "Uther's grave should be guarded, not just flown over.", next = "BACK", reply = "I'd guard it myself if the birds would let me. Talk to Thel'danis.", fx = { align = { honor = 1 } } },
         { text = "Let the dead knight rest. The living need the birds.", next = "BACK", reply = "He'd like that, I think. Uther was always for the living.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2167,7 +2167,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "No, and thank the Light for it, or I'd be out of business, though I'd rather be in Tinker Town eating cake. Some places are only reached the long way, and my birds don't mind it half as much as the people riding them." } },
+      lines = { { id = "xmage_default", text = "Not a single mage, and thank the Light for it, or I'd be out of business, though I'd rather be in Tinker Town eating cake. Some places are only reached the long way, and my birds don't mind it half as much as the people riding them." } },
       choices = {
         { text = "Some places should stay hard to reach.", next = "BACK", reply = "They should, and my birds agree. The long way's the best view.", fx = { align = { order = 1 } } },
         { text = "Every place should be one spell away.", next = "BACK", reply = "I'd be out of business! The birds would miss you, though.", fx = { affinity = 1, align = { order = -1 } } },

@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I mend what's bent and make what's needed, and I don't hold with miracles. If your fire burns hot and steady, it can stand by my anvil, but it won't touch the work." } },
       choices = {
-        { text = "Good. Honest work should come from honest hands.", next = "BACK", reply = "Always have, and I'm too old to change now. Hand me your blade.", fx = { align = { honor = 1 } } },
+        { text = "Good. Honest work should come from honest hands.", next = "BACK", reply = "I always have. I'm too old to change now. Hand me your blade.", fx = { align = { honor = 1 } } },
         { text = "My spirits could do it faster. Your pride slows you down.", next = "BACK", reply = "Faster, maybe, but I'll still be here mending whatever your spirits break, and charging you for it.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -106,7 +106,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I don't, because the Defias carry knives just like yours, and I'd sooner not learn I've put an edge on one that ended up in a farmer. A smith can't choose who buys from him, but he can choose what he listens to." } },
       choices = {
-        { text = "My blades won't touch an honest farmer, Argus.", next = "BACK", reply = "I'll take you at your word, and I'll put a good edge on it. Mind you keep it that way.", fx = { align = { honor = 1 } } },
+        { text = "My blades won't touch an honest farmer, Argus.", next = "BACK", reply = "I'll take you at your word, and I'll put a good edge on it. See that it stays true.", fx = { align = { honor = 1 } } },
         { text = "A blade's a blade, and who it cuts is my business.", next = "BACK", reply = "Fair enough. I'll sharpen it and not ask, and if the Marshal ever comes asking, I'll not have heard a thing.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -1511,7 +1511,7 @@ P:NPC {
     },
     e3_letters2 = {
       lines = {
-        { id = "e3_letters2_l0", text = "Always, and I tell them what's new in the valley, which is mostly kobolds and weather. A recruit far from home wants to hear that the place he left is still there, even if the news is dull." },
+        { id = "e3_letters2_l0", text = "Every week without fail. I tell them what's new in the valley, which is mostly kobolds and weather. A recruit far from home wants to hear that the place he left is still there, even if the news is dull." },
       },
       choices = {
         { text = "That's a kindness. Something else.", next = "BACK" },

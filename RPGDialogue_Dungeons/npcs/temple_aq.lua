@@ -21,7 +21,7 @@ P:NPC {
   greetings = {
     { id = "g_default", text = "Mortal. You stand where few of the young races have stood and lived. Time has bent strangely to bring you here." },
     { id = "g_cthun", when = { killed = { name = "C'Thun", min = 1 } }, text = "The Old God's eye is closed. I felt the tremor in the timeways when it happened, and I confess I did not think I would live to feel it." },
-    { id = "g_back", when = { metBefore = true }, text = "You return. The sands have not yet claimed you, and I am glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "You return. The sands have not yet claimed you, and I count that a good omen." },
   },
 
   notice = {
@@ -412,7 +412,7 @@ P:NPC {
       },
     },
     dream = {
-      lines = { { id = "dr_default", text = "She does, and she would be glad to know the dreamers have not forgotten her. Keep your own dreams clean while you walk these halls, because the thing below whispers into sleep as easily as into waking." } },
+      lines = { { id = "dr_default", text = "The Green Dragon watches still, and she would be glad to know the dreamers have not forgotten her. Keep your own dreams clean while you walk these halls, because the thing below whispers into sleep as easily as into waking." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     friends = {

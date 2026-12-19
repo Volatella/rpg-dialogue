@@ -488,7 +488,7 @@ P:Pool {
         { id = "p_mann", when = { npcNamed = MANN }, text = "You hold me, warlock, and I hate you for it, and I respect you for it, and one day both will be finished." },
         { id = "p_inf", when = { npcNamed = INF }, text = "*You meet the infernal's eyes, and it is like looking into a forge. After a long moment it lowers its head, a fraction, and the ground under it hisses and cracks.*" },
         { id = "p_hound", when = { npcNamed = HOUND }, text = "*The hound holds your gaze for a long breath, then drops its head and whines, and its tendrils curl back over its skull, though its claws stay dug in the dirt.*" },
-        { id = "p_high", when = talk { minLevel = 58 }, text = "Yes, and I'll admit it gives me pause. Your grip is iron, and I can feel the Nether bending to your voice; few have held one like me so well, or so long." },
+        { id = "p_high", when = talk { minLevel = 58 }, text = "I know exactly who. I'll admit it gives me pause. Your grip is iron, and I can feel the Nether bending to your voice; few have held one like me so well, or so long." },
         { id = "p_low", when = talk { maxLevel = 44 }, text = "Who holds me? Frankly, I'm embarrassed for us both. You barely knew the words to the spell, and I can feel you still checking the book." },
       },
       choices = {

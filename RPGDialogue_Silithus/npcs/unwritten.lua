@@ -328,7 +328,7 @@ P:NPC {
       choices = { { text = "I'll keep an eye out. Something else.", next = "BACK" } },
     },
     warlock = {
-      lines = { { id = "wa_default", text = "It could, and that is precisely why the Society would prefer to learn its uses before your sort does. No offence intended, warlock, though I suspect you're accustomed to taking it." } },
+      lines = { { id = "wa_default", text = "That is precisely why the Society would prefer to learn its uses before your sort does. No offence intended, warlock, though I suspect you're accustomed to taking it." } },
       choices = { { text = "None taken. Something else.", next = "BACK" } },
     },
     y_life = {
@@ -413,7 +413,7 @@ P:NPC {
       lines = { { id = "z_default", text = "Bad, but steady. The silithid come out of the ground like water from a cracked pipe, and we plug the holes as fast as we can." } },
       choices = {
         { text = "We'll push them back.", next = "BACK", reply = "Good. See that we do, soldier.", fx = { align = { order = 1 } } },
-        { text = "This war can't be won by holding.", next = "BACK", reply = "Maybe not, but it can be lost by not holding.", fx = { align = { order = -1 } } },
+        { text = "This war can't be won by holding.", next = "BACK", reply = "It can be lost by not holding.", fx = { align = { order = -1 } } },
       },
     },
     human = {
@@ -765,7 +765,7 @@ P:NPC {
     gnomeregan = { { id = "tp_xgnomeregan", text = "I left before the worst, but I lost my workshop. This is my workshop now." } },
     colossus = { { id = "tp_xcolossus", text = "The Colossus of Ashi hums at night. I measure it, and someday I'll know why." } },
     sophia = { { id = "y_tp_sophia", text = "Sophia's the sensible one. Every expedition needs one, and ours is very good at it." } },
-    eazel = { { id = "y_tp_eazel", text = "Eazel's a Dark Iron, but he's the best stone reader I've ever met. Don't tell him I said so." } },
+    eazel = { { id = "y_tp_eazel", text = "Eazel's a Dark Iron, but he's the best stone reader I've ever met. And not a word of that to him." } },
     resonator = { { id = "y_tp_res", text = "My resonator is the finest instrument in Silithus! It only catches fire occasionally." } },
     _none = { { id = "tp_none", text = "No data on that! Bring me some and I'll take a look." } } },
 }
@@ -838,7 +838,7 @@ P:NPC {
       lines = { { id = "di_default", text = "I didn't fancy kneeling to a fire lord, so I walked away from the Mountain while I still had a beard to walk with. The colossi don't care who my grandfather was, and I like that about them." } },
       choices = {
         { text = "Then you chose well.", next = "BACK", reply = "Aye, I think so, most days.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Your clan should answer for its crimes.", next = "BACK", reply = "Perhaps, but not through me.", fx = { align = { order = 1 } } },
+        { text = "Your clan should answer for its crimes.", next = "BACK", reply = "Let it, but not through me.", fx = { align = { order = 1 } } },
       },
     },
     found = {
@@ -1103,7 +1103,7 @@ P:NPC {
       },
     },
     xrelic = {
-      lines = { { id = "xxrelic_d", text = "Some do, and some say we taint ourselves with qiraji craft. Fandral's people at the Hold mutter about it, but Arch Druid Staghelm is far away, and the war is here." } },
+      lines = { { id = "xxrelic_d", text = "Some. Others say we taint ourselves with qiraji craft. Fandral's people at the Hold mutter about it, but Arch Druid Staghelm is far away, and the war is here." } },
       choices = {
         { text = "What do you think?", next = "xthink" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1711,7 +1711,7 @@ P:NPC {
       },
     },
     horses = {
-      lines = { { id = "h2_default", text = "No, and neither do I. They can feel the hives under the sand, and so can I, if I'm honest." } },
+      lines = { { id = "h2_default", text = "Hate it, and so do I. They can feel the hives under the sand, and so can I, if I'm honest." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     home = {
@@ -1949,7 +1949,7 @@ P:NPC {
       },
       choices = {
         { text = "What kept the dragons away so long?", next = "x8_drag2" },
-        { text = "Dragons and druids together. That must have been a sight.", next = "BACK", reply = "It was, and I have never seen its like since, nor wished to need it again." },
+        { text = "Dragons and druids together. That must have been a sight.", next = "BACK", reply = "I have never seen its like since, nor wished to need it again." },
         { text = "That's enough of the war for now. Something else, Elder.", next = "BACK" },
       },
     },
@@ -2018,7 +2018,7 @@ P:NPC {
       lines = { { id = "w_default", text = "The qiraji and their swarms, in the War of the Shifting Sands. We sealed them behind a great wall and thought it would last forever. Nothing does." } },
       choices = {
         { text = "Then they must be destroyed this time.", next = "BACK", reply = "Yes. Do not stop halfway as we did.", fx = { align = { light = -1 } } },
-        { text = "Sealing them saved many lives back then.", next = "BACK", reply = "It did, and cost many. Both are true.", fx = { align = { light = 1 } } },
+        { text = "Sealing them saved many lives back then.", next = "BACK", reply = "And cost many. Both are true.", fx = { align = { light = 1 } } },
       },
     },
     festival = {
@@ -2556,7 +2556,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the soldiers like him?", next = "x8_capt2" },
-        { text = "Cleaning the whole squad's guns. That's a lesson that sticks.", next = "BACK", reply = "It sticks, aye, an' so does the grease under yer nails for a week." },
+        { text = "Cleaning the whole squad's guns. That's a lesson that sticks.", next = "BACK", reply = "It sticks, aye, an' so does the grease under yer nails for a fortnight." },
         { text = "I'll stay clear of her inspections. Something else.", next = "BACK" },
       },
     },

@@ -225,7 +225,7 @@ P:NPC {
       },
     },
     x7_taught2 = {
-      lines = { { id = "x7_taught2_l", text = "He is, and he is better at it than I am, which no teacher minds. I learned from Brave Dawneagle, who taught half the braves in Mulgore, and she made me walk this road a hundred times before I was allowed to stand on it." } },
+      lines = { { id = "x7_taught2_l", text = "He is better at it than I am, which no teacher minds. I learned from Brave Dawneagle, who taught half the braves in Mulgore, and she made me walk this road a hundred times before I was allowed to stand on it." } },
       choices = {
         { text = "A good teacher is remembered on every post.", next = "BACK", reply = "Dawneagle would snort at that, but she would be pleased." },
         { text = "I have another question for you, Lightninghorn.", next = "BACK" },
@@ -438,7 +438,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "I will answer as quietly as I can." },
-        { id = "h_again2", text = "The ancestors are patient, and so am I." },
+        { id = "h_again2", text = "The ancestors are patient, and they taught me to be." },
       },
       choices = {
         { text = "How do the tauren bury their dead?", next = "rites" },
@@ -667,7 +667,7 @@ P:NPC {
     },
     wait = {
       big = true,
-      lines = { { id = "w_default", text = "I would, and I have said so to the chief more than once. He tells me that a brave who leaves his post to hunt glory leaves a gap, and that the gap is what the enemy is waiting for." } },
+      lines = { { id = "w_default", text = "I have said so to the chief more than once. He tells me that a brave who leaves his post to hunt glory leaves a gap, and that the gap is what the enemy is waiting for." } },
       choices = {
         { text = "The chief is right. The post matters more.", next = "BACK", reply = "I know that he is, and I stand here because I know it. I only wish knowing it made the standing easier.", fx = { align = { order = 1 } } },
         { text = "Better to strike them first than to wait.", next = "BACK", reply = "My blood says the same, every single morning. Do not say it too loudly near the chief's tent.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -998,7 +998,7 @@ P:NPC {
     watch_dawneagle = {
       lines = { { id = "watch_dawneagle_d", text = "She is the steadiest of us, and she knew this land when there was no village here at all. When I first came to the watch, she told me that a brave who trusts nothing will soon trust nothing about himself, and I have been chewing on that ever since." } },
       choices = {
-        { text = "She sounds wise.", next = "BACK", reply = "She is, and she knows it, which is why I seldom tell her." },
+        { text = "She sounds wise.", next = "BACK", reply = "She knows it, too, which is why I seldom tell her." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1068,7 +1068,7 @@ P:NPC {
     third = "{name} met Brave Dawneagle, the longest-serving brave of Bloodhoof Village.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "An'she's light upon you, friend. Bloodhoof is glad of your return, and so am I." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "An'she's light upon you, friend. Bloodhoof is glad of your return, and I'm gladder than most." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "An'she's light upon you, {class}. Keep to the paths, and keep the peace in Bloodhoof." },
     { id = "g_default", text = "An'she's light upon you, {class}. You have found Bloodhoof Village, and you have found the one who has watched it longest." },
     { id = "g_back", when = { metBefore = true }, text = "I remember you, for I remember everyone who has walked through this village." },
@@ -1483,7 +1483,7 @@ P:NPC {
     },
     w7_swim3 = {
       lines = {
-        { id = "w7_swim3_l1", text = "He does, and I swim anyway. A brave must have one foolish thing she loves, or the watch becomes too heavy." },
+        { id = "w7_swim3_l1", text = "He does. I swim anyway. A brave must have one foolish thing she loves, or the watch becomes too heavy." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1609,7 +1609,7 @@ P:NPC {
       },
     },
     x7_test2 = {
-      lines = { { id = "x7_test2_l", text = "Yes, and tired is the right word; it was carrying something heavy, which is why the claws drag. You have good eyes, and with a few seasons of mud you would make a fair tracker." } },
+      lines = { { id = "x7_test2_l", text = "Tired is the right word; it was carrying something heavy, which is why the claws drag. You have good eyes, and with a few seasons of mud you would make a fair tracker." } },
       choices = {
         { text = "I had a good teacher just now.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
@@ -1655,7 +1655,7 @@ P:NPC {
     },
     w7_gnoll2 = {
       lines = {
-        { id = "w7_gnoll2_l1", text = "I can, and I tell Baine at once. The last time I saw full prints, there were fourteen gnolls in the brush by the west fields, and we were ready for them before they were ready for us." },
+        { id = "w7_gnoll2_l1", text = "When I see them, I tell Baine at once. The last time I saw full prints, there were fourteen gnolls in the brush by the west fields, and we were ready for them before they were ready for us." },
         { id = "w7_gnoll2_l2", when = { class = "HUNTER" }, text = "I can, and you could learn to as well. Look at the heel. A scared gnoll never puts its heel down; a bold one does. When you see heels, run for help, because they are not alone." },
       },
       choices = {
@@ -1849,7 +1849,7 @@ P:NPC {
     tracks = {
       lines = { { id = "tracks_d", text = "I have learned a little of it, {class}. The plainstriders leave three toes, the wolves leave four, and the gnolls leave the marks of their boots and of what they have dragged behind them, and I know them all by now." } },
       choices = {
-        { text = "You'd do well among the hunters.", next = "BACK", reply = "Perhaps, but I would miss the road. A watch is a hunter's patience without the kill." },
+        { text = "You'd do well among the hunters.", next = "BACK", reply = "The Earth Mother may agree. Still, I would miss the road. A watch is a hunter's patience without the kill." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2198,7 +2198,7 @@ P:NPC {
     run = {
       lines = { { id = "r_default", text = "When the village needs the chieftain to know something before nightfall, I run to Thunder Bluff. I have done it in less than half the time the walk should take, and I am prouder of that than of anything I have done with a spear." } },
       choices = {
-        { text = "Travel form would beat you there.", next = "BACK", when = { class = "DRUID" }, reply = "It would, and I have raced a druid to the lifts to prove it. I lost, but not by as much as he expected.", fx = { affinity = 1 } },
+        { text = "Travel form would beat you there.", next = "BACK", when = { class = "DRUID" }, reply = "I have raced a druid to the lifts to prove it. I lost, but not by as much as he expected.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

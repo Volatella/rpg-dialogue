@@ -79,7 +79,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "sven_yorgen" } } } },
     },
     curfew = {
-      lines = { { id = "cu_default", text = "No, but the worgen do, and they come out with the dark like it's a dinner bell. The council set the curfew after the Brightwood went quiet, and Councilman Millstipe asks me to read it twice a day as if repeating it makes the wolves listen." } },
+      lines = { { id = "cu_default", text = "The worgen do, and they come out with the dark like it's a dinner bell. The council set the curfew after the Brightwood went quiet, and Councilman Millstipe asks me to read it twice a day as if repeating it makes the wolves listen." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "worgen" } } } },
     },
 
@@ -301,7 +301,7 @@ P:NPC {
       },
     },
     vi_herble = {
-      lines = { { id = "vih_default", text = "He does, and at a price that would make a goblin blush. We're friends, of course, but I wouldn't buy a bolt from him without counting the threads first." } },
+      lines = { { id = "vih_default", text = "At a price that would make a goblin blush. We're friends, of course, but I wouldn't buy a bolt from him without counting the threads first." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
   },
@@ -367,7 +367,7 @@ P:NPC {
     },
     x6_ask = {
       lines = {
-        { id = "x6_ask_l0", text = "No, and I'll tell you why, since you've asked. I asked once, years back, and a man told me, and two weeks later the Watch carried a body past my corner, and I knew whose it was before they lifted the sheet." },
+        { id = "x6_ask_l0", text = "Not any more, and I'll tell you why, since you've asked. I asked once, years back, and a man told me, and two weeks later the Watch carried a body past my corner, and I knew whose it was before they lifted the sheet." },
       },
       choices = {
         { text = "Then you'd rather not know.", next = "x6_ask2" },

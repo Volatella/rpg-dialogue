@@ -947,7 +947,7 @@ P:NPC {
   topics = {
     mekkatorque = { { id = "yblanethergardeengineer4", text = "High Tinker Mekkatorque. He'll lead us home." } },
     gnomeregan = { { id = "tp_xgnomeregan", text = "Home. We'll get it back. I've a wrench with the trogg king's name on it." } },
-    dark_portal = { { id = "tp_xdark_portal", text = "A broken gate. I check the readings twice a day all the same." } },
+    dark_portal = { { id = "tp_xdark_portal", text = "A broken gate. I still check the readings twice a day." } },
     _none = { { id = "tp_none", text = "Not my field, I'm afraid. Try one of the advisors." } },
   },
 }

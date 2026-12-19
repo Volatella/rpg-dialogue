@@ -183,7 +183,7 @@ P:NPC {
     kaldorei = {
       lines = { { id = "kd_default", text = "As well they should, for we earned every word of it. Azshara's court thought itself above the world, and the world fell on our heads for it, so I will not quarrel with a kaldorei who keeps a long memory." } },
       choices = {
-        { text = "Your people paid for their pride.", next = "BACK", reply = "We did, and we are paying still. Look around you; this library is the bill.", fx = { align = { order = 1 } } },
+        { text = "Your people paid for their pride.", next = "BACK", reply = "We are paying still. Look around you; this library is the bill.", fx = { align = { order = 1 } } },
         { text = "Exile was a harsh price for curiosity.", next = "BACK", reply = "Kind of you to call it curiosity. Most of your people would not, and they would be right.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -266,7 +266,7 @@ P:NPC {
     },
     x6_outside3 = {
       lines = {
-        { id = "x6_outside3_l0", text = "Hmm. Then the forest has guests it did not invite, as I do. Guests leave, in time, or become soil. The forest is patient, and so am I." },
+        { id = "x6_outside3_l0", text = "Hmm. Then the forest has guests it did not invite, as I do. Guests leave, in time, or become soil. The forest is patient. I have learned to be more so." },
       },
       choices = {
         { text = "Patience, then. Let me ask something else.", next = "BACK" },
@@ -683,7 +683,7 @@ P:NPC {
   temper = { "dry", "patient" }, values = { "knowledge" },
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, you return, and quietly too. The books and I are both glad of you, outsider, which is rare praise." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Quietly, please; the books do not care for shouting, and neither do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. Quietly, please; the books do not care for shouting, and I care for it even less." },
     { id = "g_default", text = "Quietly, please. The books here are older than your kingdoms, and they do not care for shouting." } },
   start = "hello",
   nodes = {
@@ -734,7 +734,7 @@ P:NPC {
       },
     },
     w8_read2 = {
-      lines = { { id = "w8_read2_a", text = "Perhaps, and I find I do not mind the idea as much as I expected. A book unread is only paper and pride, and the Shen'dralar have had quite enough of both." } },
+      lines = { { id = "w8_read2_a", text = "Lonely, yes. I find I do not mind the idea as much as I expected. A book unread is only paper and pride, and the Shen'dralar have had quite enough of both." } },
       choices = {
         { text = "Then I'll read one, someday.", next = "BACK" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1403,7 +1403,7 @@ P:NPC {
     vendetta = {
       lines = { { id = "v_default", text = "Ogres killed my brother, and I hate every brute of them, Gordok's lot here and Omokk's followers in Blackrock Spire alike. Kill them, lots of them, and bring me the beads they wear around their necks." } },
       choices = {
-        { text = "Revenge won't bring your brother back.", next = "BACK", reply = "No, and I doubt I'll feel any better. Bring me the beads anyway.", fx = { align = { light = 1 } } },
+        { text = "Revenge won't bring your brother back.", next = "BACK", reply = "It won't. I doubt I'll feel any better. Bring me the beads anyway.", fx = { align = { light = 1 } } },
         { text = "Some debts are only paid in blood.", next = "BACK", reply = "Aye, and I'll be glad to see this one settled.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1547,7 +1547,7 @@ P:NPC {
       lines = { { id = "f2_default", text = "Wisdom, remembrance and the luck of the year to come. Each elder sees something different in those who visit, but every one of us asks only that you remember those who walked before you." } },
       choices = {
         { text = "The past should guide us.", next = "BACK", reply = "Yes. A tree without roots cannot stand against the wind.", fx = { align = { order = 1 } } },
-        { text = "I'd rather make my own path.", next = "BACK", reply = "Then make it well, and the ancestors will be proud of you all the same.", fx = { align = { order = -1 } } },
+        { text = "I'd rather make my own path.", next = "BACK", reply = "Then make it well, and the ancestors will still be proud of you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

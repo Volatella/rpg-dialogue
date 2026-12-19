@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "Power is for using. I'd bind one too.", next = "BACK", reply = "Then mind the circle, and your patience, because he'll test both every morning. If it goes wrong, I won't be the one sweeping up your ashes.", fx = { align = { light = -1 } } },
-        { text = "Some powers are best left uncalled.", next = "BACK", reply = "Some are, and I'll not argue with you. But the gorge's beasts need a firm hand, and mine is very good at it.", fx = { align = { light = 1 } } },
+        { text = "Some powers are best left uncalled.", next = "BACK", reply = "I'll not argue with you. But the gorge's beasts need a firm hand, and mine is very good at it.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

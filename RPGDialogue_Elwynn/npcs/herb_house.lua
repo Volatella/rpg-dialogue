@@ -93,7 +93,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "They can, and they do, though the Brothers at the Abbey don't like to talk about it. A draught of peacebloom and silverleaf eases a man who can't be saved, and I'll brew it for anyone who asks, because I've seen the alternative." } },
+      lines = { { id = "xapriest_default", text = "They do, though the Brothers at the Abbey don't like to talk about it. A draught of peacebloom and silverleaf eases a man who can't be saved, and I'll brew it for anyone who asks, because I've seen the alternative." } },
       choices = {
         { text = "Easing suffering is holy work, Mallory.", next = "BACK", reply = "I'd like to think so, though the Brothers wouldn't put it that way. Thank you for saying it, because I don't hear it often.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Death should come when it comes, not out of a bottle.", next = "BACK", reply = "It comes when it comes either way, and I've only ever made it gentler. You'll understand when you've sat with someone who wished it would hurry.", fx = { align = { light = -1 } } },
@@ -243,7 +243,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Picky ones, too, which I like in a customer. One of them asked me for something that grows only on graves, and I told him I don't gather in Duskwood and never will, and he went off looking disappointed." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and they're picky about it, which I like in a customer, though they usually leave their company outside. Your {pet} keeps leaning over my peacebloom, and two pots have wilted already, so I'd be grateful if it waited by the door." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Now and then, and they're picky about it, which I like in a customer, though they usually leave their company outside. Your {pet} keeps leaning over my peacebloom, and two pots have wilted already, so I'd be grateful if it waited by the door." },
       },
       choices = {
         { text = "You're right not to gather there, Pomeroy.", next = "BACK", reply = "Quite so, because I've no wish to be digging among the dead. The living grow plenty to keep me busy.", fx = { affinity = 1, align = { light = 1 } } },
@@ -277,7 +277,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Peacebloom and silverleaf and earthroot, which mend more than they harm, and that's all I'll put in the ground. The Defias pay well for nastier things, I'm told, but they'll have to dig them up somewhere else." } },
       choices = {
         { text = "Better you brew for mending than for poison. I respect that.", next = "BACK", reply = "It's good to hear that from someone in your line. I'd sooner keep my conscience than fill my purse.", fx = { align = { light = 1 } } },
-        { text = "Poison pays better, Pomeroy. You're leaving coin in the ground.", next = "BACK", reply = "It might, but I'd have to sleep next to it, and I sleep badly enough as it is. Let the Defias pay someone else.", fx = { align = { light = -1 } } },
+        { text = "Poison pays better, Pomeroy. You're leaving coin in the ground.", next = "BACK", reply = "Then let it stay there. I'd have to sleep next to the stuff, and I sleep badly enough as it is. Let the Defias pay someone else.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -304,7 +304,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The gate guards, mostly, and the farmers who can't afford the Abbey's healers. Mallory brews and I gather, and between us we keep a lot of people on their feet who'd otherwise be on their backs." } },
       choices = {
         { text = "That's service, Pomeroy, as true as any oath.", next = "BACK", reply = "That's a kind thing to say, and I'll tell Mallory you said it. He'll pretend not to be pleased.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They should pay the Abbey. Healing isn't free.", next = "BACK", reply = "They should, and the Abbey should take them, but neither's going to happen any time soon, so Mallory and I make do.", fx = { align = { light = -1 } } },
+        { text = "They should pay the Abbey. Healing isn't free.", next = "BACK", reply = "Aye, and the Abbey should take them, but neither's going to happen any time soon, so Mallory and I make do.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

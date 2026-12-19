@@ -1315,7 +1315,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you come. I will greet you as the festival asks, traveller, though I sense little peace in your heart today." },
     { id = "g_default", text = "Be welcome, traveller. Few come to these gates with peace in their hearts, so I am glad of the company." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Even here, in the shadow of Zul'Gurub, the Lunar Festival finds me, and Elune's light with it. Sit with me a moment, child, and remember the ones who came before you." },
-    { id = "g_back", when = { metBefore = true }, text = "You return to an old spirit's vigil. The moon remembers you, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "You return to an old spirit's vigil. The moon remembers you, and this old spirit does as well." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Starglade the Elder") }, text = "You carry the festival's blessing with you. Come, and I will give you what the ancestors give." },
   },
   notice = {
@@ -1344,7 +1344,7 @@ P:NPC {
     },
     w8_old2_g = {
       lines = {
-        { id = "w8_old2_dr", when = { class = "DRUID" }, text = "They would, and some of them do, in the groves where the old ways are kept. Carry this jungle's grief to Moonglade, druid, and let the Cenarion Circle know that the goblins' saws have reached even here." },
+        { id = "w8_old2_dr", when = { class = "DRUID" }, text = "Some of them do, in the groves where the old ways are kept. Carry this jungle's grief to Moonglade, druid, and let the Cenarion Circle know that the goblins' saws have reached even here." },
       },
       choices = {
         { text = "I'll carry your words, Elder.", next = "BACK" },
@@ -1406,7 +1406,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Starglade, and once I walked these lands before there were jungles or troll empires to fill them. Now, each year at the turning of the moon, my spirit returns to honour those who honour the old ways." } },
       again = {
         { id = "h_again", text = "I am in no hurry, for the night is long." },
-        { id = "h_again2", text = "Spirits have patience in plenty, young one, and so do I." },
+        { id = "h_again2", text = "Spirits have patience in plenty, young one, and I have nothing but time." },
       },
       choices = {
         { text = "What keeps you at the gates of Zul'Gurub?", next = "sg_gates" },
@@ -1589,7 +1589,7 @@ P:NPC {
     },
     d6_sea2_g = {
       lines = {
-        { id = "d6_sea2_tauren", when = { race = "Tauren" }, text = "They do, and the goblins sail on them as if the Earth Mother owed them the passage. I am glad one of the herd has come so far to see it, child, for in my day we would have thought the edge of the world was in the Barrens." },
+        { id = "d6_sea2_tauren", when = { race = "Tauren" }, text = "Deep and old, and the goblins sail on them as if the Earth Mother owed them the passage. I am glad one of the herd has come so far to see it, child, for in my day we would have thought the edge of the world was in the Barrens." },
       },
       choices = {
         { text = "Then I'm glad you came back to see it.", next = "BACK", fx = { affinity = 1 } },
@@ -2229,7 +2229,7 @@ P:NPC {
       lines = { { id = "w8_tok_a", text = "Little treasures, friend, a pet in a cage, a trinket that sparkles, the sort of thing a hero buys after a long fight to remind them they're more than a sword. The faire hands out the tokens, and Landro turns them into memories." } },
       choices = {
         { text = "How do you get the faire to work with you?", next = "w8_tok2" },
-        { text = "Overpriced trinkets for tired heroes.", next = "BACK", reply = "Overpriced, friend? Every trinket on this shelf came off a Darkmoon wagon, and the faire never sells cheap, so neither do I." },
+        { text = "Overpriced trinkets for tired heroes.", next = "BACK", reply = "Overpriced, friend? Every trinket on this shelf came off a Darkmoon wagon, and the faire never sells cheap, so why would I?" },
         { text = "A rogue appreciates a trinket that fits in a pocket.", next = "w8_tok2_g", when = { class = "ROGUE" } },
         { text = "Can we turn to something else, Landro?", next = "BACK" },
       },
@@ -2361,7 +2361,7 @@ P:NPC {
   },
   topics = {
     bloodsail = { { id = "ylandro_tp_bloodsail", text = "The Bloodsail Buccaneers don't pay their debts. I've learned to take payment up front." } },
-    steamwheedle = { { id = "ylandro_tp_steamwheedle", text = "The Steamwheedle Cartel runs Booty Bay. They don't ask questions, and neither do I." } },
+    steamwheedle = { { id = "ylandro_tp_steamwheedle", text = "The Steamwheedle Cartel runs Booty Bay. They don't ask questions, and I learned long ago not to either." } },
 
     booty_bay = { { id = "tp_xbooty_bay", text = "Best market in the world, if you know who to ask. Usually that's me." } },
     goblins = { { id = "tp_xgoblins", text = "We're a practical people. Steamwheedle keeps the ports open and the deals flowing." } },

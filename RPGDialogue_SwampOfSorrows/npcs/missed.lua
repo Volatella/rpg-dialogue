@@ -50,7 +50,7 @@ P:NPC {
     },
     tha_zuul3 = {
       lines = {
-        { id = "tha_zuul3_1", text = "He does, and he treats the human better than the humans treated him, which shames me when I want to shout at Marksen. I try to learn from it, though my fists do not always listen." },
+        { id = "tha_zuul3_1", text = "More than anyone, and he treats the human better than the humans treated him, which shames me when I want to shout at Marksen. I try to learn from it, though my fists do not always listen." },
       },
       choices = {
         { text = "That's a hard lesson to learn. Something else.", next = "BACK" },
@@ -81,7 +81,7 @@ P:NPC {
         { id = "h_again2", text = "My eyes stay on the human, but my ears are yours." },
       },
       choices = {
-        { text = "The prisoner must wait for the Commander's questioner, as ordered.", next = "BACK", reply = "Yes, and that is why I stand here in the mud instead of doing it myself.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The prisoner must wait for the Commander's questioner, as ordered.", next = "BACK", reply = "That is why I stand here in the mud instead of doing it myself.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Don't wait for a questioner. Make the human talk now.", next = "BACK", reply = "No. The Commander said wait, and a grunt who forgets his orders is no grunt at all.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Who is the prisoner?", next = "prisoner" },
         { text = "You sound tired of guard duty.", next = "duty" },
@@ -289,7 +289,7 @@ P:NPC {
       choices = { { text = "Patience is its own weapon. Something else.", next = "BACK" } },
     },
     tharlak = {
-      lines = { { id = "t_default", text = "He does, and it is well that he does. The human fears his voice and forgets my eyes, and so he is guarded twice by grunts who seem to him only one loud orc and one stone." } },
+      lines = { { id = "t_default", text = "It is well that he does. The human fears his voice and forgets my eyes, and so he is guarded twice by grunts who seem to him only one loud orc and one stone." } },
       choices = { { text = "A good pairing. Something else.", next = "BACK" } },
     },
     learned = {

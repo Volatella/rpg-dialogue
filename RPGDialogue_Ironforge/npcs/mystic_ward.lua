@@ -129,7 +129,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pray for an easy winter, High Priest.", next = "BACK", reply = "Bless ye for it. Every dwarf in Dun Morogh says that prayer twice a night, an' the wolves still come down from the hills.", fx = { align = { light = 1 } } },
-        { text = "Prayers won't fill a wolf's belly. Hunters will.", next = "BACK", reply = "No, but they'll keep the hunters warm while they fill it, an' I'll keep prayin' for both, if it's all the same tae ye.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't fill a wolf's belly. Hunters will.", next = "BACK", reply = "They'll keep the hunters warm, though, while they fill it, an' I'll keep prayin' for both, if it's all the same tae ye.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -301,7 +301,7 @@ P:NPC {
         { text = "Does the Light answer everyone, or only the faithful?", next = "opn_light" },
         { text = "I'd guess dwarves pray differently from humans.", next = "came_diff" },
         { text = "Who sends the young priests on, after you?", next = "came_send" },
-        { text = "The mountain was fine before the Light came.", next = "BACK", reply = "Maybe it was. The mountain's old an' wise, but I'd like tae think it's glad o' the company all the same.", fx = { align = { light = -1 }, affinity = -1 } },
+        { text = "The mountain was fine before the Light came.", next = "BACK", reply = "Maybe it was. The mountain's old an' wise, but I'd like tae think it's glad o' the company now.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "It's good that it found its way here.", next = "BACK", reply = "I thank the Light for it every mornin'. The mountain was a colder place before the Silver Hand came home.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
@@ -536,7 +536,7 @@ P:NPC {
     admire = {
       success = {
         { id = "s1", text = "Ach, ye'll make an old priest blush, an' at my age that's a fair piece o' work. Thank ye kindly, for it's good tae hear the Hall's doin' somethin' right." },
-        { id = "s2", text = "That's a generous thing tae say, an' I'll carry it round the Hall wi' me for a lap or two. The Light's fond o' a kind tongue, an' so am I." },
+        { id = "s2", text = "That's a generous thing tae say, an' I'll carry it round the Hall wi' me for a lap or two. The Light's fond o' a kind tongue, an' I'm no' far behind it." },
       },
       fail = {
         { id = "f1", text = "That's kindly meant, I'm sure, but I've heard a great many confessions, an' I know when someone's sweetenin' the pot. Tell me what's truly on yer mind." },
@@ -641,7 +641,7 @@ P:NPC {
       { id = "gv_wr", when = { grudge = { worst = "wronged" } }, text = "Ye spoke harshly tae an old priest in his own hall. I forgive easily, but I'm still workin' on that one." },
     },
     amends = {
-      { id = "am_1", text = "Do a kindness for someone who cannae repay it. That's how the Light measures a soul, an' so do I." },
+      { id = "am_1", text = "Do a kindness for someone who cannae repay it. That's how the Light measures a soul, an' it's the only measure I trust." },
       { id = "am_val", when = { grudge = "values" }, text = "Spend an afternoon in the infirmary helpin' the gnomes. Ye'll learn more about the Light there than in any sermon o' mine." },
     },
     spite = {
@@ -784,7 +784,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" },
           text = "A mage come tae a priest? I'll warn ye as I warn everyone: the arcane can lead a soul away from the Light if ye let it." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "I've buried priests who thought they could reason wi' a demon an' its master. Ask yer question, then take that stink back down tae the Forlorn Cavern where it belongs." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "I'll answer ye, an' I'll no' pretend I'm glad tae, but ye've no' brought anythin' foul through that door yet. Keep it that way." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "I'll answer ye, an' I'll no' pretend I'm glad tae, but ye've no' brought anythin' foul through that door yet. See that it stays so." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" },
           text = "I'll no' turn ye away, for the Light turns nobody away, but I can see the shadow on ye, an' I'll tell ye plainly ye've already taken the first step down the road I warn folk about." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Ye've a shield on yer arm. Don't turn yer back on the Light, for it'll stand beside ye in the shield wall when nothin' else will." },
@@ -2183,7 +2183,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Considerably, since yours was given to you and mine had to be calculated. I don't mean that as an insult, only as a fact, and facts are rarely polite." } },
       choices = {
         { text = "What is earned through study deserves respect.", next = "BACK", reply = "Graciously said, and I'll grant that yours deserves respect too, even if I find the method maddeningly imprecise.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Calculation isn't wisdom. The wild teaches what books cannot.", next = "BACK", reply = "Perhaps not, but it has the advantage of being repeatable, which the wild has never once managed in my presence.", fx = { align = { order = -1 } } },
+        { text = "Calculation isn't wisdom. The wild teaches what books cannot.", next = "BACK", reply = "Wisdom it may not be. It has the advantage of being repeatable, which the wild has never once managed in my presence.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2199,8 +2199,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "It could, and it would arrive on the other side in a temper that would take a week to settle. I once had a ram come through with a student, and the ram has not forgiven either of us." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It could, and it would arrive on the other side in a temper that would take a week to settle. Your {pet} looks as though it would bite the first thing it saw over there, which is precisely why I'd rather it walked." },
+        { id = "xhuntcl_default", text = "Oh, it would arrive on the other side in a temper that would take a week to settle. I once had a ram come through with a student, and the ram has not forgiven either of us." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "In theory. It would arrive on the other side in a temper that would take a week to settle. Your {pet} looks as though it would bite the first thing it saw over there, which is precisely why I'd rather it walked." },
       },
       choices = {
         { text = "Then my beast and I will walk, thank you.", next = "BACK", reply = "A sound decision. The ram I mentioned would agree, though he's never forgiven anyone for anything, so his opinion carries little weight.", fx = { align = { order = 1 } } },
@@ -2239,7 +2239,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "No, and I've never understood why, because a paladin who could open a portal to the front lines would be worth a company of foot soldiers. They say it's not their way, and I say they've never tried, and we've left it there." } },
+      lines = { { id = "xapala_default", text = "Never once, and I've never understood why, because a paladin who could open a portal to the front lines would be worth a company of foot soldiers. They say it's not their way, and I say they've never tried, and we've left it there." } },
       choices = {
         { text = "A paladin walks to the battle. That's part of the oath.", next = "BACK", reply = "So they tell me. I'd still teach one if they asked; the front lines would thank them for arriving on time.", fx = { align = { order = 1 } } },
         { text = "Any tool that saves lives is worth learning, Milstaff.", next = "BACK", reply = "At last, a paladin with sense! I'll gladly teach you the theory, though I can't promise you'll grasp it.", fx = { align = { order = -1 } } },
@@ -2294,7 +2294,7 @@ P:NPC {
       },
       choices = {
         { text = "Magic like that should have rules and limits.", next = "BACK", reply = "Indeed it should, and the rules are very strict, which is why I'm so particular about who I teach them to.", fx = { align = { order = 1 } } },
-        { text = "Magic should go as far as the mind can take it.", next = "BACK", reply = "It should, and it does, for those with the mind for it, which is precisely why I keep the tower door locked.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Magic should go as far as the mind can take it.", next = "BACK", reply = "So it does, for those with the mind for it, which is precisely why I keep the tower door locked.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Fair. I was imagining it wrong.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
       },
     },

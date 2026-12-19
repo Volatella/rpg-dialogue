@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_prejlock2", when = { prejudiced = true }, text = "What you are is no secret to me, nor to the Council. Speak plainly, and be gone before the elders hear you are here." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You have kept the Council's peace and kept your creature quiet, and I can't fault you for it. I still remember Tortheldrin, but I no longer see him when I look at you." },
     { id = "g_winds", text = "Winds be with you." },
-    { id = "g_stranger", when = { ["not"] = { race = "Skyborne" } }, text = "A guest, and we have few. Winds be with you all the same." },
+    { id = "g_stranger", when = { ["not"] = { race = "Skyborne" } }, text = "A guest, and we have few. Still, winds be with you." },
     { id = "g_back", when = { metBefore = true, race = "Skyborne" }, text = "Returned, child? The Council can spare me a moment, barely." },
     { id = "g_away", when = { away = 14 }, text = "You've been gone {away}, and the Council has argued about nearly everything in that time, though I'll spare you most of it. Winds be with you, and welcome back to Valanaar." },
     { id = "g_away_long", when = { away = 60 }, text = "I had begun to wonder whether the winds had carried you off for good, after {away}. I'm glad they didn't, and I'll say so plainly." },
@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep the orders apart, then. Both of them.", next = "BACK", reply = "Both of them, yes, and you'll earn no thanks from either. That's how I'll know you're doing it right.", fx = { opinion = { zep_orders = "neutral" }, align = { order = 1 }, affinity = 2 } },
-        { text = "I'll pick a side. Standing between gets you cut.", next = "BACK", reply = "Often, but standing between is the only thing keeping this isle in one piece. Think on it, child.", fx = { opinion = { zep_orders = "take_side" }, align = { order = -1 } } },
+        { text = "I'll pick a side. Standing between gets you cut.", next = "BACK", reply = "Often enough. Still, standing between is the only thing keeping this isle in one piece. Think on it, child.", fx = { opinion = { zep_orders = "take_side" }, align = { order = -1 } } },
         { text = "Tell me about the Peacekeepers.", next = "peacekeepers" },
       },
     },
@@ -219,7 +219,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we have time.", next = "BACK", reply = "We have, I think, though the Council spent the last such season arguing over who should keep the minutes. Use it well, child.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Then we should be ready.", next = "BACK", reply = "Yes, and that is the half nobody heard. I'm glad someone did.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then we should be ready.", next = "BACK", reply = "That is the half nobody heard. I'm glad someone did.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Who stood with us against the Al'Aketh?", next = "allies" },
       },
     },

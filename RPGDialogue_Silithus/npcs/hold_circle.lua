@@ -254,7 +254,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Check every cultist's pockets. You'd be amazed what crazy people write down." } },
     twilights_hammer = { { id = "tp_hammer", text = "Crazies with a plan, which is the worst kind of crazies.", next = "crazies" } },
     abyssal_council = { { id = "tp_council", text = "Elementals with titles. Ask Aurel Goldleaf; she's the one who figured out how to knock on their door." } },
-    cairne = { { id = "tp_cairne", text = "Cairne would enjoy hunting these crazies, I think, the way he enjoys any good hunt. He would not like the smell, and neither do I." } },
+    cairne = { { id = "tp_cairne", text = "Cairne would enjoy hunting these crazies, I think, the way he enjoys any good hunt. He would not like the smell, and I like it even less." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "The bugs come up out of the hives in waves, and the crazies dance around them like it's a festival. One day the bugs will eat the crazies, and I will laugh." } },
     ortell = { { id = "tp_ortell", text = "The hermit in the hills used to be a crazy, and now he's a nervous man in a cave. I trust him more than the crazies, but less than my own boots." } },
     earth_mother = { { id = "tp_earth_mother", text = "The Earth Mother is angry with this desert, and I don't blame her. I'd be angry too if crazies danced on my back all day." } },
@@ -361,7 +361,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Softly, and without demands, as you would speak to an elder at the fire. The land of Silithus has many stories, and most of them are sad, so listen more than you speak." } },
       choices = {
         { text = "I'll listen with respect.", next = "BACK", reply = "Then they will speak to you. Some of what the sand has kept is very old, and some of it is still angry.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The arcane doesn't need the spirits' permission.", next = "BACK", reply = "Perhaps not, but the spirits will remember you as one more voice that did not ask, and they are tired of such voices.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "The arcane doesn't need the spirits' permission.", next = "BACK", reply = "The spirits will remember you as one more voice that did not ask, and they are tired of such voices.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll keep that in mind.", next = "BACK" },
       },
     },

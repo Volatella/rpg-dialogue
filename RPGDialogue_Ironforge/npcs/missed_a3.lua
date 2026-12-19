@@ -64,7 +64,7 @@ P:NPC {
       },
     },
     gw_gi_old = {
-      lines = { { id = "gw_gi_old_l", text = "Aye, that's it exactly! A carved thing has hours in it, and a wee bit o' the carver, and Greatfather Winter never needed a price tag. Ye've the right of it, and ye can tell the goblins I said so." } },
+      lines = { { id = "gw_gi_old_l", text = "Aye, that's it exactly! A carved thing has hours in it, and a wee bit o' the carver, and Greatfather Winter never needed a price tag. Ye've the right of it, and ye can tell the goblins that from me." } },
       choices = {
         { text = "I'll tell them, if they'll listen.", next = "BACK", reply = "They'll nae listen, but tell them anyway. It'll do my heart good.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -930,7 +930,7 @@ P:NPC {
       lines = { { id = "t_default", text = "I've turned it over, on slow days. I know most of who buys from me, and I know they serve Ironforge in ways the heralds dinnae cry, so I sleep sound enough." } },
       choices = {
         { text = "A smith answers for what his steel does.", next = "BACK", reply = "Aye, he does, and if I ever sell to the wrong hand, I'll answer for it. I've been careful nae to, so far.", fx = { align = { honor = 1 } } },
-        { text = "Steel is steel. The buyer's business is his own.", next = "BACK", reply = "That's the cavern's creed, right enough, and it keeps the shop open. I'd nae lean on it too hard, all the same.", fx = { align = { honor = -1 } } },
+        { text = "Steel is steel. The buyer's business is his own.", next = "BACK", reply = "That's the cavern's creed, right enough, and it keeps the shop open. I'd nae lean on it too hard, mind.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

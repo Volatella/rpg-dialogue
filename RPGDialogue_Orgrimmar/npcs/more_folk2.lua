@@ -134,7 +134,7 @@ P:NPC {
     },
     troll = {
       lines = {
-        { id = "troll_default", text = "They did, and I've wanted to ask one of you something for years. A Darkspear fell on my left at Hyjal, and I never learned his name. How does your tribe speak of those who died with nobody near who knew them?" },
+        { id = "troll_default", text = "Then let me ask something I've wanted to ask one of you for years. A Darkspear fell on my left at Hyjal, and I never learned his name. How does your tribe speak of those who died with nobody near who knew them?" },
       },
       choices = {
         { text = "We say \"the one who stood,\" and the spirits know the rest.", next = "BACK", reply = "\"The one who stood.\" That's better than anything I had. Thank you; I'll use it.", fx = { affinity = 2 } },
@@ -447,7 +447,7 @@ P:NPC {
     },
     cheat = {
       lines = {
-        { id = "cheat_default", text = "Often, and seldom well. They bid on their own goods to push the price, or list sand in a sealed flask. The cleverest was a seller who put up forged documents with a seal on them good enough to fool a grunt." },
+        { id = "cheat_default", text = "Every week, and seldom well. They bid on their own goods to push the price, or list sand in a sealed flask. The cleverest was a seller who put up forged documents with a seal on them good enough to fool a grunt." },
       },
       choices = {
         { text = "What gave the forgery away?", next = "cheat2" },
@@ -652,7 +652,7 @@ P:NPC {
     isles3 = {
       big = true,
       lines = {
-        { id = "isles3_default", text = "We do, and we have paid in blood at every battle since. Some of de young ones say de debt be paid, mon, and dat we should take back de isles and be our own people again, and leave de orcs to deir red rocks. I hear dem out, because I was young once." },
+        { id = "isles3_default", text = "Paid in blood, mon, at every battle since. Some of de young ones say de debt be paid, mon, and dat we should take back de isles and be our own people again, and leave de orcs to deir red rocks. I hear dem out, because I was young once." },
       },
       choices = {
         { text = "A debt like that is never done. Stand with the Horde.", next = "BACK", reply = "Dat be what Vol'jin says, and what my mother died believin'. I weave for both peoples, and I will till my hands stop.", fx = { align = { order = 1 } } },
@@ -741,7 +741,7 @@ P:NPC {
       lines = { { id = "su_best_l", text = "Borgosh, who buys the best of everything and pays without blinking. Kelgruk buys the most, because he forges more plain axes in a week than Borgosh does in a season." } },
       choices = {
         { text = "And the worst customers?", next = "su_best2" },
-        { text = "Borgosh must spend a fortune.", next = "BACK", reply = "He does, and every copper of it comes back to him in good steel." },
+        { text = "Borgosh must spend a fortune.", next = "BACK", reply = "A small fortune, aye, and every copper of it comes back to him in good steel." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1332,7 +1332,7 @@ P:NPC {
     },
     supper2 = {
       lines = {
-        { id = "supper2_default", text = "I did, and not from courage. I had made too much. A whole pot of island stew, mon, and it would not keep. So I carried it over to a fire of orc grunts and set it down and said, \"Eat or do not.\" Dey looked at it a long time." },
+        { id = "supper2_default", text = "Me, mon, and not from courage. I had made too much. A whole pot of island stew, mon, and it would not keep. So I carried it over to a fire of orc grunts and set it down and said, \"Eat or do not.\" Dey looked at it a long time." },
       },
       choices = {
         { text = "Did they eat it?", next = "supper3" },
@@ -1477,7 +1477,7 @@ P:NPC {
     },
     price = {
       lines = {
-        { id = "price_default", text = "He does, and he enjoys it, and I have stopped trying to cure him. I name what a thing is worth and I do not move from it. A grunt with three silver should pay what a captain pays. If I bent for the one who argued best, I would be cheating the one who was too proud to ask." },
+        { id = "price_default", text = "Morgum enjoys it, and I have stopped trying to cure him. I name what a thing is worth and I do not move from it. A grunt with three silver should pay what a captain pays. If I bent for the one who argued best, I would be cheating the one who was too proud to ask." },
       },
       choices = {
         { text = "That's a hard line to hold in a market.", next = "price2" },
@@ -1666,7 +1666,7 @@ P:NPC {
     },
     ask = {
       lines = {
-        { id = "ask_default", text = "I don't, and it's a rule I made for my own sake. If I knew, I'd have to decide whether to sell, and then I'd be a judge and not a merchant. So I watch how they test the point, and I know anyway, and I say nothing." },
+        { id = "ask_default", text = "Not once. It's a rule I made for my own sake. If I knew, I'd have to decide whether to sell, and then I'd be a judge and not a merchant. So I watch how they test the point, and I know anyway, and I say nothing." },
       },
       choices = {
         { text = "What can you tell from how they test it?", next = "ask2" },
@@ -1685,7 +1685,7 @@ P:NPC {
     ask3 = {
       big = true,
       lines = {
-        { id = "ask3_default", text = "I have, and most of them were the Hand's, doing the Warchief's work. Once it was a young orc with shaking fingers and no training at all, who wanted the narrowest thing I had. I sold it. I've never learned what he did with it, and I listen for it still." },
+        { id = "ask3_default", text = "More than once. Most of them were the Hand's, doing the Warchief's work. Once it was a young orc with shaking fingers and no training at all, who wanted the narrowest thing I had. I sold it. I've never learned what he did with it, and I listen for it still." },
       },
       choices = {
         { text = "You should have refused him. You knew what he meant.", next = "BACK", reply = "I knew, and I've told myself since that he'd have found another seller. It's true, and it's never once been a comfort to me.", fx = { align = { light = 1 } } },
@@ -1772,7 +1772,7 @@ P:NPC {
       choices = { { text = "Patience again, then.", next = "BACK" }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     kt_muragus = {
-      lines = { { id = "kt_muragus_l", text = "He does, and I'm grateful for it. Muragus can talk a warlock into a staff he doesn't need, and I'd be lost without him on the busy days, though I wish he'd lower his voice now and then." } },
+      lines = { { id = "kt_muragus_l", text = "Thank the ancestors. I'm grateful for it. Muragus can talk a warlock into a staff he doesn't need, and I'd be lost without him on the busy days, though I wish he'd lower his voice now and then." } },
       choices = {
         { text = "Do you two share the shop's earnings?", next = "kt_muragus2" },
         { text = "He's your voice, then.", next = "BACK", reply = "My voice and my hands, some days. I'd not trade him for any goblin." },
@@ -2380,7 +2380,7 @@ P:NPC {
     },
     shanti = {
       lines = {
-        { id = "shanti_default", text = "She does, and she feeds me. Every afternoon there's a melon rind or a split apple left on my counter, and she'll not hear of being paid. She says I look like an orc who eats only what he can hold in one hand. She's right, and I've stopped pretending otherwise." },
+        { id = "shanti_default", text = "Shan'ti feeds me, is what she does. Every afternoon there's a melon rind or a split apple left on my counter, and she'll not hear of being paid. She says I look like an orc who eats only what he can hold in one hand. She's right, and I've stopped pretending otherwise." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -2452,7 +2452,7 @@ P:NPC {
       choices = { { text = "Honest hands, at least.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     sm_trakgen = {
-      lines = { { id = "sm_trakgen_l", text = "He does, and he always will, and I've given up trying to change him. So I keep the accounts for both halves of the store, quietly, and I make sure his kindness never costs more than my side can cover." } },
+      lines = { { id = "sm_trakgen_l", text = "Always has, always will, and I've given up trying to change him. So I keep the accounts for both halves of the store, quietly, and I make sure his kindness never costs more than my side can cover." } },
       choices = {
         { text = "Does he know you do that?", next = "sm_trakgen2" },
         { text = "So you're his safety net.", next = "BACK", reply = "His net, his ledger and his memory, and he'd never say thank you for any of it." },
@@ -2524,7 +2524,7 @@ P:NPC {
     },
     trakgen2 = {
       lines = {
-        { id = "trakgen2_default", text = "A whole crate of my thread, in the first year, to a tailor who said she'd pay at the new moon. It was three new moons before we saw her again. Trak'gen said she had children to clothe. I said that I had rent to pay, and we didn't speak for a week." },
+        { id = "trakgen2_default", text = "A whole crate of my thread, in the first year, to a tailor who said she'd pay at the new moon. It was three new moons before we saw her again. Trak'gen said she had children to clothe. I said that I had rent to pay, and we didn't speak again until the next new moon." },
       },
       choices = {
         { text = "Did the tailor ever pay?", next = "trakgen3" },
@@ -2544,7 +2544,7 @@ P:NPC {
     },
     felika = {
       lines = {
-        { id = "felika_default", text = "She does, and I've nothing against her. Felika walks the Drag and the valley with a tray, and catches those who can't be troubled to come indoors. I get the ones who buy by the crate. She says nothing annoys her like a customer who buys one of a thing, and on that we're sisters." },
+        { id = "felika_default", text = "Let her. I've nothing against her. Felika walks the Drag and the valley with a tray, and catches those who can't be troubled to come indoors. I get the ones who buy by the crate. She says nothing annoys her like a customer who buys one of a thing, and on that we're sisters." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -2621,7 +2621,7 @@ P:NPC {
       choices = { { text = "Everyone needs a stool somewhere.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
     tg_gryshka = {
-      lines = { { id = "tg_gryshka_l", text = "She does, and I send mine to her, which keeps us both in business. Gryshka runs the inn as if every traveler were her own child home from the war, and she feeds them until they can't stand up." } },
+      lines = { { id = "tg_gryshka_l", text = "Every night. I send mine to her, which keeps us both in business. Gryshka runs the inn as if every traveler were her own child home from the war, and she feeds them until they can't stand up." } },
       choices = {
         { text = "She sounds like a fine innkeeper.", next = "tg_gryshka2" },
         { text = "So the two of you share customers.", next = "tg_gryshka2" },

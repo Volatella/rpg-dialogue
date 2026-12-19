@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good thing to leave behind. Tell me something else.", next = "BACK" },
-        { text = "Only ghouls will ever read it, Adon.", next = "BACK", reply = "Perhaps, but ghouls do not read, so the mark will keep until someone comes who can. I have a great deal of time to be hopeful in.", fx = { trait = { skeptical = 1 } } },
+        { text = "Only ghouls will ever read it, Adon.", next = "BACK", reply = "Ghouls do not read, so the mark will keep until someone comes who can. I have a great deal of time to be hopeful in.", fx = { trait = { skeptical = 1 } } },
       },
     },
     x3_ask = {

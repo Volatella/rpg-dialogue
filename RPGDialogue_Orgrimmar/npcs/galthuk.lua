@@ -340,7 +340,7 @@ P:NPC {
     },
     xtroll_loa = {
       lines = {
-        { id = "xl_default", text = "Ask one? I nearly did once, down in the Valley of Spirits, and then my nerve went and I bought a drink instead. Maybe you've a point, troll, but don't tell anyone I said so." },
+        { id = "xl_default", text = "Ask one? I nearly did once, down in the Valley of Spirits, and then my nerve went and I bought a drink instead. Maybe you've a point, troll, but if anyone asks, I never said it." },
       },
       choices = {
         { text = "Next time, I'll walk you down there myself.", next = "BACK", reply = "Would you? Then maybe I'll go, if you're there to keep my nerve up. Don't tell the other stallholders.", fx = { affinity = 2, align = { light = 1 } } },

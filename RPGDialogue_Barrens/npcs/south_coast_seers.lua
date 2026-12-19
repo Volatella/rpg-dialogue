@@ -45,7 +45,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more on your mind? The tide has time, and so do I." },
-        { id = "h_again2", text = "Speak freely. The sea is listening, and so am I." },
+        { id = "h_again2", text = "Speak freely. The sea is listening, and I listen with it." },
       },
       choices = {
         { text = "What does water teach a shaman?", next = "water" },
@@ -292,7 +292,7 @@ P:NPC {
       choices = { { text = "Let me take this another way, Mahren.", next = "BACK" } },
     },
     islen = {
-      lines = { { id = "mis_default", text = "She does, and she thinks I spend too much time with a spear in my hand and too little with my ears open. She may be right. Islen hears the water, I hear the wind, and between the two of us very little happens on this coast that we do not know." } },
+      lines = { { id = "mis_default", text = "Islen thinks I spend too much time with a spear in my hand and too little with my ears open. She may be right. Islen hears the water, I hear the wind, and between the two of us very little happens on this coast that we do not know." } },
       choices = {
         { text = "What does the wind tell you lately?", next = "islen2" },
         { text = "A hunter and a seer make good neighbours.", next = "BACK", reply = "We do. Islen listens to the sea and I listen to the wind, and little reaches this shore unheard." },
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "sl_default", text = "Makrura, the clawed ones that walk the bottom, and the murlocs who steal from every nest and net on this shore. Sharks come close on the warm days, and the turtles come up onto the sand to lay their eggs, and those I leave alone." } },
       choices = {
         { text = "Why leave the turtles?", next = "shallows2" },
-        { text = "Murlocs are a pest wherever there's water.", next = "BACK", reply = "They are, and I would gladly thin them, if they did not breed faster than I can throw." },
+        { text = "Murlocs are a pest wherever there's water.", next = "BACK", reply = "I would gladly thin them, if they did not breed faster than I can throw." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

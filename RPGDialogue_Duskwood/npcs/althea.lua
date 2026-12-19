@@ -88,7 +88,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_2 = {
-      lines = { { id = "op_dead_r2", text = "Maybe so, and I can't call it wrong, only harder on my watchers. Go and say it at Raven Hill, then, and see if the graves agree." } },
+      lines = { { id = "op_dead_r2", text = "I can't call it wrong, only harder on my watchers. Go and say it at Raven Hill, then, and see if the graves agree." } },
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_3 = {
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "The Night Watch could learn a thing or two from the Sentinels.", next = "BACK",
-          reply = "It could, and it is, because I've already stolen their patrol rotations from a report. The watchmen grumble, but they're alive to grumble.",
+          reply = "We're learning, because I've already stolen their patrol rotations from a report. The watchmen grumble, but they're alive to grumble.",
           fx = { align = { order = -1 }, opinion = { night_elves = "admire" } } },
         { text = "Darkshire needs its own people, not elves.", next = "BACK",
           reply = "Darkshire needs anyone who'll stand a night, and I don't care what shape their ears are. But I take your point, and I'll keep the lamps lit with what I have.",
@@ -192,7 +192,7 @@ P:NPC {
           reply = "Then I've a letter to write to a certain captain in Stormwind, and I'm going to enjoy every word of it.",
           fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Humans wouldn't understand our ways, Commander.", next = "BACK",
-          reply = "Maybe not, but I'd like to try, and you'll find most of us will if you give us longer than a sentence.",
+          reply = "I'd like to try, all the same, and you'll find most of us will if you give us longer than a sentence.",
           fx = { align = { honor = -1 } } },
         { text = "It matters a great deal to you, doesn't it?", next = "al_xnelf_2" },
       },
@@ -461,7 +461,7 @@ P:NPC {
         { id = "ek_default", text = "He's a politician, so he knows exactly what everyone thinks, and he writes the letters anyway. I respect that more than I'd ever tell him." },
       },
       choices = {
-        { text = "Your secret's safe.", next = "BACK", reply = "Good, because if he ever heard me say it, he'd never let me hear the end of it. Keep it that way.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your secret's safe.", next = "BACK", reply = "Good, because if he ever heard me say it, he'd never let me hear the end of it. See that it stays safe.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll make no promises; he might like to hear it.", next = "BACK", reply = "Don't you dare, unless you want to stand the dawn watch for a month. He's insufferable enough as it is.", fx = { align = { honor = -1 } } },
       },
     },
@@ -593,7 +593,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll give you that reason. Point me at Fel.", next = "BACK", reply = "Follow his dead, because where they walk thickest, he isn't far behind. Bring me word he's finished, and I'll stop staring.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Stare all you like. I don't answer to the Watch.", next = "BACK", reply = "You don't, and that's exactly why I'm watching you. In my town, strangers who don't answer to the Watch end up answering to me.", fx = { affinity = -2, align = { order = -1 } } },
+        { text = "Stare all you like. I don't answer to the Watch.", next = "BACK", reply = "That's exactly why I'm watching you. In my town, strangers who don't answer to the Watch end up answering to me.", fx = { affinity = -2, align = { order = -1 } } },
         { text = "Who was the stranger?", next = "warlock_stranger" },
       },
     },

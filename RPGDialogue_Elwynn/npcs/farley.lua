@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Longer than these walls have stood, friend. My grandfather poured for soldiers in the First War, and a shaman at my bar would have made him choke on his pipe." } },
       choices = {
         { text = "A family pride kept honest is something to be proud of, Farley.", next = "BACK", reply = "And I'll keep it that way as long as I'm pouring. Grandfather would've come round eventually.", fx = { align = { honor = 1 } } },
-        { text = "Old pride won't fill new mugs, Farley.", next = "BACK", reply = "No, but it keeps the mugs clean and the doors open. Have a drink and stop worrying about my pride.", fx = { align = { honor = -1 } } },
+        { text = "Old pride won't fill new mugs, Farley.", next = "BACK", reply = "Pride keeps the mugs clean and the doors open. Have a drink and stop worrying about my pride.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -134,7 +134,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "The peace of it, when the woodcutters aren't hacking away. The trees are friendly here, and the deer walk right up to the inn's back door some evenings." } },
       choices = {
-        { text = "The woodcutters ought to leave more trees.", next = "BACK", reply = "They should, and I've told them so, but they've orders from Stormwind. I keep the deer fed when I can.", fx = { align = { honor = -1 } } },
+        { text = "The woodcutters ought to leave more trees.", next = "BACK", reply = "I've told them so myself, but they've orders from Stormwind. I keep the deer fed when I can.", fx = { align = { honor = -1 } } },
         { text = "Stormwind needs the timber. That's honest work.", next = "BACK", reply = "Honest enough, and I'll not argue with it, but I'd still like a few trees left for the deer. Have a drink.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -627,7 +627,7 @@ P:NPC {
     grievance = {
       { id = "gv_1", text = "I've never turned anyone out of the Lion's Pride, friend, but you've tested that. I'd rather not say more." },
       { id = "gv_town", when = { grudge = "town" }, text = "Goldshire's a small town and it talks, and it's been talking about you. I keep a happy house, and you don't help." },
-      { id = "gv_tone", when = { grudge = "tone", tone = "blunt" }, text = "You snapped at my serving girls like they were in your road. My family's kept this inn for generations on kind words, and I'll keep it that way." },
+      { id = "gv_tone", when = { grudge = "tone", tone = "blunt" }, text = "You snapped at my serving girls like they were in your road. My family's kept this inn for generations on kind words, and I don't mean to stop now." },
     },
     amends = {
       { id = "am_1", text = "Buy a round for the room and mind your manners. Most of Goldshire forgives anyone who does both." },

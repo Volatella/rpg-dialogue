@@ -1097,7 +1097,7 @@ P:NPC {
         { id = "h_default", text = "I am Darkslayer Mordenthal. The apothecaries work, and I see that nothing living interrupts them, which in this forest means elves by day and worse things by night." },
       },
       again = {
-        { id = "h_again", text = "Be brief, for the dead do not wait and neither do I." },
+        { id = "h_again", text = "Be brief. The dead do not wait, and I have less patience than they." },
         { id = "h_again2", text = "Speak, then, and be brief about it." },
       },
       choices = {

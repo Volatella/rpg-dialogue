@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "Maybe some things don't need explaining.", next = "BACK", reply = "No, they don't, and I've stopped trying to make them. The hides know their business better than I do.", fx = { align = { order = -1 } } },
-        { text = "There's an explanation. You just haven't found it yet.", next = "BACK", reply = "Maybe, and you're welcome to sit on that rock overnight and find it. I'll be here with the kettle when you come back puzzled.", fx = { align = { order = 1 } } },
+        { text = "There's an explanation. You just haven't found it yet.", next = "BACK", reply = "Then you're welcome to sit on that rock overnight and find it. I'll be here with the kettle when you come back puzzled.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -159,7 +159,7 @@ P:NPC {
         { id = "gf_default", text = "My brother runs the shed now and writes twice a year, and both letters say the same thing: come home. I write back that I'm happy, and I am, mostly, though I'd give a lot for a loaf of Stormwind bread." },
       },
       choices = {
-        { text = "Family comes first. You should go back someday.", next = "BACK", reply = "Maybe I will, one day, when I've learned what this place has to teach. Don't tell my brother I said so.", fx = { align = { honor = 1 } } },
+        { text = "Family comes first. You should go back someday.", next = "BACK", reply = "Maybe I will, one day, when I've learned what this place has to teach. Not a word to my brother.", fx = { align = { honor = 1 } } },
         { text = "Your craft is your family now.", next = "BACK", reply = "Mostly, and the hides don't write letters asking me to come home. Still, I miss the bread.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -199,7 +199,7 @@ P:NPC {
       },
       choices = {
         { text = "They're in pain. Someone should listen.", next = "BACK", reply = "Someone should, and I'm glad it's you. Tell me what they say, if they say anything.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Furious is right. They need taming.", next = "BACK", reply = "Perhaps, but I've never tamed anything I didn't respect first. Go carefully with them.", fx = { align = { light = -1 } } },
+        { text = "Furious is right. They need taming.", next = "BACK", reply = "I've never tamed anything I didn't respect first. Go carefully with them.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

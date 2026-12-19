@@ -338,7 +338,7 @@ P:NPC {
       },
       choices = {
         { text = "And the ones who left?", next = "x6_families2" },
-        { text = "The Carevins seem to be everywhere.", next = "BACK", reply = "They do, and they're the ones who stayed. The rest have gone to Stormwind or Elwynn, with their houses nailed shut behind them." },
+        { text = "The Carevins seem to be everywhere.", next = "BACK", reply = "Them and their cousins, and they're the ones who stayed. The rest have gone to Stormwind or Elwynn, with their houses nailed shut behind them." },
       },
     },
     x6_families2 = {
@@ -586,7 +586,7 @@ P:NPC {
     },
     xdream = {
       lines = {
-        { id = "xxdream_0", text = "A sound like a lullaby, just under hearing. The night elves would know what it means. I only know I didn't sleep well for a week." },
+        { id = "xxdream_0", text = "A sound like a lullaby, just under hearing. The night elves would know what it means. I only know I didn't sleep well for days after." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -644,7 +644,7 @@ P:NPC {
     },
   },
   topics = {
-    twilight_grove = { { id = "tp_xtwilight_grove", text = "Pretty from afar. I keep it that way." } },
+    twilight_grove = { { id = "tp_xtwilight_grove", text = "Pretty from afar, and I keep my distance." } },
     night_elves = { { id = "tp_xnight_elves", text = "Quiet folk. They seem to know something about the grove we don't." } },
     background = { { id = "tp_bg", text = "Darkshire born, Watch sworn. Not much more to it than that." } },
     darkshire = { { id = "y_tp_ds", text = "Darkshire's grim and grey, but it's ours. The Watch keeps it standing." } },
@@ -878,7 +878,7 @@ P:NPC {
       choices = { { text = "Who made such a thing?", next = "maker" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     maker = {
-      lines = { { id = "m_default", text = "Some say a hermit named Abercrombie, out in a shack near the cemetery, though he seems a harmless old man. Commander Ebonlocke has her suspicions, and so do I." } },
+      lines = { { id = "m_default", text = "Some say a hermit named Abercrombie, out in a shack near the cemetery, though he seems a harmless old man. Commander Ebonlocke has her suspicions, and I share them." } },
       choices = { { text = "I'll look into it. Something else.", next = "BACK" } },
     },
     stop = {
@@ -998,7 +998,7 @@ P:NPC {
     },
     x6_eat2 = {
       lines = {
-        { id = "x6_eat2_l0", text = "He was, and he whistled the whole way up the road so we'd know it was him coming. Now when the road's quiet I find myself listening for that whistle, and it never comes, and I eat my cold bread." },
+        { id = "x6_eat2_l0", text = "The best of us. He whistled the whole way up the road so we'd know it was him coming. Now when the road's quiet I find myself listening for that whistle, and it never comes, and I eat my cold bread." },
       },
       choices = {
         { text = "Then whistle it yourself. For him.", next = "BACK", reply = "Maybe I will. Thayer will hate it, which is a point in its favour.", fx = { affinity = 1 } },
@@ -1754,7 +1754,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and nobody followed you, I see. Good. You are one of the few I'd trust to keep our little haunt quiet." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back once more. I'd hoped you'd forgotten the way here, but it seems the dead aren't the only ones who can't stay buried." },
-    { id = "g_default", text = "Quietly, now. Nobody is supposed to know we're here, and I'd like to keep it that way." },
+    { id = "g_default", text = "Quietly, now. Nobody is supposed to know we're here, and I would prefer it stayed so." },
     { id = "g_alliance", when = { faction = "Alliance" }, text = "You've wandered somewhere you shouldn't have, living one. Walk away, and we'll both pretend this never happened." },
     { id = "g_back", when = { metBefore = true }, text = "Back, are you? I hope nobody followed you." },
   },

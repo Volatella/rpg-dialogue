@@ -143,7 +143,7 @@ P:NPC {
     },
     e3_brianna = {
       lines = {
-        { id = "e3_brianna_l0", text = "She does, and she does it without once raising her voice, which is more than I can manage on a Friday. When a fisherman's had too many she just looks at him, and he puts the mug down, and I've stood there wondering what she knows that I don't." },
+        { id = "e3_brianna_l0", text = "Without once raising her voice, too, which is more than I can manage on a Friday. When a fisherman's had too many she just looks at him, and he puts the mug down, and I've stood there wondering what she knows that I don't." },
       },
       choices = {
         { text = "Has she ever had to call the watch?", next = "e3_brianna2" },
@@ -162,7 +162,7 @@ P:NPC {
   },
   topics = {
     rumors = { { id = "tp_x_rumors", text = "The fishermen say the murlocs have come further up the shore this month. They say it loudest around their fourth ale." } },
-    advice = { { id = "tp_x_advice", text = "If you drink at the inn, pay Wental as you go. He remembers, and so do I." } },
+    advice = { { id = "tp_x_advice", text = "If you drink at the inn, pay Wental as you go. He remembers, and so does the watch." } },
     background = { { id = "tp_bg", text = "Lakeshire born, and Lakeshire watch two years now. I'll not leave while the gnolls are here." } },
     redridge_gnolls = { { id = "tp_gn", text = "They come down from the hills at night. We've lost the north farms already." } },
     _none = { { id = "tp_none", text = "Can't say I know. Ask the Magistrate; he knows everything, or says he does." } },
@@ -180,7 +180,7 @@ P:NPC {
     third = "{name} met Guard Clarke, who patrols the streets of Lakeshire.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Evening, {class}. Lakeshire sleeps a bit easier with you back from the ridge, and so do I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Evening, {class}. Lakeshire sleeps a bit easier with you back from the ridge, and I'm one of them." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. I'd like to know where you're sleeping tonight, and I'll be keeping an eye on you until I do." },
     { id = "g_y1", when = { questActive = TODO_QUEST("Blackrock Menace") }, text = "So the Marshal's sent you against the Blackrock. Mind the ridge road, and come back by daylight if you can." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Evening, {class}. If you're lodging, the inn's that way; if you're not, I'd like to know where you're sleeping." },
@@ -466,7 +466,7 @@ P:NPC {
     },
     keys = {
       lines = {
-        { id = "keys_1", text = "I did, and I noticed that you told me, which is more interesting. A thief who admits to looking is either reformed or very sure of {g:himself|herself}, and I'll go on watching to learn which." },
+        { id = "keys_1", text = "I noticed that you told me, which is more interesting. A thief who admits to looking is either reformed or very sure of {g:himself|herself}, and I'll go on watching to learn which." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },
@@ -863,7 +863,7 @@ P:NPC {
       choices = {
         { text = "Do the priests here keep the town's spirits up?", next = "d6_help2_g", when = { class = "PRIEST" } },
         { text = "Do you think it'll ever come?", next = "d6_help2" },
-        { text = "Stormwind has a lot of towns to answer.", next = "BACK", reply = "It has, and every one of them thinks its letter ought to be answered first. Lakeshire's no different." },
+        { text = "Stormwind has a lot of towns to answer.", next = "BACK", reply = "Every one of them thinks its letter ought to be answered first. Lakeshire's no different." },
       },
     },
     d6_help2 = {
@@ -888,7 +888,7 @@ P:NPC {
       lines = { { id = "d6_night_a", text = "Murlocs, poaching the fishermen's lines along the south shore, and you can hear them splashing if the wind drops. Further off, on the ridges, there are gnoll fires, and I count them every night the way some men count sheep." } },
       choices = {
         { text = "How many fires, lately?", next = "d6_night2" },
-        { text = "Counting gnoll fires can't help you sleep.", next = "BACK", reply = "No, but not knowing would keep me up longer. A man sleeps better knowing the count." },
+        { text = "Counting gnoll fires can't help you sleep.", next = "BACK", reply = "Not knowing would keep me up longer. A man sleeps better knowing the count." },
         { text = "Let's leave the night be.", next = "BACK" },
       },
     },
@@ -1061,7 +1061,7 @@ P:NPC {
     },
     d6_runout2_g = {
       lines = {
-        { id = "d6_runout2_bs", when = { profession = "Blacksmithing" }, text = "Two sacks, and Verner Osgood's had his eye on both of them since Tuesday, so you'd best be quick and polite. I'll sell to whoever's at the counter first, and Verner's slow on the stairs, but don't tell him I said so." },
+        { id = "d6_runout2_bs", when = { profession = "Blacksmithing" }, text = "Two sacks, and Verner Osgood's had his eye on both of them since Tuesday, so you'd best be quick and polite. I'll sell to whoever's at the counter first, and Verner's slow on the stairs, but you didn't hear that from me." },
       },
       choices = {
         { text = "A town that mends its own coats. I like that.", next = "BACK" },
@@ -1256,7 +1256,7 @@ P:NPC {
       lines = { { id = "d6_mend_a", text = "A guard's cloak with an orc arrow still through it, which he wouldn't let me pull out because it was his luck. I sewed round it, and he wears it to this day with the fletching sticking out of his shoulder like a feather in a cap." } },
       choices = {
         { text = "Did his luck hold?", next = "d6_mend2" },
-        { text = "Soldiers keep strange charms.", next = "BACK", reply = "They do, and I've sewn most of them into something at one time or another." },
+        { text = "Soldiers keep strange charms.", next = "BACK", reply = "Strange ones. I've sewn most of them into something at one time or another." },
         { text = "On to other things.", next = "BACK" },
       },
     },
@@ -1599,7 +1599,7 @@ P:NPC {
       choices = {
         { text = "My beast's hide is darker than any dye.", next = "d6_dye2_g", when = { class = "HUNTER" } },
         { text = "Who buys black leather, anyway?", next = "d6_dye2" },
-        { text = "A month's a long time to wait for colour.", next = "BACK", reply = "It is, and that's why the black ones sell, because nobody else can be bothered to wait." },
+        { text = "A month's a long time to wait for colour.", next = "BACK", reply = "That's why the black ones sell, because nobody else can be bothered to wait." },
       },
     },
     d6_dye2 = {
@@ -1613,7 +1613,7 @@ P:NPC {
     },
     d6_dye2_g = {
       lines = {
-        { id = "d6_dye2_hunter", when = { class = "HUNTER" }, text = "It is, and it's a handsome beast, and I'll ask you kindly to keep it off my drying racks. The last hunter's cat ate half a boar hide before Wilma chased it out, and she's not forgiven the cat or the hunter." },
+        { id = "d6_dye2_hunter", when = { class = "HUNTER" }, text = "Darker by far, and it's a handsome beast, and I'll ask you kindly to keep it off my drying racks. The last hunter's cat ate half a boar hide before Wilma chased it out, and she's not forgiven the cat or the hunter." },
       },
       choices = {
         { text = "Practical leather for a practical town.", next = "BACK" },
@@ -1624,7 +1624,7 @@ P:NPC {
       lines = { { id = "d6_war_a", text = "Good for business and bad for everything else, which I don't like saying. Every soldier needs boots and straps and a scabbard, and every one who comes back from the Blackrock needs them again, and I'd trade the whole season's coin for a quiet year." } },
       choices = {
         { text = "Does Wilma feel the same?", next = "d6_war2" },
-        { text = "It's honest work, whatever the reason.", next = "BACK", reply = "It is, and I keep telling myself so, but I'd still take the quiet year." },
+        { text = "It's honest work, whatever the reason.", next = "BACK", reply = "So I keep telling myself, but I'd still take the quiet year." },
         { text = "On to another subject.", next = "BACK" },
       },
     },
@@ -1664,7 +1664,7 @@ P:NPC {
     },
     wilma = {
       lines = {
-        { id = "wilma_1", text = "She is, and the better half of the business. She lives out in the canyon to the east, where the wind takes the smell away from town, and I go back and forth with the salt and the news." },
+        { id = "wilma_1", text = "Wilma's the better half of the business, too. She lives out in the canyon to the east, where the wind takes the smell away from town, and I go back and forth with the salt and the news." },
       },
       choices = {
         { text = "Isn't it dangerous, out there?", next = "danger" },

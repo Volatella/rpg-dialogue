@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "xcl_sfk_default", text = "Then the Sepulcher has one front fewer, and I'll gladly take it. Arugal was a mage of Dalaran who loosed those beasts on this forest and let them have the Baron's house, and I've never understood why a man who feared the Scourge so much would make something worse to fight it." } },
       choices = {
         { text = "Arugal was a fool, but he meant well, and that counts for something.", next = "BACK", reply = "It counts for nothing in my crypt, where his good intentions are carved into the walls by name.", fx = { align = { honor = 1 } } },
-        { text = "Meaning well counts for nothing. He deserved worse than he got.", next = "BACK", reply = "He did, and I'm glad someone outside the Sepulcher says so. I'd have liked to hand him the shovel myself.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Meaning well counts for nothing. He deserved worse than he got.", next = "BACK", reply = "Worse by far. I'm glad someone outside the Sepulcher says so. I'd have liked to hand him the shovel myself.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "What became of the two deathstalkers you sent in?", next = "xcl_sfk2" },
       },
     },
@@ -735,7 +735,7 @@ P:NPC {
           reply = "Scorn is the only thing I have in abundance, so I'll gladly spend it on them. Arugal was theirs too, you know, and look what he made of Shadowfang.",
           fx = { affinity = 1, align = { honor = -1 }, opinion = { humans = "hate" } } },
         { text = "They were wrong, but they were your colleagues. That still means something.", next = "BACK",
-          reply = "It means I know precisely where they'll make their next mistake, which is a kind of fondness, I suppose. Don't tell Hadrec I said so.",
+          reply = "It means I know precisely where they'll make their next mistake, which is a kind of fondness, I suppose. And Hadrec is not to hear of it.",
           fx = { align = { honor = 1 }, opinion = { humans = "mixed" } } },
         { text = "Let me take this another way, Dalar.", next = "BACK" },
       },
@@ -970,7 +970,7 @@ P:NPC {
       },
     },
     ambermill3 = {
-      lines = { { id = "am3_default", text = "I trust his resentment, which is deep and has never yet misled me. The Kirin Tor left Dalar in the rubble when their city fell, and a man does not forget who walked past him. I check his readings all the same." } },
+      lines = { { id = "am3_default", text = "I trust his resentment, which is deep and has never yet misled me. The Kirin Tor left Dalar in the rubble when their city fell, and a man does not forget who walked past him. I check his readings regardless." } },
       choices = {
         { text = "You check everyone's, I think.", next = "BACK", reply = "Everyone's, and you should be flattered to be included. I only trouble to check the ones who matter." },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1002,7 +1002,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I know there are a handful of you, and that the Scarlet Crusade would pay very well to learn your names, because a dead paladin is an insult to everything they stand for. I keep those names to myself, {class}, but I do keep them, and you'd be wise to remember that." } },
       choices = {
         { text = "Keep them, then. I trust the Dark Lady's servants.", next = "BACK", reply = "Good. Your trust is well placed, and I'll see that it stays that way.", fx = { align = { order = 1 } } },
-        { text = "My name is my own. I'll guard it myself.", next = "BACK", reply = "Guard it well, then. The Scarlets are patient, and so am I.", fx = { align = { order = -1 } } },
+        { text = "My name is my own. I'll guard it myself.", next = "BACK", reply = "Guard it well, then. The Scarlets are patient, and I am more patient still.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

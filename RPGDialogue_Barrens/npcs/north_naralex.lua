@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "w_default", text = "One of us believes so, and he's gone down to try. If someone strong enough walks with him past the Druids of the Fang and the beasts, he says he can call Naralex back, though I've buried enough hope in those caves not to count on it." } },
       choices = {
         { text = "Then I'll help him try.", next = "BACK", reply = "Go with him, and may Elune guide your steps through the dark. If you bring Naralex back, I'll dig up all that buried hope and plant it again.", fx = { align = { light = 1 }, learn = { "naralex" } } },
-        { text = "Some sleepers are better left alone.", next = "BACK", reply = "Some are, and I've wondered whether he is one of them. But whatever he dreams is spilling into our world, so leaving him alone has stopped being a choice.", fx = { align = { light = -1 }, learn = { "naralex" } } },
+        { text = "Some sleepers are better left alone.", next = "BACK", reply = "I've wondered whether he is one of them. But whatever he dreams is spilling into our world, so leaving him alone has stopped being a choice.", fx = { align = { light = -1 }, learn = { "naralex" } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "naralex" } } },
       },
     },
@@ -131,7 +131,7 @@ P:NPC {
       },
     },
     watch2 = {
-      lines = { { id = "wt2_default", text = "I don't, and they know it, because the scale they sew still carries the nightmare in it. Muyoh waits for someone to escort him to Naralex's side, once the four Fanglords are dealt with, so that he can try the waking ritual. Speak to him when you're strong enough." } },
+      lines = { { id = "wt2_default", text = "Not one stitch of it, and they know it, because the scale they sew still carries the nightmare in it. Muyoh waits for someone to escort him to Naralex's side, once the four Fanglords are dealt with, so that he can try the waking ritual. Speak to him when you're strong enough." } },
       choices = { { text = "I'll find Muyoh in time. Something else.", next = "BACK" } },
     },
     oases = {
@@ -276,7 +276,7 @@ P:NPC {
       },
     },
     ebru = {
-      lines = { { id = "eb_default", text = "We are, and we need each other. Ebru keeps hoping, which I can no longer do, and I keep counting, which she can't bear to. When I tell her the beasts are worse this month, she tells me Naralex is still breathing, and both things are true." } },
+      lines = { { id = "eb_default", text = "Odd, aye, and we need each other. Ebru keeps hoping, which I can no longer do, and I keep counting, which she can't bear to. When I tell her the beasts are worse this month, she tells me Naralex is still breathing, and both things are true." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     cave = {
@@ -612,7 +612,7 @@ P:NPC {
       lines = { { id = "be_default", text = "He laughed more than a shan'do is supposed to. He would stand in the worst of the Barrens, with dust to his knees, and describe to us the trees that would grow there, down to the birds. We half believed we could see them. I think that is how he led so many of us so far from home." } },
       choices = {
         { text = "A vision like that is worth following.", next = "BACK", reply = "It was. I would follow it again, and I would walk more carefully this time.", fx = { align = { order = -1 } } },
-        { text = "The Circle warned him, and he went anyway.", next = "BACK", reply = "They did, and so did the land, in its way. He heard only the thirst. I loved him for that, and it has cost us everything.", fx = { align = { order = 1 } } },
+        { text = "The Circle warned him, and he went anyway.", next = "BACK", reply = "So did the land, in its way. He heard only the thirst. I loved him for that, and it has cost us everything.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "naralex" } } },
       },
     },

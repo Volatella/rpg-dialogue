@@ -294,7 +294,7 @@ P:NPC {
       lines = { { id = "ur_default", text = "Not urgently, but those who come down from Shadowglen are tired and bruised, and the Gnarlpine have made the road worse this season. Every guest he can mend is one less who goes to Darnassus to be mended." } },
       choices = {
         { text = "Then I'll hurry. They need it.", next = "BACK", reply = "You're kind. I'll tell the druids that Shadowglen's young ones are as good as they look.", fx = { align = { light = 1 } } },
-        { text = "They'll manage. A bruise never killed anyone.", next = "BACK", reply = "Perhaps not, but it has made a great many people very cross. Go when you're ready.", fx = { align = { light = -1 } } },
+        { text = "They'll manage. A bruise never killed anyone.", next = "BACK", reply = "A bruise has made a great many people very cross. Go when you're ready.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -317,7 +317,7 @@ P:NPC {
     },
 
     lazy = {
-      lines = { { id = "la_default", text = "I could, and I'd spend the afternoon talking with Keldamyr and the evening walking back, and the druids would be waiting for me cross. Besides, the walk will do you more good than it would me." } },
+      lines = { { id = "la_default", text = "Easily, and I'd spend the afternoon talking with Keldamyr and the evening walking back, and the druids would be waiting for me cross. Besides, the walk will do you more good than it would me." } },
       choices = { { text = "Fair enough. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     w_done = {
@@ -460,7 +460,7 @@ P:NPC {
     },
     d_gnarl = {
       big = true,
-      lines = { { id = "dr_gnarl", text = "They were, and they guarded these woods beside us until something in the young tree's roots sickened them. Some in Dolanaar say we must put them down like rabid wolves and some say we must heal them, and the druids are as divided on it as everyone else." } },
+      lines = { { id = "dr_gnarl", text = "Once they guarded these woods beside us until something in the young tree's roots sickened them. Some in Dolanaar say we must put them down like rabid wolves and some say we must heal them, and the druids are as divided on it as everyone else." } },
       choices = {
         { text = "Heal them, if it can be done.", next = "BACK", reply = "I take that side on most days. It may not be possible, but someone should try.", fx = { align = { light = 1 } } },
         { text = "Put them down before they kill more.", next = "BACK", reply = "The Sentinels would agree, and they bury the dead, so I don't argue with them lightly.", fx = { align = { light = -1 } } },
@@ -684,7 +684,7 @@ P:NPC {
     },
     hr_skills2 = {
       lines = {
-        { id = "hrs2_default", text = "You do, and you let the first one go again afterward, with thanks. The cats of Teldrassil can teach you a good deal about claws, and the owls about diving, so watch every beast you meet and ask yourself what it knows that yours does not." },
+        { id = "hrs2_default", text = "Just so, and you let the first one go again afterward, with thanks. The cats of Teldrassil can teach you a good deal about claws, and the owls about diving, so watch every beast you meet and ask yourself what it knows that yours does not." },
       },
       choices = { { text = "Watch every beast. I will.", next = "BACK" } },
     },
@@ -1041,7 +1041,7 @@ P:NPC {
   topics = {
     sentinels = { { id = "tp_sentinels", text = "They are the reason I can sell fewer blades than I otherwise would. I am grateful to them every day." } },
     burning_legion = { { id = "tp_burning_legion", text = "I was at Hyjal. I do not speak of it, and I ask you not to press me." } },
-    teldrassil = { { id = "tp_teldrassil", text = "The tree is young, and the creatures on it have grown fierce too quickly. I do not understand it, and I arm people against it all the same." } },
+    teldrassil = { { id = "tp_teldrassil", text = "The tree is young, and the creatures on it have grown fierce too quickly. I do not understand it, yet I arm people against it." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Gnarlpine were neighbours once. I think of that with every blade I hand across." } },
     advice = { { id = "tp_advice", text = "Come back. That is all the advice I have, and I give it to everyone." } },
     background = { { id = "tp_bg", text = "I sell weapons in Dolanaar. More every season, for worse reasons every season." } },
@@ -1229,7 +1229,7 @@ P:NPC {
     teldrassil = { { id = "tp_teldrassil", text = "Everything grows so big here! My pears, the spiders, the opinions. It's the tree, they say." } },
     cenarion_circle = { { id = "tp_cenarion_circle", text = "The druids are dears, but you cannot get a plain answer out of one. I asked Kal the time once and heard about the seasons." } },
     furbolgs = { { id = "tp_furbolgs", text = "The Gnarlpine used to trade honey for my bread at the edge of the village. Now Tallonkai won't let me walk the Ban'ethil road alone." } },
-    advice = { { id = "tp_advice", text = "Eat something before you go up to the Fel Rock, friend. Everyone who comes back from there says they lost their appetite for a week." } },
+    advice = { { id = "tp_advice", text = "Eat something before you go up to the Fel Rock, friend. Everyone who comes back from there says they lost their appetite for the better part of a moon." } },
     background = { { id = "tp_bg", text = "I sell food and drink in Dolanaar. I also know everyone's business, but that's free." } },
     _none = { { id = "tp_none", text = "Oh, I haven't heard a thing about that, and I hear most things. Ask Keldamyr?" } },
   },
@@ -1253,7 +1253,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The glade sighs gladly at your step, young one. Sit with me, and let the forest hear your voice again." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, you return. The glade is listening, young one, and it does not care for what it hears in your walk today." },
     { id = "g_hello", text = "Softly, young one. The glade is listening, and I should like to know what it hears when you walk in it." },
-    { id = "g_back", when = { metBefore = true }, text = "You have come back to me. The forest remembers your step, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "You have come back to me. The forest remembers your step, and I have not forgotten it either." },
     { id = "g_active", when = { questActive = TODO_QUEST("The Woodland Protector") }, text = "Have you the fel moss? Handle it with a leaf, never with your bare fingers." },
     { id = "g_done", when = { questDone = TODO_QUEST("The Woodland Protector") }, text = "The moss is burned and the ash is buried deep. You did the glade a service, and I have told the Conservator so." },
   },
@@ -1289,7 +1289,7 @@ P:NPC {
     },
     x5_ilthalaine = {
       lines = {
-        { id = "x5_ilthalaine_default", text = "He did, and he is wiser than he lets on. He counts the beasts of the glen every season, and when the count of grells doubled, he did not shrug as others might have. He called for help, and I came." },
+        { id = "x5_ilthalaine_default", text = "Ilthalaine is wiser than he lets on. He counts the beasts of the glen every season, and when the count of grells doubled, he did not shrug as others might have. He called for help, and I came." },
       },
       choices = {
         { text = "Do the druids of Shadowglen trust a dryad?", next = "x5_ilthalaine2" },
@@ -1761,7 +1761,7 @@ P:NPC {
     },
     hunt_sent = {
       lines = {
-        { id = "hst_default", text = "Often, and the hunters teach us more about tracking than we will admit in front of them. We teach them to stand a watch through the whole night, and they teach us to find what has walked past a watch without being seen." },
+        { id = "hst_default", text = "Most weeks. The hunters teach us more about tracking than we will admit in front of them. We teach them to stand a watch through the whole night, and they teach us to find what has walked past a watch without being seen." },
       },
       choices = {
         { text = "And the beasts? Do Sentinels tame them?", next = "hunt_sent2" },
@@ -2175,7 +2175,7 @@ P:NPC {
     },
     w_worst2 = {
       lines = {
-        { id = "w_worst2_default", text = "She did, and she was back on that road within a season. I asked her afterward why she had let herself be carried here rather than to the Temple, and she said I was closer. That is the whole reason I teach: somebody must always be closer." },
+        { id = "w_worst2_default", text = "Live? She was back on that road within a season. I asked her afterward why she had let herself be carried here rather than to the Temple, and she said I was closer. That is the whole reason I teach: somebody must always be closer." },
         { id = "w_worst2_w1", when = { class = "PRIEST" }, text = "You can heal with a prayer, and I envy you. But teach your companions to tie a knot, all the same; one day you will be the one on the table." },
       },
       choices = {
@@ -2649,7 +2649,7 @@ P:NPC {
     },
     x5_grow2 = {
       lines = {
-        { id = "x5_grow2_default", text = "No, and I don't like it, though I'll cook them all the same. Denalan at the lake says something in the soil makes the plants grow too fast, and too fast is never good." },
+        { id = "x5_grow2_default", text = "Not like that. I don't like it, though I'll cook them all the same. Denalan at the lake says something in the soil makes the plants grow too fast, and too fast is never good." },
       },
       choices = {
         { text = "I'll ask Denalan about it.", next = "BACK" },
@@ -2845,7 +2845,7 @@ P:NPC {
       },
       choices = {
         { text = "Small work can matter as much as great work.", next = "BACK", reply = "I believe so, and I'm glad you do too.", fx = { align = { honor = 1 } } },
-        { text = "A smith should aim for the finest work.", next = "BACK", reply = "Perhaps, and I may yet. But not today.", fx = { align = { honor = -1 } } },
+        { text = "A smith should aim for the finest work.", next = "BACK", reply = "I may yet. But not today.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Khardan.", next = "BACK" },
       },
     },
@@ -3490,7 +3490,7 @@ P:NPC {
     },
     sized = {
       lines = {
-        { id = "sized_default", text = "I did, and I do it to everyone, so do not take it as a discourtesy. A seam tells me where its wearer has been and how hard they were pressed there. Yours tell me you have been running more than you have been resting." },
+        { id = "sized_default", text = "Guilty. I do it to everyone, so do not take it as a discourtesy. A seam tells me where its wearer has been and how hard they were pressed there. Yours tell me you have been running more than you have been resting." },
       },
       choices = {
         { text = "You are not wrong.", next = "sized2" },
@@ -3590,7 +3590,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more may I tell you?" },
-        { id = "h_again2", text = "Cloth is patient, and so am I." },
+        { id = "h_again2", text = "Cloth is patient, and a tailor learns to be." },
         { id = "h_again3", text = "Yes, friend? Stand still a moment and I'll measure while we talk." },
       },
       choices = {
@@ -4408,7 +4408,7 @@ P:NPC {
       },
       choices = {
         { text = "To you. Not being struck beats being armored.", next = "BACK", reply = "I thought you had the look of it. Do not tell Andiss, for he sulks.", fx = { align = { order = -1 } } },
-        { text = "To Andiss. Skill fails; mail doesn't.", next = "BACK", reply = "A sober answer, and he will be glad of it. I shall sell you gloves all the same.", fx = { align = { order = 1 } } },
+        { text = "To Andiss. Skill fails; mail doesn't.", next = "BACK", reply = "A sober answer, and he will be glad of it. I shall still sell you gloves, of course.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -4462,7 +4462,7 @@ P:NPC {
     },
     w_cave2 = {
       lines = {
-        { id = "w_cave2_default", text = "I have, and Ilthalaine nodded and wrote it down, and said the balance of the glen was being watched. Watched is not the same as kept, and I told him so. He did not like it, but he did not tell me I was wrong." },
+        { id = "w_cave2_default", text = "Ilthalaine nodded and wrote it down, and said the balance of the glen was being watched. Watched is not the same as kept, and I told him so. He did not like it, but he did not tell me I was wrong." },
         { id = "w_cave2_w1", when = { class = "HUNTER" }, text = "You hunt, so you know the look of a beast that has stopped being afraid. That is the look I saw, and I did not like it." },
       },
       choices = {

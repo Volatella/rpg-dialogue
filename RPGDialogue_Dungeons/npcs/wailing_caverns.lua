@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "v_default", text = "I don't know, and that frightens me more than anything I saw. Something has taken root in the Dream, and it is clever enough to wear the shape of what you love." } },
       choices = {
         { text = "The Circle must be warned at once.", next = "BACK", reply = "Yes. I'll go to Moonglade when I can stand, and I'll tell Remulos everything. You've given me the chance to do that, at least.", fx = { align = { order = 1 }, learn = { "nightmare" } } },
-        { text = "Maybe the Dream should be left alone.", next = "BACK", reply = "Perhaps, but the Dream doesn't leave us alone. You've seen what it did to the beasts here, and that was only one sleeper's nightmare.", fx = { align = { order = -1 }, learn = { "nightmare" } } },
+        { text = "Maybe the Dream should be left alone.", next = "BACK", reply = "I wish it could be. The Dream doesn't leave us alone. You've seen what it did to the beasts here, and that was only one sleeper's nightmare.", fx = { align = { order = -1 }, learn = { "nightmare" } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -165,7 +165,7 @@ P:NPC {
       },
     },
     mutanus_others = {
-      lines = { { id = "mo_default", text = "Many of my order dream for years at a time, and some of them have not woken on schedule. I pray I'm wrong, but I'll be saying so to the Circle all the same." } },
+      lines = { { id = "mo_default", text = "Many of my order dream for years at a time, and some of them have not woken on schedule. I pray I'm wrong, but I'll say so to the Circle either way." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     disciple = {

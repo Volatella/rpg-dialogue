@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "Judge me by my deeds, then. I'll fight with honor.", next = "BACK", reply = "By your deeds, then, and gladly, if they're honest. The Horde has room for that.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Power is power. The Horde needs every weapon.", next = "BACK", reply = "The Shadow Council said that too, and look where it got us. I'll watch you all the same.", fx = { align = { honor = -1 } } },
+        { text = "Power is power. The Horde needs every weapon.", next = "BACK", reply = "The Shadow Council said that too, and look where it got us. I'll be watching you, mark me.", fx = { align = { honor = -1 } } },
         { text = "Can't argue with that.", next = "BACK" },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "bl_default", text = "Maybe. But if his gamble had paid off, the whole Horde would have gained by it, and I'd have called him wise. A plan isn't foolish until it fails, {class}, and this one failed very loudly." } },
       choices = {
         { text = "Loyalty to a fool is still loyalty.", next = "BACK", reply = "Still loyalty, {class}, and I'll carry it as long as the Warchief does. Fools still have orcs who follow them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A leader who wastes lives deserves none.", next = "BACK", reply = "Maybe, but that's for Thrall to say, not me. I'll keep my axe pointed at the elves.", fx = { align = { order = -1 } } },
+        { text = "A leader who wastes lives deserves none.", next = "BACK", reply = "That's for Thrall to say, not me. I'll keep my axe pointed at the elves.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -271,7 +271,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Don't trust anyone who promises you treasure in old ruins. I learned that from someone else's mistake, and it cost me twelve warriors anyway." } },
     rimtori = { { id = "tp_rimtori", text = "The elf who betrayed us. Ask me again when her head's on a spike, and I'll be more cheerful about it.", next = "betrayal" } },
     satyrs = { { id = "tp_satyr", text = "The Haldarr are south of us and never sleep. We kill them, they come back, and so it goes." } },
-    sentinels = { { id = "tp_sent", text = "They watch us from their point, and we watch them. Nobody's spilt blood over it yet, and I'd like to keep it that way." } },
+    sentinels = { { id = "tp_sent", text = "They watch us from their point, and we watch them. Nobody's spilt blood over it yet, and long may that last." } },
     thrall = { { id = "tp_thrall", text = "The Warchief sent us to Azshara to cut wood for Orgrimmar, and our commander made a bargain that cost a dozen warriors. Thrall would not have made it, and I will tell him so." } },
     tyrande = { { id = "tp_tyrande", text = "The night elf priestess thinks every tree in Kalimdor belongs to her. We need wood, and she needs to learn to share." } },
     queen_azshara = { { id = "tp_queen_azshara", text = "The elves named this land for a queen who brought demons into the world. And they say orcs are the dangerous ones." } },
@@ -390,7 +390,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "I am, and getting there will take enough tablets sold to enough fools, and an orc in Orgrimmar whose memory is shorter than his temper. I said no to the wrong orc, and I've had a long time to regret what it cost me, though never once the no." } },
       choices = {
         { text = "Standing by your no is worth something.", next = "BACK", reply = "To me it is, and thank you for saying so. Pride's all Belgrom couldn't take.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "You should've said yes. Pride's a poor trade.", next = "BACK", reply = "Maybe, but I'd rather be exiled than kneel to him. Some trades aren't worth the coin.", fx = { align = { honor = -1 } } },
+        { text = "You should've said yes. Pride's a poor trade.", next = "BACK", reply = "Pride? I'd rather be exiled than kneel to him. Some trades aren't worth the coin.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

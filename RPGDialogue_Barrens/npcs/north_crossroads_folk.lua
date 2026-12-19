@@ -459,7 +459,7 @@ P:NPC {
       lines = { { id = "dy_default", text = "Orgrimmar for the reds, the tauren of Mulgore for the earth colors, and goblins in Ratchet for anything bright, at goblin prices. I'd rather pay the goblins than go without blue." } },
       choices = {
         { text = "Fair trade with goblins is still fair trade.", next = "BACK", reply = "The goblins know it too, which is why they keep coming back. I'd rather have honest prices from a greedy goblin than no blue at all.", fx = { align = { order = -1 } } },
-        { text = "The Horde should make its own dyes.", next = "BACK", reply = "It should, and one day it will, when someone finds blue in Durotar's red dirt. Until then, the goblins have the indigo, and I have to swallow my pride.", fx = { align = { order = 1 } } },
+        { text = "The Horde should make its own dyes.", next = "BACK", reply = "One day it will, when someone finds blue in Durotar's red dirt. Until then, the goblins have the indigo, and I have to swallow my pride.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -577,7 +577,7 @@ P:NPC {
     mh_co_feed = {
       lines = { { id = "mh_co_feed_l", text = "Yes, little one, that is what my grandmother taught me in Mulgore, and her grandmother taught her. A full belly makes a gentle heart, and the Barrens has few enough of those." } },
       choices = {
-        { text = "Your grandmother sounds very wise.", next = "BACK", reply = "She was, and she baked better than I ever will.", fx = { affinity = 1 } },
+        { text = "Your grandmother sounds very wise.", next = "BACK", reply = "Wiser than me, and she baked better than I ever will.", fx = { affinity = 1 } },
         { text = "I'd like to turn to another subject.", next = "BACK" },
       },
     },
@@ -594,7 +594,7 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "A child of Mulgore! Come and tell me whether this crust tastes like home, because I've been arguing with this oven since the spring rains." },
       },
       again = {
-        { id = "h_again", text = "Anything else, little one? The oven is patient, and so am I." },
+        { id = "h_again", text = "Anything else, little one? The oven is patient, and I've had years to learn from it." },
         { id = "h_again2", text = "Talk while I knead, little one, for the dough doesn't mind listening." },
         { id = "h_again3", text = "Something more? Don't let the bread go cold while you think." },
       },
@@ -1031,7 +1031,7 @@ P:NPC {
     },
   },
   topics = {
-    sergra = { { id = "tp_sergra", text = "Sergra Darkthorn is the best war leader in the Barrens, and you can tell Kargal Battlescar I said so.", next = "sergra" } },
+    sergra = { { id = "tp_sergra", text = "Sergra Darkthorn is the best war leader in the Barrens, and Kargal Battlescar can hear it from me.", next = "sergra" } },
     _none = { { id = "tp_none", text = "No idea. Ask me about prices, and I'll answer loud enough for the whole Crossroads to hear." } },
   },
 }

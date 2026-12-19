@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "A strange test, but a fair one.", next = "BACK", reply = "Strange and fair are the two best words for any dwarf. I'll tell Yorus.", fx = { align = { order = 1 } } },
-        { text = "Fighting drunk is no test of a warrior.", next = "BACK", reply = "No, but fighting through what you cannot control is. Call it what you like.", fx = { align = { order = -1 } } },
+        { text = "Fighting drunk is no test of a warrior.", next = "BACK", reply = "Fighting through what you cannot control is. Call it what you like.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -414,7 +414,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll honour that bond in all I do.", next = "BACK", reply = "Your companion will be the luckiest beast in Darnassus, and I will tell it so.", fx = { align = { honor = 1 } } },
-        { text = "Practice is practice. Any hunter could match us.", next = "BACK", reply = "Perhaps, and I have met a dwarf or two who came close. Close, mind.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
+        { text = "Practice is practice. Any hunter could match us.", next = "BACK", reply = "Elune knows I have met a dwarf or two who came close. Close, mind.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
       },
     },
   },
@@ -590,7 +590,7 @@ P:NPC {
 
   greetings = {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Oh, it's you! Speak as loud as you like; I'll tell the priestesses you're with me." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Speak quietly. The priestesses frown, and so do I." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Speak quietly. The priestesses frown, and I frown with them." },
     { id = "g_hello", text = "Oh, hello, and do speak quietly, because the priestesses frown at anything louder than a prayer." },
     { id = "g_back", when = { metBefore = true }, text = "Still in one piece, I see, which is a good start for anyone studying portals." },
   },
@@ -637,7 +637,7 @@ P:NPC {
       choices = { { text = "Let me take this another way, Elissa.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     ed_nonmage = {
-      lines = { { id = "ednm_default", text = "I could, and I'm afraid I'm not allowed to, because every portal I open here is counted by the Temple. If you've silver for the fare, though, the boat from Auberdine sails to Menethil, and the sea air is very good for you, or so everyone tells me who's never been seasick." } },
+      lines = { { id = "ednm_default", text = "Oh, I could, but I'm afraid I'm not allowed to. You see, every portal I open here is counted by the Temple. If you've silver for the fare, though, the boat from Auberdine sails to Menethil, and the sea air is very good for you, or so everyone tells me who's never been seasick." } },
       choices = { { text = "I have another question for you, Elissa.", next = "BACK" } },
     },
     hello = {
@@ -850,7 +850,7 @@ P:NPC {
       },
     },
     keep_return = {
-      lines = { { id = "kr_default", text = "Some come every year on the same night, open the box, look, and close it again without taking anything. Others haven't come in centuries, and I keep their boxes dusted all the same." } },
+      lines = { { id = "kr_default", text = "Some come every year on the same night, open the box, look, and close it again without taking anything. Others haven't come in centuries, and I keep their boxes dusted regardless." } },
       choices = {
         { text = "A vault is a promise kept.", next = "BACK", reply = "It is. I keep every one.", fx = { align = { honor = 1 } } },
         { text = "A vault just hides things from thieves.", next = "BACK", reply = "And from you, if you speak like one.", fx = { align = { honor = -1 } } },
@@ -1039,7 +1039,7 @@ P:NPC {
       },
     },
     wood_cut = {
-      lines = { { id = "wc_default", text = "I could, and I'd have twice the stock and half the customers, because every kaldorei who bought from me would know. That's how the orcs in Ashenvale get their wood, and look what it's made of them." } },
+      lines = { { id = "wc_default", text = "Easily, and I'd have twice the stock and half the customers, because every kaldorei who bought from me would know. That's how the orcs in Ashenvale get their wood, and look what it's made of them." } },
       choices = {
         { text = "Then wait for the ribbons. It's the right way.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "A bow in hand defends the forest. Cut what you need.", next = "BACK", fx = { align = { light = -1 } } },

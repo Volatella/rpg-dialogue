@@ -301,7 +301,7 @@ P:NPC {
     },
 
     w9_missing2 = {
-      lines = { { id = "w9_missing2_d", text = "The medics, mostly, wi' a cup for the cot o' whoever's worst off, an' I'll no' pretend I havenae looked the other way. A soldier who's been under an abomination needs a wee dram more than the ledger needs balancin', but don't ye dare tell them I said so." } },
+      lines = { { id = "w9_missing2_d", text = "The medics, mostly, wi' a cup for the cot o' whoever's worst off, an' I'll no' pretend I havenae looked the other way. A soldier who's been under an abomination needs a wee dram more than the ledger needs balancin', but that's between you an' me." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Good. I'll put ye down as \"careful,\" which isnae a column I use often." },
         { text = "I'd like to talk about something else.", next = "BACK" },

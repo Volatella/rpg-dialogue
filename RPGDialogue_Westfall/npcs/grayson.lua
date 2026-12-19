@@ -71,7 +71,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Every night, and it looks right through me, which is more than most people manage. The murlocs see me too, and old Murk-Eye, their leader, looks up at me every night and grins." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It does, and it looks right through me, which is more than most people manage. Your {pet} hasn't stopped staring at me since you came up the path, so tell it I'm harmless, would you?" },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It looks right through me, which is more than most people manage. Your {pet} hasn't stopped staring at me since you came up the path, so tell it I'm harmless, would you?" },
       },
       choices = {
         { text = "I'll hunt Murk-Eye for you, and the keeper's family.", next = "BACK", reply = "You'd do that for the keeper's family? Then I'll watch for you every night, and I'll grin at old Murk-Eye first, for once.", fx = { align = { honor = 1 } } },
@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "It warms rather than burns, and nobody was more surprised than me. I was no saint in life, paladin, but I think whatever judges the dead is weighing the ships this lamp has saved against the ones I sank." } },
       choices = {
         { text = "Your watch is atonement enough. Rest when you're ready, Captain.", next = "BACK", reply = "That's kinder than I deserve, paladin, and I'll hold on to it on the long nights. When the coast is safe, perhaps.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A pirate's ghost has no claim on the Light's mercy.", next = "BACK", reply = "Maybe not, and I never asked it for any. I'll keep the lamp lit all the same, mercy or none.", fx = { align = { light = -1 } } },
+        { text = "A pirate's ghost has no claim on the Light's mercy.", next = "BACK", reply = "I never asked it for any. I'll keep the lamp lit all the same, mercy or none.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Captain.", next = "BACK" },
       },
     },

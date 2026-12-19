@@ -154,7 +154,7 @@ P:NPC {
     horde = {
       big = true,
       lines = {
-        { id = "hr_default", text = "Never, and I'll not start. The Lady's peace with the orcs says we keep to our side, so I fly the long way round their village, though I'll admit a few of the lads would like a closer look." },
+        { id = "hr_default", text = "Not once, and I'll not start. The Lady's peace with the orcs says we keep to our side, so I fly the long way round their village, though I'll admit a few of the lads would like a closer look." },
         { id = "hr_horde", when = { faction = "Horde" },
           text = "You'd know Brackenwall better than me, and you're welcome to it. I fly wide of it because the Lady's peace says so, and I'd thank your lot to do the same over my roost." },
       },

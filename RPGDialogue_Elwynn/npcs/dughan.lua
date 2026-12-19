@@ -99,7 +99,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_dughan_default", text = "Name me a barracks with men to spare, and I'll march there myself. Stormwind's soldiers are guarding Stormwind, and the rest are in Redridge, on the road to Lakeshire or watching the Stockade. So I've a handful of guards and whatever good-hearted adventurers wander through, and you'd be surprised how far that goes." } },
       choices = {
-        { text = "The Crown should do its duty and garrison Elwynn properly.", next = "BACK", reply = "It should, and I've written as much to Stormwind more times than I can count. The answer's always the same, so I make do with you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Crown should do its duty and garrison Elwynn properly.", next = "BACK", reply = "I've written as much to Stormwind more times than I can count. The answer's always the same, so I make do with you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Folk like us do the job better than any garrison.", next = "BACK", reply = "Some days I'd agree with you, and some days I'd rather have a dozen men who follow orders. Today you're what I've got.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -180,7 +180,7 @@ P:NPC {
       lines = { { id = "xalt_dughan_default", text = "{alt}, a {altrace} {altclass}, came through Goldshire green as grass and left Hogger's pack a good deal thinner and a fair name at the Lion's Pride. Whether you're kin or only a likeness, you've a reputation to live up to on this road." } },
       choices = {
         { text = "I'll make my own name, Marshal, not borrow one.", next = "BACK", reply = "I'll be glad to see it. A name you earn yourself is worth ten borrowed ones.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If the likeness gets me better work, I'll take it.", next = "BACK", reply = "It might, and I'll not stop you. But you'll have to earn it all the same once you're here.", fx = { align = { honor = -1 } } },
+        { text = "If the likeness gets me better work, I'll take it.", next = "BACK", reply = "Fair enough; I'll not stop you. But you'll have to earn it all the same once you're here.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Marshal.", next = "BACK" },
       },
     },
@@ -232,7 +232,7 @@ P:NPC {
           reply = "So the envoys tell us, and I've no reason to doubt them. Hyjal's a long way from Goldshire, but I'll mind my tongue about it.",
           fx = { align = { honor = 1 } } },
         { text = "Then don't look to my people for friendship, Marshal.", next = "BACK",
-          reply = "I wasn't, and I'll not start now. Do your work and keep the peace, and you'll get fair dealing from me, if nothing warmer.",
+          reply = "I wasn't then, and I'll not start now. Do your work and keep the peace, and you'll get fair dealing from me, if nothing warmer.",
           fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "Judge me by what I do for Goldshire, not my people.", tag = "Persuade", next = "dg_xnelf_soft",
           check = { pass = { any = { { disposition = { min = 60 } }, { questDone = TODO_QUEST("WANTED: \"Hogger\"") }, { townStanding = { town = "goldshire", min = 30 } } } } },
@@ -1190,7 +1190,7 @@ P:NPC {
     },
   },
   blurts = {
-    { id = "bl_1", text = "There are warlocks in the cellar of the Lion's Pride, and Stormwind has ordered me to leave them be. I don't like it, and I'll thank you not to repeat that I said so." },
+    { id = "bl_1", text = "There are warlocks in the cellar of the Lion's Pride, and Stormwind has ordered me to leave them be. I don't like it, and I'll thank you to forget you heard it." },
     { id = "bl_2", text = "Hogger runs with the Riverpaw at Forest's Edge in the southwest, and he's killed more of my guards than I care to count. Bring me his claw and I'll forget a great deal." },
   },
 }

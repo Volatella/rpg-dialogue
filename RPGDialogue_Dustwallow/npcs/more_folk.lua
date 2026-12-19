@@ -347,7 +347,7 @@ P:NPC {
       big = true,
       lines = { { id = "ktj_default", text = "Not like Reethe, no, because Reethe blames everyone but himself. I loved the Admiral, though, and when I heard how he died I wanted to throw my tabard into the sea. I didn't, and I served her for years after, but I never once looked at her without seeing him." } },
       choices = {
-        { text = "You were right to want to throw it.", next = "BACK", reply = "Maybe, but I kept it, and look where it got me anyway. That's the joke, friend.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
+        { text = "You were right to want to throw it.", next = "BACK", reply = "Maybe I was. I kept it, and look where it got me anyway. That's the joke, friend.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "She was right to stop him. He'd have ruined Kalimdor.", next = "BACK", reply = "Aye, I know it in my head. It's the rest of me that never caught up.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -604,7 +604,7 @@ P:NPC {
     },
     w7_foals3 = {
       lines = {
-        { id = "w7_foals3_l1", text = "Perhaps, but every time I call one of them in from the field I hear Elwynn in my own voice, and that's worth a little sadness." },
+        { id = "w7_foals3_l1", text = "A little, aye. Every time I call one of them in from the field I hear Elwynn in my own voice, and that's worth a little sadness." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1134,7 +1134,7 @@ P:NPC {
       },
       choices = {
         { text = "Wait for proof. Blame without it starts wars.", next = "BACK", reply = "I tell the lads in the barracks the same. They don't always thank me for it, but it wants saying.", fx = { align = { order = 1 } } },
-        { text = "It was the Horde. Nobody else is out there.", next = "BACK", reply = "Maybe so, and you've plenty of company in thinking it. I'd still rather know than guess.", fx = { align = { order = -1 } } },
+        { text = "It was the Horde. Nobody else is out there.", next = "BACK", reply = "You've plenty of company in thinking it. I'd still rather know than guess.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1175,7 +1175,7 @@ P:NPC {
     },
     peace_others = {
       lines = {
-        { id = "peace_others_default", text = "No, and you'll hear them say so in the inn of an evening. Some of the old Kul Tiras men never forgave what happened to the Admiral, and they've started slipping away from the towers. Commander Samaul's none too pleased about it." },
+        { id = "peace_others_default", text = "Far from it. You'll hear them say so in the inn of an evening. Some of the old Kul Tiras men never forgave what happened to the Admiral, and they've started slipping away from the towers. Commander Samaul's none too pleased about it." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1375,7 +1375,7 @@ P:NPC {
     background = { { id = "tp_background", text = "I was a sergeant under Lordaeron's banner and I've been a captain under the Lady's. The uniform changed, and the work didn't." } },
     advice = { { id = "tp_advice", text = "Sleep when you can and eat when you can, because a battle never waits for you to do either." } },
     lordaeron = { { id = "tp_lordaeron", text = "I trained men there too, and most of them are dead, and I see their mistakes in every recruit, which is why I'm hard on these ones." } },
-    theramore = { { id = "tp_b_theramore", text = "It's a fortress first and a town second, and that's how it has stayed alive. I mean to keep it that way." } },
+    theramore = { { id = "tp_b_theramore", text = "It's a fortress first and a town second, and that's how it has stayed alive. No one will change that on my watch." } },
     jaina = { { id = "tp_b_jaina", text = "She asked me once what the Guard needed most, and I said time. She has bought us four years of it, and I don't waste a day." } },
     _none = { { id = "tp_none", text = "That's no concern of the drill yard, so ask someone with time to gossip, which isn't me." } },
   },
@@ -1397,7 +1397,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Light be with you, friend. Come in, sit; I'm glad to see you." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Light be with you. Speak your need, and go in peace." },
     { id = "g_default", text = "Light be with you, friend. Come out of the wet, such as it is, and tell me what you need." },
-    { id = "g_2", when = { metBefore = true }, text = "Well met again. You look a little steadier than when I saw you last, and I'm glad of it." },
+    { id = "g_2", when = { metBefore = true }, text = "Well met again. You look a little steadier than when I saw you last, and thank the Light for that." },
   },
   notice = {
     { id = "n_1", cat = "class", when = { class = "PALADIN" },
@@ -2571,7 +2571,7 @@ P:NPC {
         { id = "coward_default", text = "I have heard that from warriors who have never been shot at. My mother put an arrow through a human knight's visor at eighty paces in the Second War, and he had no time to call her anything at all." },
       },
       choices = {
-        { text = "Skill at any range is still skill. I was wrong.", next = "BACK", reply = "You were, and it takes some honour to say so. Most do not.", fx = { align = { honor = 1 } } },
+        { text = "Skill at any range is still skill. I was wrong.", next = "BACK", reply = "It takes some honour to say so. Most do not.", fx = { align = { honor = 1 } } },
         { text = "Honour means facing your enemy up close.", next = "BACK", reply = "Then face them, and I will be on the hill behind you, keeping you alive. We shall see whom the songs remember.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2636,7 +2636,7 @@ P:NPC {
     third = "{name} met Sully \"The Pickle\" McLeary, an SI:7 dwarf in Dustwallow Marsh on some business at Alcaz Prison he won't explain.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, friend! I'm still no' here, mind, but I'm glad tae see ye all the same." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you again, friend! I'm still no' here, mind, but I'm glad tae see ye for a' that." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Och, you again. I've a job tae do an' you're standin' in the middle o' it, so be quick an' be quiet." },
     { id = "g_default", text = "Keep yer voice down, would ye? I'm no' here, officially, an' I'd like tae keep it that way." },
     { id = "g_back", when = { metBefore = true }, text = "Ah, it's you again. Still no' here, mind, but I'll make an exception." },
@@ -2741,7 +2741,7 @@ P:NPC {
       big = true,
       lines = { { id = "pe_default", text = "Lady Proudmoore keeps the peace with the orcs at Durotar, an' plenty in Stormwind grumble about it. I've my own view, but I'm a servant o' the Crown, so I'll hear yers first." } },
       choices = {
-        { text = "The peace keeps folk alive. Proudmoore is right.", next = "BACK", reply = "Aye, it does, an' I've seen what the alternative looks like. I'll keep my rifle loaded all the same.", fx = { align = { honor = 1 } } },
+        { text = "The peace keeps folk alive. Proudmoore is right.", next = "BACK", reply = "Aye, it does, an' I've seen what the alternative looks like. I'll keep my rifle loaded, mind.", fx = { align = { honor = 1 } } },
         { text = "You can't make peace with orcs. It won't last.", next = "BACK", reply = "Plenty agree wi' ye, back in Stormwind. Maybe ye're right, an' maybe that's why they keep sendin' me places.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -3038,7 +3038,7 @@ P:NPC {
     },
     herb = {
       lines = {
-        { id = "h_herb", text = "I have, and it's called wyrmtail, which ought to tell you where it grows. It closes a wound and dulls the pain better than anything else in my bag, but I've used the last of it, and the rest is out in the Dragonmurk and the Wyrmbog, east of here." },
+        { id = "h_herb", text = "It's called wyrmtail, which ought to tell you where it grows. It closes a wound and dulls the pain better than anything else in my bag, but I've used the last of it, and the rest is out in the Dragonmurk and the Wyrmbog, east of here." },
       },
       choices = {
         { text = "What does it look like?", next = "herb_look" },

@@ -161,7 +161,7 @@ P:NPC {
       lines = { { id = "xpt_mekkatorque_default", text = "Oh, a gnome without a workshop will make one out of whatever company will have them, and we've nowhere else to be, I'm sorry to say, not since Gnomeregan fell. Your friend is carrying a city on their back, you know, so do help them carry it." } },
       choices = {
         { text = "We'll help them take Gnomeregan back, High Tinker.", next = "BACK", reply = "I'll hold your company to that, because a gnome with friends at his back walks into the dark a great deal more bravely.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Gnomeregan is gone. Better to build something new elsewhere.", next = "BACK", reply = "Perhaps, and some of my engineers say the same, but I can't leave our people down there in the dark, not while there's any chance at all.", fx = { align = { order = -1 } } },
+        { text = "Gnomeregan is gone. Better to build something new elsewhere.", next = "BACK", reply = "Some of my engineers say the same, but I can't leave our people down there in the dark, not while there's any chance at all.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -488,7 +488,7 @@ P:NPC {
       },
       choices = {
         { text = "Then let me try.", next = "light_try" },
-        { text = "Faith and readings can work together.", next = "BACK", reply = "They can, and I'd like them to, so I'll keep taking my readings and let the priests keep praying, and perhaps we'll meet in the middle.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Faith and readings can work together.", next = "BACK", reply = "I'd like nothing better, so I'll keep taking my readings and let the priests keep praying, and perhaps we'll meet in the middle.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Your readings will cure the plague long before prayers do.", next = "BACK", reply = "Gears willing, they will, but I'd still rather have both, because when you're desperate you don't turn away any kind of help.", fx = { align = { light = -1 } } },
       },
     },
@@ -1231,7 +1231,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 50 } }, { class = { "MAGE", "PRIEST" } } } } },
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Dwarves invented a few legends of their own, I hear.", next = "BACK",
-          reply = "We did, and we put them on the walls, and they're all true, so you'll find no help there.", fx = { affinity = -1 } },
+          reply = "Every last one went up on the walls, and they're all true, so you'll find no help there.", fx = { affinity = -1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1256,7 +1256,7 @@ P:NPC {
     },
     opn_league = {
       lines = {
-        { id = "opn_league_q", text = "Some do, and some of them sit in the Senate and say it every season. The troggs came up out of our digs, I'll grant them that much, but I'd like to hear it from someone who isn't counting the coin. What do you make of the League?" },
+        { id = "opn_league_q", text = "Ha! Some of them sit in the Senate and say it every season. The troggs came up out of our digs, I'll grant them that much, but I'd like to hear it from someone who isn't counting the coin. What do you make of the League?" },
       },
       choices = {
         { text = "A people that forgets its past is lost. Keep digging.", next = "opn_league_r_admire", fx = { affinity = 2, align = { order = -1 }, opinion = { explorers_league = "admire" } } },
@@ -1908,7 +1908,7 @@ P:NPC {
     },
     cipher_teach = {
       lines = {
-        { id = "ct_default", text = "No, but here's the first lesson free: every cipher's written by somebody lazy, so find where they got lazy." },
+        { id = "ct_default", text = "Not likely, but here's the first lesson free: every cipher's written by somebody lazy, so find where they got lazy." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
@@ -2028,7 +2028,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you! I've told the Senate about ye twice now, an' they're beginnin' tae believe me, so come an' keep yer reputation up." },
-    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another visit, is it? Say yer piece quickly, if ye please, for the troggs dinnae wait for idle talk an' neither do I." },
+    { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Another visit, is it? Say yer piece quickly, if ye please, for the troggs dinnae wait for idle talk, an' I'll no' either." },
     { id = "g_prej", when = { prejudiced = true }, text = "A night elf at my quarry. Say your piece quickly, if you please; the troggs come up within the hour, and I'll not keep them waiting on ten thousand years of manners." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Ah, you. I've told the senate twice now that at least one Kaldorei knows how to pull their weight, and they look at me as though I've grown a second beard." },
     { id = "g_quarry", text = "Watch yer footing, for the troggs come up out o' the quarry like water from a cracked pipe." },
@@ -2181,7 +2181,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Put yerself in their boots for a moment. The kaldorei will no' see their trees fed tae our forges, an' I cannae say I blame them. The Senate thinks yer people are stubborn, an' they think the same o' us." } },
       choices = {
-        { text = "Ashenvale isn't Ironforge's to cut.", next = "BACK", reply = "No, it isnae. I'll tell the Senate ye said so, an' they'll grumble about cold forges for a week.", fx = { align = { order = -1 } } },
+        { text = "Ashenvale isn't Ironforge's to cut.", next = "BACK", reply = "No, it isnae. I'll tell the Senate ye said so, an' they'll grumble about cold forges till midwinter.", fx = { align = { order = -1 } } },
         { text = "A fair treaty could serve both peoples.", next = "BACK", reply = "It could, an' I've drafted one, but the Senate an' Darnassus are both too stubborn tae read it, so it sits on my desk.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

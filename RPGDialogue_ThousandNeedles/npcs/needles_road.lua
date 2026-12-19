@@ -370,7 +370,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Power, the same as she wants in Thunder Bluff, only out here no one watches her. The Grimtotem hold Darkcloud Pinnacle, and every season they take a little more of the canyon around it." } },
       choices = {
         { text = "Bring the matter before Cairne and let him judge.", next = "BACK", reply = "Cairne is wise, and he will listen, but he is slow to act against his own kin, and Magatha knows it.", fx = { align = { honor = 1 } } },
-        { text = "Strike the Pinnacle without warning. She'd do the same.", next = "BACK", reply = "She would, and that is exactly why I fear doing the same, because then we would be no better than her.", fx = { align = { honor = -1 } } },
+        { text = "Strike the Pinnacle without warning. She'd do the same.", next = "BACK", reply = "That is exactly why I fear doing the same, because then we would be no better than her.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -387,7 +387,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I would have you strike them however they fall fastest, for they have stopped fighting with honor. I'd rather a clean fight in the open, but I'll not mourn a Grimtotem who never saw the blade." } },
       choices = {
-        { text = "Even the Grimtotem deserve an honest fight.", next = "BACK", reply = "Perhaps, but they have stopped giving one, and I will not ask you to fight with one hand tied.", fx = { align = { honor = 1 } } },
+        { text = "Even the Grimtotem deserve an honest fight.", next = "BACK", reply = "They have stopped giving one, though, and I will not ask you to fight with one hand tied.", fx = { align = { honor = 1 } } },
         { text = "Honour's wasted on traitors. I'll strike unseen.", next = "BACK", reply = "I cannot argue, though it grieves me to agree, and I hope my father would forgive me for saying so.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },

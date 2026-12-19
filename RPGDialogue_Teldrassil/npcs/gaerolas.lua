@@ -106,7 +106,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they're victims. Spare those you can.", next = "BACK", reply = "You see it truly, friend. Every Gnarlpine you spare is one the forest may yet heal.", fx = { align = { light = 1 } } },
-        { text = "Victims or not, they nearly killed you. Cut them down.", next = "BACK", reply = "They did, and I bear no grudge for your anger on my behalf. Still, I would rather they were healed than slain.", fx = { align = { light = -1 } } },
+        { text = "Victims or not, they nearly killed you. Cut them down.", next = "BACK", reply = "Nearly, and I bear no grudge for your anger on my behalf. Still, I would rather they were healed than slain.", fx = { align = { light = -1 } } },
         { text = "What is making them mad?", next = "gnarlpine_moss" },
       },
     },

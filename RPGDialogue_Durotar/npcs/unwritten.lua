@@ -723,7 +723,7 @@ P:NPC {
     },
     rt_sh_disagree = {
       lines = {
-        { id = "rtsd_default", text = "Often, and loudly, around every fire. A shaman thinks a druid too slow. A druid thinks a shaman too quick to command what ought to be asked. They are both right, which is why they keep arguing." },
+        { id = "rtsd_default", text = "Loudly, around every fire. A shaman thinks a druid too slow. A druid thinks a shaman too quick to command what ought to be asked. They are both right, which is why they keep arguing." },
       },
       choices = {
         { text = "That sounds healthy, really.", next = "BACK", reply = "It is. A people that never argues has stopped thinking.", fx = { affinity = 1 } },

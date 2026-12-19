@@ -1125,7 +1125,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "Plenty passes across my desk on its way tae the King. Here's what I can repeat." } },
-    background = { { id = "tp_bg", text = "I advise the King an' act on his authority when he's elsewhere. My own story is very dull, an' I'd like tae keep it that way." } },
+    background = { { id = "tp_bg", text = "I advise the King an' act on his authority when he's elsewhere. My own story is very dull, an' I'd as soon it stayed dull." } },
     advice = { { id = "tp_ad", text = "Read the whole note before ye act on it. The important part's always at the bottom." } },
     uldaman = { { id = "tp_uldaman", text = "Titan vaults, an' Dark Irons diggin' in them, an' an advisor who cannae sleep.", next = "tablet" } },
     magni = { { id = "tp_magni", text = "The King carries more than he lets the Commons see, between his daughter, his brothers an' the Senate. I carry what he hands me an' try tae hand back less." } },
@@ -1451,7 +1451,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "There's my rider! The birds know yer smell by now, an' that's no' a thing I say tae many." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye'll get a gryphon, for I fly anyone who pays. But the birds dinnae care for ye, an' neither do I." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye'll get a gryphon, for I fly anyone who pays. But the birds dinnae care for ye, an' I'm no' much fonder o' ye myself." },
     { id = "g_ride", text = "Ye look like ye've somewhere tae be. Need one o' my gryphons?" },
     { id = "g_heat", text = "Feel that heat? My gryphons sleep through it like it's a summer's day, an' that's the Great Forge for ye." },
   },
@@ -1487,7 +1487,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "They're raised beside it from the egg, an' they grow up thinkin' fire's just weather. A Wildhammer bird would moult in a week down here, but mine preen in the sparks like it's a warm spring day." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They're raised beside it from the egg, an' they grow up thinkin' fire's just weather. That {pet} would never stand the heat so well, I'd wager, but it's a fine beast all the same." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They're raised beside it from the egg, an' they grow up thinkin' fire's just weather. That {pet} would never stand the heat so well, I'd wager, but it's a fine beast for all that." },
       },
       choices = {
         { text = "A beast is made by how it's raised. You've done well.", next = "BACK", reply = "Thank ye kindly. I'll tell the birds ye said so, though they'll pretend no' tae care, bein' gryphons.", fx = { align = { honor = 1 } } },
@@ -1710,7 +1710,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Always, but nothin' ye'd need a fireball tae settle. A mage who can keep a secret is worth his weight in thorium tae the Circle, so if ye ever fancy a quieter sort o' work, ye know where tae find me." } },
+      lines = { { id = "xmage_default", text = "Och, it always hums, but nothin' ye'd need a fireball tae settle. A mage who can keep a secret is worth his weight in thorium tae the Circle, so if ye ever fancy a quieter sort o' work, ye know where tae find me." } },
       choices = {
         { text = "I serve Ironforge, Blackbeard, not the Hidden Circle.", next = "BACK", reply = "I'll no' hold it against ye, matey, but if Ironforge ever stops payin', the Circle's door is open.", fx = { align = { order = 1 } } },
         { text = "A quieter sort of work sounds well paid. I'm listening.", next = "BACK", reply = "I thought ye might be, matey, so come down the stair one evenin' an' we'll talk somewhere the walls cannae hear us.", fx = { align = { order = -1 } } },

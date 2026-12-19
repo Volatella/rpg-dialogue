@@ -645,7 +645,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_bg", text = "I mixed potions in Gnomeregan, before, and I mixed drinks in Gnomeregan too, just never in the same shop." } },
     advice = { { id = "tp_ad", text = "Stir clockwise, unless the recipe says otherwise. And if it smokes, step back." } },
-    gadgetzan = { { id = "tp_gadgetzan", text = "The goblins in Gadgetzan sell potions that do exactly what the label says, at least until they don't. I've a cousin who drank one and spoke only in rhymes for a week." } },
+    gadgetzan = { { id = "tp_gadgetzan", text = "The goblins in Gadgetzan sell potions that do exactly what the label says, at least until they don't. I've a cousin who drank one and spoke only in rhymes until the next full moon." } },
     forsaken = { { id = "tp_forsaken", text = "The Forsaken brew plagues, so the rumors go, and I'd like a sample just to see how they did it. Purely for science, and with the lid on very tight, I promise." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "I sell my brightest potions at the Faire, the ones that make you glow for an hour, and the children love them. Don't tell their mothers, please." } },
     _none = { { id = "tp_none", text = "I don't know about that, sorry, and I can't distil an answer out of nothing, though I've tried! Ask me about potions instead." } },

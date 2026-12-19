@@ -44,7 +44,7 @@ P:NPC {
         { id = "dda_default", text = "Everything! Ameth'Aran was a Highborne city, and the elves will barely talk about the Highborne, so every carved stone is a page of history nobody else will read to us. A curse and a fallen city, and a ghost or two by the sound of it, which is exactly what makes for good archaeology." },
       },
       choices = {
-        { text = "The elves might not want strangers digging there.", next = "BACK", reply = "They don't, and Tysha has told me so in very polite and very firm words. I only look, I promise, and I take nothing that's nailed down.", fx = { align = { order = 1 } } },
+        { text = "The elves might not want strangers digging there.", next = "BACK", reply = "Oh, they don't. Tysha has told me so in very polite and very firm words. I only look, I promise, and I take nothing that's nailed down.", fx = { align = { order = 1 } } },
         { text = "History belongs to whoever is brave enough to dig.", next = "BACK", reply = "Ha! It's the League's motto in all but name! Don't say it in front of the Sentinels, though.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -300,7 +300,7 @@ P:NPC {
     stems_grim = {
       lines = { { id = "sg_default", text = "Grim enough that I sleep poorly because of it. But someone in Auberdine must look closely at the ugly things, or one day they'll be at our gates and we'll have no idea what they once were." } },
       choices = {
-        { text = "Knowing the enemy is worth any cost.", next = "BACK", reply = "I would pay it again. But I sleep poorly all the same.", fx = { align = { light = -1 } } },
+        { text = "Knowing the enemy is worth any cost.", next = "BACK", reply = "I would pay it again. But I sleep poorly for it.", fx = { align = { light = -1 } } },
         { text = "Some knowledge stains whoever gathers it. Be careful.", next = "BACK", reply = "I know, and I am careful, as careful as anyone can be. That is why I sleep so poorly.", fx = { align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -318,7 +318,7 @@ P:NPC {
       lines = { { id = "fc_default", text = "I don't know it, and that is why I study rather than simply preach. But Azshara's court was full of clever, proud people who were certain they knew their own limits, and look at the sea where they used to live." } },
       choices = {
         { text = "Then warn them, before it's too late.", next = "BACK", reply = "I have tried, and they laugh, the way Azshara's court laughed. I will keep trying.", fx = { align = { light = 1 }, learn = { "highborne" } } },
-        { text = "They made their choice. Let them pay for it.", next = "BACK", reply = "They will, and so will everyone near them. That is what frightens me.", fx = { align = { light = -1 }, learn = { "highborne" } } },
+        { text = "They made their choice. Let them pay for it.", next = "BACK", reply = "So will everyone near them. That is what frightens me.", fx = { align = { light = -1 }, learn = { "highborne" } } },
       },
     },
     fear_care = {
@@ -373,7 +373,7 @@ P:NPC {
     },
     argos_fears = {
       lines = {
-        { id = "af2_default", text = "He does not, and we argue about it in every letter. Argos says the Alliance is the only reason Darnassus has a voice beyond its own shores, but he lives a short walk from the Mage Quarter in Stormwind, and he writes that the air there tastes of copper as though that were charming." },
+        { id = "af2_default", text = "Not in the least. We argue about it in every letter. Argos says the Alliance is the only reason Darnassus has a voice beyond its own shores, but he lives a short walk from the Mage Quarter in Stormwind, and he writes that the air there tastes of copper as though that were charming." },
       },
       choices = {
         { text = "Argos is right. Darnassus needs the Alliance.", next = "BACK", reply = "Needs it, yes, the way a wounded man needs a surgeon, and I'd still count the knives. Tell him I said so, if you pass him.", fx = { align = { honor = 1 }, opinion = { alliance = "useful" } } },
@@ -620,13 +620,13 @@ P:NPC {
       lines = { { id = "xo_default", text = "Perhaps not, {class}, though the forest is patient and orcs are not. I've heard some of them are only cutting wood to build their new homes, and I've heard others boast of the demigod they killed there, so I can't tell you which kind will stay." } },
       choices = {
         { text = "An orc with an axe in our forest is an enemy.", next = "BACK", reply = "I have fought many of them. But some are only cutting wood to keep warm.", fx = { align = { honor = 1 } } },
-        { text = "Some might be bargained with. Worth trying.", next = "BACK", reply = "Perhaps, and I have heard of it, though I have never seen it. I would be glad to be proven wrong.", fx = { align = { honor = -1 } } },
+        { text = "Some might be bargained with. Worth trying.", next = "BACK", reply = "I have heard of it, though I have never seen it. I would be glad to be proven wrong.", fx = { align = { honor = -1 } } },
       },
     },
     kal_cult = {
       lines = { { id = "kcu_d", text = "No, they never did, they only changed their faces. Balthule watches the Dark Strand at the Tower of Althalaxx on the road north, and every time he reports, there are more of them, mortals who want what the Highborne wanted and think they are cleverer than the Highborne were." } },
       choices = {
-        { text = "Then they'll end the way the Highborne did.", next = "BACK", reply = "Yes, but they will take a forest with them if we let them. Talk to Balthule.", fx = { learn = { "highborne" } } },
+        { text = "Then they'll end the way the Highborne did.", next = "BACK", reply = "Likely. They will take a forest with them if we let them. Talk to Balthule.", fx = { learn = { "highborne" } } },
         { text = "I'd like to talk about something else, Sentinel.", next = "BACK" },
       },
     },
@@ -745,7 +745,7 @@ P:NPC {
       },
     },
     danger = {
-      lines = { { id = "da_default", text = "There are things under the Great Sea that could swallow a ship whole, and every sailor here has seen a shadow pass under the hull that was longer than the hull. They've never come up for the Bravery, and I say a word to Elune each time she leaves, just to keep it that way." } },
+      lines = { { id = "da_default", text = "There are things under the Great Sea that could swallow a ship whole, and every sailor here has seen a shadow pass under the hull that was longer than the hull. They've never come up for the Bravery, and I say a word to Elune each time she leaves, just in case." } },
       choices = {
         { text = "Elune keeps the ships. That's good enough for me.", next = "BACK", reply = "Good enough for me, too, and for every sailor on this dock. We have never lost a ship on either crossing.", fx = { align = { order = 1 } } },
         { text = "Prayers don't patch hulls. I'll trust the carpenters.", next = "BACK", reply = "They do not, I know, and the carpenters are very good. But I pray anyway.", fx = { align = { order = -1 } } },
@@ -858,7 +858,7 @@ P:NPC {
     ore = {
       lines = { { id = "or_default", text = "Copper and tin in the hills along the road, and the odd seam of silver if ye're lucky and nobody's looking. The trouble is getting to it, because every other vein here has a tree growing out of it, and the elves get funny when ye take a pick near a tree." } },
       choices = {
-        { text = "Mining's honest work, whatever the elves think.", next = "BACK", reply = "Aye, it is. And the elves buy the copper all the same.", fx = { align = { honor = 1 } } },
+        { text = "Mining's honest work, whatever the elves think.", next = "BACK", reply = "Aye, it is. And the elves buy the copper, for all that.", fx = { align = { honor = 1 } } },
         { text = "Mining's just smashing rocks for coin.", next = "BACK", reply = "Then smash 'em yourself and see how far ye get without me.", fx = { align = { honor = -1 } } },
         { text = "Then I'll mine around the trees.", next = "ore_trees" },
         { text = "Silver, you said?", next = "ore_silver" },
@@ -1011,7 +1011,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "When Gnomeregan fell, those of us who got out went wherever there was a roof, and an elf captain offered me passage over the sea. I said yes before I'd thought about it, which is how I make most decisions, and how I make most explosions." } },
       choices = {
         { text = "Gnomeregan will be retaken someday, mark my words.", next = "BACK", reply = "Oh, I hope so! Until then, I'll keep tinkering here.", fx = { align = { order = 1 } } },
-        { text = "Gnomeregan's gone. Better to build something new.", next = "BACK", reply = "Maybe, but it was home. Please mind the cog.", fx = { align = { order = -1 } } },
+        { text = "Gnomeregan's gone. Better to build something new.", next = "BACK", reply = "It was home, though. Please mind the cog.", fx = { align = { order = -1 } } },
         { text = "Do you think Gnomeregan will be taken back?", next = "gnomeregan" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

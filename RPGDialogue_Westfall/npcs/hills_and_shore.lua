@@ -253,7 +253,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll leave the sea to its own pace.", next = "BACK", reply = "A fisherman's answer, and a rare one from your sort. The tide will thank you, slow as it is.", fx = { align = { order = 1 } } },
-        { text = "Waiting is for people without spells.", next = "BACK", reply = "Maybe so, but the fish don't care much for spells. They come when they come.", fx = { align = { order = -1 } } },
+        { text = "Waiting is for people without spells.", next = "BACK", reply = "The fish don't care much for spells, though. They come when they come.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Kriggon.", next = "BACK" },
       },
     },
@@ -381,7 +381,7 @@ P:NPC {
       big = true,
       lines = { { id = "md_default", text = "A few adventurers have, and they come back every time. Some say we should burn the huts and be done with it, and some say the shore was theirs before it was ours, and I've stopped knowing which I believe." } },
       choices = {
-        { text = "Burn them out. People need this shore.", next = "BACK", reply = "Maybe, but they'll only come back angrier, I reckon. Still, I'd not stop you.", fx = { align = { light = -1 } } },
+        { text = "Burn them out. People need this shore.", next = "BACK", reply = "They'll only come back angrier, I reckon. Still, I'd not stop you.", fx = { align = { light = -1 } } },
         { text = "Share the shore. Fighting them only brings more.", next = "BACK", reply = "I've come round to the same, mostly. The sea's big enough, if we let it be.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

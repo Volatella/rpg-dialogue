@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll light one for them, then.", next = "BACK", reply = "I'll light one beside you, if you'll let me. Grief should never go up alone.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "The dead are gone. Rockets won't change that.", next = "BACK", reply = "Maybe not, but I watched a widow laugh last year when a green one went up crooked, and she hadn't laughed since the autumn. That's something.", fx = { align = { light = -1 } } },
+        { text = "The dead are gone. Rockets won't change that.", next = "BACK", reply = "I watched a widow laugh last year when a green one went up crooked, and she hadn't laughed since the autumn. That's something.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -59,7 +59,7 @@ P:NPC {
     rv_you2 = {
       lines = { { id = "rvy2_1", text = "Very well. Where did you sleep last night, and who saw you there? The Knight Commander answers that question for me every week, and so does Sergeant Riftan, though he complains about it." } },
       choices = {
-        { text = "In Farholde's barracks. Ask Riftan, he snores.", next = "BACK", reply = "He does, and you're the third person to tell me so. I'll put that down in your favour.", fx = { affinity = 1, trait = { witty = 1 } } },
+        { text = "In Farholde's barracks. Ask Riftan, he snores.", next = "BACK", reply = "Loudly, and you're the third person to tell me so. I'll put that down in your favour.", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "That's my own business, Interrogator.", next = "BACK", reply = "Certainly it is. Everything is someone's business, and in time most of it becomes mine." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Even a cultist deserves fair treatment once he's captured.", next = "BACK", reply = "Fair, yes, and patient. Frightened men lie, and a man who's been treated fairly tells me more.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Hurt them until they talk. They'd do worse to us.", next = "BACK", reply = "They would, and they'd learn nothing, which is why I don't take my lessons from cultists.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Hurt them until they talk. They'd do worse to us.", next = "BACK", reply = "And they'd learn nothing, which is why I don't take my lessons from cultists.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What do the cultists tell you?", next = "cultists" },
         { text = "How do you make them talk?", next = "methods" },
         { text = "What's with the questions? I'm on your side.", next = "trust" },

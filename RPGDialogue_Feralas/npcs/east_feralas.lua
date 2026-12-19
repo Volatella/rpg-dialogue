@@ -323,7 +323,7 @@ P:NPC {
     },
     w7_after3 = {
       lines = {
-        { id = "w7_after3_l1", text = "Perhaps, and then the darters would be dead while we waited for permission. I'll take the reprimand over the guilt." },
+        { id = "w7_after3_l1", text = "Ask, and the darters would be dead while we waited for permission. I'll take the reprimand over the guilt." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

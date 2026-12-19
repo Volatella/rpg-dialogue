@@ -17,7 +17,7 @@ P:NPC {
     { id = "g_disp_warm", when = { metBefore = true, disposition = { min = 65 } }, text = "Ishnu-alah, friend. Come and watch the boats with me a while. You always notice the ones I miss." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Ishnu-alah. I am watching the boats. Please, let me watch them in peace." },
     { id = "g_default", text = "Ishnu-alah, traveller. You have the look of someone just off a boat, or about to board one." },
-    { id = "g_back", when = { metBefore = true }, text = "Auberdine sees you again, then. Most pass through only once, so I am glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Auberdine sees you again, then. Most pass through only once, so this is a pleasure." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "A fair night to you. The mist has lifted enough to show the moon, which does not happen often here." },
     { id = "yg_0", when = { race = "Gnome" }, text = "A gnome, on our dock! Please do not take anything apart. The last of your kind dismantled our bell, and we still have not put it back together." },
   },
@@ -147,7 +147,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the children still swim?", next = "w_before2" },
-        { text = "It sounds like a lovely town.", next = "BACK", reply = "It was, and in daylight it still is. Only the lamps have changed, and the reason we light them." },
+        { text = "It sounds like a lovely town.", next = "BACK", reply = "In daylight it still is. Only the lamps have changed, and the reason we light them." },
       },
     },
     w_before2 = {
@@ -267,7 +267,7 @@ P:NPC {
     },
     hello = {
       lines = {
-        { id = "h_druid", when = { class = "DRUID" }, text = "I am Ullanna, and I keep trade supplies here for those who walk the grove. A druid will have come for Onu and not for my thread, but I am glad to see you all the same." },
+        { id = "h_druid", when = { class = "DRUID" }, text = "I am Ullanna, and I keep trade supplies here for those who walk the grove. A druid will have come for Onu and not for my thread, but I am glad to see you nonetheless." },
         { id = "h_default", text = "I am Ullanna, and I sell trade supplies at the Grove of the Ancients, halfway down a coast with no other shop on it. Crafters bound for Ashenvale stop with me, and so does anyone who has torn a pack on the way from Auberdine." },
       },
       again = {

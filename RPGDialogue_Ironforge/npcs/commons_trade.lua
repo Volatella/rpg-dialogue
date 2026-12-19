@@ -705,7 +705,7 @@ P:NPC {
         { text = "A charter should mean every member truly stands together.", next = "BACK", reply = "Every member, aye, an' it's why I make every founder sign in person.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pad the charter with names. Nobody checks who's really in it.", next = "BACK", reply = "I check, friend, an' I've struck off more padded charters than ye'd believe.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then we'll register properly, fee, crest and all.", next = "BACK", reply = "Grand! I'll write it in my best hand, so the old families have somethin' handsome tae grumble at.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The earth doesn't need a guild charter, Jondor.", next = "BACK", reply = "No, but the Senate does, an' they'll want tae know who ye are when ye come marchin' through the Commons in matchin' cloaks.", fx = { align = { order = -1 } } },
+        { text = "The earth doesn't need a guild charter, Jondor.", next = "BACK", reply = "Aye, but the Senate does, an' they'll want tae know who ye are when ye come marchin' through the Commons in matchin' cloaks.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -983,7 +983,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "A few, for the dwarves who came home from Lordaeron an' wanted the old colours, though I had tae work from a sketch some old knight drew in the Stonefire Tavern. I got the hand wrong the first time, an' he made me unpick every stitch." } },
       choices = {
         { text = "He was right to. The colours deserve to be done properly.", next = "BACK", reply = "He was. That old knight cried when he saw the finished tabard, an' so did I.", fx = { align = { honor = 1 } } },
-        { text = "A crest is only cloth. Nobody bleeds for a tabard.", next = "BACK", reply = "No, but many have bled under one, an' I'll no' have ye say it so lightly in my shop, paladin.", fx = { align = { honor = -1 } } },
+        { text = "A crest is only cloth. Nobody bleeds for a tabard.", next = "BACK", reply = "Many a dwarf has bled under one, though, an' I'll no' have ye say it so lightly in my shop, paladin.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Lyesa.", next = "BACK" },
       },
     },
@@ -1186,7 +1186,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Anythin' that breathes, whispers or tries tae open its own box, an' I've had all three in my time. My family's kept the Vault for generations, an' this door's never once been opened from the inside, so I'd like tae keep it that way." },
+        { id = "xlock_default", text = "Anythin' that breathes, whispers or tries tae open its own box, an' I've had all three in my time. My family's kept the Vault for generations, an' this door's never once been opened from the inside, an' it'll no' start on my watch." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Anythin' that breathes, whispers or tries tae open its own box, an' I'm lookin' at somethin' right now that could likely manage all three. My family's kept the Vault for generations, an' this door's never once been opened from the inside, so yer demon waits on the public side o' the counter where my guards can see it." },
       },
       choices = {

@@ -780,7 +780,7 @@ P:NPC {
     hr_feign = {
       big = true,
       lines = {
-        { id = "hrf_default", text = "You will, and it's the strangest gift on the whole road: you fall, and stop breathing, and let your enemy believe it has won, and then you rise when it turns away. The Sentinels laughed when they first saw us do it, and then they asked us to teach them." },
+        { id = "hrf_default", text = "Oh, you will. It's the strangest gift on the whole road: you fall, and stop breathing, and let your enemy believe it has won, and then you rise when it turns away. The Sentinels laughed when they first saw us do it, and then they asked us to teach them." },
       },
       choices = {
         { text = "It's cunning, and cunning keeps a hunter alive.", next = "hr_road", reply = "The owl and the opossum would agree with you. Use it well.", fx = { align = { honor = -1 } } },
@@ -936,7 +936,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Only when it's swung carelessly, and I suspect your order swings it less carelessly than most. Show my students that strength can be held back as well as used, and you'll teach them something I've struggled to." } },
       choices = {
         { text = "Strength held back is still strength, and I'll show them.", next = "BACK", reply = "Then my students will have a teacher in you, paladin, as much as in me. Come and show them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Strength is for using, and holding back gets people killed.", next = "BACK", reply = "Sometimes, and sometimes the strength that holds back is the only reason anyone lives. I hope you never have to learn which.", fx = { align = { order = -1 } } },
+        { text = "Strength is for using, and holding back gets people killed.", next = "BACK", reply = "Now and then. But sometimes the strength that holds back is the only reason anyone lives. I hope you never have to learn which.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -953,11 +953,11 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Some do, and I tell them it's a different bond, because they become the beast for a while and you walk beside one for years. The best of them come to respect you for it, and the rest grow up eventually." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some do, and I tell them it's a different bond, because they become the beast for a while and you walk beside one for years. Your {pet} has the calm of a well-loved animal, and Cenarius would be glad of it." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some do, and I tell them it's a different bond, because they become the beast for a while and you walk beside one for years. Your {pet} has the calm of a well-loved animal, and Cenarius himself would smile to see it." },
       },
       choices = {
         { text = "My companion is family, as Cenarius would want.", next = "BACK", reply = "Then Cenarius smiles on you, and so do I. He ran with the stags himself, and he never once called one of them a tool.", fx = { align = { light = 1 } } },
-        { text = "It's a hunting beast. Sentiment gets you killed.", next = "BACK", reply = "Perhaps, but so does a lack of it, hunter. The beast that loves you will fight harder than the one that fears you.", fx = { align = { light = -1 } } },
+        { text = "It's a hunting beast. Sentiment gets you killed.", next = "BACK", reply = "So does a lack of it, hunter. The beast that loves you will fight harder than the one that fears you.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
     },
@@ -1098,7 +1098,7 @@ P:NPC {
       },
       choices = {
         { text = "The druids' sleep kept the world whole. It mattered.", next = "BACK", reply = "I believe it did, though I'd rather a Sentinel said so than a druid. Bless you for saying it.", fx = { align = { order = 1 }, opinion = { druids = "admire" } } },
-        { text = "The Sisterhood paid for the Circle's dreaming.", next = "BACK", reply = "They did, and the Circle has a long debt to pay. I try to pay a little of it every day.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
+        { text = "The Sisterhood paid for the Circle's dreaming.", next = "BACK", reply = "The Circle has a long debt to pay. I try to pay a little of it every day.", fx = { align = { order = -1 }, opinion = { druids = "wary" } } },
         { text = "I had something else on my mind, Denatharion.", next = "BACK" },
       },
     },

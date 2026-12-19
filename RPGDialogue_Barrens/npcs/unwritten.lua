@@ -387,7 +387,7 @@ P:NPC {
       },
     },
     trust = {
-      lines = { { id = "t_default", text = "It doesn't, and it shouldn't, which is why the work suits me. A spy everyone suspects is a spy nobody watches closely, because they think they already know what he is." } },
+      lines = { { id = "t_default", text = "Trust me? It shouldn't, which is why the work suits me. A spy everyone suspects is a spy nobody watches closely, because they think they already know what he is." } },
       choices = {
         { text = "A clever lie is still a lie.", next = "trust_end", fx = { align = { honor = 1 } } },
         { text = "Lies win wars as well as axes do.", next = "trust_end", fx = { align = { honor = -1 } } },
@@ -548,7 +548,7 @@ P:NPC {
       },
     },
     w5_quiet = {
-      lines = { { id = "w5_quiet_l", text = "Carve little fetishes outta wood, mon, an' sell them to the grunts for luck. They don't believe in de loa, but they buy two each. Some nights I throw axes at a post with the orcs, an' I win, an' dey stop buyin' fetishes for a week." } },
+      lines = { { id = "w5_quiet_l", text = "Carve little fetishes outta wood, mon, an' sell them to the grunts for luck. They don't believe in de loa, but they buy two each. Some nights I throw axes at a post with the orcs, an' I win, an' dey stop buyin' fetishes till de next moon." } },
       choices = {
         { text = "Do you ever let them win?", next = "w5_quiet2" },
         { text = "Show me how to throw like a Darkspear.", next = "BACK", when = { race = "Troll" }, reply = "Feet like dis, wrist loose, an' let de axe decide. Don't tell de orcs I teach you." },
@@ -957,7 +957,7 @@ P:NPC {
       },
     },
     hides = {
-      lines = { { id = "hd_default", text = "Kodo and plainstrider from the hunters, zhevra when I'm lucky, and raptor when somebody is braver than they are smart. Raptor makes the best jerkins, and you can tell your friends I said so." } },
+      lines = { { id = "hd_default", text = "Kodo and plainstrider from the hunters, zhevra when I'm lucky, and raptor when somebody is braver than they are smart. Raptor makes the best jerkins, and you can quote me on that." } },
       choices = {
         { text = "Do the tauren mind you selling kodo?", next = "tauren" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1101,7 +1101,7 @@ P:NPC {
       },
     },
     father_end = {
-      lines = { { id = "fe_default", text = "Perhaps, and perhaps not. I only want him home with both arms, and I leave the rest to the Warchief." } },
+      lines = { { id = "fe_default", text = "So they tell me. I only want him home with both arms, and I leave the rest to the Warchief." } },
       choices = { { text = "I hope he comes home soon.", next = "BACK", fx = { affinity = 1 } } },
     },
     mogg = {
@@ -1967,7 +1967,7 @@ P:NPC {
       lines = {
         { id = "h_default", text = "I am High Mountain, and in this season the people come to honour the elders of their past. I sit here so they have someone to honour, which is a strange duty, but a gentle one." },
         { id = "h_q", when = { questActive = TODO_QUEST("High Mountain the Elder") }, text = "Respects paid, and gladly received. Take this coin of the ancestors, and carry it with a light heart." },
-        { id = "h_tauren", when = { race = "Tauren" }, text = "A child of the herds comes to the old bull. The Earth Mother smiles on this, and so do I." },
+        { id = "h_tauren", when = { race = "Tauren" }, text = "A child of the herds comes to the old bull. The Earth Mother smiles on this, and this old bull smiles with her." },
       },
       again = {
         { id = "h_again", text = "An old bull has more stories than hooves, and nowhere better to put them." },
@@ -2518,7 +2518,7 @@ P:NPC {
     },
     xorcs2 = {
       lines = {
-        { id = "x_xorcs2", text = "Maybe so, but she isn't the one standing on this wall when the drums start. I'll keep the powder dry and leave the hoping to her." },
+        { id = "x_xorcs2", text = "Easy said from Theramore. She isn't the one standing on this wall when the drums start. I'll keep the powder dry and leave the hoping to her." },
       },
       choices = {
         { text = "Someone has to try for peace first.", next = "BACK", reply = "Someone luckier than me, I hope.", fx = { align = { light = 1 } } },
@@ -2545,7 +2545,7 @@ P:NPC {
     },
     ygob = {
       lines = {
-        { id = "yygob_d", text = "We do, and it sticks in my throat. But a cannon without powder is a very heavy chair, and I'd rather be a hypocrite with a loaded gun than an honest man with a dead one." },
+        { id = "yygob_d", text = "Aye, from those very goblins, and it sticks in my throat. But a cannon without powder is a very heavy chair, and I'd rather be a hypocrite with a loaded gun than an honest man with a dead one." },
       },
       choices = {
         { text = "Do what you must to hold the tower.", next = "BACK", reply = "That's soldiering, friend. Lady Proudmoore would say the same, quietly.", fx = { align = { honor = -1 } } },
@@ -3266,7 +3266,7 @@ P:NPC {
     },
     xwrong = {
       lines = {
-        { id = "x_xwrong", text = "Probably, but I've nae missed a quilboar yet, so I'll keep holdin' it my way. The trick's in the breathin', and in not lettin' the wind tell ye lies." },
+        { id = "x_xwrong", text = "Could be, lad. I've nae missed a quilboar yet, so I'll keep holdin' it my way. The trick's in the breathin', and in not lettin' the wind tell ye lies." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -3625,7 +3625,7 @@ P:NPC {
     yhonour = {
       lines = {
         { id = "yyhonour_v0", when = { race = "Tauren" }, text = "A child of the Earth Mother who hears the spirits. Lay your hand on the stone and the warrior will know a kinsman stood here." },
-        { id = "yyhonour_d", text = "You may, and gladly. Speak the warrior's name to the wind, though you do not know it, and the wind will carry it where it needs to go. The earth here is grateful for one who listens." },
+        { id = "yyhonour_d", text = "Gladly. Speak the warrior's name to the wind, though you do not know it, and the wind will carry it where it needs to go. The earth here is grateful for one who listens." },
       },
       choices = {
         { text = "I will.", next = "BACK", reply = "More than most who pass this way have done.", fx = { affinity = 1 } },

@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.19.0 (2026-12-19): Words in Their Own Mouths
+- NPC answers no longer echo the player's question in one stock shape.
+
 ## 1.18.0 (2026-12-19): Hearthside Manners
 - More stock openers speak in each NPC's own voice.
 

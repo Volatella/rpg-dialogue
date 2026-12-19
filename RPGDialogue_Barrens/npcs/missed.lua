@@ -207,7 +207,7 @@ P:NPC {
       lines = { { id = "w2_default", text = "Gakin writes now and then to say I ought to come back to civilisation, as he puts it. I always mean to answer, and then I look ahead and see that I didn't, so I save myself the ink." } },
       choices = {
         { text = "That's one way to keep up a friendship.", next = "BACK", fx = { affinity = 1 } },
-        { text = "You could still surprise yourself and write.", next = "BACK", reply = "I could, and once or twice I've seen myself do it. He never writes back about those letters, which tells me something about my handwriting." },
+        { text = "You could still surprise yourself and write.", next = "BACK", reply = "Once or twice I've seen myself do it. He never writes back about those letters, which tells me something about my handwriting." },
       },
     },
     see = {
@@ -289,7 +289,7 @@ P:NPC {
         { id = "lv3_human", when = { race = "Human" }, text = "You're from Stormwind, and you've likely left someone there who doesn't write either. Tell me, what will you do when she wears that someone's face and asks you nicely?" },
       },
       choices = {
-        { text = "Refuse her, every time, and make her hate me for it.", next = "BACK", reply = "Good, though she'll hate you either way, and it's better to be hated for the right reason. Gakin will be pleased, and you may tell him I said so.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Refuse her, every time, and make her hate me for it.", next = "BACK", reply = "Good, though she'll hate you either way, and it's better to be hated for the right reason. Gakin will be pleased, and you may tell him so from me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Give her a little, so she works harder for more.", next = "BACK", reply = "Some do it that way, and a few even last. I've seen how it ends for the rest, though, so I'll save my good wishes for someone else.", fx = { align = { order = -1 } } },
         { text = "I don't know yet. That's honest, at least.", next = "BACK", reply = "It's honest, and it's the best answer I've heard this year. Keep not knowing a while longer, and keep looking hard at her.", fx = { trait = { cautious = 1 } } },
       },

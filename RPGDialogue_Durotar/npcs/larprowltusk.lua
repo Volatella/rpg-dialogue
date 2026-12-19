@@ -140,7 +140,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Sand in Tanaris and blood in these times, mon, and there will be plenty of both before we be through. The Darkspear lose too many already, on the isles and before that in the jungle, and I won't spend more where I don't have to." } },
       choices = {
         { text = "A war won without bloodshed is the best kind.", next = "BACK", reply = "Dat be the best kind, mon, and the hardest to find. The Darkspear been bleeding long enough, so I hunt for it every day.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some blood should be spilled. They'd spill ours.", next = "BACK", reply = "They would, and they will, if we let them. When the time come, I'll spill it gladly, but not one drop before.", fx = { align = { honor = -1 } } },
+        { text = "Some blood should be spilled. They'd spill ours.", next = "BACK", reply = "They will, if we let them. When the time come, I'll spill it gladly, but not one drop before.", fx = { align = { honor = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },

@@ -328,7 +328,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     danger = {
-      lines = { { id = "d_default", text = "There are pirates down the shore and sea turtles a good deal bigger than I am in the shallows, but neither has shown the slightest interest in one small gnome. I think I simply don't look profitable, and I mean to keep it that way." } },
+      lines = { { id = "d_default", text = "There are pirates down the shore and sea turtles a good deal bigger than I am in the shallows, but neither has shown the slightest interest in one small gnome. I think I simply don't look profitable, and I intend to stay unprofitable." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     work = {

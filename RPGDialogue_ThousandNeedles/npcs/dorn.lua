@@ -21,7 +21,7 @@ P:NPC {
     { id = "g_endurance", when = { questActive = TODO_QUEST("Test of Endurance") }, text = "The Roguefeather Den, west of Freewind. Take friends, and bring me Grenka's claw." },
     { id = "g_strength", when = { questActive = TODO_QUEST("Test of Strength") }, text = "Your body has endured. Now show me it can overcome." },
     { id = "g_lore", when = { questActive = TODO_QUEST("Test of Lore") }, text = "The mind is the last of the facets, and the longest road. Follow it where it leads you." },
-    { id = "g_away", when = { away = 14 }, text = "{away} away, and you return. That was not certain, and I'm glad of it." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}, and still you return. That was not certain, and the Earth Mother has my thanks." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 6 }, text = "You've changed since you stood on my planks. The body shows it, and I suspect the spirit does too." },
   },
 

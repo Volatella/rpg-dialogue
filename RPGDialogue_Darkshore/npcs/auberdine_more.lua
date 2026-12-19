@@ -26,7 +26,7 @@ P:NPC {
       text = "The cubs born this spring are calm, friend, every one I have seen. I owe that to you more than to any of my potions." },
     { id = "g_away", when = { away = 14 }, text = "Away {away}, friend, and you still have all your fingers, I see. The bears have not had the better of you yet." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much since you first helped me with the thistle bears. Strength and gentleness together are rare, so keep both." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "The village speaks well of your help these past days. A healer's work, in its way, and I'm glad of it." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "The village speaks well of your help these past days. A healer's work, in its way, and it does my old heart good." },
   },
 
   notice = {
@@ -284,7 +284,7 @@ P:NPC {
       },
     },
     kal_furb = {
-      lines = { { id = "kfu_d", text = "No, and I said as much to Thundris before you were off the boat. The furbolgs of Darkshore were Cenarius's friends and ours from the days before the Sundering, and if something can poison them and the bears in the same season, it is not a fever, it is a hand." } },
+      lines = { { id = "kfu_d", text = "I said as much to Thundris before you were off the boat. The furbolgs of Darkshore were Cenarius's friends and ours from the days before the Sundering, and if something can poison them and the bears in the same season, it is not a fever, it is a hand." } },
       choices = {
         { text = "Whose hand, do you think?", next = "kal_furb2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -295,7 +295,7 @@ P:NPC {
       choices = { { text = "Then we cut off the hand. Something else.", next = "BACK", fx = { learn = { "satyrs" } } } },
     },
     hnt_tame = {
-      lines = { { id = "hta_d", text = "It would, and I beg you not to try it, hunter. The sickness sleeps in the blood for a while, so a bear that seems gentle in the trap can turn on you a week later, and on your other companions too, which is worse." } },
+      lines = { { id = "hta_d", text = "Without question, and I beg you not to try it, hunter. The sickness sleeps in the blood for a while, so a bear that seems gentle in the trap can turn on you a week later, and on your other companions too, which is worse." } },
       choices = {
         { text = "Then I'll tame only the clean ones.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "And if I'd already tamed one?", next = "hnt_tame2" },
@@ -515,7 +515,7 @@ P:NPC {
         { id = "de2_default", text = "I have been a Sentinel a long time, and outsiders who come to help usually want something. Delgren wants nothing but to see the cult broken, so far as I can tell, and I've stopped looking for the catch." },
       },
       choices = {
-        { text = "Some people simply want to help.", next = "BACK", reply = "Some do, and I am trying to believe it of Delgren. It is not easy after so long.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Some people simply want to help.", next = "BACK", reply = "I am trying to believe it of Delgren. It is not easy after so long.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Keep looking. Everyone wants something.", next = "BACK", reply = "I will, and I always have. It's how I've kept Auberdine's stores from walking off.", fx = { align = { honor = -1 }, trait = { skeptical = 1 } } },
       },
     },
@@ -674,7 +674,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my companion clear of the roost.", next = "BACK", reply = "I appreciate that, hunter. The last wolf that wandered under the roost is still limping.", fx = { align = { order = 1 } } },
-        { text = "My companion can look after itself near birds.", next = "BACK", reply = "It can, but the birds may not let it. Keep it close, please.", fx = { align = { order = -1 } } },
+        { text = "My companion can look after itself near birds.", next = "BACK", reply = "I'm sure. The birds may not let it. Keep it close, please.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -807,7 +807,7 @@ P:NPC {
     },
     druid_c = {
       lines = {
-        { id = "dr_default", text = "You could, and the sharks in the channel would thank you for it. Race my birds there one day, and I'll put a silver on them to beat you by an hour." },
+        { id = "dr_default", text = "Oh, the sharks in the channel would thank you for it. Race my birds there one day, and I'll put a silver on them to beat you by an hour." },
       },
       choices = { { text = "You're on.", next = "BACK", fx = { affinity = 2 } } },
     },

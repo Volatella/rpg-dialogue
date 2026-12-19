@@ -179,7 +179,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else, General.", next = "BACK" } },
     },
     regent_bolvar = {
-      lines = { { id = "rgb_default", text = "He is, and I'll drink to that in any company. I served under him once, and he learned every one of our names before the week was out." } },
+      lines = { { id = "rgb_default", text = "I'll drink to that in any company. I served under him once, and he learned every one of our names before the week was out." } },
       choices = { { text = "Can we turn to something else, General?", next = "BACK" } },
     },
     regent_dwarf = {
@@ -277,7 +277,7 @@ P:NPC {
     },
     av_first = {
       big = true,
-      lines = { { id = "avf_default", text = "They were, and I'll say it here though I'd not say it in Ironforge. Gul'dan exiled Durotan's clan into those mountains before the First War, and they made a home of it, but the Stormpike are Alliance and Alterac's under Alliance banners now, so what would you have me do with a fact like that?" } },
+      lines = { { id = "avf_default", text = "First by a long way, and I'll say it here though I'd not say it in Ironforge. Gul'dan exiled Durotan's clan into those mountains before the First War, and they made a home of it, but the Stormpike are Alliance and Alterac's under Alliance banners now, so what would you have me do with a fact like that?" } },
       choices = {
         { text = "Nothing. Alliance land is Alliance land.", next = "BACK", reply = "Stormwind sees it the same, and Ironforge too, and I'll not argue with you in front of the men. But I've found it pays to know the enemy's reasons, even when I've no use for them.", fx = { opinion = { alterac_valley = "alliance" }, align = { light = -1 } } },
         { text = "Remember it. An enemy can still have a just claim.", next = "BACK", reply = "Rare words from a soldier, and I'll admit I've thought it myself on cold nights. A just claim doesn't make the Frostwolves our friends, but it might keep us honest in how we fight them.", fx = { opinion = { alterac_valley = "frostwolf" }, align = { light = 1 } } },
@@ -494,7 +494,7 @@ P:NPC {
       choices = { { text = "Let me take this another way, Warbringer.", next = "BACK" } },
     },
     chief_lady = {
-      lines = { { id = "chl_default", text = "She does, and she fights them in her own fashion and keeps her own counsel about it. The Warchief trusts her to keep her word, and I trust the Warchief, so we'll leave it there." } },
+      lines = { { id = "chl_default", text = "She fights them in her own fashion and keeps her own counsel about it. The Warchief trusts her to keep her word, and I trust the Warchief, so we'll leave it there." } },
       choices = { { text = "Let me ask you about something else, Warbringer.", next = "BACK" } },
     },
     proof_why = {
@@ -531,7 +531,7 @@ P:NPC {
     },
     honor_alliance = {
       big = true,
-      lines = { { id = "ha_default", text = "Some do, and I've seen a human knight let a wounded grunt crawl away in Alterac when she could have finished him. Others hunt our peons and call it war. Should we answer them in kind, or keep to our own laws?" } },
+      lines = { { id = "ha_default", text = "Some of them. I've seen a human knight let a wounded grunt crawl away in Alterac when she could have finished him. Others hunt our peons and call it war. Should we answer them in kind, or keep to our own laws?" } },
       choices = {
         { text = "Keep to our laws, whatever they do.", next = "BACK", reply = "Thrall built the new Horde for warriors like you, and I would trust you on any field, whatever the Alliance chooses to be.", fx = { align = { honor = 1 } } },
         { text = "Answer them in kind. They started it.", next = "BACK", reply = "I understand the anger, for I have felt it too, but if we fight as the humans' worst fight, then what were the camps and the chains for?", fx = { align = { honor = -1 } } },

@@ -104,7 +104,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Sundays, when the inn's quiet, I make a pot of barley for the Westfall families camped behind the stable. Farley pretends not to notice, they pretend they were only passing, and nobody's pride gets hurt." } },
       choices = {
-        { text = "That's holy work, Tomas, whatever you call it.", next = "BACK", reply = "I call it soup, and it's nobody's business but mine. Kind of you to say, all the same.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's holy work, Tomas, whatever you call it.", next = "BACK", reply = "I call it soup, and it's nobody's business but mine. Kind of you to say, though.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Feed them once and they'll never leave the stable.", next = "BACK", reply = "They'll leave when they've somewhere to go, and not before. Until then, they'll have barley.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Tomas?", next = "BACK" },
       },
@@ -265,7 +265,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Once, a boy near the Stonefields grabbed a roll and ran, and I shouted so loud the whole farm came out to see. I didn't chase him, because he looked hungry, and I left a loaf on the fence post the next week as well." } },
       choices = {
-        { text = "That was kind, Kira. He'll remember it.", next = "BACK", reply = "He might, and I hope he's eating better now. The farms have hard winters.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That was kind, Kira. He'll remember it.", next = "BACK", reply = "Light willing. I hope he's eating better now. The farms have hard winters.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You'll have every boy in Elwynn robbing you now.", next = "BACK", reply = "They'd have to be quicker than that one, and most of them aren't. I'll risk it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Kira.", next = "BACK" },
       },

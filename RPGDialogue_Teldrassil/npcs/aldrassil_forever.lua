@@ -265,7 +265,7 @@ P:NPC {
     },
     where_furbolg = {
       lines = {
-        { id = "wf_default", text = "They were, and some of them used to leave little bundles of herbs on the path for us, tied up with grass. Something has soured them, and the druids in Dolanaar are trying to learn what before it spreads any further." },
+        { id = "wf_default", text = "Good friends. Some of them used to leave little bundles of herbs on the path for us, tied up with grass. Something has soured them, and the druids in Dolanaar are trying to learn what before it spreads any further." },
         { id = "wf_gnarl", when = { questActive = TODO_QUEST("Gnarlpine Corruption") }, text = "You're already looking into it, aren't you? Then please be careful, and if you find out what's poisoned them, I'd like to know too." },
       },
       choices = {

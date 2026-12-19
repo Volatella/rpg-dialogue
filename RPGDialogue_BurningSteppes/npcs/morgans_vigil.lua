@@ -418,7 +418,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hold the wall, Marshal.", next = "BACK", reply = "Good. Some say it and some mean it, and the ones who mean it count for a great deal. North wall at dusk.", fx = { align = { order = 1 }, affinity = 2, standing = { morgans_vigil = 1 } } },
-        { text = "Walls don't win wars. Let me hit them first.", next = "BACK", reply = "Maybe not, but they keep soldiers alive long enough to win one. Hit them first if you must, and then come back behind the wall where I can see you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Walls don't win wars. Let me hit them first.", next = "BACK", reply = "They keep soldiers alive long enough to win one. Hit them first if you must, and then come back behind the wall where I can see you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Who commands the riders?", next = "enemy_spire" },
       },
     },
@@ -600,7 +600,7 @@ P:NPC {
     { id = "g_default", text = "Ishnu-alah. Mind the edge of the ridge; the ground is softer than it looks." },
     { id = "g_back", when = { metBefore = true }, text = "There you are. Good; I have been reading the smoke over the mountain, and I'd welcome another pair of eyes." },
     { id = "g_proved", when = { questDone = TODO_QUEST("Dragonkin Menace") }, text = "The dragonkin below the ridge remember you now. So do I." },
-    { id = "g_away", when = { away = 14 }, text = "You return after {away} away. The smoke over the mountain has not thinned at all while you were gone, so I'm glad of your eyes again; mine have been weeping from it for a week." },
+    { id = "g_away", when = { away = 14 }, text = "You return after {away} away. The smoke over the mountain has not thinned at all while you were gone, so I'm glad of your eyes again; mine have been weeping from it for days on end." },
     { id = "g_word_angered", when = { word = "angered" }, text = "Someone on the ridge carries a grievance after speaking with you. Anger travels quickly in a camp this small, like fire in dry grass." },
   },
 
@@ -727,7 +727,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "As a people someone else is spending, the way a merchant spends coin. Rend feeds them to the war and the black dragons feed on what's left, and every warrior who cuts them down only makes the account a little shorter." } },
       choices = {
-        { text = "A soldier fights the foe in front of him, Helendis.", next = "BACK", reply = "He does, and that is honourable. But I fought at Hyjal, and not one of the satyrs in front of me had chosen that war; their masters chose it for them.", fx = { align = { order = 1 } } },
+        { text = "A soldier fights the foe in front of him, Helendis.", next = "BACK", reply = "That is honourable. But I fought at Hyjal, and not one of the satyrs in front of me had chosen that war; their masters chose it for them.", fx = { align = { order = 1 } } },
         { text = "Then I'll strike at the masters and let the pawns scatter.", next = "BACK", reply = "Wise, if you can find the masters, which is harder than it sounds. I wish you luck in the looking.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Helendis.", next = "BACK" },
       },
@@ -930,7 +930,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that, Helendis.", next = "BACK", reply = "See that you do, for it is a lesson most learn too late, if they learn it at all.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "A beast is a beast, and I won't waste pity on it.", next = "BACK", reply = "You will sleep better than I do, and perhaps that is no bad thing. Kill it cleanly, all the same.", fx = { align = { light = -1 }, affinity = -1, trait = { skeptical = 1 } } },
+        { text = "A beast is a beast, and I won't waste pity on it.", next = "BACK", reply = "You will sleep better than I do, and perhaps that is no bad thing. Kill it cleanly, at least.", fx = { align = { light = -1 }, affinity = -1, trait = { skeptical = 1 } } },
       },
     },
 
@@ -1233,7 +1233,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep the pace. Paint the wall.", next = "BACK", reply = "Excellent! I'll mix the paint myself, and Winky can watch.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Killing them alone won't end this, Oralius.", next = "BACK", reply = "Maybe not, but it stops them killing us, and I'll take that over any clever plan.", fx = { align = { light = 1 } } },
+        { text = "Killing them alone won't end this, Oralius.", next = "BACK", reply = "It stops them killing us, and I'll take that over any clever plan.", fx = { align = { light = 1 } } },
         { text = "I have another question for you, Oralius.", next = "BACK" },
       },
     },
@@ -1593,7 +1593,7 @@ P:NPC {
           text = "No, they don't, and I've thought about asking gnomes of your sort for exactly that, since we're all scraping by on whatever works since Gnomeregan. But Maxwell would have my hide, and I'm not sure he'd be wrong." },
       },
       choices = {
-        { text = "Then send my little ones in first. It saves lives.", next = "BACK", reply = "It might, and I've been tempted, really, I've even worked out the binding sums. But I'm terribly afraid of what Maxwell would say, and of them, a little.", fx = { align = { light = -1 }, affinity = 1 } },
+        { text = "Then send my little ones in first. It saves lives.", next = "BACK", reply = "Oh, I've been tempted, really, I've even worked out the binding sums. But I'm terribly afraid of what Maxwell would say, and of them, a little.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "Maxwell's right. Some help costs too much.", next = "BACK", reply = "Some help does, and it's good to hear someone else say it. Thank you.", fx = { align = { light = 1 } } },
       },
     },

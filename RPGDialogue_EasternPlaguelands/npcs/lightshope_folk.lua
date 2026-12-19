@@ -317,7 +317,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, one of ours, at Light's Hope. The Dawn's knights will stare at you the way they stare at my bats, as though they're not quite sure whether to bless you or burn you." },
       },
       again = {
-        { id = "h_again", text = "The bats don't like the daylight, and neither do I." },
+        { id = "h_again", text = "The bats don't like the daylight, and I can't say I blame them." },
         { id = "h_again2", text = "I've nowhere to be, which is one of death's few comforts." },
       },
       choices = {
@@ -482,7 +482,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Salt pork off the Dawn's wagons, mostly, since fresh meat's rare here. Your {pet} can lie by the hearth tonight, {class}, if it doesn't mind sharing with the inn cat, who is old and terrible and has never once lost a fight." },
       },
       choices = {
-        { text = "I'll bring in what clean meat I can for the soldiers.", next = "BACK", reply = "Bless you. You'll be the most popular soul in the chapel for a week.", fx = { align = { light = 1 } } },
+        { text = "I'll bring in what clean meat I can for the soldiers.", next = "BACK", reply = "Bless you. You'll be the most popular soul in the chapel until the next supply wagon.", fx = { align = { light = 1 } } },
         { text = "I hunt for myself. The Dawn's wagons can feed the soldiers.", next = "BACK", reply = "Fair enough, but if you've a spare haunch, the soldiers will remember who brought it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Jessica?", next = "BACK" },
       },
@@ -518,7 +518,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Some did, the first month, and I set them all at the same table and fed them the same stew until they stopped glaring. Light's Hope has no room for old quarrels, and frankly neither does my kitchen, so sit wherever there's a chair." } },
       choices = {
         { text = "A shared table is a good start. Thank you, Jessica.", next = "BACK", reply = "You're welcome, love. It's the best stew in the Plaguelands, and the only one, so I don't get many complaints.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Old quarrels don't die over stew, Jessica.", next = "BACK", reply = "No, but they get quieter, and quiet's a start. Have another bowl.", fx = { align = { honor = -1 } } },
+        { text = "Old quarrels don't die over stew, Jessica.", next = "BACK", reply = "They get quieter, though, and quiet's a start. Have another bowl.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Jessica.", next = "BACK" },
       },
     },
@@ -689,7 +689,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Coin's coin, and the Dawn needs every copper to keep its knights in thread and bandages. I'll admit I counted yours twice, but that's habit, not prejudice, and I'd do the same to a dwarf." } },
       choices = {
         { text = "Every spool that survived the road deserves an honest price.", next = "BACK", reply = "Good, because two caravan drivers died bringing this lot in, and I won't cheat their memory.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Supplies this scarce? You could charge triple, and folk would pay.", next = "BACK", reply = "They would, and the Dawn would lose good crafters to debt. I'd rather lose the coin.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Supplies this scarce? You could charge triple, and folk would pay.", next = "BACK", reply = "And the Dawn would lose good crafters to debt. I'd rather lose the coin.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Count it all you like. Honest coin is honest coin.", next = "BACK", reply = "Honest it is, and I'll count it once more just for luck. Thank you, {class}.", fx = { align = { honor = 1 } } },
         { text = "Count it again and I'll take my coin elsewhere.", next = "BACK", reply = "Elsewhere's a long walk from here, friend. Once is plenty, I promise.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -721,14 +721,14 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "On wagons up from Chillwind and down from Tarren Mill both, and the drivers don't speak to each other, but they unload at the same gate. It's the oddest arrangement I've ever kept the books for, and it works better than anything I saw in Stormwind." } },
       choices = {
         { text = "Then the Dawn's doing something right. Keep it going.", next = "BACK", reply = "I'm proud to keep the books for it, strange as it is to write a Forsaken's name under a dwarf's.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It works until one side gets greedy, Jase.", next = "BACK", reply = "It might, and I'll watch for it. For now, the gate opens for both.", fx = { align = { honor = -1 } } },
+        { text = "It works until one side gets greedy, Jase.", next = "BACK", reply = "Then I'll watch for it. For now, the gate opens for both.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Jase.", next = "BACK" },
       },
     },
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I'd sell to anyone with coin and the Dawn's good word, because thread and dye don't care who buys them. What I won't do is ask questions about what it's for, since the last time I asked, I got an answer, and I didn't sleep well for a week." },
+        { id = "xlock_default", text = "I'd sell to anyone with coin and the Dawn's good word, because thread and dye don't care who buys them. What I won't do is ask questions about what it's for, since the last time I asked, I got an answer, and I haven't slept well since." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd sell to anyone with coin and the Dawn's good word, and I'll even sell to you with that thing peering over my counter. What I won't do is ask what it's for, since the last time I asked I got an answer, and I'd rather your demon didn't decide to give me another." },
       },
       choices = {
@@ -742,7 +742,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A few things, plaguebloom mostly, which the alchemists want and nobody else does. The Dawn's healers plant a little garden behind the chapel, and it grows, slowly, which I take as a sign the Light's ground is still good, if nothing else is." } },
       choices = {
         { text = "Then there's hope for the land yet. Tend it well.", next = "BACK", reply = "I will, and I'll tell the healers you said so. They have three rows of peacebloom now, and they're prouder of them than of any miracle.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A garden behind a chapel won't save a kingdom.", next = "BACK", reply = "No, but it's a start, and a start's more than this kingdom's had in years.", fx = { align = { light = -1 } } },
+        { text = "A garden behind a chapel won't save a kingdom.", next = "BACK", reply = "It's a start, and a start's more than this kingdom's had in years.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Jase?", next = "BACK" },
       },
     },
@@ -827,7 +827,7 @@ P:NPC {
       lines = { { id = "ww_default", text = "The Scourge, mostly, though the Scarlet Crusade have stopped a wagon or two and called it confiscation. I'm not sure which is worse, the ones who kill you or the ones who pray over you first." } },
       choices = {
         { text = "The Scarlets are no better than the Scourge.", next = "BACK", reply = "Some days I'd agree with you, and the drivers certainly do. Other days, I'm not so sure.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "The Scarlets mean well, even if they're wrong.", next = "BACK", reply = "They may, but they mean it with a torch in one hand. I'll keep my wagons clear.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "The Scarlets mean well, even if they're wrong.", next = "BACK", reply = "Maybe so, but they mean it with a torch in one hand. I'll keep my wagons clear.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

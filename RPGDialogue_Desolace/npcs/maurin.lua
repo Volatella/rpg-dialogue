@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "I don't need to know. The cult dies either way.", next = "BACK", reply = "A practical answer, and the only one I would accept, so go and kill them, and leave the rest to me.", fx = { align = { order = 1 } } },
-        { text = "I'd rather know what I'm helping you do.", next = "BACK", reply = "You would not, and I will not tell you, so let us both be satisfied with the cult dying.", fx = { align = { order = -1 } } },
+        { text = "I'd rather know what I'm helping you do.", next = "BACK", reply = "Trust me, you would not. I will not tell you, so let us both be satisfied with the cult dying.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

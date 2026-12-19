@@ -145,7 +145,7 @@ P:NPC {
           text = "Alive, and home, with a scar she won't speak of. And I'm told you were the one in Stormwind who dragged Lord Lescovar's dealings with the Defias into the light, so you've seen how high their rot climbs." },
       },
       choices = {
-        { text = "One traitor doesn't excuse distrusting them all.", next = "BACK", reply = "Perhaps not, but it taught me what to look for. One traitor is all it takes when he sits close enough to the king.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "One traitor doesn't excuse distrusting them all.", next = "BACK", reply = "Maybe not. It taught me what to look for. One traitor is all it takes when he sits close enough to the king.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Then lie to them first, before they lie to you.", next = "BACK", reply = "Careful, that's the kind of lesson that makes a rogue clever and a people friendless. I teach caution, not treachery, whatever they say of me.", fx = { align = { honor = -1 } } },
         { text = "I'm sorry about Ithrenil.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -173,7 +173,7 @@ P:NPC {
 
     xhuman = {
       lines = {
-        { id = "xh_default", text = "I have, and I'll keep watching them, because a human once sold my student's name for silver and I learned to watch the hands. Don't take it to heart; you'll be gone in sixty years either way, and I'll still be here watching the next one." },
+        { id = "xh_default", text = "Every moment, and I'll keep at it, because a human once sold my student's name for silver and I learned to watch the hands. Don't take it to heart; you'll be gone in sixty years either way, and I'll still be here watching the next one." },
       },
       choices = {
         { text = "I've never sold anyone. Judge me by what I do.", next = "xhuman_deeds", fx = { affinity = 1, align = { honor = 1 } } },
@@ -247,7 +247,7 @@ P:NPC {
         { id = "xr_default", text = "That's the training talking, so you hear it anyway. Trust the coin you can see, the door you've checked yourself, and the friend you've watched for a year, in that order, and humans most of all." },
       },
       choices = {
-        { text = "Even a rogue needs friends he can't watch.", next = "BACK", reply = "He does, and that's the hardest lesson of all for us. Find one or two, and guard them more closely than your purse.", fx = { align = { honor = 1 } } },
+        { text = "Even a rogue needs friends he can't watch.", next = "BACK", reply = "That's the hardest lesson of all for us. Find one or two, and guard them more closely than your purse.", fx = { align = { honor = 1 } } },
         { text = "Coin, door, friend. I'll remember the order.", next = "BACK", reply = "See that you do, and in that order. The ones who forget it usually learn it in a gutter somewhere in Stormwind.", fx = { align = { honor = -1 } } },
         { text = "Train me, then.", next = "BUSINESS" },
       },
@@ -451,7 +451,7 @@ P:NPC {
 
     xdwarf = {
       lines = {
-        { id = "xd_default", text = "I have, and I'll tell you why, since you asked. Dwarves cut down my grove in Darkshore to shore up a trench, and every pair of dwarven boots I've seen since looks to me like it's measuring the ground for a shovel." },
+        { id = "xd_default", text = "Guilty. I'll tell you why, since you asked. Dwarves cut down my grove in Darkshore to shore up a trench, and every pair of dwarven boots I've seen since looks to me like it's measuring the ground for a shovel." },
       },
       choices = {
         { text = "Dwarves farm and brew too. Barley doesn't grow in a mine.", next = "xdwarf_farm", fx = { align = { order = 1 } } },

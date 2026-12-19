@@ -314,7 +314,7 @@ P:NPC {
     why_father = {
       big = true,
       lines = {
-        { id = "wf_default", text = "They did, and the keepers have never forgiven it, though Keeper Marandis says the children were born mad and were not to blame. I think a mad child is still a child, and a murderer is still a murderer, and I cannot decide which matters more." },
+        { id = "wf_default", text = "Zaetar's own sons. The keepers have never forgiven it, though Keeper Marandis says the children were born mad and were not to blame. I think a mad child is still a child, and a murderer is still a murderer, and I cannot decide which matters more." },
       },
       choices = {
         { text = "They were born wrong. They're not to blame.", next = "BACK", reply = "Marandis would agree with you, and perhaps you are both kinder than I am, but I have seen the bodies.", fx = { align = { honor = 1 } } },
@@ -421,7 +421,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Off you go, friend! The hippogryphs are always glad to carry you, and so am I." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "Off you go, friend! The hippogryphs are always glad to carry you, and I'm always glad to see them do it." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Off you go, or in you come. Either way, pay first." },
     { id = "g_default", text = "Off you go, or in you come? Either way, the hippogryphs are ready." },
     { id = "g_back", when = { metBefore = true }, text = "Back on the Point! The birds remember you, and they've decided you're acceptable." },
@@ -569,7 +569,7 @@ P:NPC {
 
     danger = {
       lines = {
-        { id = "da_default", text = "The harpies in Stonetalon come up at the birds sometimes, and the winds off the mountains can throw a young one into a spin. I only send the steady ones out with riders, and I lose sleep over each flight all the same." },
+        { id = "da_default", text = "The harpies in Stonetalon come up at the birds sometimes, and the winds off the mountains can throw a young one into a spin. I only send the steady ones out with riders, and I lose sleep over each flight regardless." },
       },
       choices = {
         { text = "What do you do about the harpies?", next = "danger_harpy" },

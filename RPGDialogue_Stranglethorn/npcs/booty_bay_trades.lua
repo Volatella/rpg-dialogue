@@ -319,7 +319,7 @@ P:NPC {
   topics = {
     knows = { { id = "tp_knows", text = "I know iron, I know who's selling it, and I know which smith in this town is lying about their quench. Ask away, pal." } },
     background = { { id = "tp_bg", text = "Undermine foundry brat, bellows boy, journeyman, master, and now the Baron's own smith, and I paid for every step myself.", next = "past" } },
-    advice = { { id = "tp_ad", text = "Wipe your blade every night, chum, every single night, or the salt will do my job for me and I'll be glad of it." } },
+    advice = { { id = "tp_ad", text = "Wipe your blade every night, chum, every single night, or the salt will do my job for me and I'll happily take your coin after." } },
     bloodsail = { { id = "tp_bloodsail", text = "I won't sell the red sashes so much as a nail, though I'll happily forge the irons they end up wearing." } },
     steamwheedle = { { id = "tp_steam", text = "The Cartel pays its smiths on time and charges them on time, and I've never once been late on either." } },
     _none = { { id = "tp_none", text = "Can't hammer it, can't quench it, can't sell it, so I don't know a thing about it, pal." } },

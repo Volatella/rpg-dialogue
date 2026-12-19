@@ -500,7 +500,7 @@ P:NPC {
     },
     q7_erich = {
       lines = {
-        { id = "q7_erich_l0", text = "He does, and every evening some apprentice comes to my bar and asks for the free one. I pour him a glass of water with a slice of lemon, call it the house special, and most of them stay for a real drink afterwards." },
+        { id = "q7_erich_l0", text = "Every blessed evening, some apprentice comes to my bar and asks for the free one. I pour him a glass of water with a slice of lemon, call it the house special, and most of them stay for a real drink afterwards." },
       },
       choices = {
         { text = "So Erich earns his keep after all.", next = "q7_erich2" },
@@ -946,7 +946,7 @@ P:NPC {
         { id = "h_again2", text = "The bottles can wait for their dusting, so ask away." },
       },
       choices = {
-        { text = "A vintner should never pass off cheap wine as good vintage.", next = "BACK", reply = "Never, and Father would turn me out of the winery if I tried it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A vintner should never pass off cheap wine as good vintage.", next = "BACK", reply = "Never! Father would turn me out of the winery if I tried it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pour the cheap stuff into a fancy bottle and double the price.", next = "BACK", reply = "Plenty do, I'm sure, but the Gallina name is worth more than one season's profit.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your wines.", next = "BUSINESS" },
         { text = "What's the best you have?", next = "best" },
@@ -1186,7 +1186,7 @@ P:NPC {
     },
     soldiers = {
       lines = {
-        { id = "soldiers_1", text = "Always, and I've thought about why. A lad who's just had his first pay and knows where he's being sent next looks at an old man on the ground and sees how things can go. He gives so that it won't be him." },
+        { id = "soldiers_1", text = "Always the soldiers. I've thought about why. A lad who's just had his first pay and knows where he's being sent next looks at an old man on the ground and sees how things can go. He gives so that it won't be him." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1912,7 +1912,7 @@ P:NPC {
       },
       choices = {
         { text = "Honour in battle is won by courage, not by deceit.", next = "BACK", reply = "So the Sentinels teach, and so I have lived for longer than this city has stood.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A soldier who strikes from hiding wins more battles.", next = "BACK", reply = "Perhaps, but the Sentinels strike from shadow without lying, and there is a difference.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A soldier who strikes from hiding wins more battles.", next = "BACK", reply = "Perhaps. Yet the Sentinels strike from shadow without lying, and there is a difference.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Where did you fight, before this hall?", next = "fought" },
         { text = "What do you make of Stormwind?", next = "stormwind" },
         { text = "You stand apart from the others here.", next = "apart" },
@@ -2846,7 +2846,7 @@ P:NPC {
     },
     bait = {
       lines = {
-        { id = "bait_1", text = "No, and there never has been. You've a good eye, and I'd thank you to keep a shut mouth to go with it. There's a fella in Old Town named Shaw who knows why I'm here, and nobody else needs to." },
+        { id = "bait_1", text = "Not a scrap. There never has been. You've a good eye, and I'd thank you to keep a shut mouth to go with it. There's a fella in Old Town named Shaw who knows why I'm here, and nobody else needs to." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -3254,7 +3254,7 @@ P:NPC {
     },
     e3_harlan2 = {
       lines = {
-        { id = "e3_harlan2_l0", text = "Never, and he's clever about it, because he says whichever of us sells more that month is right. Lara won three months running last summer, and I've not let her forget that it was the hottest summer in ten years." },
+        { id = "e3_harlan2_l0", text = "Not once. He's clever about it, because he says whichever of us sells more that month is right. Lara won three months running last summer, and I've not let her forget that it was the hottest summer in ten years." },
       },
       choices = {
         { text = "Weather counts, surely. Something else.", next = "BACK" },
@@ -3473,12 +3473,12 @@ P:NPC {
         { text = "A wolf in Elwynn, right through my boot.", next = "q7_bite2", reply = "Through the boot! Then the boot was rubbish, and you should have come here first." },
         { text = "A murloc, and I'd rather not discuss it.", next = "q7_bite2", fx = { trait = { witty = 1 } }, reply = "Nobody ever would, and I respect your silence." },
         { text = "A raptor in Stranglethorn.", next = "q7_bite2", when = { minLevel = 30 }, fx = { trait = { brave = 1 } }, reply = "A raptor, and you're still standing here with both legs? Show Aldric that." },
-        { text = "Nothing yet.", next = "q7_bite2", reply = "Yet is the word, friend, so let's keep it that way." },
+        { text = "Nothing yet.", next = "q7_bite2", reply = "Yet is the word, friend, and good leather can keep it so." },
       },
     },
     q7_bite2 = {
       lines = {
-        { id = "q7_bite2_l0", text = "Whatever it was, good boots and a stiff bracer would have spared you some of it, and that is the one point on which mail and leather have always agreed. Don't tell Aldric I said so." },
+        { id = "q7_bite2_l0", text = "Whatever it was, good boots and a stiff bracer would have spared you some of it, and that is the one point on which mail and leather have always agreed. Not a word of that to Aldric, mind." },
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK" },
@@ -3655,7 +3655,7 @@ P:NPC {
     },
     q7_pad2 = {
       lines = {
-        { id = "q7_pad2_l0", text = "I did, and I've never told her it was me. Rema is the better seamstress by a long way, and I only found the stitches because I'd been looking for an excuse to admire them." },
+        { id = "q7_pad2_l0", text = "Found it myself, though I've never told her it was me. Rema is the better seamstress by a long way, and I only found the stitches because I'd been looking for an excuse to admire them." },
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK" },
@@ -3753,7 +3753,7 @@ P:NPC {
     },
     kind = {
       lines = {
-        { id = "kind_1", text = "He is, and it's why people come in. They come in for Thurman and they pay me, and between us that's a business. I'd not change him, but I'd not let him near the prices either." },
+        { id = "kind_1", text = "Kindest man in the district. It's why people come in. They come in for Thurman and they pay me, and between us that's a business. I'd not change him, but I'd not let him near the prices either." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -4281,7 +4281,7 @@ P:NPC {
         { id = "hello_1", text = "Gregory Ardus, and the shop is called Just Maces, though I've sold staves for years and never changed the sign. The Cathedral is across the square, and most of what I sell goes through its doors." },
       },
       again = {
-        { id = "hello_again1", text = "Is there something else, friend? Speak; the Light keeps no hours and neither do I." },
+        { id = "hello_again1", text = "Is there something else, friend? Speak; the Light keeps no hours, and I try to follow its example." },
         { id = "hello_again2", text = "I'm in no hurry, friend. Ask." },
         { id = "hello_again3", text = "Yes?" },
       },
@@ -5191,7 +5191,7 @@ P:NPC {
     },
     dependable = {
       lines = {
-        { id = "dependable_1", text = "He does, and from Simon that's a sonnet. I've not missed a morning in four years, and I've never once sent out a piece I'd be ashamed to be seen beside." },
+        { id = "dependable_1", text = "From Simon, that's a sonnet. I've not missed a morning in four years, and I've never once sent out a piece I'd be ashamed to be seen beside." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -6111,7 +6111,7 @@ P:NPC {
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
-        { text = "Alchemy should be learned as the druids taught it, slowly and carefully.", next = "BACK", reply = "Yes, and the herbs reward the patient, as Lilyssia says.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Alchemy should be learned as the druids taught it, slowly and carefully.", next = "BACK", reply = "The herbs reward the patient, as Lilyssia says.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Mix whatever works; the old recipes are for the timid.", next = "BACK", reply = "You will poison someone eventually, and the old recipes will have been right.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me alchemy.", next = "BUSINESS" },
         { text = "What's hard about our herbs?", next = "herbs" },
@@ -6432,7 +6432,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you line them with?", next = "q7_sleeve2" },
-        { text = "Wide sleeves are only vanity.", next = "BACK", reply = "Perhaps, but vanity has paid for a great deal of my bread." },
+        { text = "Wide sleeves are only vanity.", next = "BACK", reply = "Vanity has paid for a great deal of my bread." },
       },
     },
     q7_sleeve2 = {
@@ -6598,7 +6598,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the mages ever just conjure their bread?", next = "q7_door2" },
-        { text = "Erich will remember, sooner or later.", next = "BACK", reply = "He will, and he'll present me with a bill in verse." },
+        { text = "Erich will remember, sooner or later.", next = "BACK", reply = "Oh, he will. He'll present me with a bill in verse." },
       },
     },
     q7_door2 = {

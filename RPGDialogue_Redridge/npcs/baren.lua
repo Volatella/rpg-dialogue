@@ -35,7 +35,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "They have, and I count them now the way I count the boats. If your spirits can tell me why they've come up out of the Everstill, I'd write that down too." } },
+      lines = { { id = "xdsham_default", text = "Worse every week. I count them now the way I count the boats. If your spirits can tell me why they've come up out of the Everstill, I'd write that down too." } },
       choices = {
         { text = "Keep counting, Baren. Somebody has to know who's out on the water.", next = "BACK", reply = "My father told me the same when he handed me the book, and the lake hasn't proved him wrong yet. Mind the third plank as you go.", fx = { align = { order = 1 } } },
         { text = "Forget the counting. Drive the murlocs off and be done with it.", next = "BACK", reply = "Easy said from the dry end of the dock. Drive them off by all means, and I'll still count them, because they always come back.", fx = { align = { order = -1 } } },
@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Two fishermen this spring, and a ferryman the year the bridge came down, and I've the dates in my book. We never found the ferryman, so I still put his name in the count every evening, out of habit or hope." } },
       choices = {
         { text = "Then I'll pray for him every time I cross the lake.", next = "BACK", reply = "That's kind, and I'll tell his widow you said it. Sometimes a stranger's prayer goes further than ours ever did.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Stop counting him, Baren. The lake isn't giving him back.", next = "BACK", reply = "Maybe not, but my hand writes his name before I can stop it. A dockmaster counts every boat out and back, and his never came back.", fx = { align = { light = -1 } } },
+        { text = "Stop counting him, Baren. The lake isn't giving him back.", next = "BACK", reply = "Maybe it isn't. My hand writes his name before I can stop it, though. A dockmaster counts every boat out and back, and his never came back.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Dockmaster.", next = "BACK" },
       },
     },

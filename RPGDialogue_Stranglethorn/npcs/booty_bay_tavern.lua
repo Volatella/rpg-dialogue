@@ -223,7 +223,7 @@ P:NPC {
         { id = "gcw_lam", when = { questActive = TODO_QUEST("On the Lam") }, text = "You know the answer to that, since the goblin's letter is in your pack, unless I miss my guess. Go easy with her, and buy her a drink before you ask anything, because she won't talk dry." },
       },
       choices = {
-        { text = "Whatever she did, she should answer for it.", next = "BACK", reply = "Maybe, but answer to whom, a goblin with a reward poster? I'll leave the judging to people with cleaner hands than mine.", fx = { align = { order = 1 } } },
+        { text = "Whatever she did, she should answer for it.", next = "BACK", reply = "Answer to whom, though, a goblin with a reward poster? I'll leave the judging to people with cleaner hands than mine.", fx = { align = { order = 1 } } },
         { text = "A woman's got a right to run from her past.", next = "BACK", reply = "I told Krazek as much, though he charged me for the opinion. Some of us came to this port for the same reason.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -451,7 +451,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Once, with a warlock who wanted my poisons and offered me a demon's name in return, and I said no faster than I've ever said anything. Yours is watching me the same way his did, like it already knows what I'd trade, and the answer's still no." },
       },
       choices = {
-        { text = "You were wise. Some knowledge should stay buried.", next = "BACK", reply = "I was, and I'd say it again tomorrow. Some names should stay in the dark where they were found.", fx = { align = { light = 1 } } },
+        { text = "You were wise. Some knowledge should stay buried.", next = "BACK", reply = "I'd say it again tomorrow. Some names should stay in the dark where they were found.", fx = { align = { light = 1 } } },
         { text = "Your loss. A demon's name is a sharp tool.", next = "BACK", reply = "Sharp, yes, and it cuts the hand that holds it. I'll keep my poisons and my soul, thank you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -649,7 +649,7 @@ P:NPC {
     boat_where = {
       lines = { { id = "bw_default", text = "Not the Ratchet ferry, because the marshal's friends watch that dock, so I'm waiting on a goblin captain who owes me a berth and keeps forgetting it. After that it's anywhere warm where nobody's heard of Desolace, which shouldn't be hard, because nobody wants to." } },
       choices = {
-        { text = "Running won't clear your name.", next = "BACK", reply = "No, but it'll keep my head on, and I need it to clear my name. I'll do the clearing later, from somewhere with fewer marshals.", fx = { align = { honor = 1 } } },
+        { text = "Running won't clear your name.", next = "BACK", reply = "It'll keep my head on, though, and I need it to clear my name. I'll do the clearing later, from somewhere with fewer marshals.", fx = { align = { honor = 1 } } },
         { text = "Smart. Never stay where they know your face.", next = "BACK", reply = "You've been on the run before, I see it in your face. Faces stay in the mind, and I'd rather mine didn't.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -821,7 +821,7 @@ P:NPC {
       },
     },
     k_horde = {
-      lines = { { id = "kh_default", text = "Maybe so, but the Horde shamed me first, and I've decided we're even. You can carry that back to Orgrimmar if you like, though I doubt anyone there will thank you for reminding them I exist." } },
+      lines = { { id = "kh_default", text = "The Horde shamed me first, and I've decided we're even. You can carry that back to Orgrimmar if you like, though I doubt anyone there will thank you for reminding them I exist." } },
       choices = {
         { text = "Honor's worth more than any grudge, Tokal.", next = "BACK", reply = "Maybe it is, and I'd like to believe it. But honor never fed my crew, and the Horde never asked why we were hungry.", fx = { align = { honor = 1 } } },
         { text = "Grudges keep you alive. Honor gets you killed.", next = "BACK", reply = "A raider's answer, and you're not wrong. Honor's a fine thing for orcs with full bellies.", fx = { align = { honor = -1 } } },
@@ -1161,7 +1161,7 @@ P:NPC {
     who_vows = {
       lines = { { id = "wv_default", text = "I listen best while walking, and the priestesses asked me to stay in one place and listen. Elune's light reaches the road as well as the temple. I think she forgave me for it long before my teachers did." } },
       choices = {
-        { text = "Vows matter. You should have kept to the temple.", next = "BACK", reply = "Perhaps, and the priestesses would agree with you. But Elune never once complained about where I knelt.", fx = { align = { order = 1 } } },
+        { text = "Vows matter. You should have kept to the temple.", next = "BACK", reply = "The priestesses would agree with you. But Elune never once complained about where I knelt.", fx = { align = { order = 1 } } },
         { text = "Elune walks with wanderers too. You chose well.", next = "BACK", reply = "She does, and I'm glad you see it. A wanderer's prayers reach the moon as easily as a priestess's.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1183,7 +1183,7 @@ P:NPC {
       },
     },
     why_home = {
-      lines = { { id = "wyh_default", text = "I could, and someday I will, but Teldrassil is young and the city on it younger still, and it doesn't yet feel like home the way the old forest did. I'd rather miss Ashenvale from the sea than from a branch." } },
+      lines = { { id = "wyh_default", text = "Someday I will. But Teldrassil is young and the city on it younger still, and it doesn't yet feel like home the way the old forest did. I'd rather miss Ashenvale from the sea than from a branch." } },
       choices = {
         { text = "Your people need you at home, Elril.", next = "BACK", reply = "Maybe they do, and I'll go when they call. But Teldrassil doesn't feel like home yet, and I've learned to wait.", fx = { align = { order = 1 }, learn = { "teldrassil" } } },
         { text = "Home is wherever you choose to stand.", next = "BACK", reply = "The cove agrees with you most nights. The surf even sounds a little like wind in the canopy, if I close my eyes.", fx = { align = { order = -1 }, learn = { "teldrassil" } } },
@@ -1201,7 +1201,7 @@ P:NPC {
     bay_tokal = {
       lines = { { id = "bt2_default", text = "Some night elf did her a great wrong, I think, and I'm the nearest one she can glare at. Twice now I've left a cup of tea on her table, and twice she poured it into a potted fern. The second time, though, she nodded. I'm counting that." } },
       choices = {
-        { text = "Keep trying. Kindness wears down a grudge.", next = "BACK", reply = "I will, and one day perhaps she'll take the cup. A grudge is a heavy thing to carry in this heat.", fx = { align = { light = 1 } } },
+        { text = "Keep trying. Kindness wears down a grudge.", next = "BACK", reply = "Every evening. One day perhaps she'll take the cup. A grudge is a heavy thing to carry in this heat.", fx = { align = { light = 1 } } },
         { text = "Leave her be. Some grudges are earned.", next = "BACK", reply = "Perhaps they are, and I'll not force myself on her. But I'll keep leaving the cup, just in case.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1265,7 +1265,7 @@ P:NPC {
     k_nelf = {
       lines = { { id = "kn_default", text = "Ishnu-alah, and it is good; I'd forgotten how it feels to hear our tongue from someone who isn't me. Before you ask, as every kaldorei does, no, the Sisterhood didn't give me this sword, and I'll say no more than that. Tell me, does Teldrassil still smell of new bark?" } },
       choices = {
-        { text = "Darnassus is home now. We must look forward.", next = "BACK", reply = "We must, and I'll try to look forward with you. Darnassus is a start, if a young one.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Darnassus is home now. We must look forward.", next = "BACK", reply = "Then I'll try to look forward with you. Darnassus is a start, if a young one.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "It'll never replace the old forests.", next = "BACK", reply = "No, it won't, and I'll grieve for them the rest of my days. But a new forest is still a forest.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I've not been back in a long while.", next = "k_nelf_away" },
       },
@@ -1309,7 +1309,7 @@ P:NPC {
       },
       choices = {
         { text = "Nature's balance comes before any war.", next = "BACK", reply = "The druids have kept it for ten thousand years. War is a passing thing, and the forest remains.", fx = { align = { order = 1 }, learn = { "cenarion_circle" } } },
-        { text = "Even druids must pick a side sometimes.", next = "BACK", reply = "Sometimes, and I've seen them do it in Ashenvale. But even then they try to choose the forest's side.", fx = { align = { order = -1 }, learn = { "cenarion_circle" } } },
+        { text = "Even druids must pick a side sometimes.", next = "BACK", reply = "I've seen them do it in Ashenvale. But even then they try to choose the forest's side.", fx = { align = { order = -1 }, learn = { "cenarion_circle" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1366,7 +1366,7 @@ P:NPC {
     illari = {
       lines = { { id = "ilr_default", text = "Duskfeather isn't a name I know, and I'd remember it, since I could count the kaldorei this far from Kalimdor on my two hands. But not everyone of my people who leaves Ashenvale leaves for good reasons, and that's a hard thing for me to say aloud." } },
       choices = {
-        { text = "If she sold out her crew, she must answer for it.", next = "BACK", reply = "She must, and if she's of my people, I'll help find her. A night elf who sells her allies shames us all.", fx = { align = { honor = 1 } } },
+        { text = "If she sold out her crew, she must answer for it.", next = "BACK", reply = "If she's of my people, I'll help find her. A night elf who sells her allies shames us all.", fx = { align = { honor = 1 } } },
         { text = "Tokal's no saint either. Let them settle it.", next = "BACK", reply = "Perhaps neither is, and they should settle it between them. But I'd not stand by and watch Tokal killed for it.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

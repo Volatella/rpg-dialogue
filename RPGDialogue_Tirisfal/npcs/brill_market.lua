@@ -135,7 +135,7 @@ P:NPC {
       },
     },
     before_look = {
-      lines = { { id = "bl_default", text = "No, and I don't mean to. If I found the green door, I'd want to know who lived behind it, and I've a feeling that's a question with a sad answer." } },
+      lines = { { id = "bl_default", text = "Not once. I don't mean to, either. If I found the green door, I'd want to know who lived behind it, and I've a feeling that's a question with a sad answer." } },
       choices = {
         { text = "Some doors are better left shut.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -279,7 +279,7 @@ P:NPC {
     },
     why_stance = {
       big = true,
-      lines = { { id = "ws_default", text = "Some do, and some say we should stop pretending to be the living and be what we are. I say I'd rather pretend a little and be pleasant than give up and be dreadful, and I've told Gretchen Dedmar, who sulks by the tavern fire, as much." } },
+      lines = { { id = "ws_default", text = "Half of them do. The other half say we should stop pretending to be the living and be what we are. I say I'd rather pretend a little and be pleasant than give up and be dreadful, and I've told Gretchen Dedmar, who sulks by the tavern fire, as much." } },
       choices = {
         { text = "Hold on to the old ways. They matter.", next = "BACK", reply = "It's nice to hear somebody say so, dear. I keep a teapot I can't drink from, and I polish it every morning, and I don't care one bit who thinks that's foolish.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We're something new now. Let the old ways go.", next = "BACK", reply = "Something new, is it? You sound like Gretchen, and she's never once looked happier for having let go of anything. I'll keep my teapot and my manners, thank you kindly.", fx = { align = { order = -1 } } },

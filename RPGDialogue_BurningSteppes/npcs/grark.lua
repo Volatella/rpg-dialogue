@@ -143,7 +143,7 @@ P:NPC {
     },
     secrets_cost = {
       lines = {
-        { id = "sc_default", text = "Some, and more will, because the Blackrock don't forget what they're told. I didn't hold the blades, so don't look at me as though I did." },
+        { id = "sc_default", text = "A few, and more will, because the Blackrock don't forget what they're told. I didn't hold the blades, so don't look at me as though I did." },
       },
       choices = {
         { text = "You held the map. That's worse.", next = "BACK", reply = "Worse, is it? A map never killed anyone, whelp, and the hands that used it belong to braver orcs than you.", fx = { align = { honor = 1 } } },
@@ -173,7 +173,7 @@ P:NPC {
     xhorde = {
       big = true,
       lines = {
-        { id = "xh_default", text = "Your people? I've been Horde longer than you, whelp, and I've watched it go soft under a Warchief who makes peace with humans. The Blackrock remember what we were, and so do I." },
+        { id = "xh_default", text = "Your people? I've been Horde longer than you, whelp, and I've watched it go soft under a Warchief who makes peace with humans. The Blackrock remember what we were, and I remember it better than most." },
       },
       choices = {
         { text = "What we were nearly destroyed us. Thrall saved us.", next = "BACK", reply = "Thrall saved us by teaching us to bow to humans. I'll take the old blood and the old fire over that kind of salvation every time.", fx = { align = { light = 1 } } },
@@ -184,7 +184,7 @@ P:NPC {
     xorc = {
       big = true,
       lines = {
-        { id = "xo_default", text = "Maybe, but they use me the way a lieutenant uses a blade, and Kargath used me like a mule. I've carried enough of Kargath's water to know which I'd rather be." },
+        { id = "xo_default", text = "They'll try. They use me the way a lieutenant uses a blade, and Kargath used me like a mule. I've carried enough of Kargath's water to know which I'd rather be." },
       },
       choices = {
         { text = "A free orc is no one's tool.", next = "BACK", reply = "Pretty words for a mule in a free orc's harness. Go back to Kargath and tell me how free you feel.", fx = { align = { honor = 1 } } },

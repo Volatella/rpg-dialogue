@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do when you saw them?", next = "x8_hills2" },
-        { text = "Satyrs on one side and naga on the other. You're boxed in.", next = "BACK", reply = "We are, and the sailors know it. So I keep them scrubbing and splicing, so they don't have time to count the enemies." },
+        { text = "Satyrs on one side and naga on the other. You're boxed in.", next = "BACK", reply = "Tight as a barrel, and the sailors know it. So I keep them scrubbing and splicing, so they don't have time to count the enemies." },
       },
     },
     x8_hills2 = {
@@ -66,7 +66,7 @@ P:NPC {
       lines = { { id = "xsurvive_default", text = "Patrick pulled me out of the water by my collar. I don't remember much after that, only the singing in the dark and the cold. I woke on the sand with a sailor's head in my lap, and I started praying." } },
       choices = {
         { text = "The Light will see the survivors home.", next = "BACK", reply = "I believe it will. I have to believe it, or I would not get up in the morning.", fx = { align = { light = 1 } } },
-        { text = "Faith won't get you off this beach. Planning will.", next = "BACK", reply = "Perhaps, but faith is what gets me through the night. Please let me rest.", fx = { align = { light = -1 } } },
+        { text = "Faith won't get you off this beach. Planning will.", next = "BACK", reply = "Faith is what gets me through the night, though. Please let me rest.", fx = { align = { light = -1 } } },
         { text = "The singing?", next = "xsing" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -669,7 +669,7 @@ P:NPC {
       choices = { { text = "I'll keep my distance. Something else.", next = "BACK" } },
     },
     kin = {
-      lines = { { id = "ki_default", text = "Ha! Loud and smoky as ever, {g:lad|lass}, and the Thunderbrew still flows. I miss the forges something fierce out here, but don't tell anyone I said so." } },
+      lines = { { id = "ki_default", text = "Ha! Loud and smoky as ever, {g:lad|lass}, and the Thunderbrew still flows. I miss the forges something fierce out here, but that stays between us." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
     },
     safe = {

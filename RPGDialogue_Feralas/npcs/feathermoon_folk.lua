@@ -109,7 +109,7 @@ P:NPC {
     },
     psych_mine = {
       big = true,
-      lines = { { id = "pm_default", text = "I could, but I've learned to ask first, because people don't always like what their belongings remember. Some say a secret kept is a secret owed; others think the truth should always come out. Which are you?" } },
+      lines = { { id = "pm_default", text = "I could. I've learned to ask first, though, because people don't always like what their belongings remember. Some say a secret kept is a secret owed; others think the truth should always come out. Which are you?" } },
       choices = {
         { text = "The truth should always come out, Quintis.", next = "BACK", reply = "So be it. I will tell you what I see, and I will trust you to carry it gently, because the truth is heavier than it looks.", fx = { align = { order = 1 } } },
         { text = "Some secrets are nobody's business.", next = "BACK", reply = "A wise answer, and one the moon would approve of, so I will keep my hands in my sleeves and leave your things their silence.", fx = { align = { order = -1 } } },

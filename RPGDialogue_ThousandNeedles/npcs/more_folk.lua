@@ -60,7 +60,7 @@ P:NPC {
       },
     },
     boar_now = {
-      lines = { { id = "boar_now_d", text = "Yes, and that is what grieves me most. The quilboar of the Downs did not lose a war; they were persuaded, by something that promised their dead would rise again to fight beside them, and now they kneel to it." } },
+      lines = { { id = "boar_now_d", text = "That is what grieves me most. The quilboar of the Downs did not lose a war; they were persuaded, by something that promised their dead would rise again to fight beside them, and now they kneel to it." } },
       choices = {
         { text = "Then they can still be freed of it.", next = "BACK", reply = "Some, perhaps. The rest have gone too far into the cold to come back." },
         { text = "Let us speak of other things.", next = "BACK" },
@@ -111,7 +111,7 @@ P:NPC {
     },
     found_stop = {
       big = true,
-      lines = { { id = "fs_default", text = "They must, and I am not strong enough to do it alone. Would you hunt them with me, or at least for me, while I keep watch here?" } },
+      lines = { { id = "fs_default", text = "I am not strong enough to do it alone, though. Would you hunt them with me, or at least for me, while I keep watch here?" } },
       choices = {
         { text = "I'll hunt them. This sickness can't spread.", next = "BACK", reply = "Then Elune guide your arrows and your blade. Return when it is done.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let the quilboar rot. It's not my fight.", next = "BACK", reply = "It will be your fight, when they come out of the Downs and into your lands. I hope you are ready then.", fx = { align = { light = -1 } } },
@@ -146,7 +146,7 @@ P:NPC {
       lines = { { id = "fk_default", text = "Then tell me, since you know it better than I ever will: does the diplomat's gift look to you like the Plague that made your people? I would trust your eyes in this more than my own." } },
       choices = {
         { text = "It's the same chill. You're right to fear it.", next = "BACK", reply = "So I was not imagining it. Thank you; that helps more than you know.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Undeath is no gift, but you overrate it.", next = "BACK", reply = "Perhaps, but I would rather fear it too much than too little. I will keep watching.", fx = { align = { honor = -1 } } },
+        { text = "Undeath is no gift, but you overrate it.", next = "BACK", reply = "I would rather fear it too much than too little. I will keep watching.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -676,7 +676,7 @@ P:NPC {
     },
     blades = {
       lines = {
-        { id = "blades_d", text = "They should, and they will not until the thing is bigger. That is how it was with the centaur and how it will be with this, so I do not waste my breath asking." },
+        { id = "blades_d", text = "They will not, not until the thing is bigger. That is how it was with the centaur and how it will be with this, so I do not waste my breath asking." },
       },
       choices = {
         { text = "Then I'll be one more blade while I'm here.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -1328,7 +1328,7 @@ P:NPC {
         { id = "wizlo_machine_d", text = "It walks into the same rock each morning and then stands there, and I cannot help feeling sorry for it. I asked Wizlo whether it minds, and he laughed, but he did not answer, and I have been wondering since." },
       },
       choices = {
-        { text = "It's brass and springs, Laer. It can't mind.", next = "BACK", reply = "So I suppose. I shall go on turning it around when he is not looking, all the same.", fx = { trait = { skeptical = 1 } } },
+        { text = "It's brass and springs, Laer. It can't mind.", next = "BACK", reply = "So I suppose. Still, I shall go on turning it around when he is not looking.", fx = { trait = { skeptical = 1 } } },
         { text = "Turn it away from the rock, to be safe.", next = "BACK", reply = "When he is not looking, always. I am glad I am not the only one who would.", fx = { trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

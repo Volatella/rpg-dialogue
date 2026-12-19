@@ -152,7 +152,7 @@ P:NPC {
   },
   topics = {
     background = { { id = "tp_bg", text = "I worked a farm south of here till the Brotherhood burned it. Now I guard other people's farms, which is better than nothing." } },
-    saldean_farm = { { id = "y_tp_sf", text = "Saldean's farm is the last one on my road still standing. I mean to keep it that way." } },
+    saldean_farm = { { id = "y_tp_sf", text = "Saldean's farm is the last one on my road still standing. It'll stay standing while I hold this road." } },
     gryan_stoutmantle = { { id = "y_tp_gs", text = "Gryan built the militia from nothing. I'd follow him into Moonbrook if he asked." } },
     scarecrows = { { id = "y_tp_sc", text = "The scarecrows walk. Don't let anyone tell you they don't." } },
     _none = { { id = "tp_none", text = "No idea. Ask at the tower; Stoutmantle knows more than I do, or likes to think he does." } },
@@ -252,7 +252,7 @@ P:NPC {
       },
     },
     back = {
-      lines = { { id = "b_default", text = "With what, a dozen farmers and a few spears? Stoutmantle's got us stretched thin over half of Westfall, and we hold what we can. If you want to clear the Molsen fields, I'll not stop you, and I'll be glad of it." } },
+      lines = { { id = "b_default", text = "With what, a dozen farmers and a few spears? Stoutmantle's got us stretched thin over half of Westfall, and we hold what we can. If you want to clear the Molsen fields, I'll not stop you, and I'll thank you for it." } },
       choices = {
         { text = "Stormwind should send soldiers to help.", next = "BACK", reply = "Stormwind should do a lot of things, and Stormwind doesn't. That's why there's a militia.", fx = { align = { order = 1 } } },
         { text = "Westfall doesn't need the crown. It has you.", next = "BACK", reply = "Kind words, but a few more spears wouldn't hurt. Still, we'll manage.", fx = { align = { order = -1 } } },
@@ -518,7 +518,7 @@ P:NPC {
     d6_build2 = {
       lines = {
         { id = "d6_build2_a", text = "Stoutmantle would say every plank in this pile is owed to a wall, and he'd be right. I've been saving the offcuts, though, a bit at a time. By midwinter I'll have enough for a small one, if nobody burns them first." },
-        { id = "d6_build2_gnome", when = { race = "Gnome" }, text = "Would it go off when a Defias touched the wood, or when I did? Because if it's when I did, I'd be deaf by supper. Make it ring a bell instead of exploding, and I'll take it, and I'll stop joking about the woodpile for a week." },
+        { id = "d6_build2_gnome", when = { race = "Gnome" }, text = "Would it go off when a Defias touched the wood, or when I did? Because if it's when I did, I'd be deaf by supper. Make it ring a bell instead of exploding, and I'll take it, and I'll stop joking about the woodpile until harvest." },
       },
       choices = {
         { text = "I hope that cradle gets built.", next = "BACK", fx = { affinity = 1 } },
@@ -639,7 +639,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return to the tower, little one, and the wind carries you gently up. The Earth Mother smiles on such faithful steps." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You climb to us again. The wind is kind up here, little one, though I sense less kindness in you than I would wish." },
-    { id = "g_default", text = "Ah, a visitor. You climbed a long way, little one, and I am glad of it." },
+    { id = "g_default", text = "Ah, a visitor. You climbed a long way, little one, and it does my old heart good." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "Mu'sha's new moon rises, little one, and the elders walk again for the Lunar Festival. You climbed far to greet an old star-watcher, and the winds will carry the memory home." },
     { id = "g_back", when = { metBefore = true }, text = "You return to the tower. The wind is kinder up here than down among the fields." },
     { id = "g_quest", when = { questActive = TODO_QUEST("Skychaser the Elder") }, text = "You seek the elders, I see. Come, the Earth Mother's blessing is yours." },

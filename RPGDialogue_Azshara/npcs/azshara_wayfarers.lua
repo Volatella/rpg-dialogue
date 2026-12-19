@@ -259,7 +259,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     joy = {
-      lines = { { id = "jo_default", text = "No, and thank the Light for that, because two of me would never leave the tower, and two of her would already be dead. She finds the doors and I write down what's behind them, and we argue about everything in between." } },
+      lines = { { id = "jo_default", text = "Not a bit, and thank the Light for that, because two of me would never leave the tower, and two of her would already be dead. She finds the doors and I write down what's behind them, and we argue about everything in between." } },
       choices = {
         { text = "She says you're maddening to argue with.", next = "joy_said", when = { heardLine = "joy_arnareth.ra_default" } },
         { text = "Let me take this in another direction.", next = "BACK" },

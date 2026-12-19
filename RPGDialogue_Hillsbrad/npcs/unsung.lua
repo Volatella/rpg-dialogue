@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "One or two, for the fields toward Tarren Mill, where the Forsaken patrol by night. I sell it as fishing line and they buy it as fishing line, and Donald thinks we've had a very good season for anglers." } },
       choices = {
         { text = "Tripwires are a coward's trick. Fight them face to face.", next = "BACK", reply = "Maybe it is, but a farmer with a pitchfork can't fight a Deathguard face to face, so he does what he can. I'll not judge him for it.", fx = { align = { honor = 1 } } },
-        { text = "Whatever brings down a Forsaken patrol. Sell them more.", next = "BACK", reply = "Don't let Donald hear you, or he'll start asking where all his good line went. I'll put a little extra by, all the same.", fx = { align = { honor = -1 } } },
+        { text = "Whatever brings down a Forsaken patrol. Sell them more.", next = "BACK", reply = "Don't let Donald hear you, or he'll start asking where all his good line went. Still, I'll put a little extra by.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Lindea.", next = "BACK" },
       },
     },
@@ -325,7 +325,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Empty vials are only glass, and I tell myself that every time I wrap one. What frightens me isn't a rogue with a vial, it's the apothecaries at Tarren Mill with whole cauldrons of the stuff, and none of them ever came in to buy anything from me." } },
       choices = {
         { text = "A blade's poison harms one. A cauldron harms everyone. You're right.", next = "BACK", reply = "Glad someone sees it. I'll keep wrapping my vials and keep my eye on the hill.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Poison is poison, Nandar, whoever pours it.", next = "BACK", reply = "Maybe so, and it's a hard thing to hear. I sell to soldiers and I tell myself it's different, and some days I believe it.", fx = { align = { light = -1 } } },
+        { text = "Poison is poison, Nandar, whoever pours it.", next = "BACK", reply = "It's a hard thing to hear. I sell to soldiers and I tell myself it's different, and some days I believe it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Nandar.", next = "BACK" },
       },
     },
@@ -460,7 +460,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not a thing until today, and some of the town says I shouldn't, because they remember orc totems from the war. I told them coin is coin and wood is wood, and a dwarf's money spends as well as anyone's." } },
       choices = {
-        { text = "A trader should never water the dye to stretch the barrel.", next = "BACK", reply = "No, and I never have, because the whole town would see it on their washing within a week.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A trader should never water the dye to stretch the barrel.", next = "BACK", reply = "Never once, because the whole town would see it on their washing within a week.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the dye a little. Nobody can tell until it fades.", next = "BACK", reply = "They can tell when it fades, love, and Southshore folk have long memories for faded shirts.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Old fears aren't foolish, Micha. Listen to the town.", next = "BACK", reply = "They're not foolish, no, and I lost an uncle to that war myself. Still, a totem never burned a farm, and I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Coin is coin. Don't let the town tell you otherwise.", next = "BACK", reply = "Exactly! And a dwarf's money spends the same as a man's, as the Wildhammer remind me every time they come through.", fx = { align = { order = -1 } } },
@@ -502,7 +502,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Hardly any since the Silver Hand broke, and I used to sell more buckles and polish than anything else on the cart. Now it's mostly Stormwind soldiers passing through, and they don't keep their kit half so well." } },
       choices = {
         { text = "The order's discipline deserves remembering.", next = "BACK", reply = "I miss them, buckles and all. They were the tidiest customers I ever had.", fx = { align = { order = 1 } } },
-        { text = "Polish never won a war. The soldiers fight just as well.", next = "BACK", reply = "Maybe not, but it won a good many sales for me. I'll stock less of it, then, and more rope.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Polish never won a war. The soldiers fight just as well.", next = "BACK", reply = "Polish won me a good many sales, though. I'll stock less of it, then, and more rope.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

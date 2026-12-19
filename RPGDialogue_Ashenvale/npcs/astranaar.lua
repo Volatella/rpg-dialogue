@@ -142,7 +142,7 @@ P:NPC {
     },
     human_r2 = {
       lines = {
-        { id = "hmr2_default", text = "Maybe, and maybe one day I'll meet one. Until then I'll judge them by what reaches Astranaar, which is smoke and stumps and the bodies of my scouts." },
+        { id = "hmr2_default", text = "Then maybe one day I'll meet one. Until then I'll judge them by what reaches Astranaar, which is smoke and stumps and the bodies of my scouts." },
       },
       choices = { { text = "I had something else on my mind, Raene.", next = "BACK" } },
     },
@@ -170,7 +170,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_bfd2_default", text = "Some of them, I'm told, and I'll not pretend they didn't bleed for it. They want the naga gone as much as we do, but they want the coast's timber too, and every shared enemy only puts off the day we're shooting at each other again." } },
       choices = {
-        { text = "A shared enemy is a start. Peace has grown from less.", next = "BACK", reply = "A start, yes, and I'll not pretend I don't hope for it. But I'll watch them closely all the same.", fx = { align = { order = 1 } } },
+        { text = "A shared enemy is a start. Peace has grown from less.", next = "BACK", reply = "A start, yes, and I'll not pretend I don't hope for it. But I'll watch them closely in the meantime.", fx = { align = { order = 1 } } },
         { text = "Then strike the Horde while they're still licking their wounds.", next = "BACK", reply = "They're not the only ones licking wounds, and I'll not send my scouts into a second war. Not yet.", fx = { align = { order = -1 } } },
         { text = "I'll keep my eyes open on the strand, then.", next = "BACK" },
       },
@@ -311,8 +311,8 @@ P:NPC {
         { id = "xnl_default", text = "Leave it? No, and I'd box the ears of any Sentinel who said so in front of the humans. But between us, {g:brother|sister}, I'd like Tyrande to remind Stormwind now and then that we were holding this forest against demons while their ancestors were still building huts." },
       },
       choices = {
-        { text = "We need them more than we like to admit.", next = "BACK", reply = "Perhaps, and I'll admit it on the day they need us less. Until then I'll keep my pride and my scouts.", fx = { align = { order = 1 } } },
-        { text = "We held Ashenvale alone once. We can again.", next = "BACK", reply = "We did, and it cost us the Well and half the world. I'm angry, {g:brother|sister}, not foolish.", fx = { align = { order = -1 } } },
+        { text = "We need them more than we like to admit.", next = "BACK", reply = "Fine. I'll admit it on the day they need us less. Until then I'll keep my pride and my scouts.", fx = { align = { order = 1 } } },
+        { text = "We held Ashenvale alone once. We can again.", next = "BACK", reply = "Once, and it cost us the Well and half the world. I'm angry, {g:brother|sister}, not foolish.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -331,7 +331,7 @@ P:NPC {
         { id = "xwe_default", text = "Troubles me, yes, and I'll not pretend otherwise, because I have buried Sentinels those same orcs walked away from. But you kept our moonwells clean when nobody else would stand by them, and you have mended more of my scouts than any priestess in Darnassus. Why pray for them at all?" },
       },
       choices = {
-        { text = "Elune's mercy isn't mine to ration, Raene.", next = "BACK", reply = "It isn't, and I'm ashamed I spoke as if it were. Forgive a tired Sentinel.", fx = { align = { light = 1 } } },
+        { text = "Elune's mercy isn't mine to ration, Raene.", next = "BACK", reply = "You're right. I'm ashamed I spoke as if it were. Forgive a tired Sentinel.", fx = { align = { light = 1 } } },
         { text = "You're right. My prayers belong to our own first.", next = "BACK", reply = "Most nights I believe it. But I'm glad someone was there for the others.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -432,7 +432,7 @@ P:NPC {
     },
     kal_first = {
       big = true,
-      lines = { { id = "kfi_d", text = "I was, and I will remember it until Elune takes me. They came out of the south with axes and red eyes, cutting until Cenarius himself came out of the deep woods to stop them. Hellscream drank Mannoroth's blood a second time to win that fight, and the Lord of the Forest died among his own trees." } },
+      lines = { { id = "kfi_d", text = "I will remember it until Elune takes me. They came out of the south with axes and red eyes, cutting until Cenarius himself came out of the deep woods to stop them. Hellscream drank Mannoroth's blood a second time to win that fight, and the Lord of the Forest died among his own trees." } },
       choices = {
         { text = "Hellscream is dead. His people say he died free.", next = "kal_first2" },
         { text = "How could one orc kill a demigod?", next = "kal_how" },
@@ -467,7 +467,7 @@ P:NPC {
       lines = { { id = "ksi_d", text = "Darnassus sends what it can, and it is never enough, because the High Priestess has a whole coast and a new tree to guard and too few daughters to do it. The Silverwing Sentinels hold the Warsong Gulch and Silverwing Grove, and I keep Astranaar, and between us we hold the forest the way you hold water in your hands." } },
       choices = {
         { text = "Then I'll take my place with the Silverwing.", next = "BACK", reply = "Good. Find their outpost at the Warsong border, and tell them Raene sent you, which will earn you exactly one cup of water and a great deal of work.", fx = { affinity = 1, standing = { astranaar = 1 } } },
-        { text = "Maybe Darnassus is right to guard the tree first.", next = "BACK", reply = "Maybe, and I would say so too if I lived in Darnassus. I live here, where the axes are.", fx = { trait = { cautious = 1 } } },
+        { text = "Maybe Darnassus is right to guard the tree first.", next = "BACK", reply = "I would say so too if I lived in Darnassus. I live here, where the axes are.", fx = { trait = { cautious = 1 } } },
       },
     },
     hnt_tame = {
@@ -626,7 +626,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm so glad. Every time you come, Relara seems a little brighter, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back, and I'm so glad. Every time you come, Relara seems a little brighter, and I feel a little lighter myself." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Please, speak softly. My daughter is sleeping, and I'd rather you didn't wake her, so be brief." },
     { id = "g_worried", when = { ["not"] = { questDone = TODO_QUEST("Fallen Sky Lake") } }, text = "Please, speak softly; my daughter is sleeping. At least, I hope she's sleeping." },
     { id = "g_back", when = { metBefore = true }, text = "Thank you for coming back. Every time someone comes back, I can breathe a little easier." },
@@ -706,7 +706,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "A little, for a night or two, and then the dreams come back worse than before. The priestesses say the sickness is not of the body, and so I have pinned my hopes on Orendil's cure instead." } },
       choices = {
         { text = "I'll pray for her every night until she's well.", next = "BACK", reply = "I'd like that very much. She'll sleep better knowing someone is praying for her, I think.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "If healers failed, prayer won't help her either.", next = "BACK", reply = "Maybe not, but I'll pray anyway, because I've nothing else left. Please don't take that from me.", fx = { align = { light = -1 } } },
+        { text = "If healers failed, prayer won't help her either.", next = "BACK", reply = "I'll pray anyway, because I've nothing else left. Please don't take that from me.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1045,7 +1045,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Too many, between the Warsong, the furbolgs and the demons in the east, and every one is a name I never got to cross off. If your spirits can help bring some home, I'd be glad of them." } },
       choices = {
         { text = "Then cross mine off the right way, Faldreas. I'll return.", next = "BACK", reply = "I will, and gladly. Come back, and I'll cross it the right way.", fx = { align = { order = 1 } } },
-        { text = "Your list won't save anyone.", next = "BACK", reply = "No, but it tells me who to mourn, and that's something. My mother kept such a list in the last war, and I still write it with her pen.", fx = { align = { order = -1 } } },
+        { text = "Your list won't save anyone.", next = "BACK", reply = "It tells me who to mourn, though, and that's something. My mother kept such a list in the last war, and I still write it with her pen.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1081,7 +1081,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They mind it the way an old hound minds thunder, because they remember the Sundering and they've never quite trusted the arcane since. They've told me nothing bad of you yet, though, and I'll take that as a good sign." } },
       choices = {
         { text = "I'll walk your roads gently, so they've nothing bad to tell.", next = "BACK", reply = "The roads will notice, and I'll hear of it.", fx = { align = { light = 1 } } },
-        { text = "The spirits' memories aren't my concern, Faldreas.", next = "BACK", reply = "Perhaps not, but the roads are theirs, and they talk. I'd mind them, if I were you.", fx = { align = { light = -1 } } },
+        { text = "The spirits' memories aren't my concern, Faldreas.", next = "BACK", reply = "The roads are theirs, though, and they talk. I'd mind them, if I were you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1099,7 +1099,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "For the second list, yes, though I keep hoping some of them are only late. If you pray over it, pray that I'm wrong about most of them." } },
       choices = {
         { text = "I'll pray for every name on it, the living and the lost.", next = "BACK", reply = "Both lists, then, and I'm grateful for it. I'll keep hoping with you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Names on a list won't feel any prayer.", next = "BACK", reply = "Perhaps not, but I will, and so will their families. Pray for them, then.", fx = { align = { light = -1 } } },
+        { text = "Names on a list won't feel any prayer.", next = "BACK", reply = "I will feel it, and so will their families. Pray for them, then.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1120,7 +1120,7 @@ P:NPC {
       },
       choices = {
         { text = "They're right to fear it. I'll keep it off the roads.", next = "BACK", reply = "I'm grateful, and they'll notice it. The forest remembers kindness as long as it remembers harm.", fx = { align = { order = 1 } } },
-        { text = "The spirits can keep their silence. What I do is my own.", next = "BACK", reply = "Your craft is your own, and their silence is theirs. Walk carefully all the same.", fx = { align = { order = -1 } } },
+        { text = "The spirits can keep their silence. What I do is my own.", next = "BACK", reply = "Your craft is your own, and their silence is theirs. Even so, walk carefully.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1244,7 +1244,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I care for as many as I can, because quiet kindness is what keeps this town together. Your spirits might help it along." } },
       choices = {
         { text = "Quiet kindness is the best kind, Kimlya.", next = "BACK", reply = "Then you'll fit in here. The town needs more of it.", fx = { align = { light = 1 } } },
-        { text = "Kindness won't win the war.", next = "BACK", reply = "No, but it might help someone survive it. That's enough for me.", fx = { align = { light = -1 } } },
+        { text = "Kindness won't win the war.", next = "BACK", reply = "Kindness might help someone survive it. That's enough for me.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1274,7 +1274,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Often, because Raene sends a few out to watch the Warsong camps, and they come back hungry and won't tell me a thing. I've learned to feed them first and ask nothing, and they always leave a little extra on the table that way." } },
       choices = {
         { text = "Then I'll tell you what I can, and thank you properly.", next = "BACK", reply = "That's kind of you, and more than most give me. Come in and sit.", fx = { align = { honor = 1 } } },
-        { text = "Asking nothing is wise. Rogues remember who's curious.", next = "BACK", reply = "Exactly, and I've never been stabbed in my own kitchen yet. I'll keep it that way.", fx = { align = { honor = -1 } } },
+        { text = "Asking nothing is wise. Rogues remember who's curious.", next = "BACK", reply = "Exactly, and I've never been stabbed in my own kitchen yet. Long may it last.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1304,7 +1304,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Safe enough on the island, but the scouts come back fewer than they went out, and everyone here knows it. A paladin on the roads gives folk something to hope for, and hope's been thin here since the last patrol came back two short." } },
       choices = {
         { text = "Then I'll be on the roads, keeping them safe.", next = "BACK", reply = "Every carter who reaches the gate safe tells the whole market about it. You'll do more good than you know.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Hope won't stop the Warsong. Steel will.", next = "BACK", reply = "It will, and so will hope, in its way. Don't scorn it.", fx = { align = { order = -1 } } },
+        { text = "Hope won't stop the Warsong. Steel will.", next = "BACK", reply = "Steel, yes, and hope too, in its way. Don't scorn it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1315,7 +1315,7 @@ P:NPC {
       },
       choices = {
         { text = "The Sentinels are right to be wary. I'll keep my spells outside.", next = "BACK", reply = "That's kindly done. The Sentinels will see it, and maybe soften a little.", fx = { align = { order = 1 } } },
-        { text = "Warm soup is no sin. They'll get used to us.", next = "BACK", reply = "It isn't, and I'd agree with you. But they've a long memory, and you'll find it easier to humour them.", fx = { align = { order = -1 } } },
+        { text = "Warm soup is no sin. They'll get used to us.", next = "BACK", reply = "I'd agree with you, love. But they've a long memory, and you'll find it easier to humour them.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -1393,7 +1393,7 @@ P:NPC {
     },
     healer_k = {
       lines = {
-        { id = "hk_default", text = "Always, and more than I can manage with bandages and broth. Two of Raene's scouts are upstairs with Thistlefur claw marks that won't close cleanly, and they'd be glad of better hands than mine." },
+        { id = "hk_default", text = "Oh, always, and more than I can manage with bandages and broth. Two of Raene's scouts are upstairs with Thistlefur claw marks that won't close cleanly, and they'd be glad of better hands than mine." },
         { id = "hk_priest", when = { class = "PRIEST", ["not"] = { race = "NightElf" } },
           text = "Your Light, in a Sentinel's sickroom? They'd be surprised, and glad, I think. Two of Raene's scouts are upstairs with Thistlefur claw marks that won't close cleanly." },
       },
@@ -1410,7 +1410,7 @@ P:NPC {
       },
     },
     far_k2 = {
-      lines = { { id = "fk2_default", text = "No, but I have venison and a good mushroom stew, and the paladins eat both and say grace over them. You may do the same, love, if it makes it taste more like home." } },
+      lines = { { id = "fk2_default", text = "Not a scrap, but I have venison and a good mushroom stew, and the paladins eat both and say grace over them. You may do the same, love, if it makes it taste more like home." } },
       choices = { { text = "Venison it is.", next = "BACK", fx = { affinity = 2 } } },
     },
   },

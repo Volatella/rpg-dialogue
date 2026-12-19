@@ -152,7 +152,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Fear is the wrong word. Their Lady could have burned Brackenwall to the mud any night she liked, and she hasn't, which tells me more about her than any treaty. Still, I'd like to know what Archmage Tervosh keeps in that tower of his." } },
       choices = {
-        { text = "I'll respect their peace. They've kept their word.", next = "BACK", reply = "They have, and I'll keep mine as long as they keep theirs. That's one worry I can cross off, at least.", fx = { align = { honor = 1 } } },
+        { text = "I'll respect their peace. They've kept their word.", next = "BACK", reply = "I'll keep mine as long as they keep theirs. That's one worry I can cross off, at least.", fx = { align = { honor = 1 } } },
         { text = "I'll find out what's in that tower, quietly.", next = "BACK", reply = "Quietly, then, and don't get caught, or Tervosh will have something new in that tower. Tell me what you find.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -163,13 +163,13 @@ P:NPC {
         { id = "xcl_ony_default", text = "Then the Warchief will hear of it, and he'll be glad, because that dragon cost the Horde more grunts in this marsh than the humans ever did. Rexxar always said she was more than she looked, and I never doubted him, but I never got close enough to find out." },
       },
       choices = {
-        { text = "The grunts who fell to her earned this victory too.", next = "BACK", reply = "They did, and I'll see their names carried to Orgrimmar with the news. Thank you for remembering them, I won't forget it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The grunts who fell to her earned this victory too.", next = "BACK", reply = "Every one of them. I'll see their names carried to Orgrimmar with the news. Thank you for remembering them, I won't forget it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I didn't do it for the Horde. I did it for her hoard.", next = "BACK", reply = "Ha! Honest, at least, and the grunts will cheer you either way. Keep your gold, and I'll keep the credit for the Horde.", fx = { align = { honor = -1 } } },
         { text = "Will Thrall hang her head in Orgrimmar?", next = "xcl_ony2" },
       },
     },
     xcl_ony2 = {
-      lines = { { id = "xcl_ony2_default", text = "He might, and I'd walk all the way to Durotar to see it. The old Horde chained dragons once, and Thrall doesn't like to be reminded of it, but a black one who hunted his people is a different story." } },
+      lines = { { id = "xcl_ony2_default", text = "If he does, I'd walk all the way to Durotar to see it. The old Horde chained dragons once, and Thrall doesn't like to be reminded of it, but a black one who hunted his people is a different story." } },
       choices = {
         { text = "Then I'll look for it on the gate, Krog.", next = "BACK" },
       },
@@ -641,7 +641,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "As long as Jaina and Thrall want it to, and no longer than the first fool on either side decides otherwise. I watch, I report, and I don't trust the swamp to keep anyone's secrets, ours or theirs." } },
       choices = {
         { text = "Peace with humans is wet paper. Stay ready.", next = "BACK", reply = "Wet paper tears. I keep my axe close. Stay ready, and stay quiet about it.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Hold to the peace. Thrall gave his word.", next = "BACK", reply = "He did, and I'll hold to it, as long as the Lady does. My eyes stay open all the same.", fx = { align = { honor = 1 } } },
+        { text = "Hold to the peace. Thrall gave his word.", next = "BACK", reply = "He did. I'll hold to it, as long as the Lady does. But my eyes stay open.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -718,7 +718,7 @@ P:NPC {
       },
       choices = {
         { text = "Theramore spies on us too?", next = "peace_spies" },
-        { text = "Then we should keep the peace anyway.", next = "BACK", reply = "We should, and I will, as long as the Warchief asks it. But I'll keep my watchers in the reeds.", fx = { align = { light = 1 }, opinion = { peace = "for" } } },
+        { text = "Then we should keep the peace anyway.", next = "BACK", reply = "I will, as long as the Warchief asks it. But I'll keep my watchers in the reeds.", fx = { align = { light = 1 }, opinion = { peace = "for" } } },
         { text = "Then let's stop pretending.", next = "BACK", reply = "If we stop pretending, we start burying. I'd rather pretend a while longer, thank you.", fx = { align = { honor = -1 }, opinion = { peace = "against" } } },
       },
     },

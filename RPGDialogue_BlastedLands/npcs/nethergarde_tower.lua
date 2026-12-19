@@ -56,11 +56,11 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Some do, and the animals have learned which ones, though the soldiers still haven't. Firebloom grows out in the wastes, and I've watched the boars eat round it as neatly as a cook trims a roast." },
+        { id = "xhuntcl_default", text = "Some of them. The animals have learned which ones, though the soldiers still haven't. Firebloom grows out in the wastes, and I've watched the boars eat round it as neatly as a cook trims a roast." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Keep {pet} away from the red flowers by the road, though. I don't think firebloom would kill a beast, but I'd wager it would make it very sorry for a day." },
       },
       choices = {
-        { text = "The land still grows things. That's worth something.", next = "BACK", reply = "The only hopeful thing I see out this window most days. The beasts know where to find it, and so do I.", fx = { align = { light = 1 } } },
+        { text = "The land still grows things. That's worth something.", next = "BACK", reply = "The only hopeful thing I see out this window most days. The beasts know where to find it, and I'm not far behind them.", fx = { align = { light = 1 } } },
         { text = "Nothing out here is worth saving. Let it burn.", next = "BACK", reply = "Let it burn and you'll lose the firebloom too, and then my soldiers lose their fire ward. Something out there is still worth saving.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -97,7 +97,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The captain would have me down those stairs faster than I could carry the vials. Antidotes I'll sell to anyone, though. A single scorpid out there could kill a soldier before he made it back to the gate." } },
       choices = {
         { text = "Antidotes save lives. That's the better trade.", next = "BACK", reply = "Better for my conscience too. Poisons are for people who don't mind the captain's temper.", fx = { align = { light = 1 } } },
-        { text = "Poison wins fights. Antidotes only lose them slower.", next = "BACK", reply = "Maybe, but a soldier who loses slower lives to fight again. I'll stick with antidotes, thank you.", fx = { align = { light = -1 } } },
+        { text = "Poison wins fights. Antidotes only lose them slower.", next = "BACK", reply = "A soldier who loses slower lives to fight again. I'll stick with antidotes, thank you.", fx = { align = { light = -1 } } },
         { text = "Another question, then.", next = "BACK" },
       },
     },

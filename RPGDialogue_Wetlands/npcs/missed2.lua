@@ -449,7 +449,7 @@ P:NPC {
       },
     },
     ends = {
-      lines = { { id = "e_default", text = "It doesn't, and I'll never want for work as long as it rains. Murphy West in the cellar thinks he's the clever one for staying dry, but nobody ever paid a man extra for sitting on a barrel." } },
+      lines = { { id = "e_default", text = "I'll never want for work as long as it rains. Murphy West in the cellar thinks he's the clever one for staying dry, but nobody ever paid a man extra for sitting on a barrel." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tarrel = {
@@ -866,7 +866,7 @@ P:NPC {
       },
     },
     w8_slp2 = {
-      lines = { { id = "w8_slp2_a", text = "It did, and then it wandered off, and I think it was looking for food and decided I wasn't any. The inn costs money and I'd have to leave the wagon in the yard, where anybody could look at it, so no thank you." } },
+      lines = { { id = "w8_slp2_a", text = "Licked it clean, then wandered off, and I think it was looking for food and decided I wasn't any. The inn costs money and I'd have to leave the wagon in the yard, where anybody could look at it, so no thank you." } },
       choices = {
         { text = "Nobody wants your wagon, Terl.", next = "BACK", reply = "You keep saying that, and I keep not believing you, and that's how I've still got it." },
         { text = "I have another question for you.", next = "BACK" },

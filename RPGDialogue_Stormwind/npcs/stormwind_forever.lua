@@ -91,7 +91,7 @@ P:NPC {
       choices = {
         { text = "Grief like that is hard to put down.", next = "ryan_grief" },
         { text = "He was right to fight. The orcs owed him blood.", next = "ryan_grief", reply = "Perhaps they did, but he paid for it far more than they ever did.", fx = { align = { light = -1 } } },
-        { text = "Hatred like that destroys the one who carries it.", next = "ryan_grief", reply = "It did, and I watched it happen, and I tried to pull him out of it.", fx = { align = { light = 1 } } },
+        { text = "Hatred like that destroys the one who carries it.", next = "ryan_grief", reply = "I watched it happen, and I tried to pull him out of it.", fx = { align = { light = 1 } } },
       },
     },
     ryan_grief = {
@@ -235,7 +235,7 @@ P:NPC {
       },
       choices = {
         { text = "The crown can't defend every lost valley. It chose rightly.", next = "BACK", reply = "Rightly, perhaps, by the court's arithmetic. It's a different sum when the valley has someone you love in it.", fx = { align = { order = 1 } } },
-        { text = "The crown abandoned its own people out there.", next = "BACK", reply = "It did, and I said so in that very hall, and they looked at me as though I'd spilled the wine.", fx = { align = { order = -1 }, opinion = { stormwind = "abandoned_its_own" } } },
+        { text = "The crown abandoned its own people out there.", next = "BACK", reply = "It did. I said so in that very hall, and they looked at me as though I'd spilled the wine.", fx = { align = { order = -1 }, opinion = { stormwind = "abandoned_its_own" } } },
         { text = "Did you agree with him, about the nobles?", next = "ryan_agree" },
       },
     },
@@ -575,7 +575,7 @@ P:NPC {
         { id = "an_default", text = "Oh, I think plenty of him; he's a fine teacher and a terrible fisherman, and we've been arguing about bait for longer than I'd care to count. He says I'm a stubborn old fool, which is true, and I say he talks the fish to sleep, which is also true." },
       },
       choices = {
-        { text = "A proper teacher beats learning by luck.", next = "BACK", reply = "Arnold said the same to me once, and he'd be very pleased to hear it. Don't tell him I said so.", fx = { align = { order = 1 } } },
+        { text = "A proper teacher beats learning by luck.", next = "BACK", reply = "Arnold said the same to me once, and he'd be very pleased to hear it. Let's not tell him.", fx = { align = { order = 1 } } },
         { text = "Nobody can teach patience. You learn it or you don't.", next = "BACK", reply = "Tell that to my nephew, because he keeps not listening to me, which is a sort of proof.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -596,7 +596,7 @@ P:NPC {
         { id = "yl_refugee", when = { origin = "human_lordaeron_refugee" }, text = "Your folk took us in, and fed us, and put us in camps along the coast, and I'll not forget it. I'll not forget the fellow who threw my rod in the sea, either, but I threw him in after it, so we're square." },
       },
       choices = {
-        { text = "They had a right to their own waters.", next = "BACK", reply = "They did, and I don't blame them now. A man's waters are his own, and I was only a guest.", fx = { align = { order = 1 } } },
+        { text = "They had a right to their own waters.", next = "BACK", reply = "I don't blame them now. A man's waters are his own, and I was only a guest.", fx = { align = { order = 1 } } },
         { text = "You'd lost everything. They should have shared.", next = "BACK", reply = "That's kind of you to say, but grief doesn't share very well, friend. Still, I remember it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -724,7 +724,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The boat to Auberdine is always glad of you, and so am I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ishnu-alah, friend. The boat to Auberdine is always glad of you, and I share the feeling." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "There you are again. The boat goes where it goes, and I would rather you were on it." },
     { id = "g_default", text = "If you seek travel to Auberdine in Darkshore, you have come to the right place." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. The boat is due soon, if you mean to travel." },
@@ -795,8 +795,8 @@ P:NPC {
       },
       choices = {
         { text = "What has surprised you most about humans?", next = "city_humans" },
-        { text = "Humans can learn much from the kaldorei.", next = "BACK", reply = "Perhaps, and the kaldorei could learn something of courage from humans. We are both still learning.", fx = { align = { order = -1 } } },
-        { text = "Stormwind's walls have earned their place.", next = "BACK", reply = "They have, and I have seen them hold where forests could not. Earned, yes, though young.", fx = { align = { order = 1 } } },
+        { text = "Humans can learn much from the kaldorei.", next = "BACK", reply = "Some, yes. The kaldorei could learn something of courage from humans. We are both still learning.", fx = { align = { order = -1 } } },
+        { text = "Stormwind's walls have earned their place.", next = "BACK", reply = "I have seen them hold where forests could not. Earned, yes, though young.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1180,7 +1180,7 @@ P:NPC {
         { id = "ra_default", text = "A captain from Lordaeron who rode with the Alliance through Khaz Modan, and he signs himself only as a soldier of King Terenas. He spends a whole chapter complaining about dwarven ale and another praising his horse, Buttercup.", fx = { learn = { "second_war" } } },
       },
       choices = {
-        { text = "An honest man signs his own name.", next = "BACK", reply = "Perhaps, but he'd have been hanged for half of it. I think he chose his own way of being honest.", fx = { align = { honor = 1 } } },
+        { text = "An honest man signs his own name.", next = "BACK", reply = "Maybe so. He'd have been hanged for half of it. I think he chose his own way of being honest.", fx = { align = { honor = 1 } } },
         { text = "He was wise. Truth travels safer without a name.", next = "BACK", reply = "I read it the same way. A name is a heavy thing to carry into a book like that.", fx = { align = { honor = -1 } } },
         { text = "Buttercup?", next = "BACK", fx = { trait = { witty = 1 } } },
       },
@@ -1237,7 +1237,7 @@ P:NPC {
 
     xmage = {
       lines = {
-        { id = "xm_default", text = "I have, and a very polite apprentice told me the books there bite, and I've never been sure if he was joking. Do they, {class}? You can tell me; I'm braver than I look, though not by much." },
+        { id = "xm_default", text = "Twice. A very polite apprentice told me the books there bite, and I've never been sure if he was joking. Do they, {class}? You can tell me; I'm braver than I look, though not by much." },
       },
       choices = {
         { text = "Some of them do. Really.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1536,7 +1536,7 @@ P:NPC {
         { id = "xdr_default", text = "The bear, when I must, and the cat when I wish to be left alone, which in Stormwind is often. The guards do not know what to make of a nightsaber walking through the Trade District, so I have stopped doing it." },
       },
       choices = {
-        { text = "Let them stare. We are what we are.", next = "BACK", reply = "Yes, and they will grow used to us, slowly. A guard's stare is a small price for being ourselves.", fx = { align = { order = -1 } } },
+        { text = "Let them stare. We are what we are.", next = "BACK", reply = "They will grow used to us, slowly. A guard's stare is a small price for being ourselves.", fx = { align = { order = -1 } } },
         { text = "Better to respect their customs while we're here.", next = "BACK", reply = "That is wise, and kind, and I will try to remember it. The nightsaber may not.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1823,7 +1823,7 @@ P:NPC {
 
     xhunter = {
       lines = {
-        { id = "xh_default", text = "No, and please do not ask again, because the last hunter who asked brought me a wolf that ate a whole bolt of silk. Your companion is beautiful exactly as it is, and it would tell you so if it could." },
+        { id = "xh_default", text = "No. Please do not ask again, because the last hunter who asked brought me a wolf that ate a whole bolt of silk. Your companion is beautiful exactly as it is, and it would tell you so if it could." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1856,7 +1856,7 @@ P:NPC {
       },
       choices = {
         { text = "The old ways keep us humble. Don't forget them.", next = "BACK", reply = "I will not forget them, {g:brother|sister}, but I do not think Elune minds a little shine.", fx = { align = { order = 1 } } },
-        { text = "We spent too long hiding from beauty.", next = "BACK", reply = "We did, and I am glad you see it. Come back and I will show you what silver can do.", fx = { align = { order = -1 } } },
+        { text = "We spent too long hiding from beauty.", next = "BACK", reply = "I am glad you see it. Come back and I will show you what silver can do.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

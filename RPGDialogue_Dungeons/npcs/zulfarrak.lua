@@ -17,7 +17,7 @@ P:NPC {
     third = "{name} freed Sergeant Bly from the Sandfury cages atop Zul'Farrak's pyramid.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's back! You're the only one who ever makes it up here in one piece, and I'm always glad of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Well, look who's back! You're the only one who ever makes it up here in one piece, and that's worth a cold drink, if I had one." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Look who it is. Funny how you keep turning up, friend, so maybe keep your hands where I can see them." },
     { id = "g_default", text = "Well, look at that! Somebody actually made it up here with a sword and all their limbs." },
     { id = "g_rod", when = { questActive = TODO_QUEST("Divino-matic Rod") }, text = "Gadgetzan sent you for the rod, didn't they? Funny thing about that rod. Let's talk once these trolls stop trying to sacrifice us." },

@@ -75,7 +75,7 @@ P:NPC {
     },
     gw_wo_spare = {
       lines = {
-        { id = "gwws_default", text = "Maybe not, and there are days I'd keep every wolf here in the shade if I could. But the Warlord fights with what he has, and a grunt on foot against a Dark Iron with a rifle is a dead grunt. So I mend them, and I send them back, and I don't pretend to like it." },
+        { id = "gwws_default", text = "No place at all, and there are days I'd keep every wolf here in the shade if I could. But the Warlord fights with what he has, and a grunt on foot against a Dark Iron with a rifle is a dead grunt. So I mend them, and I send them back, and I don't pretend to like it." },
       },
       choices = {
         { text = "Nobody should have to like it.", next = "BACK", reply = "No. Only the Dark Irons, and they like anything that burns." },
@@ -410,7 +410,7 @@ P:NPC {
       lines = { { id = "ha_default", text = "Haggling is a game, and I have no time for games where slow people die. My price is fair. If you don't like it, the next merchant is a day's walk in any direction. Enjoy the walk." } },
       choices = {
         { text = "A fair price for everyone. That's honest trade.", next = "BACK", reply = "You'd be surprised how few people see it that way. Buy what you need and keep your coin for the road.", fx = { align = { honor = 1 } } },
-        { text = "No other merchant? Then you could charge double.", next = "BACK", reply = "I could, and then nobody would trust my prices again. A fair price is how I stay in business when the road gets dangerous.", fx = { align = { honor = -1 } } },
+        { text = "No other merchant? Then you could charge double.", next = "BACK", reply = "Then nobody would trust my prices again. A fair price is how I stay in business when the road gets dangerous.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

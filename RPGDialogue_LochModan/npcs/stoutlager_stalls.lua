@@ -191,7 +191,7 @@ P:NPC {
         { id = "tw_default", text = "The mountaineers, for they go through flasks an' bootlaces like a forge goes through coal. After them, the young ones off tae the Badlands, who buy everythin' I tell them tae an' still come back short." },
       },
       choices = {
-        { text = "The young ones should listen better.", next = "BACK", reply = "They should, but they never do. I give them advice for free an' they leave it on the counter with the change.", fx = { align = { order = 1 } } },
+        { text = "The young ones should listen better.", next = "BACK", reply = "Hah! They never do. I give them advice for free an' they leave it on the counter with the change.", fx = { align = { order = 1 } } },
         { text = "The road teaches better than any shopkeeper.", next = "BACK", reply = "I'll grant ye that, but it charges a lot more than I do. I'd rather they learned from me.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

@@ -79,7 +79,7 @@ P:NPC {
 
     -- Deeds pass: the scouts the player freed from the Twilight's Shroud.
     dd_cages = {
-      lines = { { id = "dc_default", text = "They were, and some of them still are, though they'll mend. The youngest won't talk about the Shroud at all; he only eats and stares at the river, so I keep his bowl full and don't ask him anything." } },
+      lines = { { id = "dc_default", text = "Some of them still are, though they'll mend. The youngest won't talk about the Shroud at all; he only eats and stares at the river, so I keep his bowl full and don't ask him anything." } },
       choices = {
         { text = "A soldier who can't pay should still get fed.", next = "BACK", reply = "I tell the quartermaster so every week, love, and he hates hearing it as much as you'd think.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If they can't pay, they can go hungry like anyone else.", next = "BACK", reply = "You've never watched a hungry boy pick up a sword, love. I have, and I'll not do it again.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -90,7 +90,7 @@ P:NPC {
     dd_cages2 = {
       lines = { { id = "dc2_default", text = "Time, love, and food, and somebody who doesn't ask what they saw in there. Sister Rowland has the worst of them in the chapel, and the rest I can manage with soup and nagging." } },
       choices = {
-        { text = "Feed them up and send them back. Demar needs every sword.", next = "BACK", reply = "He does, and they'll go, because they're soldiers and that's what soldiers do. I'll just make sure they go with full bellies.", fx = { align = { order = 1 } } },
+        { text = "Feed them up and send them back. Demar needs every sword.", next = "BACK", reply = "They'll go, because they're soldiers and that's what soldiers do. I'll just make sure they go with full bellies.", fx = { align = { order = 1 } } },
         { text = "They've done enough. Let them rest, whatever Demar says.", next = "BACK", reply = "Don't let the Commander hear you say it, love, but I've been hiding the youngest in my kitchen for two days, and nobody's come looking yet.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

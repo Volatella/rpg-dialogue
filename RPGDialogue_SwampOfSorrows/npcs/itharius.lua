@@ -200,7 +200,7 @@ P:NPC {
         { id = "ew_default", text = "Eranikus was worthy once, and a soul worthy of redemption is worth any number of sacrifices. Abandon him, and I abandon the very reason my flight exists." },
       },
       choices = {
-        { text = "That loyalty speaks well of you.", next = "BACK", reply = "It speaks of hope, mortal, which is a heavier thing to carry than loyalty. I thank you all the same.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "That loyalty speaks well of you.", next = "BACK", reply = "It speaks of hope, mortal, which is a heavier thing to carry than loyalty. I thank you nonetheless.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Sentiment, from a dragon. Cut him loose.", next = "BACK", reply = "Cut him loose? Then I would be no better than the madness that took him. No, I will wait.", fx = { align = { order = -1 } } },
         { text = "What lies behind your calm, Itharius?", tag = "Persuade", next = "eranikus_bond",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "DRUID" }, { questDone = TODO_QUEST("The Essence of Eranikus") } } } },

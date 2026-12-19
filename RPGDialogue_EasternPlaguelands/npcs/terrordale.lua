@@ -148,7 +148,7 @@ P:NPC {
       },
     },
     egan_work = {
-      lines = { { id = "ew_default", text = "He is, and he's very serious about it, and he tells me it's compassion that keeps him going and not hate, though I've heard him swear at the Scourge in his sleep. Go and see him if you're brave; he's always wanting someone to carry his blaster into the city." } },
+      lines = { { id = "ew_default", text = "Very seriously, and he tells me it's compassion that keeps him going and not hate, though I've heard him swear at the Scourge in his sleep. Go and see him if you're brave; he's always wanting someone to carry his blaster into the city." } },
       choices = {
         { text = "I'll go and find him.", next = "BACK", fx = { learn = { "stratholme" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -199,7 +199,7 @@ P:NPC {
     },
     xlight = {
       big = true,
-      lines = { { id = "xl_default", text = "It might, and it might shake the whole of me loose while it's at it, and then where would my customers be? I'll keep my mind the shape it is, {class}, cracks and all, if it's all the same to you." } },
+      lines = { { id = "xl_default", text = "Or it might shake the whole of me loose while it's at it, and then where would my customers be? I'll keep my mind the shape it is, {class}, cracks and all, if it's all the same to you." } },
       choices = {
         { text = "The Light would heal you, not unmake you.", next = "BACK", reply = "They all say so, {class}, right before something gets unmade. I'll keep my cracks.", fx = { align = { light = 1 } } },
         { text = "Your mind, your choice. I'll not push the Light on you.", next = "BACK", reply = "Oh, that's very kind. I'll keep it the shape it is, then.", fx = { affinity = 1, align = { light = -1 } } },

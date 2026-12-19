@@ -250,7 +250,7 @@ P:NPC {
     },
     xorig_stormpike2 = {
       big = true,
-      lines = { { id = "xs2_default", text = "Some do, and they're mostly the ones who never left the wall long enough to learn anything. But I'll ask ye what I ask every Stormpike who comes back down the road: now that ye've seen the world, is that valley still worth the blood we pour into it?" } },
+      lines = { { id = "xs2_default", text = "Aye, a few, and they're mostly the ones who never left the wall long enough to learn anything. But I'll ask ye what I ask every Stormpike who comes back down the road: now that ye've seen the world, is that valley still worth the blood we pour into it?" } },
       choices = {
         { text = "It's ours. We built Dun Baldar, and we'll keep it.", next = "BACK", reply = "That's yer kin talkin', and I'll tell the captain a Stormpike's coming home to stand on the bridge. The clan never asked to be loved in that valley, only to hold it.", fx = { opinion = { alterac_valley = "stormpike" }, align = { order = 1 }, affinity = 1 } },
         { text = "I'm not sure. The Frostwolves fight for their homes too.", next = "BACK", reply = "Aye, they do, and ye're not the first of us to say it quietly. Say it a bit quieter at Dun Baldar, mind, but I'll not think less of ye for having the eyes to see it.", fx = { opinion = { alterac_valley = "frostwolf" }, align = { order = -1 } } },
@@ -426,7 +426,7 @@ P:NPC {
         { id = "ct_orgrimmar", when = { zone = "Orgrimmar" }, text = "Raised a slave by humans, and still he found his way back to us through the snow, and Drek'Thar taught him the way of the spirits. You stand in the city he built, and every stone of it was laid by someone who remembers that." },
       },
       choices = {
-        { text = "Then Alterac must be held. It's where the Horde was reborn.", next = "BACK", reply = "Yes, and every Frostwolf feels it in the blood. If Alterac falls, the place where the Warchief became himself falls with it, and no orc who knows the tale will allow that.", fx = { opinion = { alterac_valley = "frostwolf", warchief = "trust" }, align = { order = 1 }, affinity = 1 } },
+        { text = "Then Alterac must be held. It's where the Horde was reborn.", next = "BACK", reply = "Every Frostwolf feels it in the blood. If Alterac falls, the place where the Warchief became himself falls with it, and no orc who knows the tale will allow that.", fx = { opinion = { alterac_valley = "frostwolf", warchief = "trust" }, align = { order = 1 }, affinity = 1 } },
         { text = "Thrall made his own way. The valley's only rock and snow.", next = "BACK", reply = "Rock and snow, you say? Then you have never stood at Drek'Thar's fire and felt the spirits answer, and I pity you for it. Fight for the Horde all the same, but do not speak so before my elders.", fx = { opinion = { warchief = "respect" }, align = { order = -1 } } },
         { text = "I'd like to hear more of the clan's tale someday.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
       },
@@ -564,7 +564,7 @@ P:NPC {
     },
     k_tauren = {
       big = true,
-      lines = { { id = "kta_default", text = "No, and neither do the spirits of Alterac, but they did not ask the dwarves to come either. Your people fought the centaur for the land your ancestors walked, so tell me, would you let strangers dig there without raising a spear?" } },
+      lines = { { id = "kta_default", text = "Nor do the spirits of Alterac, but they did not ask the dwarves to come either. Your people fought the centaur for the land your ancestors walked, so tell me, would you let strangers dig there without raising a spear?" } },
       choices = {
         { text = "No. Land worth living on is worth defending.", next = "BACK", reply = "You speak as a child of the plains should, and the Frostwolves will be glad of your spear when the Stormpike come digging into our mountain again.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I'd seek peace first, and fight only when it failed.", next = "BACK", reply = "Peace first is the tauren way, and Thrall would honor you for it, but the dwarves did not come to Alterac to talk, and peace needs two who want it.", fx = { align = { light = 1 } } },

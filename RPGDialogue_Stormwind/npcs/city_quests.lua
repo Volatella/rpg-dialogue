@@ -137,7 +137,7 @@ P:NPC {
     fall_thermaplugg = {
       lines = { { id = "ft_default", text = "So they say in Tinker Town, and I believe it, though I worked two floors under him once and he always said good morning. People are complicated, and traitors are worse." } },
       choices = {
-        { text = "Traitors should pay, all of them.", next = "BACK", reply = "They should, and I'll hold the wrench while they do. I just can't stop remembering him saying good morning, which is very inconvenient.", fx = { align = { light = -1 } } },
+        { text = "Traitors should pay, all of them.", next = "BACK", reply = "Gladly. I'll hold the wrench while they do. I just can't stop remembering him saying good morning, which is very inconvenient.", fx = { align = { light = -1 } } },
         { text = "Take the city back first. Justice can wait.", next = "BACK", reply = "That's my view, more or less, about ninety percent of it. The other ten percent wants a word with Thermaplugg first, with a very large spanner.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

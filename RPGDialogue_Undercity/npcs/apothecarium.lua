@@ -44,7 +44,7 @@ P:NPC {
     },
     w3_warn = {
       lines = {
-        { id = "w3_warn_1", text = "I did, and he said the beetles were quieter company than the other guards. As a physician I disapprove, and as a man who has stood his own share of long watches, I find I can't argue the point." },
+        { id = "w3_warn_1", text = "Of course I warned him. He said the beetles were quieter company than the other guards. As a physician I disapprove, and as a man who has stood his own share of long watches, I find I can't argue the point." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you still remember her poultices?", next = "w3_poultice" },
-        { text = "She sounds like the heart of the village.", next = "BACK", reply = "She was, and she'd have hated hearing it said, so I'll say it for her now she can't stop me." },
+        { text = "She sounds like the heart of the village.", next = "BACK", reply = "She was all of that. She'd have hated hearing it said, so I'll say it for her now she can't stop me." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -226,7 +226,7 @@ P:NPC {
       lines = { { id = "pe_default", text = "There's a grate over it that lets in an hour of light at noon, if the clouds are kind. I sing to it, which the apothecaries find very funny, but it's still alive and theirs aren't." } },
       choices = {
         { text = "Keep singing, Martha. It's clearly working.", next = "BACK", reply = "I shall, and I'll sing a little louder now that someone's on my side. It's the only green thing in the Undercity.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Plants don't care about songs, Martha.", next = "BACK", reply = "Perhaps not, but they care about light, and my song lasts longer than the noon hour. Leave me my silly habit.", fx = { align = { light = -1 } } },
+        { text = "Plants don't care about songs, Martha.", next = "BACK", reply = "Maybe they don't. They do care about light, though, and my song lasts longer than the noon hour. Leave me my silly habit.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

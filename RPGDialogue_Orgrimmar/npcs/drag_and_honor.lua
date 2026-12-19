@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a wise saying.", next = "BACK", reply = "It was his, and now it is yours. Keep it well." },
-        { text = "Orcs and wolves aren't so different.", next = "BACK", reply = "No, and the best of both bite only when they must." },
+        { text = "Orcs and wolves aren't so different.", next = "BACK", reply = "Not so different at all. The best of both bite only when they must." },
       },
     },
     x4_name = {

@@ -197,7 +197,7 @@ P:NPC {
     dawn = {
       lines = {
         { id = "dw_default", text = "Chose well? She chose a cause that marched her into that city. But I'll grant you this much, since you wear their mark honestly: they'd not have left her there by choice, and one of their own is standing here asking after her." },
-        { id = "dw_done", when = { questDone = TODO_QUEST("Proof of Life") }, text = "She did, and I was a stubborn fool to say otherwise. Your order went back in for her when her own husband couldn't. Tell Lord Tyrosus that a dead mercenary has changed his mind." },
+        { id = "dw_done", when = { questDone = TODO_QUEST("Proof of Life") }, text = "I was a stubborn fool to say otherwise. Your order went back in for her when her own husband couldn't. Tell Lord Tyrosus that a dead mercenary has changed his mind." },
       },
       choices = {
         { text = "The Dawn doesn't abandon its own.", next = "BACK", fx = { affinity = 1 } },
@@ -358,7 +358,7 @@ P:NPC {
       },
     },
     kin = {
-      lines = { { id = "k_default", text = "We were, and I have not forgotten it, though I think my people worked hard to. Tell me, do they still speak of the Highborne in your groves as a warning to children? I should not blame them." } },
+      lines = { { id = "k_default", text = "I have not forgotten it, though I think my people worked hard to. Tell me, do they still speak of the Highborne in your groves as a warning to children? I should not blame them." } },
       choices = {
         { text = "They do. But you aren't those Highborne.", next = "BACK", reply = "Generous of you. I am their daughter, at ten thousand years' remove, and I accept the welcome and the warning both.", fx = { affinity = 1 } },
         { text = "They do, and with good reason.", next = "BACK", reply = "Yes. Look about you. I can hardly argue the point from where I stand." },

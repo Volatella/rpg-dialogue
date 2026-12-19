@@ -156,7 +156,7 @@ P:NPC {
       choices = {
         { text = "For the trees, and what they mean to your people.", next = "q7_ask2", fx = { trait = { kind = 1 } }, reply = "Spoken by one who has listened, and that is more than most outlanders do." },
         { text = "For the Alliance, and the oaths between us.", next = "q7_ask2", fx = { trait = { stern = 1 } }, reply = "An oath is a fine root to grow from, if it runs deep." },
-        { text = "For the glory of the fight.", next = "q7_ask2", fx = { trait = { brave = 1 } }, reply = "Glory fades quicker than a felled trunk rots, but I will take your blade all the same." },
+        { text = "For the glory of the fight.", next = "q7_ask2", fx = { trait = { brave = 1 } }, reply = "Glory fades quicker than a felled trunk rots, but I will take your blade nonetheless." },
         { text = "For home, sister. Only that.", next = "q7_ask2", when = { race = "NightElf" }, reply = "Then we fight for the same thing, and Elune hears us both." },
       },
     },
@@ -354,7 +354,7 @@ P:NPC {
     third = "{name} met Thelman Slatefist of the Stormpike Guard, who sends fighters to Alterac Valley.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've fought well in the snow, I hear! The Stormpike Guard's glad o' ye, an' so am I." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've fought well in the snow, I hear! The Stormpike Guard's glad o' ye, an' this old dwarf more than most." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Hah, back for more? The valley needs fighters, but I'd sooner it were someone else." },
     { id = "g_default", text = "Well met, {g:lad|lass}! Ye've the look o' someone who'd like a proper fight in proper snow." },
     { id = "g_back", when = { metBefore = true }, text = "The valley's still there, and so are the Frostwolves, more's the pity." },
@@ -742,7 +742,7 @@ P:NPC {
       lines = { { id = "d6_push_a", text = "South, soldier, past Tanaris and into Silithus, where the Cenarion Circle says something is stirring under the sand. I'm not told more than that, and I don't need to be, because an army that's fed and armed can march anywhere it's sent." } },
       choices = {
         { text = "What's stirring in Silithus?", next = "d6_push2" },
-        { text = "Marching blind into a desert is bad soldiering.", next = "BACK", reply = "Perhaps, but I'm a quartermaster, not a general. I feed them and arm them, and the generals do the worrying." },
+        { text = "Marching blind into a desert is bad soldiering.", next = "BACK", reply = "I'm a quartermaster, not a general. I feed them and arm them, and the generals do the worrying." },
         { text = "Back to the matter at hand.", next = "BACK" },
       },
     },
@@ -891,7 +891,7 @@ P:NPC {
       },
       choices = {
         { text = "A Winter Veil gift should be worth the price paid for it.", next = "BACK", reply = "Sure, sure, and my stuff's worth every copper, which is why it costs so many of 'em.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Wrap a cheap gift in fancy paper and charge double.", next = "BACK", reply = "Ha! Kid, that's the whole Smokywood business plan, just don't tell my cousin I said so.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Wrap a cheap gift in fancy paper and charge double.", next = "BACK", reply = "Ha! Kid, that's the whole Smokywood business plan, just keep that away from my cousin's ears.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1253,7 +1253,7 @@ P:NPC {
         { id = "yswlilliansingh2", when = { class = { "PRIEST", "PALADIN" } }, text = "If you could look at his hand, I'd be grateful. The scars still ache in the cold." },
       },
       choices = {
-        { text = "Fireworks should be sold with a proper warning to every buyer.", next = "BACK", reply = "Always, and I've the burn on my thumb to prove why it matters.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Fireworks should be sold with a proper warning to every buyer.", next = "BACK", reply = "Always! I've the burn on my thumb to prove why it matters.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the duds cheap and let the children find out.", next = "BACK", reply = "The children would find out with their fingers, and I'd never forgive myself.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Should he try again?", next = "yagain" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1328,7 +1328,7 @@ P:NPC {
     },
     x_mage = {
       lines = {
-        { id = "x_mage_l0", text = "They could, and they do, and then they blow off their own hats from showing off. Stand back three paces like everyone else, please." },
+        { id = "x_mage_l0", text = "They do, and then they blow off their own hats from showing off. Stand back three paces like everyone else, please." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },
@@ -2017,7 +2017,7 @@ P:NPC {
       lines = { { id = "s_default", text = "Fel, shadow and the binding of things that dwell beyond the world, the same powers the orcs used to burn this city. We mean to master them for Stormwind's sake, and someone must, or we'll fall to them again." } },
       choices = {
         { text = "Power is a tool. Better ours than theirs.", next = "BACK", reply = "Exactly so. You'd fit in well down here, I think.", fx = { align = { light = -1 } } },
-        { text = "That power ruined the orcs. It'll ruin you.", next = "BACK", reply = "Perhaps, but they never studied it, they only drank it. We're more careful.", fx = { align = { light = 1 } } },
+        { text = "That power ruined the orcs. It'll ruin you.", next = "BACK", reply = "The orcs never studied it, they only drank it. We're more careful.", fx = { align = { light = 1 } } },
       },
     },
     danger = {
@@ -2771,7 +2771,7 @@ P:NPC {
       lines = { { id = "c_default", text = "The walls are new and the streets are clean, but the Defias have hands in the city too, and the Stonemasons haven't forgotten they were never paid for rebuilding it. We keep the peace, but we hear the grumbling every day." } },
       choices = {
         { text = "The stonemasons were wronged.", next = "BACK", reply = "Maybe so, but murder on the roads doesn't put it right.", fx = { align = { order = -1 } } },
-        { text = "Outlaws are outlaws, whatever their grievance.", next = "BACK", reply = "That's how the law sees it, and so do I.", fx = { align = { order = 1 } } },
+        { text = "Outlaws are outlaws, whatever their grievance.", next = "BACK", reply = "That's how the law sees it, and I'm with the law.", fx = { align = { order = 1 } } },
       },
     },
     rule = {

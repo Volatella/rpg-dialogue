@@ -22,7 +22,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to the greatfather tree, and I'm glad of it. The young speak well of you, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You've come back to the greatfather tree, and I'm glad of it. The young speak well of you, and I'll not argue with them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Returned, have you? Speak plainly, stranger, because I've the young to see to, and I keep my eyes on everyone." },
     { id = "g_prejlock1", when = { prejudiced = true }, text = "We came through ten thousand years without your sort of power, and we'll come through ten thousand more. Say your piece and keep away from the young." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I will not have a demon-caller near the children on the day they take their relics. State your business, stranger." },
@@ -427,7 +427,7 @@ P:NPC {
       },
       choices = {
         { text = "A council of many is safer than one ruler.", next = "BACK", reply = "Perhaps it is, and the Council has done well enough. I only wish it argued less.", fx = { opinion = { zep_council = "trust" }, affinity = 1, align = { order = 1 }, learn = { "shal_nan" } } },
-        { text = "In a crisis, one strong leader would serve better.", next = "BACK", reply = "Perhaps, and some on the Council would agree. I'd want to know who first, and so would you.", fx = { opinion = { zep_council = "weak" }, align = { order = -1 }, learn = { "shal_nan" } } },
+        { text = "In a crisis, one strong leader would serve better.", next = "BACK", reply = "Some on the Council would agree. I'd want to know who first, and so would you.", fx = { opinion = { zep_council = "weak" }, align = { order = -1 }, learn = { "shal_nan" } } },
         { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "shal_nan" } } },
       },
     },
@@ -475,7 +475,7 @@ P:NPC {
     },
     winds_where = {
       lines = {
-        { id = "ww_default", text = "No, and neither can anyone else, though the Windshapers try harder than most. I read the wind's flow, child, not its heart, and its heart is the part that's missing." },
+        { id = "ww_default", text = "Nobody can, though the Windshapers try harder than most. I read the wind's flow, child, not its heart, and its heart is the part that's missing." },
       },
       choices = {
         { text = "Then we keep listening.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
@@ -787,7 +787,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Take your fun where you can get it, because the island certainly won't hand you any." } },
     al_aketh = { { id = "tp_aketh", text = "Shaved heads and long faces. They'd be terrible at my game." } },
     highborne = { { id = "tp_highborne", text = "Our ancestors were Highborne, and from what I hear they wore enormous hats and never once laughed. I'm doing my part to correct the family record." } },
-    the_elements = { { id = "tp_the_elements", text = "The sprites used to play with us up here, little gusts that tugged your hair and stole your hat. Now they just sulk, and I miss them, and don't tell Halaan I said so." } },
+    the_elements = { { id = "tp_the_elements", text = "The sprites used to play with us up here, little gusts that tugged your hair and stole your hat. Now they just sulk, and I miss them, and Halaan is never to hear it." } },
     elune = { { id = "tp_elune", text = "Halaan says I should take up prayer to keep me out of trouble. I told him I'd pray to whatever spirit gets me off this tower first." } },
     _none = { { id = "tp_none", text = "No idea, but if you find out, come and tell me, because I'm bored." } },
   },
@@ -863,7 +863,7 @@ P:NPC {
     },
     xorig_pylon = {
       lines = {
-        { id = "xpy_default", text = "Perhaps not, but I'd rather see it coming than feel it come, and so would you, or you'd not have stood your post as long as you did. What was it like at the end, when the light went out of them?" },
+        { id = "xpy_default", text = "I'd rather see it coming than feel it come, and so would you, or you'd not have stood your post as long as you did. What was it like at the end, when the light went out of them?" },
       },
       choices = {
         { text = "Quiet. That was the worst of it.", next = "BACK", fx = { affinity = 1 } },
@@ -961,7 +961,7 @@ P:NPC {
     },
     xhunter = {
       lines = {
-        { id = "xh_default", text = "Perhaps, but your eyes were made by training and mine by a gift, and I'd wager yours are the more honest of the two. Tell me, is the sky below the clouds as wide as it is up here?" },
+        { id = "xh_default", text = "Close enough. Your eyes were made by training and mine by a gift, and I'd wager yours are the more honest of the two. Tell me, is the sky below the clouds as wide as it is up here?" },
         { id = "xh_sky", when = { race = "Skyborne" },
           text = "Perhaps, for Tai'ree trained you well. You'll see the sky below the clouds before I do, I expect, so tell me: do you think it's as wide as ours?" },
       },

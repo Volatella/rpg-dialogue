@@ -23,7 +23,7 @@ P:NPC {
     { id = "g_flirt_cool", when = { flirt = true, npcFlagBefore = "flirt_declined", chance = 0.5 }, text = "Ah, it's you. Don't fret, I'll keep my boasting for the Dark Irons today, and they never turn me down." },
     { id = "g_op_goretooth", when = { gossip = { topic = "goretooth", stance = "wrong" } }, text = "Thal'trak tells me you think I'm wrong to keep him at his post. Maybe I am, but if every soldier ran off after his wife, Kargath would be guarded by nobody but the vultures." },
     { id = "g_prej1", when = { prejudiced = true }, text = "Sulphur on my stairs, and a warlock at the top of them. The last time I trusted one of your trade, Gul'dan's lot were handing round a cup of something red, and I've had the taste in my mouth ever since." },
-    { id = "g_prej2", when = { prejudiced = true }, text = "Keep your imp at the foot of the stairs, warlock. The vultures don't like it, and neither do I." },
+    { id = "g_prej2", when = { prejudiced = true }, text = "Keep your imp at the foot of the stairs, warlock. The vultures don't like it, and I like it even less." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "Back up my tower, warlock! I've heard what you did on the road, and I don't care what whispers in your ear any more. You fight like an orc, and that's the end of it." },
     { id = "g_tower", text = "Another one climbs my tower, good! Lok'tar, {class}; I was starting to talk to the vultures, and they have no honor and worse jokes." },
     { id = "g_back", when = { metBefore = true }, text = "Ha! Back again, and with your blood still on the inside! The last three I sent up the road came back on stretchers, or not at all." },
@@ -204,7 +204,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_lbrs_default", text = "Good. Those were orcs in there once, Blackrock clan, the same blood as the warriors in my camp, and they bent the knee to a dragon instead of the Warchief. When I tell Thrall what you found, I want to tell him it was done cleanly." } },
       choices = {
-        { text = "They chose the dragon, Warlord. They deserve no mercy.", next = "BACK", reply = "They did, and they'll get none from me. But it gives me no joy to say it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "They chose the dragon, Warlord. They deserve no mercy.", next = "BACK", reply = "They'll get none from me. But it gives me no joy to say it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "They were orcs once. Some could still be brought home.", next = "BACK", reply = "Some, maybe, and I've wondered which. But the ones in the Spire aren't coming home willingly.", fx = { align = { light = 1 } } },
         { text = "Who really rules the Spire now, Warlord?", next = "xcl_lbrs2" },
       },
@@ -212,7 +212,7 @@ P:NPC {
     xcl_lbrs2 = {
       lines = { { id = "xcl_lbrs2_default", text = "Rend Blackhand sits in the upper halls calling himself Warchief, and behind him a black dragon in a general's armour. I've read the papers you brought down, and I don't like what they say about whose voice is giving Rend his orders." } },
       choices = {
-        { text = "Then the Horde should march on the Spire itself.", next = "BACK", reply = "It should, and one day it will. I'll be at the front when it does.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then the Horde should march on the Spire itself.", next = "BACK", reply = "One day it will. I'll be at the front when it does.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let Rend and the dragons bleed each other dry, Warlord.", next = "BACK", reply = "Bleed each other dry, aye, and I'd watch it happily. But the dragon won't fight his own servants.", fx = { align = { honor = -1 } } },
       },
     },
@@ -419,7 +419,7 @@ P:NPC {
     },
     forsaken_lunk = {
       lines = {
-        { id = "fl_default", text = "She does, and she's the only one in Kargath who'd dare. It's my name, and a fine name, so tell her the Warlord said she may go on using it, if she likes." },
+        { id = "fl_default", text = "Ha! She's the only one in Kargath who'd dare. It's my name, and a fine name, so tell her the Warlord said she may go on using it, if she likes." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1096,7 +1096,7 @@ P:NPC {
     xhhunt = {
       big = true,
       lines = {
-        { id = "xhhunt_default", text = "They could, and they'd be less likely to be noticed than one of my apprentices. The black dragonflight has keen eyes, though, so send them low and send them at dusk." },
+        { id = "xhhunt_default", text = "Splendid! They'd be less likely to be noticed than one of my apprentices. The black dragonflight has keen eyes, though, so send them low and send them at dusk." },
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Is that {pet}? It's rather larger up close than I'd expected, and I am perfectly composed, thank you. Yes, it could scout the Steppes, but send it low and at dusk, because the black dragonflight has keen eyes." },
       },
       choices = {
@@ -1201,8 +1201,8 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "It could, and then it would tell whoever asked it nicely, or whoever offered more. I don't trust a spy I can't buy, and I can't buy a demon, so I'll keep to orcs." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It could, and then it would tell whoever asked it nicely, or whoever offered more, and yours has been listening to every word I've said since you came in. I don't trust a spy I can't buy, and I can't buy that thing, so send it outside and I'll keep to orcs." },
+      lines = { { id = "xlock_default", text = "Unseen, maybe, but never unbought. It would tell whoever asked it nicely, or whoever offered more. I don't trust a spy I can't buy, and I can't buy a demon, so I'll keep to orcs." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A demon serves whoever asks it nicely, or whoever offers more, and yours has been listening to every word I've said since you came in. I don't trust a spy I can't buy, and I can't buy that thing, so send it outside and I'll keep to orcs." },
       },
       choices = {
         { text = "Demons serve whoever binds them strongest. I bind well.", next = "BACK", reply = "Bind well, do you? So did the old Horde, and look where it got them. Keep it away from my reports.", fx = { align = { light = -1 } } },
@@ -1340,7 +1340,7 @@ P:NPC {
     },
     grark_done = {
       lines = {
-        { id = "gd_default", text = "He is, and he's talking, slowly. You've earned your reward, and the Warlord will want to thank you himself." },
+        { id = "gd_default", text = "In irons, and talking, slowly. You've earned your reward, and the Warlord will want to thank you himself." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 2 } } },
     },
@@ -1410,7 +1410,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Some do, and they grumble into their bowls, but they grumble about the weather too. A Forsaken who glows is strange, no question, but in Kargath strange is cheap and a good sword arm is dear, so they'll make room." } },
+      lines = { { id = "xfpala_default", text = "A few grumble into their bowls, but they grumble about the weather too. A Forsaken who glows is strange, no question, but in Kargath strange is cheap and a good sword arm is dear, so they'll make room." } },
       choices = {
         { text = "I'll keep the peace here. A guest owes the host that much.", next = "BACK", reply = "Good. A guest who keeps the peace, the grunts will come round to. Sit down, and I'll bring you a bowl of something.", fx = { align = { order = 1 } } },
         { text = "If they want trouble, they can have it.", next = "BACK", reply = "Not in my common room, they can't. Take it outside, and take your glow with you.", fx = { align = { order = -1 } } },
@@ -1420,7 +1420,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Neeka Bloodscar's scouts bring in a buzzard now and then, but they're stringy things, and the basilisks taste like boot leather. A hunter who brought in anything that didn't taste of dust would be the most popular face in Kargath for a week." },
+        { id = "xhuntcl_default", text = "Neeka Bloodscar's scouts bring in a buzzard now and then, but they're stringy things, and the basilisks taste like boot leather. A hunter who brought in anything that didn't taste of dust would be the most popular face in Kargath until the next caravan." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Neeka Bloodscar's scouts bring in a buzzard now and then, but they're stringy things, so a hunter with fresh meat would be the most popular face in Kargath. Keep {pet} out of the kitchen, though, because the grunts won't forgive a bite out of tomorrow's stew." },
       },
       choices = {
@@ -1468,8 +1468,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Burned it black, pot and all, and then sat on the ladle laughing at me. Its master paid for the pot, I'll grant him that, but Kargath remembers the night there was no stew, and so do I." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Burned it black, pot and all, and then sat on the ladle laughing at me, and yours is eyeing that same ladle now, so I'll be keeping it in my hand. The warlock paid for the pot, I'll grant him that, but Kargath remembers the night there was no stew, and so do I." },
+        { id = "xlock_default", text = "Burned it black, pot and all, and then sat on the ladle laughing at me. Its master paid for the pot, I'll grant him that, but Kargath remembers the night there was no stew, and I'm not likely to forget it." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Burned it black, pot and all, and then sat on the ladle laughing at me, and yours is eyeing that same ladle now, so I'll be keeping it in my hand. The warlock paid for the pot, I'll grant him that, but Kargath remembers the night there was no stew, and I remember it best of all." },
       },
       choices = {
         { text = "I'll keep mine leashed. Your hearth is safe.", next = "BACK", reply = "Good. My pots are grateful. The hearth's seen enough imps for one lifetime.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1488,7 +1488,7 @@ P:NPC {
     },
     dd_sk_ogre = {
       lines = {
-        { id = "dd_sk_ogre1", text = "No, and I won't miss them. Back in the camps, the guards used to say we ate like ogres, and I swore I'd cook proper food for orcs if I ever got the chance. Now I do, and you've kept the ogres off my supply road, so sit down and eat something." },
+        { id = "dd_sk_ogre1", text = "Good riddance. Back in the camps, the guards used to say we ate like ogres, and I swore I'd cook proper food for orcs if I ever got the chance. Now I do, and you've kept the ogres off my supply road, so sit down and eat something." },
       },
       choices = {
         { text = "Your cooking honors the camps you came out of.", next = "BACK", reply = "Honors them? No, it spites them, and that tastes better. But I take your meaning, and thank you.", fx = { affinity = 1, align = { light = 1 } } },

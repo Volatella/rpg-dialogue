@@ -154,7 +154,7 @@ P:NPC {
       },
       choices = {
         { text = "Lothar gave his life for the Alliance. You could rejoin it.", next = "BACK", reply = "Rejoin it? Stormwind left us here and drew a line on its maps. When it remembers us, I'll remember it.", fx = { align = { order = 2 }, affinity = -1 } },
-        { text = "Then the Brotherhood's in good company.", next = "BACK", reply = "We are, and every rider here knows it. His name is the one thing Stormwind can't take from us.", fx = { align = { order = -2 }, affinity = 1 } },
+        { text = "Then the Brotherhood's in good company.", next = "BACK", reply = "Every rider here knows it. His name is the one thing Stormwind can't take from us.", fx = { align = { order = -2 }, affinity = 1 } },
       },
     },
     sunnyglade = {
@@ -288,7 +288,7 @@ P:NPC {
     },
     fern_lived = {
       lines = {
-        { id = "fl_default", key = true, text = "No, and I'll thank you not to say it near the gate. People have hoped long enough." },
+        { id = "fl_default", key = true, text = "Luck wouldn't have saved her, and I'll thank you not to say it near the gate. People have hoped long enough." },
       },
       choices = {
         { text = "Gray Dawnbright in the port thinks otherwise.", next = "fern_gray", when = { heardLine = "gray.f_alive" } },
@@ -300,7 +300,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     isolde = {
-      lines = { { id = "is_default", text = "I did, and I wrote her upright with her banner high, because I wanted the words to be as true as she was. Ask me something else." } },
+      lines = { { id = "is_default", text = "Every word. I wrote her upright with her banner high, because I wanted the words to be as true as she was. Ask me something else." } },
       choices = {
         { text = "She sounds remarkable.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Tell me about Isolde herself, Commander, not the banner.", tag = "Persuade", next = "isolde_true",
@@ -339,7 +339,7 @@ P:NPC {
         { text = "I'll tell them.", next = "BACK", reply = "Good. Watch their faces when you say it, and tell me what you see.", fx = { affinity = 2, align = { honor = 1 } },
           journal = { first = "Promised Demar Brant I'd tell the House of Nobles that Farholde still stands.",
                       third = "{name} promised Knight Commander Brant to carry word of Farholde to the House of Nobles." } },
-        { text = "They'd only laugh, so I won't waste my breath.", next = "BACK", reply = "They might, and I'd not blame you. But it would do me good to hear they'd been made to listen.", fx = { align = { honor = -1 }, affinity = -1 } },
+        { text = "They'd only laugh, so I won't waste my breath.", next = "BACK", reply = "I'd not blame you. But it would do me good to hear they'd been made to listen.", fx = { align = { honor = -1 }, affinity = -1 } },
       },
     },
     dwarves = {
@@ -789,7 +789,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     hammer_safe = {
-      lines = { { id = "hs_default", text = "No, and I'll thank you to ask me something else." } },
+      lines = { { id = "hs_default", text = "It isn't. Now ask me something else." } },
       choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { affinity = 1 } } },
     },
 
@@ -898,7 +898,7 @@ P:NPC {
         { id = "xpa_default", text = "It does something. Riftan's lads stopped talking in their sleep after Sister Rowland prayed over them, and the figures went quiet for a night, and then they started humming again, louder, as if they'd been insulted. I wrote that down and underlined it twice." },
       },
       choices = {
-        { text = "Then the Light should destroy them, not study them.", next = "BACK", reply = "It should, and perhaps one day it will. But I'd like to know what we're destroying first.", fx = { align = { light = 1 } } },
+        { text = "Then the Light should destroy them, not study them.", next = "BACK", reply = "Perhaps one day it will. But I'd like to know what we're destroying first.", fx = { align = { light = 1 } } },
         { text = "Keep studying them. I'd rather know what we're fighting.", next = "BACK", reply = "Finally! Most of the keep thinks I'm wasting my time, and you're the first to say otherwise.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1699,7 +1699,7 @@ P:NPC {
       },
       choices = {
         { text = "That's how it should be. Judge by deeds alone.", next = "BACK", reply = "It should be, and here it mostly is. That's more than I found in Quel'Thalas, some years.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Trust is earned slowly. They were right to watch you.", next = "BACK", reply = "They were, and I don't hold it against them. I watched them too.", fx = { align = { light = -1 } } },
+        { text = "Trust is earned slowly. They were right to watch you.", next = "BACK", reply = "I don't hold it against them. I watched them too.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1912,7 +1912,7 @@ P:NPC {
       },
       choices = {
         { text = "I hope the poor fool lived.", next = "BACK", reply = "He did, barely, and he walked funny the rest of the season. The grey's still proud of it.", fx = { align = { light = 1 } } },
-        { text = "Good horse. Thieves get what they deserve.", next = "BACK", reply = "He is, and I give him an extra carrot every time I think of it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Good horse. Thieves get what they deserve.", next = "BACK", reply = "A good one, and I give him an extra carrot every time I think of it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1930,7 +1930,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmg_default", text = "Faster? Ashe tried once, on a pony, and the pony went sideways through the hay barn. Feed and patience are the only spells I trust, and you can tell Dalaran I said so." },
+        { id = "xmg_default", text = "Faster? Ashe tried once, on a pony, and the pony went sideways through the hay barn. Feed and patience are the only spells I trust, and Dalaran is welcome to hear it from me." },
       },
       choices = {
         { text = "You're right. I'll keep my spells away from your horses.", next = "BACK", reply = "Good. Feed and patience will get you further than any spell, and my barn's still standing.", fx = { affinity = 1, align = { order = 1 } } },
@@ -2007,7 +2007,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "It's the fog off the river that troubles them, not the wind. If you can ask the fog to lift now and then, I'll fly you for free." } },
       choices = {
         { text = "I'll ask the river spirits to lift the fog.", next = "BACK", reply = "Would you? Then my birds would fly again, and I'd be in your debt.", fx = { align = { order = -1 } } },
-        { text = "The fog's a cult trick. Break the cult, and it lifts.", next = "BACK", reply = "Then break it, and quickly. I've had my birds grounded for a week.", fx = { align = { order = 1 } } },
+        { text = "The fog's a cult trick. Break the cult, and it lifts.", next = "BACK", reply = "Then break it, and quickly. I've had my birds grounded six days running.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2088,7 +2088,7 @@ P:NPC {
         { id = "xpa_default", text = "As near as I'll let them, which isn't near: I set riders down on the road to the Twilight's Shroud and no closer. The Hammer's archers shoot at anything with feathers, and I won't lose a bird to save a few minutes." },
       },
       choices = {
-        { text = "A few minutes could save a rider's life, Gretchen.", next = "BACK", reply = "It could, and it might cost a bird. That's the trade I make every night.", fx = { align = { light = 1 } } },
+        { text = "A few minutes could save a rider's life, Gretchen.", next = "BACK", reply = "And it might cost a bird. That's the trade I make every night.", fx = { align = { light = 1 } } },
         { text = "Right call. The birds are hard to replace.", next = "BACK", reply = "Hard to replace, and they're friends besides. Thank you.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2336,7 +2336,7 @@ P:NPC {
       },
       choices = {
         { text = "It's heard, even if you don't name who hears it.", next = "BACK", reply = "I hope so. It's the only prayer I know.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "That's habit, not prayer. Your skill makes the steel.", next = "BACK", reply = "Maybe, but I'll keep saying it. The steel's never complained.", fx = { align = { light = -1 } } },
+        { text = "That's habit, not prayer. Your skill makes the steel.", next = "BACK", reply = "Habit, then. I'll keep saying it. The steel's never complained.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

@@ -341,7 +341,7 @@ P:NPC {
         { id = "fi2_default", text = "Most say the goblins' machines, though Braelyn blames the druids for everything that burns, and the harpies laugh from the cliffs while the beasts suffer for all of it. I only know the creatures didn't choose a side, and they burned anyway." },
       },
       choices = {
-        { text = "Whoever did it should answer for it, whatever side they're on.", next = "BACK", reply = "They should, and I don't care what banner they carry. Some of these beasts came to me with burns on their paws.", fx = { align = { honor = 1 } } },
+        { text = "Whoever did it should answer for it, whatever side they're on.", next = "BACK", reply = "I don't care what banner they carry. Some of these beasts came to me with burns on their paws.", fx = { align = { honor = 1 } } },
         { text = "Blame doesn't matter now. Sun Rock should look after its own.", next = "BACK", reply = "Sun Rock does what it can, and I'll keep doing my part. But somebody owes these beasts a debt, and an orc doesn't forget a debt.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

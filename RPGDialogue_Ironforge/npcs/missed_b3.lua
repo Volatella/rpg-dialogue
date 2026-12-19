@@ -147,7 +147,7 @@ P:NPC {
       narr = "He holds a flask up to the lamp and watches it settle.",
       lines = { { id = "xpriests_default", text = "My father says trust the Light an' leave the bottles tae gnomes, an' Mistress Tally says a flask works whether ye pray or no'. I've seen both save a life. Which would ye trust first?" } },
       choices = {
-        { text = "The Light first. Faith heals more than the body.", next = "BACK", reply = "Aye, the priests would bless ye for that, an' my father would buy ye a drink. I'll keep my flasks handy all the same.", fx = { align = { light = 1 } } },
+        { text = "The Light first. Faith heals more than the body.", next = "BACK", reply = "Aye, the priests would bless ye for that, an' my father would buy ye a drink. I'll keep my flasks handy just the same, mind.", fx = { align = { light = 1 } } },
         { text = "The flask. It works without anyone's blessing.", next = "BACK", reply = "Mistress Tally would hire ye on the spot. Dinnae tell the Hall of Mysteries I nodded.", fx = { align = { light = -1 }, affinity = 1 } },
       },
     },
@@ -267,7 +267,7 @@ P:NPC {
       },
       choices = {
         { text = "The law keeps Ironforge safe, and every citizen should obey it.", next = "BACK", reply = "Right ye are, an' it's why I walk this round twice a night.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Some laws protect the rich. Breaking those is no crime to me.", next = "BACK", reply = "Then ye'll be breakin' them where I cannae see ye, for I'll haul ye in all the same.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Some laws protect the rich. Breaking those is no crime to me.", next = "BACK", reply = "Then ye'll be breakin' them where I cannae see ye, for I'll haul ye in whatever yer reasons.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Are there many thieves in Ironforge?", next = "thieves" },
         { text = "How do you spot one?", next = "spot" },
         { text = "You've caught the same cutpurse four times?", next = "cutpurse" },
@@ -460,7 +460,7 @@ P:NPC {
     darkiron = {
       lines = { { id = "xdarkiron_default", text = "Most o' them serve Thaurissan an' his fire lord, but there's the Thorium Brotherhood, who'll trade wi' anyone. Some in the city say every Dark Iron is an enemy, an' some say no' every one. Where do ye stand?" } },
       choices = {
-        { text = "Not every Dark Iron serves Thaurissan.", next = "BACK", reply = "Aye, an' I'd like tae believe that, though I've never met one who didnae. Keep yer eyes open, all the same.", fx = { align = { light = 1 } } },
+        { text = "Not every Dark Iron serves Thaurissan.", next = "BACK", reply = "Aye, an' I'd like tae believe that, though I've never met one who didnae. Keep yer eyes open even so.", fx = { align = { light = 1 } } },
         { text = "Every Dark Iron is an enemy. Trust none.", next = "BACK", reply = "The safe view, an' most o' the city holds it. I'll no' argue, for I've seen what they do.", fx = { align = { light = -1 }, affinity = 1 } },
       },
     },

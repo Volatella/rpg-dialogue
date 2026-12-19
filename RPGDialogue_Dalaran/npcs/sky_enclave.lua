@@ -325,7 +325,7 @@ P:NPC {
 
     xorig_enclave = {
       lines = {
-        { id = "xen_default", text = "She does, and she'll ask you what it is the moment you walk in, so I'd have an answer ready. It's the word home that I keep turning over, though. When you say it, do you still mean the isle, or do you mean here?" },
+        { id = "xen_default", text = "She'll ask you what it is the moment you walk in, so I'd have an answer ready. It's the word home that I keep turning over, though. When you say it, do you still mean the isle, or do you mean here?" },
       },
       choices = {
         { text = "The isle, always.", next = "BACK", fx = { affinity = 1 } },
@@ -529,7 +529,7 @@ P:NPC {
         { id = "vw_default", text = "Nothing at all, in its place. At home a weaver chose a colour for the sky it would be worn under, pale for the high winds and dark for the storms, and here it seems colour is chosen so everyone knows who owns the building." },
       },
       choices = {
-        { text = "A city should show who keeps it. That's only right.", next = "BACK", reply = "Spoken like one of the Kirin Tor's own clerks, and they mean no harm by it, but I'll keep a little sky colour in my stitching all the same.", fx = { align = { order = 1 } } },
+        { text = "A city should show who keeps it. That's only right.", next = "BACK", reply = "Spoken like one of the Kirin Tor's own clerks, and they mean no harm by it, but I'll keep a little sky colour in my stitching regardless.", fx = { align = { order = 1 } } },
         { text = "Colour should belong to the wearer, not the council.", next = "BACK", reply = "How refreshing that someone down here thinks so, because the High Order keeps sending back my samples with polite little notes about the right shade of violet.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -691,7 +691,7 @@ P:NPC {
           text = "You'll be off to Moonglade soon, if you haven't gone already, and you'll find it very quiet after this city. Let the quiet frighten you a little; it's good for you after all this humming." },
         { id = "dr_al_far", when = { class = "DRUID", minLevel = 40 },
           text = "One of mine, grown tall on the long roads! You smell of Felwood ash and lake water, and I'll take that over the smell of this city any day." },
-        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Queen Azshara opened the door your masters walked through, and my people paid for it with the sea. Every growing thing in this room is leaning away from you, warlock, and so am I." },
+        { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "Queen Azshara opened the door your masters walked through, and my people paid for it with the sea. Every growing thing in this room is leaning away from you, warlock, and I'm leaning with them." },
         { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Ishnu-alah. The seedlings still lean away from you, but I've stopped doing the same. Sit, if you must." },
         { id = "h_default", key = true,
           text = "This city is a wonder, and I'll admit it unsettles me. My people once gathered too much magic in one place, and the sea still sits where our capital used to be, yet here I am, teaching the Skyborne's druids among the towers." },

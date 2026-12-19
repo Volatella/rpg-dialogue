@@ -156,7 +156,7 @@ P:NPC {
       lines = { { id = "he2_default", text = "Gul'dan's warlocks served themselves and called it serving the Horde. We serve the Horde and are paid in suspicion, and that's the bargain I've chosen. How do you answer the elders, when they say it to your face?" } },
       choices = {
         { text = "I'll prove them wrong with every fight.", next = "BACK", reply = "Good. Prove it loudly, too, because they won't notice it otherwise.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let them talk. Power doesn't need their blessing.", next = "BACK", reply = "It doesn't, and Gul'dan used to say much the same. Be careful whose voice comes out of your mouth.", fx = { align = { honor = -1 } } },
+        { text = "Let them talk. Power doesn't need their blessing.", next = "BACK", reply = "Gul'dan used to say much the same. Be careful whose voice comes out of your mouth.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },

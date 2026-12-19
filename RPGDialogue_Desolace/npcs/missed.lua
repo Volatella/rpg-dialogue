@@ -172,8 +172,8 @@ P:NPC {
   nodes = {
     x8_cele = {
       lines = {
-        { id = "x8_cele_1", text = "No, and I wish he were. His sons by Theradras are there too, and one of them, Celebras, was cursed for the sin of being born, though he is gentler than the others. Noxxion and the rest grew into the poison of the caverns and became something I cannot pity." },
-        { id = "x8_cele_2", when = { class = "DRUID" }, text = "No, and you of all people should know it before you go in. His son Celebras is there, cursed but gentle, and the others, Noxxion and his kind, grew into the poison of the caverns. You may find that Celebras remembers the Circle better than he remembers his mother." },
+        { id = "x8_cele_1", text = "I wish he were. His sons by Theradras are there too, and one of them, Celebras, was cursed for the sin of being born, though he is gentler than the others. Noxxion and the rest grew into the poison of the caverns and became something I cannot pity." },
+        { id = "x8_cele_2", when = { class = "DRUID" }, text = "Far from it, and you of all people should know it before you go in. His son Celebras is there, cursed but gentle, and the others, Noxxion and his kind, grew into the poison of the caverns. You may find that Celebras remembers the Circle better than he remembers his mother." },
       },
       choices = {
         { text = "Can Celebras be saved?", next = "x8_cele2" },
@@ -252,7 +252,7 @@ P:NPC {
     },
     w7_sisters3 = {
       lines = {
-        { id = "w7_sisters3_l1", text = "They could, and they have tried. But the naga want the sea and the ruins, and we want nothing they have, so they watch us more than they fight us, and I have learned to sleep with one eye on the waves." },
+        { id = "w7_sisters3_l1", text = "They have tried. But the naga want the sea and the ruins, and we want nothing they have, so they watch us more than they fight us, and I have learned to sleep with one eye on the waves." },
         { id = "w7_sisters3_l2", when = { faction = "Horde" }, text = "They could, and they have tried. The trolls of Shadowprey have come down the strand to help us twice, which my brother at Nijel's Point would find very hard to hear, so I have not told him." },
       },
       choices = {
@@ -277,7 +277,7 @@ P:NPC {
       lines = { { id = "zt_default", text = "She keeps his body in the crystal caverns and will not let his spirit go, and her grief has soured into something that poisons every root it touches. I think she loved him, in the way that stone loves, which is to hold on forever." } },
       choices = {
         { text = "Then ending her is a mercy.", next = "BACK", reply = "I believe it is, for both of them. Thank you for seeing it so, because I did not know how to ask it of a stranger.", fx = { affinity = 1 } },
-        { text = "The spirits of earth will mourn her.", next = "BACK", when = { class = "SHAMAN" }, reply = "They will, and they should. But ask them what she has done to the ground beneath Maraudon, and I think they will not stay your hand." },
+        { text = "The spirits of earth will mourn her.", next = "BACK", when = { class = "SHAMAN" }, reply = "Let them mourn. But ask them what she has done to the ground beneath Maraudon, and I think they will not stay your hand." },
         { text = "A grim story. Something else.", next = "BACK" },
       },
     },

@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Plenty, though they'll not admit it, because the bears up north have been bolder since spring, and a logger would rather bleed than walk to the Abbey. If you've any linen or prayers to spare, Raelen's crews could use both, and they'll pretend they didn't." } },
       choices = {
         { text = "Then I'll walk out to the crews myself. They needn't ask.", next = "BACK", reply = "That's kind, and they'll grumble and thank you after. The crews are up past the ridge.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A man too proud to ask for help can bleed, then.", next = "BACK", reply = "They might, and some have, and I'd rather they didn't. Pride's a poor bandage.", fx = { align = { light = -1 } } },
+        { text = "A man too proud to ask for help can bleed, then.", next = "BACK", reply = "Some have, too, and I'd rather they didn't. Pride's a poor bandage.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Rallic.", next = "BACK" },
       },
     },
@@ -237,7 +237,7 @@ P:NPC {
         { text = "The camp's short of everything, so fair prices hold it together.", next = "BACK", reply = "Much as it pains my ledger. The loggers would string me up otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "When the camp runs short, a smart man doubles his prices.", next = "BACK", reply = "A smart man, maybe, and a lonely one by winter. I've thought about it, I'll admit.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Good stock keeps a camp running. That's worth paying for.", next = "BACK", reply = "Worth every copper, and I'll not apologise for my prices. You'll find them fair.", fx = { align = { order = 1 } } },
-        { text = "I'll find what I need elsewhere for less.", next = "BACK", reply = "You might, but you'll be walking a long way for it. I'll be here when you're back.", fx = { align = { order = -1 } } },
+        { text = "I'll find what I need elsewhere for less.", next = "BACK", reply = "Good luck with that. You'll be walking a long way for it. I'll be here when you're back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -287,7 +287,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'd sell you rope and lamp oil like anyone else, but I won't stock anything for summoning, because the loggers already say the woods past the mill are haunted. Half of them watched your demon follow you up the road, so I'd rather not give them any more reason to believe it." },
       },
       choices = {
-        { text = "That's wise, Drake. Some things shouldn't be sold over a counter.", next = "BACK", reply = "The loggers would be grateful, if they ever heard of it. I'll keep it that way.", fx = { align = { light = 1 } } },
+        { text = "That's wise, Drake. Some things shouldn't be sold over a counter.", next = "BACK", reply = "The loggers would be grateful, if they ever heard of it. I'll not be the one to tell them.", fx = { align = { light = 1 } } },
         { text = "Fear's bad for trade. You're losing coin to superstition.", next = "BACK", reply = "Maybe I am, but I'd rather lose the coin than lose the loggers. They're my neighbours.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -305,7 +305,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Safe enough by day, but two of my carts were stopped near the Brackwell patch in spring, and the drivers came home with nothing but a story about red bandanas. Marshal Dughan says he's spread thin, and I believe him, though I'd believe him better with a few soldiers on my road." } },
       choices = {
-        { text = "The law must reach the roads too. Dughan should hear of this.", next = "BACK", reply = "He has, and he's told me he's spread thin. Maybe he'll listen to you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The law must reach the roads too. Dughan should hear of this.", next = "BACK", reply = "Dughan knows already. He's told me he's spread thin. Maybe he'll listen to you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The law won't help you. Hire swords and settle it yourself.", next = "BACK", reply = "I've thought about it, but swords cost more than carts. I'll keep asking the Marshal.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Drake.", next = "BACK" },
       },
@@ -493,7 +493,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "My old ma used to, every spring, and she'd plant an acorn for every oak my father felled. I don't do it myself, but I leave the youngest trees standing, and if that's a prayer then I've been saying it for twenty years." } },
       choices = {
         { text = "That's a prayer, Terry, and a good one.", next = "BACK", reply = "Never thought of it that way. My ma would be pleased.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Trees are for cutting. Stormwind needs beams, not acorns.", next = "BACK", reply = "Aye, that's my trade. But I'll leave the young ones all the same.", fx = { align = { light = -1 } } },
+        { text = "Trees are for cutting. Stormwind needs beams, not acorns.", next = "BACK", reply = "Aye, that's my trade. But I'll leave the young ones standing, mind.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Terry.", next = "BACK" },
       },
     },

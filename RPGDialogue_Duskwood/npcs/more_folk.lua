@@ -288,7 +288,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Mushrooms and a smile beat the alternative. Everyone else here stares into the dark, waiting for something to come out of it, and I'd rather not." } },
       choices = {
         { text = "That's a good way to live.", next = "BACK", reply = "It's the only way I know. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Smiling won't keep the worgen away.", next = "BACK", reply = "No, but it keeps me from going mad, and that's something.", fx = { align = { light = -1 } } },
+        { text = "Smiling won't keep the worgen away.", next = "BACK", reply = "It keeps me from going mad, and that's something.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -349,7 +349,7 @@ P:NPC {
     raven_hill = { { id = "tp_y_raven_hill", text = "The best mushrooms in Duskwood grow there, and I've not been in two years. That tells you what's become of the place." } },
     worgen = { { id = "tp_x_worgen", text = "I've seen them at the wood's edge at dawn, and that's as close as I ever mean to get. I pick in the morning and I'm home by noon, every day without fail." } },
     carevins = { { id = "tp_x_carevins", text = "Elaine and Jonathan are out with their crossbows most nights, and I'm here with my baskets. Every family needs one member who's home for supper." } },
-    advice = { { id = "tp_x_advice", text = "Never pick the ones with the red caps near Raven Hill. I don't know what they do, and I mean to keep it that way." } },
+    advice = { { id = "tp_x_advice", text = "Never pick the ones with the red caps near Raven Hill. I don't know what they do, and I've no wish to learn." } },
     background = { { id = "tp_bg", text = "A Carevin, and a mushroom man. That's all there is to it." } },
     _none = { { id = "tp_none", text = "I only know mushrooms, I'm afraid. Ask me about mushrooms." } },
   },
@@ -608,7 +608,7 @@ P:NPC {
         { id = "h_again2", text = "You have my ear." },
       },
       choices = {
-        { text = "A watcher should earn a post through service, not favour.", next = "BACK", reply = "It should, and I remind the lamps of it every night I'm stuck trimming them. I'd like to think the Commander agrees.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A watcher should earn a post through service, not favour.", next = "BACK", reply = "I remind the lamps of it every night I'm stuck trimming them. I'd like to think the Commander agrees.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Flatter the Commander and you'll get the post you want.", next = "BACK", reply = "Oh, I couldn't! Well, I could, but then I'd never know whether I'd earned it, and that would spoil it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's so special about the western road?", next = "west" },
         { text = "How long have you been in the Watch?", next = "long" },
@@ -1077,7 +1077,7 @@ P:NPC {
   nodes = {
     x6_worgen = {
       lines = {
-        { id = "x6_worgen_l0", text = "Never, and that's the one rule I've got. I'll joke about the dead, and the Defias, and the council's letters, because they're all ridiculous in their way, but a worgen took Watcher Keefer's brother on the north road, and there's nothing funny in that." },
+        { id = "x6_worgen_l0", text = "Not once. That's the one rule I've got. I'll joke about the dead, and the Defias, and the council's letters, because they're all ridiculous in their way, but a worgen took Watcher Keefer's brother on the north road, and there's nothing funny in that." },
       },
       choices = {
         { text = "That's a good rule to have.", next = "x6_worgen2" },
@@ -1244,7 +1244,7 @@ P:NPC {
     { id = "g_y1", when = { class = "PALADIN" }, text = "A knight of the Silver Hand in Darkshire! Then somebody's prayers were heard, and I'll allow myself to think they were mine." },
     { id = "g_x1", when = { timeOfDay = "night" }, text = "Walk in the Light, {class}, and where there isn't any, carry your own. It's the darkest watch of the night just now." },
     { id = "g_default", text = "The Light keep you, {class}. You've come to a dark place, but you're not alone in it." },
-    { id = "g_back", when = { metBefore = true }, text = "The Light brought you back, I see. I'm glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "The Light brought you back, I see, and I give thanks for it." },
   },
   notice = {
     { id = "n_x1", cat = "light", when = { race = "Dwarf" },
@@ -1335,7 +1335,7 @@ P:NPC {
     },
     worgen = {
       big = true,
-      lines = { { id = "w_default", text = "No, but they steady the hand that holds the sword, and that's a start. A man who believes he's not alone fights harder than one who thinks he is." } },
+      lines = { { id = "w_default", text = "They steady the hand that holds the sword, and that's a start. A man who believes he's not alone fights harder than one who thinks he is." } },
       choices = {
         { text = "That's true. Faith gives strength.", next = "BACK", reply = "Strength enough, {class}. The Light keep you.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Steel stops worgen. Prayer's just comfort.", next = "BACK", reply = "Both, I think. I'll pray for you anyway.", fx = { align = { light = -1 } } },
@@ -1344,7 +1344,7 @@ P:NPC {
     },
     church = {
       lines = {
-        { id = "church_1", text = "No, and no priest either, though the council has asked the Cathedral more than once. We've the cemetery chapel, which nobody dares open now, and we've me, saying what I remember from the abbey brothers who used to ride through." },
+        { id = "church_1", text = "Not a church, nor a priest either, though the council has asked the Cathedral more than once. We've the cemetery chapel, which nobody dares open now, and we've me, saying what I remember from the abbey brothers who used to ride through." },
       },
       choices = {
         { text = "What happened to the chapel?", next = "chapel" },
@@ -1725,7 +1725,7 @@ P:NPC {
     values = {
       lines = {
         { id = "values_1", text = "She does, in her way. She's never once said so, but the Watch's oil is the only thing in Darkshire she won't let the council cut, and she gave me the key to the store herself." },
-        { id = "values_2", when = { questDone = TODO_QUEST("The Night Watch") }, text = "She does, and she's said as much of you, which is rarer. She told the council a stranger had done a watcher's work at the cemeteries, and I filled a lamp in your honour, for what that's worth." },
+        { id = "values_2", when = { questDone = TODO_QUEST("The Night Watch") }, text = "She's said as much of you, which is rarer. She told the council a stranger had done a watcher's work at the cemeteries, and I filled a lamp in your honour, for what that's worth." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2291,7 +2291,7 @@ P:NPC {
     },
     fra_pale2 = {
       lines = {
-        { id = "fra_pale2_1", text = "I did, and she sent two watchers after him, and they found his bedroll on the road west with no sign of the man. She's not mentioned him since, but she's kept a watcher at the Raven every night after." },
+        { id = "fra_pale2_1", text = "That same night. She sent two watchers after him, and they found his bedroll on the road west with no sign of the man. She's not mentioned him since, but she's kept a watcher at the Raven every night after." },
       },
       choices = {
         { text = "Which is why your round passes the inn.", next = "fra_pale3" },
@@ -2404,7 +2404,7 @@ P:NPC {
     strangers = {
       lines = {
         { id = "strangers_1", text = "Now and then. There was a pale fellow who sat in the corner for a week and bought nothing but questions, and he left by night without paying for his room. Trelayne was cross about the room, and I was a good deal more bothered by the questions." },
-        { id = "strangers_2", when = { class = "ROGUE" }, text = "Now and then, and I'd say the quiet ones are the ones to mind, present company not excepted. There was a pale fellow asking questions for a week, and he left by night without settling up." },
+        { id = "strangers_2", when = { class = "ROGUE" }, text = "Now and then. I'd say the quiet ones are the ones to mind, present company not excepted. There was a pale fellow asking questions for a week, and he left by night without settling up." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2546,7 +2546,7 @@ P:NPC {
         { id = "stitches_1", text = "It did. It was a thing sewn together out of the dead, bigger than a wagon, and it walked this road toward the town as if it had been pointed here. The Watch and every stranger in the Raven met it at the gate, and it still took the fence with it.", fx = { learn = { "embalmer" } } },
       },
       choices = {
-        { text = "The town held. That's what matters.", next = "BACK", reply = "It did, and I remind myself of it each night I'm posted here.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The town held. That's what matters.", next = "BACK", reply = "I remind myself of it each night I'm posted here.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Next time it'll be two of them. You can't win this.", next = "BACK", reply = "Then we'll stand at the gate twice. I've no better answer than that.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -2832,7 +2832,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else? I've a bolt to measure." },
-        { id = "hello_again2", text = "Cloth is patient, and so am I." },
+        { id = "hello_again2", text = "Cloth is patient, and a tailor learns to be." },
         { id = "hello_again3", text = "Yes? Ask, and I promise not to say a word about the stars, unlike the rest of my family." },
       },
       choices = {
@@ -2878,7 +2878,7 @@ P:NPC {
     frightens = {
       big = true,
       lines = {
-        { id = "frightens_1", text = "She does, and she knows it, and I think she'd rather she didn't. But she sees what's coming for this town before anyone, and people have never been kind to whoever brings that sort of news." },
+        { id = "frightens_1", text = "She knows it, and I think she'd rather she didn't. But she sees what's coming for this town before anyone, and people have never been kind to whoever brings that sort of news." },
       },
       choices = {
         { text = "She warns them. They should be grateful for it.", next = "BACK", reply = "I'll tell her you said so. It will mean more than you'd think.", fx = { align = { light = 1 }, affinity = 1 } },

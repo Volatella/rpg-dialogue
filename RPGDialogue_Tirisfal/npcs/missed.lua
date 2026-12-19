@@ -389,7 +389,7 @@ P:NPC {
       },
       choices = {
         { text = "Does that trouble you?", next = "w3_trouble" },
-        { text = "They'd do worse to us.", next = "BACK", reply = "They would, and they have, and I've buried enough of my squad to know it. I don't lose sleep, recruit, since I don't sleep." },
+        { text = "They'd do worse to us.", next = "BACK", reply = "They have, and I've buried enough of my squad to know it. I don't lose sleep, recruit, since I don't sleep." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -706,13 +706,13 @@ P:NPC {
       },
       choices = {
         { text = "Did the harp arrive safely?", next = "w3_harp" },
-        { text = "A carter sees everything on the road.", next = "BACK", reply = "He does, and then he forgets it, mostly. The harp I remember because of that footman." },
+        { text = "A carter sees everything on the road.", next = "BACK", reply = "Everything, and then he forgets it, mostly. The harp I remember because of that footman." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     w3_harp = {
       lines = {
-        { id = "w3_harp_1", text = "It did, and it was played the night the prince came home, I heard, and then the palace burned. I wonder sometimes whether that footman rose, and whether he still sings, and whether anybody has told him to stop." },
+        { id = "w3_harp_1", text = "Safe and whole, and it was played the night the prince came home, I heard, and then the palace burned. I wonder sometimes whether that footman rose, and whether he still sings, and whether anybody has told him to stop." },
       },
       choices = {
         { text = "I hope someone has. Something else.", next = "BACK" },
@@ -1182,7 +1182,7 @@ P:NPC {
     },
     d2_venya = {
       lines = {
-        { id = "d2_venya_1", text = "She does, and she teaches the trade's spells while I teach the trade's judgement, which is the rarer thing. Venya will show a student how to call an imp, and I shall show him why he should hesitate before he calls the second." },
+        { id = "d2_venya_1", text = "Venya teaches the trade's spells while I teach the trade's judgement, which is the rarer thing. Venya will show a student how to call an imp, and I shall show him why he should hesitate before he calls the second." },
       },
       choices = {
         { text = "What should make him hesitate?", next = "d2_venya2" },
@@ -1228,7 +1228,7 @@ P:NPC {
       },
     },
     orcs = {
-      lines = { { id = "o_default", text = "They did, and it is the most instructive mistake in the history of the craft. The orcs drank what the demons offered them, whereas a warlock of the Forsaken takes what he wants and offers nothing at all." } },
+      lines = { { id = "o_default", text = "Famously. It is the most instructive mistake in the history of the craft. The orcs drank what the demons offered them, whereas a warlock of the Forsaken takes what he wants and offers nothing at all." } },
       choices = {
         { text = "And if the demon takes you instead?", next = "taken" },
         { text = "Speak of something else.", next = "BACK" },

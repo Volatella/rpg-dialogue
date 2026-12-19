@@ -261,7 +261,7 @@ P:NPC {
       },
       choices = {
         { text = "You fought for us. That should count.", next = "BACK", reply = "It should, and it does not, and I have stopped waiting for it to, but I thank you for saying it aloud where the wind could hear.", fx = { align = { order = -1 } } },
-        { text = "The Sentinels have their reasons. Respect them.", next = "BACK", reply = "They have, and I understand them better than they would like, but respecting their reasons will not make me sorry for what I did here.", fx = { align = { order = 1 } } },
+        { text = "The Sentinels have their reasons. Respect them.", next = "BACK", reply = "I understand them better than they would like, but respecting their reasons will not make me sorry for what I did here.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "My servants obey, or they suffer. That's all I need.", next = "BACK", reply = "Then may they keep obeying, for your sake, because the day they stop, you will learn how little mastery a contract buys.", fx = { align = { light = -1 } } },
-        { text = "I hope you never have to.", next = "BACK", reply = "So do I, more than you know, but hope is a thin ward against what you carry, and I will keep my glaives close all the same.", fx = { align = { light = 1 } } },
+        { text = "I hope you never have to.", next = "BACK", reply = "So do I, more than you know, but hope is a thin ward against what you carry, and I will keep my glaives close in any case.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

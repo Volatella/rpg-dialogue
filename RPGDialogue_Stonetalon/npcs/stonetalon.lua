@@ -593,7 +593,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tend your helpers, Tammra.", next = "BACK", reply = "Bless you. Half of them have blistered hands and won't say a word about it.", fx = { align = { light = 1 } } },
-        { text = "Your helpers knew the risks. I've other work.", next = "BACK", reply = "They did, and they came anyway, which is more than most would. Go to your work, then, and I'll find bandages somewhere.", fx = { align = { light = -1 } } },
+        { text = "Your helpers knew the risks. I've other work.", next = "BACK", reply = "They came anyway, which is more than most would. Go to your work, then, and I'll find bandages somewhere.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -603,7 +603,7 @@ P:NPC {
         { id = "xmage_default", text = "I fear any fire on this mountain, because the Charred Vale burned and I'm still trying to bring it back. Your frost would be welcome, though, on the harpies in the cliffs, because they dig up my shoots out of spite." },
       },
       choices = {
-        { text = "I'll keep my fire away from your shoots.", next = "BACK", reply = "Good, because one stray spark could undo a season of work. Freeze the harpies, and I'll be glad of it.", fx = { align = { light = 1 } } },
+        { text = "I'll keep my fire away from your shoots.", next = "BACK", reply = "Good, because one stray spark could undo a season of work. Freeze the harpies, and you'll have my thanks.", fx = { align = { light = 1 } } },
         { text = "Fire's the quickest answer to harpies.", next = "BACK", reply = "Quickest, maybe, but it burned the vale once already. Use your frost on them, I beg you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -741,7 +741,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     gb_all = {
-      lines = { { id = "gba_default", text = "Maybe, but a seed doesn't care who plants it, so I try not to care who sells me the sack. It's harder some days than others." } },
+      lines = { { id = "gba_default", text = "A seed doesn't care who plants it, so I try not to care who sells me the sack. It's harder some days than others." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     gb_trade = {
@@ -795,7 +795,7 @@ P:NPC {
       },
       choices = {
         { text = "She's home with Makaba. Revenge can wait.", next = "BACK", reply = "It can. She's safe, she's home, and she's already complaining about Makaba's cooking, which is the best sign of all.", fx = { align = { honor = -1 }, affinity = 3, trait = { kind = 1 } } },
-        { text = "The Grimtotem will answer for it.", next = "BACK", reply = "They will, and the Earth Mother keeps a longer memory than any of us. But I've no stomach for that hunt now, and I'll leave it to stronger hearts than mine.", fx = { affinity = 1, learn = { "grimtotem" }, align = { honor = 1 } } },
+        { text = "The Grimtotem will answer for it.", next = "BACK", reply = "The Earth Mother keeps a longer memory than any of us. But I've no stomach for that hunt now, and I'll leave it to stronger hearts than mine.", fx = { affinity = 1, learn = { "grimtotem" }, align = { honor = 1 } } },
       },
     },
     druid = {
@@ -848,7 +848,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back already? Good; you're the most capable person I've hired in months, and I'll not pretend I'm not glad of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back already? Good; you're the most capable person I've hired in months, and I'll not pretend otherwise." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back for more work? It's unpleasant and the pay's fair, but I'll want to see that you're worth it before I give you more." },
     { id = "g_mage", text = "You've a capable look, and I've work for capable people. It's unpleasant work, but well paid." },
   },
@@ -1028,7 +1028,7 @@ P:NPC {
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", reply = "I'll remember it. Maggran asks a great many questions for a tauren.", fx = { affinity = 2, align = { light = -1 } } },
-        { text = "We'll see.", next = "BACK", reply = "We will, and I'll be watching. Choose your words carefully around Maggran.", fx = { align = { light = 1 }, affinity = -1 } },
+        { text = "We'll see.", next = "BACK", reply = "I'll be watching. Choose your words carefully around Maggran.", fx = { align = { light = 1 }, affinity = -1 } },
       },
     },
     mage = {
@@ -1043,7 +1043,7 @@ P:NPC {
     ordanus = {
       big = true,
       lines = {
-        { id = "o_default", text = "One of the eldest sons of their forest god, with all the arrogance of his kind. They spirited him away from the peak before I could reach him, but my magic found him at Raynewood all the same." },
+        { id = "o_default", text = "One of the eldest sons of their forest god, with all the arrogance of his kind. They spirited him away from the peak before I could reach him, but my magic found him at Raynewood regardless." },
         { id = "o_done", when = { questDone = TODO_QUEST("Ordanus") },
           text = "I knew him long ago, when he looked down on everyone, even the Highborne. He isn't holding his head so high these days, is he?" },
       },
@@ -1522,7 +1522,7 @@ P:NPC {
     },
     news = {
       lines = {
-        { id = "n_default", text = "Maggran's still after the Bloodfuries, Tammra's still on her knees in the dirt, and Braelyn, the mage by the fire, still won't eat my stew. Same as every week, and I'm glad of it." },
+        { id = "n_default", text = "Maggran's still after the Bloodfuries, Tammra's still on her knees in the dirt, and Braelyn, the mage by the fire, still won't eat my stew. Same as every week, and none the worse for it." },
       },
       choices = {
         { text = "The mage won't eat?", next = "braelyn" },
@@ -1808,7 +1808,7 @@ P:NPC {
     },
     falfindel = {
       lines = {
-        { id = "f_default", text = "They must, and then we will need more than saplings. Far to the south, where Thousand Needles meets the edge of Feralas, a wise druid named Falfindel Waywarder can call great spirits of the forest to the vale's aid." },
+        { id = "f_default", text = "Then we will need more than saplings. Far to the south, where Thousand Needles meets the edge of Feralas, a wise druid named Falfindel Waywarder can call great spirits of the forest to the vale's aid." },
       },
       choices = {
         { text = "I'll carry word to him when the time comes.", next = "BACK", fx = { affinity = 2, standing = { stonetalon_peak = 1 } } },
@@ -1867,7 +1867,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     fo_elf = {
-      lines = { { id = "foe_default", text = "We have, and the trees know it. Guard them with patience, child of Elune, not only with glaives." } },
+      lines = { { id = "foe_default", text = "The trees know it. Guard them with patience, child of Elune, not only with glaives." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     den = {
@@ -1970,7 +1970,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Safe enough by day, but after dark the harpies come down off the cliffs, and the paths are steep enough to kill you on their own. A warrior walking down with the travellers would make them braver, and I'd sleep easier." } },
       choices = {
         { text = "I'll walk the travellers down. Nobody should go alone.", next = "BACK", reply = "Thank you. I'll sleep easier knowing they're not alone on that path; it's narrower than it looks.", fx = { align = { honor = 1 } } },
-        { text = "Travellers should know the risks before they climb.", next = "BACK", reply = "They should, but most don't, and I've lost guests to it. Walk them down, if you can bear it.", fx = { align = { honor = -1 } } },
+        { text = "Travellers should know the risks before they climb.", next = "BACK", reply = "Most don't, and I've lost guests to it. Walk them down, if you can bear it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Faralia.", next = "BACK" },
       },
     },
@@ -2009,7 +2009,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "After dark, with the harpies in the cliffs and worse on the lower road, I've lost guests to it before. If you're going down tonight, I'd ask you to walk with anyone else who's leaving." } },
       choices = {
         { text = "I'll see the others down safely before myself.", next = "BACK", reply = "Elune will see it, and so will I. Last spring a lone traveller missed the path in the fog, and we didn't find him until summer.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "They can walk down on their own.", next = "BACK", reply = "They can, but some of them won't make it, and I'll have to write to their families. Please walk with them.", fx = { align = { honor = -1 } } },
+        { text = "They can walk down on their own.", next = "BACK", reply = "Some of them won't make it, and I'll have to write to their families. Please walk with them.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

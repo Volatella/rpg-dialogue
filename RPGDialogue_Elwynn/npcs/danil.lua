@@ -53,7 +53,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Both, and the farmers sell to us dearer every year, because the Defias take a share of every harvest before it reaches the road. I pray for better weather and fewer bandits, though I'd settle for the roof being fixed." } },
       choices = {
-        { text = "Then the Abbey should pay fairly and keep the farms going.", next = "BACK", reply = "They should, and I tell the Brothers so every time the grain cart comes in. They nod, and then they ask me about the roof.", fx = { align = { honor = 1 } } },
+        { text = "Then the Abbey should pay fairly and keep the farms going.", next = "BACK", reply = "I tell the Brothers so every time the grain cart comes in. They nod, and then they ask me about the roof.", fx = { align = { honor = 1 } } },
         { text = "Bargain harder. Farmers will always sell to a buyer with coin.", next = "BACK", reply = "They will sell, aye, but they'll starve doing it, and I'd rather not be the reason. I'll pay what's fair.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -195,7 +195,7 @@ P:NPC {
     },
     poor = {
       lines = {
-        { id = "p_default", text = "Then buy bread and water and nothing clever. A full stomach wins more fights than a sharp knife, though don't tell the smiths I said so." },
+        { id = "p_default", text = "Then buy bread and water and nothing clever. A full stomach wins more fights than a sharp knife, though the smiths needn't hear that from me." },
       },
       choices = {
         { text = "Bread and water it is.", next = "BUSINESS", fx = { affinity = 1, trait = { cautious = 1 } } },

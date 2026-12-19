@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Swords cut; maces convince, friend. When you're facing a Mosh'Ogg brute in his iron scraps, you need a lot of convincing. Every Bloodsail bosun I ever saw wore a coat of mail, and I watched a Blackwater raider put one down with a single swing of my best." } },
       choices = {
         { text = "Sell a mace for what it is, with no hidden fees.", next = "BACK", reply = "No hidden fees? Buddy, the fees are right there on the tag, in very small writing. Fine, fine, you're right, mostly.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Hidden fees are just the price of a buyer's carelessness.", next = "BACK", reply = "Ha! Now that's poetry, buddy, and I'm writin' it over the door. Don't tell the Baron I said so.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Hidden fees are just the price of a buyer's carelessness.", next = "BACK", reply = "Ha! Now that's poetry, buddy, and I'm writin' it over the door. The Baron doesn't hear that from either of us.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The right weapon for the fight. That's sense, not fashion.", next = "BACK", reply = "Finally, a customer with a head on those shoulders, and I'd like to keep it there, chum. Grab a mace for the ogres and keep your sword for the duelists.", fx = { align = { order = 1 } } },
         { text = "I'll fight with whatever I've got and make it work.", next = "BACK", reply = "Sure, sure, and when your sword bounces off a Mosh'Ogg helmet, you come see Kizz. I'll have something heavy waiting, at a very fair price.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -262,7 +262,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Basilisk scales for mages who want to know why basilisks turn people to stone, and black panther hide for priests of the darker sort. The strangest was a warlock who wanted a hide that had never seen sunlight, and I didn't ask how he planned to check, I just charged him double." } },
       choices = {
         { text = "If they pay, sell it to them. That's trade.", next = "BACK", reply = "Now you're talkin', pal, and that's how I stay in business. Scales are scales, and questions cost extra.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Some requests ought to be refused, whatever they pay.", next = "BACK", reply = "Maybe, but I've got rent to pay, friend, and the Baron doesn't take sermons. I'll refuse the ones who look shifty, at least.", fx = { align = { honor = 1 } } },
+        { text = "Some requests ought to be refused, whatever they pay.", next = "BACK", reply = "Sure, sure. I've got rent to pay, friend, and the Baron doesn't take sermons. I'll refuse the ones who look shifty, at least.", fx = { align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Alchemy follows recipes and the elements follow their moods, and I'll take the recipe every time, pal, because you can't put a mood on an invoice. Still, I once watched a shaman cleanse a fouled well with a totem and a word, and I was jealous for a week." } },
+      lines = { { id = "xhsham_default", text = "Alchemy follows recipes and the elements follow their moods, and I'll take the recipe every time, pal, because you can't put a mood on an invoice. Still, I once watched a shaman cleanse a fouled well with a totem and a word, and I was jealous clean through to the next shipment." } },
       choices = {
         { text = "Recipes have their place. Discipline serves a shaman too.", next = "BACK", reply = "You'd make a fine alchemist, friend, if the elements ever let you go. Discipline keeps the cauldron from boiling over.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements follow no recipe, and neither do I.", next = "BACK", reply = "It's what worries me about shamans, pal, though I'll admit it's exciting to watch. Keep the storms out of my shop.", fx = { align = { order = -1 } } },
@@ -616,7 +616,7 @@ P:NPC {
     },
     trolls = {
       lines = {
-        { id = "tr_default", text = "Plenty, and none of it I'd sell, not at any price. The jungle trolls brew things in those ruins that smell like death warmed over, and anybody who's tried to copy them hasn't been back to complain." },
+        { id = "tr_default", text = "Plenty worth knowing, and none of it I'd sell, not at any price. The jungle trolls brew things in those ruins that smell like death warmed over, and anybody who's tried to copy them hasn't been back to complain." },
       },
       choices = {
         { text = "Darkspear brews are different, I promise you.", next = "BACK", fx = { affinity = 1 } },
@@ -736,7 +736,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I sell to anyone the Baron lets through the gate, because that's the rule in Booty Bay and I don't fancy explaining to him why I broke it. I'll not pretend I like it, though, and I've turned away a man or two who bragged about what he'd do with the steel." } },
       choices = {
-        { text = "Good. Some sales aren't worth the coin.", next = "BACK", reply = "Some aren't, and I know it, but the Baron's rule is the rule. I sell iron, and what they do with it is on them.", fx = { align = { honor = 1 } } },
+        { text = "Good. Some sales aren't worth the coin.", next = "BACK", reply = "I know it, but the Baron's rule is the rule. I sell iron, and what they do with it is on them.", fx = { align = { honor = 1 } } },
         { text = "A sale's a sale. Their deeds are on their own heads.", next = "BACK", reply = "Most nights that works for me, friend. The Baron's rule keeps me fed.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -765,7 +765,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" }, text = "I don't sell much a mage would want, but I've had a few come in looking for iron filings and pure flux, and I never asked why." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "I can tell from the dents in your armor that there's a smith somewhere who's tired of seeing you, and I'm the man who sells that smith his coal." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "There's little here for a bow, I expect, but if you ever want proper arrowheads made, every smith in town works my iron." },
-        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, at a smith's supply stall. I don't suppose you need much coal, but you're welcome to stand in the shade all the same." },
+        { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, at a smith's supply stall. I don't suppose you need much coal, but you're welcome to the shade anyhow." },
       },
       again = {
         { id = "h_again", text = "Need anything else from the bins?" },
@@ -928,7 +928,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Every single one, because a town full of pirates makes for a very nervous banker, and nerves aren't covered by the Cartel's insurance. I've never once lost a coin to a thief, and I intend to keep it that way, no matter how charming they are." } },
       choices = {
         { text = "Your caution is wise. I'll keep my hands to myself.", next = "BACK", reply = "Rogues with manners are rare, friend, and the vault appreciates it. I'll still count after you leave, mind.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Counting twice won't stop a good thief.", next = "BACK", reply = "No, but it'll tell me how much he stole, friend, which is half the battle. The sharks handle the other half.", fx = { align = { order = -1 } } },
+        { text = "Counting twice won't stop a good thief.", next = "BACK", reply = "True, but it'll tell me how much he stole, friend, which is half the battle. The sharks handle the other half.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Rickle?", next = "BACK" },
       },
     },
@@ -995,7 +995,7 @@ P:NPC {
     },
     robbed = {
       lines = {
-        { id = "r_default", text = "Never once, and not for want of trying. The Bloodsail have sent thieves, the odd cutpurse has tried his luck, but the Bruisers stand at the door, and the Baron has made it very clear what happens to anyone who robs his bank, in writing." },
+        { id = "r_default", text = "Not once, and not for want of trying. The Bloodsail have sent thieves, the odd cutpurse has tried his luck, but the Bruisers stand at the door, and the Baron has made it very clear what happens to anyone who robs his bank, in writing." },
       },
       choices = {
         { text = "What happens to them?", next = "robbed_what" },
@@ -1720,7 +1720,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "They could, and they do, if you don't mind losing your eyebrows! I've been trying to wire a mana crystal into a lantern, and it lights beautifully for about four seconds before it lights everything else." } },
+      lines = { { id = "xhcast_default", text = "Sure can, if you don't mind losing your eyebrows! I've been trying to wire a mana crystal into a lantern, and it lights beautifully for about four seconds before it lights everything else." } },
       choices = {
         { text = "Keep at it, carefully. You'll get it right.", next = "BACK", reply = "I will, pal, and I'll have my eyebrows back by then. Thanks for the encouragement.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Wire two crystals and see what happens.", next = "BACK", reply = "Ha! I'd love to, pal, but I'd like to keep my shop standing. Maybe outside, next time.", fx = { align = { order = -1 } } },

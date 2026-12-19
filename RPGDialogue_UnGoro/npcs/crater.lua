@@ -242,7 +242,7 @@ P:NPC {
       },
       choices = {
         { text = "A worthy quarry deserves a hunter's respect, even in death.", next = "BACK", reply = "Yes, and in death most of all. Lar'korwi will be honored, whoever takes him.", fx = { align = { honor = 1 } } },
-        { text = "A hunt is a hunt. Respect doesn't fill a belly.", next = "BACK", reply = "No, but it fills something the belly cannot. Track one beast for many moons, hunter, and you will understand me.", fx = { align = { honor = -1 } } },
+        { text = "A hunt is a hunt. Respect doesn't fill a belly.", next = "BACK", reply = "It fills something the belly cannot. Track one beast for many moons, hunter, and you will understand me.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -251,7 +251,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "The crater has room for everything, priest, because it is older than prayer and younger than the hills around it. Lar'korwi hunts without hate and dies without fear, and if your Light or your loa can teach that, they are welcome here." } },
       choices = {
         { text = "I'll pray for the hunter and the hunted alike, Torwa.", next = "BACK", reply = "Then the crater has room for your prayers too. The Earth Mother hears them, I think, even here.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The strong feed on the weak. No prayer changes that.", next = "BACK", reply = "Perhaps not, but prayer changes the one who prays. That is no small thing.", fx = { align = { light = -1 } } },
+        { text = "The strong feed on the weak. No prayer changes that.", next = "BACK", reply = "Prayer changes the one who prays. That is no small thing.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -392,7 +392,7 @@ P:NPC {
       choices = { { text = "Back to the hunt.", next = "t_hunt" } },
     },
     t_devil = {
-      lines = { { id = "td_default", text = "No, and I would not wish it on any hunter who tried. The devilsaur will not be bound, by rod or by patience, and it has eaten more than one fool who thought otherwise. Hunt it if you must, from the stillest place you can find, and give thanks for the hide; that is all the bond it allows." } },
+      lines = { { id = "td_default", text = "None can, and I would not wish it on any hunter who tried. The devilsaur will not be bound, by rod or by patience, and it has eaten more than one fool who thought otherwise. Hunt it if you must, from the stillest place you can find, and give thanks for the hide; that is all the bond it allows." } },
       choices = { { text = "Back to the hunt.", next = "t_hunt" } },
     },
     t_simone = {

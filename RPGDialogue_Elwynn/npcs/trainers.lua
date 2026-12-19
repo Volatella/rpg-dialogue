@@ -70,7 +70,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "There's a bestiary, very old, written by a brother who seemed to think wolves were sent by demons. You'll learn more watching the wolves on the hillside, though I'd advise you not to tell the brothers I said so." },
+        { id = "xhuntcl_default", text = "There's a bestiary, very old, written by a brother who seemed to think wolves were sent by demons. You'll learn more watching the wolves on the hillside, though I'd rather the brothers didn't hear it from me." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "There's a bestiary, very old, written by a brother who seemed to think wolves were sent by demons. Your {pet} is resting on the rug, I see, and it has better manners than some of my trainees." },
       },
       choices = {
@@ -84,7 +84,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "More often than they'd like Jorik to know, because they cut themselves practising on the fence posts behind the Abbey and won't admit it. I mend them and say nothing, which is the one quiet art I'm any good at." } },
       choices = {
         { text = "Then I'll tell Jorik myself if I'm hurt. Honesty first.", next = "BACK", reply = "That's more honesty than Jorik usually gets from anybody. He'll pretend not to be surprised.", fx = { align = { honor = 1 } } },
-        { text = "Some things are better kept from a trainer, Priestess.", next = "BACK", reply = "Perhaps, and I'll keep my mouth shut, as I always do. The Light doesn't tattle.", fx = { align = { honor = -1 } } },
+        { text = "Some things are better kept from a trainer, Priestess.", next = "BACK", reply = "Then I'll keep my mouth shut, as I always do. The Light doesn't tattle.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -93,7 +93,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I tell them the Light can mend a scorched hand, but it can't mend a scorched library, and Khelden's students have come close to both. Learn your fire slowly and you'll need me a good deal less." } },
       choices = {
         { text = "Slow and careful, then. I'll heed you and Khelden both.", next = "BACK", reply = "I'll tell Khelden you said so, which will please him more than he'll show. Mind the library.", fx = { align = { order = 1 } } },
-        { text = "Fire's learned by burning. I'll take the risk.", next = "BACK", reply = "You might, and I'll mend the burns, but I'll not mend the books. Ask Khelden how he feels about that.", fx = { align = { order = -1 } } },
+        { text = "Fire's learned by burning. I'll take the risk.", next = "BACK", reply = "Take it, then. I'll mend the burns, but I'll not mend the books. Ask Khelden how he feels about that.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -246,7 +246,7 @@ P:NPC {
   nodes = {
     kh_water = {
       big = true,
-      lines = { { id = "khw_default", text = "Carry a flask, then, and see how you feel on the second day when it runs dry. More than that, the first spell that makes something instead of breaking something is the one that teaches you what magic is for. Every student I've sent on to Goldshire learned the water before the fireball, and I mean to keep it that way." } },
+      lines = { { id = "khw_default", text = "Carry a flask, then, and see how you feel on the second day when it runs dry. More than that, the first spell that makes something instead of breaking something is the one that teaches you what magic is for. Every student I've sent on to Goldshire learned the water before the fireball, and I'll not have it otherwise." } },
       choices = {
         { text = "Mastery of the arcane comes from years of honest study.", next = "BACK", reply = "Exactly so, and Dalaran would agree with you. Shortcuts in magic end in scorch marks.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Don't study for years when a stolen tome works faster.", next = "BACK", reply = "I'd not advise it. Stolen tomes have a way of being trapped, and the trap is usually fire.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -269,7 +269,7 @@ P:NPC {
       },
     },
     kh_poly2 = {
-      lines = { { id = "khp2_default", text = "You could, and the guards in Goldshire would take a very dim view of it, and so would I. Polymorph is for things that want to kill you, not for the miller who shorted you a sack of flour." } },
+      lines = { { id = "khp2_default", text = "Certainly, and the guards in Goldshire would take a very dim view of it, and so would I. Polymorph is for things that want to kill you, not for the miller who shorted you a sack of flour." } },
       choices = { { text = "I have another question for you, Khelden.", next = "BACK" } },
     },
     kh_school = {
@@ -599,7 +599,7 @@ P:NPC {
       },
       choices = {
         { text = "I won't speak of it to the Brothers, Jorik.", next = "BACK", reply = "I'll trust you to mean it. Some trades are best forgotten.", fx = { align = { honor = 1 } } },
-        { text = "The Brothers might pay well for that tale, Jorik.", next = "BACK", reply = "They might, and then I'd have a few things to say about you too. Let's both keep quiet, shall we?", fx = { align = { honor = -1 } } },
+        { text = "The Brothers might pay well for that tale, Jorik.", next = "BACK", reply = "Go on, then, and I'd have a few things to say about you too. Let's both keep quiet, shall we?", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -608,7 +608,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "They know, and they pray about it, and they let me stay anyway, because a recruit who can hear a Defias coming is a recruit who lives. Priestess Anetta mends my students' cuts without a word of complaint, which is more charity than I'd show in her shoes." } },
       choices = {
         { text = "The Abbey is right to shelter you. Mercy is wise.", next = "BACK", reply = "I've told them so, though not in those words. The Abbey's been kinder to me than I deserve.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A house of the Light shouldn't shelter knife-work.", next = "BACK", reply = "Maybe not, but the recruits I've taught are still breathing. Ask the Brothers which they'd prefer.", fx = { align = { light = -1 } } },
+        { text = "A house of the Light shouldn't shelter knife-work.", next = "BACK", reply = "Shelter it or not, the recruits I've taught are still breathing. Ask the Brothers which they'd prefer.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Jorik.", next = "BACK" },
       },
     },
@@ -945,7 +945,7 @@ P:NPC {
     tome_brothers = {
       lines = { { id = "tb_default", text = "So they can lock it up again and never open it? A book nobody reads is a waste of a good tree, so ask yourself which of us would actually use it." } },
       choices = {
-        { text = "The Brothers locked it up for a reason.", next = "BACK", reply = "They did, and the reason was me. I don't take it personally.", fx = { align = { order = 1 } } },
+        { text = "The Brothers locked it up for a reason.", next = "BACK", reply = "The reason was me, as it happens. I don't take it personally.", fx = { align = { order = 1 } } },
         { text = "Knowledge locked away does nobody any good.", next = "BACK", reply = "Now you sound like one of mine. Bring me the book.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -1278,7 +1278,7 @@ P:NPC {
     },
     pillar_lordaeron = {
       lines = {
-        { id = "pl_default", text = "It did, and it rotted from inside, which is why I drill the recruits on the walls and not just the field. You watch your own side too." },
+        { id = "pl_default", text = "Lordaeron rotted from inside, which is why I drill the recruits on the walls and not just the field. You watch your own side too." },
         { id = "pl_refugee", when = { origin = "human_lordaeron_refugee" },
           text = "You'd know, because you walked out of it, so you know better than any recruit here why I don't stop drilling." },
       },
@@ -1445,7 +1445,7 @@ P:NPC {
     },
     dd_josetta_d2 = {
       lines = {
-        { id = "dd_josetta_d2a", text = "Perhaps, but I've seen what too many deaths do to a soul, and it isn't always visible from the outside. Rest at the Lion's Pride before you go out again, and come and see me if the dreams get bad." },
+        { id = "dd_josetta_d2a", text = "The Light may well have its reasons. Even so, I've seen what too many deaths do to a soul, and it isn't always visible from the outside. Rest at the Lion's Pride before you go out again, and come and see me if the dreams get bad." },
       },
       choices = { { text = "I will, Priestess. Something else.", next = "BACK" } },
     },
@@ -1463,7 +1463,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The abbey sends me every recruit with a calling, and I've never once had the heart to turn one away. I tell myself the Light is the same everywhere, but I'd still like to see it fall through those great branches." } },
       choices = {
-        { text = "Your duty is here, Josetta. The trees will keep.", next = "BACK", reply = "It will, and so will I, I suppose. Thank you for reminding me why I stay.", fx = { align = { order = 1 } } },
+        { text = "Your duty is here, Josetta. The trees will keep.", next = "BACK", reply = "The trees will keep, and so will I, I suppose. Thank you for reminding me why I stay.", fx = { align = { order = 1 } } },
         { text = "Then go. Somebody else can teach the recruits for a season.", next = "BACK", reply = "You make it sound so easy, and perhaps it is. I'll think on it, which is more than I've done in years.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1485,7 +1485,7 @@ P:NPC {
       },
       choices = {
         { text = "My beast deserves the Light as much as I do.", next = "BACK", reply = "I agree, and I'll gladly lay hands on it. Bring it to me if it's hurt.", fx = { align = { light = 1 } } },
-        { text = "Save it for people, Priestess. My beast will mend.", next = "BACK", reply = "It might, but I'd rather help it mend faster. The Light doesn't mind fur.", fx = { align = { light = -1 } } },
+        { text = "Save it for people, Priestess. My beast will mend.", next = "BACK", reply = "Oh, it'll mend. I'd rather help it mend faster. The Light doesn't mind fur.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1515,7 +1515,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep praying, Priestess. Someone below may hear you.", next = "BACK", reply = "I will, every night, and I'll not give up on them. The Light is patient, even if I'm not always.", fx = { align = { light = 1 } } },
-        { text = "The cellar answers to power, not prayer.", next = "BACK", reply = "Perhaps, but I've seen prayer move harder things than a cellar door. I'll keep at it.", fx = { align = { light = -1 } } },
+        { text = "The cellar answers to power, not prayer.", next = "BACK", reply = "Power has its place. I've seen prayer move harder things than a cellar door. I'll keep at it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1717,7 +1717,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think they're dabbling in things the Kirin Tor locked away for very good reasons, and that creature at your heel is precisely the sort of reason I mean. But the Sanctum didn't send me here to judge, only to teach, so I keep my opinions to the stairs, and I'd ask you to keep your servant there too." },
       },
       choices = {
-        { text = "The Kirin Tor were wise to lock such things away.", next = "BACK", reply = "They were, and I'd not have said so before I met the cellar. Thank you for agreeing with me.", fx = { align = { light = 1 } } },
+        { text = "The Kirin Tor were wise to lock such things away.", next = "BACK", reply = "Wise indeed. I'd not have said so before I met the cellar. Thank you for agreeing with me.", fx = { align = { light = 1 } } },
         { text = "The Kirin Tor locked it away out of fear, not wisdom.", next = "BACK", reply = "Fear and wisdom are often the same thing, my friend. Ask Dalaran what happens when you open the wrong door.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1954,7 +1954,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Those stairs go down to the cellar, and Farley prefers nobody uses them at all, least of all something that smells of brimstone. Your trade and mine both depend on Farley not asking questions, so let's not walk your demon past the bar." },
       },
       choices = {
-        { text = "Farley's rules are fair. I'll keep your students' secret.", next = "BACK", reply = "Farley will never know he had reason to thank you. Keep it that way.", fx = { align = { order = 1 } } },
+        { text = "Farley's rules are fair. I'll keep your students' secret.", next = "BACK", reply = "Farley will never know he had reason to thank you. Let's leave it so.", fx = { align = { order = 1 } } },
         { text = "Farley's rules mean nothing to me. I'll do as I please.", next = "BACK", reply = "Do it without me, and you'll find Farley has longer arms than you'd think. Mind yourself.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1972,7 +1972,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "One or two, over the years, and I knew which ones before they did. I'd give you their names if it would help, but it won't, because by now they've new names and no reason to answer to the old ones." } },
       choices = {
-        { text = "A teacher answers for what she teaches, Sylvius.", next = "BACK", reply = "She does, and I've thought on it more than you'd guess. But I'll not lose sleep over men who chose their own roads.", fx = { align = { honor = 1 } } },
+        { text = "A teacher answers for what she teaches, Sylvius.", next = "BACK", reply = "I've thought on it more than you'd guess. But I'll not lose sleep over men who chose their own roads.", fx = { align = { honor = 1 } } },
         { text = "Every road is chosen. You can't answer for theirs.", next = "BACK", reply = "Most nights I manage to believe that. Kind of you to say it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2141,7 +2141,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Some of it's dangerous enough to cost a man his eyebrows and worse, so I make introductions carefully, and I'm not sure a shaman needs one." } },
       choices = {
-        { text = "Secrets shared in this cellar should stay in this cellar.", next = "BACK", reply = "They should, and they do, or the people who talk stop coming back.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Secrets shared in this cellar should stay in this cellar.", next = "BACK", reply = "And they do, or the people who talk stop coming back.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A cellar secret would fetch a fine price from the guards.", next = "BACK", reply = "It would, once. After that, you'd be the next thing buried down here.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll leave your secrets alone, Remen.", next = "BACK", reply = "Thank you. It isn't that I don't trust you; I don't trust anything down here, myself included.", fx = { align = { order = 1 } } },
         { text = "Dangerous knowledge is worth having. Introduce me.", next = "BACK", reply = "Ask Maximillian Crowe, then, not me. I've only got the one set of eyebrows left.", fx = { align = { order = -1 } } },
@@ -2349,7 +2349,7 @@ P:NPC {
       },
     },
     gnome = {
-      lines = { { id = "gnome_l", text = "It did, and Gakin says the best of them came south after the city fell, while the worst stayed and went mad in the dark. Which are you, I wonder, and do you know yet?" } },
+      lines = { { id = "gnome_l", text = "Gnomeregan taught a few of them that way. Gakin says the best of them came south after the city fell, while the worst stayed and went mad in the dark. Which are you, I wonder, and do you know yet?" } },
       choices = {
         { text = "The best, obviously. The mad ones didn't last.", next = "BACK", fx = { trait = { brave = 1 } } },
         { text = "I'm still finding out.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },

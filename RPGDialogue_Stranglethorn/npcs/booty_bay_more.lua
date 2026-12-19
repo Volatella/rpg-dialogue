@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "More often than I'd like, and I fly them as fast as the birds will go, because the jungle's fevers don't wait on anybody. I've lost a few on the way, which I don't like to talk about, and the birds always seem to know before I do." } },
       choices = {
         { text = "They died on the way home. The Light knows the difference.", next = "BACK", reply = "I hope so, priest, I truly do. I fly them as fast as the wings'll go, and it's never quite fast enough.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You can't save everyone. Keep the birds flying.", next = "BACK", reply = "Aye, that's what I tell myself at night, and it helps a wee bit. The birds keep flying, and so do I.", fx = { align = { light = -1 } } },
+        { text = "You can't save everyone. Keep the birds flying.", next = "BACK", reply = "Aye, that's what I tell myself at night, and it helps a wee bit. The birds keep flying, and I keep tending them.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -182,7 +182,7 @@ P:NPC {
     },
     x_horde = {
       lines = {
-        { id = "xh_default", text = "They could, but they won't, and I'll not ask them to. A gryphon knows who it's carrying, and you'd end up in a tree somewhere north of the Vile Reef wondering what went wrong." },
+        { id = "xh_default", text = "Not a chance; they won't, and I'll not ask them to. A gryphon knows who it's carrying, and you'd end up in a tree somewhere north of the Vile Reef wondering what went wrong." },
       },
       choices = {
         { text = "Wind riders it is, then.", next = "END" },
@@ -452,7 +452,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "A mage blinked into the vault once, years ago, and the vault blinked back. We've had wards on every wall since, at tremendous expense, and I'm told he's still somewhere in the Twisting Nether, which makes an excellent deterrent." } },
       choices = {
-        { text = "He broke the rules, and he paid for it.", next = "BACK", reply = "He did, and the Cartel charged his estate for the cleanup. A lesson nobody forgot, least of all him, wherever he is now.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "He broke the rules, and he paid for it.", next = "BACK", reply = "Paid in full, and then the Cartel charged his estate for the cleanup. A lesson nobody forgot, least of all him, wherever he is now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Wards can be broken. You'll learn that someday.", next = "BACK", reply = "Maybe they can, friend, and maybe the next mage will learn what the last one did. I'd not try it, if you value your shape.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -587,7 +587,7 @@ P:NPC {
     },
     x_rogue = {
       lines = {
-        { id = "xr_default", text = "Never, and neither will you. The last fellow who tried found out why the Baron hires so many Bruisers, and why the Bruisers are so very large." },
+        { id = "xr_default", text = "Not once, pal, and neither will you. The last fellow who tried found out why the Baron hires so many Bruisers, and why the Bruisers are so very large." },
       },
       choices = {
         { text = "Just curious.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -836,7 +836,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They're salted and pitted and sharpened so often they're more file than blade, and they'll snap on a troll's skull just when you need them. New steel costs more, but a warrior who dies saving silver hasn't saved a thing." } },
       choices = {
-        { text = "A warrior who skimps on steel doesn't respect their trade.", next = "BACK", reply = "They don't, and I tell them so every day. A warrior with cheap steel is a warrior who doesn't come back.", fx = { align = { order = 1 } } },
+        { text = "A warrior who skimps on steel doesn't respect their trade.", next = "BACK", reply = "I tell them so every day. A warrior with cheap steel is a warrior who doesn't come back.", fx = { align = { order = 1 } } },
         { text = "I've killed with scrap before. It's the arm that matters.", next = "BACK", reply = "The arm matters, sure, until the scrap snaps on a troll's skull and the arm goes with it. I've seen it happen.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -866,7 +866,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "A tauren once had me forge a mace with a socket for a stone, which she said held a spirit of the earth. I charged her double for the socket and didn't argue about the spirit, and we both went away happy." } },
       choices = {
-        { text = "A weapon should honor the spirit it carries.", next = "BACK", reply = "It should, and I made it carefully. Spirits are particular about their homes.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A weapon should honor the spirit it carries.", next = "BACK", reply = "That's why I made it carefully. Spirits are particular about their homes.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A weapon kills, and that's all it ever needs to do.", next = "BACK", reply = "I'd say so too, if I were less polite. But I'll forge whatever socket you want, and charge for it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1090,13 +1090,13 @@ P:NPC {
       lines = { { id = "xmage_default", text = "It repeats everything, including the curses the Bloodsail taught it, so I'd keep it away from anyone with delicate ears. It's never once cast a spell, but it sounds very impressive when it tries." } },
       choices = {
         { text = "Then I'll take the parrot. It sounds like fun.", next = "BACK", reply = "Ha! It's fun until it curses at the Baron, buddy. Keep a cloth over its cage in polite company.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "A parrot shouting curses is no company for a mage.", next = "BACK", reply = "Maybe not, but it's great company for a sailor. I'll find it a buyer with a thicker skin.", fx = { align = { order = 1 } } },
+        { text = "A parrot shouting curses is no company for a mage.", next = "BACK", reply = "Ha! It's great company for a sailor. I'll find it a buyer with a thicker skin.", fx = { align = { order = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Probably not, but you'd be the first to find out, and I'd want to hear about it either way. Either way, I'll take your coin before you try it, and the hat's yours whatever shape you end up in." } },
+      lines = { { id = "xdruid_default", text = "Hard to say. You'd be the first to find out, and I'd want to hear about it either way. Either way, I'll take your coin before you try it, and the hat's yours whatever shape you end up in." } },
       choices = {
         { text = "I'd never pretend to be a pirate. It's an insult to the honest.", next = "BACK", reply = "An insult? Pal, the honest ones are a tiny fraction of the market. I'll respect your choice, but the hat's still on the shelf.", fx = { align = { honor = 1 } } },
         { text = "Fine, sell me the hat. A druid can have a little fun.", next = "BACK", reply = "Now we're talkin', pal! Druid fun is the best fun, and this hat's never been worn by a bear.", fx = { affinity = 1, align = { honor = -1 } } },

@@ -154,7 +154,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "The Light has use for anyone who does right by their neighbours, an' I've known a rogue or two who did more good in the dark than a dozen paladins in the open. Mind ye, I've known a few who did the opposite, so I'll keep one eye on the candlesticks all the same." },
+        { id = "xrogue_default", text = "The Light has use for anyone who does right by their neighbours, an' I've known a rogue or two who did more good in the dark than a dozen paladins in the open. Mind ye, I've known a few who did the opposite, so I'll still keep one eye on the candlesticks." },
       },
       choices = {
         { text = "I'll do right by my neighbours, Brandur.", next = "BACK", reply = "The Light will do right by ye, an' I'll be glad tae see ye at my door whenever ye like, though ye'll knock first, I hope.", fx = { align = { light = 1 } } },
@@ -360,7 +360,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "It would, and I've seen it. The children lost so much in the wars that anything bright and harmless feels like a gift, and a mage who takes the time to show them is a better mage for it." } },
+      lines = { { id = "xmage_default", text = "I've seen it work. The children lost so much in the wars that anything bright and harmless feels like a gift, and a mage who takes the time to show them is a better mage for it." } },
       choices = {
         { text = "I'll go and show them something bright and harmless.", next = "BACK", reply = "They'll love it, and they'll talk about it for months, so make it something with sparks and nothing that sets the curtains alight, please.", fx = { align = { honor = 1 } } },
         { text = "I've no time for children's games. Coin will have to do.", next = "BACK", reply = "Coin will help, I won't pretend otherwise, and I'm grateful for it, but a little light in their eyes is worth more than you'd think.", fx = { align = { honor = -1 } } },
@@ -579,7 +579,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I forge for anyone who comes to the anvil, and a hunter's arrowhead needs a fine edge and a true weight, which I've learned to make out here. I'll make a ring for your {pet}'s collar, too, if you like." },
       },
       choices = {
-        { text = "Blessed steel will serve me well, then.", next = "BACK", reply = "It will, and I'll put a little extra into your arrowheads, because the Light should be there when you're out in the cold alone.", fx = { align = { light = 1 } } },
+        { text = "Blessed steel will serve me well, then.", next = "BACK", reply = "I'll put a little extra into your arrowheads, because the Light should be there when you're out in the cold alone.", fx = { align = { light = 1 } } },
         { text = "Just the steel, please. I'll skip the blessing.", next = "BACK", reply = "As you like, and I'll not be offended, though I'll admit the prayer's free and I say it anyway while the iron's hot.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -600,7 +600,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll step back, Jordan. Your prayers deserve respect.", next = "BACK", reply = "Much obliged, because most of your sort wouldn't have cared, and I'll forge a little easier knowing you're mindful of it.", fx = { align = { light = 1 } } },
-        { text = "If a prayer can't withstand me, it's a weak prayer.", next = "BACK", reply = "Perhaps, but I'm not willing to test it on a paladin's hammer, so step back from the anvil, please, before we fall out.", fx = { align = { light = -1 } } },
+        { text = "If a prayer can't withstand me, it's a weak prayer.", next = "BACK", reply = "That may be, but I'm not willing to test it on a paladin's hammer, so step back from the anvil, please, before we fall out.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

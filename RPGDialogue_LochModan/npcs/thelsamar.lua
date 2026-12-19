@@ -444,7 +444,7 @@ P:NPC {
     troggs = { { id = "tp_troggs", text = "They're Stonesplinter troggs, out o' the hills. Captain Rugelfuss counts 'em down in the Valley o' Kings, an' he's run out o' fingers." } },
     stonewrought_dam = { { id = "tp_dam", text = "The dam's holdin', though Chief Engineer Hinderweir would tell ye otherwise every mornin'.", next = "spy_dam" } },
     _none = { { id = "tp_none", text = "Couldnae say. Ask at the inn, for they hear everythin'." } },
-    magni = { { id = "tp_magni", text = "King Magni's Mountaineers hold Loch Modan for him, an' I'm proud tae be one. He sends word tae Thelsamar now an' then, an' we all stand a bit straighter for a week." } },
+    magni = { { id = "tp_magni", text = "King Magni's Mountaineers hold Loch Modan for him, an' I'm proud tae be one. He sends word tae Thelsamar now an' then, an' we all stand a bit straighter till the next letter comes." } },
     wildhammer = { { id = "tp_wildhammer", text = "Wildhammer riders come down tae the Stoutlager now an' then, loud as a storm an' twice as thirsty. I like them, whatever the old folk say." } },
     grim_batol = { { id = "tp_grim_batol", text = "Grim Batol's over the mountains in the Wetlands, an' a dark place by every account. The Dragonmaw use it now, an' I'm glad there's a range o' hills between them an' my road." } },
     scourge = { { id = "tp_scourge", text = "If the dead come south, they'll come over the Span an' down through Algaz, an' I'll be standin' on this road when they do. Ironforge won't fall the way Lordaeron did." } },
@@ -1231,7 +1231,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every week, an' they get the good sausages, no' the burnt ones, for grief's hungry work. I dinnae make a fuss of it, an' I'll thank ye no' tae either." } },
       choices = {
         { text = "I won't say a word. That's real goodness, Vidra.", next = "BACK", reply = "Thank ye, an' that's all I ask. The widows dinnae want thanks, only a full plate an' nobody talkin' about it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Charity's well enough, but you can't feed everyone.", next = "BACK", reply = "No, but I can feed these ones, an' that's enough for me. Ye'd do the same if ye saw their faces.", fx = { align = { light = -1 } } },
+        { text = "Charity's well enough, but you can't feed everyone.", next = "BACK", reply = "Everyone, no. These ones I can feed, an' that's enough for me. Ye'd do the same if ye saw their faces.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Vidra.", next = "BACK" },
       },
     },
@@ -1587,7 +1587,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll watch them for you.", next = "BACK", reply = "Will you? Then you're worth more to me than half a regiment. Start in the eastern hills, where the fires were last seen.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Ironforge ought to bring its soldiers home.", next = "BACK", reply = "They should, and I've written to say so. Ironforge doesn't answer letters quickly, I'm afraid.", fx = { align = { order = -1 } } },
+        { text = "Ironforge ought to bring its soldiers home.", next = "BACK", reply = "I've written to say so. Ironforge doesn't answer letters quickly, I'm afraid.", fx = { align = { order = -1 } } },
         { text = "Is the front worth it?", next = "reserve_worth" },
       },
     },
@@ -1868,7 +1868,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I'd scream, probably, and then hit him with a spanner, and then report him to Captain Rugelfuss in triplicate. I'm an engineer, not a soldier, though for the dam I'd learn." } },
       choices = {
-        { text = "Report him in triplicate. The law will deal with him.", next = "BACK", reply = "Triplicate, yes, quite right. Captain Rugelfuss likes his forms, and so do I.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Report him in triplicate. The law will deal with him.", next = "BACK", reply = "Triplicate, yes, quite right. Captain Rugelfuss likes his forms, and I'm rather fond of them myself.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget the forms. Throw him off the dam.", next = "BACK", reply = "Throw him off? I'd never manage it, and I'd have to fill out the forms anyway. Bring him to Rugelfuss.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Hinderweir.", next = "BACK" },
       },

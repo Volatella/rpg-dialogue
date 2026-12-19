@@ -109,7 +109,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The same use a scholar has for a door, my dear, and a very sturdy one at that. Morphaz is sleeping in the drowned temple with my apprentice in his belly and my shard in his hoard, and I need someone to go and knock." } },
       choices = {
         { text = "I'll go for your shard, and for the apprentice he ate.", next = "BACK", reply = "How very noble of you, and he'd have appreciated the thought, I'm sure. Do bring the shard back first, though.", fx = { align = { light = 1 } } },
-        { text = "I'll go for the shard. The apprentice was your problem.", next = "BACK", reply = "He was, and frankly a disappointing one, but don't let him hear me say so. He's probably still listening, in there.", fx = { align = { light = -1 } } },
+        { text = "I'll go for the shard. The apprentice was your problem.", next = "BACK", reply = "Frankly, a disappointing one, but don't let him hear me say so. He's probably still listening, in there.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Archmage?", next = "BACK" },
       },
     },
@@ -802,7 +802,7 @@ P:NPC {
       lines = { { id = "tp2_default", text = "Hippogryph feathers, undamaged ones, which is harder than it sounds when the birds object. I counted them every night, and now I count the days since anyone paid me, which is a much sadder number." } },
       choices = {
         { text = "That's petty, Sanath.", next = "BACK", reply = "Petty, and I'll own it proudly. Pettiness is all a servant has left.", fx = { affinity = -1, align = { honor = 1 } } },
-        { text = "A toll's a toll. You were cheated.", next = "BACK", reply = "I was, and thank you for saying so. Nobody else up here ever does.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A toll's a toll. You were cheated.", next = "BACK", reply = "Robbed blind. Thank you for saying so. Nobody else up here ever does.", fx = { affinity = 1, align = { honor = -1 } } },
       },
     },
     master = {

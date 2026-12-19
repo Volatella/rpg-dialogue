@@ -106,7 +106,7 @@ P:NPC {
     },
     af_dont = {
       lines = {
-        { id = "af_dont_1", text = "They get the road, same as anyone who cannae sit quiet. I've no quarrel wi' gnomes, mind, but this is a tavern an' no' a workshop, an' I'll keep it that way." },
+        { id = "af_dont_1", text = "They get the road, same as anyone who cannae sit quiet. I've no quarrel wi' gnomes, mind, but this is a tavern an' no' a workshop, an' so it'll stay." },
       },
       choices = {
         { text = "A tavern stays a tavern. Understood.", next = "BACK" },
@@ -481,7 +481,7 @@ P:NPC {
     },
     w8_wat2_g = {
       lines = {
-        { id = "w8_wat2_und", when = { race = "Scourge" }, text = "She did, and she knew it when she sent us. Eleven days of orcs carrying crates in and nothing coming out, so they are building, not looting, and that is what I will report when you have cleared the way." },
+        { id = "w8_wat2_und", when = { race = "Scourge" }, text = "She knew it when she sent us. Eleven days of orcs carrying crates in and nothing coming out, so they are building, not looting, and that is what I will report when you have cleared the way." },
       },
       choices = {
         { text = "Then let's find out what they're building.", next = "BACK" },

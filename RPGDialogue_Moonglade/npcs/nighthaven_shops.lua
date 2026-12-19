@@ -115,7 +115,7 @@ P:NPC {
       },
       choices = {
         { text = "That was kind. Every young druid deserves help.", next = "BACK", reply = "I thought so too, and the calf brought me a carved stag the next spring. It's sat on my counter ever since, and I dust it more often than my stock.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Coddling them won't make them stronger.", next = "BACK", reply = "Perhaps not, but a little help never weakened anyone who was already willing to try. The lake does the testing, I only lend a cloak.", fx = { align = { light = -1 } } },
+        { text = "Coddling them won't make them stronger.", next = "BACK", reply = "A little help never weakened anyone who was already willing to try. The lake does the testing, I only lend a cloak.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

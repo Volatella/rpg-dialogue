@@ -70,7 +70,7 @@ P:NPC {
       },
       choices = {
         { text = "Does it work?", next = "w3_work" },
-        { text = "A grim message.", next = "BACK", reply = "A clear one. The Dark Lady prefers her messages clear, and so do I." },
+        { text = "A grim message.", next = "BACK", reply = "A clear one. The Dark Lady prefers her messages clear, and I'll accept nothing less." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -155,7 +155,7 @@ P:NPC {
       },
       choices = {
         { text = "He broke his chains. I almost admire him.", next = "BACK", reply = "Admire him at a distance, then, and be glad you will never stand where he stands. Our Lady does not forgive a broken chain, and neither do I.", fx = { align = { light = 1 } } },
-        { text = "A servant who slips his leash must be made an example.", next = "BACK", reply = "Yes, and he will be, piece by piece, until the Crushridge remember what obedience felt like. You understand the Dark Lady's mind better than most.", fx = { align = { light = -1 } } },
+        { text = "A servant who slips his leash must be made an example.", next = "BACK", reply = "He will be, piece by piece, until the Crushridge remember what obedience felt like. You understand the Dark Lady's mind better than most.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

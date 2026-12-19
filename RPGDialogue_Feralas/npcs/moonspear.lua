@@ -48,7 +48,7 @@ P:NPC {
     },
     op_horde_r1 = {
       lines = {
-        { id = "op_horde_r1", text = "That is the sensible answer, and the one the General has chosen. I would only add that I count their sentries all the same." },
+        { id = "op_horde_r1", text = "That is the sensible answer, and the one the General has chosen. I would only add that I count their sentries nonetheless." },
       },
       choices = {
         { text = "Let me ask something else.", next = "BACK" },
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "st_default", text = "We night elves are dedicated to peace and harmony, and that doesn't mean we wait politely for our throats to be cut. I'll protect this Stronghold's interests before the naga come for them, and that is my duty to the General." } },
       choices = {
         { text = "Striking first is how a careful soldier survives.", next = "BACK", reply = "Precisely, and I'm glad someone who isn't a Sentinel understands it, because Shandris has heard it from me often enough.", fx = { align = { order = 1 } } },
-        { text = "Striking first makes you the aggressor.", next = "BACK", reply = "Perhaps, but the naga were aggressors long before the Stronghold was raised, and I would rather be called harsh than mourned.", fx = { align = { order = -1 } } },
+        { text = "Striking first makes you the aggressor.", next = "BACK", reply = "Call it that if you must. The naga were aggressors long before the Stronghold was raised, and I would rather be called harsh than mourned.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -219,7 +219,7 @@ P:NPC {
     },
     ally_vestia = {
       lines = {
-        { id = "av_default", text = "She does, and she's welcome to, since she reads the Alliance's letters and I bury its absences. We have argued about it for longer than Stormwind has had walls, and neither of us has yet conceded an inch." },
+        { id = "av_default", text = "She's welcome to, since she reads the Alliance's letters and I bury its absences. We have argued about it for longer than Stormwind has had walls, and neither of us has yet conceded an inch." },
       },
       choices = {
         { text = "Perhaps you're both right.", next = "BACK", fx = { affinity = 1 } },
@@ -356,7 +356,7 @@ P:NPC {
     },
     op_arcane_r3 = {
       lines = {
-        { id = "op_arcane_r3", text = "We were, and the Sisterhood still teaches it to every novice. Remember it whenever a relic whispers to you." },
+        { id = "op_arcane_r3", text = "The Sisterhood still teaches it to every novice. Remember it whenever a relic whispers to you." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -413,7 +413,7 @@ P:NPC {
     },
     relic_stance = {
       big = true,
-      lines = { { id = "rs_default", text = "Perhaps, but not knowing has never kept anyone safe that I've heard of. The naga dug this out of the ground for a reason, and I mean to understand that reason before it surprises us." } },
+      lines = { { id = "rs_default", text = "Some, perhaps. Not knowing has never kept anyone safe that I've heard of. The naga dug this out of the ground for a reason, and I mean to understand that reason before it surprises us." } },
       choices = {
         { text = "Knowledge is the best shield we have. Keep at it.", next = "BACK", reply = "I'll tell Latronicus you said so, since he worries every time I open one of these crates.", fx = { align = { order = -1 } } },
         { text = "Be careful. Some secrets are buried for a reason.", next = "BACK", reply = "I am careful, I promise you, and I keep a ward on the table, but I would still rather understand than guess.", fx = { align = { order = 1 } } },
@@ -492,7 +492,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask the League to send you their journals.", next = "BACK", fx = { affinity = 1 } },
-        { text = "He's right. We do dig too much.", next = "BACK", reply = "The first dwarf I've met who admits it! I'll tell him so, and he'll be insufferable for a week." },
+        { text = "He's right. We do dig too much.", next = "BACK", reply = "The first dwarf I've met who admits it! I'll tell him so, and he'll be insufferable until midsummer." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

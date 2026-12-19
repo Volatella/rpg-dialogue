@@ -167,7 +167,7 @@ P:NPC {
     },
     xkin = {
       lines = {
-        { id = "xkin_default", text = "We do, and we do it with considerably less complaint than the living, which I note in my reports whenever I can. Keep your wits, and keep to the shade." },
+        { id = "xkin_default", text = "Endure we do, and with considerably less complaint than the living, which I note in my reports whenever I can. Keep your wits, and keep to the shade." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -509,7 +509,7 @@ P:NPC {
     third = "{name} met Grunt Bek'rah, the loud guard of the Hall of Legends.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ho, friend! Walk where you like. The Hall is glad of you, and so am I." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ho, friend! Walk where you like. The Hall is glad of you, and I'm no different." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Hold there, {class}! Walk where you like, but touch nothing. I'll be watching." },
     { id = "g_default", text = "Hold there, {class}! Walk where you like, but touch nothing on the racks unless you have the rank for it." },
     { id = "g_back", when = { metBefore = true }, text = "Ha, you are back! Have you killed anything worth telling me about since last time?" },
@@ -810,7 +810,7 @@ P:NPC {
       },
       choices = {
         { text = "Would you give me such a telling?", next = "w2gift2" },
-        { text = "A story won't fill a hungry belly, Furmund.", next = "BACK", reply = "No, but it reminds the full ones to share, friend, and that is nearly as good." },
+        { text = "A story won't fill a hungry belly, Furmund.", next = "BACK", reply = "It won't. It reminds the full ones to share, friend, and that is nearly as good." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -842,7 +842,7 @@ P:NPC {
       },
     },
     fm_snow2 = {
-      lines = { { id = "fm_snow2_l", text = "He did not, and he complained to the goblin, and the goblin sold him a cup of something hot to wash it down. I will grant them this, friend, they never miss a chance to be useful at a price." } },
+      lines = { { id = "fm_snow2_l", text = "Not one bit. He complained to the goblin, and the goblin sold him a cup of something hot to wash it down. I will grant them this, friend, they never miss a chance to be useful at a price." } },
       choices = {
         { text = "That's the goblin way.", next = "BACK" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -976,7 +976,7 @@ P:NPC {
     third = "{name} met Cenarion Emissary Blackhoof, who speaks for the Cenarion Circle in Orgrimmar.",
   },
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds have brought you back to me, friend. The Circle has noticed your work, and so have I, and I am glad of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "The winds have brought you back to me, friend. The Circle has noticed your work, and so have I. It gladdens an old heart." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "We meet again. I will hear you, {class}, though the Circle has asked me to be careful whom I trust, and I am being careful." },
     { id = "g_default", text = "The winds have brought you to me, {class}, and I am glad of it. The Cenarion Circle has need of willing hands." },
     { id = "g_back", when = { metBefore = true }, text = "We meet again, friend. The sands have not grown quieter since we last spoke." },
@@ -990,7 +990,7 @@ P:NPC {
     w2dream = {
       lines = {
         { id = "w2d_druid", when = { class = "DRUID" }, text = "No more than you have, young one, and perhaps less. Only the arch druids walk the Dream in truth, and those I know have come back quieter than they went, as though something there has begun to trouble them." },
-        { id = "w2d_default", text = "No, and few in the Circle have. Only the arch druids walk the Dream in truth, and those I know have come back quieter than they went, as though something there has begun to trouble them." },
+        { id = "w2d_default", text = "Never, friend. Few in the Circle have. Only the arch druids walk the Dream in truth, and those I know have come back quieter than they went, as though something there has begun to trouble them." },
       },
       choices = {
         { text = "What troubles them?", next = "w2dream2" },
@@ -1143,7 +1143,7 @@ P:NPC {
       },
     },
     peace = {
-      lines = { { id = "p_default", text = "It is not, and I will not pretend otherwise in a city whose kin cut timber in Ashenvale. There are elves in the Circle who will not share a fire with me, and still we stand the same watch." } },
+      lines = { { id = "p_default", text = "Easy? Hardly, and I will not pretend otherwise in a city whose kin cut timber in Ashenvale. There are elves in the Circle who will not share a fire with me, and still we stand the same watch." } },
       choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     orcs = {

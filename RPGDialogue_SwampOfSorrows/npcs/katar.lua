@@ -140,7 +140,7 @@ P:NPC {
         { id = "sr_default", text = "My hate has kept me sharp on this beach for a long time, and the camp's alive because of it. When the sea stops sending murlocs, I'll consider letting it go." },
       },
       choices = {
-        { text = "Hate that keeps the camp alive is no sin.", next = "BACK", reply = "It isn't, and I'm glad someone sees it. The sea can have my hatred; it gave me reason enough.", fx = { align = { light = -1 } } },
+        { text = "Hate that keeps the camp alive is no sin.", next = "BACK", reply = "No sin at all, and I'm glad someone sees it. The sea can have my hatred; it gave me reason enough.", fx = { align = { light = -1 } } },
         { text = "I'd rather fight for something than against it.", next = "BACK", reply = "For something? I fight for the camp, if that helps. But it's the sea that gets my axe.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

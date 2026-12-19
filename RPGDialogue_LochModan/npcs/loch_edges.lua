@@ -290,7 +290,7 @@ P:NPC {
     dw_br_blast = {
       lines = { { id = "dw_br_blast_l1", narr = "She laughs, then stops laughing rather quickly.", text = "Ye'd no' be the first tae think o' it, nor the first the Mountaineers hauled off the shore by the ear. Blast the loch an' ye'll kill every fish in it for a mile, an' then I'll have nothin' tae sell but worms." } },
       choices = {
-        { text = "Fine. No blasting powder.", next = "BACK", reply = "Good, an' I'll be watchin' yer pockets all the same.", fx = { affinity = 1 } },
+        { text = "Fine. No blasting powder.", next = "BACK", reply = "Good, though I'll be watchin' yer pockets for all that.", fx = { affinity = 1 } },
         { text = "Another question.", next = "BACK" },
       },
     },

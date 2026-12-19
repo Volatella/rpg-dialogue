@@ -379,7 +379,7 @@ P:NPC {
         { id = "d2_errands2_1", text = "The royal guards stopped her once on the bridge, because a living woman walking alone in the Undercity is either lost or a spy. She stood there in silence until they sent for me, and I've never enjoyed explaining anything so much in my life." },
       },
       choices = {
-        { text = "And they let her go?", next = "BACK", reply = "They did, and now they nod to her on the bridge, which she doesn't notice. I notice for her." },
+        { text = "And they let her go?", next = "BACK", reply = "They did. Now they nod to her on the bridge, which she doesn't notice. I notice for her." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

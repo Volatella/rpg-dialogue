@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Darnassus should root them out, whatever it costs.", next = "BACK", reply = "It will cost, and I'll be the one asking for it, but I can't see another way. Tyrande won't thank me for the letter.", fx = { align = { order = 1 } } },
-        { text = "Sentinels won't fix this. A few good blades will.", next = "BACK", reply = "Perhaps, and I'd be glad of yours among them. But a few blades can't hold Jaedenar once they've cleared it.", fx = { align = { order = -1 } } },
+        { text = "Sentinels won't fix this. A few good blades will.", next = "BACK", reply = "Then I'd be glad of yours among them. But a few blades can't hold Jaedenar once they've cleared it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -214,7 +214,7 @@ P:NPC {
         { id = "ta_default", text = "She'd like me to believe she's fine, and that she's strong enough to carry it on her own. I know better, but I can't make her stop and grieve, so the least we can do is finish what was started in there." },
       },
       choices = {
-        { text = "She deserves peace, and Rakaiah deserves justice.", next = "BACK", reply = "She does, and I hope she gets both, one after the other. Thank you for seeing her grief, and not just her anger.", fx = { align = { light = 1 } } },
+        { text = "She deserves peace, and Rakaiah deserves justice.", next = "BACK", reply = "I hope she gets both, one after the other. Thank you for seeing her grief, and not just her anger.", fx = { align = { light = 1 } } },
         { text = "Grief is for later. Rakaiah dies first.", next = "BACK", reply = "You're right about the order, and Arko'narin would say the same. Just don't let her forget to grieve when it's done.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -239,17 +239,17 @@ P:NPC {
       },
       choices = {
         { text = "Trey is what the Alliance is meant to be.", next = "BACK",
-          reply = "He is, and I'll say so in the Temple of the Moon if I have to. Thank you; it helps to hear it from someone who isn't grieving him.",
+          reply = "I'll say so in the Temple of the Moon if I have to. Thank you; it helps to hear it from someone who isn't grieving him.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { alliance = "trust" } } },
         { text = "Your uncle has buried more Sentinels than you. Hear him out.", next = "BACK",
-          reply = "He has, and I understand why he's bitter. But he's grieving ships that never came, and I'm grieving a man who did, and I can't make those weigh the same.",
+          reply = "I understand why he's bitter. But he's grieving ships that never came, and I'm grieving a man who did, and I can't make those weigh the same.",
           fx = { align = { light = -1 }, opinion = { alliance = "mixed" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     humans_one = {
       lines = {
-        { id = "huo_default", text = "No, and I'm not a fool about it, because there are humans among the cultists in Jaedenar too, wearing the Council's robes. But one good knight is enough to show me the rest aren't all one thing, and that's more than my uncle will admit." },
+        { id = "huo_default", text = "It doesn't. I'm not a fool about it, because there are humans among the cultists in Jaedenar too, wearing the Council's robes. But one good knight is enough to show me the rest aren't all one thing, and that's more than my uncle will admit." },
       },
       choices = {
         { text = "That's fair.", next = "BACK", fx = { affinity = 1 } },
@@ -281,7 +281,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll avenge him as he lived, with the Light.", next = "BACK", reply = "I think he'd be glad of it. He'd say the Light owes Rakaiah a reckoning anyway.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Promises didn't save him. Steel will answer for him.", next = "BACK", reply = "Perhaps, but I hope you'll carry his promise with you anyway. He'd have hated to be avenged in anger.", fx = { align = { light = -1 } } },
+        { text = "Promises didn't save him. Steel will answer for him.", next = "BACK", reply = "Maybe steel will. I hope you'll carry his promise with you anyway. He'd have hated to be avenged in anger.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "xl_default", text = "I find that hard to believe today, with my friends in their hands. Still, you came and spoke to me in the open, and not one of them ever has." },
       },
       choices = {
-        { text = "Judge me by what I do in Jaedenar.", next = "BACK", reply = "I will, and I'll try to be fair about it. Bring my friends home, and I'll believe you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Judge me by what I do in Jaedenar.", next = "BACK", reply = "I'll try to be fair about it. Bring my friends home, and I'll believe you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Believe what you like. Power is power.", next = "BACK", reply = "I believe what I see, and nothing more. I hope you prove me wrong about you.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

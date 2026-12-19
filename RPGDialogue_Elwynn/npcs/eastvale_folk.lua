@@ -35,7 +35,7 @@ P:NPC {
   nodes = {
     dd_rolf_sara = {
       lines = {
-        { id = "dd_rolf_sara_a", text = "He did, and he didn't sleep that night, I'd wager. The lumbermen are nervous about the lake road now, and I've two men who won't haul timber past the water after dark, whatever I pay them." },
+        { id = "dd_rolf_sara_a", text = "Thomas told me everything. He didn't sleep that night, I'd wager. The lumbermen are nervous about the lake road now, and I've two men who won't haul timber past the water after dark, whatever I pay them." },
       },
       choices = {
         { text = "They're right to be careful. The murlocs are still out there.", next = "dd_rolf_sara2" },

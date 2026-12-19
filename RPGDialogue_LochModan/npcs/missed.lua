@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a cold sort of lesson.", next = "BACK", reply = "Perhaps it is. He has had two years of the warm sort, and it has taught him nothing at all." },
-        { text = "He'll deserve every moment of it.", next = "BACK", reply = "He will, and he will be the better for it afterwards. The young usually are, once the blushing stops." },
+        { text = "He'll deserve every moment of it.", next = "BACK", reply = "Every moment, and he will be the better for it afterwards. The young usually are, once the blushing stops." },
       },
     },
     secret = {

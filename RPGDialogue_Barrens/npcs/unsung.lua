@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Every afternoon, when the wind turns hot off the plains. The riders open their wings into it and hang there without a single beat, and I don't need a shaman to tell me something out there is holding them up." } },
       choices = {
         { text = "The air spirits deserve thanks for every safe flight.", next = "BACK", reply = "The riders seem to agree, in their own way. Leave a word for the wind when you land, and it'll carry you home again.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The riders fly on their own wings. Leave the spirits out of it.", next = "BACK", reply = "Maybe so, but I've never seen wings hang still without help. Fly with whatever you believe, and the wind won't mind either way.", fx = { align = { light = -1 } } },
+        { text = "The riders fly on their own wings. Leave the spirits out of it.", next = "BACK", reply = "Could be, friend. I've never seen wings hang still without help. Fly with whatever you believe, and the wind won't mind either way.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -172,7 +172,7 @@ P:NPC {
   },
   topics = {
     _none = { { id = "tp_none", text = "The skies are mine, not that. Ask Thork; he knows the ground, and he likes reminding me of it." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief rides wolves, but I've flown him once, and he held on like a recruit. Don't tell him I said so." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief rides wolves, but I've flown him once, and he held on like a recruit. If he asks, I never told you." } },
     centaur = { { id = "tp_centaur", text = "The Kolkar shoot at my riders from the ground, and the riders shoot back from the sky, so it's an argument we usually win. Still, I keep the routes off their camps when I can." } },
     ratchet = { { id = "tp_ratchet", text = "Bragok keeps the wind riders down at Ratchet, and he complains about the goblins every time I see him. I've never once disagreed with him." } },
     quilboar = { { id = "tp_quilboar", text = "The Razormane can't shoot worth anything, so they're the least of my worries in the sky. It's what they do to the caravans that keeps me up." } },
@@ -503,7 +503,7 @@ P:NPC {
       lines = {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one wieldin' the Light, mon. Even paladins need reagents, and I know which ones you be needin' before you ask." },
         { id = "h_default", key = true, text = "I be Hula'mahi, and I sell reagents and herbs at the Crossroads. Mages, priests, shaman, they all come to me sooner or later, because spells need more than words, mon." },
-        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Big warrior, mon, you don't buy reagents, but you get healed by those who do, so you be welcome all the same." },
+        { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Big warrior, mon, you don't buy reagents, but you get healed by those who do, so you be welcome anyhow." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Hunter mon, you don't buy many reagents, but you pass more herbs out on the plains than any of my customers." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "You be wanting sacred candles, and Hula'mahi got them, though don't be telling the Forsaken I sell the same candles to the trolls." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "You be one of my best customers, because your kind need wild thornroot and maple seeds for the bigger spells, and Hula'mahi keep them fresh." },
@@ -548,7 +548,7 @@ P:NPC {
     darkspear = { { id = "tp_darkspear", text = "De Darkspear came over the sea with Thrall, mon, and we been his people ever since. I sell to orc and tauren both now, but I still miss de sound of the waves." } },
     voljin = { { id = "tp_voljin", text = "Vol'jin keeps the Darkspear proud even out here in the dust, mon. I pray he takes back the Echo Isles before I get too old to go home." } },
     the_elements = { { id = "tp_the_elements", text = "The shaman buy my herbs to speak with the spirits, and the spirits seem to like them well enough. I never ask what they say about me." } },
-    ratchet = { { id = "tp_ratchet", text = "Ratchet sells de salt herbs from the coast, but they charge too much and half of dem be dead already. Mine be fresher, and you can tell the goblins I said so." } },
+    ratchet = { { id = "tp_ratchet", text = "Ratchet sells de salt herbs from the coast, but they charge too much and half of dem be dead already. Mine be fresher, and you can tell de goblins Hula'mahi said it." } },
   },
 }
 
@@ -625,7 +625,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Some do, and the zhevra herds are thinner than they were when I first came to the Crossroads. I sell them the bows, and what they do after that is their own business, though I'd rather they left something for next year." } },
+      lines = { { id = "xdruid_default", text = "The zhevra herds are thinner than they were when I first came to the Crossroads. I sell them the bows, and what they do after that is their own business, though I'd rather they left something for next year." } },
       choices = {
         { text = "The Crossroads should set limits on the hunting.", next = "BACK", reply = "Maybe they should, but Thork has more to worry about than zhevra. I'll mention it, for all the good it'll do.", fx = { align = { order = 1 } } },
         { text = "A trader's job is trade. The hunters can answer for themselves.", next = "BACK", reply = "Aye, though I'm not proud of it. I sell the bows, and the hunters answer to the land.", fx = { affinity = 1, align = { order = -1 } } },
@@ -756,7 +756,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "No, but we do not know it. The Earth Mother gave us what we needed long before we met the orcs and their memories of the Silver Hand. I am curious what the Light asks of you, since nothing in this world gives without asking." } },
+      lines = { { id = "xfpala_default", text = "Fear it? We hardly know it. The Earth Mother gave us what we needed long before we met the orcs and their memories of the Silver Hand. I am curious what the Light asks of you, since nothing in this world gives without asking." } },
       choices = {
         { text = "It asks me to protect the living. I do.", next = "BACK", reply = "The Earth Mother will smile on you, I think. Protecting the living is a good thing to be asked.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It asks nothing. I take what I need.", next = "BACK", reply = "The Light is a generous master, then, or a careless one. I'd be wary of anything that gives without asking.", fx = { align = { light = -1 } } },
@@ -777,7 +777,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Digging, and blasting, and pulling things from the earth that should have stayed buried. The elders at Thunder Bluff want to know what they've found, and the dwarves want no one to see it, so any warrior who goes there will be met with more than words." } },
       choices = {
         { text = "I'll go there and drive them out.", next = "BACK", reply = "Mind yourself, because the dwarves have guns and they dig deep. The elders will be glad to hear of it.", fx = { align = { order = 1 } } },
-        { text = "Let them dig. It's not my business.", next = "BACK", reply = "Perhaps not, but the land will make it your business soon enough. The earth there groans louder every night.", fx = { align = { order = -1 } } },
+        { text = "Let them dig. It's not my business.", next = "BACK", reply = "Not yet. The land will make it your business soon enough. The earth there groans louder every night.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -817,7 +817,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "So do I, though I'm better at hiding it. My riders have never smelled anything like it and they will not carry it, so it must stay behind while you fly, the same as for the Warchief's own warlocks." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and you can see it, because every one of them has backed to the far end of the platform since your {pet} came up the path. My riders will not carry it, so it must stay behind while you fly, the same as for the Warchief's own warlocks." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "You can see it for yourself, because every one of them has backed to the far end of the platform since your {pet} came up the path. My riders will not carry it, so it must stay behind while you fly, the same as for the Warchief's own warlocks." },
       },
       choices = {
         { text = "It can stay behind. Your riders deserve calm skies.", next = "BACK", reply = "They'll thank you in their own way. Fly calm, and the wind will be kind.", fx = { align = { light = 1 } } },
@@ -936,7 +936,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "A temple in Ratchet? The goblins would sell the pews and rent out the altar by the hour. No, a priest does more good up here with my wind riders, where nobody's counting coins." } },
       choices = {
         { text = "Faith shouldn't have a price. Ratchet could learn that.", next = "BACK", reply = "Ratchet could learn plenty, but it won't learn that. The goblins would charge for the lesson.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Goblins pay well. A temple there would turn a profit.", next = "BACK", reply = "It would, and that's exactly why I don't want one there. I've seen what goblins do to anything that turns a profit.", fx = { align = { light = -1 } } },
+        { text = "Goblins pay well. A temple there would turn a profit.", next = "BACK", reply = "That's exactly why I don't want one there. I've seen what goblins do to anything that turns a profit.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Bragok?", next = "BACK" },
       },
     },
@@ -965,7 +965,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Ask them yourself, but my beasts mind it, and they cough every morning the forges are lit. The sea spirits must be patient, or Ratchet would have washed away long ago." } },
       choices = {
-        { text = "The goblins should answer for what they burn.", next = "BACK", reply = "They should, but they won't, and the spirits seem to forgive them. I'll leave it to the sea to decide.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The goblins should answer for what they burn.", next = "BACK", reply = "They won't, and the spirits seem to forgive them. I'll leave it to the sea to decide.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the goblins burn what they like. Ratchet isn't ours.", next = "BACK", reply = "It isn't, but my beasts have to breathe it. Still, you're not wrong about whose town it is.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1149,7 +1149,7 @@ P:NPC {
       },
       choices = {
         { text = "Daggers in the back end fights early. Good.", next = "BACK", reply = "Now you're speakin' my language, pal. This dagger's ended more fights than I can count.", fx = { align = { honor = -1 } } },
-        { text = "I want it for honest duels, not for backs.", next = "BACK", reply = "An honest rogue, huh? I'll sell you a good dagger for that, pal, but don't tell anyone I said so.", fx = { align = { honor = 1 } } },
+        { text = "I want it for honest duels, not for backs.", next = "BACK", reply = "An honest rogue, huh? I'll sell you a good dagger for that, pal, but keep that between us.", fx = { align = { honor = 1 } } },
         { text = "Where do your weapons come from?", next = "where" },
       },
     },

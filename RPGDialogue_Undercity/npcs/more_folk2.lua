@@ -585,7 +585,7 @@ P:NPC {
     },
     d2_lock = {
       lines = {
-        { id = "d2_lock_1", text = "They would, and so would anything that lives in the dark. That is precisely why I sew it carefully, so that it serves the wearer and not whatever the wearer calls. Keep your demons at arm's length from my silk." },
+        { id = "d2_lock_1", text = "So would anything that lives in the dark. That is precisely why I sew it carefully, so that it serves the wearer and not whatever the wearer calls. Keep your demons at arm's length from my silk." },
       },
       choices = {
         { text = "I'll keep them on a short leash.", next = "BACK" },
@@ -731,7 +731,7 @@ P:NPC {
     },
     d2_lauren = {
       lines = {
-        { id = "d2_lauren_1", text = "She does, and she's the only one who checks every bolt before she pays for it. That's how I know she's a good armourer, because the bad ones never look at the cloth, only at the price." },
+        { id = "d2_lauren_1", text = "She's the only one who checks every bolt before she pays for it. That's how I know she's a good armourer, because the bad ones never look at the cloth, only at the price." },
       },
       choices = {
         { text = "You like her, then.", next = "d2_lauren2" },
@@ -898,7 +898,7 @@ P:NPC {
       },
       choices = {
         { text = "What happens to the ruined bars?", next = "d2_copper2" },
-        { text = "Samuel's very exact.", next = "BACK", reply = "He is, and that's the right fault to have at an anvil." },
+        { text = "Samuel's very exact.", next = "BACK", reply = "Exact to a hair. That's the right fault to have at an anvil." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1338,7 +1338,7 @@ P:NPC {
     },
     price = {
       big = true,
-      lines = { { id = "price_1", text = "They did, and so will we, I expect, though the Forsaken come to it with less to lose. A demon is a loaded crossbow that hates you. The whole of my teaching is where to point it. Do you think that a fit thing to teach the young?" } },
+      lines = { { id = "price_1", text = "Dearly. So will we, I expect, though the Forsaken come to it with less to lose. A demon is a loaded crossbow that hates you. The whole of my teaching is where to point it. Do you think that a fit thing to teach the young?" } },
       choices = {
         { text = "Yes. Better taught than stumbled into.", next = "BACK", reply = "So I hold. Ignorance never yet kept a demon out of a circle.", fx = { align = { order = 1 } } },
         { text = "No. Some doors ought to stay shut.", next = "BACK", reply = "The doors are open already. I only teach them where the hinges are.", fx = { align = { order = -1 } } },
@@ -1812,7 +1812,7 @@ P:NPC {
     w3_sky = {
       lines = {
         { id = "w3_sky_1", text = "He did, or a Deathguard did for him, and it was kindly meant. The clouds are the wrong shape, for they are Lordaeron clouds, low and grey and in a hurry, and the clouds over Mulgore are tall and slow and white as a kodo's milk." },
-        { id = "w3_sky_2", when = { race = "Tauren" }, text = "He did, and you will see at once what is wrong with it. The clouds are Lordaeron clouds, low and grey and hurrying, and ours stand tall and slow over the plains, as if they had all afternoon." },
+        { id = "w3_sky_2", when = { race = "Tauren" }, text = "He did, bless him. You will see at once what is wrong with it. The clouds are Lordaeron clouds, low and grey and hurrying, and ours stand tall and slow over the plains, as if they had all afternoon." },
       },
       choices = {
         { text = "Could you show him the right shape?", next = "w3_show" },
@@ -2307,7 +2307,7 @@ P:NPC {
     },
     d2_wynn = {
       lines = {
-        { id = "d2_wynn_1", text = "He is, and he's the best beginner's teacher Mistress Crowe has ever had, which she will never tell him. I'd tell him myself, but he'd only apologise for it, and I'd have to stand there while he did." },
+        { id = "d2_wynn_1", text = "Meek as a mouse. He's also the best beginner's teacher Mistress Crowe has ever had, which she will never tell him. I'd tell him myself, but he'd only apologise for it, and I'd have to stand there while he did." },
       },
       choices = {
         { text = "You're fond of him.", next = "d2_wynn2" },
@@ -2457,7 +2457,7 @@ P:NPC {
       },
       choices = {
         { text = "And to you, what's it worth?", next = "d2_valuable2" },
-        { text = "You'd sooner keep it than sell it.", next = "BACK", reply = "I would, and the Society may sulk about it as long as they like." },
+        { text = "You'd sooner keep it than sell it.", next = "BACK", reply = "Every time. The Society may sulk about it as long as they like." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3049,7 +3049,7 @@ P:NPC {
       },
     },
     hagey = {
-      lines = { { id = "hagey_1", text = "He does, and he asked me to keep his on a separate shelf from the ones I sell to assassins. I told him steel doesn't know the difference. He said he does. So there's a shelf with his name on it, and nobody else has ever asked for one." } },
+      lines = { { id = "hagey_1", text = "Always has. He asked me to keep his on a separate shelf from the ones I sell to assassins. I told him steel doesn't know the difference. He said he does. So there's a shelf with his name on it, and nobody else has ever asked for one." } },
       choices = {
         { text = "He's a particular man.", next = "BACK", reply = "He's an honest one, in a quarter where that's the rarer vice." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

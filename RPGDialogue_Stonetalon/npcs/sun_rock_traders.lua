@@ -360,7 +360,7 @@ P:NPC {
       lines = { { id = "vn_default", text = "It does. They cut the old trees at Windshear Crag faster than any forest could grow them back, and the wood I would have bought for rods goes into their mills instead. The traders from Thunder Bluff must come by Talondeep Path now, because the goblins watch the other roads." } },
       choices = {
         { text = "Does Sun Rock fight them?", next = "venture2" },
-        { text = "The goblins only see coin in a tree.", next = "BACK", reply = "They do, and the mountain pays for it. Maggran sends braves when he can, and the night elves at the Peak fight them too, in their own way." },
+        { text = "The goblins only see coin in a tree.", next = "BACK", reply = "The mountain pays for it. Maggran sends braves when he can, and the night elves at the Peak fight them too, in their own way." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -493,7 +493,7 @@ P:NPC {
 
     harpy = {
       lines = {
-        { id = "hp_default", text = "No, and anyone who says otherwise is a liar, because I tried it once when we were short, and it tasted of feathers and spite. The braves still bring them in as a joke, and I throw them off the cliff, which is where they came from." },
+        { id = "hp_default", text = "Not in my pot. Anyone who says otherwise is a liar, because I tried it once when we were short, and it tasted of feathers and spite. The braves still bring them in as a joke, and I throw them off the cliff, which is where they came from." },
       },
       choices = {
         { text = "Fair. I won't bring you any.", next = "BACK", fx = { affinity = 1 } },

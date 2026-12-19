@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Ink and candles by the crate, because the tower burns through them reading at night, and the young ones from Dalaran always want the good quills. I keep the paper in waxed boxes now, since the last shipment went soft before I could sell it." } },
       choices = {
-        { text = "Good stock is worth the trouble. Keep the waxed boxes.", next = "BACK", reply = "I will, and the tower will keep buying candles by the crate. It's the only steady business I've got.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good stock is worth the trouble. Keep the waxed boxes.", next = "BACK", reply = "The tower will keep buying candles by the crate, then. It's the only steady business I've got.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Mages have magic. They can mend their own soggy paper.", next = "BACK", reply = "You'd think they would, and some of them try, but the paper comes out smelling of brimstone. They'd rather buy new from me.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Tar, prayer, and selling fast, in that order. One of the Circle told me the marsh only takes back what we borrowed from it, which was lovely to hear and no help whatsoever with my rope." } },
       choices = {
         { text = "Keep fighting it. That's how cities get built.", next = "BACK", reply = "My mother said the same about Kul Tiras, and look how that turned out. I'll keep fighting it, dear, with tar and a smile.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The druid was right. Work with the marsh, not against it.", next = "BACK", reply = "Perhaps, and maybe one day I'll learn how. Until then, I'm selling rope as fast as the marsh can rot it.", fx = { align = { order = -1 } } },
+        { text = "The druid was right. Work with the marsh, not against it.", next = "BACK", reply = "Maybe it was. One day I'll learn how. Until then, I'm selling rope as fast as the marsh can rot it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -194,7 +194,7 @@ P:NPC {
       },
       choices = {
         { text = "Peace with the orcs is wise.", next = "BACK", reply = "Oh, I'm glad someone thinks so. Lady Jaina knows what she's doing, whatever the grumblers say.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "The orcs can't be trusted for long.", next = "BACK", reply = "Maybe not, and I'll not pretend I've never worried. But I'd rather trust them a little than fight them a lot.", fx = { align = { light = -1 }, affinity = -1 } },
+        { text = "The orcs can't be trusted for long.", next = "BACK", reply = "I'll not pretend I've never worried. But I'd rather trust them a little than fight them a lot.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "Who grumbles?", next = "jaina_grumble" },
       },
     },
@@ -501,7 +501,7 @@ P:NPC {
       },
       choices = {
         { text = "A good hunter respects the prey. I make clean kills.", next = "BACK", reply = "The marsh will respect you for it. Carry a spare string anyway, as I said.", fx = { align = { honor = 1 } } },
-        { text = "A kill's a kill. I don't care how clean it is.", next = "BACK", reply = "The marsh won't care either, and neither will I, I suppose. Take a spare string all the same.", fx = { align = { honor = -1 } } },
+        { text = "A kill's a kill. I don't care how clean it is.", next = "BACK", reply = "The marsh won't care either, and neither will I, I suppose. Take a spare string anyway.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -583,7 +583,7 @@ P:NPC {
         { id = "h_again2", text = "Hans does the shouting in this part of town, not me." },
       },
       choices = {
-        { text = "Peace with the Horde is worth trying for.", next = "BACK", reply = "It is. Lady Proudmoore believes it, and so do I.", fx = { align = { light = 1 } } },
+        { text = "Peace with the Horde is worth trying for.", next = "BACK", reply = "It is. Lady Proudmoore believes it, and I'm with her on it.", fx = { align = { light = 1 } } },
         { text = "The peace with the Horde won't last.", next = "BACK", reply = "I hope you're wrong. Truly.", fx = { align = { light = -1 } } },
         { text = "Do you ever forge for the Circle?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "Show me your weapons.", next = "BUSINESS" },
@@ -637,7 +637,7 @@ P:NPC {
     },
     horde_last = {
       lines = {
-        { id = "hl_default", text = "Maybe so, but I'm not betting the shop on it. The Shady Rest burned not far up the road, and folk are still arguing over whose doing it was, and that sort of thing has a way of turning into a war." },
+        { id = "hl_default", text = "I hope so, but I'm not betting the shop on it. The Shady Rest burned not far up the road, and folk are still arguing over whose doing it was, and that sort of thing has a way of turning into a war." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },

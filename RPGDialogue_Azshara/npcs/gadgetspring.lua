@@ -236,7 +236,7 @@ P:NPC {
       },
     },
     cliffs_close = {
-      lines = { { id = "cc_default", text = "One did, last spring, and picked up our rain barrel and looked into it for a very long time. Then it put it down, quite gently, and walked off. I didn't sleep for a week." } },
+      lines = { { id = "cc_default", text = "One did, last spring, and picked up our rain barrel and looked into it for a very long time. Then it put it down, quite gently, and walked off. I didn't sleep properly till the next moon." } },
       choices = {
         { text = "What do you think it was looking for?", next = "cliffs_why" },
         { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } },

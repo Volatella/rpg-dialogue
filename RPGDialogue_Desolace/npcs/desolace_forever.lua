@@ -391,7 +391,7 @@ P:NPC {
     },
     xtauren = {
       lines = {
-        { id = "xt_default", text = "No, and mine have none for yours. We drove you from the plains once, before the orcs came, and now the orcs and the tauren drive us. The wheel turns, outsider, and today I need you." },
+        { id = "xt_default", text = "And mine have none for yours. We drove you from the plains once, before the orcs came, and now the orcs and the tauren drive us. The wheel turns, outsider, and today I need you." },
       },
       choices = {
         { text = "Today, then, not tomorrow.", next = "BACK" },

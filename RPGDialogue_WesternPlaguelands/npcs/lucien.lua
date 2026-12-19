@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "w9_keys_d", text = "Every one of them, the wine cellar, the silver closet and the master's study, because a butler who loses a key loses his position. I check them every morning, though I no longer know which doors are left to open." } },
       choices = {
         { text = "Which key matters most?", next = "w9_keys2" },
-        { text = "You could set them down now.", next = "BACK", reply = "I could, and I have tried. They are back on my ring every morning, the cellar key most of all." },
+        { text = "You could set them down now.", next = "BACK", reply = "I have tried. They are back on my ring every morning, the cellar key most of all." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

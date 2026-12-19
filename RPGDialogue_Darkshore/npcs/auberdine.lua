@@ -24,7 +24,7 @@ P:NPC {
       text = "Fresh off the Bravery from Menethil, by the look of you. Find your land legs, then come and see me; Auberdine always has work for willing hands." },
     { id = "g_away", when = { away = 14 }, text = "Welcome home, traveller. It has been {away}, and Auberdine has missed your willing hands. Sit with an old elf, and tell me what the coast has been saying." },
     { id = "g_away_long", when = { away = { min = 30, levels = 5 } }, text = "It has been {away} since you last stood in Auberdine, and you return far stronger than you left. The village has troubles still, and I think you are equal to them now." },
-    { id = "g_word_helped", when = { word = "helped" }, text = "The village speaks of the help you have given these past days, and I listen to everything the village says. Auberdine is grateful, and so am I." },
+    { id = "g_word_helped", when = { word = "helped" }, text = "The village speaks of the help you have given these past days, and I listen to everything the village says. Auberdine is grateful, and I count myself among them." },
     { id = "g_word_lie", when = { word = "caughtLying" }, text = "Word has it someone in Auberdine saw through a falsehood of yours. I listen more than I speak, traveller, so I would rather hear the truth from you." },
     { id = "g_kal", when = { race = "NightElf" }, text = "Ishnu-alah, child of the moon. Auberdine is glad of every kaldorei who still comes north, now that so many of our people look only to Teldrassil." },
   },
@@ -86,7 +86,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I feel it in the roots and in the rivers, though I cannot yet name its source, and that troubles me more than the sickness itself. Some of the Circle would wait and dream on it, but Auberdine cannot wait, so I send whoever will go." } },
       choices = {
-        { text = "The Circle should act together, not each druid on their own.", next = "BACK", reply = "It should, and in a better age it would, but the Circle argues while the rivers sicken. I pray it finds its voice soon.", fx = { align = { order = 1 } } },
+        { text = "The Circle should act together, not each druid on their own.", next = "BACK", reply = "In a better age it would, but the Circle argues while the rivers sicken. I pray it finds its voice soon.", fx = { align = { order = 1 } } },
         { text = "I won't wait for the Circle. I'll act wherever I see harm.", next = "BACK", reply = "Then act wisely, druid, and send word to me of what you find. One druid acting alone can do much good, or much harm.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -138,7 +138,7 @@ P:NPC {
         { id = "mth_default", text = "You could, I'm sure, and that is exactly what frightens me. The demons in Bashal'Aran feed on what magic is left there, and I would rather it all went into the sea than into a stranger's satchel, however well meant." },
       },
       choices = {
-        { text = "Knowledge left to rot helps no one.", next = "BACK", reply = "Perhaps not, but knowledge left in the wrong hands helps the Legion. I would rather it rotted.", fx = { align = { order = -1 } } },
+        { text = "Knowledge left to rot helps no one.", next = "BACK", reply = "Knowledge left in the wrong hands helps the Legion. I would rather it rotted.", fx = { align = { order = -1 } } },
         { text = "Then it should be destroyed. I'll help.", next = "BACK", reply = "Elune will thank you for that, mage, and so will every soul in Auberdine. Bring me what you find, and we will see it burned together.", fx = { align = { order = 1 }, affinity = 2 } },
         { text = "You don't trust mages at all, do you?", next = "mage_th2" },
       },
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Seal the Deeps for good, before anything else crawls out.", next = "BACK", reply = "That would be the wisest course, I think. The Deeps were a temple to Elune once, and look what has crawled out of them since.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Leave it open. Whatever's left down there is worth studying.", next = "BACK", reply = "Perhaps, but what is worth studying is often worth fearing too. I would rather it stayed buried.", fx = { align = { order = -1 } } },
+        { text = "Leave it open. Whatever's left down there is worth studying.", next = "BACK", reply = "Elune knows it might be. But what is worth studying is often worth fearing too. I would rather it stayed buried.", fx = { align = { order = -1 } } },
         { text = "Do you know what they worshipped down there?", next = "xcl_bfd2" },
       },
     },
@@ -394,7 +394,7 @@ P:NPC {
       big = true,
       lines = { { id = "kw3_d", text = "Some days I do, and I am not proud of those days. Azshara and her court opened the door, but it was all of us who loved the Well too much to see what it was doing to them, and the ruins of Ameth'Aran on this very coast are full of Highborne ghosts who still cannot see it." } },
       choices = {
-        { text = "The guilt was theirs. We have paid enough for it.", next = "BACK", reply = "Perhaps, and the young say so often. I only wish the ghosts in Ameth'Aran agreed, for they have not stopped paying.", fx = { align = { light = -1 } } },
+        { text = "The guilt was theirs. We have paid enough for it.", next = "BACK", reply = "The young say so often. I only wish the ghosts in Ameth'Aran agreed, for they have not stopped paying.", fx = { align = { light = -1 } } },
         { text = "We all loved the Well. We all owe the world for it.", next = "BACK", reply = "That is what Malfurion taught us, and what the Sentinels still live by. I am glad to hear it from one so young.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
@@ -412,11 +412,11 @@ P:NPC {
       choices = { { text = "Then we spend our years well. Something else.", next = "BACK", fx = { learn = { "teldrassil" } } } },
     },
     kal_furbolg = {
-      lines = { { id = "kf_d", text = "They were, and that is what grieves me most about the Blackwood camps. Furbolg tribes stood beside us against the Legion ten thousand years ago, and they traded honey and furs at our gates when Auberdine was young, and now something has put a poison in their stores that turns a gentle people into raiders." } },
+      lines = { { id = "kf_d", text = "That is what grieves me most about the Blackwood camps. Furbolg tribes stood beside us against the Legion ten thousand years ago, and they traded honey and furs at our gates when Auberdine was young, and now something has put a poison in their stores that turns a gentle people into raiders." } },
       choices = {
         { text = "Can they be brought back?", next = "kal_furbolg2" },
         { text = "A raider is a raider, whatever made him.", next = "BACK", reply = "There will be plenty of work for you in the Blackwood camps, and none of it pleasant. I pray you are wrong, for their sake.", fx = { align = { light = -1 } } },
-        { text = "They were poisoned. They deserve our help, not our blades.", next = "BACK", reply = "They were, and it is why I ask the young to carry moonwell water into their camps, and not only arrows. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "They were poisoned. They deserve our help, not our blades.", next = "BACK", reply = "Poisoned, yes. It is why I ask the young to carry moonwell water into their camps, and not only arrows. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
     kal_furbolg2 = {
@@ -623,7 +623,7 @@ P:NPC {
           check = { pass = { any = { { disposition = { min = 50 } }, { class = { "DRUID", "PRIEST", "PALADIN" } }, { profession = "Herbalism" } } } },
           fail = { next = "hu_x_fail", fx = { affinity = -1 } } },
         { text = "Your people drowned a continent. Don't lecture me.", next = "BACK",
-          reply = "We did, and we've had ten thousand years to learn humility. Your people have barely had ten.", fx = { affinity = -1 } },
+          reply = "Ten thousand years ago, and we've had ten thousand years to learn humility. Your people have barely had ten.", fx = { affinity = -1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -651,7 +651,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I must believe it, or I am only killing old friends. The fel moss poisons them, and the earth itself suffers for it. Your spirits of the earth must feel that." } },
       choices = {
         { text = "Then I believe you, Terenthis. The sick deserve healing first.", next = "BACK", reply = "Kinder than most, you are. If the Blackwood ever wake from this, I will tell them who spoke for them.", fx = { align = { light = 1 } } },
-        { text = "Mercy for the mad gets Sentinels killed. Defend Auberdine first.", next = "BACK", reply = "Sometimes, and I have buried Sentinels for it. Defend Auberdine, then, and I will keep trying.", fx = { align = { light = -1 } } },
+        { text = "Mercy for the mad gets Sentinels killed. Defend Auberdine first.", next = "BACK", reply = "Too often. I have buried Sentinels for it. Defend Auberdine, then, and I will keep trying.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -678,7 +678,7 @@ P:NPC {
     },
     xmage = {
       lines = {
-        { id = "xma_default", text = "Perhaps not, and I would rather have a mage's word on that than nothing. The moss is fel, and fel is the Legion's, and your craft and theirs once drank from the same Well, which is a thing my people have not forgotten." },
+        { id = "xma_default", text = "I would rather have a mage's word on that than nothing. The moss is fel, and fel is the Legion's, and your craft and theirs once drank from the same Well, which is a thing my people have not forgotten." },
       },
       choices = {
         { text = "Then I'll help you burn it out.", next = "BACK", reply = "Fel burns hotter than any moss should, and I am glad of a mage who knows the difference. Bring a torch, and we will start tonight.", fx = { affinity = 1, align = { light = 1 } } },
@@ -703,7 +703,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll trace it to its source and burn it out.", next = "BACK", reply = "Burn it well, and Auberdine will be grateful, whatever it thinks of your craft. I never thought I would say that to one of your kind.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "The power in it could be put to better use.", next = "BACK", reply = "It could, and that is exactly why it must burn. I will not have the Legion's moss put to use.", fx = { align = { light = -1 }, affinity = -2 } },
+        { text = "The power in it could be put to better use.", next = "BACK", reply = "That is exactly why it must burn. I will not have the Legion's moss put to use.", fx = { align = { light = -1 }, affinity = -2 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -712,7 +712,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Pray for them, if you would, and pray as you would for any sick creature rather than for an enemy. I burn the Fel Moss, but burning does nothing for the furbolg who has already eaten it." } },
       choices = {
         { text = "I'll pray for them. Sick is not the same as wicked.", next = "BACK", reply = "I wish more travellers understood that. Elune will hear you, priest, and perhaps somewhere under the madness, so will they.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Prayer is wasted on beasts that kill travellers.", next = "BACK", reply = "Perhaps, but they did not choose to kill. Pray for them anyway, if you can.", fx = { align = { light = -1 } } },
+        { text = "Prayer is wasted on beasts that kill travellers.", next = "BACK", reply = "Wasted? They did not choose to kill. Pray for them anyway, if you can.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -778,7 +778,7 @@ P:NPC {
         { id = "m_default", text = "It is moss that grew where demons walked, and it kept something of them in it. The furbolgs eat it or sleep on it, and it changes them, slowly at first and then all at once." },
       },
       choices = {
-        { text = "Then we cut it out.", next = "BACK", reply = "We do, and I burn it wherever I find it. There's a patch by the Blackwood path I could use help with tonight.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Then we cut it out.", next = "BACK", reply = "Root and all. I burn it wherever I find it. There's a patch by the Blackwood path I could use help with tonight.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Then the furbolgs who've turned savage have to be put down.", next = "BACK", reply = "Some of them will have to be, and I grieve it. Bring me the ones who can still be reached.", fx = { align = { light = -1 } } },
         { text = "I'd guess it can't simply be cured.", next = "moss2" },
       },
@@ -795,7 +795,7 @@ P:NPC {
       },
     },
     volcor2 = {
-      lines = { { id = "v2_default", text = "He did, and stood in the road until I understood him. When a bear walks into Auberdine asking for help, you do not refuse it." } },
+      lines = { { id = "v2_default", text = "Walked right up and stood in the road until I understood him. When a bear walks into Auberdine asking for help, you do not refuse it." } },
       choices = { { text = "No, you don't.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     turn = {
@@ -911,7 +911,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll walk humbly here, Sister.", next = "BACK", reply = "Humility is the first step toward Elune's light, mage, and you have taken it more gracefully than most. You are welcome on this shore.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some arrogance is earned, Sister.", next = "BACK", reply = "Perhaps, but it is rarely earned for long. Be careful, mage.", fx = { align = { order = -1 } } },
+        { text = "Some arrogance is earned, Sister.", next = "BACK", reply = "Earned, maybe. It is rarely earned for long. Be careful, mage.", fx = { align = { order = -1 } } },
         { text = "Do you miss the temple?", next = "temple" },
       },
     },
@@ -929,7 +929,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I have asked myself the same each morning, and I pray that they did not suffer, and that whatever killed them does not come ashore next. The Mother Moon has not yet answered, but she has never answered quickly." } },
       choices = {
         { text = "Then I'll pray with you here, as long as it takes.", next = "BACK", reply = "Thank you, priest, and Elune will hear us both. I have been praying alone for too long.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They're dead fish. Prayer won't bring the answer.", next = "BACK", reply = "Perhaps not, but it brings me peace, and I have had little enough of that since the first one washed up.", fx = { align = { light = -1 } } },
+        { text = "They're dead fish. Prayer won't bring the answer.", next = "BACK", reply = "It brings me peace, and I have had little enough of that since the first one washed up.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },
@@ -949,7 +949,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my work far from Auberdine's people.", next = "BACK", reply = "Auberdine will sleep easier for it, rogue. Elune sees all who walk at night, but she is kinder than most people give her credit for.", fx = { align = { light = 1 } } },
-        { text = "Their fears aren't my concern, priestess.", next = "BACK", reply = "Perhaps not, but they are mine. Be gentle with them, please.", fx = { align = { light = -1 } } },
+        { text = "Their fears aren't my concern, priestess.", next = "BACK", reply = "They are mine, though. Be gentle with them, please.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -1082,7 +1082,7 @@ P:NPC {
       choices = {
         { text = "Remtravel isn't every dwarf. Who did they take from?", next = "pj_glynda2" },
         { text = "Those ruins should be left in peace. I'll tell Remtravel so myself.", next = "BACK", reply = "May he listen to you better than he listens to me. He calls our ancestors' homes 'a promising site'.", fx = { align = { light = 1 } } },
-        { text = "Old ruins serve the living better than the dead, Sentinel.", next = "BACK", reply = "Perhaps, but the dead were living once, and they would not want their homes carried off in sacks. Remember that.", fx = { align = { light = -1 } } },
+        { text = "Old ruins serve the living better than the dead, Sentinel.", next = "BACK", reply = "The dead were living once, and they would not want their homes carried off in sacks. Remember that.", fx = { align = { light = -1 } } },
         { text = "I understand. I'll tread carefully up the coast.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -1332,7 +1332,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Never turn your back on the water along this coast, because the murlocs are counting on you doing it." } },
     blackfathom = { { id = "tp_blackfathom", text = "Blackfathom is the cult's nest, and the naga guard it for them. A Sentinel doesn't go in alone, and neither should you." } },
     thrall = { { id = "tp_thrall", text = "The Horde's warchief is a long way from Auberdine, but his Warsong aren't far from Ashenvale. I watch the south road for any of them." } },
-    theramore = { { id = "tp_theramore", text = "Theramore's ships carry Alliance soldiers, and they're welcome at our docks. I count them on and off, all the same." } },
+    theramore = { { id = "tp_theramore", text = "Theramore's ships carry Alliance soldiers, and they're welcome at our docks. Even so, I count them on and off." } },
     forsaken = { { id = "tp_forsaken", text = "Undead from the human lands, claiming to be free. If one comes to Auberdine, it'll find a Sentinel with an arrow nocked before it finds the inn." } },
     _none = { { id = "tp_none", text = "Ask the elder, for I only watch the roads, as the Sentinels have done since before this village was raised." } },
   },
@@ -1397,7 +1397,7 @@ P:NPC {
       },
       choices = {
         { text = "Some power is better left unlearned.", next = "BACK", reply = "I wish she had never learned it. But she was gentle with it.", fx = { align = { order = 1 } } },
-        { text = "Magic didn't doom her. The ones who misused it did.", next = "BACK", reply = "They did, and she was not one of them. But it doomed her all the same.", fx = { align = { order = -1 } } },
+        { text = "Magic didn't doom her. The ones who misused it did.", next = "BACK", reply = "She was not one of them. But it doomed her all the same.", fx = { align = { order = -1 } } },
         { text = "Who was Anaya?", next = "anaya" },
       },
     },
@@ -1610,7 +1610,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd only warn them, Shaussiy.", next = "BACK", reply = "A kinder soul than most who ask that question. I'll remember it.", fx = { align = { honor = 1 } } },
-        { text = "Seasick folk make careless friends.", next = "BACK", reply = "Perhaps, but the Sentinels make careful enemies. Be careful, please.", fx = { align = { honor = -1 } } },
+        { text = "Seasick folk make careless friends.", next = "BACK", reply = "Careless, yes. The Sentinels make careful enemies. Be careful, please.", fx = { align = { honor = -1 } } },
         { text = "Who stays here, mostly?", next = "guests" },
       },
     },
@@ -1639,7 +1639,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Far too many, for the road north to Cliffspring is thick with bears gone mad, and the beach is no better. Half of them come back to me needing a bed and a bandage, and only the bed is my trade." } },
       choices = {
         { text = "I'll walk the north road and see it safer.", next = "BACK", reply = "The travellers will be grateful, paladin, because the north road has been terrible this season. Come back and tell me how you find it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Travellers should know the risks and look after themselves.", next = "BACK", reply = "They should, but they do not, and I am the one who tends them when they come back. Help if you can.", fx = { align = { order = -1 } } },
+        { text = "Travellers should know the risks and look after themselves.", next = "BACK", reply = "They do not, and I am the one who tends them when they come back. Help if you can.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1650,7 +1650,7 @@ P:NPC {
       },
       choices = {
         { text = "Your people are wise to keep their distance.", next = "BACK", reply = "Some of them remember Zin-Azshari, and they still dream of what came through. I am glad you understand.", fx = { align = { order = 1 } } },
-        { text = "Your people's fear of magic is long out of date.", next = "BACK", reply = "Perhaps, but they remember it as though it were yesterday. Please be patient with them.", fx = { align = { order = -1 } } },
+        { text = "Your people's fear of magic is long out of date.", next = "BACK", reply = "Out of date or not, they remember it as though it were yesterday. Please be patient with them.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1790,7 +1790,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll add mine tonight.", next = "BACK", reply = "Then Elune will hear us both. It helps, I think.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Prayers won't keep the furbolgs out. Good locks will.", next = "BACK", reply = "They will not, but locks will not keep out bad dreams either. I do both.", fx = { align = { light = -1 } } },
+        { text = "Prayers won't keep the furbolgs out. Good locks will.", next = "BACK", reply = "True enough, but locks will not keep out bad dreams either. I do both.", fx = { align = { light = -1 } } },
       },
     },
   },

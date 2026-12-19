@@ -157,7 +157,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "As it happens, yes, and they come up black and smelling of brimstone, so I leave them for the bats. Do keep your little friend off my stall; one trod on a whole tray of caps the last time a warlock stopped by." },
-        { id = "xwarlock_scourge", when = { race = "Scourge" }, text = "They do, and they come up black and stinking of brimstone, and still they're better eating than the caps that grow on the dead. Keep your little friend off my stall, though, because one trod on a whole tray last week." },
+        { id = "xwarlock_scourge", when = { race = "Scourge" }, text = "They come up black and stinking of brimstone, and still they're better eating than the caps that grow on the dead. Keep your little friend off my stall, though, because one trod on a whole tray last week." },
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, as it happens, and they come up black and smelling of brimstone, and your demon is sniffing my caps now as though it recognises them. Do keep {pet} off my stall; one trod on a whole tray the last time a warlock stopped by." },
       },
       choices = {
@@ -205,7 +205,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Only if you mean them, dear, and only if you've the nerve, because every Scarlet in Tirisfal will take it as an insult. I'd rather see something new, in the Dark Lady's colours with a little gold at the hem, though that's only a seamstress dreaming." } },
       choices = {
-        { text = "A clothier should own up when one of her seams gives way.", next = "BACK", reply = "She should, and I do, which is exactly why so few of mine ever give way.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A clothier should own up when one of her seams gives way.", next = "BACK", reply = "I always do, which is exactly why so few of mine ever give way.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the moth-eaten robes first. Mages never look closely.", next = "BACK", reply = "They dress in the dark, but they aren't blind, and I've a reputation to keep, even in a crypt.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll wear the old colours and mean them.", next = "BACK", reply = "I'll stitch them with my best thread for that, dear, and pray you don't meet a Scarlet on the road.", fx = { align = { honor = 1 } } },
         { text = "New colours, Andrea. The old order is dead.", next = "BACK", reply = "Dead, yes, and so are we all, dear. New colours it is, and I'll make them handsome.", fx = { align = { honor = -1 } } },
@@ -360,7 +360,7 @@ P:NPC {
     third = "{name} met Edwin Harly, who sells general supplies in the Sepulcher.",
   },
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, I see, and still coming back to me. The forest hasn't eaten you yet, and I'm glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Still in one piece, I see, and still coming back to me. The forest hasn't eaten you yet, and I'll not complain about that." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Stocking up for the forest again? Take what you need and go, and try not to let it eat you on my account." },
     { id = "g_shop", text = "Food, water and bags, enough to get you through the forest if you're careful. What do you need?" },
     { id = "g_back", when = { metBefore = true }, text = "Still alive, or whatever we call it? Then the forest hasn't eaten you yet, which is good for business." },
@@ -378,7 +378,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "The forest doesn't care about anything, which is what makes it dangerous. The worgen might, though, because anything that glows is easy to follow, so I'd keep your prayers short between here and Pyrewood." } },
       choices = {
         { text = "Supplies for the road should never be sold stale.", next = "BACK", reply = "Never. Stale water in Silverpine kills as surely as a worgen does, and I'll not have that on my conscience.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Travellers lost in the forest will pay anything. Charge them for it.", next = "BACK", reply = "They would, and then they'd die in the pines cursing my name. I'd rather they lived and came back to buy more.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Travellers lost in the forest will pay anything. Charge them for it.", next = "BACK", reply = "Then they'd die in the pines cursing my name. I'd rather they lived and came back to buy more.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll pray as long as I need. Let them follow.", next = "BACK", reply = "Pray away, then, and I'll sell you a lantern for the walk. The worgen like a lit target.", fx = { align = { light = 1 } } },
         { text = "Short prayers, then. I'll trust my blade on the road.", next = "BACK", reply = "Sensible, and quicker on the road. I'll pack you something for the trip.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -461,7 +461,7 @@ P:NPC {
     forest_dalaran = {
       lines = { { id = "fd_default", text = "They're building a magical barrier around their ruined city to the east, and they guard it like a dragon guards gold. Dalar Dawnweaver watches them for us, so ask him if you want the details." } },
       choices = {
-        { text = "The Forsaken should break that barrier.", next = "BACK", reply = "They should, and maybe one day they will. Until then, I'll sell rope to whoever's trying.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Forsaken should break that barrier.", next = "BACK", reply = "Maybe one day they will. Until then, I'll sell rope to whoever's trying.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let the mages keep to themselves.", next = "BACK", reply = "They'd like that too, I'm sure. But they're squatting on our lake, and that I don't forgive.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

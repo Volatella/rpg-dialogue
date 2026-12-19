@@ -2,6 +2,11 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.135.0 (2026-12-19): Words in Their Own Mouths
+
+- About 2,280 NPC answers no longer echo the player's question and hinge on "and" or "but" ("They did, and...", "Perhaps, but...", "No, and..."). Each speaker answers their own way: "Not a wink.", "Hardly, little one.", "Let them stare.", "Not one bit.", or straight to the point. Only text inside existing files changed; /reload is enough.
+- About 830 stock line endings vary by speaker: "...all the same.", "...and so do I.", "Keep it that way.", "...for a week.", "...don't tell X I said so." and "...and I'm glad of it." (Derak Nightfall: "The living have long memories, and the dead have longer.")
+
 ## 0.134.0 (2026-12-19): Hearthside Manners
 
 - About 1,680 more NPC lines vary their stock openers: "I know...", "You have...", "You came back..." (the welcome after a quest), "I hear you've been..." rumours ("Word on the dock is...", "The wind says..."), "I keep..." and the "Mind the..." warnings ("Step wide of de drying racks, mon."). Only text inside existing files changed; /reload is enough.

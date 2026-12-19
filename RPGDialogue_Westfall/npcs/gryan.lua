@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_prejlock1", when = { prejudiced = true }, text = "I saw what demon magic did to the Horde's own lands, and I fought the men it made in the Second War. Westfall has troubles enough without a demon-caller at my map table." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "I'll not pretend I can't tell what you are. Say what you need from the Militia, and keep that creature of yours outside the tower." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done right by Westfall more than once, and I've told the farmers so. I still don't care for what you carry, but I'll shake your hand." },
-    { id = "g_op_militia_admire", when = { opinion = { topic = "peoples_militia", stance = "admire" } }, text = "Word comes up the road that you've been speaking well of the Militia, even as far as Lakeshire. The farmers stand straighter for it, and so do I." },
+    { id = "g_op_militia_admire", when = { opinion = { topic = "peoples_militia", stance = "admire" } }, text = "Word comes up the road that you've been speaking well of the Militia, even as far as Lakeshire. The farmers stand straighter for it, and I'll own I do too." },
     { id = "g_op_tithe", when = { gossip = { topic = "westfall_tithe", stance = "militia" } }, text = "Saldean sent a cart of turnips up the hill this week instead of the city tithe, and he says it was your idea. I'll not refuse turnips, but you'll answer to the tax clerks." },
     { id = "g_op_bolvar_trust", when = { opinion = { topic = "bolvar", stance = "trusted" } }, text = "Here's the one who still trusts the Regent. I hope you're right, and I'd ask you to write and tell him so, because he'll not hear it from me." },
     { id = "g_hill", text = "Welcome to Sentinel Hill, such as it is. Find a spot out of the wind." },
@@ -326,7 +326,7 @@ P:NPC {
       lines = { { id = "ti_default", text = "Habit and pride, mostly, and some hope that somebody in the Keep reads the ledger and remembers us. I'd have stopped paying years ago, but I'm glad they haven't." } },
       choices = {
         { text = "That's a stubborn kind of loyalty.", next = "BACK", reply = "I'll own it gladly. Stubbornness is half of what's kept this hill standing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd have stopped paying years ago.", next = "BACK", reply = "Many have, and I don't blame them. But I mean to show the Keep that Westfall hasn't given up on the kingdom.", fx = { align = { order = -1 } } },
+        { text = "I'd have stopped paying years ago.", next = "BACK", reply = "I don't blame them. But I mean to show the Keep that Westfall hasn't given up on the kingdom.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -440,7 +440,7 @@ P:NPC {
       choices = {
         { text = "Both matter.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
         { text = "Then the farms come first.", next = "BACK", reply = "Good, because that's what I'm fighting for. Wiley can lose sleep for both of us.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Whatever's under Moonbrook matters more than any field.", next = "BACK", reply = "Perhaps, and Wiley would agree with you. But a farmer can't eat a secret.", fx = { align = { light = -1 } } },
+        { text = "Whatever's under Moonbrook matters more than any field.", next = "BACK", reply = "Wiley would agree with you. But a farmer can't eat a secret.", fx = { align = { light = -1 } } },
       },
     },
     masons = {
@@ -549,7 +549,7 @@ P:NPC {
       lines = { { id = "fh2_default", text = "Thieves, or watchers, or nobody. Help me clear it, and you can tell me its name when it's yours again." } },
       choices = {
         { text = "I will.", next = "BACK", reply = "Then let's go and clear it, and I'll be glad to hear its name. Welcome home, or nearly.", fx = { affinity = 2, align = { order = 1 }, standing = { sentinel_hill = 2 } } },
-        { text = "I left for a reason.", next = "BACK", reply = "Many did, and I don't blame them. But it's still yours, if you ever want it.", fx = { align = { order = -1 }, trait = { cautious = 1 } } },
+        { text = "I left for a reason.", next = "BACK", reply = "Plenty did. I don't blame them. But it's still yours, if you ever want it.", fx = { align = { order = -1 }, trait = { cautious = 1 } } },
       },
     },
 
@@ -685,7 +685,7 @@ P:NPC {
     kaldorei = {
       lines = { { id = "kaldorei_l", text = "Maybe they wouldn't, and I'd be glad to see a few of them on this hill if Darnassus is offering. Stormwind didn't abandon us, exactly; it just forgot to remember, which is worse." } },
       choices = {
-        { text = "Then the Alliance should remember for it.", next = "BACK", reply = "It should, and I'd thank Darnassus for any help it sends. We've stopped being proud.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then the Alliance should remember for it.", next = "BACK", reply = "I'd thank Darnassus for any help it sends. We've stopped being proud.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A kingdom that forgets doesn't deserve its provinces.", next = "BACK", reply = "Careful, friend, I'm still the king's man, whatever the kingdom's done. I'll not hear treason on my hill.", fx = { align = { order = -1 } } },
       },
     },
@@ -1039,7 +1039,7 @@ P:NPC {
       { id = "fv_2", text = "Look in on the Furlbrows and the Saldeans when you pass their farms. They're stubborn folk, and they'd never ask, but a friendly face does them more good than a sack of grain." },
     },
     friendship = {
-      { id = "fr_1", text = "Count you a friend? {name}, I'd put your name on the Militia's roll of honour if we had one. Every farmer on this hill counts you a friend, and so do I." },
+      { id = "fr_1", text = "Count you a friend? {name}, I'd put your name on the Militia's roll of honour if we had one. Every farmer on this hill counts you a friend, and I'm proud to be first among them." },
       { id = "fr_2", text = "Aye, a friend, and the best kind, the sort who stands on the wall at night when they could be sleeping somewhere warm. Westfall doesn't forget that, and neither will I." },
       { id = "fr_light", when = { alignment = { axis = "light", min = 40 } }, text = "A friend and a {g:brother|sister} in the Light, as the Silver Hand would have said it. I've not said that to anyone since I left the order, and I mean it." },
     },

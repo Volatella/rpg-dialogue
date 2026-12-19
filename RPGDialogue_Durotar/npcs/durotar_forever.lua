@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "kg_gornek2_l", text = "Not to my knives, but the scorpids take a few, and so do the Vile Familiars up in the coven cave. Gornek is hard because the valley is hard, and he'd rather send a recruit to Razor Hill bruised than bury one at the foot of the cliffs." } },
       choices = {
         { text = "A hard teacher is a kind one, in the end.", next = "BACK", reply = "The old ones say it so, and I've come round to it myself. Soft lessons don't keep anyone alive out here.", fx = { align = { order = 1 } } },
-        { text = "Recruits learn more from their own mistakes than his rules.", next = "BACK", reply = "Some do, and some don't get to make a second one. Still, I'll not pretend I listened to my own elders much.", fx = { align = { order = -1 } } },
+        { text = "Recruits learn more from their own mistakes than his rules.", next = "BACK", reply = "And some never get to make a second one. Still, I'll not pretend I listened to my own elders much.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1180,7 +1180,7 @@ P:NPC {
         { id = "f_default", text = "I found it in the scrub off the western road, torn up and too weak to stand, with whatever did it long gone. Most would have finished it, but I saw it bite at me with half its blood on the ground, and I knew it was worth keeping." },
       },
       choices = {
-        { text = "An injured creature deserves care.", next = "BACK", reply = "It does, and nobody's paying me for it, so don't go telling folk I'm soft.", fx = { align = { light = 1 } } },
+        { text = "An injured creature deserves care.", next = "BACK", reply = "Sure, sure. Nobody's paying me for it, so don't go telling folk I'm soft.", fx = { align = { light = 1 } } },
         { text = "An injured beast should be put down.", next = "BACK", reply = "Not this one. Get away from it.", fx = { align = { light = -1 } } },
         { text = "You should have ended its pain.", next = "mercy" },
         { text = "It's lucky you found it.", next = "BACK", fx = { affinity = 1 } },
@@ -1424,7 +1424,7 @@ P:NPC {
     },
     xforsaken = {
       lines = {
-        { id = "xf_default", text = "No, and I'm sorry for it, though your kind is a mystery to me. The Banshee Queen fights beside the Warchief, and that's enough for me to call you kin of the Horde." },
+        { id = "xf_default", text = "Nobody did, and I'm sorry for it, though your kind is a mystery to me. The Banshee Queen fights beside the Warchief, and that's enough for me to call you kin of the Horde." },
       },
       choices = {
         { text = "Then remember me when I fall again.", next = "BACK", fx = { affinity = 1 } },

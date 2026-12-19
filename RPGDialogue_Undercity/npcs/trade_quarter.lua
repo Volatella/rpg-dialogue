@@ -56,7 +56,7 @@ P:NPC {
     },
     d2_names = {
       lines = {
-        { id = "d2_names_1", text = "No, and I'll not give them any, because a thing with a name is a thing you'll miss. The rogues name the ones they buy, though, and one came back to tell me hers was called Duchess and had been very brave in a Scarlet cellar." },
+        { id = "d2_names_1", text = "Not a one, and I'll not give them any, because a thing with a name is a thing you'll miss. The rogues name the ones they buy, though, and one came back to tell me hers was called Duchess and had been very brave in a Scarlet cellar." },
       },
       choices = {
         { text = "Duchess the roach.", next = "BACK", reply = "Duchess the roach, and a braver lady than most I've sold to." },
@@ -176,7 +176,7 @@ P:NPC {
       lines = { { id = "ra_default", text = "All of us want that down here, if we're honest, and most of us aren't. The Dark Lady gave us our minds back, and I'd like to spend mine on something that doesn't hurt." } },
       choices = {
         { text = "The past is gone. You're right to leave it.", next = "BACK", reply = "Gone, aye, and I'm happy to let it lie. The roaches don't ask me about it, which is why I like them.", fx = { align = { light = -1 } } },
-        { text = "Hiding from it won't make it hurt less.", next = "BACK", reply = "Maybe not, but it hurts less down here among the roaches. I'll go back up when I'm ready, if I'm ever ready.", fx = { align = { light = 1 } } },
+        { text = "Hiding from it won't make it hurt less.", next = "BACK", reply = "It hurts less down here among the roaches, all the same. I'll go back up when I'm ready, if I'm ever ready.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -273,7 +273,7 @@ P:NPC {
     lz_be_cust = {
       lines = { { id = "lzbc_default", text = "A baroness from the Lordamere shore, who bought blue ribbon by the furlong and never once paid on time. I forgave her every debt, because she had the loveliest laugh in the Capital, and I've looked for her among the Forsaken ever since without much hope." } },
       choices = {
-        { text = "Perhaps she's still out there somewhere.", next = "BACK", reply = "Perhaps, and if she is, there's a ribbon under my counter with her name on it." },
+        { text = "Perhaps she's still out there somewhere.", next = "BACK", reply = "I like to think so, and if she is, there's a ribbon under my counter with her name on it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -400,7 +400,7 @@ P:NPC {
       },
     },
     troll = {
-      lines = { { id = "tr_default", text = "You are, and it's the finest advertisement I've ever had, so please stand near the table for a while. If anyone asks, tell them it's my Sen'jin blue, and that it's only available in very limited quantities." } },
+      lines = { { id = "tr_default", text = "That's the finest advertisement I've ever had, so please stand near the table for a while. If anyone asks, tell them it's my Sen'jin blue, and that it's only available in very limited quantities." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     purple = {
@@ -1076,7 +1076,7 @@ P:NPC {
       lines = { { id = "sm_default", text = "Not the tannery, but I miss bread, and wet grass, and my wife's hair. Funny, the things you find you've lost when you can't smell them anymore." } },
       choices = {
         { text = "Hold on to those memories, Arthur.", next = "BACK", reply = "I'll try, though they're getting thin. My wife's hair is the hardest to keep, and I'd not let go of it for anything.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Better not to dwell on what's gone.", next = "BACK", reply = "Maybe so, and that's what the Society tells us too. Still, I'll dwell a little, in the quiet.", fx = { align = { light = -1 } } },
+        { text = "Better not to dwell on what's gone.", next = "BACK", reply = "So the Society tells us. Still, I'll dwell a little, in the quiet.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1266,7 +1266,7 @@ P:NPC {
       lines = { { id = "ca_default", text = "I hate him with every stitch I've sewn since, and there have been a great many. I hope one day someone hangs him up in that riding coat, and I hope the seams hold." } },
       choices = {
         { text = "Hate him all you like, Bowen. He earned every stitch.", next = "BACK", reply = "Every stitch and more, and I've a riding coat picked out already. May the seams hold, as I said.", fx = { align = { light = -1 } } },
-        { text = "Hate won't mend anything, Bowen.", next = "BACK", reply = "No, but it gives me something to do with the needle. Mending is for those who still have something to mend.", fx = { align = { light = 1 } } },
+        { text = "Hate won't mend anything, Bowen.", next = "BACK", reply = "Mend? No. It gives me something to do with the needle. Mending is for those who still have something to mend.", fx = { align = { light = 1 } } },
       },
     },
     dead = {

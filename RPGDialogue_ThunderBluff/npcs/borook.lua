@@ -128,7 +128,7 @@ P:NPC {
     bluff_tauren = {
       big = true,
       lines = {
-        { id = "bt_default", text = "Some do, and dey tell me so, very politely. They say the Horde should mend what it has before it fights for what it lost, and Borook says a people who forget dey old home forget themselves too. Who be right, mon?" },
+        { id = "bt_default", text = "Plenty of dem mind, and dey tell me so, very politely. They say the Horde should mend what it has before it fights for what it lost, and Borook says a people who forget dey old home forget themselves too. Who be right, mon?" },
       },
       choices = {
         { text = "Your people's old home is worth fighting for.", next = "BACK", reply = "Ha, dat be what Borook wants to hear, mon. The Echo Isles still remember Darkspear feet, and one day they gonna feel them again.", fx = { align = { order = -1 } } },

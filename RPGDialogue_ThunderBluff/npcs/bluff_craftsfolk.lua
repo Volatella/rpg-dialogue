@@ -48,7 +48,7 @@ P:NPC {
       },
     },
     x7_steel = {
-      lines = { { id = "x7_steel_l", text = "We were not, and many of us still are not. The orcs taught us to dig and smelt, and Brek Stonehoof teaches mining now on the High Rise, but most of my iron still comes up the Gold Road from Durotar." } },
+      lines = { { id = "x7_steel_l", text = "True enough, and many of us still are not. The orcs taught us to dig and smelt, and Brek Stonehoof teaches mining now on the High Rise, but most of my iron still comes up the Gold Road from Durotar." } },
       choices = {
         { text = "Then the orcs keep your forge alive.", next = "x7_steel2" },
         { text = "I dig my own ore, as it happens.", next = "x7_steel2_g", when = { profession = "Mining" } },
@@ -160,7 +160,7 @@ P:NPC {
     },
     earn = {
       lines = {
-        { id = "earn_d", text = "It should, and it will be. I have made helms for braves who went on to do nothing with them, and I resolved long ago that the next ones would go to heads worth protecting." },
+        { id = "earn_d", text = "And so it will be. I have made helms for braves who went on to do nothing with them, and I resolved long ago that the next ones would go to heads worth protecting." },
       },
       choices = {
         { text = "Then I'll prove mine is worth the iron.", next = "BACK", fx = { trait = { brave = 1 } } },
@@ -275,7 +275,7 @@ P:NPC {
       big = true,
       lines = { { id = "el_default", text = "To my mind, the Earth Mother gave us the iron, so she must want it used. But I make my apprentices thank the ore before they melt it, all the same, because the old ways cost nothing to keep." } },
       choices = {
-        { text = "The old ways matter. Keep them.", next = "BACK", reply = "I will, and my apprentices will grumble about it as they always do. A little grumbling never hurt the old ways, so long as the thanks still get said.", fx = { align = { order = 1 } } },
+        { text = "The old ways matter. Keep them.", next = "BACK", reply = "Gladly. My apprentices will grumble about it as they always do. A little grumbling never hurt the old ways, so long as the thanks still get said.", fx = { align = { order = 1 } } },
         { text = "New skills keep the people strong. Let them change.", next = "BACK", reply = "Change, yes, but not forgetting, and those are different beasts. A smith who forgets where the iron came from soon forgets who he makes it for.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -365,7 +365,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? I can stitch and talk." },
-        { id = "h_again2", text = "Hides are patient, and so am I." },
+        { id = "h_again2", text = "Hides are patient, and a tanner learns to be." },
       },
       choices = {
         { text = "Where do your hides come from?", next = "hides" },
@@ -575,7 +575,7 @@ P:NPC {
       },
     },
     cat_name = {
-      lines = { { id = "cn_default", text = "Her hunter called her Dusk, and I've kept it, because it would be rude to change it while he might still come back. Kary Thunderhorn says he won't, and I know she's right, but I keep the name all the same." } },
+      lines = { { id = "cn_default", text = "Her hunter called her Dusk, and I've kept it, because it would be rude to change it while he might still come back. Kary Thunderhorn says he won't, and I know she's right, but I keep the name anyhow." } },
       choices = {
         { text = "What happened to her hunter?", next = "cat_hunter" },
         { text = "I'd like to talk about something else.", next = "BACK" },

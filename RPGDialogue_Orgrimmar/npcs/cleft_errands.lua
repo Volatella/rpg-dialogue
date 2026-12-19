@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "A quiet war is still a war.", next = "BACK", reply = "The kind I can stomach. Nobody gets a song, but nobody gets a grave either." },
-        { text = "The city should know what's below it.", next = "BACK", reply = "Maybe, but the city would panic, and panic is the Burning Blade's best friend." },
+        { text = "The city should know what's below it.", next = "BACK", reply = "Could be. Still, the city would panic, and panic is the Burning Blade's best friend." },
       },
     },
     x4_lock = {
@@ -138,7 +138,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll help. Peace is worth the quiet work.", next = "BACK", reply = "Keldran will be glad of the help. He's been carrying letters to the coast alone for longer than he'd admit.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The humans caged us. Let them believe what they like.", next = "BACK", reply = "They may, and they will, until the day we need them to believe otherwise. I'd rather plant the seed now.", fx = { align = { light = -1 } } },
+        { text = "The humans caged us. Let them believe what they like.", next = "BACK", reply = "Let them, until the day we need them to believe otherwise. I'd rather plant the seed now.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Drok.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
@@ -210,7 +210,7 @@ P:NPC {
       },
       choices = {
         { text = "Is it true the Blade gathers in Desolace?", next = "x4_deso2" },
-        { text = "Takata will need more than one warrior.", next = "BACK", reply = "He will, and Desolace swallows warriors faster than the Horde can send them." },
+        { text = "Takata will need more than one warrior.", next = "BACK", reply = "More than one? Desolace swallows warriors faster than the Horde can send them." },
         { text = "I'll leave Desolace to Takata.", next = "BACK" },
       },
     },

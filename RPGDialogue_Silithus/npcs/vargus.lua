@@ -104,7 +104,7 @@ P:NPC {
       choices = { { text = "Wise of you.", next = "BACK" } },
     },
     smith = {
-      lines = { { id = "sm_default", text = "Quench in oil, not water, out here; the water's too precious and the steel cools too fast in this heat anyway. And keep your hammer out of the sand, or you'll be filing grit off your work for a week." } },
+      lines = { { id = "sm_default", text = "Quench in oil, not water, out here; the water's too precious and the steel cools too fast in this heat anyway. And keep your hammer out of the sand, or you'll be filing grit off your work till your arms ache." } },
       choices = { { text = "Good advice.", next = "BACK", fx = { affinity = 1 } } },
     },
     father = {

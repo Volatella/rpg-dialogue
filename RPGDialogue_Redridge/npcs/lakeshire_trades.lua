@@ -36,7 +36,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my distance from the wounded.", next = "BACK", reply = "They'd be grateful, if they noticed at all. Most of them are too far gone to notice anything.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The wounded have bigger worries than me.", next = "BACK", reply = "You'd not be one of them if you'd seen their faces. Keep it out of sight all the same.", fx = { align = { light = -1 } } },
+        { text = "The wounded have bigger worries than me.", next = "BACK", reply = "You'd not be one of them if you'd seen their faces. Keep it out of sight, though.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Ariena?", next = "BACK" },
       },
     },
@@ -88,7 +88,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "No, and not because I doubt your courage, but because the Blackrock have archers on the walls and my birds won't fly low through that smoke. I'll set you down at the edge of it, and from there you'll walk, same as the Marshal's scouts." } },
+      lines = { { id = "xapala_default", text = "Not over Stonewatch, and not because I doubt your courage, but because the Blackrock have archers on the walls and my birds won't fly low through that smoke. I'll set you down at the edge of it, and from there you'll walk, same as the Marshal's scouts." } },
       choices = {
         { text = "Fair. Your birds and your rules come first.", next = "BACK", reply = "My birds, my rules, and I'm glad you understand. The edge of the smoke, then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then I'll find another way in, rules or not.", next = "BACK", reply = "Don't expect me to pick you up afterward. Good luck to you, truly.", fx = { align = { order = -1 } } },
@@ -151,7 +151,7 @@ P:NPC {
     a2 = {
       lines = { { id = "a2_default", text = "Magistrate Solomon writes them down and sends them to Stormwind, and Stormwind sends back nothing at all. I've flown the letters myself, so I know they arrive." } },
       choices = {
-        { text = "The magistrate is right to keep asking. The crown will answer.", next = "BACK", reply = "Maybe, and I'll keep flying the letters as long as he writes them. The gryphons know the way to the Keep better than I do by now.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "The magistrate is right to keep asking. The crown will answer.", next = "BACK", reply = "Let's hope. I'll keep flying the letters as long as he writes them. The gryphons know the way to the Keep better than I do by now.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Lakeshire should stop waiting and fight for itself.", next = "BACK", reply = "We are fighting, with what we have. It's just not enough, and we keep hoping someone notices.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -456,7 +456,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every shot sends the birds up and the deer running, so a hunter with a rifle gets one clean chance before the whole valley knows he's there. The good ones learn to shoot once and shoot true, and I teach that with every gun I sell." } },
       choices = {
         { text = "One clean shot is the hunter's duty. I respect that.", next = "BACK", reply = "I'll teach it no other way. A good rifle should be respected.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Fire as often as you like. The beasts will learn.", next = "BACK", reply = "They will, and they'll learn to run before you fire. One shot, friend, or none.", fx = { align = { honor = -1 } } },
+        { text = "Fire as often as you like. The beasts will learn.", next = "BACK", reply = "Oh, they'll learn. They'll learn to run before you fire. One shot, friend, or none.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

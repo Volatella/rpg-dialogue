@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_default", text = "Greetings, friend, and may the Earthmother walk with you. Speak gently here; the Sentinels are listening, and so am I." },
+    { id = "g_default", text = "Greetings, friend, and may the Earthmother walk with you. Speak gently here; the Sentinels are listening, and my own ears are not idle." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back to the border. The Earthmother keeps you, it seems." },
     { id = "g_helped", when = { questDone = TODO_QUEST("Spiritual Unrest") }, text = "The shrine is quieter since you went there. I sleep better for it, and so do the Sentinels." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The ghosts walk further from the shrine after dark. Stay near the fire, friend." },
@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I swore to the Earth Mother that I would help drive the corruption out, and the satyrs do not care whose banner flies over this land, so neither do I. Your Light, I think, burns as hot against them as any spirit's fire does." } },
       choices = {
         { text = "Then I'll fight beside you, whatever our banners say.", next = "BACK", reply = "The satyrs will meet both of us, friend, and the Earth Mother will smile. Banners mean little here.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "The Sentinels' trust must be earned. I'll respect it.", next = "BACK", reply = "It must, and I am glad you see it. Patience is the only road to their trust.", fx = { align = { order = 1 } } },
+        { text = "The Sentinels' trust must be earned. I'll respect it.", next = "BACK", reply = "I am glad you see it. Patience is the only road to their trust.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "When the world broke, they held on to their magic, and now it holds on to them, so they cannot rest. I pray over each one I free, and I write to the elders of Thunder Bluff about what I learn, though I am never sure they understand." } },
       choices = {
         { text = "They deserve to rest. I'll help free them.", next = "BACK", reply = "Then the Earth Mother will thank you, and the elders of Thunder Bluff will hear of it. They have lingered too long.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They made their choice. Let them linger.", next = "BACK", reply = "Perhaps they did, but they have suffered for it longer than anyone should. I will free them all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "They made their choice. Let them linger.", next = "BACK", reply = "Perhaps they did, but they have suffered for it longer than anyone should. I will free them, whatever they chose.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "That's a sad fate.", next = "BACK" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who hears the spirits! I did not think to meet one in my life, and I am glad of it, for the Sentinels do not hear them as you and I do." },
       },
       again = {
-        { id = "h_again", text = "The land does not hurry, and neither do I." },
+        { id = "h_again", text = "The land does not hurry; I learned my pace from it." },
         { id = "h_again2", text = "A guest learns to listen, friend, and I have had many moons of practice." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Go on. The fire is warm and the Sentinels are pretending not to listen." },
       },
@@ -235,7 +235,7 @@ P:NPC {
     trust = {
       big = true,
       lines = {
-        { id = "tr_default", text = "No, and I have never asked them to. I write to the elders of Thunder Bluff about everything I see here, and I let the Sentinels read every letter before it goes. That is why I am still welcome, friend: not trust, only nothing hidden." },
+        { id = "tr_default", text = "Not at all. I have never asked them to. I write to the elders of Thunder Bluff about everything I see here, and I let the Sentinels read every letter before it goes. That is why I am still welcome, friend: not trust, only nothing hidden." },
       },
       choices = {
         { text = "That's wiser than trust.", next = "BACK", fx = { affinity = 2, trait = { cautious = 1 } } },
@@ -268,7 +268,7 @@ P:NPC {
       choices = {
         { text = "Then I'll help you push.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 }, standing = { talrendis_point = 1 } } },
         { text = "They chose demons. They get no mercy from me.", next = "BACK", reply = "They chose, I know, and the trees have paid for their choice. I will not ask you for mercy.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "Even satyrs were elves once. I'd pity them.", next = "BACK", reply = "They were, and the elves remember it more painfully than anyone. Pity them, friend, and fight them all the same.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Even satyrs were elves once. I'd pity them.", next = "BACK", reply = "The elves remember it more painfully than anyone. Pity them, friend, and fight them all the same.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
       },
     },
     land_spirits = {
@@ -385,7 +385,7 @@ P:NPC {
       },
     },
     kin = {
-      lines = { { id = "ki_default", text = "She did, and she was right to. The land does not stop at Mulgore's edge, cousin, and a wound here is a wound to all of it, whether the elves wish our help or not." } },
+      lines = { { id = "ki_default", text = "She was right to. The land does not stop at Mulgore's edge, cousin, and a wound here is a wound to all of it, whether the elves wish our help or not." } },
       choices = {
         { text = "Then I'll help where I can.", next = "BACK", fx = { affinity = 2, standing = { talrendis_point = 1 } } },
         { text = "Let the elves heal their own land.", next = "BACK", fx = { affinity = -1, trait = { skeptical = 1 } } },
@@ -401,7 +401,7 @@ P:NPC {
     hnt_shared = {
       lines = { { id = "hsh_d", text = "Not here, friend, not in my lifetime, but I like to think so. I hunt the way my father taught me and the Sentinels hunt the way their mothers taught them, and when we pass each other on the deer trails we nod and say nothing, which is more peace than the bridge to Valormok has ever seen." } },
       choices = {
-        { text = "A nod on the trail is a start.", next = "BACK", reply = "I count each one. The Earth Mother is patient, and so am I.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A nod on the trail is a start.", next = "BACK", reply = "I count each one. The Earth Mother is patient, and she has taught me to wait.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A nod changes nothing while the war goes on.", next = "BACK", reply = "Perhaps not for the war, but it changes something for me. That is enough to keep nodding.", fx = { align = { honor = -1 } } },
       },
     },
@@ -596,7 +596,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The wild hippogryphs of Azshara are hunted by the satyrs and the naga both, and my birds remember it. Your {pet} hasn't so much as twitched at them. Bring it round more often, and they'll come to think of it as one of the flock." },
       },
       choices = {
-        { text = "A well-trained beast keeps the peace. That's a hunter's duty.", next = "BACK", reply = "My birds will thank you for it. The last hunter's cat had them shrieking for a week.", fx = { align = { order = 1 } } },
+        { text = "A well-trained beast keeps the peace. That's a hunter's duty.", next = "BACK", reply = "My birds will thank you for it. The last hunter's cat had them shrieking until the moon turned.", fx = { align = { order = 1 } } },
         { text = "My beast does as it likes. It's not one of your birds.", next = "BACK", reply = "Then keep it well away from my roost, please. My birds have enough to fear.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -606,7 +606,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Call it superstition if you like. Things move on the water after dark that I would rather not see, my birds feel them before I do, and I have kept these hippogryphs alive by listening to them." } },
       choices = {
         { text = "Your birds know best. I'd trust them too.", next = "BACK", reply = "Then we agree, and they would be glad of it. They have kept me alive many times.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Fear of the dark is no way to live.", next = "BACK", reply = "Perhaps, but it is a good way to stay alive here. The dark on this coast is not empty.", fx = { align = { order = -1 } } },
+        { text = "Fear of the dark is no way to live.", next = "BACK", reply = "It is a good way to stay alive here, though. The dark on this coast is not empty.", fx = { align = { order = -1 } } },
         { text = "I'll fly by day, then.", next = "BACK" },
       },
     },
@@ -645,7 +645,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Poorly. They will not eat the grass past the ridge, and one of them sickened after drinking from the stream below the Legashi camp. I keep them on water carried up from the sea, and I ask Elune each night to make the Sentinels' work go quicker." } },
       choices = {
         { text = "Drive the satyrs back and the land will mend. That's our work.", next = "BACK", reply = "Then your help is welcome. The land remembers who healed it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Move the roost somewhere safer. The beasts come first.", next = "BACK", reply = "Perhaps, but where? Azshara is wounded everywhere. I will stay and carry the water.", fx = { align = { honor = -1 } } },
+        { text = "Move the roost somewhere safer. The beasts come first.", next = "BACK", reply = "And move it where? Azshara is wounded everywhere. I will stay and carry the water.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
     },

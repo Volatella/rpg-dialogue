@@ -140,7 +140,7 @@ P:NPC {
       },
       choices = {
         { text = "Ratchet's goblins aren't the Venture Company. You're right.", next = "BACK", reply = "Finally, someone who sees it, because half the bluff lumps them all together. A Ratchet goblin will cheat you on the price, but at least he won't cut down your trees.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A goblin is a goblin. Their coin all flows the same way.", next = "BACK", reply = "Perhaps, and I count my change twice with every one of them. But a trader who cheats me is not the same as a company that crushed my son's leg.", fx = { align = { light = -1 } } },
+        { text = "A goblin is a goblin. Their coin all flows the same way.", next = "BACK", reply = "I count my change twice with every one of them, it's true. But a trader who cheats me is not the same as a company that crushed my son's leg.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -387,7 +387,7 @@ P:NPC {
     grievance = {
       { id = "gv1", text = "You've a way of standing at my stall like you own the meat and I'm only keeping it for you. I don't care for it, and I don't care for you." },
       { id = "gv_tone_p", when = { grudge = "tone", tone = "polite" }, text = "Every word out of you comes wrapped up like a gift from the Orgrimmar market, and none of it means anything. Speak straight, or don't speak at all." },
-      { id = "gv_values", when = { grudge = "values" }, text = "You'd take three kodo where one would feed you and leave the rest for the vultures. The plains remember who's greedy, and so do I." },
+      { id = "gv_values", when = { grudge = "values" }, text = "You'd take three kodo where one would feed you and leave the rest for the vultures. The plains remember who's greedy, and I'm no quicker to forget." },
       { id = "gv_enemy", when = { grudge = "enemy" }, text = "You're Alliance, up on Thunder Bluff, haggling at my stall like nothing's wrong with that. The High Chieftain may be patient, but I'm only a butcher." },
     },
     amends = {

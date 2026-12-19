@@ -533,7 +533,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else, Mon'ye.", next = "BACK" } },
     },
     witch = {
-      lines = { { id = "wi_default", text = "Some did, and one old witch doctor told Mon'ye the loa would sour my weaving for selling a sacred thing. I asked Bwonsamdi myself, by way of a very long night and a very strong drink, and he didn't seem to mind, so here I be." } },
+      lines = { { id = "wi_default", text = "A few minded. One old witch doctor told Mon'ye the loa would sour my weaving for selling a sacred thing. I asked Bwonsamdi myself, by way of a very long night and a very strong drink, and he didn't seem to mind, so here I be." } },
       choices = {
         { text = "Sacred things shouldn't be sold.", next = "BACK", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "A gift unused is a gift wasted.", next = "BACK", fx = { affinity = 1, align = { honor = -1 } } },

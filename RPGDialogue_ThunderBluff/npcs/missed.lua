@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Trade makes the tribes strong. You're right.", next = "BACK", reply = "Ha! Sold, to you, friend. Gullem will be pleased.", fx = { align = { order = -1 } } },
-        { text = "The old ways fed us long before markets.", next = "BACK", reply = "They did, and I honour them, though I still like the auctions.", fx = { align = { order = 1 } } },
+        { text = "The old ways fed us long before markets.", next = "BACK", reply = "Long before, and I honour them for it, though I still like the auctions.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

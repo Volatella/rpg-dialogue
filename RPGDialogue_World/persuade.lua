@@ -187,7 +187,7 @@ own("Troll") { id = "trolls", subzone = { "Sen'jin Village", "Echo Isles", "Dark
 
 own("Tauren") { id = "tauren", zone = { "Thunder Bluff", "Mulgore" },
   admire = {
-    success = { { id = "s1", text = "Your words are gentle as spring rain. The Earth Mother smiles on kindness, and so do I." } },
+    success = { { id = "s1", text = "Your words are gentle as spring rain. The Earth Mother smiles on kindness, and I find myself smiling too." } },
     fail = { { id = "f1", text = "Words that come too easily blow away just as easily, young one." } },
   },
   taunt = {
@@ -1132,7 +1132,7 @@ P:Generic { id = "fondness", topics = {
     { id = "rg_orc", when = { race = "Orc", ["not"] = { npcRace = "Orc" } }, text = "I think you're proof of what your people can be now the old fury's gone out of them, and I'd say so to anyone." },
     { id = "rg_troll", when = { race = "Troll" }, text = "I think you laugh more than anyone I've met, and you mean it every time. The world could use more of that." },
     { id = "rg_tauren", when = { race = "Tauren" }, text = "I think you're the gentlest soul I've ever met who could also knock a door down with your head." },
-    { id = "rg_scourge", when = { race = "Scourge" }, text = "I think there's more of the living left in you than you'd ever admit, {name}, and I'm glad of it." },
+    { id = "rg_scourge", when = { race = "Scourge" }, text = "I think there's more of the living left in you than you'd ever admit, {name}, and that pleases me more than I'd have guessed." },
     { id = "rg_war", when = { class = "WARRIOR" }, text = "I think you're the one I'd want at the front when it all goes wrong, and I'd sleep easier knowing you were there." },
     { id = "rg_pal", when = { class = "PALADIN" }, text = "I think you wear the Light well. Some of your order make it look heavy, but on you it looks as if it belongs." },
     { id = "rg_hun", when = { class = "HUNTER" }, text = "I think anyone that beast of yours trusts must be worth trusting. Animals aren't fooled the way people are." },
@@ -1244,7 +1244,7 @@ P:Generic { id = "fondness", topics = {
     { id = "wy1", text = "Everything, some nights. The war that never quite ends, the things in the dark, whether my work's worth anything." },
     { id = "wy2", text = "I worry I'm getting old in a world that has no patience for old folk. That's the truth of it." },
     { id = "wy3", text = "I worry about the people I've lost touch with. You never know which letter was the last one." },
-    { id = "wy4", text = "Money, mostly, if I'm honest. It's not noble, but it keeps a body awake all the same." },
+    { id = "wy4", text = "Money, mostly, if I'm honest. It's not noble, but it keeps a body awake just as well." },
     { id = "wy5", text = "I worry about you lot, out there. I see faces come through here and some of them never come back." },
     { id = "wy_h", when = { faction = "Horde" }, text = "I worry the peace won't last. We've built so much since the camps, and it all hangs on so little." },
     { id = "wy_a", when = { faction = "Alliance" }, text = "The kingdom's coming apart while the nobles bicker, that's what. The king's a boy, and the court's full of wolves." },
@@ -1411,7 +1411,7 @@ P:Pool { id = "fondness_guard", role = "guard", askOnly = true, topics = {
   confide = {
     { id = "c1", text = "Between you and me, we're stretched thinner than anyone admits. Half the watch hasn't slept properly in weeks." },
     { id = "c2", text = "Stand at a gate long enough and the whole town walks past you talking. You'd be surprised what sticks." },
-    { id = "c3", text = "The captain tells us less than he ought to, but the watch talks among itself all the same." },
+    { id = "c3", text = "The captain tells us less than he ought to, but the watch talks among itself regardless." },
   },
   trust = {
     { id = "t1", text = "Trust the watch, mostly. Not all of us, mind, but the ones who've been at it longest. We know this place." },
@@ -1998,7 +1998,7 @@ cityFondness("orgrimmar", "Orgrimmar", -20, function() return {
   },
   hopes = {
     { id = "h_org1", text = "I want the Horde to grow strong enough that no one ever thinks to chain us again, and wise enough not to need war." },
-    { id = "h_org2", text = "That I live to see the Horde known for its honour instead of its old crimes. Thrall believes it can be, and so do I." },
+    { id = "h_org2", text = "That I live to see the Horde known for its honour instead of its old crimes. Thrall believes it can be, and I believe him." },
   },
   favor = {
     { id = "f_org1", text = "Fight well, and tell me of it after. That is all an old warrior asks of a younger one." },
@@ -2184,7 +2184,7 @@ cityFondness("darnassus", "Darnassus", -20, function() return {
   regard = {
     { id = "r_dn1", text = "Elune's light is gentle on you, {name}, and I find I trust it. That is not something I say lightly." },
     { id = "r_dn2", text = "You are young, as nearly everyone seems young to me, but you carry yourself with a patience I respect." },
-    { id = "r_dn3", text = "I have watched you among the trees, and you walk softly. The forest notices such things, and so do I." },
+    { id = "r_dn3", text = "I have watched you among the trees, and you walk softly. The forest notices such things, and I have learned to notice with it." },
   },
   confide = {
     { id = "c_dn1", text = "Teldrassil is not so quiet as it seems from below, and I have listened to its whispers for many years." },

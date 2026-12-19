@@ -103,7 +103,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "I believe it does, though the Church has been slow to say so. Our priests in Northshire bless the harvest every autumn, and I've never understood why we don't bless the woods that feed half of Elwynn." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I believe it does, though the Church has been slow to say so. Your {pet} has been very patient with the incense, I notice. Bring it to the steps whenever you like; the children would be glad of it." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I believe it does, though the Church has been slow to say so. Your {pet} has been very patient with the incense, I notice. Bring it to the steps whenever you like; the children would be delighted." },
       },
       choices = {
         { text = "The wild has its own holiness, Archbishop.", next = "BACK", reply = "I'll say so in the next sermon, though I'll expect some letters about it.", fx = { align = { light = 1 } } },
@@ -325,7 +325,7 @@ P:NPC {
       lines = { { id = "cr2_default", text = "Very well. I'll stop pretending not to know. I won't close the doors; that isn't who we are. But no one goes down those stairs again without praying with me first." } },
       choices = {
         { text = "That's something.", next = "BACK", reply = "It's a beginning, and a small one. I'll pray it's enough.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "It isn't enough.", next = "BACK", reply = "It isn't, and I know it. But it's what I can do without becoming what I fear.", fx = { align = { light = -1 }, affinity = -1, trait = { stern = 1 } } },
+        { text = "It isn't enough.", next = "BACK", reply = "I know it isn't. But it's what I can do without becoming what I fear.", fx = { align = { light = -1 }, affinity = -1, trait = { stern = 1 } } },
       },
     },
     crusade_harm = {
@@ -366,7 +366,7 @@ P:NPC {
       lines = { { id = "sw_default", text = "About the need? Perhaps not, but about how much of herself to pay for it, yes, and that's all I'd ask of you. Count what it costs, every time, and if you ever stop counting, come and see me." } },
       choices = {
         { text = "I'll keep count.", next = "BACK", reply = "Thank you. That's all I ask.", fx = { affinity = 2, align = { light = 1 }, trait = { cautious = 1 } } },
-        { text = "Some costs are worth paying.", next = "BACK", reply = "Some are, and only you can know which. I'll pray you choose well.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Some costs are worth paying.", next = "BACK", reply = "Only you can know which ones, child. I'll pray you choose well.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
       },
     },
     lordaeron = {
@@ -651,7 +651,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "If they could talk, I'd buy every wolf in the forest a pint. Ye're the only one who's offered tae ask them, so I'll take it, though I'll keep prayin' all the same." } },
+      lines = { { id = "xdruid_default", text = "If they could talk, I'd buy every wolf in the forest a pint. Ye're the only one who's offered tae ask them, so I'll take it, though I'll keep prayin' for all that." } },
       choices = {
         { text = "I'll ask every creature in Elwynn until one of them answers.", next = "BACK", reply = "Thank ye, friend. If one o' them answers, I'll buy it that pint.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Henze chose his danger. The forest owes him nothing.", next = "BACK", reply = "Maybe no', but I owe him, an' I'll keep askin'. That's what friends do.", fx = { align = { honor = -1 } } },
@@ -1506,7 +1506,7 @@ P:NPC {
 
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back, friend. Kneel beside me if you wish; the altar is warmer with you here." },
-    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, I see. The Light will teach anyone who asks, so I shall teach you, but I'll not pretend to be glad of it." },
+    { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Back again, I see. The Light will teach anyone who asks, so I shall teach you, but I'll not pretend it pleases me." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "Kneel if you like. The altar doesn't mind company." },
     { id = "g_other", when = { ["not"] = { class = "PRIEST" } }, text = "The Light is patient with everyone, friend. Even me." },
   },
@@ -1545,7 +1545,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "In the first light through the east window, yes, as if the stone were holding its breath. Perhaps your spirits would call that something else." } },
       choices = {
         { text = "Call it holy, Brother. The name matters less than the reverence.", next = "BACK", reply = "A generous way to put it, and I'll pray on it. Thank you.", fx = { align = { light = 1 } } },
-        { text = "Stone is stone. Only the Light makes it holy.", next = "BACK", reply = "Perhaps, but the stone holds the Light very well. I'll keep watching the window.", fx = { align = { light = -1 } } },
+        { text = "Stone is stone. Only the Light makes it holy.", next = "BACK", reply = "So the scholars say. Yet the stone holds the Light very well. I'll keep watching the window.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1574,7 +1574,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Not watching so much as waiting, I think, the way it waits for everyone who comes near it. You'd be surprised how many of Shaw's people kneel here at dawn, when they think nobody's looking." } },
       choices = {
         { text = "Then I'll kneel openly, because I've nothing to hide from the Light.", next = "BACK", reply = "Good. That's how the Light likes it, though it'll wait for the others.", fx = { align = { light = 1 } } },
-        { text = "I'll keep my own counsel, Brother, and the Light can wait.", next = "BACK", reply = "It will, and very patiently. It's waited for Shaw's people for years.", fx = { align = { light = -1 } } },
+        { text = "I'll keep my own counsel, Brother, and the Light can wait.", next = "BACK", reply = "Oh, very patiently. It's waited for Shaw's people for years.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1613,7 +1613,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Some do, and they're the quiet ones, who kneel a long while and say nothing aloud. The loud ones I worry about, because a paladin who never kneels starts to believe the Light belongs to him." } },
+      lines = { { id = "xapala_default", text = "The quiet ones do, the ones who kneel a long while and say nothing aloud. The loud ones I worry about, because a paladin who never kneels starts to believe the Light belongs to him." } },
       choices = {
         { text = "The Light belongs to no one. I'm only its servant.", next = "BACK", reply = "Kneel well, then, and long. I'd hope for nothing less.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light chose me, Brother. I've earned the right to wield it.", next = "BACK", reply = "The loud ones say the same, and I worry for them. Kneel a little, anyway.", fx = { align = { light = -1 } } },
@@ -1880,7 +1880,7 @@ P:NPC {
         { text = "Respect the spirits as they are, Brother, and they'll respect you.", next = "BACK", reply = "Well said! I'll try to remember that the next time I pester one with questions.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Spirits can be bargained with, Brother, like anything else.", next = "BACK", reply = "Bargained with? I'd sooner ask than haggle, but I suppose you know them better.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "They do, Brother, and so should we. Faith can be joyful.", next = "BACK", reply = "That gives me heart. A little joy wouldn't hurt this Cathedral.", fx = { align = { light = 1 } } },
-        { text = "Spirits are wild things. Better to keep your faith quiet.", next = "BACK", reply = "Perhaps, but I'd like to hear one laugh before I die. Brother Joshua says I'm hopeless.", fx = { align = { light = -1 } } },
+        { text = "Spirits are wild things. Better to keep your faith quiet.", next = "BACK", reply = "Maybe so! Still, I'd like to hear one laugh before I die. Brother Joshua says I'm hopeless.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2121,7 +2121,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Kel'Thuzad was one of theirs, and he walked out of the Violet Citadel with his books and turned Lordaeron into a graveyard. The Kirin Tor have spent years saying it wasn't their fault, and the dead have spent the same years walking." } },
       choices = {
-        { text = "Dalaran should be held to account for what it bred.", next = "BACK", reply = "It should, and it never will, because the Kirin Tor still wear their violet like a halo. One day.", fx = { align = { order = 1 } } },
+        { text = "Dalaran should be held to account for what it bred.", next = "BACK", reply = "It never will, because the Kirin Tor still wear their violet like a halo. One day.", fx = { align = { order = 1 } } },
         { text = "One traitor's crimes belong to him alone, not to Dalaran.", next = "BACK", reply = "So say the Kirin Tor, every one of them. I've heard it before.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2178,7 +2178,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "The Crusade has seen what the plague does to beasts and green things in the north, and I'd know whether your craft can burn it out or only soothe it." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You reek of the Burning Legion's craft, and you dare to stand in this Cathedral? Speak quickly." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A demon-caller, in the Cathedral of Light, without shame. In Tyr's Hand they'd have you in chains by now, and I'd have held the key." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've returned, and still I've had no cause to call the guard. The Crusade's eyes remain on you all the same." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "You've returned, and still I've had no cause to call the guard. Even so, the Crusade's eyes remain on you." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "The orcs who butchered Lordaeron's villages spoke to spirits too, and the Crusade has a long memory for such things." },
       },
       again = { { id = "h_again", text = "Quickly, friend. The dead don't wait for questions." } },
@@ -2248,7 +2248,7 @@ P:NPC {
       lines = { { id = "t_default", text = "Tyrosus left because the work got hard. The Dawn asks politely and hopes, but the Crusade doesn't hope; it acts, and you can tell him that next time." } },
       choices = {
         { text = "He'd say you've lost your way.", next = "BACK", reply = "He'd say it, and he'd be wrong. Tell him I said so.", fx = { affinity = -2, align = { light = 1 } } },
-        { text = "Acting beats hoping, and the Dawn could learn from you.", next = "BACK", reply = "They could, and they won't. Tell Tyrosus that, if you see him.", fx = { align = { light = -1 } } },
+        { text = "Acting beats hoping, and the Dawn could learn from you.", next = "BACK", reply = "They won't, more's the pity. Tell Tyrosus that, if you see him.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

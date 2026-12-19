@@ -149,7 +149,7 @@ P:NPC {
     },
     x_mg = {
       lines = {
-        { id = "xm1", text = "Now and then, and they look at the Temple as if it might bite them. I sell them their powders without a word, because Elune turns no one from her light, whatever they did at the Well long ago." },
+        { id = "xm1", text = "Now and then. They look at the Temple as if it might bite them. I sell them their powders without a word, because Elune turns no one from her light, whatever they did at the Well long ago." },
       },
       choices = {
         { text = "That is generous. Something else.", next = "BACK" },
@@ -326,7 +326,7 @@ P:NPC {
     },
     x_dr = {
       lines = {
-        { id = "xd1", text = "I would, and the Enclave druids know it, so they change shape on stone where I cannot follow them. A cat's print that suddenly becomes an elf's is a very poor joke to play on a tracker." },
+        { id = "xd1", text = "Every step. The Enclave druids know it, so they change shape on stone where I cannot follow them. A cat's print that suddenly becomes an elf's is a very poor joke to play on a tracker." },
       },
       choices = {
         { text = "I'll try to be kinder. Something else.", next = "BACK" },
@@ -576,7 +576,7 @@ P:NPC {
     },
     x5_my = {
       lines = {
-        { id = "x5_my_default", text = "I did, and I apologise, though only a little. It is a dwarven clasp with a sliding catch, and I have only seen two of them, and the other belonged to a dwarf in Auberdine who would not let me near it." },
+        { id = "x5_my_default", text = "Guilty, and I apologise, though only a little. It is a dwarven clasp with a sliding catch, and I have only seen two of them, and the other belonged to a dwarf in Auberdine who would not let me near it." },
       },
       choices = {
         { text = "You could have just asked to see it.", next = "x5_my2" },
@@ -642,7 +642,7 @@ P:NPC {
     },
     x_who2 = {
       lines = {
-        { id = "xw2", text = "No, but Stormwind locks are lazy, and the sailor was right about that much. Darnassus has almost none, which is why I am bored, and dwarven locks are honest work, which is why I respect them." },
+        { id = "xw2", text = "She left long ago. Stormwind locks are lazy, and the sailor was right about that much. Darnassus has almost none, which is why I am bored, and dwarven locks are honest work, which is why I respect them." },
       },
       choices = {
         { text = "And the sailor?", next = "x_who3" },
@@ -762,7 +762,7 @@ P:NPC {
     },
     x5_cook2 = {
       lines = {
-        { id = "x5_cook2_default", text = "A small, careful one, deep in the wood, and only because a Sentinel cannot fight on cold porridge. I have never let a spark escape in all my years, and I mean to keep it that way." },
+        { id = "x5_cook2_default", text = "A small, careful one, deep in the wood, and only because a Sentinel cannot fight on cold porridge. I have never let a spark escape in all my years, and I don't intend to start." },
       },
       choices = {
         { text = "A warrior needs a hot meal. The druids are right to allow it.", next = "BACK", reply = "So I tell them every time they sniff.", fx = { align = { order = -1 } } },
@@ -827,7 +827,7 @@ P:NPC {
     },
     x_food3 = {
       lines = {
-        { id = "xf3", text = "She is, and she writes to me that the orcs have made the bread taste of smoke. I send her flour every season, and she sends back the names of the Sentinels who ate it, so I know they were fed." },
+        { id = "xf3", text = "Still there, yes. She writes to me that the orcs have made the bread taste of smoke. I send her flour every season, and she sends back the names of the Sentinels who ate it, so I know they were fed." },
       },
       choices = {
         { text = "That is a kind thing to do. Something else.", next = "BACK" },
@@ -1057,7 +1057,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Huntress Skymane, of the Sentinels. Ravenoak and I ride the city's paths in turn, so that no stretch of walkway goes long without eyes upon it." } },
       again = { { id = "h_again_x", text = "She's listening too, so mind your manners." },
         { id = "h_again", text = "Something more? Say it plainly, for my saber grows restless when I stand still." },
-        { id = "h_again2", text = "Is there more, {class}? The trees are listening, and so am I." },
+        { id = "h_again2", text = "Is there more, {class}? The trees are listening, and I'm listening with them." },
       },
       choices = {
         { text = "The Sentinels guard Teldrassil well.", next = "BACK", reply = "We try, and my saber tries harder than I do.", fx = { align = { order = 1 } } },
@@ -1075,7 +1075,7 @@ P:NPC {
     },
     saber = {
       lines = {
-        { id = "s_hunter", when = { class = "HUNTER" }, text = "She is, and you have an eye for it, hunter. I raised her from a cub, and she has carried me through things that I would not have ridden into on any other back." },
+        { id = "s_hunter", when = { class = "HUNTER" }, text = "Isn't she? You have an eye for it, hunter. I raised her from a cub, and she has carried me through things that I would not have ridden into on any other back." },
         { id = "s_default", text = "She is the finest in the city, though every huntress will tell you the same of her own. I raised her from a cub, and we have not been parted for a day since." },
       },
       choices = {
@@ -1594,7 +1594,7 @@ P:NPC {
         { id = "x5_ask2_default", text = "Then go, or go again, and look at what they eat and drink, because a whole tribe does not turn savage overnight without a cause. The Sentinels at Auberdine will tell you more, if you say Dalia sent you." },
       },
       choices = {
-        { text = "Furbolgs were our allies. They deserve our help.", next = "BACK", reply = "They were, and some of them may yet be saved. Thank you for seeing it.", fx = { align = { light = 1 } } },
+        { text = "Furbolgs were our allies. They deserve our help.", next = "BACK", reply = "Allies once, and some of them may yet be saved. Thank you for seeing it.", fx = { align = { light = 1 } } },
         { text = "A mad tribe is a danger. Put them down.", next = "BACK", reply = "If it comes to that, it will, but I'll not give the order before I know why.", fx = { align = { light = -1 } } },
         { text = "I'll look into it. Anything else?", next = "BACK" },
       },
@@ -1656,7 +1656,7 @@ P:NPC {
       choices = { { text = "May they all be quiet. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     thin = {
-      lines = { { id = "tn_default", text = "We are, and I will not insult you by pretending otherwise. We lost many on Hyjal, our druids are only lately woken from the Dream, and our borders now run from Darkshore to the edge of the Barrens." } },
+      lines = { { id = "tn_default", text = "Thinner than I would like. I will not insult you by pretending otherwise. We lost many on Hyjal, our druids are only lately woken from the Dream, and our borders now run from Darkshore to the edge of the Barrens." } },
       choices = { { text = "The Alliance stands with you. Something else.", next = "BACK", reply = "So we are told, and so I have begun to see. It is strange to us, after so long alone, but it is not unwelcome." } },
     },
     serve = {
@@ -1675,7 +1675,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you miss the front?", next = "w_post2" },
-        { text = "A Temple door is no small charge.", next = "BACK", reply = "No, and I keep it as I kept the line. The High Priestess does not hand out small charges." },
+        { text = "A Temple door is no small charge.", next = "BACK", reply = "I keep it as I kept the line. The High Priestess does not hand out small charges." },
       },
     },
     w_post2 = {

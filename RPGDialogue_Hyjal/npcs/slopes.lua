@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "Cut them out. The mountain comes first.", next = "BACK", reply = "Good. Gloves are on the stump by the path, and don't hesitate when the thorns start to twist, because they won't.", fx = { align = { light = -1 } } },
-        { text = "Even weeds deserve a chance at healing.", next = "BACK", reply = "They might, and in a gentler season I'd agree with you, but the mountain hasn't got that many seasons left to spare on mercy for brambles.", fx = { align = { light = 1 } } },
+        { text = "Even weeds deserve a chance at healing.", next = "BACK", reply = "In a gentler season I'd agree with you, but the mountain hasn't got that many seasons left to spare on mercy for brambles.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -399,7 +399,7 @@ P:NPC {
       },
       choices = {
         { text = "Does anyone even read them?", next = "x4_notes2" },
-        { text = "The Kirin Tor have their own troubles.", next = "BACK", reply = "They do, and my notes are not among them. Still, someone ought to write down what this mountain remembers, whether anyone reads it or not." },
+        { text = "The Kirin Tor have their own troubles.", next = "BACK", reply = "My notes are not among them. Still, someone ought to write down what this mountain remembers, whether anyone reads it or not." },
         { text = "I'll let you get back to writing. Something else.", next = "BACK" },
       },
     },

@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I want an answer, and I've stopped being sure that's the same thing. Haggard, who ran the Guard back then, thought justice would let us both sleep, but whoever did it is long gone, and I still don't sleep." } },
       choices = {
         { text = "Then I'll find you the truth and face whoever it names.", next = "BACK", reply = "Do that, and I'll know whether I've been right all these years or just stubborn. Either way, I'll owe you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some truths are better left buried, Smitts.", next = "BACK", reply = "Maybe, but they've been buried long enough and I still don't sleep. I'd rather know, whatever it costs me.", fx = { align = { honor = -1 } } },
+        { text = "Some truths are better left buried, Smitts.", next = "BACK", reply = "They've been buried long enough and I still don't sleep. I'd rather know, whatever it costs me.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Smitts?", next = "BACK" },
       },
     },

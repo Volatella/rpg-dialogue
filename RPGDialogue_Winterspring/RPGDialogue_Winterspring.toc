@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Winterspring |cff8a8a8a1.50.0|r
+## Title: RPG Dialogue: Winterspring |cff8a8a8a1.51.0|r
 ## Notes: Everlook, the Cartel's frozen trading post: a bug-shy innkeeper, a goblin building a mechanical yeti, the Argent Dawn's man in the snow. Out at the hot springs, a dwarf watching the furbolgs go bad.
 ## Author: RPG Dialogue
-## Version: 1.50.0
+## Version: 1.51.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.winterspring

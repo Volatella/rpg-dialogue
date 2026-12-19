@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "Freewind should keep a watch on the Downs from now on.", next = "BACK", reply = "Wisely said, and I will send riders to watch the south, because a lich does not leave a place without leaving something behind.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let the quilboar deal with what's left. It's their mess.", next = "BACK", reply = "Perhaps, but the quilboar have never once kept a mess at home. The Coldbringer's plague came halfway to Camp Taurajo before anyone noticed it, and I will not be caught that way again.", fx = { align = { order = -1 } } },
+        { text = "Let the quilboar deal with what's left. It's their mess.", next = "BACK", reply = "Their mess, maybe. The quilboar have never once kept a mess at home, though. The Coldbringer's plague came halfway to Camp Taurajo before anyone noticed it, and I will not be caught that way again.", fx = { align = { order = -1 } } },
         { text = "How did the Scourge reach the quilboar at all?", next = "xcl_rfd2" },
       },
     },
@@ -394,7 +394,7 @@ P:NPC {
         { id = "xt_grim", when = { origin = "tauren_grimtotem_born" }, text = "You were born among them; I can see it in how you stiffen when their name is spoken. I will not hold your birth against you, but I will watch you as I watch them, until you give me reason to stop." },
       },
       choices = {
-        { text = "Some of them could still come home.", next = "BACK", reply = "Some might, and I would welcome them with open arms, though I fear Arnak's road has taken most of them too far.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Some of them could still come home.", next = "BACK", reply = "I would welcome them with open arms, though I fear Arnak's road has taken most of them too far.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "They chose their road. Let them walk it to the end.", next = "BACK", reply = "Then let them walk it, and let the Earth Mother judge them at the end, because I cannot.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else, Cliffwatcher?", next = "BACK" },
       },
@@ -630,7 +630,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll look. Knowledge serves us all.", next = "BACK", reply = "The Earth Mother smiles on a curious heart. I will write down whatever you tell me, with your name beside it, if you like.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Some questions are better left unasked, Rau.", next = "BACK", reply = "Perhaps, but I have never been good at leaving questions alone. My mother says I asked the lift operator why the rope was brown before I could walk.", fx = { align = { light = 1 } } },
+        { text = "Some questions are better left unasked, Rau.", next = "BACK", reply = "Probably. I have never been good at leaving questions alone. My mother says I asked the lift operator why the rope was brown before I could walk.", fx = { align = { light = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -850,7 +850,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Does {pet} sniff at the canyon nests when you pass? I'd trust its nose over any map I bought in Thunder Bluff." },
       },
       choices = {
-        { text = "Some eggs should stay in their nests, Hagar.", next = "BACK", reply = "Perhaps, but if no one watches the nest, the Galak or the goblins will, and I trust them less than myself.", fx = { align = { honor = 1 } } },
+        { text = "Some eggs should stay in their nests, Hagar.", next = "BACK", reply = "The spirits might agree. Even so, if no one watches the nest, the Galak or the goblins will, and I trust them less than myself.", fx = { align = { honor = 1 } } },
         { text = "Find it before the Galak do, whatever hatches.", next = "BACK", reply = "My worry exactly, and if you find it first, I will be glad, whatever it turns out to be.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -904,7 +904,7 @@ P:NPC {
           text = "A mage! Can you tell me if an egg can be magical? There's one in these canyons bigger than any wind serpent could lay, and I'd dearly like to know what's strange about it." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "You look like someone who could climb to a nest without the mother noticing. Not that I'm asking, only wondering aloud." },
-        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin! Have you seen a very large egg? No? Well, never mind, because you're nearly as surprising as the egg, so I'm delighted all the same." },
+        { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin! Have you seen a very large egg? No? Well, never mind, because you're nearly as surprising as the egg, so I'm delighted anyhow." },
       },
       again = {
         { id = "h_again", text = "Yes, yes, what else? Forgive me, my mind keeps wandering back to that shell." },
@@ -1110,7 +1110,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I don't know. Arnak Grimtotem took her and killed her brother, and I've prayed to the Earth Mother until my voice gave out. If the Light can walk into that pinnacle in one of the dead, then perhaps it can bring her out." } },
       choices = {
         { text = "The Light abandons no one, Thalia. I'll look for her.", next = "BACK", reply = "Go with my blessing, and if you find her, tell her that I waited, and that I never stopped praying.", fx = { align = { light = 1 } } },
-        { text = "Prayer won't bring her back. A blade might.", next = "BACK", reply = "Perhaps, and part of me wants it to be so, though I am afraid of what that wanting says about me.", fx = { align = { light = -1 } } },
+        { text = "Prayer won't bring her back. A blade might.", next = "BACK", reply = "Part of me wants it to be so, though I am afraid of what that wanting says about me.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1341,7 +1341,7 @@ P:NPC {
   nodes = {
     dd_arnak = {
       lines = {
-        { id = "dd_ar_default", text = "He did, and he stood there until it was ash. Arnak shamed the Grimtotem and every tauren with what he did to Lakota and her brother, and Freewind has waited a long time to see him answered. Do you feel better, now that it's done?" },
+        { id = "dd_ar_default", text = "Right in my hearth, and he stood there until it was ash. Arnak shamed the Grimtotem and every tauren with what he did to Lakota and her brother, and Freewind has waited a long time to see him answered. Do you feel better, now that it's done?" },
       },
       choices = {
         { text = "I do. He deserved worse than he got.", next = "BACK", reply = "Many here would say the same, and none of them would blame you. Sit, and have some stew, because you've earned a quiet evening.", fx = { align = { light = -1 } } },
@@ -1383,7 +1383,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "My grandmother said it carries the voices of those who fell from the mesas, and so I tell guests not to look down. Most nights I think it's only the wind, and some nights I'm not so sure." } },
       choices = {
         { text = "Honour the old tales. They keep people careful.", next = "BACK", reply = "Exactly why I tell them, because a careful guest is a guest who lives to come back.", fx = { align = { order = 1 } } },
-        { text = "It's only wind. Old tales just make people afraid.", next = "BACK", reply = "Perhaps, but a little fear on a high ledge has saved more guests than I can count.", fx = { align = { order = -1 } } },
+        { text = "It's only wind. Old tales just make people afraid.", next = "BACK", reply = "Only wind, maybe. A little fear on a high ledge has saved more guests than I can count, though.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1463,7 +1463,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll find something useful to do.", next = "BACK", reply = "A better guest than most, and she will be very glad to hear it when you tell her.", fx = { affinity = 2, align = { honor = 1 }, learn = { "grimtotem" } } },
-        { text = "Then keep saying nothing. Hope would do her more harm.", next = "BACK", reply = "Perhaps, but I fear the silence hurts her too, and I do not know which hurt is worse.", fx = { align = { honor = -1 } } },
+        { text = "Then keep saying nothing. Hope would do her more harm.", next = "BACK", reply = "You may be right, yet I fear the silence hurts her too, and I do not know which hurt is worse.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1513,7 +1513,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I like to think it sings about the centaur getting lost in the canyons, but the shaman who stayed here last winter said it carries the songs of the tribes who wandered through long ago. Whichever it is, it puts my guests to sleep, and that's good enough for an innkeeper." } },
       choices = {
-        { text = "Then it sings for us, and we should keep listening.", next = "BACK", reply = "We should, and I will keep listening, because the songs are the only thing up here that never go hungry.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then it sings for us, and we should keep listening.", next = "BACK", reply = "I will keep listening, because the songs are the only thing up here that never go hungry.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Wind is only wind, whatever the shamans read into it.", next = "BACK", reply = "Perhaps it is, but I like to think there is something more in it, and that thought keeps me warm.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -1131,7 +1131,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "I hold every lot thirty days before it goes up, friend, in case someone comes asking, and in eleven years four people have. The Cartel calls that waste, and I call it manners, and since I'm the one holding the key, manners win." } },
       choices = {
         { text = "Thirty days is decent of you. Keep doing it.", next = "BACK", reply = "Decent, friend, and expensive, as the Cartel likes to remind me. Four in eleven years is four I'd not want on my conscience, so the shelf stays.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "The dead don't need their things. Sell them sooner.", next = "BACK", reply = "They don't, and neither does the Cartel's ledger, but the widows sometimes do. I'll keep my thirty days and my sleep, friend.", fx = { align = { honor = -1 } } },
+        { text = "The dead don't need their things. Sell them sooner.", next = "BACK", reply = "Nor does the Cartel's ledger, but the widows sometimes do. I'll keep my thirty days and my sleep, friend.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Graves.", next = "BACK" },
       },
     },

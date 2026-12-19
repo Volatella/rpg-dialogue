@@ -129,7 +129,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "All the time, more than to any priest, I'd wager, because a barkeep doesn't make you kneel first. I listen and I pour and then I forget, though there are a few things I wish I could forget faster." } },
       choices = {
         { text = "Listening is its own kind of mercy, Dobbins.", next = "BACK", reply = "I'd never thought of it like that, but I'll take it, and gladly. Maybe the Light keeps a stool at the bar after all.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Forgetting what men confess helps nobody, Dobbins.", next = "BACK", reply = "Maybe not, but it helps me sleep, and it helps them come back. If they want judging, they can walk to the Abbey.", fx = { align = { light = -1 } } },
+        { text = "Forgetting what men confess helps nobody, Dobbins.", next = "BACK", reply = "It helps me sleep, and it helps them come back. If they want judging, they can walk to the Abbey.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -321,7 +321,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Some do, but every one I've met says conjured bread tastes like nothing at all, and sooner or later they come back here for a real loaf with a proper crust. I count on it, and so does my rent." } },
+      lines = { { id = "xmage_default", text = "Some do. Every one I've met says conjured bread tastes like nothing at all, and sooner or later they come back here for a real loaf with a proper crust. I count on it, and so does my rent." } },
       choices = {
         { text = "Real bread for real work. I'll pay you fair.", next = "BACK", reply = "Real work keeps the roof on, and I thank you for it. A loaf with a crust is worth the walk, you'll see.", fx = { align = { order = 1 } } },
         { text = "Conjured bread fills the belly. Your shop's a luxury.", next = "BACK", reply = "It fills it, but it doesn't satisfy, and you'll be back. They all come back, friend, sooner or later.", fx = { align = { order = -1 } } },
@@ -453,7 +453,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "It could, and it'd help no end, because a joint that turns before Farley can cook it is a joint we've thrown away. Mind, I'd need someone to cast it every morning, and I don't know a mage who gets up that early." } },
+      lines = { { id = "xmage_default", text = "Oh, it'd help no end, because a joint that turns before Farley can cook it is a joint we've thrown away. Mind, I'd need someone to cast it every morning, and I don't know a mage who gets up that early." } },
       choices = {
         { text = "I'll leave a chill on it before I go.", next = "BACK", reply = "That's decent of you, and Farley will think it's his own good luck. I'll not tell him otherwise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I've better uses for my spells than your larder.", next = "BACK", reply = "I'm sure you have, friend, and I'd not ask you to waste them. I'll keep salting, same as always.", fx = { align = { honor = -1 } } },
@@ -462,7 +462,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Every beast and every farm, because I buy from the folk east of the river and a couple of hunters I trust. I don't take wolf, whatever anybody tells you, because a wolf that's been eating carrion makes a man sick for a week." } },
+      lines = { { id = "xdruid_default", text = "Every beast and every farm, because I buy from the folk east of the river and a couple of hunters I trust. I don't take wolf, whatever anybody tells you, because a wolf that's been eating carrion makes a man sick for days." } },
       choices = {
         { text = "Good. A butcher who knows his beasts wastes less of them.", next = "BACK", reply = "That's my thinking exactly, and I'll take it as a compliment from someone who knows the woods. Nothing wasted, nothing wrong.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Meat's meat. Folk shouldn't ask where it comes from.", next = "BACK", reply = "Folk should ask, friend, and I'll always tell them, because that's how a butcher keeps his customers alive.", fx = { align = { honor = -1 } } },
@@ -516,7 +516,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "The bones go to the Abbey for soup, and the rest goes to whoever's waiting at the back door, which is more folk every month since Westfall went bad. Farley thinks I sell them to a tanner, and I let him." } },
       choices = {
         { text = "Your back door does more good than many sermons.", next = "BACK", reply = "That's kind of you, and you'll keep it quiet from Farley, I hope, or he'll start counting the bones.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Scraps should be sold. Charity won't keep your cleavers sharp.", next = "BACK", reply = "Maybe not, but my cleavers stay sharp enough, and those families stay fed. I'll sleep fine either way.", fx = { align = { light = -1 } } },
+        { text = "Scraps should be sold. Charity won't keep your cleavers sharp.", next = "BACK", reply = "Ha! My cleavers stay sharp enough, and those families stay fed. I'll sleep fine either way.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Toddrick.", next = "BACK" },
       },
     },
@@ -1095,7 +1095,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Some nights, when a farm boy buys a sword he can barely lift and I know he's going after Hogger. Most nights I tell myself a good blade ends a fight quicker than a bad one, and that's mercy of a sort, though Kurran says I'm just good at excuses." } },
       choices = {
-        { text = "Your craft can serve good ends, Corina.", next = "BACK", reply = "I'd like to think so, though Kurran would roll his eyes to hear it. Thank you for saying it all the same.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Your craft can serve good ends, Corina.", next = "BACK", reply = "I'd like to think so, though Kurran would roll his eyes to hear it. Still, thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Every blade you sell will draw blood. Own it.", next = "BACK", reply = "I do own it, every night, and it doesn't get lighter. Kurran would tell you I'm good at excuses, and maybe I am.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Corina.", next = "BACK" },
       },
@@ -1645,7 +1645,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tend my beast's wounds as well as my own.", next = "BACK", reply = "Good hunter, and your beast is lucky to have you. Clean water, remember, not the pond.", fx = { align = { light = 1 } } },
-        { text = "The beast heals on its own. I'll see to me.", next = "BACK", reply = "It might, and it might lose a leg to rot. Think about that the next time it licks your hand.", fx = { align = { light = -1 } } },
+        { text = "The beast heals on its own. I'll see to me.", next = "BACK", reply = "Heal on its own? It might lose a leg to rot. Think about that the next time it licks your hand.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2079,7 +2079,7 @@ P:NPC {
       },
       choices = {
         { text = "My beast stays clean of anything fel.", next = "BACK", reply = "Then keep it well away from my imp, because he's been eyeing it the way Dobbins eyes a pie.", fx = { align = { light = 1 } } },
-        { text = "A little fel might make it stronger. I would try it.", next = "BACK", reply = "It might, and it might grow a second jaw. Come back when you're ready for either.", fx = { align = { light = -1 } } },
+        { text = "A little fel might make it stronger. I would try it.", next = "BACK", reply = "Or it might grow a second jaw. Come back when you're ready for either.", fx = { align = { light = -1 } } },
         { text = "Never mind my beast.", next = "BACK" },
       },
     },
@@ -2350,7 +2350,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "It might be, now you say it, because I come down at dawn and wait and hope, and some days something answers and some days it doesn't. The difference is that I've never once blamed the lake." } },
       choices = {
         { text = "Patience like that is near enough to faith, Lee.", next = "BACK", reply = "I'll take that, and gladly, though I'd not tell the Brothers. Maybe the lake's been listening all along.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Waiting isn't faith, Lee. It's only waiting.", next = "BACK", reply = "You might be right, and I'll not argue with a priest. It's done me well enough, all the same.", fx = { align = { light = -1 } } },
+        { text = "Waiting isn't faith, Lee. It's only waiting.", next = "BACK", reply = "You might be right, and I'll not argue with a priest. Even so, it's done me well enough.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Lee.", next = "BACK" },
       },
     },
@@ -2469,7 +2469,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "If they do, they've never told me. I waste nothing, and a hide well taken honours the beast more than one left to rot." } },
       choices = {
         { text = "Waste nothing, Helene. That's honest work.", next = "BACK", reply = "Eagan taught me so, and I've never seen reason to change. Bring me a good hide and I'll show you.", fx = { align = { honor = 1 } } },
-        { text = "Spirits can mind all they like. Skin it anyway.", next = "BACK", reply = "They can, and I'll not tell you otherwise, but I'll waste none of what you bring. Use the knife properly, at least.", fx = { align = { honor = -1 } } },
+        { text = "Spirits can mind all they like. Skin it anyway.", next = "BACK", reply = "Skin it, then; I'll not tell you otherwise, but I'll waste none of what you bring. Use the knife properly, at least.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2708,7 +2708,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Soft leather and a sole stitched in a way I won't tell you about, because Andrew Krighton the armorer would steal it. Half of Keryn Sylvius's students wear my boots, and I sleep a little worse for knowing it." } },
       choices = {
         { text = "I'll keep your secret safe from Krighton, Adele.", next = "BACK", reply = "I'll trust you to mean it. Krighton's a good man, but he's a thief when it comes to stitches.", fx = { align = { honor = 1 } } },
-        { text = "Krighton could pay me well for that stitch.", next = "BACK", reply = "He could, and he'd use it on his shoddy boots. I'll keep my secret, thank you.", fx = { align = { honor = -1 } } },
+        { text = "Krighton could pay me well for that stitch.", next = "BACK", reply = "And he'd use it on his shoddy boots. I'll keep my secret, thank you.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2807,7 +2807,7 @@ P:NPC {
       },
       choices = {
         { text = "Then she'll have my prayers too, whetstone and all.", next = "BACK", reply = "Bless you, and I'll tell her you said so. She'll pretend not to care and then sharpen something.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "A whetstone will do her more good than prayers.", next = "BACK", reply = "You've met her, then, and you'd not be wrong. I'll give her your regards all the same.", fx = { align = { light = -1 } } },
+        { text = "A whetstone will do her more good than prayers.", next = "BACK", reply = "You've met her, then, and you'd not be wrong. I'll give her your regards anyway.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

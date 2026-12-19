@@ -35,7 +35,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll learn to wait, as the seeds do.", next = "BACK", reply = "It will be the hardest shape you ever learn, and the one nobody will praise you for. I think you will wear it well.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The world can't wait a hundred years for anything.", next = "BACK", reply = "No, and that is the world's sorrow, not the soil's. Go quickly, then, but come back and sit with me when you are tired of it.", fx = { align = { order = -1 } } },
+        { text = "The world can't wait a hundred years for anything.", next = "BACK", reply = "That is the world's sorrow, not the soil's. Go quickly, then, but come back and sit with me when you are tired of it.", fx = { align = { order = -1 } } },
         { text = "Let us speak of something else.", next = "BACK" },
       },
     },
@@ -363,8 +363,8 @@ P:NPC {
     },
     x8_feed = {
       lines = {
-        { id = "x8_feed_1", text = "I would, and I will not pretend otherwise, because nobody comes through Nighthaven looking rested. Tell me truly, traveller, when did you last eat a meal that someone made for you?" },
-        { id = "x8_feed_2", when = { race = "Tauren" }, text = "I would, and you of all people should let me, for a tauren far from the plains always forgets to eat properly. Tell me truly, when did you last eat a meal that someone made for you?" },
+        { id = "x8_feed_1", text = "Guilty, and I will not pretend otherwise, because nobody comes through Nighthaven looking rested. Tell me truly, traveller, when did you last eat a meal that someone made for you?" },
+        { id = "x8_feed_2", when = { race = "Tauren" }, text = "Very much, and you of all people should let me, for a tauren far from the plains always forgets to eat properly. Tell me truly, when did you last eat a meal that someone made for you?" },
       },
       choices = {
         { text = "Too long ago. I'll gladly take a bowl.", next = "BACK", reply = "Then sit, and let it warm you. A guest who accepts a meal honours the house.", fx = { affinity = 1 } },

@@ -38,7 +38,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "It carries the smell of fel from Jaedenar and the ash from the Shadow Hold, and my birds won't fly low any longer. If the spirits can be healed, I'd give anything to see it." } },
       choices = {
         { text = "They can be healed. I'll do what I can.", next = "BACK", reply = "Elune bless you for saying it, and I'll hold you to it. My birds would fly low again for the first time in years.", fx = { align = { light = 1 } } },
-        { text = "Some spirits are past healing. Cleanse them by force.", next = "BACK", reply = "Perhaps, but force is how the forest came to this. I'd rather the spirits were coaxed than broken.", fx = { align = { light = -1 } } },
+        { text = "Some spirits are past healing. Cleanse them by force.", next = "BACK", reply = "Force is how the forest came to this. I'd rather the spirits were coaxed than broken.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "I understand. That fire ruined this land, and I won't excuse it.", next = "BACK", reply = "You say it plainly, and I am grateful. The birds will still shy from you, but I'll talk them round.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fire is fire. It burns whoever doesn't master it.", next = "BACK", reply = "It burns everyone, eventually, and the Legion proved that. I'll check their feathers all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Fire is fire. It burns whoever doesn't master it.", next = "BACK", reply = "It burns everyone, eventually, and the Legion proved that. I'll check their feathers nonetheless.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll keep my distance from the birds.", next = "BACK" },
       },
     },
@@ -98,7 +98,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "They feel it, and they fly higher over this forest than anywhere else in Kalimdor, because the air above Jaedenar tastes of ash even to them. I have wondered whether a prayer could reach the trees below as easily as my birds reach the sky, though I am only their keeper." } },
       choices = {
         { text = "Prayer and patience can heal this forest, given time.", next = "BACK", reply = "Then I'll hope with you, and Elune will hear us both. I've waited this long; I can wait a little longer.", fx = { align = { light = 1 } } },
-        { text = "Prayer won't move the satyrs. Fire and steel will.", next = "BACK", reply = "Perhaps, but the satyrs will not be the last enemy here. Prayer is for what comes after.", fx = { align = { light = -1 } } },
+        { text = "Prayer won't move the satyrs. Fire and steel will.", next = "BACK", reply = "For now. The satyrs will not be the last enemy here. Prayer is for what comes after.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -174,7 +174,7 @@ P:NPC {
     corrupt_taint = {
       lines = { { id = "ct_default", text = "Then I would send the bird south to Ashenvale and pray to Elune the druids could cleanse it. I do not like to think about what happens if they can't." } },
       choices = {
-        { text = "Elune will watch over them.", next = "BACK", reply = "She will, and she always has, even here. I leave a little moonwater by their nests each night.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Elune will watch over them.", next = "BACK", reply = "She always has, even here. I leave a little moonwater by their nests each night.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to put a sick bird down quickly.", next = "BACK", reply = "Perhaps that's kinder, and I've thought it on bad nights. But I'll try the druids first, every time.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -461,7 +461,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I don't know, shaman, and I ask myself that every morning. In Mulgore the soil was black and sweet, but here it's grey and it stings the hand, and even my water is carried in from outside. The Emerald Circle says it can be mended, and I'd like to believe them, though I've seen what runs in that river." } },
       choices = {
         { text = "We owe the Earth Mother our help. I'll do my part.", next = "BACK", reply = "Go to the druids at the Sanctuary, friend, and tell them Bale sent you. They will put you to work.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some land is lost. Our strength is better spent elsewhere.", next = "BACK", reply = "Perhaps, but I am not ready to say so, not while the druids are still trying. The Earth Mother does not give up on her children.", fx = { align = { honor = -1 } } },
+        { text = "Some land is lost. Our strength is better spent elsewhere.", next = "BACK", reply = "Some may be. I am not ready to say so, not while the druids are still trying. The Earth Mother does not give up on her children.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -473,7 +473,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll respect this land. It has suffered enough.", next = "BACK", reply = "The land cannot say so, friend, but I can, and I am grateful.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The earth doesn't get a say in what I do.", next = "BACK", reply = "No, it does not, but it remembers, and so do I. Walk carefully on it all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "The earth doesn't get a say in what I do.", next = "BACK", reply = "No, it does not, but it remembers, and so do I. Walk carefully on it anyway.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll take the bread, then.", next = "BACK" },
       },
     },
@@ -567,12 +567,12 @@ P:NPC {
   },
 
   topics = {
-    background = { { id = "tp_ba", text = "I sell bread and water to tired people. There isn't much more to say than that, and I prefer it that way." } },
+    background = { { id = "tp_ba", text = "I sell bread and water to tired people. There isn't much more to say than that, which suits me fine." } },
     advice = { { id = "tp_ad", text = "Buy more water than you think you need, because you can't refill it anywhere in Felwood." } },
     cenarion_circle = { { id = "tp_cc", text = "The druids at the Emerald Sanctuary want to heal the forest, and I wish them all the strength the Earth Mother can give." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw buy bread off me sometimes, through a go-between. They pay in honey, and I don't complain." } },
     everlook = { { id = "tp_everlook", text = "Everlook's goblins pass through on their way south and buy everything I've got. I don't like the prices I charge them, but I like the money." } },
     emerald_dream = { { id = "tp_emerald_dream", text = "The druids here say the Dream remembers Felwood green. I'd settle for remembering what clean water tastes like." } },
-    _none = { { id = "tp_none", text = "The Earth Mother hasn't told me that one, friend. Walk with her all the same." } },
+    _none = { { id = "tp_none", text = "The Earth Mother hasn't told me that one, friend. But walk with her, whatever she tells you." } },
   },
 }

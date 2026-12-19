@@ -299,7 +299,7 @@ P:NPC {
       narr = "He glances toward the back of the shop, where hammering has stopped.",
       lines = { { id = "xmethods_default", text = "Dolkin wants tae try a gnomish press for the rivets, an' my father would rather die than see it in his shop. I'm caught in between, as always. What would ye do?" } },
       choices = {
-        { text = "Keep your father's ways. They've served for generations.", next = "BACK", reply = "Aye, they have, an' my father would shake yer hand. Dolkin would sulk for a week.", fx = { align = { order = 1 } } },
+        { text = "Keep your father's ways. They've served for generations.", next = "BACK", reply = "Aye, they have, an' my father would shake yer hand. Dolkin would sulk clear through tae midwinter.", fx = { align = { order = 1 } } },
         { text = "Try the new press. Old ways can still improve.", next = "BACK", reply = "Dolkin would buy ye a drink for that. My father would have ye thrown out, mind.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -443,7 +443,7 @@ P:NPC {
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     teach = {
-      lines = { { id = "t_default", text = "I could, but I don't, not any more. Bixi Wobblebonk up at Timberline Arms takes students for thrown weapons, and she has more patience than I have, which you'll want." } },
+      lines = { { id = "t_default", text = "I used to, but not any more. Bixi Wobblebonk up at Timberline Arms takes students for thrown weapons, and she has more patience than I have, which you'll want." } },
       choices = { { text = "I'll look for Bixi. Something else.", next = "BACK" } },
     },
     past = {

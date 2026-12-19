@@ -379,7 +379,7 @@ P:NPC {
     },
     ykilled = {
       lines = {
-        { id = "yarcaretakernevlin3", text = "I did, and I'd do it again. Alaric says I should have let them surrender and handed them to Refuge Pointe. Maybe so. What would you have done?" },
+        { id = "yarcaretakernevlin3", text = "Every one, and I'd do it again. Alaric says I should have let them surrender and handed them to Refuge Pointe. Maybe so. What would you have done?" },
       },
       choices = {
         { text = "Handed them over. Let the law judge them.", next = "BACK", reply = "Law. Aye, that's what Alaric said. I'll try it next time, if there is one.", fx = { align = { order = 1 } } },

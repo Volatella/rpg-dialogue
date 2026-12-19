@@ -15,7 +15,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace, my friend. The Earth Mother smiles to see you, and so do I." },
+    { id = "dp_warm", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace, my friend. The Earth Mother smiles to see you, and this old soldier is glad too." },
     { id = "dp_cold", when = { metBefore = true, disposition = { max = 34 } }, text = "Peace, though my heart is guarded today." },
     { id = "g_default", text = "Peace, friend. My captain's spirit called, and I came, as I always did when he called." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to a dead soldier's road. The Earth Mother keeps you, I see." },
@@ -123,8 +123,8 @@ P:NPC {
         { id = "dw_default", text = "No, only tired, and a little afraid, and glad of the soldiers beside me. Anger is my captain's burden, and he carries enough of it for all of us." },
       },
       choices = {
-        { text = "Holding the line was right. Orders are orders.", next = "BACK", reply = "They were, and I held, and I'd hold again. Thank you for saying it, friend; it eases the waiting.", fx = { align = { order = 1 } } },
-        { text = "You should have fallen back. Orders aren't worth dying for.", next = "BACK", reply = "Perhaps, but my captain stood, and I would not leave him to stand alone. The Earth Mother understands that, I think.", fx = { align = { order = -1 } } },
+        { text = "Holding the line was right. Orders are orders.", next = "BACK", reply = "I held, and I'd hold again. Thank you for saying it, friend; it eases the waiting.", fx = { align = { order = 1 } } },
+        { text = "You should have fallen back. Orders aren't worth dying for.", next = "BACK", reply = "Maybe so. My captain stood, and I would not leave him to stand alone. The Earth Mother understands that, I think.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -26,7 +26,7 @@ P:NPC {
     { id = "g_default", text = "Ishnu-alah, and welcome to Cenarion Hold. Keep your blade for the silithid, and you'll find no quarrel here." },
     { id = "g_back", when = { metBefore = true }, text = "You've come back from the desert, and too many I sent out there did not. Sit, if you have a moment, and let Elune's light rest on you a while." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "The hives are loudest at night, when the moon is high. I find I listen for them now, whether I want to or not, as my people once listened for the Legion." },
-    { id = "g_after", when = { questDone = TODO_QUEST("Into The Maw of Madness") }, text = "Ah, it's you. I have little left to smile with, but I am glad to see you, all the same." },
+    { id = "g_after", when = { questDone = TODO_QUEST("Into The Maw of Madness") }, text = "Ah, it's you. I have little left to smile with, but I am glad to see you nonetheless." },
     { id = "g_away", when = { away = 14 }, text = "The hives have not been idle in the {away} you were away from the Hold. Sit, if you have a moment, and tell me what you've seen beyond the desert." },
     { id = "g_away_long", when = { away = 60 }, text = "It's been {away}, and you walk back into the Hold as though the desert simply let you go. It rarely lets anyone go, and I find I'm more glad of it than I can easily say." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've grown much stronger since we first spoke, and the Hold has need of that strength, closer to the hives than I once dared to send you." },
@@ -1111,7 +1111,7 @@ P:NPC {
       lines = { { id = "dr_pht_default", text = "Better than in Moonglade, if you'll believe it, because the silithid don't care whose druid they're biting. We eat from the same pot and stand the same watches, and I have seen a kaldorei elder carry a wounded young tauren druid back through the gate on her own back, which does more for the Circle than any council has." } },
       choices = {
         { text = "Then the Hold is what the whole Circle ought to be.", next = "BACK", reply = "Provided we live long enough to teach it to the others, yes. I'd like Darnassus and the Bluff to see that gate one day.", fx = { affinity = 1, align = { order = -1 }, opinion = { druids = "balance" } } },
-        { text = "War makes allies. Peace will see them apart again.", next = "BACK", reply = "Perhaps, and I won't pretend I haven't wondered it myself. But the ones who were at that gate won't forget it, assuming they live to be old.", fx = { align = { order = 1 }, opinion = { druids = "wary" } } },
+        { text = "War makes allies. Peace will see them apart again.", next = "BACK", reply = "I won't pretend I haven't wondered it myself. But the ones who were at that gate won't forget it, assuming they live to be old.", fx = { align = { order = 1 }, opinion = { druids = "wary" } } },
         { text = "Let me take this another way, Windcaller.", next = "BACK" },
       },
     },
@@ -1378,7 +1378,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You climbed all these stairs again, and I'm glad of it. The guard salutes you, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "You climbed all these stairs again, and I'm glad of it. The guard salutes you, and I add my own." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Up the stairs again, are you? I've a watch to keep and stairs that tire my knees, so say what you need." },
 
     { id = "g_rep1", when = { rep = { faction = "Cenarion Circle", min = "Revered" } }, text = "The guard salutes you when you pass, have you noticed? The Hold does not forget who has bled for it." },
@@ -1448,7 +1448,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I don't need to tell you, and I won't. What I will tell you is that I saw you coming from the road, and I can see the scorch marks on your sleeve, so don't waste your time wondering." } },
       choices = {
         { text = "Your secret's yours. I respect that.", next = "BACK", reply = "Good, then we understand each other, and I'll keep listening to your footsteps instead of your secrets.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll figure it out sooner or later.", next = "BACK", reply = "You might, and I'll be listening when you do, so don't think I won't know the moment you've worked it out.", fx = { align = { order = -1 } } },
+        { text = "I'll figure it out sooner or later.", next = "BACK", reply = "Then I'll be listening when you do, so don't think I won't know the moment you've worked it out.", fx = { align = { order = -1 } } },
         { text = "Understood, Captain.", next = "BACK" },
       },
     },
@@ -1477,7 +1477,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Badly, though he'd have my rank for saying so, because Mar'alith was never a man to sit still, and now he sits and stares south. His wife Natalia went out on a dig in the southern desert and never came back, and I've watched the horizon for her every day since." } },
       choices = {
-        { text = "Then tell him plainly. A captain owes his commander the truth.", next = "BACK", reply = "I have, and he thanked me, and then he went back to staring south, so you'll forgive me if I've stopped.", fx = { align = { honor = 1 } } },
+        { text = "Then tell him plainly. A captain owes his commander the truth.", next = "BACK", reply = "Twice. He thanked me, and then he went back to staring south, so you'll forgive me if I've stopped.", fx = { align = { honor = 1 } } },
         { text = "Then keep quiet. A grieving man needs his hope more than truth.", next = "BACK", reply = "I've been doing it, and it's harder than any watch I've ever stood, but I'll keep at it.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1596,7 +1596,7 @@ P:NPC {
     guard = {
       lines = { { id = "g_default2", text = "With the infantry, and with a short temper. Anyone who spills blood inside these walls finds out what a night elf sentinel can do with a blade when she's been told to stop a fight quickly." } },
       choices = {
-        { text = "Neutral ground should stay neutral.", next = "BACK", reply = "It should, and it will, as long as I'm in this tower and the sentinel's got her blade.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Neutral ground should stay neutral.", next = "BACK", reply = "It will, as long as I'm in this tower and the sentinel's got her blade.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Some fights are worth starting anywhere.", next = "BACK", reply = "Not here, they aren't, so if you've a grudge, take it out past the gate and leave my courtyard clean.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1832,7 +1832,7 @@ P:NPC {
         { id = "dd_deathclasp_1", text = "Worse than the stories, if you ask the caravan drivers. That scorpid took two wagons and a whole team of kodo on the southern road last season, and after that nobody would carry supplies past the mountains without a full escort. I had to cook with whatever the Hold's hunters dragged in, and none of it was pleasant." },
       },
       choices = {
-        { text = "A beast like that had to be put down.", next = "BACK", reply = "It did, and the drivers are already talking about the southern road again. Silithus has plenty of other monsters, but one fewer is something.", fx = { align = { light = -1 } } },
+        { text = "A beast like that had to be put down.", next = "BACK", reply = "The drivers are already talking about the southern road again. Silithus has plenty of other monsters, but one fewer is something.", fx = { align = { light = -1 } } },
         { text = "It was only hunting. I'm sorry it came to that.", next = "BACK", reply = "A gentle way to see it, and the druids here would agree with you. Still, I'll admit I sleep easier knowing it won't be hunting my supply wagons.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind, Calandrath.", next = "BACK" },
       },
@@ -1880,7 +1880,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     darkshore = {
-      lines = { { id = "dk_default", text = "Oh, tell me everything! No, don't; I'll only cry into the soup. Just tell me the moonwells still shine, and I'll be happy for a week." } },
+      lines = { { id = "dk_default", text = "Oh, tell me everything! No, don't; I'll only cry into the soup. Just tell me the moonwells still shine, and I'll be happy for a month." } },
       choices = {
         { text = "They still shine, Calandrath.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Darkshore has its own troubles now.", next = "BACK", fx = { trait = { skeptical = 1 } } },
@@ -1906,7 +1906,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "A girl from Auberdine who grew up in a leatherworker's shop and now runs an inn in a desert, a long way from the moonlit shore. Life's strange, even when you've lived a few centuries of it." } },
     advice = { { id = "tp_ad", text = "Shake your boots out every morning, dear. Every single morning." } },
     southwind = { { id = "tp_southwind", text = "An old village of ours, out past Valor's Rest. Ruins now, and sad ones.", next = "southwind" } },
-    twilights_hammer = { { id = "tp_hammer", text = "Dreadful people, by all accounts. Good cooks, though; don't tell anyone I said so." } },
+    twilights_hammer = { { id = "tp_hammer", text = "Dreadful people, by all accounts. Good cooks, though, and you didn't hear that from me." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "The hunters bring silithid meat back from the hives, and I'm trying to learn to cook it, and it's going very poorly. It tastes like a boot that's been in a pond." } },
     teldrassil = { { id = "tp_teldrassil", text = "I miss Darkshore and the birds in the high branches, and the sound of rain on leaves. Here it's all sand and clicking." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "Travellers talk of a faire that travels about with fortune-tellers and strange foods. If it ever comes to Silithus, I'll be the first in line, just to eat something that isn't a worm." } },

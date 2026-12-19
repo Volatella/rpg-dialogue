@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "The city's right. Better to know the enemy's tools.", next = "BACK", reply = "Right, though it would sooner not say so, and I've read more of the enemy's books than this city cares to know.", fx = { align = { order = 1 } } },
-        { text = "A coven shouldn't need the Crown's blessing.", next = "BACK", reply = "It doesn't, and it never asked. The Crown's tolerance is a convenience, not a requirement.", fx = { align = { order = -1 } } },
+        { text = "A coven shouldn't need the Crown's blessing.", next = "BACK", reply = "We never asked for it. The Crown's tolerance is a convenience, not a requirement.", fx = { align = { order = -1 } } },
         { text = "Let's leave the Crown out of it.", next = "BACK" },
       },
     },
@@ -408,7 +408,7 @@ P:NPC {
         { id = "h_again3", text = "Whatever can safely be said aloud down here, I'll answer." },
       },
       choices = {
-        { text = "A warlock earns the right to bind a soul through patience and study.", next = "BACK", reply = "Yes, and those who rush it find their own soul bound instead.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A warlock earns the right to bind a soul through patience and study.", next = "BACK", reply = "Those who rush it find their own soul bound instead.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Steal a soul shard from another warlock; it's quicker than earning it.", next = "BACK", reply = "Quicker, yes, and the warlock you stole it from will not forget.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What are soul shards, really?", next = "shards" },
         { text = "Which curses do you favour?", next = "curses" },
@@ -550,7 +550,7 @@ P:NPC {
         { id = "dr_default", text = "Hers keeps more students alive, and mine makes the ones who live more useful, and I've never decided which matters more. Ask her the same question; she'll answer quicker than I did, and with less doubt." },
       },
       choices = {
-        { text = "Fear keeps you alive. She's right.", next = "BACK", reply = "She'd be pleased to hear it, and she'd never admit it, and I'll keep my students useful all the same.", fx = { align = { order = 1 } } },
+        { text = "Fear keeps you alive. She's right.", next = "BACK", reply = "She'd be pleased to hear it, and she'd never admit it, and either way I'll keep my students useful.", fx = { align = { order = 1 } } },
         { text = "Understanding beats fear. You're right.", next = "BACK", reply = "Useful, and perhaps alive, if you're lucky, and I'm glad to have you.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll make up my own mind.", next = "BACK" },
       },
@@ -620,7 +620,7 @@ P:NPC {
         { id = "wc_default", text = "Its scraps, at least: cultists in Elwynn's caves and the hills of Duskwood, reading pages they stole from orcs who stole them from demons. Each cultist thinks he's the first to find the book, and they all make the same mistake on the same page." },
       },
       choices = {
-        { text = "Then they should be hunted down.", next = "BACK", reply = "They should, and SI:7 does, when it remembers, and I'd help if I were asked.", fx = { align = { order = 1 } } },
+        { text = "Then they should be hunted down.", next = "BACK", reply = "SI:7 does, when it remembers, and I'd help if I were asked.", fx = { align = { order = 1 } } },
         { text = "Let them blunder. They'll eat each other.", next = "BACK", reply = "Eventually, but they take a few villages with them first.", fx = { align = { order = -1 } } },
         { text = "Which mistake?", next = "why_page", when = { class = "WARLOCK" } },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -709,10 +709,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? My needle's waiting." },
-        { id = "h_again2", text = "Shadow's patient, and so am I." },
+        { id = "h_again2", text = "Shadow's patient; I've had to learn to be." },
       },
       choices = {
-        { text = "Shadoweave must be learned stitch by careful stitch.", next = "BACK", reply = "Yes, and every careless stitch lets the shadow out, which does no one any good.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Shadoweave must be learned stitch by careful stitch.", next = "BACK", reply = "Every careless stitch lets the shadow out, which does no one any good.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Steal another tailor's pattern and save yourself the years.", next = "BACK", reply = "Then the shadow will find out what you are, and it's far less forgiving than I am.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Is there anything between the Light and the dark, Jalane?", next = "shadow" },
         { text = "What is Shadoweave, exactly?", next = "weave" },
@@ -793,7 +793,7 @@ P:NPC {
         { id = "bp_default", text = "Ones who've walked the shadow and come back, and ones from Ironforge and the Cathedral both, and none of them would thank me for a name. They pay for my silence as much as my stitching, and they get both." },
       },
       choices = {
-        { text = "Discretion's worth paying for. Keep it.", next = "BACK", reply = "I will, and I'll charge for it too. Half the robes in this cellar were never measured in daylight.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Discretion's worth paying for. Keep it.", next = "BACK", reply = "I'll charge for it too, mind. Half the robes in this cellar were never measured in daylight.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Secrets in the Cathedral fester. They should be told.", next = "BACK", reply = "Perhaps they should, but not by me. My needle keeps its own counsel.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -839,7 +839,7 @@ P:NPC {
     },
     coven_craft = {
       lines = {
-        { id = "cc_default", text = "No, and I've never wanted to. I make the robe and they decide what to do inside it, and I sleep very well knowing which half of that bargain is mine." },
+        { id = "cc_default", text = "Never wanted to. I make the robe and they decide what to do inside it, and I sleep very well knowing which half of that bargain is mine." },
       },
       choices = {
         { text = "You sell to them. That's sharing their craft.", next = "BACK", reply = "I sell them cloth, and they make their own choices. That's where the needle stops.", fx = { align = { light = 1 } } },
@@ -1080,7 +1080,7 @@ P:NPC {
       },
       choices = {
         { text = "The north needs men willing to fight the plague.", next = "BACK", reply = "Willing, I'll give them that. I'd still not drink with them.", fx = { align = { order = 1 } } },
-        { text = "Zealots. You were right to send him off.", next = "BACK", reply = "I was, and I'd do it again. Their kind of purity spoils good wine.", fx = { align = { order = -1 } } },
+        { text = "Zealots. You were right to send him off.", next = "BACK", reply = "I'd do it again tomorrow. Their kind of purity spoils good wine.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1378,7 +1378,7 @@ P:NPC {
     { id = "g_default", text = "The Light be with you. Stand straight, if you would; the Cathedral's floor deserves better than a slouch." },
     { id = "g_pal", when = { class = "PALADIN" }, text = "Come in, {class}. Your shield arm is dropping, but we can fix that while we talk." },
     { id = "g_back", when = { metBefore = true }, text = "Welcome back. I've been told I'm hard on my students, and I've decided to take it as praise." },
-    { id = "g_tome", when = { questDone = DIVINITY, class = "PALADIN" }, text = "Duthorian tells me you finished the Tome of Divinity well. I expected nothing less, though I'm glad to hear it all the same." },
+    { id = "g_tome", when = { questDone = DIVINITY, class = "PALADIN" }, text = "Duthorian tells me you finished the Tome of Divinity well. I expected nothing less, though it's good to hear it even so." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 10, class = "PALADIN" }, text = "You carry yourself like a knight now, not a squire. I'd say I'm proud, but Grayson says I mustn't spoil you." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The brothers say you helped someone in need this week, and didn't ask for thanks. That is the whole of our order, in one deed." },
   },
@@ -1573,7 +1573,7 @@ P:NPC {
     },
     xlock = {
       lines = {
-        { id = "xl_default", text = "Plain enough, and I'll not lie to you in this house. But I've been wrong about people before, and if you give me reason to be wrong about you, I'll be glad of it." },
+        { id = "xl_default", text = "Plain enough, and I'll not lie to you in this house. But I've been wrong about people before, and if you give me reason to be wrong about you, I'll welcome it." },
       },
       choices = {
         { text = "Then I'll give you reason.", next = "BACK", reply = "We shall see, warlock. I'll be watching.", fx = { affinity = 1, align = { light = 1 } } },
@@ -2632,7 +2632,7 @@ P:NPC {
       },
       choices = {
         { text = "Hang them. Mercy's wasted on traitors.", next = "BACK", reply = "The city's view, mostly. I'd still hear them out first.", fx = { align = { light = -1 } } },
-        { text = "Pay the masons. Most of them were wronged.", next = "BACK", reply = "They were, and the city knows it. That's why the Stockade's so full.", fx = { align = { light = 1 } } },
+        { text = "Pay the masons. Most of them were wronged.", next = "BACK", reply = "The city knows it. That's why the Stockade's so full.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -3075,7 +3075,7 @@ P:NPC {
         { id = "ps_default", text = "I've heard nobles say that, and I've heard it in the barracks too, from men with families to feed. My orders are to keep the gate open to anyone who comes in peace, and I'd follow those orders even if I weren't told to." },
       },
       choices = {
-        { text = "Good. Stormwind should shelter those who need it.", next = "BACK", reply = "It should, and I'll keep the gate open as long as my orders allow.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Good. Stormwind should shelter those who need it.", next = "BACK", reply = "Agreed. I'll keep the gate open as long as my orders allow.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mercy won't feed a city. Close the gate.", next = "BACK", reply = "It won't, but it keeps people alive. The gate stays open.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -3123,7 +3123,7 @@ P:NPC {
     },
     king_prestor = {
       lines = {
-        { id = "kp_default", text = "She is, and she's a noblewoman of Alterac, and a soldier doesn't speak against his betters. I'll say only that the army's budget has been short since she started advising on it, and that the Highlord listens to her more than I'd like." },
+        { id = "kp_default", text = "Always. She's a noblewoman of Alterac, and a soldier doesn't speak against his betters. I'll say only that the army's budget has been short since she started advising on it, and that the Highlord listens to her more than I'd like." },
         { id = "kp_masq", when = { questDone = MASQUERADE }, text = "Prestor was a dragon, as you well know, sitting at the boy's side all that time. I said it was odd that the budget was always short, and I never once thought to say it louder." },
       },
       choices = {
@@ -3622,7 +3622,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. A ready beast saves lives on both sides.", next = "BACK", reply = "Exactly. A horse that's heard a fireball before doesn't bolt, and a horse that doesn't bolt doesn't throw its rider under the Horde's feet.", fx = { align = { light = -1 } } },
-        { text = "Still cruel. War shouldn't be bred into anything.", next = "BACK", reply = "Perhaps, but war doesn't ask. I'll breed them as kindly as I can.", fx = { align = { light = 1 } } },
+        { text = "Still cruel. War shouldn't be bred into anything.", next = "BACK", reply = "War doesn't ask, friend. I'll breed them as kindly as I can.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

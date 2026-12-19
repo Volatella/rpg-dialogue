@@ -270,7 +270,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Not quite, I think, because a druid asks the land to mend itself and a priest asks something greater to mend it for them. Both are still asking, though, and I have never thought the land minded who did the asking, so long as it was asked kindly." } },
       choices = {
-        { text = "Then we're kin in the asking, Gennia.", next = "BACK", reply = "We are, and it's good to find kin in strange places. Ask kindly, and the land will answer us both.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then we're kin in the asking, Gennia.", next = "BACK", reply = "It's good to find kin in strange places. Ask kindly, and the land will answer us both.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My prayers don't ask. They command.", next = "BACK", reply = "Let us hope whatever you command is a kind master. The land does not like being commanded, and I suspect your Light doesn't either.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Gennia.", next = "BACK" },
       },
@@ -408,7 +408,7 @@ P:NPC {
       lines = { { id = "dr_gr2_default", text = "A little, the way any herd grumbles when one calf gets the best grass. The Wildmane have their own druids now, like Kym and young Nara, and the Grimtotem say the whole path is an elven fancy, but most tribes are glad of anyone who can heal a kodo." } },
       choices = {
         { text = "The path should belong to every tribe equally.", next = "BACK",
-          reply = "It should, and Hamuul has taught anyone who comes to him with a true heart. The Runetotem only got there first.",
+          reply = "Hamuul has taught anyone who comes to him with a true heart. The Runetotem only got there first.",
           fx = { align = { order = -1 }, opinion = { druids = "balance" } } },
         { text = "The Runetotem earned it. Hamuul did the work.", next = "BACK",
           reply = "That's kind of you, and he did, but he'd scold us both for saying it. Pride is a weed, child, even when it grows in good soil.",
@@ -563,7 +563,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Horde" }, text = "Here's a hunter of mine. Show me how your bow arm has grown, and let me see whether your companion still trusts you." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde. You walk without a beast, but I can see you care for the living, and that is the first thing I teach my students." },
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "My hawk went still the moment you came near, druid, the way she does for the Runetotems, so I think the wild already knows you." },
-        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Whatever walks at your heel isn't an animal companion, whatever you call it. I'll judge how you treat it all the same." },
+        { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "Whatever walks at your heel isn't an animal companion, whatever you call it. I'll still judge how you treat it." },
       },
       choices = {
         { text = "What makes a good hunter?", next = "good" },

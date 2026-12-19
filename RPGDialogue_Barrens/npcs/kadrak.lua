@@ -49,7 +49,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep cutting. The Horde needs that timber to survive.", next = "BACK", reply = "I give the Warchief that same answer every season, word for word. Lok'tar, and keep your axe sharp.", fx = { align = { order = 1 } } },
-        { text = "We could take less and bleed less for it.", next = "BACK", reply = "Maybe, but the elves would call any axe at all an insult. You'll learn that on the next charge, I think, so watch your flanks.", fx = { align = { order = -1 } } },
+        { text = "We could take less and bleed less for it.", next = "BACK", reply = "Bleed less? The elves would call any axe at all an insult. You'll learn that on the next charge, I think, so watch your flanks.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Kadrak.", next = "BACK" },
       },
     },

@@ -104,7 +104,7 @@ P:NPC {
       },
     },
     dragons = {
-      lines = { { id = "d_default", text = "Black dragons nest in the south of the marsh, and everything that grows near them comes up bitter and sooty. I threw out a whole crate once, and the smell stayed in the shop for a week." } },
+      lines = { { id = "d_default", text = "Black dragons nest in the south of the marsh, and everything that grows near them comes up bitter and sooty. I threw out a whole crate once, and the smell hung about the shop half the season." } },
       choices = { { text = "I'll keep north. Something else.", next = "BACK" } },
     },
     damp = {
@@ -209,7 +209,7 @@ P:NPC {
       },
     },
     mh_or_wrong = {
-      lines = { { id = "mhorwrong_default", text = "Maybe so, and I'll not pretend I didn't think it while the iron was heating. But if the peace ever breaks, one axe won't be what breaks it, and I'd sooner they remembered that we treated them fair." } },
+      lines = { { id = "mhorwrong_default", text = "Fair point. I'll not pretend I didn't think it while the iron was heating. But if the peace ever breaks, one axe won't be what breaks it, and I'd sooner they remembered that we treated them fair." } },
       choices = {
         { text = "Fair enough. I hope you're right.", next = "BACK", reply = "So do I, every time I hear a horn from the harbour." },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -430,7 +430,7 @@ P:NPC {
       },
     },
     xorc = {
-      lines = { { id = "xxorc_d", text = "I have, and he ate like a soldier and paid like a gentleman, which is more than I can say for our own garrison. What do you think, should the Lady keep the door open?" } },
+      lines = { { id = "xxorc_d", text = "Served one last month. He ate like a soldier and paid like a gentleman, which is more than I can say for our own garrison. What do you think, should the Lady keep the door open?" } },
       choices = {
         { text = "Yes. Bread and peace go together.", next = "BACK", reply = "That's my thinking too. A full belly picks fewer fights, whatever colour it is.", fx = { align = { honor = 1 } } },
         { text = "No. Theramore should look after its own first.", next = "BACK", reply = "Well, you'll find plenty of the garrison who'd agree with you. I just cook, and the Lady decides.", fx = { align = { honor = -1 } } },
@@ -667,7 +667,7 @@ P:NPC {
     },
     w7_vimes3 = {
       lines = {
-        { id = "w7_vimes3_l1", text = "He is, and that's what makes him exhausting. A careless captain's coat is easy; a careful one's is a lifetime of work." },
+        { id = "w7_vimes3_l1", text = "That's exactly what makes him exhausting. A careless captain's coat is easy; a careful one's is a lifetime of work." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -791,7 +791,7 @@ P:NPC {
     hl_de_heal = {
       lines = { { id = "hldeheal_default", text = "My mother taught me the same in Southshore: you treat whoever is bleeding on your floor, and let the magistrates sort out the rest. I'm glad to hear someone else say it plainly." } },
       choices = {
-        { text = "Your mother sounds wise.", next = "BACK", reply = "She is, and stubborn as a mule, and I'm told I take after her in both.", fx = { affinity = 1 } },
+        { text = "Your mother sounds wise.", next = "BACK", reply = "She's wise and stubborn as a mule, and I'm told I take after her in both.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -987,7 +987,7 @@ P:NPC {
     },
     reports = {
       lines = {
-        { id = "r_default", text = "Orcs seen near the Shady Rest, and some of the men are calling for blood. The Lady wants it looked into before anyone draws steel, and so do I." },
+        { id = "r_default", text = "Orcs seen near the Shady Rest, and some of the men are calling for blood. The Lady wants it looked into before anyone draws steel, and I'm of the same mind." },
         { id = "r_orc", when = { questDone = TODO_QUEST("The Orc Report") }, text = "Your report on the orcs reached the captain. He read it twice, which is more than he does for mine." },
       },
       choices = {
@@ -1615,7 +1615,7 @@ P:NPC {
       },
     },
     xtauren = {
-      lines = { { id = "xxtauren_d", text = "Maybe, and you'd know a tauren hoof better than I would. Look at these prints sometime and tell me if they're a tauren walking honest, or one walking to be seen, because I've a feeling it's the second." } },
+      lines = { { id = "xxtauren_d", text = "You'd know a tauren hoof better than I would. Look at these prints sometime and tell me if they're a tauren walking honest, or one walking to be seen, because I've a feeling it's the second." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },

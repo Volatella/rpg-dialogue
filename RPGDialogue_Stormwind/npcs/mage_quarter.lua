@@ -145,7 +145,7 @@ P:NPC {
       lines = { { id = "mgl_default", text = "Some can and most can't, and the ones who can usually find out as children, because things catch fire around them. If you've reached your years without once singeing a curtain by accident, I'd say the arcane has passed you by, and I'd say you were lucky." } },
       choices = {
         { text = "Then I'll leave magic to those it chose.", next = "BACK", reply = "A sensible answer, and a rarer one than you'd think. The world needs people who don't want to be wizards.", fx = { align = { order = 1 } } },
-        { text = "Nobody should be told what they can't learn.", next = "BACK", reply = "Perhaps not, but magic has never asked my permission, and it won't ask yours. I'd sooner tell you the truth than flatter you into a fire.", fx = { align = { order = -1 } } },
+        { text = "Nobody should be told what they can't learn.", next = "BACK", reply = "A fine sentiment. Magic has never asked my permission, and it won't ask yours. I'd sooner tell you the truth than flatter you into a fire.", fx = { align = { order = -1 } } },
         { text = "What do mages owe the rest of us, then?", next = "mg_owe" },
       },
     },
@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "xcl_sfk_default", text = "They will, because a summoning outlives its summoner far more often than students like to believe. He meant to save Lordaeron from the Scourge, and he reached for something older and wilder than he understood, and there's the whole lesson of magic in one man's ruin." } },
       choices = {
         { text = "Then some powers should never be touched, Master Dumas.", next = "BACK", reply = "Some, yes, and I've spent forty years learning which ones. Kel'Thuzad never did.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "He failed for want of control, not because the power was wrong.", next = "BACK", reply = "Perhaps, but the power didn't care which. That's the lesson he died without learning.", fx = { align = { light = -1 } } },
+        { text = "He failed for want of control, not because the power was wrong.", next = "BACK", reply = "Possibly. The power didn't care which. That's the lesson he died without learning.", fx = { align = { light = -1 } } },
         { text = "What drove Arugal mad?", next = "xcl_sfk2" },
       },
     },
@@ -468,7 +468,7 @@ P:NPC {
       big = true,
       lines = { { id = "eln_default", text = "Fright, I think. You cast it afraid, and frightened frost melts. Hold the shape in your mind the way you'd hold your breath under water, steady and quite still, and the ice will hold until you choose to let it go." } },
       choices = {
-        { text = "Steadiness over strength, then. I'll practise it.", next = "BACK", reply = "Yes, and practise it when you're calm, so that it's there when you're not.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Steadiness over strength, then. I'll practise it.", next = "BACK", reply = "Good. Practise it when you're calm, so that it's there when you're not.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather hit harder and run faster.", next = "BACK", reply = "Most young mages would, and the gnolls of Westfall are very grateful to them. Run fast, at least.", fx = { align = { order = -1 } } },
         { text = "How long did it take you to learn?", next = "el_nova2" },
       },
@@ -521,7 +521,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Every spring, and every spring I let them, because a student who learns the city's alleys learns caution faster than any lesson of mine. They come back with cut purses and humbled pride, and then they listen." } },
       choices = {
-        { text = "You should keep them in. The alleys aren't a classroom.", next = "BACK", reply = "Perhaps, but they'd find the alleys anyway. Better they learn while I'm still watching.", fx = { align = { order = 1 } } },
+        { text = "You should keep them in. The alleys aren't a classroom.", next = "BACK", reply = "They'd find the alleys anyway. Better they learn while I'm still watching.", fx = { align = { order = 1 } } },
         { text = "Let them roam. The streets teach what books can't.", next = "BACK", reply = "Some of my best students learned more in a week of alleys than a year of books.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -573,7 +573,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Some of us do, the ones who stayed, though Quel'Thalas left the Alliance after that war and those still there have other griefs now. I stay because Stormwind's apprentices need a patient teacher, and because I owe the old promises more than my kin seem to." } },
       choices = {
         { text = "Old promises bind us still. I'm glad you keep them.", next = "BACK", reply = "They do. The promise is all I have left of the old Alliance, and I'll keep it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Your people chose to leave. You owe Stormwind nothing.", next = "BACK", reply = "Perhaps not, but I owe my own word something. I'll keep it.", fx = { align = { honor = -1 } } },
+        { text = "Your people chose to leave. You owe Stormwind nothing.", next = "BACK", reply = "Stormwind, perhaps not. I owe my own word something, though. I'll keep it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1328,7 +1328,7 @@ P:NPC {
     },
     ur_morg = {
       big = true,
-      lines = { { id = "urmo_default", text = "He did, and the Sanctum likes to forget that he learned upstairs and only came looking for us once they'd thrown him out. Ur's Treatise was a mage's book written by a mage, so don't stand on my stairs and tell me shadow is something that only happens in cellars." } },
+      lines = { { id = "urmo_default", text = "The Sanctum likes to forget that he learned upstairs and only came looking for us once they'd thrown him out. Ur's Treatise was a mage's book written by a mage, so don't stand on my stairs and tell me shadow is something that only happens in cellars." } },
       choices = {
         { text = "The Sanctum should have watched its own more closely.", next = "BACK", reply = "Yes, it should, and Andromath knows it, which is why he looks so grey these days.", fx = { align = { order = 1 } } },
         { text = "Morganth chose his road. Nobody else is to blame.", next = "BACK", reply = "The warlock's creed, and I'll not argue with it. A choice made is a choice owned.", fx = { align = { order = -1 } } },
@@ -1397,7 +1397,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Fear is for those who don't study their footing, and I study mine every night. Your faith asks you to trust what you can't see, while I insist on seeing everything, and I'd ask which of us is the braver." } },
       choices = {
         { text = "Trusting what you can't see is the hardest courage there is.", next = "BACK", reply = "I don't mock it. I simply prefer to see the floor before I walk on it.", fx = { align = { light = 1 } } },
-        { text = "Perhaps you are. Blind faith is no virtue.", next = "BACK", reply = "It isn't, and I'm glad a priest can admit it, because most can't.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Perhaps you are. Blind faith is no virtue.", next = "BACK", reply = "I'm glad a priest can admit it, because most can't.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll leave that for my prayers.", next = "BACK" },
       },
     },
@@ -1699,7 +1699,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Oh, they know, and they pretend not to, and every so often an apprentice creeps down the stairs for a look and goes back up very pale. I think it's good for them, and it keeps them from pinching my biscuits for a week afterwards." } },
       choices = {
-        { text = "Some things a mage is better off never knowing.", next = "BACK", reply = "Perhaps, but then they'd never know what's under their own tower, and I think that's worse.", fx = { align = { light = 1 } } },
+        { text = "Some things a mage is better off never knowing.", next = "BACK", reply = "Better off? Then they'd never know what's under their own tower, and I think that's worse.", fx = { align = { light = 1 } } },
         { text = "Knowing is never wasted, Spackle. Not even about demons.", next = "BACK", reply = "Exactly! Knowledge is never wasted, only sometimes very alarming.", fx = { align = { light = -1 } } },
         { text = "Never mind the Sanctum.", next = "BACK" },
       },
@@ -1908,7 +1908,7 @@ P:NPC {
       },
       choices = {
         { text = "Somebody had to save them.", next = "BACK", reply = "Somebody did, and I'd love to know who, because I'd buy them a drink and borrow their lists.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "Some of them should have stayed buried.", next = "BACK", reply = "Perhaps some of them, yes, and I catalogued a few that made my ears ring for a week.", fx = { align = { order = 1 } } },
+        { text = "Some of them should have stayed buried.", next = "BACK", reply = "Perhaps some of them, yes, and I catalogued a few that made my ears ring for days.", fx = { align = { order = 1 } } },
       },
     },
     others = {

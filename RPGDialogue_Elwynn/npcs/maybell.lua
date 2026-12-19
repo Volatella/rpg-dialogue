@@ -40,14 +40,14 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_maybell_default", text = "It crosses my mind every time one rides past, and then I think about Tommy Joe on the other side of the river and I stay put. Running off is only romantic if you're running toward something, and he's right here." } },
       choices = {
-        { text = "Your family needs you. Don't throw that away lightly.", next = "BACK", reply = "They do, and I'd not leave them for anything in the world. But I'll not give up Tommy Joe either.", fx = { align = { order = 1 } } },
+        { text = "Your family needs you. Don't throw that away lightly.", next = "BACK", reply = "I'd not leave them for anything in the world. But I'll not give up Tommy Joe either.", fx = { align = { order = 1 } } },
         { text = "Follow your heart, Maybell. Rules are no reason to stay.", next = "BACK", reply = "My heart's right across the river, so it hasn't far to go. I'll stay, but thank you for saying it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Maybe, but don't tell Pa! I've never been very good at rules, and your spirits wouldn't tell, would they?" } },
+      lines = { { id = "xdsham_default", text = "Shh, don't tell Pa! I've never been very good at rules, and your spirits wouldn't tell, would they?" } },
       choices = {
         { text = "Tell your father the truth, Maybell. It's the honest way.", next = "BACK", reply = "Tell Pa? He'd lock me in the cellar till I'm thirty. I'll think on it, but not today.", fx = { align = { honor = 1 } } },
         { text = "Keep it secret. Love is worth a little lying.", next = "BACK", reply = "Oh, thank you! I knew I could trust you. The spirits will keep quiet, won't they?", fx = { align = { honor = -1 } } },

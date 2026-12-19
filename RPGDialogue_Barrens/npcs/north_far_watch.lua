@@ -195,7 +195,7 @@ P:NPC {
       lines = { { id = "w_default", text = "I've never said otherwise, and I won't now. My quarrel is with one woman and one promotion, and if the whole Barrens wants to make it into more than that, they can do it without my help." } },
       choices = {
         { text = "Then keep the quarrel small and fair.", next = "BACK", reply = "Small and fair is how I've kept it, whatever the gossip says. If you hear different at the Crossroads, tell them Kargal said so himself.", fx = { align = { honor = 1 } } },
-        { text = "Then say it to her face, not to strangers.", next = "BACK", reply = "I have, and she laughed, and then she gave me Far Watch. Maybe she had the right of it, but I'll grumble to whoever I like.", fx = { align = { honor = -1 }, affinity = -1 } },
+        { text = "Then say it to her face, not to strangers.", next = "BACK", reply = "She laughed, and then she gave me Far Watch. Maybe she had the right of it, but I'll grumble to whoever I like.", fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -262,7 +262,7 @@ P:NPC {
     },
     x4_thun = {
       lines = {
-        { id = "x4_thun_1", text = "He does, and he knows what I was, and I know what he forged for the warlocks who led us. We don't speak of it often, but we drink together when the wind is too loud for sleep." },
+        { id = "x4_thun_1", text = "Thun'grim knows what I was, and I know what he forged for the warlocks who led us. We don't speak of it often, but we drink together when the wind is too loud for sleep." },
       },
       choices = {
         { text = "Do you blame each other?", next = "x4_thun2" },
@@ -468,7 +468,7 @@ P:NPC {
         { id = "h_ruga", tags = { "news" }, when = { questDone = TODO_QUEST("Trial at the Field of Giants") }, text = "Ruga says you went into the Field of Giants and came back quieter than you went, and that's the best word he gives anyone. Sit down, and we'll talk about armor." },
         { id = "h_brutal", when = { questDone = TODO_QUEST("Brutal Armor") }, text = "The brutal hauberk sits well on you, I can hear it. Ula'elek, Orm and Velora will finish the set if you bring them what they ask, and then nobody will mistake you for a recruit." },
         { id = "h_orcwar", when = { class = "WARRIOR", race = "Orc" }, text = "A young orc warrior, climbing to an old orc's forge. In my day we forged weapons for demons' wars and never asked why, so I'm glad to be forging for yours." },
-        { id = "h_trollwar", when = { class = "WARRIOR", race = "Troll" }, text = "A Darkspear warrior, by the light step and the laughing. Ula'elek at Sen'jin is a friend of mine and a better jeweller than a smith, but don't tell him I said so." },
+        { id = "h_trollwar", when = { class = "WARRIOR", race = "Troll" }, text = "A Darkspear warrior, by the light step and the laughing. Ula'elek at Sen'jin is a friend of mine and a better jeweller than a smith, but I'll deny it if he asks." },
         { id = "h_notwar", when = { ["not"] = { class = "WARRIOR" } }, text = "You're no warrior, by your step, and I've little for anyone else. But sit by the forge if you like, because the wind on this mountain bites." },
       },
       again = {
@@ -537,7 +537,7 @@ P:NPC {
       lines = { { id = "mk2_default", text = "No shield ever started a war. I forged blades my whole life and watched them carry our people into ruin, so I'd rather the young ones learn to love their shields before they learn to love the axe." } },
       choices = {
         { text = "A shield is worth more than any blade.", next = "BACK", reply = "Uzzek says the same, every day. He'll be glad of you.", fx = { align = { honor = 1 } } },
-        { text = "A shield never won a war either.", next = "BACK", reply = "No, but it brought a great many warriors home from them. Think on which matters more.", fx = { align = { honor = -1 } } },
+        { text = "A shield never won a war either.", next = "BACK", reply = "True. It also brought a great many warriors home from them. Think on which matters more.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -558,7 +558,7 @@ P:NPC {
     blade = {
       lines = { { id = "bl_default", text = "They make me ashamed of the green fire I once worked by. They light fel braziers on Dreadmist Peak, not far from here, and I can smell it on the wind, sour like hot copper, every time the wind turns north." } },
       choices = {
-        { text = "Then they should be stopped.", next = "BACK", reply = "They should, and if I were thirty years younger and could see past my own hand, I'd climb Dreadmist myself. Go in my place, if you're willing.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
+        { text = "Then they should be stopped.", next = "BACK", reply = "If I were thirty years younger and could see past my own hand, I'd climb Dreadmist myself. Go in my place, if you're willing.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
         { text = "Fire is fire, whatever colour it burns.", next = "BACK", reply = "I said that once, when I was a young smith, and I'd not wish his eyes on you. Fel fire eats more than it burns.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

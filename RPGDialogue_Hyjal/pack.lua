@@ -2,7 +2,7 @@ RPGDialogueAPI:RegisterPack {
   id = "rpgd.hyjal",
   name = "Mount Hyjal",
   author = "RPG Dialogue",
-  version = "1.28.0",            -- this pack's own version: see CHANGELOG.md here
+  version = "1.29.0",            -- this pack's own version: see CHANGELOG.md here
   format = 1,
   priority = 0,
   requires = { "rpgd.world" },

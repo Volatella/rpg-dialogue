@@ -591,7 +591,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, and welcome back! The galestriders perk up whenever you come round, and so do I." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Gale's greetings, and welcome back! The galestriders perk up whenever you come round, and I'm not far behind them." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you. Mind the young ones and keep your voice down; you've upset them before." },
     { id = "g_default", text = "Gale's greetings, and welcome to Fairweather Stables! Mind the young ones, they nip." },
     { id = "g_again", when = { metBefore = true }, text = "{name}, you're back with us! The galestriders remember you, I'm sure of it." },

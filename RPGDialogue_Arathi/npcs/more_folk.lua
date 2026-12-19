@@ -451,7 +451,7 @@ P:NPC {
       },
     },
     q7_oslight2 = {
-      lines = { { id = "q7_oslight2_l", text = "Some do, and the rest believe in him, which isn't quite the same and works nearly as well. He eats what the soldiers eat and stands the cold watch once a week, and men will follow that a long way." } },
+      lines = { { id = "q7_oslight2_l", text = "Most of them, and the rest believe in him, which isn't quite the same and works nearly as well. He eats what the soldiers eat and stands the cold watch once a week, and men will follow that a long way." } },
       choices = {
         { text = "That's how a commander should be.", next = "BACK", reply = "It is. I only wish Stormwind had a few more of his kind." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -587,7 +587,7 @@ P:NPC {
 
     horde = {
       lines = {
-        { id = "hd_default", text = "You shouldn't, and I shouldn't be talking to you. But you'll find Deathstalker Mortis at Hammerfall wants the same crates I do, so I suppose we've that much in common." },
+        { id = "hd_default", text = "Fair question, and I shouldn't be talking to you. But you'll find Deathstalker Mortis at Hammerfall wants the same crates I do, so I suppose we've that much in common." },
       },
       choices = {
         { text = "Then we'll see who carries more.", next = "END" },
@@ -1282,7 +1282,7 @@ P:NPC {
     sg_ap_teacher = {
       lines = { { id = "sg_ap_teacher_l", text = "Nobody. In the camps there was nothing to cook, and after Thrall freed us I learned by burning things until I stopped. Every buzzard wing I serve has a hundred bad ones behind it, and I remember each of them." } },
       choices = {
-        { text = "Then Grubnak has a better start than you did.", next = "BACK", reply = "He does, and I tell him so every time he complains.", fx = { affinity = 1 } },
+        { text = "Then Grubnak has a better start than you did.", next = "BACK", reply = "I tell him so every time he complains.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1348,7 +1348,7 @@ P:NPC {
     },
     hammerfall_ground = {
       lines = {
-        { id = "hg_default", text = "Yes, and I tell the young grunts so when they complain about the dust. Drum Fel remembers more of it than I do, and he will tell you, if you can stand to hear an old orc be right for an hour." },
+        { id = "hg_default", text = "I tell the young grunts so when they complain about the dust. Drum Fel remembers more of it than I do, and he will tell you, if you can stand to hear an old orc be right for an hour." },
       },
       choices = {
         { text = "I'll listen to him.", next = "BACK" },
@@ -1479,7 +1479,7 @@ P:NPC {
   nodes = {
     w2_cut = {
       lines = {
-        { id = "w2_cut_l", text = "Boar shoulder. It is tough, so the warriors think it is cheap meat, and they leave it to me. Slow it over a low fire and it falls off the bone, but do not tell Slagg I said so." },
+        { id = "w2_cut_l", text = "Boar shoulder. It is tough, so the warriors think it is cheap meat, and they leave it to me. Slow it over a low fire and it falls off the bone, but Slagg is not to hear that from you." },
       },
       choices = {
         { text = "You're keeping it from Slagg?", next = "w2_cut2" },
@@ -1772,7 +1772,7 @@ P:NPC {
       },
       choices = {
         { text = "Some losses don't belong in a ledger. Leave it blank.", next = "BACK", reply = "Yeah. That's what I figured, too.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Every loss has a price. Seahorn will want it.", next = "BACK", reply = "He will, and I'll give him the ships and the cargo to the copper. The rest he can ask me to my face.", fx = { align = { light = -1 } } },
+        { text = "Every loss has a price. Seahorn will want it.", next = "BACK", reply = "I'll give him the ships and the cargo to the copper. The rest he can ask me to my face.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1903,7 +1903,7 @@ P:NPC {
     },
     w2_horde = {
       lines = {
-        { id = "w2_horde_l", text = "Never, and don't say it so loudly. Captain Nials would have my tent down and my mule confiscated before supper. The orcs at Hammerfall have their own traders, and they're welcome to them." },
+        { id = "w2_horde_l", text = "Light, no, and don't say it so loudly. Captain Nials would have my tent down and my mule confiscated before supper. The orcs at Hammerfall have their own traders, and they're welcome to them." },
       },
       choices = {
         { text = "Never once?", next = "w2_horde2" },
@@ -2154,7 +2154,7 @@ P:NPC {
     },
     af_drovnar = {
       lines = {
-        { id = "af_drovnar_1", text = "He is, and he says the Highlands remind him of nothing at all, which he means as a compliment. He's a good neighbour, quiet and sober, at least until the supply wagon brings in a cask from Ironforge." },
+        { id = "af_drovnar_1", text = "Drovnar says the Highlands remind him of nothing at all, which he means as a compliment. He's a good neighbour, quiet and sober, at least until the supply wagon brings in a cask from Ironforge." },
       },
       choices = {
         { text = "I'll look him up when the cask arrives.", next = "BACK" },
@@ -2219,7 +2219,7 @@ P:NPC {
     danger = {
       big = true,
       lines = {
-        { id = "da_default", text = "Some do, and I mean that plainly. The Witherbark trolls to the east take heads, the Boulderfist ogres to the west take everything, and the Syndicate hold Stromgarde's streets. I go out for hides with two of the Captain's men or not at all." },
+        { id = "da_default", text = "They do, and I mean that plainly. The Witherbark trolls to the east take heads, the Boulderfist ogres to the west take everything, and the Syndicate hold Stromgarde's streets. I go out for hides with two of the Captain's men or not at all." },
       },
       choices = {
         { text = "No hide is worth a life. You're right to wait.", next = "BACK", reply = "So my wife said, in her last letter, and she underlined it.", fx = { align = { order = 1 } } },
@@ -3107,7 +3107,7 @@ P:NPC {
         { id = "wr_default", text = "They think it is soft work, until the strap of a shoulder plate gives way in a fight and they come to me holding the pieces. I mend it, and I say nothing, and I let them stand there while I do it slowly." },
       },
       choices = {
-        { text = "Every craft serves the Horde. They should respect it.", next = "BACK", reply = "They should, and the wise ones do. Tor'gan thanks me every time, and he is the wisest in the fort.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Every craft serves the Horde. They should respect it.", next = "BACK", reply = "The wise ones do. Tor'gan thanks me every time, and he is the wisest in the fort.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them sneer. Charge them double.", next = "BACK", reply = "Hah! I have thought of it. But a fort that cheats its own warriors does not stand long.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

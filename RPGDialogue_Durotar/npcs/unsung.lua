@@ -219,7 +219,7 @@ P:NPC {
       lines = { { id = "p_default", text = "In the internment camps, if you can believe it, with sticks behind the guards' backs. When the Warchief broke the camps open, those sticks became axes, and I have not put one down since." } },
       choices = {
         { text = "The camps made the Horde stronger.", next = "BACK", reply = "Stronger, maybe, but at a price no orc should have to pay. I'd rather we'd grown strong some other way.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The camps were a crime. Nothing good came of them.", next = "BACK", reply = "They were, and I'll never forget it. But the axe I picked up there is the one I still carry.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The camps were a crime. Nothing good came of them.", next = "BACK", reply = "A crime, and I'll never forget it. But the axe I picked up there is the one I still carry.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -308,7 +308,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I heal anyone who bleed, because the loa don't ask what you be before they give. But that servant of yours be standing over my cots like a vulture, mon, and if it touch a recruit, I won't be healing it, so call it back." },
       },
       choices = {
-        { text = "Fair. What follows me keeps its distance from the recruits.", next = "BACK", reply = "We get along fine, mon. The loa be watching that thing, and so am I.", fx = { align = { light = 1 } } },
+        { text = "Fair. What follows me keeps its distance from the recruits.", next = "BACK", reply = "We get along fine, mon. The loa be watching that thing, and I be watching it right alongside dem.", fx = { align = { light = 1 } } },
         { text = "What follows me does what I tell it. That's all.", next = "BACK", reply = "Then tell it to stay away from my recruits, mon, or you be healing yourself next time.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -474,7 +474,7 @@ P:NPC {
       },
       choices = {
         { text = "My beast eats first. That's only fair.", next = "BACK", reply = "Good hunter, and your beast will love you for it. Here's the jerky.", fx = { align = { honor = 1 } } },
-        { text = "It can hunt its own food. That's what beasts do.", next = "BACK", reply = "It can, but it'll be hungry and slow when you need it. Buy the jerky, hunter.", fx = { align = { honor = -1 } } },
+        { text = "It can hunt its own food. That's what beasts do.", next = "BACK", reply = "Sure, and it'll be hungry and slow when you need it. Buy the jerky, hunter.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -485,7 +485,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pay for every scrap. I'm no thief.", next = "BACK", reply = "Good, then we'll get along. I've no use for Gornek's water-carriers.", fx = { align = { honor = 1 } } },
-        { text = "Count all you like. You'll never catch me.", next = "BACK", reply = "Maybe not, but Gornek will, and he's not as forgiving. Pay for what you take.", fx = { align = { honor = -1 } } },
+        { text = "Count all you like. You'll never catch me.", next = "BACK", reply = "I won't need to. Gornek will, and he's not as forgiving. Pay for what you take.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -673,7 +673,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "One tried, a Burning Blade sympathiser with a blade that glowed green, and Gar'Thok's grunts dragged him off before I'd finished saying no. I sell honest steel to honest Horde, and I'd like to keep it that way." },
+        { id = "xlock_default", text = "One tried, a Burning Blade sympathiser with a blade that glowed green, and Gar'Thok's grunts dragged him off before I'd finished saying no. I sell honest steel to honest Horde, and nobody else gets so much as a dagger." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "One tried, a Burning Blade sympathiser with a blade that glowed green, and Gar'Thok's grunts dragged him off before I'd finished saying no. You've got that same sulphur stink trailing behind you on that thing, so it stays off my counter, and I'll sell honest steel to you alone." },
       },
       choices = {
@@ -749,7 +749,7 @@ P:NPC {
       lines = { { id = "e_default", text = "The humans of Kul Tiras who built Tiragarde Keep on our coast, the Burning Blade cultists in their caves, and the centaur and quilboar on every border. Gar'Thok keeps the grunts busy with all of them." } },
       choices = {
         { text = "Drive the Kul Tirans into the sea.", next = "BACK", reply = "Gar'Thok would agree with you, and so would I. The sea's welcome to them.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Let them be, if they keep to their walls.", next = "BACK", reply = "They don't, and they never have. But I'll sell to anyone who keeps them busy.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "Let them be, if they keep to their walls.", next = "BACK", reply = "Walls? They never keep to them. But I'll sell to anyone who keeps them busy.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -804,7 +804,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "I'd teach them to pay attention, which is most of what praying is, I think. A hunter who sits quiet beside a hurt beast and waits learns more about it than one who bandages it and walks off, and the beast learns more about him too." } },
       choices = {
         { text = "Patience heals as much as any spell, Thotar.", next = "BACK", reply = "The beasts know it better than we do. Sit with them, and they'll heal.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Speed heals better. A slow healer loses the beast.", next = "BACK", reply = "Sometimes, but a fast healer who doesn't listen misses the second wound. Be patient anyway.", fx = { align = { light = -1 } } },
+        { text = "Speed heals better. A slow healer loses the beast.", next = "BACK", reply = "A fast healer who doesn't listen misses the second wound. Be patient anyway.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -832,7 +832,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "A beast follows a hunter because it chooses to, and that thing follows you because it can't do anything else. I won't call you a cultist, but I'll tell you plainly that the land doesn't like what you've chained to you." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A beast follows a hunter because it chooses to, and yours follows you because it can't do anything else, which I can see in the way it watches your back instead of the road. I won't call you a cultist, but the land doesn't like what you've chained to you, and neither do I." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "A beast follows a hunter because it chooses to, and yours follows you because it can't do anything else, which I can see in the way it watches your back instead of the road. I won't call you a cultist, but the land doesn't like what you've chained to you, and I'm of the same mind." },
       },
       choices = {
         { text = "Then I'll keep it far from your beasts.", next = "BACK", reply = "My wolf will be grateful. Keep it far, and we'll get along.", fx = { align = { light = 1 } } },
@@ -1005,7 +1005,7 @@ P:NPC {
       },
     },
     tr_troll = {
-      lines = { { id = "trtr_default", text = "They did, and I will not pretend to teach a Darkspear anything about raptors. Your people raised them from the egg on the islands, and the ones you brought to Sen'jin still let no one but a troll near the pens." } },
+      lines = { { id = "trtr_default", text = "I will not pretend to teach a Darkspear anything about raptors. Your people raised them from the egg on the islands, and the ones you brought to Sen'jin still let no one but a troll near the pens." } },
       choices = {
         { text = "Then what can an orc teach me?", next = "tr_troll2" },
         { text = "Back to the road.", next = "h_road" },
@@ -1131,7 +1131,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "We do, and the good ones don't admit it, because it spoils the image. The warrior stands out front where the Kul Tirans can see him, and while they shoot at him my students walk around the back and finish it, so if you hear a scream behind the enemy line, that's teamwork." } },
+      lines = { { id = "xwarcl_default", text = "Busy as ants, and the good ones don't admit it, because it spoils the image. The warrior stands out front where the Kul Tirans can see him, and while they shoot at him my students walk around the back and finish it, so if you hear a scream behind the enemy line, that's teamwork." } },
       choices = {
         { text = "I'll stand out front. Someone has to.", next = "BACK", reply = "My students will thank you for it, quietly, from behind you.", fx = { align = { honor = 1 } } },
         { text = "Let the rogues take the front for once.", next = "BACK", reply = "Ha! They'd die, and you know it. Stand out front, and let them do what they do.", fx = { align = { honor = -1 } } },

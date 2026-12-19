@@ -74,7 +74,7 @@ P:NPC {
     },
     dd_backus_s = {
       lines = {
-        { id = "dd_backus_s_a", text = "No, and I'll walk it a little slower for that. Mind, the Watch is stretched so thin that the Commander had to beg for help to stop one dead thing, and that ought to worry anyone who's thinking about what comes next." },
+        { id = "dd_backus_s_a", text = "They won't. I'll walk it a little slower for that. Mind, the Watch is stretched so thin that the Commander had to beg for help to stop one dead thing, and that ought to worry anyone who's thinking about what comes next." },
       },
       choices = {
         { text = "Then Stormwind should send more soldiers.", next = "dd_backus_s2", fx = { align = { order = 1 } } },

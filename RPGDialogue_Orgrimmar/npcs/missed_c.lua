@@ -219,13 +219,13 @@ P:NPC {
         { id = "x4_thrall2_1", text = "Slowly, and then all at once, when Drek'Thar named him the son of Durotan and showed us the blanket he was found wrapped in. He learned the spirits from our far seer and rode with a white wolf called Snowsong, and when he went south to free the camps, the best of our young ones went with him." },
       },
       choices = {
-        { text = "The clan gave the Horde its Warchief.", next = "BACK", reply = "We did, and we have not forgotten it, even if Orgrimmar sometimes has." },
+        { text = "The clan gave the Horde its Warchief.", next = "BACK", reply = "Gave him, and gladly. We have not forgotten it, even if Orgrimmar sometimes has." },
         { text = "I didn't know he rode a Frostwolf.", next = "BACK", reply = "Every Frostwolf knows it. Ask him about Snowsong some day, if you are ever brave enough to speak to him.", fx = { learn = { "alterac" } } },
       },
     },
     x4_aid = {
       lines = {
-        { id = "x4_aid_1", text = "Some, and never enough. The Warsong take the best warriors to Ashenvale, and the city keeps the rest behind its walls, so it is left to fighters like you to answer the horn." },
+        { id = "x4_aid_1", text = "A trickle. Never enough. The Warsong take the best warriors to Ashenvale, and the city keeps the rest behind its walls, so it is left to fighters like you to answer the horn." },
       },
       choices = {
         { text = "Surely the Warchief could spare more warriors?", next = "x4_aid2" },
@@ -302,7 +302,7 @@ P:NPC {
       choices = { { text = "Then I spoke too quickly. Something else.", next = "BACK" } },
     },
     stayed = {
-      lines = { { id = "s_default", text = "Some did, and you will find them in this city. The rest of us would not leave the graves of our kin or the valley that sheltered us through the years of exile, and Thrall did not ask it of us." } },
+      lines = { { id = "s_default", text = "A few came. You will find them in this city. The rest of us would not leave the graves of our kin or the valley that sheltered us through the years of exile, and Thrall did not ask it of us." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     dwarves = {

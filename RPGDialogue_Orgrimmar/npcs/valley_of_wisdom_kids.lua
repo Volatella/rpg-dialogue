@@ -487,7 +487,7 @@ P:NPC {
       },
       choices = {
         { text = "Your grandmother. Keeping people alive matters most.", next = "BACK", reply = "I knew it! I'm going to tell Mogra right now, and she'll have to let me keep healing.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Mogra. Sometimes you have to fight to win.", next = "BACK", reply = "Maybe, but if I stop healing, nobody's left to fight. I'll ask my grandmother again.", fx = { align = { light = -1 } } },
+        { text = "Mogra. Sometimes you have to fight to win.", next = "BACK", reply = "But if I stop healing, nobody's left to fight. I'll ask my grandmother again.", fx = { align = { light = -1 } } },
         { text = "I think you already know.", next = "BACK", fx = { trait = { witty = 1 } } },
       },
     },

@@ -77,7 +77,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xwarlock_default", text = "Oh, you'd be surprised, and I've learned to label them all very carefully, because a clerk who can't account for a box that hums is not much of a clerk. Keep your shards in your bags and your gold with me, and we'll both sleep well, or whatever it is we do now." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, and I've learned to label them all very carefully, and I'll ask your demon to stop looming over the counter where the clerks can see it. Keep your shards in your bags and your gold with me, and we'll both sleep well, or whatever it is we do now." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "All sorts, and I've learned to label them all very carefully, and I'll ask your demon to stop looming over the counter where the clerks can see it. Keep your shards in your bags and your gold with me, and we'll both sleep well, or whatever it is we do now." },
       },
       choices = {
         { text = "My vault will stay quiet and orderly, Montague.", next = "BACK", reply = "Splendid. An orderly vault is the foundation of an orderly life, or unlife.", fx = { align = { order = 1 } } },
@@ -139,7 +139,7 @@ P:NPC {
     vaults = {
       lines = { { id = "v_default", text = "Much older. They belonged to the royal family of Lordaeron, after a fashion. These were catacombs and crypts beneath the palace, and some of the vaults were already full of very old kings when we moved in. We've since made other arrangements for them." } },
       choices = {
-        { text = "That seems disrespectful.", next = "BACK", reply = "Perhaps, but the kings are very well kept, and they've never complained about the rent.", fx = { align = { light = 1 } } },
+        { text = "That seems disrespectful.", next = "BACK", reply = "Possibly. The kings are very well kept, though, and they've never complained about the rent.", fx = { align = { light = 1 } } },
         { text = "The dead kings don't need the space.", next = "BACK", reply = "They don't, and they're remarkably quiet neighbours besides. I've rented the spare shelf.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "What arrangements?", next = "vaults_arr" },
       },
@@ -153,7 +153,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I trust gold, which is the only thing in this city that hasn't changed its loyalties since the plague. The Horde's coin spends the same in Orgrimmar as it does here, and I've found the orcs settle their debts more promptly than Lordaeron's nobles ever did." } },
       choices = {
         { text = "Then we'll keep our debts paid, and our word with them.", next = "BACK", reply = "Very proper, and the orcs will appreciate it. A paid debt is the best treaty there is.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Debts are for the weak. I pay what I must.", next = "BACK", reply = "Pay a little interest on what you must, then, and I'll be glad of it.", fx = { align = { honor = -1 } } },
+        { text = "Debts are for the weak. I pay what I must.", next = "BACK", reply = "Pay a little interest on what you must, then, and the bank will be the happier for it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -174,7 +174,7 @@ P:NPC {
       },
       choices = {
         { text = "Your vaults are safe from me, sir.", next = "BACK", reply = "Splendid, and I'll not check your pockets on the way out, much.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "No ledger catches everything, Mister Montague.", next = "BACK", reply = "No, but mine catches enough to worry the ones it misses. Do try me, if you're feeling brave.", fx = { align = { order = -1 } } },
+        { text = "No ledger catches everything, Mister Montague.", next = "BACK", reply = "Mine catches enough to worry the ones it misses. Do try me, if you're feeling brave.", fx = { align = { order = -1 } } },
         { text = "These vaults look older than the Forsaken.", next = "vaults" },
       },
     },
@@ -331,7 +331,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Every day, a little, though I've stopped minding it the way I used to. I raised horses near Brill and they'd come to the fence when I called, and now I have to earn each beast over again, so you don't know how lucky you are to smell alive." } },
       choices = {
         { text = "Your patience is a gift. Keep earning them.", next = "BACK", reply = "I'll keep earning them, every one, even the bitey ones. Thank you, druid.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Beasts follow strength, Anya, not kindness.", next = "BACK", reply = "Some do, but the ones that follow kindness follow longer. I'll keep my way.", fx = { align = { light = -1 } } },
+        { text = "Beasts follow strength, Anya, not kindness.", next = "BACK", reply = "The ones that follow kindness follow longer. I'll keep my way.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -343,7 +343,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave your beasts in peace, Anya.", next = "BACK", reply = "Much obliged. The bats are nervous enough as it is.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Creeping's my trade. Your bats will cope.", next = "BACK", reply = "They will, but they'll keep me up for a week. Practise elsewhere, please.", fx = { align = { order = -1 } } },
+        { text = "Creeping's my trade. Your bats will cope.", next = "BACK", reply = "They'll cope, and keep me up for a week doing it. Practise elsewhere, please.", fx = { align = { order = -1 } } },
         { text = "I'd guess the animals fear you.", next = "fear" },
       },
     },
@@ -780,8 +780,8 @@ P:NPC {
       choices = {
         { text = "A miner should leave the deep tunnels shored for those who come after.", next = "BACK", reply = "Right enough. I've buried too many lads under unshored rock already.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Take the ore and let the tunnel fall. Nobody else is digging.", next = "BACK", reply = "Somebody always is, sooner or later, and they'll curse your name.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Whatever's down there, the Light should find it first.", next = "BACK", reply = "It should, and I'll follow right behind you. Bring your Light down any time.", fx = { align = { light = 1 } } },
-        { text = "Let whatever's down there stay buried. Some things should.", next = "BACK", reply = "Some should, but I'm a miner, and burying is the opposite of my trade. I'll take my chances.", fx = { align = { light = -1 } } },
+        { text = "Whatever's down there, the Light should find it first.", next = "BACK", reply = "Then lead on, and I'll follow right behind you. Bring your Light down any time.", fx = { align = { light = 1 } } },
+        { text = "Let whatever's down there stay buried. Some things should.", next = "BACK", reply = "Not by me. I'm a miner, and burying is the opposite of my trade. I'll take my chances.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -870,7 +870,7 @@ P:NPC {
       lines = { { id = "c_default", text = "The catacombs were miners' work, dug long ago by the builders of old Lordaeron, and the Scourge started on the rest and we finished it. Every tunnel down here was dug by somebody's hands, and some of those hands are still working." } },
       choices = {
         { text = "The dead built their own city. I admire that.", next = "BACK", reply = "So do I, and I'm proud to have done my share. A city's a city, whoever digs it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The Scourge dug it. That's not much to admire.", next = "BACK", reply = "Perhaps not, but we finished it, and that's something. The Scourge never put a roof on anything.", fx = { align = { order = -1 } } },
+        { text = "The Scourge dug it. That's not much to admire.", next = "BACK", reply = "Maybe not much. We finished it, and that's something. The Scourge never put a roof on anything.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1230,7 +1230,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     disloyal = {
-      lines = { { id = "d_default", text = "No, and the worst are the Syndicate in Alterac, who were nobles once and sell their knives to anyone now. A few of ours forgot whose city this is, too, and we don't speak of them, and neither should you." } },
+      lines = { { id = "d_default", text = "Sadly not. The worst are the Syndicate in Alterac, who were nobles once and sell their knives to anyone now. A few of ours forgot whose city this is, too, and we don't speak of them, and neither should you." } },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "syndicate" } } } },
     },
     xhsham = {
@@ -1586,7 +1586,7 @@ P:NPC {
       lines = { { id = "l_default", text = "A midwife in the capital. I brought children into the world for twenty years, and then the plague took them out again. Some of them are in this city now, and I'm glad I can still look after them." } },
       choices = {
         { text = "That's a hard thing to bear.", next = "BACK", reply = "Hard, love, but I'm bearing it. Some of them still come to me for stitches.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "The past is dead. Leave it buried.", next = "BACK", reply = "Perhaps, but they're walking about in this city, and I'll not leave them. Some things you don't bury.", fx = { align = { light = -1 } } },
+        { text = "The past is dead. Leave it buried.", next = "BACK", reply = "Easily said. They're walking about in this city, though, and I'll not leave them. Some things you don't bury.", fx = { align = { light = -1 } } },
       },
     },
     more = {
@@ -1795,8 +1795,8 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "They would, and I'd ask you not to test it, because I've pulled up enough boots and buckles from that green water to know someone already has. The fish don't mind, but I do, a little." },
-        { id = "xrogue_scourge", when = { race = "Scourge" }, text = "They would, and I've a feeling you knew the old city's ditches well enough in life to judge. I've pulled up enough boots from that green water to know someone's tried it already, so please don't add to the collection." },
+        { id = "xrogue_default", text = "Oh, I'm sure they do. I'd ask you not to test it, because I've pulled up enough boots and buckles from that green water to know someone already has. The fish don't mind, but I do, a little." },
+        { id = "xrogue_scourge", when = { race = "Scourge" }, text = "No doubt, and I've a feeling you knew the old city's ditches well enough in life to judge. I've pulled up enough boots from that green water to know someone's tried it already, so please don't add to the collection." },
       },
       choices = {
         { text = "I'll keep my business out of your canals.", next = "BACK", reply = "Do. There are enough boots in there already.", fx = { affinity = 1, align = { order = 1 } } },

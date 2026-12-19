@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Less to thieves than to the dust, and the dust doesn't even have the decency to run off with it. The Captain's men keep a close eye on the store, so most of the light fingers here belong to the centaurs, and they prefer whole wagons." } },
       choices = {
         { text = "I'd never steal from the last green spot in Desolace.", next = "BACK", reply = "That's a nice thing to say, though I'm not sure anything in Desolace counts as green.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A good thief would have taken it before you noticed.", next = "BACK", reply = "Maybe so, but the centaur already have, and they've left me with nothing worth taking twice.", fx = { align = { order = -1 } } },
+        { text = "A good thief would have taken it before you noticed.", next = "BACK", reply = "Too late. The centaur already have, and they've left me with nothing worth taking twice.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "xlock_default", text = "Not badly, just carefully, because the Burning Blade are only a few days' walk south and everyone's heard what goes on at Thunder Axe. Spend your coin, keep your temper, and they'll come round, the way they did with me when I first set up shop." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not badly, just carefully, because the Burning Blade are a few days' walk south, and your demon standing in my doorway does remind them of it. Send it off while you shop, spend your coin and keep your temper, and they'll come round, the way they did with me." } },
       choices = {
         { text = "Coin spent, temper kept. I can manage that.", next = "BACK", reply = "Good, then you'll find the Point less frightened of you than you'd expect, given time.", fx = { align = { order = 1 } } },
-        { text = "Their fear isn't my problem to fix. It might be useful.", next = "BACK", reply = "It isn't, but it'll be your problem when they won't sell you anything, so it's worth a little patience.", fx = { align = { order = -1 } } },
+        { text = "Their fear isn't my problem to fix. It might be useful.", next = "BACK", reply = "It'll be your problem when they won't sell you anything, so it's worth a little patience.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -259,7 +259,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Precious little, I'm afraid, because the lizards are as tough as boots and the scorpids taste of sand. The deer up here around the Point are better, though there aren't many left, and I'd like to keep it that way." },
+        { id = "xhuntcl_default", text = "Precious little, I'm afraid, because the lizards are as tough as boots and the scorpids taste of sand. The deer up here around the Point are better, though there aren't many left, and I'd sooner leave the last of them be." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Bring {pet} round to the back door, if you like, because there are always scraps, and I never could stand to see a beast go hungry." },
       },
       choices = {

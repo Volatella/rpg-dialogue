@@ -115,7 +115,7 @@ P:NPC {
       choices = { { text = "That's a good use of the years. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     name = {
-      lines = { { id = "n_default", text = "It isn't, and I earned it a long time ago doing work I don't describe to strangers. A few of the young ones from Orgrimmar still find their way out here to ask me questions, and I answer some of them." } },
+      lines = { { id = "n_default", text = "I earned it a long time ago doing work I don't describe to strangers. A few of the young ones from Orgrimmar still find their way out here to ask me questions, and I answer some of them." } },
       choices = {
         { text = "What do you tell the ones you answer?", next = "name2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -234,7 +234,7 @@ P:NPC {
       },
     },
     w2dug2 = {
-      lines = { { id = "w2dg2_default", text = "I did, and I didn't ask why, because he had the look he gets when someone mentions the old Horde. I kept the arrowhead, though. It's on a string round my neck, for luck, and so far it's working." } },
+      lines = { { id = "w2dg2_default", text = "Straight into the fire, and I didn't ask why, because he had the look he gets when someone mentions the old Horde. I kept the arrowhead, though. It's on a string round my neck, for luck, and so far it's working." } },
       choices = { { text = "Wise not to ask.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
@@ -359,7 +359,7 @@ P:NPC {
     jr_ot_brother = {
       lines = { { id = "jr_ot_brother_l", text = "Loud, and terrible at the drums, and always the first to share his water in the camps. He used to say he would be a farmer when the Horde was free, and then laugh at himself for saying it. I think of him every time the grain comes up from the Barrens." } },
       choices = {
-        { text = "He'd be glad of this harvest.", next = "BACK", reply = "He would, and he would eat more than his share of it.", fx = { affinity = 1 } },
+        { text = "He'd be glad of this harvest.", next = "BACK", reply = "Glad, and he would eat more than his share of it.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -394,7 +394,7 @@ P:NPC {
     },
     w2dish2 = {
       lines = {
-        { id = "w2ds2_orc", when = { race = "Orc" }, text = "It is, and that's the point, blood of my blood. We ate grey mush in the camps for years, and now there's honey from our allies on our own meat. Taste it, and tell me that isn't a victory." },
+        { id = "w2ds2_orc", when = { race = "Orc" }, text = "Strange is the point, blood of my blood. We ate grey mush in the camps for years, and now there's honey from our allies on our own meat. Taste it, and tell me that isn't a victory." },
         { id = "w2ds2_default", text = "It is strange, and that's the point. Orcs ate grey mush in the camps for years, and now there's honey from our allies on our own meat. Taste it, and tell me that isn't a victory." },
       },
       choices = { { text = "It sounds like one.", next = "BACK" }, { text = "Can we turn to something else?", next = "BACK" } },
@@ -408,7 +408,7 @@ P:NPC {
       },
     },
     jn_table2 = {
-      lines = { { id = "jn_table2_l", text = "It isn't, but it's ours, and it was hard won. On Draenor we raided for our food, and in the camps we begged for it, so a feast we grew ourselves tastes better than any banquet I could describe." } },
+      lines = { { id = "jn_table2_l", text = "It isn't always easy, but it's ours, and it was hard won. On Draenor we raided for our food, and in the camps we begged for it, so a feast we grew ourselves tastes better than any banquet I could describe." } },
       choices = {
         { text = "The Horde should feed itself, and never raid again.", next = "BACK", reply = "The Warchief hopes the same, and so do I. A full harvest is a quieter victory than any battle, and a longer one.", fx = { align = { light = 1 } } },
         { text = "If the harvest fails, the Horde takes what it needs.", next = "BACK", reply = "There speaks the old Horde, and some days I fear you're right. Let's pray to the spirits the harvest never fails.", fx = { align = { light = -1 } } },
@@ -455,7 +455,7 @@ P:NPC {
       },
     },
     grom = {
-      lines = { { id = "grom_default", text = "Many, but Grom Hellscream before all of them. He was the first of us to drink the demon's blood and the one who ended the curse, when he stood alone against Mannoroth in the canyon and killed him." } },
+      lines = { { id = "grom_default", text = "Too many to name, but Grom Hellscream before all of them. He was the first of us to drink the demon's blood and the one who ended the curse, when he stood alone against Mannoroth in the canyon and killed him." } },
       choices = {
         { text = "The first to fall and the one who freed you?", next = "grom2" },
         { text = "Where is his monument?", next = "monument" },

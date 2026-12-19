@@ -41,7 +41,7 @@ P:NPC {
   nodes = {
     dd_tiragarde = {
       lines = {
-        { id = "dd_tir_default", text = "He did, and in fewer words than I would have liked. Admiral Proudmoore came to Kalimdor to finish what the old wars began, and he died for it at Theramore, but some of his sailors never sailed home. They hold that keep out of grief as much as hatred, I think, and that makes them more dangerous, not less." },
+        { id = "dd_tir_default", text = "In fewer words than I would have liked. Admiral Proudmoore came to Kalimdor to finish what the old wars began, and he died for it at Theramore, but some of his sailors never sailed home. They hold that keep out of grief as much as hatred, I think, and that makes them more dangerous, not less." },
       },
       choices = {
         { text = "Grief or hatred, they came with swords. They get swords.", next = "dd_tiragarde2", fx = { align = { light = -1 } }, reply = "If they ever march on Durotar, they will get swords, and I'll swing the first one myself. Until then, I would rather understand them." },
@@ -129,8 +129,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "They did, and they taught me that a Frostwolf rider never cages his wolf and never rides one that has not chosen him. A hunter who remembers that will never want for a loyal companion, and the Horde could stand to remember it too." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They did, and they taught me that a Frostwolf rider never cages his wolf and never rides one that has not chosen him. Your {pet} watches me the way a Frostwolf watches a stranger, which is to say wisely, so treat it as kin, {class}." },
+        { id = "xhuntcl_default", text = "The Frostwolves taught me that a Frostwolf rider never cages his wolf and never rides one that has not chosen him. A hunter who remembers that will never want for a loyal companion, and the Horde could stand to remember it too." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "My Frostwolf kin taught me that a Frostwolf rider never cages his wolf and never rides one that has not chosen him. Your {pet} watches me the way a Frostwolf watches a stranger, which is to say wisely, so treat it as kin, {class}." },
       },
       choices = {
         { text = "My companion is my equal, Warchief, not my servant.", next = "BACK", reply = "The Frostwolves taught me the same in Alterac. Snowsong never failed me, and I doubt yours will fail you.", fx = { align = { honor = 1 } } },
@@ -142,7 +142,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Cairne is too generous. We fought the centaur beside his people in the Barrens, yes, but the tauren offered us friendship when the rest of the world wanted us back in the camps, and I have never felt that debt was paid on our side." } },
       choices = {
         { text = "Then the Horde must repay it with loyalty.", next = "BACK", reply = "It must, and I'll see that it does. Cairne deserves no less.", fx = { align = { honor = 1 } } },
-        { text = "Debts between friends shouldn't be counted at all.", next = "BACK", reply = "Perhaps not, and Cairne would agree with you. But I count it anyway, because I never want to forget it.", fx = { align = { honor = -1 } } },
+        { text = "Debts between friends shouldn't be counted at all.", next = "BACK", reply = "Cairne would say the same. But I count it anyway, because I never want to forget it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -318,7 +318,7 @@ P:NPC {
       big = true,
       narr = "He takes the Doomhammer from where it leans against the throne and turns it once in his hands before he answers.",
       lines = {
-        { id = "hd_default", text = "Once it stood for conquest. The demons made us into a weapon and pointed us at the world. Now it stands for survival, and for honour, and for each other. I mean to keep it that way." },
+        { id = "hd_default", text = "Once it stood for conquest. The demons made us into a weapon and pointed us at the world. Now it stands for survival, and for honour, and for each other. I mean to see that it stays so." },
       },
       choices = {
         { text = "I'll help you keep it.", next = "BACK", reply = "I'll be glad of the hand, and of every one like it. You're part of what I'm building here now.", fx = { affinity = 2, align = { honor = 1 } } },
@@ -490,7 +490,7 @@ P:NPC {
       },
     },
     tauren2 = {
-      lines = { { id = "tr2_default", text = "Often, and gently, which is worse than shouting because he's usually right. It was Cairne and his Arch Druid who pressed me to take in the Forsaken, and I agreed because I trust his judgement more than my own unease, and I'm still watching to see which of us was wiser." } },
+      lines = { { id = "tr2_default", text = "All the time, and gently, which is worse than shouting because he's usually right. It was Cairne and his Arch Druid who pressed me to take in the Forsaken, and I agreed because I trust his judgement more than my own unease, and I'm still watching to see which of us was wiser." } },
       choices = {
         { text = "And what do you make of the Forsaken?", next = "forsaken_p" },
         { text = "Let me take this another way, Warchief.", next = "BACK" },
@@ -671,7 +671,7 @@ P:NPC {
       },
     },
     doomhammer2 = {
-      lines = { { id = "dm2_default", text = "No, and I'm not certain I do yet, though I've stopped waiting to feel it. Orgrim led the old Horde through the Second War and lost it, and he told me once that he hoped I'd make a better Horde than he had, so every day I'm trying to answer a question a dead orc asked me." } },
+      lines = { { id = "dm2_default", text = "Ready? I'm not certain I do yet, though I've stopped waiting to feel it. Orgrim led the old Horde through the Second War and lost it, and he told me once that he hoped I'd make a better Horde than he had, so every day I'm trying to answer a question a dead orc asked me." } },
       choices = {
         { text = "You're answering it, Warchief.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask you about something else, Warchief.", next = "BACK" },
@@ -685,7 +685,7 @@ P:NPC {
       },
     },
     hyjal = {
-      lines = { { id = "hy_default", text = "It did, and at Mount Hyjal orcs and humans and night elves stood together against Archimonde, which none of us would have believed a year before. I sometimes think it was the only time this world was ever wise, and I'm afraid it won't remember how.", fx = { learn = { "burning_legion" } } } },
+      lines = { { id = "hy_default", text = "All the way to Mount Hyjal, where orcs and humans and night elves stood together against Archimonde, which none of us would have believed a year before. I sometimes think it was the only time this world was ever wise, and I'm afraid it won't remember how.", fx = { learn = { "burning_legion" } } } },
       choices = {
         { text = "Then the Horde must remember for it.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, Warchief.", next = "BACK" },
@@ -699,7 +699,7 @@ P:NPC {
         { id = "bu_cold", when = { disposition = { max = 34 } }, text = "A Warchief's burdens are his own to carry, though I'll ask you one thing about them, since you asked me. Should a Warchief rule alone, or share the weight?" },
       },
       choices = {
-        { text = "The Horde needs one strong hand, Warchief, not a council.", next = "BACK", reply = "Perhaps, but a strong hand can become a cruel one. I'll keep my chieftains close.", fx = { align = { order = 1 } } },
+        { text = "The Horde needs one strong hand, Warchief, not a council.", next = "BACK", reply = "One hand, maybe. A strong hand can become a cruel one. I'll keep my chieftains close.", fx = { align = { order = 1 } } },
         { text = "Let the chieftains share the weight, Warchief.", next = "BACK", reply = "More than you know. Perhaps I should let them share more of it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Do the elements give you no counsel?", next = "shaman_harder" },
         { text = "I'm one of your students. We listen for you.", next = "student", when = { origin = "orc_thrall_shaman" } },
@@ -1024,7 +1024,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "Some do, and I don't blame them, because my father Sen'jin died in that fight. But Thrall be raised by humans and freed by one, and he made peace with the girl in Theramore, so Vol'jin keep his hate on a short leash for the Warchief's sake." },
+        { id = "hum_s_default", text = "A few still carry it, and I don't blame them, because my father Sen'jin died in that fight. But Thrall be raised by humans and freed by one, and he made peace with the girl in Theramore, so Vol'jin keep his hate on a short leash for the Warchief's sake." },
       },
       choices = {
         { text = "The leash is wise. Hate makes a chief careless.", next = "BACK", reply = "Now you talk like a witch doctor's student. Gadrin teach me the same thing, and I only listen to him half the time.", fx = { align = { order = 1 }, opinion = { humans = "distrust" }, affinity = 1 } },
@@ -1320,7 +1320,7 @@ P:NPC {
   topics = {
     regard = {
       { id = "rg_1", text = "You interesting, {name}, and Vol'jin only waste his breath on the interesting ones. The spirits like you too, which be more than I can say for most who come in here." },
-      { id = "rg_2", when = { fondness = "earned" }, text = "You do good by the Darkspear when nobody be making you, mon. Trolls remember a debt, and so do I." },
+      { id = "rg_2", when = { fondness = "earned" }, text = "You do good by the Darkspear when nobody be making you, mon. Trolls remember a debt, and Vol'jin remember best of all." },
       { id = "rg_3", when = { race = "Troll" }, text = "You carry the Darkspear name with your head up, and dat make an old chief proud. Sen'jin would have liked you." },
       { id = "rg_al", when = { alignment = { axis = "honor", max = -30 } }, text = "You clever, and you know when to keep a card hid. Vol'jin respect dat, because the Darkspear survive by cunning more often than by spears." },
     },
@@ -1381,7 +1381,7 @@ P:NPC {
     },
     yenniku = { { id = "tp_yenniku", text = "He be my son. Say his name careful, mon; I say it every night." } },
     echo_isles = { { id = "tp_isles", text = "I see dem in my sleep: the sand, the sea, the old huts, and Zalazane's puppets walking where my father walked." } },
-    burning_blade = { { id = "tp_blade", text = "Dem be orcs who miss the demons. The Warchief watch them closer than they think, and so do I." } },
+    burning_blade = { { id = "tp_blade", text = "Dem be orcs who miss the demons. The Warchief watch them closer than they think, and Vol'jin be watchin' too." } },
     thrall = { { id = "tp_thrall", text = "Thrall pulled the Darkspear out of the sea when the murlocs and the humans would have finished us, and I swore my people to him on that beach. He never asked for de oath, and dat be why it holds." } },
     darkspear = {
       { id = "tp_darkspear", text = "The Darkspear are a small tribe with a long memory, mon, and we don't forget a friend or an enemy. We came to Kalimdor with nothing, and now we have Sen'jin, and soon we'll have the isles again." },
@@ -1431,7 +1431,7 @@ P:NPC {
         { id = "dd_ds_default", text = "Everyone who once dabbled in the old fires knew someone like him, and I've made no secret of my past. He was ambitious and not very clever, which is the most dangerous kind of warlock. You did Durotar a kindness, and you did me one too, because now Orgnil has one fewer reason to glare at my door." },
       },
       choices = {
-        { text = "Orgnil's right to watch you. You admit your past.", next = "BACK", reply = "He is, and I'd think less of him if he didn't. Watch me too, if you like; I've nothing to hide that the Warchief doesn't already know.", fx = { align = { order = 1 } } },
+        { text = "Orgnil's right to watch you. You admit your past.", next = "BACK", reply = "Orgnil does right, and I'd think less of him if he didn't. Watch me too, if you like; I've nothing to hide that the Warchief doesn't already know.", fx = { align = { order = 1 } } },
         { text = "The past's the past. What matters is whose side you're on.", next = "BACK", reply = "A generous view, and a rare one in this city. I'm on the Warchief's side, and I mean to stay there.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Neeru.", next = "BACK" },
       },
@@ -1940,7 +1940,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_rfc_default", text = "Good, because some nights my cellar smells of brimstone, and I've told the guards twice. The recruits joke that there's a city of troggs and cultists under the Cleft, and after a few ales they dare each other to look, and most come back limping. I patch them up, feed them and tell them to wait until they're grown." } },
       choices = {
-        { text = "The guards should have sealed those caves long ago.", next = "BACK", reply = "They should, and I've told them twice. Maybe they'll listen to someone who isn't holding a ladle.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The guards should have sealed those caves long ago.", next = "BACK", reply = "Long ago, and I've told them twice. Maybe they'll listen to someone who isn't holding a ladle.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the young ones go down, Gryshka. It's how they'll learn.", next = "BACK", reply = "Learn, or die, and I've buried enough recruits already. Let them grow up first.", fx = { align = { order = -1 } } },
         { text = "What do the recruits say is down there?", next = "xcl_rfc2" },
       },
@@ -2406,7 +2406,7 @@ P:NPC {
       lines = { { id = "eg_doors_l", text = "They never will. Every soul who walks into Grommash Hold walks past me first, and I look at every face, and I remember it." } },
       choices = {
         { text = "Who do you watch for most?", next = "eg_doors2" },
-        { text = "That must wear on you.", next = "BACK", reply = "It does, and I let it. A weary guard is still a guard." },
+        { text = "That must wear on you.", next = "BACK", reply = "I let it. A weary guard is still a guard." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

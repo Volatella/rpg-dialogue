@@ -80,7 +80,7 @@ P:NPC {
       },
       choices = {
         { text = "Root them out. No mercy for demon-callers.", next = "BACK", reply = "My heart answers the same, and I have seen enough of their altars to know it is the right one.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
-        { text = "Some might turn back, if they're offered a way.", next = "BACK", reply = "Perhaps, and I would not stand in the way if one truly turned, but I have not yet met that one.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
+        { text = "Some might turn back, if they're offered a way.", next = "BACK", reply = "I would not stand in the way if one truly turned, but I have not yet met that one.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
@@ -106,7 +106,7 @@ P:NPC {
     hand_use = {
       big = true,
       lines = {
-        { id = "hu_default", text = "Yes, and that troubles me more than I can tell you. Using a demon's tool to undo a demon's work feels like borrowing from a thief to pay back what he stole." },
+        { id = "hu_default", text = "It does, and that troubles me more than I can tell you. Using a demon's tool to undo a demon's work feels like borrowing from a thief to pay back what he stole." },
       },
       choices = {
         { text = "Use whatever works against demons.", next = "BACK", reply = "The braves say so, and perhaps they are right, but I still feel the thief's hand on my shoulder.", fx = { align = { order = -1 } } },
@@ -401,7 +401,7 @@ P:NPC {
       },
       choices = {
         { text = "Healing is braver than killing.", next = "BACK", reply = "I have come to believe so, after twenty years, and I am glad to hear it from someone younger.", fx = { align = { honor = 1 } } },
-        { text = "A warrior's duty is to fight. Leave growing to druids.", next = "BACK", reply = "Perhaps, but I have done my fighting, and the Earth Mother will not mind if I spend my last years growing.", fx = { align = { honor = -1 } } },
+        { text = "A warrior's duty is to fight. Leave growing to druids.", next = "BACK", reply = "I have done my fighting, and the Earth Mother will not mind if I spend my last years growing.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -469,7 +469,7 @@ P:NPC {
       },
       choices = {
         { text = "Let the kodo die where their ancestors lie.", next = "BACK", reply = "My heart agrees, though my head isn't so sure. I'll pray to the Earth Mother on it tonight.", fx = { align = { order = 1 } } },
-        { text = "Better a working life than a lonely death.", next = "BACK", reply = "Perhaps, and Smeed would say the same, though he'd say it with a price attached. You may be right; I'll think on it.", fx = { align = { order = -1 } } },
+        { text = "Better a working life than a lonely death.", next = "BACK", reply = "Smeed would say the same, though he'd say it with a price attached. You may be right; I'll think on it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Roon.", next = "BACK" },
       },
     },

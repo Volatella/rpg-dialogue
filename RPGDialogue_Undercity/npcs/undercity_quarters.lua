@@ -81,7 +81,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll be kind to them, Garrett.", next = "BACK", reply = "Kind to them, and they'll be kind to you. That's how it works with bats.", fx = { align = { light = 1 } } },
-        { text = "They're beasts of burden. They'll carry me.", next = "BACK", reply = "They will, and they'll remember how you treated them, so don't be surprised if the landing's rough.", fx = { align = { light = -1 } } },
+        { text = "They're beasts of burden. They'll carry me.", next = "BACK", reply = "Oh, they'll carry you. They'll also remember how you treated them, so don't be surprised if the landing's rough.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll send it back into the dark before I ride.", next = "BACK", reply = "The bats will be grateful. They're more sensible than people.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "They'll learn to bear it, Garrett, or they'll learn fear.", next = "BACK", reply = "They might, given years. I'd send it away all the same.", fx = { align = { order = -1 } } },
+        { text = "They'll learn to bear it, Garrett, or they'll learn fear.", next = "BACK", reply = "They might, given years. I'd still send it away.", fx = { align = { order = -1 } } },
         { text = "You've the look of an old handler.", next = "life" },
       },
     },
@@ -237,7 +237,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you tell them, when they come back?", next = "w3_tell" },
-        { text = "You could teach them more gently.", next = "BACK", reply = "I could, and they'd die more gently, which is no improvement at all. Precision is the only kindness I offer." },
+        { text = "You could teach them more gently.", next = "BACK", reply = "Gently? Then they'd die more gently, which is no improvement at all. Precision is the only kindness I offer." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -324,7 +324,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge is worth any cost.", next = "BACK", reply = "Exactly so, and I've paid it already, so I may as well collect. Every spell is a little interest.", fx = { align = { light = -1 } } },
-        { text = "Some knowledge shouldn't be taken.", next = "BACK", reply = "Perhaps, but I've yet to meet the knowledge that agreed. I'll take it anyway.", fx = { align = { light = 1 } } },
+        { text = "Some knowledge shouldn't be taken.", next = "BACK", reply = "So I'm told. I've yet to meet the knowledge that agreed. I'll take it anyway.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -475,7 +475,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "It did, or something in the room did, and the priest who blessed it swore it was coincidence. I've kept the vial and labelled it, and one day I'll know which of us was right, though I suspect neither of us will like the answer." } },
       choices = {
-        { text = "Some things aren't meant to be measured, Zinge.", next = "BACK", reply = "Perhaps not, but I'll keep the vial anyway. Something in me still wants to know.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Some things aren't meant to be measured, Zinge.", next = "BACK", reply = "You may be right. I'll keep the vial anyway. Something in me still wants to know.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Test it properly, Zinge. Faith can bear scrutiny.", next = "BACK", reply = "Exactly what I think, and the Master Apothecary would agree. I'll fetch my notes.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

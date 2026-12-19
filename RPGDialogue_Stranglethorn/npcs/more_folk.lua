@@ -473,7 +473,7 @@ P:NPC {
         { id = "h_again2", text = "Food is quick to sell, but talk is free, so stay and talk." },
       },
       choices = {
-        { text = "Clean water should be sold fair; men die without it.", next = "BACK", reply = "Yes, and I boil every jug of it myself. I could charge more, but a dead grunt buys nothing.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Clean water should be sold fair; men die without it.", next = "BACK", reply = "I boil every jug of it myself. I could charge more, but a dead grunt buys nothing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water's scarce, so charge what the thirsty will pay.", next = "BACK", reply = "The goblins at Booty Bay think as you do. In Grom'gol we are Horde, and the Horde does not bleed its own for a drink.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your food.", next = "BUSINESS", when = { faction = "Horde" } },
         { text = "What's wrong with drinking from the river?", next = "water" },
@@ -508,7 +508,7 @@ P:NPC {
     },
     live = {
       big = true,
-      lines = { { id = "li_default", text = "Some do, and some come back thin and feverish from eating the wrong fruit. A warrior who carries bread wastes no time foraging, and spends it fighting instead." } },
+      lines = { { id = "li_default", text = "Plenty come back thin and feverish from eating the wrong fruit. A warrior who carries bread wastes no time foraging, and spends it fighting instead." } },
       choices = {
         { text = "Be prepared. Carry what you need.", next = "BACK", reply = "Wise, and good for my business, which is wiser still. Take two loaves.", fx = { align = { order = 1 } } },
         { text = "The jungle provides for those strong enough to take it.", next = "BACK", reply = "It provides fevers, mostly. Come back when you have tasted the wrong berry.", fx = { align = { order = -1 } } },
@@ -818,7 +818,7 @@ P:NPC {
       },
     },
     hp_troll = {
-      lines = { { id = "hptr_default", text = "They did, and I do not forget it. Your people know these trees as I never will, and I would ask you to teach my young hunters what the Gurubashi have not burned into the ground yet." } },
+      lines = { { id = "hptr_default", text = "I do not forget it. Your people know these trees as I never will, and I would ask you to teach my young hunters what the Gurubashi have not burned into the ground yet." } },
       choices = {
         { text = "The jungle remembers my people. I'll teach them.", next = "BACK", reply = "Then the Horde is stronger for it, and so am I.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1519,7 +1519,7 @@ P:NPC {
   start = "hello",
   nodes = {
     w8_turn = {
-      lines = { { id = "w8_turn_a", text = "Many, and I'll do it again. A gnome came last season with a breastplate so pretty it belonged on a wall, and when I struck it with my hammer it cracked across the middle, so I sent him home to learn the difference." } },
+      lines = { { id = "w8_turn_a", text = "More than I can count, and I'll do it again. A gnome came last season with a breastplate so pretty it belonged on a wall, and when I struck it with my hammer it cracked across the middle, so I sent him home to learn the difference." } },
       choices = {
         { text = "That's harsh for one mistake.", next = "w8_turn2", reply = "Harsh, maybe, but a gnome learns more from a cracked breastplate than from a kind word, and this one did learn.", fx = { align = { order = -1 } } },
         { text = "Good. Armor that cracks gets people killed.", next = "w8_turn2", reply = "Aye, the whole of it, and to his credit, the gnome took the lesson to heart.", fx = { align = { order = 1 } } },
@@ -1570,7 +1570,7 @@ P:NPC {
       },
     },
     d6_horde2 = {
-      lines = { { id = "d6_horde2_a", text = "It doesn't, and some have left over it. But a breastplate saves whoever is wearing it, and I'd rather send home a smith who makes good armour for the wrong side than one who makes bad armour for the right one." } },
+      lines = { { id = "d6_horde2_a", text = "Some have left over it, aye. But a breastplate saves whoever is wearing it, and I'd rather send home a smith who makes good armour for the wrong side than one who makes bad armour for the right one." } },
       choices = {
         { text = "That's an honest view of the trade.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1763,7 +1763,7 @@ P:NPC {
       },
     },
     d6_coast2 = {
-      lines = { { id = "d6_coast2_a", text = "Bitten, stung, robbed and dunked, sure, but the Baron's Bruisers walk the nearest beaches on contest day, and the healers at the inn keep the bandages warm. Nobody's gone missin' on my watch that didn't turn up later in a tavern, and I aim to keep it that way." } },
+      lines = { { id = "d6_coast2_a", text = "Bitten, stung, robbed and dunked, sure, but the Baron's Bruisers walk the nearest beaches on contest day, and the healers at the inn keep the bandages warm. Nobody's gone missin' on my watch that didn't turn up later in a tavern, and that's a record I aim to hold." } },
       choices = {
         { text = "Good to know someone is watching the beaches.", next = "BACK" },
         { text = "Can we turn to something else?", next = "BACK" },

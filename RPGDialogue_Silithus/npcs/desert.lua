@@ -84,7 +84,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Kaldorei, a thousand years ago, who stood against the Qiraji while the great wall was raised behind them. Some lie here and some were never found, and now others come to rest beside them, travellers and soldiers who fall in the wastes, and I tend them all the same." } },
+      lines = { { id = "xapala_default", text = "Kaldorei, a thousand years ago, who stood against the Qiraji while the great wall was raised behind them. Some lie here and some were never found, and now others come to rest beside them, travellers and soldiers who fall in the wastes, and I tend them alike." } },
       choices = {
         { text = "They deserve honour. I'll pay my respects before I go.", next = "BACK", reply = "Then walk among them slowly, and say a name if one comes to you, because some of these stones have not heard their own in a thousand years.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead are dead. It's the living who need defending.", next = "BACK", reply = "The living will need defending, that is true, but a people who forget their dead soon forget why they fight at all.", fx = { align = { light = -1 } } },
@@ -135,7 +135,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They died badly, when the silithid came up out of the sand, and nobody buried them properly. I tend their graves and pray over them, and some nights I think they hear me, though I cannot be sure." } },
       choices = {
         { text = "Your care honors them. I'll tread lightly.", next = "BACK", reply = "Your gentleness honours them as well, and I think the ones who still listen will know you passed kindly.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead are dead. They don't need prayers.", next = "BACK", reply = "Perhaps not, but I need to say them, and if no one hears but the sand, the sand will at least remember they were mourned.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "The dead are dead. They don't need prayers.", next = "BACK", reply = "I need to say them, and if no one hears but the sand, the sand will at least remember they were mourned.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll be quiet here.", next = "BACK" },
       },
     },
@@ -325,7 +325,7 @@ P:NPC {
     x_warlock = {
       lines = {
         { id = "xwl_default", text = "I would be lying if I said otherwise, here among graves I have sworn to keep. But you came to Valor's Rest and said it to my face, and I would rather speak with an honest soul-taker than a dishonest priest." },
-        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "It does, and I would be lying if I said otherwise, here among graves I have sworn to keep, and you have brought your servant to stand among them too. Still, you came to Valor's Rest and told me plainly, and I would rather speak with an honest warlock and an honest demon than a dishonest priest." },
+        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "It troubles me, and I would be lying if I said otherwise, here among graves I have sworn to keep, and you have brought your servant to stand among them too. Still, you came to Valor's Rest and told me plainly, and I would rather speak with an honest warlock and an honest demon than a dishonest priest." },
       },
       choices = {
         { text = "The souls I take belong to my enemies. No one else.", next = "x_warlock_enemies" },
@@ -421,7 +421,7 @@ P:NPC {
       { id = "rg_1", text = "You walk carefully among the dead, {name}, and you do not need me to remind you. That is rarer than you might believe, even among my own people." },
       { id = "rg_2", text = "There's a gentle way about you, for all the blades you carry. The spirits here are quieter when you come up the road, and I have noticed." },
       { id = "rg_light", when = { alignment = { axis = "light", min = 30 } }, text = "There is a brightness in you that the graves seem to lean toward, the way grass leans toward the moon. I would not presume to name it, but I am glad of it." },
-      { id = "rg_horde", when = { faction = "Horde" }, text = "You are of the Horde, and still you have honoured the kaldorei dead here as though they were your own. Elune sees that, and so do I." },
+      { id = "rg_horde", when = { faction = "Horde" }, text = "You are of the Horde, and still you have honoured the kaldorei dead here as though they were your own. Elune sees that, and I will not forget it." },
     },
     confide = {
       { id = "cf_1", text = "I do not know all the names of those buried at Valor's Rest. I say the ones I know each night, and for the rest I simply say that someone remembers them." },

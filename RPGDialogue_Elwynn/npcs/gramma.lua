@@ -206,7 +206,7 @@ P:NPC {
         { text = "Who didn't you forgive?", next = "why_who" },
         { text = "And the Maclures?", next = "maclures" },
         { text = "That's a good reason.", next = "BACK", reply = "It's the only one I've got, dear, and it's enough. Sit a while.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Some things shouldn't be forgiven, Gramma.", next = "BACK", reply = "Maybe, but I've yet to find one, and I've been looking my whole life. You'll learn it too, I hope.", fx = { align = { light = -1 } } },
+        { text = "Some things shouldn't be forgiven, Gramma.", next = "BACK", reply = "Some, maybe. I've yet to find one, and I've been looking my whole life. You'll learn it too, I hope.", fx = { align = { light = -1 } } },
       },
     },
     why_who = {

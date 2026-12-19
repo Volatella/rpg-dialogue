@@ -1763,7 +1763,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye're back, an' all yer fingers still there! The gloves did their work again, an' I'm right glad tae see ye." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Ye're back. I'll sell ye leather for the cold, but I'll no' be fussin' over yer fingers this time." },
     { id = "g_hi", text = "Come in out o' the wind! Ye're no' dressed for this country, I can see that from here, an' I can mend it." },
-    { id = "g_back", when = { metBefore = true }, text = "Ye're back, an' ye've all yer fingers, so the gloves did their work. I'm glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Ye're back, an' ye've all yer fingers, so the gloves did their work. I'll take that as a compliment tae the stitchin'." },
     { id = "g_night", when = { timeOfDay = "night" }, text = "Out at this hour, in that? Ye'll freeze solid. Come an' stand by the brazier while ye look." },
   },
   notice = {
@@ -2246,7 +2246,7 @@ P:NPC {
     },
     kharanos_priest = {
       lines = { { id = "kharanos_priest_default", text = "Maxan Anvol and I have spoken once. He said that my craft imperils my soul, and I said that his cots were full and that I could empty the ridge of what was filling them, and we have not needed to speak since, though he takes my students when they are burned." } },
-      choices = { { text = "He heals them, all the same.", next = "BACK", reply = "He does, and I've noted it, so I don't pretend the man is a hypocrite.", fx = { trait = { kind = 1 } } }, { text = "Back to the craft, then.", next = "BACK" } },
+      choices = { { text = "He heals them, all the same.", next = "BACK", reply = "I've noted it, so I don't pretend the man is a hypocrite.", fx = { trait = { kind = 1 } } }, { text = "Back to the craft, then.", next = "BACK" } },
     },
     rule = {
       lines = { { id = "rule_default", text = "The first rule is that the demon is never on your side. An imp will flatter you and a voidwalker will obey you, and both are measuring the binding the whole time for the place it is weakest, so a student who tells me \"my imp likes me\" is sent home that day." } },
@@ -2296,7 +2296,7 @@ P:NPC {
     },
     blame = {
       lines = { { id = "blame_default", text = "No. Alamar Grimm does, loudly, at Anvilmar, and it wins him nothing but a cold seat by the fire, whereas the dwarves gave us a hall in their capital and asked no rent. I don't mistake a neighbour for an army." } },
-      choices = { { text = "A fair way to see it.", next = "BACK", fx = { affinity = 1 } }, { text = "Alamar lost more than most.", next = "BACK", reply = "He did, and so did I, and I've chosen not to make the dwarves pay for it." } },
+      choices = { { text = "A fair way to see it.", next = "BACK", fx = { affinity = 1 } }, { text = "Alamar lost more than most.", next = "BACK", reply = "We both did, and I've chosen not to make the dwarves pay for it." } },
     },
   },
   topics = {
@@ -2410,7 +2410,7 @@ P:NPC {
       lines = { { id = "hates2_default", text = "It's the only lever you've got besides the binding, and the binding is a big blunt lever that wears every time you pull it. Gimrizz says using their hatreds is petty and beneath the craft. What do you think?" } },
       choices = {
         { text = "Gimrizz is right. Hold the binding and nothing else.", next = "BACK", reply = "You and he'd get on beautifully, and I mean that kindly.", fx = { align = { order = 1 } } },
-        { text = "Use whatever works. They'd do the same to me.", next = "BACK", reply = "They would, and they do, so I don't feel a bit bad about the whistling.", fx = { align = { order = -1 } } },
+        { text = "Use whatever works. They'd do the same to me.", next = "BACK", reply = "Oh, they do already, so I don't feel a bit bad about the whistling.", fx = { align = { order = -1 } } },
       },
     },
     afraid = {
@@ -3078,7 +3078,7 @@ P:NPC {
       choices = {
         { text = "Conjured water should be given freely to anyone who's thirsty.", next = "BACK", reply = "Exactly, and I give it freely myself, though I'll confess I sometimes ask for a copper afterwards.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell conjured water in the desert. Thirsty folk pay anything.", next = "BACK", reply = "They'd pay anything, until it vanished in their canteens, and then they'd come looking for you.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Did you ever manage to conjure ale?", next = "BACK", reply = "Never once, and not for want of trying, so some magic is simply cruel." },
+        { text = "Did you ever manage to conjure ale?", next = "BACK", reply = "Not a drop, and not for want of trying, so some magic is simply cruel." },
         { text = "I'd like to talk about something else, Marryk.", next = "BACK" },
       },
     },
@@ -3162,7 +3162,7 @@ P:NPC {
     },
     gnomeregan = {
       lines = { { id = "gnomeregan_default", text = "Don't go, and that's my whole lecture, which I give to every student. It isn't empty, whatever they tell you, because what's down there is sick and clever, and the green in the air gets into you, and I've seen brave people walk in to fetch one more crate." } },
-      choices = { { text = "Did they come out?", next = "BACK", reply = "Some did, and they weren't well afterwards, so please, just don't go.", fx = { trait = { cautious = 1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
+      choices = { { text = "Did they come out?", next = "BACK", reply = "A few. They weren't well afterwards, so please, just don't go.", fx = { trait = { cautious = 1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     cast = {
       lines = { { id = "cast_default", text = "Watch that icicle over the door, there, clean through the middle, and I'm on my third mug. The hands remember, and it's only the counting I lose, and you don't need to count to throw frost at a trogg." } },
@@ -3845,7 +3845,7 @@ P:NPC {
       },
     },
     d0_da_axes = {
-      lines = { { id = "d0dx_default", text = "Yes, and for the hunters, and for anybody Uncle Veron says is all right. A mountaineer came last week and said Da's axe saved him from a wendigo, and Da went red right up into his beard." } },
+      lines = { { id = "d0dx_default", text = "Aye, an' for the hunters, and for anybody Uncle Veron says is all right. A mountaineer came last week and said Da's axe saved him from a wendigo, and Da went red right up into his beard." } },
       choices = {
         { text = "Your Da sounds like a good smith.", next = "BACK" },
         { text = "Let me ask you about something else, Yarlyn.", next = "BACK" },

@@ -250,7 +250,7 @@ P:NPC {
       },
     },
     listen2 = {
-      lines = { { id = "ls2_default", text = "No, but everything else goes quiet when one's near, the bats and the crickets and the wind in the grass. If the road ever falls silent while you're on it, {class}, don't stop to wonder why." } },
+      lines = { { id = "ls2_default", text = "Not a whisper. Everything else goes quiet when one's near, though, the bats and the crickets and the wind in the grass. If the road ever falls silent while you're on it, {class}, don't stop to wonder why." } },
       choices = {
         { text = "I'll remember that when it goes quiet.", next = "BACK", reply = "Do. It's the one thing I tell every patrol, and the ones who come back are the ones who listened.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },

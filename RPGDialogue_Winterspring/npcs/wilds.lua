@@ -68,8 +68,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Some do, and some never will, for a frostsaber is jealous of its territory and has no patience for a rival. The cubs are curious, though, and they've learned more from the hunters' cats than from anything I could teach them." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some do, and some never will, for a frostsaber is jealous of its territory. Your {pet} has kept still since you came in, though, and the old sabers have noticed it, which is a good sign." },
+        { id = "xhuntcl_default", text = "A few. Others never will, for a frostsaber is jealous of its territory and has no patience for a rival. The cubs are curious, though, and they've learned more from the hunters' cats than from anything I could teach them." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Not all of them, for a frostsaber is jealous of its territory. Your {pet} has kept still since you came in, though, and the old sabers have noticed it, which is a good sign." },
       },
       choices = {
         { text = "A good beast obeys. I train mine as carefully as you train yours.", next = "BACK", reply = "Careful training is a kind of respect, and I won't fault it. But a frostsaber will test that obedience the first day you bring it near.", fx = { align = { order = 1 } } },
@@ -226,7 +226,7 @@ P:NPC {
     },
     loud_fools = {
       lines = {
-        { id = "lf_default", text = "No, and Jaron Stoneshaper at Starfall is a careful one, I'll say that much for him. But I've lived long enough to see the same fools come in every generation, and I'm tired of waiting for the careful ones to outnumber them." },
+        { id = "lf_default", text = "Fair enough. Jaron Stoneshaper at Starfall is a careful one, I'll say that much for him. But I've lived long enough to see the same fools come in every generation, and I'm tired of waiting for the careful ones to outnumber them." },
       },
       choices = {
         { text = "Then judge the next one fairly.", next = "BACK" },
@@ -404,7 +404,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Something poisons them, the way the Deadwood were poisoned in Felwood, and Salfa does not know if it is the firewater or something worse. If you are a friend of the Timbermaw, prove it on the Winterfall, and Salfa will judge you by your deeds and not by your stink." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Something poisons them, like the Deadwood were poisoned, and Salfa smells a little of the same thing on the creature at your side. If you are a friend of the Timbermaw, prove it on the Winterfall, and Salfa will judge you by your deeds, though Salfa will keep one eye on that demon all the same." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Something poisons them, like the Deadwood were poisoned, and Salfa smells a little of the same thing on the creature at your side. If you are a friend of the Timbermaw, prove it on the Winterfall, and Salfa will judge you by your deeds, though Salfa will keep one eye on that demon, even so." },
       },
       choices = {
         { text = "Judge me by my deeds. I'll prove myself.", next = "BACK", reply = "Salfa will watch, and Salfa will remember what you do. The elders are slow to trust, but they do not forget a friend.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -608,7 +608,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I don't know, and the elder priestesses would scold me for saying it. But both kindle a flame in the dark, and that's all I'm trying to do at the altars, so if you come with me and stand guard while I light the torches, I won't ask whose name you whisper." } },
       choices = {
         { text = "I'll stand guard, whatever names we pray to.", next = "BACK", reply = "Then we'll have two flames against the dark, and that's more than I had this morning. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll guard you, but my faith is my own, priestess.", next = "BACK", reply = "It is, and I'd never ask you to change it. I'm just glad of your company on the road.", fx = { align = { light = -1 } } },
+        { text = "I'll guard you, but my faith is my own, priestess.", next = "BACK", reply = "I'd never ask you to change it. I'm just glad of your company on the road.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -646,13 +646,13 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I'm sure of it, though I'm a priestess and not a shaman, so I feel it as Elune's light and you'll feel it as something else. The ground around each altar stays a little warmer, and the wild things gather there even when they're dangerous to us. Whatever lives in these hills remembers that the altars once meant something." } },
       choices = {
         { text = "Sacred places deserve protecting, whoever raised them.", next = "BACK", reply = "It heartens me to hear a shaman say it. Elune's places and the spirits' places aren't so far apart, I think.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Elune's altars are no concern of the Horde's.", next = "BACK", reply = "Perhaps not, but the dark that put them out doesn't care whose altars they are. I'd be glad of your help either way.", fx = { align = { honor = -1 } } },
+        { text = "Elune's altars are no concern of the Horde's.", next = "BACK", reply = "The dark that put them out doesn't care whose altars they are, though. I'd be glad of your help either way.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Ghosts of the Highborne, I'm told, and creatures drawn to the old magic that still clings there. Elune's light will hold them back, I'm sure of it, but a friend with fire in their hands would be a comfort all the same." } },
+      lines = { { id = "xmage_default", text = "Ghosts of the Highborne, I'm told, and creatures drawn to the old magic that still clings there. Elune's light will hold them back, I'm sure of it, but a friend with fire in their hands would be a comfort nonetheless." } },
       choices = {
         { text = "Elune's light and my fire will see you through.", next = "BACK", reply = "I'll feel safer with both. Between us we'll light every torch before the ghosts know we've come.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're braver than you are wise, priestess.", next = "BACK", reply = "Maybe I am, but Elune's fires have been dark too long for my liking. You're welcome to come and keep me wise.", fx = { align = { light = -1 } } },
@@ -1041,7 +1041,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "I bargained my soul to the Legion for power, and the Legion keeps its bargains far better than any god keeps a promise. If there's redemption for me, it lies in striking back at the demon who holds my debt, and I can't do that alone." } },
       choices = {
         { text = "Then I'll help you strike back, and pray it's enough.", next = "BACK", reply = "Pray loudly, then, for I'm sure no god has heard my voice in a long age. Together we might still do some good.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some bargains can't be broken, Lorax. You made yours.", next = "BACK", reply = "Perhaps, and I know it better than you. But I'll strike back all the same, and see what breaks.", fx = { align = { light = -1 } } },
+        { text = "Some bargains can't be broken, Lorax. You made yours.", next = "BACK", reply = "I know that better than you. But I'll strike back all the same, and see what breaks.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1050,7 +1050,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Every day, in this cold. I traded the forest for power, as so many of my kind did, and the power was real, but so was the price. A druid might think there's a way back for one like me, but there is not, so do not waste your pity, only finish the tale I've started." } },
       choices = {
         { text = "Regret is a beginning. Even you can still do some good.", next = "BACK", reply = "A beginning, yes, and I've been beginning a long time. Perhaps with your help I'll finally get somewhere.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "You chose your bargain, satyr. Live with it.", next = "BACK", reply = "I am living with it, druid, which is the cruellest part. But I'll keep trying all the same.", fx = { align = { light = -1 } } },
+        { text = "You chose your bargain, satyr. Live with it.", next = "BACK", reply = "I am living with it, druid, which is the cruellest part. But I'll keep trying, for whatever it's worth.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Lorax.", next = "BACK" },
       },
     },

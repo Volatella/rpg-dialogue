@@ -276,7 +276,7 @@ P:NPC {
     duncan_liked = {
       lines = { { id = "dl_default", text = "For a while, the way you like a storm from a dry window. Then I found the red sash in his pocket, and it turned out the window was open the whole time and I was soaked through." } },
       choices = {
-        { text = "Love's no excuse for treachery. He chose his colors.", next = "BACK", reply = "He did, and the colors suited him better than I'd like to admit. I'll not make the same mistake twice, and he'll not get the chance to.", fx = { align = { order = 1 } } },
+        { text = "Love's no excuse for treachery. He chose his colors.", next = "BACK", reply = "The colors suited him better than I'd like to admit. I'll not make the same mistake twice, and he'll not get the chance to.", fx = { align = { order = 1 } } },
         { text = "Maybe he'd have left the Bloodsail for you.", next = "BACK", reply = "Maybe, and that's the thought that keeps me up at night, so thank you for that. No, he was Bloodsail to the bone, and I was a convenient bit of cargo.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -570,7 +570,7 @@ P:NPC {
       },
     },
     k_tauren = {
-      lines = { { id = "kt_default", text = "He does, and he's a menace with it, because I've seen him light his pipe and singe his own snout three times this season. He laughs it off every time, but he's started making me light it for him, which is a great honor and a great nuisance." } },
+      lines = { { id = "kt_default", text = "A pipe? He's a menace with it, because I've seen him light his pipe and singe his own snout three times this season. He laughs it off every time, but he's started making me light it for him, which is a great honor and a great nuisance." } },
       choices = {
         { text = "Seahorn should give up the pipe.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -667,7 +667,7 @@ P:NPC {
       },
     },
     eyes_revenge = {
-      lines = { { id = "eyr_default", text = "No, and I've thought about it every day since. The fellow sails on a Bloodsail ship still, and I'd know his laugh anywhere, so one day he'll walk into this tavern and I'll hear him." } },
+      lines = { { id = "eyr_default", text = "Not yet, and I've thought about it every day since. The fellow sails on a Bloodsail ship still, and I'd know his laugh anywhere, so one day he'll walk into this tavern and I'll hear him." } },
       choices = {
         { text = "Then he'll get what he deserves, and I'll help.", next = "BACK", reply = "Ye're a good sort, and I'll hold ye to that. When I hear that laugh in here, I'll shout for ye before I shout for the Bruisers.", fx = { align = { honor = -1 }, trait = { brave = 1 } } },
         { text = "Let it go, Dizzy. Revenge won't bring your eyes back.", next = "BACK", reply = "Maybe not, friend, but it'd let me sleep, and that's worth a great deal to a man who can't see daylight. Still, ye mean well, and I thank ye.", fx = { align = { honor = 1 }, trait = { kind = 1 } } },
@@ -885,7 +885,7 @@ P:NPC {
         { id = "h_again2", text = "Put it to me straight. I'd rather answer questions than have you guess." },
       },
       choices = {
-        { text = "A poison seller should tell buyers exactly what they're getting.", next = "BACK", reply = "Always, and it's why I'm still in business when cleverer men are on the bottom of the bay. Nobody's ever come back to me surprised.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A poison seller should tell buyers exactly what they're getting.", next = "BACK", reply = "Every time. It's why I'm still in business when cleverer men are on the bottom of the bay. Nobody's ever come back to me surprised.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water down the strong stuff; buyers can't tell till it fails.", next = "BACK", reply = "They can tell, and when it fails, it fails in the middle of a fight. A dead customer's friends always know where to find me.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "How does a man end up selling poison?", next = "origin" },

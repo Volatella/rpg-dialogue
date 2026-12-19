@@ -147,7 +147,7 @@ P:NPC {
     },
   },
   topics = {
-    thorium = { { id = "yt_thor", text = "Thorium's the metal o' the Gorge, an' the Brotherhood works it better than any smith in Ironforge. Don't tell them I said so." } },
+    thorium = { { id = "yt_thor", text = "Thorium's the metal o' the Gorge, an' the Brotherhood works it better than any smith in Ironforge. Just don't let Ironforge hear me say it." } },
     lokhtos = { { id = "yt_lokhtos", text = "Lokhtos Darkbargainer runs the Brotherhood's trade. He smiles like a lender an' bargains like one too." } },
     ironforge = { { id = "yt_if", text = "Ironforge has the finest forges in the world, an' the worst lenders. I miss the first an' flee the second." } },
     background = { { id = "tp_bg", text = "Ironforge made me a smith, an' the trade brought me south, an' I've stayed longer than I meant to." } },

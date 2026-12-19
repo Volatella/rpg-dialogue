@@ -92,7 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "Then better a careful hand than none.", next = "BACK", reply = "Just so. I'm glad to meet someone who thinks past the first shudder.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "No leash makes a demon safe. This should end.", next = "BACK", reply = "It's a common view, and an honest one. I'll go on being careful all the same.", fx = { align = { light = 1 } } },
+        { text = "No leash makes a demon safe. This should end.", next = "BACK", reply = "It's a common view, and an honest one. I'll go on being careful just the same.", fx = { align = { light = 1 } } },
         { text = "Let's leave it there.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
     },
     contract_broken = {
       big = true,
-      lines = { { id = "cb_1", text = "They can, and that's why one never wants to be the weaker party. Tell me, when you look at your servant, which of you do you believe is stronger?" } },
+      lines = { { id = "cb_1", text = "Which is precisely why one never wants to be the weaker party. Tell me, when you look at your servant, which of you do you believe is stronger?" } },
       choices = {
         { text = "I am. It obeys because I make it.", next = "BACK", reply = "Keep believing it; belief is half the binding. The other half is never being wrong about it.", fx = { align = { order = 1 } } },
         { text = "It is, and it's only biding its time.", next = "BACK", reply = "An honest answer, and a rare one. Come and see me before it finishes biding.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -577,7 +577,7 @@ P:NPC {
     },
     sa_boar = {
       lines = {
-        { id = "sa_boar_a", text = "It does, and that's half my trade. A hunter comes down off the hills with a pack full of boar and a face like a wet week, and he'll pay twice the price for anything with fins." },
+        { id = "sa_boar_a", text = "That's half my trade right there. A hunter comes down off the hills with a pack full of boar and a face like a wet week, and he'll pay twice the price for anything with fins." },
       },
       choices = { { text = "I can believe it.", next = "BACK" } },
     },
@@ -603,7 +603,7 @@ P:NPC {
       lines = { { id = "d6_night_a", text = "Still as glass, mostly, and then you hear the murlocs singing on the east shore, if you can call it singing. Lee Brown says it's how they call each other in for the night, and I say it's how they tell each other where my nets are." } },
       choices = {
         { text = "Have you ever seen them come this far?", next = "d6_night2" },
-        { text = "Lee Brown might be right.", next = "BACK", reply = "He might, and I'd never tell him so. Three of them came up this very pier last autumn, and I threw a bucket at them, and they threw it back." },
+        { text = "Lee Brown might be right.", next = "BACK", reply = "Lee's right, but I'd never tell him so. Three of them came up this very pier last autumn, and I threw a bucket at them, and they threw it back." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -962,7 +962,7 @@ P:NPC {
     },
     d6_worst2_g = {
       lines = {
-        { id = "d6_worst2_pal", when = { class = "PALADIN" }, text = "I would, and I'll do it now, and I'll do it again next month when you've let the straps go slack. Paladins lean into a blow instead of away from it, so you'll want the upper strap tighter than most, or you'll be wearing the shield on your elbow by the second gnoll." },
+        { id = "d6_worst2_pal", when = { class = "PALADIN" }, text = "Hand it here and I'll do it now, and I'll do it again next month when you've let the straps go slack. Paladins lean into a blow instead of away from it, so you'll want the upper strap tighter than most, or you'll be wearing the shield on your elbow by the second gnoll." },
       },
       choices = {
         { text = "You're more cheerful than you let on.", next = "BACK", fx = { affinity = 1 } },
@@ -1163,7 +1163,7 @@ P:NPC {
       },
     },
     d6_west2 = {
-      lines = { { id = "d6_west2_a", text = "Maybe not, but they've nowhere else to stand. A militiaman came through last month to buy leather for twenty jerkins and paid me half in coin and half in promises, and I took the promises, because I'd want someone to take mine." } },
+      lines = { { id = "d6_west2_a", text = "Standing up is easy. Thing is, they've nowhere else to stand. A militiaman came through last month to buy leather for twenty jerkins and paid me half in coin and half in promises, and I took the promises, because I'd want someone to take mine." } },
       choices = {
         { text = "That's generous of you.", next = "BACK", fx = { learn = { "people_militia" } } },
         { text = "Something else to ask.", next = "BACK" },

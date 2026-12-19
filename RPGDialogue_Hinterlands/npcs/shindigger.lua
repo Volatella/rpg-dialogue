@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "Old wars shouldn't stop new trade.", next = "BACK", reply = "They shouldn't, perhaps, and yet they do. The trolls burned my grandfather's orchard outside Silvermoon, and I find I still count the trees when one of them asks my prices.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Some debts can't be paid in gold.", next = "BACK", reply = "No, they cannot, and I'm glad you understand. The forests of Quel'Thalas remember, and so do I.", fx = { align = { honor = 1 } } },
+        { text = "Some debts can't be paid in gold.", next = "BACK", reply = "No, they cannot, and I'm glad you understand. The forests of Quel'Thalas remember, and I have not forgotten either.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -403,7 +403,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Along this road and every other, and they set snares the way my father taught me, because they're tauren and they learned the same as we did. If you see a snare, there's a Grimtotem watching it, and we should go around." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, and they set snares the way my father taught me, because they're tauren and they learned the same as we did. Your {pet} makes me feel safer, {class}, because it would hear the Grimtotem before I would. May I walk on its side?" },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Along this road and every other, and they set snares the way my father taught me, because they're tauren and they learned the same as we did. Your {pet} makes me feel safer, {class}, because it would hear the Grimtotem before I would. May I walk on its side?" },
       },
       choices = {
         { text = "We'll go around the snares, and keep you safe.", next = "BACK", reply = "Good, because I've seen what those snares do. My father would be glad you listened.", fx = { align = { honor = 1 } } },
@@ -458,7 +458,7 @@ P:NPC {
       },
       choices = {
         { text = "Peace, if they'll take it. They're still tauren.", next = "BACK", reply = "My uncle prays for that every night, and I want to believe him. Maybe one day they'll come home to the tribes.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "They attacked sleeping people. They've earned a war.", next = "BACK", reply = "They did, and I can't forget their torches. But I'm too tired to want anything but my bed.", fx = { align = { order = -1 }, trait = { fierce = 1 } } },
+        { text = "They attacked sleeping people. They've earned a war.", next = "BACK", reply = "I can't forget their torches. But I'm too tired to want anything but my bed.", fx = { align = { order = -1 }, trait = { fierce = 1 } } },
       },
     },
     uncle = {

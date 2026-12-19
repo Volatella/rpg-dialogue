@@ -319,7 +319,7 @@ P:Pool {
       big = true,
       lines = {
         { id = "bi_png_1", text = "You could, master, warlocks do it all the time, and then they're torn to bits, or worse, they're not. The big ones don't haggle like imps, they just wait for one smudge in the chalk, and then it's warlock for supper and nobody left to boss me about." },
-        { id = "bi_png_high", when = { minLevel = 55 }, text = "You could, and I think you might even manage it now, which worries me more than I'd like to say. The big ones don't haggle like imps, they wait, and something that size would be waiting for you specially, and I'd be the one left sweeping up." },
+        { id = "bi_png_high", when = { minLevel = 55 }, text = "Oh, you could. I think you might even manage it now, which worries me more than I'd like to say. The big ones don't haggle like imps, they wait, and something that size would be waiting for you specially, and I'd be the one left sweeping up." },
       },
       choices = {
         { text = "Then I'll draw my circles carefully and never call more than I can hold.", next = "BACK", reply = "That's the wisest thing I've heard a warlock say, master. Most of them only say it afterwards, from inside something.", fx = { align = { order = 1 } } },
@@ -459,7 +459,7 @@ P:Pool {
         { id = "bi_shw_1", text = "I can hear them sometimes, if I put my ear right up to your bag. That one's a murloc, I think, and that one's a bandit who never paid back his brother, and that one won't stop crying for its mother." },
       },
       choices = {
-        { text = "They were enemies, and they got what they deserved.", next = "BACK", reply = "If you say so, master. Imps don't cry, it puts the fire out, but I'll keep the bag shut all the same.", fx = { align = { light = -1 } } },
+        { text = "They were enemies, and they got what they deserved.", next = "BACK", reply = "If you say so, master. Imps don't cry, it puts the fire out, but I'll keep the bag shut anyway.", fx = { align = { light = -1 } } },
         { text = "I take no joy in it. It's a terrible necessity.", next = "BACK", reply = "A necessity, yes. Funny how often the terrible things are, for warlocks.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -216,7 +216,7 @@ P:NPC {
     raiders_seahorn = {
       lines = { { id = "rs_default", text = "Loud, generous and braver than is good for him, and I've never once seen him leave a ship behind. He'd have sent the whole fleet after Wendel if I'd asked, and that's exactly why I didn't ask, because Kurzen's camp is no place for sailors." } },
       choices = {
-        { text = "A captain who won't leave anyone behind is worth following.", next = "BACK", reply = "He is, and I'd rather sail under him than on my own. A captain who'd turn the fleet around for one ship is a captain worth the risk.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A captain who won't leave anyone behind is worth following.", next = "BACK", reply = "Worth following and then some. I'd rather sail under him than on my own. A captain who'd turn the fleet around for one ship is a captain worth the risk.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Asking for help isn't weakness, Captain.", next = "BACK", fx = { affinity = 1 } },
         { text = "Fleets are for show. Better to handle things yourself.", next = "BACK", reply = "Lone wolf talk, and lone wolves don't last long on this coast. I'll take Seahorn's fleet over my own pride any day.", fx = { align = { order = -1 } } },
       },
@@ -245,7 +245,7 @@ P:NPC {
       },
       choices = {
         { text = "Then sink them down to the last plank. They earned it.", next = "BACK", reply = "That's the plan, {class}, one red sail at a time. Bring me their colors and I'll hang them over the tavern door.", fx = { align = { light = -1 }, learn = { "bloodsail" } } },
-        { text = "Some of them must be pressed men. Spare those you can.", next = "BACK", reply = "Some are, and I've pulled a few of those out of the water myself. Spare the ones who throw down their cutlasses, and sink the rest.", fx = { align = { light = 1 }, learn = { "bloodsail" } } },
+        { text = "Some of them must be pressed men. Spare those you can.", next = "BACK", reply = "More than you'd think. I've pulled a few of those out of the water myself. Spare the ones who throw down their cutlasses, and sink the rest.", fx = { align = { light = 1 }, learn = { "bloodsail" } } },
         { text = "Are they all born pirates, or are some pressed men?", next = "bloodsail_fight" },
         { text = "Who were the two you buried?", next = "bloodsail_buried" },
       },
@@ -277,7 +277,7 @@ P:NPC {
     kurzen_who = {
       lines = { { id = "kw_default", text = "A Stormwind officer who was sent here to fight trolls and stayed to fight everyone. Half his soldiers walked out on him and set up a camp of their own to the north, and the half who stayed are the worst of the lot." } },
       choices = {
-        { text = "Then the rebels should be helped. They chose right.", next = "BACK", reply = "They did, and they've paid for it in blood and fever. A little help from the Bay wouldn't go amiss, and I've sent them what I can.", fx = { align = { order = -1 }, learn = { "kurzen" } } },
+        { text = "Then the rebels should be helped. They chose right.", next = "BACK", reply = "Right, and they've paid for it in blood and fever. A little help from the Bay wouldn't go amiss, and I've sent them what I can.", fx = { align = { order = -1 }, learn = { "kurzen" } } },
         { text = "Deserters are still deserters, whatever the colonel did.", next = "BACK", reply = "Aye, deserters, and still better men than the ones who stayed. The law can sort it out when Kurzen's dead and buried.", fx = { align = { order = 1 }, learn = { "kurzen" } } },
         { text = "Let me ask you about something else, Captain.", next = "BACK", fx = { learn = { "kurzen" } } },
       },
@@ -366,7 +366,7 @@ P:NPC {
       lines = { { id = "kho_default", text = "Coin's coin, and the Baron's peace makes us all merchants on this pier. My crew don't love orcs, I'll grant ye, but they love the Bloodsail even less, and that makes us friends often enough." } },
       choices = {
         { text = "Then let the peace hold. We share one enemy.", next = "BACK", reply = "Aye, here's hoping, and the Bloodsail are a good reason to keep it. They'll not care whose colors they're sinking.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Peace lasts only while it pays. We both know it.", next = "BACK", reply = "We do, and the Baron knows it better than any of us. Pay well and keep the peace, that's the whole of Booty Bay.", fx = { align = { order = -1 } } },
+        { text = "Peace lasts only while it pays. We both know it.", next = "BACK", reply = "Ha! The Baron knows it better than any of us. Pay well and keep the peace, that's the whole of Booty Bay.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Captain.", next = "BACK" },
       },
     },
@@ -426,7 +426,7 @@ P:NPC {
       lines = { { id = "xpriest_default", text = "To anything that'll listen, and most loudly when the clouds turn green. My crew pray to the Light, the tides and a carved fish Tamsin keeps in her pocket, and I've stopped asking which of them does the work." } },
       choices = {
         { text = "The Light hears every sailor's prayer, Captain.", next = "BACK", reply = "Let's hope it does, {class}, because we've given it plenty to listen to. If ye've a spare prayer, say one for the Gull's Wager.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep the fish. Prayer won't patch a hull.", next = "BACK", reply = "No, but neither will the fish, and my crew love it anyway. Prayer patches their nerves, and the carpenter patches the hull.", fx = { align = { light = -1 } } },
+        { text = "Keep the fish. Prayer won't patch a hull.", next = "BACK", reply = "Neither will the fish, mind, and my crew love it anyway. Prayer patches their nerves, and the carpenter patches the hull.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Captain.", next = "BACK" },
       },
     },

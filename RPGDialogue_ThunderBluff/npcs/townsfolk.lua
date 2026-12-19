@@ -62,7 +62,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Many do, and I don't mind, as long as they're cleaned first. One hunter left the skull of a plains lion with me and visits it every season, which I find touching, though the other bankers find it strange." },
+        { id = "xhuntcl_default", text = "Plenty of them, and I don't mind, as long as they're cleaned first. One hunter left the skull of a plains lion with me and visits it every season, which I find touching, though the other bankers find it strange." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Many do, as long as they're cleaned first. {pet} can wait at the door, though, because the vaults are no place for a beast, however well behaved." },
       },
       choices = {
@@ -336,7 +336,7 @@ P:NPC {
         { id = "dd_fall_1", text = "You aren't the first, and every spring some calf on the lifts leans out too far to wave at a friend. The wind riders know when a rider is afraid, though, and the good ones fly lower and steadier for it, so you are safer on their backs than on your own feet." },
       },
       choices = {
-        { text = "Then I'll trust the wind rider and keep my eyes shut.", next = "BACK", reply = "Many do, and they all land in one piece. Open them over the Barrens, at least, because the view is worth a little fear.", fx = { align = { order = 1 } } },
+        { text = "Then I'll trust the wind rider and keep my eyes shut.", next = "BACK", reply = "Half my riders fly that way, and they all land in one piece. Open them over the Barrens, at least, because the view is worth a little fear.", fx = { align = { order = 1 } } },
         { text = "Fear passes. I'll be jumping off the bluffs again by spring.", next = "BACK", reply = "I'll see you at the spirit healer's, I expect. Jump if you must, but jump into the lake, not onto the rocks.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Tal.", next = "BACK" },
       },
@@ -368,7 +368,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "They feel everything about the wind, and they turn skittish when a storm is brewing over the Barrens long before I see a cloud. I've wondered whether they hear the same spirits you do, and I suspect they're better at listening." } },
       choices = {
         { text = "The beasts listen more humbly than we do, so we could learn from them.", next = "BACK", reply = "I try to listen the way they do, and it has served me. A wind rider has never once flown me into a storm it could have warned me of.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Beasts sense weather. The spirits speak only to the trained.", next = "BACK", reply = "Perhaps, and you'd know better than I would. Still, I wouldn't bet against a wind rider's ears, trained or not.", fx = { align = { light = -1 } } },
+        { text = "Beasts sense weather. The spirits speak only to the trained.", next = "BACK", reply = "You'd know better than I would, I suppose. Still, I wouldn't bet against a wind rider's ears, trained or not.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -632,10 +632,10 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "They buy throwing knives, mostly, and sometimes a small crossbow, though they never say what for. I sell to anyone who pays, but I tell them all the same thing, which is that a Thunderhorn bow has never been fired into a tauren's back and I'd like to keep it that way." },
+        { id = "xrogue_default", text = "They buy throwing knives, mostly, and sometimes a small crossbow, though they never say what for. I sell to anyone who pays, but I tell them all the same thing, which is that a Thunderhorn bow has never been fired into a tauren's back and I mean to see it never is." },
       },
       choices = {
-        { text = "Fair words. I'll keep my aim honest.", next = "BACK", reply = "Good, that's all I ask. A Thunderhorn arrow has never found a tauren's back, and I'd like to keep it that way.", fx = { align = { honor = 1 } } },
+        { text = "Fair words. I'll keep my aim honest.", next = "BACK", reply = "Good, that's all I ask. A Thunderhorn arrow has never found a tauren's back, and long may that hold.", fx = { align = { honor = 1 } } },
         { text = "Where an arrow lands is the archer's business.", next = "BACK", reply = "Then the archer will answer for it, before the Earth Mother if not before the guards. Mind where yours land, rogue.", fx = { align = { honor = -1 } } },
         { text = "What makes a good bow?", next = "bow" },
       },
@@ -655,7 +655,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They did once, when a young druid followed me home from near the Red Rocks and asked me which tree I'd taken. Now I gather only fallen wood along the shore of Stonebull Lake, and I swear the bows draw sweeter for it." } },
       choices = {
-        { text = "The druids were right to set limits on the cutting.", next = "BACK", reply = "They were, and I'll admit it now, though I grumbled at the time. The fallen wood makes better bows anyway.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The druids were right to set limits on the cutting.", next = "BACK", reply = "I'll admit it now, though I grumbled at the time. The fallen wood makes better bows anyway.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A bowyer knows her wood. She shouldn't need anyone's leave.", next = "BACK", reply = "I thought so too, until the druid showed me what I'd taken. A bowyer who listens makes better bows than one who doesn't.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -787,7 +787,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Only when the fish in Stonebull Lake are being stubborn, and they usually are. My sister Aska says it's the bait and not the Earth Mother, and she's probably right, but I like to think someone's listening when I sit out there all morning. If a priest wants to bless my hooks, I won't say no." } },
       choices = {
-        { text = "Someone always listens, Kah. Keep asking.", next = "BACK", reply = "I will, and it makes the mornings shorter, whether anyone listens or not. Aska would say you're spoiling me.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Someone always listens, Kah. Keep asking.", next = "BACK", reply = "Every morning. It makes the mornings shorter, whether anyone listens or not. Aska would say you're spoiling me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayer's wasted on fish, Kah. Change your bait.", next = "BACK", reply = "You sound just like Aska, and she's usually right. Still, I'll keep a word or two for the fish, just in case.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -829,7 +829,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn it honestly, Kah, with line and hook.", next = "BACK", reply = "Good, that's the only way I'll teach it. The fish will make a fool of you either way, so you may as well be honest.", fx = { align = { honor = 1 } } },
-        { text = "Faster to take fish from someone else's net.", next = "BACK", reply = "You could, and someone would chase you off the shore for it. The lake has enough fish for everyone who's willing to wait.", fx = { align = { honor = -1 } } },
+        { text = "Faster to take fish from someone else's net.", next = "BACK", reply = "Try it, and someone would chase you off the shore for it. The lake has enough fish for everyone who's willing to wait.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1006,7 +1006,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Every winter, dear, when the fevers go round the lower rises. A good broth does as much as any healer, and I'll argue that with a shaman or a priest alike, so bring me a sick one and we'll each do our share." } },
       choices = {
         { text = "Then we'll share the work, Aska. Broth and prayer together.", next = "BACK", reply = "Just how I like it, dear. Broth and prayer together have pulled more than one calf through a winter.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Broth doesn't close wounds, Aska. Leave the healing to me.", next = "BACK", reply = "No, but it keeps them alive long enough for you to close them. Bring me the sick ones anyway, and we'll see who does more.", fx = { align = { light = -1 } } },
+        { text = "Broth doesn't close wounds, Aska. Leave the healing to me.", next = "BACK", reply = "Broth keeps them alive long enough for you to close them. Bring me the sick ones anyway, and we'll see who does more.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1392,7 +1392,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Bena speaks well of you, and so do I." },
+    { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Ah, friend. Bena speaks well of you, and I'll gladly say the same." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "My cousin Bena tells me things about you. I'll train you, but I'll watch you." },
     { id = "o_fk_hate", when = { gossip = { topic = "forsaken", stance = "hate" } }, text = "My cousin Bena tells me you'd see the Forsaken gone from Mulgore. Be careful who you say that to, because the Chieftain gave them his word." },
     { id = "g_hi", text = "Welcome, friend. Come and smell the Peacebloom; it's fresh today." },
@@ -1467,7 +1467,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right. I'll learn where my reagents come from.", next = "BACK", reply = "Good, a mage who knows where things grow is a rare and welcome thing. Come out to the plains with me, and I'll show you.", fx = { align = { order = 1 } } },
-        { text = "I don't need to dig in dirt to cast a spell.", next = "BACK", reply = "No, but you'll cast better knowing where your reagents grow. A little dirt never hurt anyone's spells.", fx = { align = { order = -1 } } },
+        { text = "I don't need to dig in dirt to cast a spell.", next = "BACK", reply = "Need, no. You'll cast better knowing where your reagents grow. A little dirt never hurt anyone's spells.", fx = { align = { order = -1 } } },
         { text = "You thank the Earth Mother even for weeds?", next = "thanks" },
       },
     },

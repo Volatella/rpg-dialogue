@@ -50,8 +50,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Some do, and raptors are the worst, because they panic when the ground goes away and then they bite whoever's nearest. Keep your beast low and close, talk to it the whole way, and it'll land in Orgrimmar a happier animal than it took off." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some do, and raptors are the worst, because they panic when the ground goes away and bite whoever's nearest. Keep your beast low and close, talk to it the whole way, and it'll land in Orgrimmar a happier animal. And {pet} looks sturdy enough, but I'll stand well back during the launch, pal, no offense meant." },
+        { id = "xhuntcl_default", text = "Oh, they do. Raptors are the worst, because they panic when the ground goes away and then they bite whoever's nearest. Keep your beast low and close, talk to it the whole way, and it'll land in Orgrimmar a happier animal than it took off." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Airsick and then some, pal. Raptors are the worst, because they panic when the ground goes away and bite whoever's nearest. Keep your beast low and close, talk to it the whole way, and it'll land in Orgrimmar a happier animal. And {pet} looks sturdy enough, but I'll stand well back during the launch, pal, no offense meant." },
       },
       choices = {
         { text = "I'll keep my beast close and calm the whole way.", next = "BACK", reply = "Smart passenger, pal. A calm beast is a happy beast, and a happy beast doesn't bite my crew.", fx = { align = { order = 1 } } },
@@ -296,7 +296,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "A wind rider never forgets a smell. They remember the old Horde, when the orcs drank demon blood and the skies were full of fel fire, and they've been nervous of anything fel ever since." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They remember the old Horde, when the orcs drank demon blood and the skies were full of fel fire. Hear them screaming in the roost now that your demon is standing here? A wind rider never forgets a smell, and neither do I." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They remember the old Horde, when the orcs drank demon blood and the skies were full of fel fire. Hear them screaming in the roost now that your demon is standing here? A wind rider never forgets a smell, and an old orc forgets even less." },
       },
       choices = {
         { text = "I'll keep what I carry away. The beasts deserve calm.", next = "BACK", reply = "You have my thanks for that, warlock. The beasts remember the old fire, and an old memory bites hardest.", fx = { affinity = 1, align = { light = 1 } } },
@@ -308,8 +308,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Gathering, mostly, and burning things in the old ruins, and once I saw a fire go green and not come back. The riders won't fly low over Zul'Gurub anymore, and wind riders aren't easy beasts to frighten." } },
       choices = {
-        { text = "Whatever burns green up there must be stopped before it spreads.", next = "BACK", reply = "It must, and I would sleep easier if you were the one who stopped it. The riders will not go near those ruins, and I do not blame them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Leave the trolls to their ruins. It isn't the Horde's fight.", next = "BACK", reply = "Perhaps, but green fire does not ask whose fight it is before it spreads. When it reaches our walls, it will be the Horde's fight soon enough.", fx = { align = { order = -1 } } },
+        { text = "Whatever burns green up there must be stopped before it spreads.", next = "BACK", reply = "I would sleep easier if you were the one who stopped it. The riders will not go near those ruins, and I do not blame them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Leave the trolls to their ruins. It isn't the Horde's fight.", next = "BACK", reply = "Maybe it is not. But green fire does not ask whose fight it is before it spreads. When it reaches our walls, it will be the Horde's fight soon enough.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -382,7 +382,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Fly high over the jungle, because the Bloodscalp throw spears and the gorillas throw worse." } },
     thrall = { { id = "tp_thrall", text = "The Warchief sent us to the jungle and we came, and we've held this camp under worse than rain. I'd go anywhere he asked." } },
     darkspear = { { id = "tp_darkspear", text = "The Darkspear trolls here in camp know this jungle, and the riders trust them more than they trust the orcs. That should tell you something." } },
-    zul_gurub = { { id = "tp_zul_gurub", text = "The trolls at Zul'Gurub keep great bats, and some nights those bats fly over the ridge. My riders hate them, and so do I." } },
+    zul_gurub = { { id = "tp_zul_gurub", text = "The trolls at Zul'Gurub keep great bats, and some nights those bats fly over the ridge. My riders hate them, and I'd gladly see every one shot down." } },
     booty_bay = { { id = "tp_booty_bay", text = "I've flown to Booty Bay more times than I can count, and every time the goblins try to sell me something before my feet touch the ground. They never succeed." } },
     _none = { { id = "tp_none", text = "I don't know that one, and I won't pretend to. Ask the Commander; he knows the camp better than I do." } },
   },
@@ -553,7 +553,7 @@ P:NPC {
     },
     stock_zep = {
       lines = {
-        { id = "sz_default", text = "It could, and the goblins charge the Horde for every crate as if it were gold. I complain to the Commander, and he complains to Orgrimmar, and nothing changes." },
+        { id = "sz_default", text = "The goblins charge the Horde for every crate as if it were gold. I complain to the Commander, and he complains to Orgrimmar, and nothing changes." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },

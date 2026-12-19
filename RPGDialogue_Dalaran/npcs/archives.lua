@@ -211,7 +211,7 @@ P:NPC {
         { id = "xf_default", text = "No, I don't, and I'd be a poor keeper if I did. You may be no friend of the Scourge now, but the Scourge is what came through those gates, and it wore faces very like yours." },
       },
       choices = {
-        { text = "I'm not what killed him. Judge me by what I do.", next = "BACK", reply = "A fair request, and I'll try to honour it. Forgive me if I keep an eye on you near the staff cases all the same.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'm not what killed him. Judge me by what I do.", next = "BACK", reply = "A fair request, and I'll try to honour it. Forgive me, though, if I keep an eye on you near the staff cases.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Distrust me all you like. It changes nothing.", next = "BACK", reply = "It changes how carefully I dust while you're in the room, which is not nothing, and I'd thank you to keep your hands well away from the glass.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -768,7 +768,7 @@ P:NPC {
     },
 
     xrogue = {
-      lines = { { id = "xr_default", text = "It could, and I won't, so put the purse away before you embarrass us both. Cloth and steel will lie for you all day, but I don't weave seemings over faces, because the Kirin Tor take a very dim view of it and so do I." } },
+      lines = { { id = "xr_default", text = "It could, and I won't, so put the purse away before you embarrass us both. Cloth and steel will lie for you all day, but I don't weave seemings over faces, because the Kirin Tor take a very dim view of it and I take a dimmer one." } },
       choices = {
         { text = "Fair enough. The cloak will do.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },

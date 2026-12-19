@@ -290,7 +290,7 @@ P:NPC {
       },
     },
     soil_ghede = {
-      lines = { { id = "soil_ghede_d", text = "He does, and it's the most honest thing about him. If Ghede ever stops complaining, I'll know something's terribly wrong and go looking for a healer." } },
+      lines = { { id = "soil_ghede_d", text = "Enjoys it? It's the most honest thing about him. If Ghede ever stops complaining, I'll know something's terribly wrong and go looking for a healer." } },
       choices = {
         { text = "I'll tell him you said so.", next = "BACK", reply = "Please don't. He'd only complain about it." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -688,7 +688,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hunter = {
-      lines = { { id = "hu_default", text = "No, and I tried once, against Kary Thunderhorn on a wager. She put an arrow through the tassel on my horn at a full gallop, and I've been very polite to hunters ever since." } },
+      lines = { { id = "hu_default", text = "Not a hope. I tried once, against Kary Thunderhorn on a wager. She put an arrow through the tassel on my horn at a full gallop, and I've been very polite to hunters ever since." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },

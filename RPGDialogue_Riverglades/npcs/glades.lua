@@ -134,7 +134,7 @@ P:NPC {
         { id = "ar_default", text = "I should have gone home with her. I kept thinking there'd be time after the next patrol, and the one after that, and now there isn't any." },
       },
       choices = {
-        { text = "You stayed to protect others. That counts for something.", next = "BACK", reply = "It counts, I suppose, but it doesn't keep me warm at night. Thank you for saying it, all the same.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "You stayed to protect others. That counts for something.", next = "BACK", reply = "It counts, I suppose, but it doesn't keep me warm at night. Still, thank you for saying it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No war is worth losing the people you love.", next = "BACK", reply = "No, it isn't, and I learned that too late to do anything about it. Don't make the same mistake.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -325,7 +325,7 @@ P:NPC {
         { id = "me_default", text = "Melbin Powderfuse thinks he owns everything from his port to the horizon, and he'd want a cut of the air if he could bottle it, chum. So no, he doesn't know, and if you tell him, I'll deny I ever met you." },
       },
       choices = {
-        { text = "Your secret's safe with me.", next = "BACK", reply = "You're a real pal, pal. Melbin don't need to know what's runnin' under his nose, and I'll keep it that way.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Your secret's safe with me.", next = "BACK", reply = "You're a real pal, pal. Melbin don't need to know what's runnin' under his nose, and he won't hear it from me.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "If he asks, I won't lie to him.", next = "BACK", reply = "Honest, huh? Then I'll make sure he don't ask, which costs me a little extra in bribes. You're expensive, kid.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -481,7 +481,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair point. Better a ring than a battlefield.", next = "BACK", reply = "Now you're thinkin' like a promoter, kid! Nobody dies, everybody pays, and I take my cut at the door.", fx = { align = { honor = -1 } } },
-        { text = "Some fights matter more than gold.", next = "BACK", reply = "Maybe, but they don't sell tickets, kid. When you're ready for a fight that pays, you know where I am.", fx = { align = { honor = 1 }, affinity = -1 } },
+        { text = "Some fights matter more than gold.", next = "BACK", reply = "Sure, sure. They don't sell tickets, kid. When you're ready for a fight that pays, you know where I am.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

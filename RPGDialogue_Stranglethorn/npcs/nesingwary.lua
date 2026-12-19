@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "It's use, aye, but it's no sport. I watched a mage freeze a tiger once and then stroll up to it like it was a statue, and there's no glory in that, only a cold cat and a smug mage." } },
       choices = {
         { text = "A fair fight's the only fight worth having.", next = "BACK", reply = "That's the hunter's creed, and I'm proud to hear it. The tiger deserves its chance, and so do you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A dead tiger's a dead tiger. Glory doesn't skin it.", next = "BACK", reply = "No, but it makes a poor story in the book, and the book's what lasts. Skin it if you like, I'll not be writing it down.", fx = { align = { honor = -1 } } },
+        { text = "A dead tiger's a dead tiger. Glory doesn't skin it.", next = "BACK", reply = "True enough, but it makes a poor story in the book, and the book's what lasts. Skin it if you like, I'll not be writing it down.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -564,7 +564,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again, are ye? Mind where ye step, an' don't touch the master's book, for I've no wish tae chase pages after ye." },
     { id = "g_op_alliance", when = { gossip = { topic = "alliance", stance = "broken" } }, text = "Hemet says ye reckon the Alliance is a name an' nothin' more. He sulked over his supper about it, an' I had tae wash the plates, so I hope ye're happy." },
     { id = "g_pages", when = { ["not"] = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") } }, text = "Mind where ye step, friend. If ye see a loose page anywhere, it's ours, so don't step on it; pick it up." },
-    { id = "g_after", when = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") }, text = "Mind where ye step, friend, for the master's book is whole again, an' I mean tae keep it that way." },
+    { id = "g_after", when = { questDone = TODO_QUEST("The Green Hills of Stranglethorn") }, text = "Mind where ye step, friend, for the master's book is whole again, an' it's stayin' whole if I've any say in it." },
   },
 
   notice = {
@@ -633,7 +633,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Only that a troll shaman once spooked every raptor out o' the valley wi' a thunderclap, an' the master spent a week cursin' him. He wrote it down, though, which is more respect than he gives most." } },
       choices = {
-        { text = "I'll hunt fair and keep to the master's rules.", next = "BACK", reply = "Good, for thunder makes the cats scatter, an' then we're all huntin' fog for a week.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll hunt fair and keep to the master's rules.", next = "BACK", reply = "Good, for thunder makes the cats scatter, an' then we're all huntin' fog till the next moon.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll hunt my own way, rules or no rules.", next = "BACK", reply = "Then do it far from the camp, friend, or the master'll curse ye for a week like he did that shaman. Rules are what make a hunt worth tellin'.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -675,7 +675,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "He'll no' tell ye himself, for he'd sooner talk about panthers, but he's done the Alliance good service in his day, or so the old soldiers say. Now he says the jungle's the only war worth fightin', an' maybe he's right." } },
       choices = {
-        { text = "His place is with the Alliance's armies. Duty calls him.", next = "BACK", reply = "Maybe, but he's done his share an' then some. The Alliance can find another rifle, an' the master's earned his panthers.", fx = { align = { order = 1 } } },
+        { text = "His place is with the Alliance's armies. Duty calls him.", next = "BACK", reply = "Mebbe once. He's done his share an' then some. The Alliance can find another rifle, an' the master's earned his panthers.", fx = { align = { order = 1 } } },
         { text = "He's earned his freedom. Let him hunt in peace.", next = "BACK", reply = "Aye, that's my thinkin' too. He's given enough tae kings, an' the jungle's his reward.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -757,7 +757,7 @@ P:NPC {
 
     book = {
       lines = {
-        { id = "b_default", text = "The huntin', mostly: the jungle, the beasts, an' the master bein' brave at them. It's good, if there's too many words about the master's rifle, but don't tell him I said so." },
+        { id = "b_default", text = "The huntin', mostly: the jungle, the beasts, an' the master bein' brave at them. It's good, if there's too many words about the master's rifle, but that stays between us." },
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", fx = { affinity = 2 } },
@@ -886,7 +886,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "It could, but I won't let it, because my father took his tigers with patience and a bow. If I find Sin'Dall with a spell, I'll have found him, but I won't have earned him, and that matters to me more than it ought to." } },
+      lines = { { id = "xhcast_default", text = "Some, I suppose. I won't let it, because my father took his tigers with patience and a bow. If I find Sin'Dall with a spell, I'll have found him, but I won't have earned him, and that matters to me more than it ought to." } },
       choices = {
         { text = "Then earn him the way your father did.", next = "BACK", reply = "I will, or I'll die trying, which is probably what he'd have said too. He never once used a trick on a cat he respected.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A kill is a kill. I'd use every trick I had.", next = "BACK", reply = "My father knew something you never will, and I pity you a little for it. Use your tricks on the young ones, not on him.", fx = { align = { honor = -1 } } },
@@ -898,7 +898,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "My father did, in his own fashion, and he'd kneel by every kill and say nothing for a while. I used to think he was only tired, but I do it too now, so perhaps it was something your people would understand." } },
       choices = {
         { text = "That silence sounds like a prayer to me. Keep doing it.", next = "BACK", reply = "I will, then, and I'll think of him while I do. Thank you, that means more than you'd guess.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A kill is a kill. Kneeling won't skin it faster.", next = "BACK", reply = "No, but it makes the next kill mean something. My father knew that, and I'm still learning it.", fx = { align = { honor = -1 } } },
+        { text = "A kill is a kill. Kneeling won't skin it faster.", next = "BACK", reply = "It makes the next kill mean something. My father knew that, and I'm still learning it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1137,7 +1137,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They fear anything they can't price or marry, so yes, I should think so. I left all that behind for the jungle, and I'd sooner trust someone who listens to the land than someone who owns it." } },
       choices = {
-        { text = "I serve the Alliance, nobles and all.", next = "BACK", reply = "Better than they deserve, and I mean that kindly. Mind your back in their halls, all the same.", fx = { align = { order = 1 } } },
+        { text = "I serve the Alliance, nobles and all.", next = "BACK", reply = "Better than they deserve, and I mean that kindly. Mind your back in their halls anyway.", fx = { align = { order = 1 } } },
         { text = "Let the nobles fear. The land doesn't answer to them.", next = "BACK", reply = "Not to them, no, which suits me down to the ground. The land answers only to rain and sun, and it never once asked me my rank.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1147,7 +1147,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They treated them as furniture, mostly, polished and placed and forgotten until something needed defending. I sat in the House of Nobles beside men who'd never held a sword, sending men who had to die, and that is one of the reasons I hunt panthers now." } },
       choices = {
         { text = "A soldier's duty is to serve, even under poor masters.", next = "BACK", reply = "Duty's a fine thing, and I'd not take it from you. Just don't let them polish you and forget you, as they did the others.", fx = { align = { order = 1 } } },
-        { text = "Then soldiers should choose their own masters, as you did.", next = "BACK", reply = "I did, and I've never regretted it for a moment. Choose well, soldier, because a bad master costs more than a bad wage.", fx = { align = { order = -1 } } },
+        { text = "Then soldiers should choose their own masters, as you did.", next = "BACK", reply = "I've never regretted it for a moment. Choose well, soldier, because a bad master costs more than a bad wage.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1168,7 +1168,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "They feared what they couldn't buy, and a good mage can't be bought, only rented. I left because the House cared more for its rents than for the families the Defias were robbing, and I hunt panthers now because panthers don't pretend." } },
       choices = {
         { text = "Leaving was the honest choice, Sir.", next = "BACK", reply = "It was the only one I had left, and I'm glad someone sees it so. The rents were never mine to take.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "You should have stayed and taken your share of the rents.", next = "BACK", reply = "Many did, and they're sitting fat in their halls tonight. I'd rather be thin and honest in the jungle.", fx = { align = { honor = -1 } } },
+        { text = "You should have stayed and taken your share of the rents.", next = "BACK", reply = "Plenty of my old friends did, and they're sitting fat in their halls tonight. I'd rather be thin and honest in the jungle.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1176,7 +1176,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They fear anything they can't buy, and you can't buy the weather. They'll tell you shamans are warlocks by another name, but I've seen both now, and the difference is plain to anyone honest enough to look." } },
       choices = {
-        { text = "The warlocks nearly ruined us. Thrall gave us back our souls.", next = "BACK", reply = "They did, and Thrall's work is the bravest thing I've seen any people do. Stormwind will understand it in a generation or two, if it's lucky.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The warlocks nearly ruined us. Thrall gave us back our souls.", next = "BACK", reply = "Thrall's work is the bravest thing I've seen any people do. Stormwind will understand it in a generation or two, if it's lucky.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let Stormwind keep its fear. Fear serves the Horde well.", next = "BACK", reply = "Perhaps it does, though fear makes a poor neighbor in the long run. I'd sooner they learned you, and you them.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1185,7 +1185,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I left Stormwind's court for the jungle and found the panthers more honest than the people I left behind. A rogue tells you plainly what he wants; a noble smiles at you while he takes it." } },
       choices = {
-        { text = "Honesty is rare. You were right to leave.", next = "BACK", reply = "I was, and I'm glad someone outside the court sees it. Half my old colleagues still think I came to Stranglethorn on a dare.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Honesty is rare. You were right to leave.", next = "BACK", reply = "Right or wrong, I'm glad someone outside the court sees it. Half my old colleagues still think I came to Stranglethorn on a dare.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A smile is a tool. Nobles use theirs well.", next = "BACK", reply = "I used mine as well as any of them, to my shame. I'd like to think I've forgotten how.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Sir Erlgadin.", next = "BACK" },
       },
@@ -1348,7 +1348,7 @@ P:NPC {
         { id = "fh_default", text = "Then I'm one of the men who put the knife in their hands. I won't ask your pardon. I'd only ask you not to give it too easily." },
       },
       choices = {
-        { text = "You're not the one who burned the fields.", next = "BACK", reply = "No, but I sat with the men who did nothing to stop it, and that's near enough. I'll carry that, whatever you say.", fx = { affinity = 2, align = { light = 2 }, trait = { kind = 1 } } },
+        { text = "You're not the one who burned the fields.", next = "BACK", reply = "I sat with the men who did nothing to stop it, though, and that's near enough. I'll carry that, whatever you say.", fx = { affinity = 2, align = { light = 2 }, trait = { kind = 1 } } },
         { text = "I won't.", next = "BACK", reply = "Much obliged. Pardon given too freely is worth nothing, and I'd rather earn it slowly.", fx = { align = { light = -1 }, affinity = 1, trait = { stern = 1 } } },
       },
     },
@@ -1367,7 +1367,7 @@ P:NPC {
       },
       choices = {
         { text = "You should have stayed and fought them.", next = "BACK", reply = "Perhaps I should have, and some nights I think so. But I'd lost the stomach for it, and a man without stomach wins nothing in that hall.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "Some benches deserve to stay empty.", next = "BACK", reply = "Some do, and mine's one of them. Let it gather dust, and let them wonder why.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "Some benches deserve to stay empty.", next = "BACK", reply = "Mine's one of them. Let it gather dust, and let them wonder why.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "What made you leave the House of Nobles?", next = "nobles" },
       },
     },

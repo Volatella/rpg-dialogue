@@ -379,7 +379,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "To hunt your enemy as a hunter hunts a kodo, patiently and with respect, and to strike only when the moment is right. The centaur of the Barrens charge without thinking, and the warriors who wait for the charge to break are the ones who win the day." } },
       choices = {
         { text = "I'll wait for the right moment, Holt.", next = "BACK", reply = "Wise. The ones who don't wait are the ones I bury, and that's the first lesson of every hunt. Lie in the grass until your legs ache, and then a little longer.", fx = { align = { order = 1 } } },
-        { text = "Waiting loses battles. I strike first.", next = "BACK", reply = "Some do, and some battles are won that way, I'll not deny it. But the centaur are counting on you to think like that, and they've been right before.", fx = { align = { order = -1 } } },
+        { text = "Waiting loses battles. I strike first.", next = "BACK", reply = "Some battles are won that way, I'll not deny it. But the centaur are counting on you to think like that, and they've been right before.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -559,7 +559,7 @@ P:NPC {
     },
     t_cairne2 = {
       big = true,
-      lines = { { id = "tc2_default", text = "Many would, and he knows it, so he walks slowly and lets the young keep up. The Grimtotem say a chieftain should hunt alone to show his strength, and Cairne says a chieftain who hunts alone has forgotten whom he hunts for." } },
+      lines = { { id = "tc2_default", text = "You and half the young braves on this rise, and he knows it, so he walks slowly and lets the young keep up. The Grimtotem say a chieftain should hunt alone to show his strength, and Cairne says a chieftain who hunts alone has forgotten whom he hunts for." } },
       choices = {
         { text = "Cairne is right. The hunt belongs to the herd.", next = "t_road", reply = "Never once has he let us forget it. The Thunderhorns would follow him off the edge of the bluff.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A chieftain alone shows a strength the tribes respect.", next = "t_road", reply = "The Grimtotem would agree with you, and that alone would make me think twice. Watch who you agree with on this rise.", fx = { align = { order = -1 } } },
@@ -585,7 +585,7 @@ P:NPC {
       lines = { { id = "m_default", text = "That we take only what the herd can spare, and that we waste nothing of what we take. A hunter who forgets this soon finds the plains empty." } },
       choices = {
         { text = "The herd comes before the hunter.", next = "BACK", reply = "Whoever raised you raised you on the plains, I think. Hold to that, and the herd will be there long after you and I are gone.", fx = { align = { order = 1 } } },
-        { text = "A hunter must feed his family first.", next = "BACK", reply = "He must, and no Thunderhorn would let a child go hungry. But a family fed today from an empty plain goes hungry tomorrow, and the herd remembers.", fx = { align = { order = -1 } } },
+        { text = "A hunter must feed his family first.", next = "BACK", reply = "No Thunderhorn would let a child go hungry. But a family fed today from an empty plain goes hungry tomorrow, and the herd remembers.", fx = { align = { order = -1 } } },
       },
     },
     xhsham = {
@@ -672,7 +672,7 @@ P:NPC {
       },
       choices = {
         { text = "Standing in front takes courage. I respect that.", next = "BACK", reply = "My warriors will be glad to hear that from someone who fights from behind. Do your work in the shadows, and we'll keep the enemy looking at us.", fx = { align = { honor = 1 } } },
-        { text = "The enemy you can't see is the one who wins.", next = "BACK", reply = "Perhaps, and I'll not pretend I've never been glad of a knife in the dark. But the herd needs someone it can see standing between it and the storm.", fx = { align = { honor = -1 } } },
+        { text = "The enemy you can't see is the one who wins.", next = "BACK", reply = "Maybe so. I'll not pretend I've never been glad of a knife in the dark. But the herd needs someone it can see standing between it and the storm.", fx = { align = { honor = -1 } } },
         { text = "Must strength always be careful?", next = "careful" },
       },
     },
@@ -693,7 +693,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The Grimtotem do, and they have none of their own, because they hold to the old shamans and sneer at what Hamuul learned from the night elves. They'd say a tauren who borrows a stranger's teachings has forgotten the herd, and I'd say a tauren who turns his spear on his own kin has forgotten more." } },
       choices = {
         { text = "Our own old ways should come first, before borrowed ones.", next = "BACK", reply = "The Grimtotem would cheer to hear you say it, and that alone gives me pause. Our old ways are good, but they were never meant to be a wall.", fx = { align = { order = 1 } } },
-        { text = "Learning from the night elves made us stronger, not weaker.", next = "BACK", reply = "It did, and Hamuul brought back more than the night elves ever knew they were giving. Half the druids on Elder Rise learned their first forms from him.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Learning from the night elves made us stronger, not weaker.", next = "BACK", reply = "Stronger by far. Hamuul brought back more than the night elves ever knew they were giving. Half the druids on Elder Rise learned their first forms from him.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

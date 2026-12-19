@@ -245,7 +245,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Oh, he'll say never, but he's taken two arrows on this route and called both of them scratches. I keep bandages on the ledger as an expense, and every time I use one, I write the reason beside it, so I can prove to him later that I was right." } },
       choices = {
         { text = "I'll patch up anyone on the caravan, guard or kodo.", next = "BACK", reply = "Glad to have you, friend, and you'll find the drivers are very good patients, unlike my brother.", fx = { align = { light = 1 } } },
-        { text = "If Cork wants to bleed, that's his choice to make.", next = "BACK", reply = "It's his choice, but I'm the one who writes it down, so I'll keep the bandages close all the same.", fx = { align = { light = -1 } } },
+        { text = "If Cork wants to bleed, that's his choice to make.", next = "BACK", reply = "It's his choice, but I'm the one who writes it down, so I'll keep the bandages close either way.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -338,7 +338,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Sacred stones bound for Shadowprey Village, once, and a crate of totems from the Barrens that nobody ever signed for. I counted them twice and never opened the crate, because I've seen what happens to folk who rattle the wrong box." } },
       choices = {
         { text = "Good. Sacred things should arrive untouched.", next = "BACK", reply = "That's how I see it too, and the shaman at Shadowprey thanked me for it, which is more than most people do.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A quick look inside never hurt anyone.", next = "BACK", reply = "Maybe not, but I've heard stories of what's in some of those crates, so I'll leave the lid on.", fx = { align = { honor = -1 } } },
+        { text = "A quick look inside never hurt anyone.", next = "BACK", reply = "I've heard stories of what's in some of those crates, so I'll leave the lid on.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -723,7 +723,7 @@ P:NPC {
       },
     },
     pj_vahl2 = {
-      lines = { { id = "pj_vahl2_default", text = "I don't, and that's what keeps me awake at night. The cultists I've questioned couldn't tell me when they crossed it either; they simply woke one morning on their knees." } },
+      lines = { { id = "pj_vahl2_default", text = "That's the trouble, and it keeps me awake at night. The cultists I've questioned couldn't tell me when they crossed it either; they simply woke one morning on their knees." } },
       choices = {
         { text = "Then I'll keep an eye on my own step.", next = "BACK", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -790,7 +790,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "They break them slowly, with fear and fel magic, until the prisoner forgets there was ever a world outside Thunder Axe Fortress. I have seen what comes out of those halls, and it is not always the person who went in." } },
       choices = {
         { text = "The Light can mend even that, given time. I believe it.", next = "BACK", reply = "Elune grant you are right, and that you are there when the captives need you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some wounds don't close. Kill the cultists and be done.", next = "BACK", reply = "Some do not, and I have seen them, but I would not give up on the captives yet.", fx = { align = { light = -1 } } },
+        { text = "Some wounds don't close. Kill the cultists and be done.", next = "BACK", reply = "I have seen such wounds, but I would not give up on the captives yet.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -992,7 +992,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one carrying the Light. Misha doesn't like your smell, and I'm not sure I do either, but I've learned not to judge a creature by its scent alone." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. I have seen orcs and tauren walk with the elements, never one of the mountain folk, so I'll hear you out." },
       },
-      again = { { id = "h_again", text = "Speak your mind, plainly. The wilds have no patience for wasted words, and neither do I." }, { id = "h_again2", text = "Misha's listening too." } },
+      again = { { id = "h_again", text = "Speak your mind, plainly. The wilds have no patience for wasted words, and I've even less." }, { id = "h_again2", text = "Misha's listening too." } },
       choices = {
         { text = "Why do you walk the wilds alone, Rexxar?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Do you trust the shamans of the Horde, Rexxar?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -1101,7 +1101,7 @@ P:NPC {
     misha_3 = {
       lines = {
         { id = "m3_default", text = "She did, and she's never let me forget it. Now you answer me one, since I've answered you: has a beast ever chosen you, or have you only ever done the choosing?" },
-        { id = "m3_pet", when = { pet = { type = "Beast" } }, text = "She did, and she's never let me forget it. Your {pet} is standing closer to you than to me, so I already know half the answer, but tell me anyway: did it choose you, or did you choose it?" },
+        { id = "m3_pet", when = { pet = { type = "Beast" } }, text = "Misha's never let me forget it. Your {pet} is standing closer to you than to me, so I already know half the answer, but tell me anyway: did it choose you, or did you choose it?" },
       },
       choices = {
         { text = "One chose me. I'd die before I let it down.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },

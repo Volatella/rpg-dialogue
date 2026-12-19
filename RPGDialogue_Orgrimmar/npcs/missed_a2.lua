@@ -83,7 +83,7 @@ P:NPC {
       choices = { { text = "There's another matter I'd like to raise.", next = "BACK", fx = { affinity = 1 } } },
     },
     camps = {
-      lines = { { id = "c_default", text = "They did, and you need not remind me, because I sat in one with nothing to hammer for years. That is a thing the demon's blood did to us and not the war itself, though I grant you it is hard to pull the two apart.", fx = { learn = { "internment" } } } },
+      lines = { { id = "c_default", text = "You need not remind me, because I sat in one with nothing to hammer for years. That is a thing the demon's blood did to us and not the war itself, though I grant you it is hard to pull the two apart.", fx = { learn = { "internment" } } } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     proper = {
@@ -280,7 +280,7 @@ P:NPC {
     },
     xshaman = {
       lines = {
-        { id = "xshaman_default", text = "A mace or an axe with a good haft, light enough to swing while you call the storm. Koru sells maces nearby, and his are not bad, though do not tell him I said so." },
+        { id = "xshaman_default", text = "A mace or an axe with a good haft, light enough to swing while you call the storm. Koru sells maces nearby, and his are not bad, though he will not hear that from me." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -486,7 +486,7 @@ P:NPC {
   nodes = {
     x4_doom = {
       lines = {
-        { id = "x4_doom_1", text = "He does, and it is the Doomhammer itself, which Orgrim carried before him. Every orc who laughs at my maces stops laughing when I remind him which weapon the Warchief chose." },
+        { id = "x4_doom_1", text = "The Doomhammer itself, no less, which Orgrim carried before him. Every orc who laughs at my maces stops laughing when I remind him which weapon the Warchief chose." },
       },
       choices = {
         { text = "How did Thrall come to carry it?", next = "x4_doom2" },
@@ -692,7 +692,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde needs that timber to survive.", next = "BACK", reply = "Grom's people say so, and they are the ones bleeding for it.", fx = { align = { order = 1 } } },
-        { text = "We took that forest by force. That's no right.", next = "BACK", reply = "Perhaps, but the grunts cutting it still need straps, and I will not let them go without.", fx = { align = { order = -1 } } },
+        { text = "We took that forest by force. That's no right.", next = "BACK", reply = "That may be. The grunts cutting it still need straps, and I will not let them go without.", fx = { align = { order = -1 } } },
         { text = "I make no judgment on it.", next = "BACK" },
       },
     },

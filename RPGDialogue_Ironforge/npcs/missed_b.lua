@@ -989,7 +989,7 @@ P:NPC {
   },
   topics = {
     gnomeregan = { { id = "tp_xgnomeregan", text = "I carried my whole workshop out of Gnomeregan on my back. It's why I sell light armour now." } },
-    military_ward = { { id = "tp_xmilitary_ward", text = "Mine's the only shop in the Military Ward that isn't selling a hundredweight of steel, and I like it that way." } },
+    military_ward = { { id = "tp_xmilitary_ward", text = "Mine's the only shop in the Military Ward that isn't selling a hundredweight of steel, and that's just how I prefer it." } },
     background = { { id = "tp_bg", text = "I made safety aprons for the workshops back home. Armour is the same idea, only the accidents are on purpose." } },
     _none = { { id = "tp_none", text = "I couldn't tell you, I'm afraid. If it doesn't have a seam, I haven't studied it." } },
   },

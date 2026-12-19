@@ -453,7 +453,7 @@ P:NPC {
       { id = "gv_values", when = { grudge = "values" }, text = "You flinch from the dead and call it virtue. The Magram have no use for those who are afraid of what they will become." },
     },
     amends = {
-      { id = "am1", text = "Kill Gelkis and bring me what is left. The dead do not care about apologies, and neither do I." },
+      { id = "am1", text = "Kill Gelkis and bring me what is left. The dead do not care about apologies, and I have no use for them." },
       { id = "am_enemy", when = { grudge = "enemy" }, text = "Spill as much Gelkis blood as you spilled Magram, and then we will talk. Until then, the bones are watching you." },
     },
     spite = {
@@ -816,7 +816,7 @@ P:NPC {
       },
       choices = {
         { text = "Then strike now, before the chance is gone.", next = "BACK", reply = "You see it as I do, and I am glad of it, because by the time my elders finish arguing, Khan Jehn will have his guards back and his eyes open.", fx = { align = { order = -1 } } },
-        { text = "Wait for your khan's order. That's the right way.", next = "BACK", reply = "It is, and Uthek would say the same, but the right way may let the Magram rebuild while we wait on a messenger.", fx = { align = { order = 1 } } },
+        { text = "Wait for your khan's order. That's the right way.", next = "BACK", reply = "Uthek would say the same, but the right way may let the Magram rebuild while we wait on a messenger.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -874,7 +874,7 @@ P:NPC {
       },
       choices = {
         { text = "You were right to act. Victory needs no permission.", next = "BACK", reply = "I like to hear it, but I do not believe it, and Uthek would tell you that a clan where every warrior takes his own permission is no clan at all.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Uthek is right. Next time, ask first.", next = "BACK", reply = "She is, and I will ask next time, though I suspect the next time will come as quickly as this one did and leave no more room for asking.", fx = { align = { order = 1 } } },
+        { text = "Uthek is right. Next time, ask first.", next = "BACK", reply = "Then I will ask next time, though I suspect the next time will come as quickly as this one did and leave no more room for asking.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

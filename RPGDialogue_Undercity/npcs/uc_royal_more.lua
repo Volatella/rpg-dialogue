@@ -174,7 +174,7 @@ P:NPC {
       big = true,
       lines = { { id = "co_default", text = "I listen, and I watch the faces of those who come before her, and later I tell her which of them lied. She trusts few people, and she is right not to, and I count it an honour that I'm one of them." } },
       choices = {
-        { text = "Loyalty like that is rare. She's lucky to have it.", next = "BACK", reply = "She is, and she knows it, which is why I'm still standing beside her. Mind your own face when you go before her.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Loyalty like that is rare. She's lucky to have it.", next = "BACK", reply = "She knows it, which is why I'm still standing beside her. Mind your own face when you go before her.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Someone should be watching your face too, Sharlindra.", next = "BACK", reply = "Someone does, every day, and she's very good at it. I've nothing to hide from my queen.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -266,7 +266,7 @@ P:NPC {
       lines = { { id = "bo_default", text = "I'd trade every map in this shop for one book on the rise of necromancy, or a true account of the Dark Lady's triumphs. The Society keeps its texts to itself, and the living burned most of the rest." } },
       choices = {
         { text = "Necromancy's history should be studied, not hidden.", next = "BACK", reply = "At last, a customer with taste. If you ever find such a book, bring it here before the Society hears of it.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Some books deserved burning, Jorah.", next = "BACK", reply = "Some did, and the living burned them anyway, along with a great many that didn't. I'll mourn the rest without you.", fx = { align = { light = 1 } } },
+        { text = "Some books deserved burning, Jorah.", next = "BACK", reply = "A few, perhaps. The living burned them anyway, along with a great many that didn't. I'll mourn the rest without you.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

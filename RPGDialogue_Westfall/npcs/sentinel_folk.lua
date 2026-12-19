@@ -112,7 +112,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Better than most soldiers I've poured for, though that's not saying much, since I've only poured for these. They square their bills, they mind my benches and they never draw steel indoors, because Gryan would skin them." } },
       choices = {
-        { text = "Discipline keeps them alive. Gryan's right to be strict.", next = "BACK", reply = "He is, and they love him for it, mostly. I'll tell him you said so.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Discipline keeps them alive. Gryan's right to be strict.", next = "BACK", reply = "They love him for it, mostly. I'll tell him you said so.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them be loud, Heather. They've earned a little freedom.", next = "BACK", reply = "They're loud enough already, love, believe me. A little freedom goes a long way in my common room.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Heather.", next = "BACK" },
       },
@@ -272,7 +272,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They know the roads better than we do. I record every loss in my ledger, and I don't ask how the gear gets damaged." } },
       choices = {
-        { text = "Keep honest records, Lewis. They'll matter someday.", next = "BACK", reply = "I will, and someday someone will read them and wonder how we managed. That'll be my reward.", fx = { align = { order = 1 } } },
+        { text = "Keep honest records, Lewis. They'll matter someday.", next = "BACK", reply = "Someday someone will read them and wonder how we managed. That'll be my reward.", fx = { align = { order = 1 } } },
         { text = "Stop writing it down. Ledgers won't stop thieves.", next = "BACK", reply = "No, but they keep me honest, and they keep Gryan informed. I'll keep writing, thank you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -310,7 +310,7 @@ P:NPC {
       lines = { { id = "xlo_default", text = "I'll want to, and I won't, because there's no form for whatever that thing of yours is and I'm not inventing one. Just keep it away from the ammunition crates, since one spark there and Sentinel Hill becomes a crater." } },
       choices = {
         { text = "I'll answer for anything it breaks.", next = "BACK", reply = "That's decent of you, and I'll not write it down unless I must. Keep it clear of the crates.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If it breaks something, write down Defias.", next = "BACK", reply = "Ha, half the ledger's already Defias, so it'd hardly stand out. Keep it clear of the crates, all the same.", fx = { align = { honor = -1 } } },
+        { text = "If it breaks something, write down Defias.", next = "BACK", reply = "Ha, half the ledger's already Defias, so it'd hardly stand out. Keep it clear of the crates, mind.", fx = { align = { honor = -1 } } },
         { text = "What are all the forms for?", next = "forms" },
       },
     },
@@ -759,7 +759,7 @@ P:NPC {
       },
     },
     xlock = {
-      lines = { { id = "xlo_default", text = "Can you now? Then tell me what's moving round Moonbrook after midnight, because the lights I've seen there aren't lanterns. Whatever your eyes are borrowed from, I'll take a report from them all the same." } },
+      lines = { { id = "xlo_default", text = "Can you now? Then tell me what's moving round Moonbrook after midnight, because the lights I've seen there aren't lanterns. Whatever your eyes are borrowed from, I'll take a report from them just the same." } },
       choices = {
         { text = "I'll use whatever sight I've got, borrowed or not.", next = "BACK", reply = "Then you'll be the most useful stranger I've met this year. Tell me what you see.", fx = { align = { light = -1 } } },
         { text = "I'll trust my own eyes, not the ones I borrow.", next = "BACK", reply = "Wise, maybe, but your own eyes don't see in the dark. Either way, tell me.", fx = { affinity = 1, align = { light = 1 } } },
@@ -771,7 +771,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I see every cart come up the road, and I count what's lying in the back before anyone else does. Gryan buries them on the east slope, and I'd be glad if someone said better words over them than he does." } },
       choices = {
         { text = "I'll say those words, Riell, and I'll say them properly.", next = "BACK", reply = "Gryan will be grateful, though he'll not say it. They're buried on the east slope, under the old fence line.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Words don't help the dead. Keep your eyes on the road.", next = "BACK", reply = "Maybe not, but they help the living. I'll keep watching.", fx = { align = { light = -1 } } },
+        { text = "Words don't help the dead. Keep your eyes on the road.", next = "BACK", reply = "They help the living, though. I'll keep watching.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, scout.", next = "BACK" },
       },
     },
@@ -938,8 +938,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It's poor and dry, since the farms emptied. Your earth spirits might know better wood elsewhere, but I make do." } },
       choices = {
-        { text = "A bowyer should never sell a bow with a cracked stave.", next = "BACK", reply = "No, and I never have. A cracked stave snaps at full draw, and someone loses an eye.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "The militia's desperate; they'd buy any bent stick you strung.", next = "BACK", reply = "They would, and then they'd die holding it. I'll not have that on the hill.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A bowyer should never sell a bow with a cracked stave.", next = "BACK", reply = "I never have. A cracked stave snaps at full draw, and someone loses an eye.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "The militia's desperate; they'd buy any bent stick you strung.", next = "BACK", reply = "Then they'd die holding it. I'll not have that on the hill.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Patience makes good bows, William. Keep at it.", next = "BACK", reply = "Patience it is, and I've plenty of that. Strings are still extra, mind.", fx = { align = { order = 1 } } },
         { text = "Find better wood. Poor bows get people killed.", next = "BACK", reply = "Better wood costs better coin, and nobody on this hill has it. I'll do what I can.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1068,7 +1068,7 @@ P:NPC {
       },
     },
     gina = {
-      lines = { { id = "gi_default", text = "She does, and she charges me for them too, so mine cost extra. That's all the family business you'll get out of me." } },
+      lines = { { id = "gi_default", text = "She charges me for them too, so mine cost extra. That's all the family business you'll get out of me." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     hunter = {

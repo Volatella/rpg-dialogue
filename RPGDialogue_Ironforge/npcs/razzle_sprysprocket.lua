@@ -64,7 +64,7 @@ P:NPC {
           reply = "Hear, hear! I'm going to have that engraved on my machine, very small, where only a gnome can read it.",
           fx = { align = { light = 1 }, opinion = { humans = "distrust" } } },
         { text = "A kingdom can't take everyone. Stormwind did what it could.", next = "BACK",
-          reply = "Perhaps, but they found room for the gnomes who could make them money, and that's the sort of sum even a sugar cake can't sweeten.",
+          reply = "They found room for the gnomes who could make them money, and that's the sort of sum even a sugar cake can't sweeten.",
           fx = { align = { light = -1 }, opinion = { humans = "respect" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

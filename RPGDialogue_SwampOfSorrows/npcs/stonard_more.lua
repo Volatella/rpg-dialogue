@@ -168,7 +168,7 @@ P:NPC {
     },
     tokkar_young = {
       lines = {
-        { id = "ty_default", text = "No, and mind this part: leave the young ones be. Kill every small sawtooth now and there won't be a big one left to eat next season, and then Tok'Kar will complain to me about that as well." },
+        { id = "ty_default", text = "Not any. Mind this part: leave the young ones be. Kill every small sawtooth now and there won't be a big one left to eat next season, and then Tok'Kar will complain to me about that as well." },
       },
       choices = {
         { text = "Leave the young. That's good hunting.", next = "BACK", reply = "Tok'Kar will thank you for it. Next season's sawtooths are this season's young.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -217,13 +217,13 @@ P:NPC {
 
     k_orc = {
       lines = {
-        { id = "xor_default", text = "They were, and they built it to last, I'll give them that. I just wish they'd built it somewhere drier, though I suppose they had other things on their minds." },
+        { id = "xor_default", text = "They built it to last, I'll give them that. I just wish they'd built it somewhere drier, though I suppose they had other things on their minds." },
         { id = "xor_camp", when = { origin = "orc_camp_born" },
           text = "You were born behind the camp walls, like me. Odd, isn't it, to stand in a town our grandfathers built while they were still free and we were still years from being born." },
       },
       choices = {
         { text = "I'm proud of what they built.", next = "BACK", reply = "So am I, mostly. Proud and wet, that's a Stonard orc.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "They built it for a war we shouldn't repeat.", next = "BACK", reply = "We shouldn't, and Thrall won't let us. But the stones are good, and I'll use them for better things.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "They built it for a war we shouldn't repeat.", next = "BACK", reply = "Thrall won't let us. But the stones are good, and I'll use them for better things.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
     k_troll = {
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "w8_fav_a", text = "An old female with a torn ear called Grey-Wing, who's flown the Kargath route more times than I've eaten supper. She coughs the worst of all of them in the mornings, and she's the first to lift her head when a passenger needs flying." } },
       choices = {
         { text = "How did she tear her ear?", next = "w8_fav2" },
-        { text = "She sounds like a fine beast.", next = "BACK", reply = "She is, and she's earned her cough. A black drake came at her over the Burning Steppes once, and she stung it and brought her rider home." },
+        { text = "She sounds like a fine beast.", next = "BACK", reply = "The finest, and she's earned her cough. A black drake came at her over the Burning Steppes once, and she stung it and brought her rider home." },
         { text = "I'm a hunter. Let me look at her cough.", next = "w8_fav2_g", when = { class = "HUNTER" } },
         { text = "I'd like to talk about something else, Breyk.", next = "BACK" },
       },

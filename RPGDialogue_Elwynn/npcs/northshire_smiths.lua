@@ -66,8 +66,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "I can, and I do, with the rings set loose under the arm. It costs a little more and protects a little less there, but a hunter who can't draw is just a target wearing my work." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I can, and I do, with the rings set loose under the arm, because a hunter who can't draw is just a target wearing my work. That {pet} of yours takes the knocks in your place, I see, so bring it round, and I'll check it for thorns." },
+        { id = "xhuntcl_default", text = "Certainly. I set the rings loose under the arm. It costs a little more and protects a little less there, but a hunter who can't draw is just a target wearing my work." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That I can. I set the rings loose under the arm, because a hunter who can't draw is just a target wearing my work. That {pet} of yours takes the knocks in your place, I see, so bring it round, and I'll check it for thorns." },
       },
       choices = {
         { text = "I'll trade a little protection for a clean draw.", next = "BACK", reply = "Ah, you've thought about it, and I'll set the rings for you myself. Keep the arm moving and the rest of you behind the shot.", fx = { align = { order = 1 } } },
@@ -87,7 +87,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "No, but I've been asked, and I said no, because I'll not have my iron used to hold something that ought to be dead. The Brothers say every craft has its limits, and that's where mine is." },
+        { id = "xlock_default", text = "I've never forged one. I've been asked, mind, and I said no, because I'll not have my iron used to hold something that ought to be dead. The Brothers say every craft has its limits, and that's where mine is." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "No, but I've been asked, and I said no, because I'll not have my iron used to hold something that ought to be dead. Looking at that thing beside you now, I'm surer of it, because no cage of mine would hold those eyes, and I'd not want to be the smith who tried." },
       },
       choices = {
@@ -206,9 +206,9 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Most of them do, I'm afraid, and I mend them quietly. A shaman might be more careful, being calmer than a novice." } },
       choices = {
         { text = "A novice's robe deserves the same care as a lord's.", next = "BACK", reply = "More care, if anything, for the novice will wear it longer. The Light sees every stitch.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Cheap thread will do for novices; they'll tear it anyway.", next = "BACK", reply = "They will, and then I'll mend it again. I'd rather use good thread and mend it less.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Cheap thread will do for novices; they'll tear it anyway.", next = "BACK", reply = "Tear it they will, and I'll mend it again. I'd rather use good thread and mend it less.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Careful hands save good cloth, Dermot. I'll mind mine.", next = "BACK", reply = "That's kind of you, and the cloth will thank you for it. If you do tear something, bring it to me before it's past saving.", fx = { align = { order = 1 } } },
-        { text = "Robes are cheap. Let them tear.", next = "BACK", reply = "Cheap for you, perhaps, but every stitch is mine, and the Abbey's purse isn't deep. I'd ask you to be a little gentler all the same.", fx = { align = { order = -1 } } },
+        { text = "Robes are cheap. Let them tear.", next = "BACK", reply = "Cheap for you, perhaps, but every stitch is mine, and the Abbey's purse isn't deep. I'd ask you to be a little gentler with them anyway.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -268,7 +268,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Faster than I can sew them, because Priestess Anetta sends the novices into the vineyards after wounded recruits, and the brambles take the hems. I don't mind the work, though I've pricked my thumb so often the Brothers think I'm doing penance." } },
       choices = {
         { text = "A torn hem is a mark of service, Dermot.", next = "BACK", reply = "I'd like to think so, and I'll think it the next time I prick my thumb. It's nice to hear somebody calls it service and not clumsiness.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They should be more careful. Robes cost coin.", next = "BACK", reply = "They should, but they're running through brambles after bleeding boys, and I can't fault them for that. I'll mend them and keep my grumbling small.", fx = { align = { light = -1 } } },
+        { text = "They should be more careful. Robes cost coin.", next = "BACK", reply = "Robes do cost coin. Still, they're running through brambles after bleeding boys, and I can't fault them for that. I'll mend them and keep my grumbling small.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Dermot.", next = "BACK" },
       },
     },
@@ -591,7 +591,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I've done it once, for a cub caught in a snare by the vineyard, and the Brothers scolded me for a week. The Light doesn't ask whether you've got fur, as far as I can tell, though I keep that opinion out of the chapel." } },
       choices = {
         { text = "Mercy for every creature. The Light and the land agree.", next = "BACK", reply = "I think so too, though I'll not say it in the chapel. Brother Sammuel already thinks I'm half a druid.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "The Brothers were right. Recruits come first, wolves last.", next = "BACK", reply = "Perhaps, and the Brothers would agree with you. Still, I don't think the Light ever had to choose between them, and I'd rather not either.", fx = { align = { honor = -1 } } },
+        { text = "The Brothers were right. Recruits come first, wolves last.", next = "BACK", reply = "The Brothers would agree with you. Still, I don't think the Light ever had to choose between them, and I'd rather not either.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -52,7 +52,7 @@ P:NPC {
     },
     x8_ten = {
       lines = {
-        { id = "x8_ten_1", text = "He does, and he writes the numbers on a strip of bark he keeps in his belt, and he will not tell me how many have gone north and not returned. I know why he keeps them, but I wish he would let himself count the seedlings once in a while instead." },
+        { id = "x8_ten_1", text = "Every one, and he writes the numbers on a strip of bark he keeps in his belt, and he will not tell me how many have gone north and not returned. I know why he keeps them, but I wish he would let himself count the seedlings once in a while instead." },
       },
       choices = {
         { text = "Someone must keep the hard count.", next = "x8_ten2" },
@@ -330,7 +330,7 @@ P:NPC {
     },
     ivy = {
       lines = {
-        { id = "ivy_default", text = "She is, and I thank Elune for it, since one of us ought to be. Ivy sees the one leaf that has healed, and I see the thousand that have not. Between the two of us, we see the wood as it is." },
+        { id = "ivy_default", text = "I thank Elune for it, since one of us ought to be. Ivy sees the one leaf that has healed, and I see the thousand that have not. Between the two of us, we see the wood as it is." },
       },
       choices = {
         { text = "It takes both kinds.", next = "BACK", fx = { affinity = 1 } },
@@ -525,7 +525,7 @@ P:NPC {
     kal_furb = {
       lines = { { id = "kfu_d", text = "No, they were not, and the Deadwood still wear charms our grandmothers gave theirs. The Timbermaw to the north kept themselves clean, and they will trade with any who prove a friend, so not every furbolg is lost, only the ones who drank too long from Felwood's cup." } },
       choices = {
-        { text = "Then we should earn the Timbermaw's friendship.", next = "BACK", reply = "Yes, and slowly, because they have little reason to trust anyone now. Their gate is north of the Glade.", fx = { align = { honor = 1 } } },
+        { text = "Then we should earn the Timbermaw's friendship.", next = "BACK", reply = "Earn it slowly, because they have little reason to trust anyone now. Their gate is north of the Glade.", fx = { align = { honor = 1 } } },
         { text = "The Deadwood chose their cup. I'll not mourn them.", next = "BACK", reply = "They did not choose it, they were poisoned, but I see you have made up your mind. Be quick about it, then, and clean.", fx = { align = { honor = -1 } } },
       },
     },
@@ -535,7 +535,7 @@ P:NPC {
       },
       choices = {
         { text = "Did the wolf recover?", next = "w_hard2" },
-        { text = "The dwarf sounds devoted.", next = "BACK", reply = "He was, and the wolf knew it. I have rarely seen a hunter and his beast so bound to each other." },
+        { text = "The dwarf sounds devoted.", next = "BACK", reply = "Devoted to the bone, and the wolf knew it. I have rarely seen a hunter and his beast so bound to each other." },
       },
     },
     w_hard2 = {

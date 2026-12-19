@@ -90,7 +90,7 @@ P:NPC {
       lines = { { id = "dr_power", text = "With a word! I spent a month learning it with a pestle and a great deal of swearing, and you do it with a word. I'm glad for the deer, truly, but you'll forgive a cook for being a little jealous." } },
       choices = {
         { text = "Your salve came first. I'll remember who taught it.", next = "BACK", reply = "Oh, now you'll make me cry into the stew, and it's salty enough already. Thank you, {name}.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "A word is quicker than a salve. Times change.", next = "BACK", reply = "Perhaps, and the deer don't care how they're cured. I'll keep my pestle all the same, for the days your word runs out.", fx = { align = { honor = -1 } } },
+        { text = "A word is quicker than a salve. Times change.", next = "BACK", reply = "Times do change. The deer don't care how they're cured. I'll keep my pestle all the same, for the days your word runs out.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Alanndarian.", next = "BACK" },
       },
     },
@@ -168,7 +168,7 @@ P:NPC {
         { id = "fa_default", text = "Something in the cave behind the falls, where naga have taken up living. Whatever they're doing in there, it runs out with the water and into every stream in Darkshore." },
       },
       choices = {
-        { text = "Then the naga must be driven out.", next = "BACK", reply = "Yes, and may Elune guide whoever does it, for I am a cook and not a Sentinel. I'll have a pot on for them when they come back.", fx = { align = { light = -1 } } },
+        { text = "Then the naga must be driven out.", next = "BACK", reply = "May Elune guide whoever does it, for I am a cook and not a Sentinel. I'll have a pot on for them when they come back.", fx = { align = { light = -1 } } },
         { text = "The cure comes first. The deer can't wait.", next = "BACK", reply = "Bless you for thinking of the deer first, because most only think of the naga. The cure, then, and the fighting after.", fx = { align = { light = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

@@ -104,7 +104,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Murlocs in the reeds, crocolisks in the shallows and worse near the Pool of Tears, and none of it shows itself until it has you by the leg. I've lost more scouts to this swamp than to any enemy, and I'd send a warrior with each scout if I had enough." } },
       choices = {
         { text = "Send me out with them. I'll keep them alive.", next = "BACK", reply = "Good. You'll go with the next patrol, and I'll expect them all back. Don't make me a liar.", fx = { align = { light = 1 } } },
-        { text = "Scouts who can't handle the swamp shouldn't be scouts.", next = "BACK", reply = "Maybe not, but they're the only scouts I've got. Teach them, or keep your opinions to yourself.", fx = { align = { light = -1 } } },
+        { text = "Scouts who can't handle the swamp shouldn't be scouts.", next = "BACK", reply = "Fine words. They're the only scouts I've got, though. Teach them, or keep your opinions to yourself.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1301,7 +1301,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Conjure all you like, but a scout two days out in the swamp is two days from your spells, and he needs something that stays in the pack. Feed them while they're here, mage, and let my salted meat feed them while they're gone." } },
       choices = {
         { text = "Then I'll help where I can and leave the rest.", next = "BACK", reply = "That's all I ask, and more than most give. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The scouts aren't my problem, innkeeper.", next = "BACK", reply = "No, but they're mine. I'll feed them without you, then.", fx = { align = { light = -1 } } },
+        { text = "The scouts aren't my problem, innkeeper.", next = "BACK", reply = "They're mine, though. I'll feed them without you, then.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Karakul.", next = "BACK" },
       },
     },
@@ -1409,7 +1409,7 @@ P:NPC {
     },
     regulars_greshka = {
       lines = {
-        { id = "rgg_default", text = "Always, and nobody minds, because the last grunt who sat at her table had a bad dream for a week after. She tips well, I'll give her that, and she never complains about the stew." },
+        { id = "rgg_default", text = "Every night, and nobody minds, because the last grunt who sat at her table had a bad dream for a week after. She tips well, I'll give her that, and she never complains about the stew." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -1444,7 +1444,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hunt for Stonard's pot, then.", next = "BACK", reply = "My thanks, and the scouts' too. Boar or jaguar, whatever's fresh.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I hunt for myself. Stonard can buy its meat.", next = "BACK", reply = "It can, and it does, at a price. But a hunter who feeds the pot gets the first bowl.", fx = { align = { order = -1 } } },
+        { text = "I hunt for myself. Stonard can buy its meat.", next = "BACK", reply = "And it does, at a price. But a hunter who feeds the pot gets the first bowl.", fx = { align = { order = -1 } } },
       },
     },
   },

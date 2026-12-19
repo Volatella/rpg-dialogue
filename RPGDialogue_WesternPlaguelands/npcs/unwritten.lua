@@ -222,7 +222,7 @@ P:NPC {
     cn_aim = {
       lines = { { id = "cna_1", text = "There, at the point where the water darkens, because a boat coming for us would have to round it. I've got the elevation marked on the carriage in chalk, and I've checked that chalk every morning for longer than I care to count." } },
       choices = {
-        { text = "That's a fine line of fire.", next = "BACK", reply = "Finest on the island. Wasted on an empty lake, but it's fine all the same.", fx = { affinity = 1 } },
+        { text = "That's a fine line of fire.", next = "BACK", reply = "Finest on the island. Wasted on an empty lake, but it's fine for all that.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -812,7 +812,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you blame yourself for those sacks?", next = "x3_andorhal2" },
-        { text = "Nobody could have known what was in them.", next = "BACK", reply = "Kel'Thuzad knew, and somebody in Andorhal took his coin for the carts. Thank you, though, all the same." },
+        { text = "Nobody could have known what was in them.", next = "BACK", reply = "Kel'Thuzad knew, and somebody in Andorhal took his coin for the carts. Thank you, though." },
       },
     },
     x3_andorhal2 = {
@@ -957,7 +957,7 @@ P:NPC {
   nodes = {
 
     ly_quarter = {
-      lines = { { id = "lyq_1", text = "It doesn't, and that's how the Dark Lady likes it. Every Forsaken who can hold a blade comes through here to learn from Austil de Mon and the others, and every one of them needs a living thing to practise on, eventually." } },
+      lines = { { id = "lyq_1", text = "Day and night, and that's how the Dark Lady likes it. Every Forsaken who can hold a blade comes through here to learn from Austil de Mon and the others, and every one of them needs a living thing to practise on, eventually." } },
       choices = {
         { text = "Austil de Mon trains the warriors?", next = "ly_quarter2" },
         { text = "I'm a warrior. Bring out something with teeth.", next = "ly_spar", when = { class = "WARRIOR" } },
@@ -965,7 +965,7 @@ P:NPC {
       },
     },
     ly_quarter2 = {
-      lines = { { id = "lyq2_1", text = "He does, and he's a stickler for footwork, which is a fine joke when half his pupils are missing toes. Malach blooded them, Austil drills them, and the Deathguard takes whatever's left to the Plaguelands." } },
+      lines = { { id = "lyq2_1", text = "Austil's a stickler for footwork, which is a fine joke when half his pupils are missing toes. Malach blooded them, Austil drills them, and the Deathguard takes whatever's left to the Plaguelands." } },
       choices = {
         { text = "Efficient, the way you run things down here.", next = "BACK", reply = "We had a whole kingdom's worth of practice at dying. Living was never this organized." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1149,7 +1149,7 @@ P:NPC {
       lines = { { id = "w9_tell_d", text = "I will tell them that the people who lived here loved their fields, child, for I can feel it still in the grey earth, beneath the plague. The ancestors of my people do not know the humans of Lordaeron, and someone should speak for them, even an elf who never met them." } },
       choices = {
         { text = "Why you, of all people?", next = "w9_tell2" },
-        { text = "They'd want to be remembered well.", next = "BACK", reply = "They would, and so I remember them. I stood at Hyjal and learned that the only cruelty worse than death is being forgotten after it." },
+        { text = "They'd want to be remembered well.", next = "BACK", reply = "So I remember them. I stood at Hyjal and learned that the only cruelty worse than death is being forgotten after it." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1172,7 +1172,7 @@ P:NPC {
       lines = { { id = "hu_default", text = "I feel them at the edges, confused and grieving, unsure whether they are welcome. I tell them every spirit is welcome at the festival, whatever banner it marched under." } },
       choices = {
         { text = "That's generous of you, elder.", next = "BACK", reply = "It is only right. Grief knows no faction.", fx = { align = { order = -1 } } },
-        { text = "Their kingdom brought this on itself.", next = "BACK", reply = "Perhaps, but their children did not choose it.", fx = { align = { order = 1 } } },
+        { text = "Their kingdom brought this on itself.", next = "BACK", reply = "Their children did not choose it.", fx = { align = { order = 1 } } },
       },
     },
     honour = {
@@ -1398,7 +1398,7 @@ P:NPC {
       },
       choices = {
         { text = "Save the weeping ones. They're not lost yet.", next = "BACK", reply = "Watch their eyes, then, and go carefully. The lost ones do not weep.", fx = { align = { light = 1 } } },
-        { text = "The Dawn is right. Better to purge it all.", next = "BACK", reply = "Perhaps. But I will keep listening, all the same.", fx = { align = { light = -1 } } },
+        { text = "The Dawn is right. Better to purge it all.", next = "BACK", reply = "Perhaps. But I will keep listening, just in case.", fx = { align = { light = -1 } } },
       },
     },
   },

@@ -18,7 +18,7 @@ P:NPC {
     { id = "g_tent", text = "Be welcome in Bloodhoof Village. My father keeps the bluffs; I keep the plains below them." },
     { id = "g_back", when = { metBefore = true }, text = "Friend, sit with me a moment; the village can spare me, and the grass will grow without my watching it." },
     { id = "g_away", when = { away = 14 }, text = "Away from the plains {away}, friend, and the village asked after you more than once. Sit with me a moment and tell me where the road took you." },
-    { id = "g_away_long", when = { away = { min = 60, levels = 5 } }, text = "It has been {away} since you walked these plains, and you come back carrying yourself like a seasoned warrior. My father will want to hear of it, and so do I." },
+    { id = "g_away_long", when = { away = { min = 60, levels = 5 } }, text = "It has been {away} since you walked these plains, and you come back carrying yourself like a seasoned warrior. My father will want to hear of it, and I'd hear it first, if you'll allow me." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The village has been telling me of the help you've given us, and I'm grateful for every bit of it. Bloodhoof does not forget its friends." },
     { id = "g_word_angered", when = { word = "angered" }, text = "I heard that someone here was left angry after speaking with you. I would rather we settled our quarrels with patience, so I hope it can be mended." },
   },
@@ -100,7 +100,7 @@ P:NPC {
       lines = { { id = "xcl_rfk_default", text = "You've seen that the quilboar are not only raiders, whatever the braves say. They have a holy place and elders and a crone who speaks for them, which means there is someone who could be spoken to, if she weren't so set on war. I'd rather have spoken with Charlga than fought her, though she'd never have allowed it." } },
       choices = {
         { text = "There's always someone to speak with, Baine. You're right to try.", next = "BACK", reply = "That means more to me than you'd think. I'll keep sending runners, then, whatever answer they bring back.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Talk wouldn't have stopped her, Baine. Only steel would.", next = "BACK", reply = "Maybe not, and I'll not pretend I know her heart. Still, I'd rather have tried and failed than never tried at all.", fx = { align = { honor = -1 } } },
+        { text = "Talk wouldn't have stopped her, Baine. Only steel would.", next = "BACK", reply = "I'll not pretend I know her heart. Still, I'd rather have tried and failed than never tried at all.", fx = { align = { honor = -1 } } },
         { text = "Your father must have tried to make peace with them.", next = "xcl_rfk2" },
       },
     },
@@ -326,7 +326,7 @@ P:NPC {
       },
       choices = {
         { text = "We did. Every goblin we spared was our choice, not theirs.", next = "BACK", reply = "Ours, and I'm glad you said it. Sparing them was our choice, and it may be the one that brings them to talk.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "No. They came back, so we should have struck harder.", next = "BACK", reply = "Maybe, and I've wondered that on bad nights. But harder would have meant more graves, and I'm not sure they'd have stayed away even then.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "No. They came back, so we should have struck harder.", next = "BACK", reply = "I've wondered that on bad nights. But harder would have meant more graves, and I'm not sure they'd have stayed away even then.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'm not sure, Baine. I still think about it.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -641,7 +641,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Always, and they ask only that you fight for something worth their watching. The braves who fell to the centaur in the long years of wandering rest easier now that the tauren have a home, and a warrior who guards that home walks with their blessing." } },
+      lines = { { id = "xwarcl_default", text = "The spirits always watch. They ask only that you fight for something worth their watching. The braves who fell to the centaur in the long years of wandering rest easier now that the tauren have a home, and a warrior who guards that home walks with their blessing." } },
       choices = {
         { text = "I'll fight to guard this home, as they did.", next = "BACK", reply = "Then they'll walk beside you, and some cold morning out on the plains you'll feel them at your back.", fx = { align = { honor = 1 } } },
         { text = "The dead can watch. My fight is my own.", next = "BACK", reply = "Your own, and they'll watch it all the same. Fight well, and give them something worth their watching.", fx = { align = { honor = -1 } } },
@@ -734,8 +734,8 @@ P:NPC {
         { id = "dd_deaths_1", text = "It shows in the eyes, the way a long drought shows in the grass. Each time you come back, a little of that grey road comes with you, and a wise traveler learns from it instead of growing used to it." },
       },
       choices = {
-        { text = "Death doesn't frighten me anymore. I'll keep charging in.", next = "BACK", reply = "Braver than I am, or more foolish, and the spirits can't always tell the difference either. Walk carefully all the same.", fx = { align = { order = -1 } } },
-        { text = "I'll be more careful. The ancestors can wait for me.", next = "BACK", reply = "They can, and they will, patiently. That's a wise answer, and I hope you remember it the next time the Bristleback outnumber you.", fx = { align = { order = 1 } } },
+        { text = "Death doesn't frighten me anymore. I'll keep charging in.", next = "BACK", reply = "Braver than I am, or more foolish, and the spirits can't always tell the difference either. Walk carefully just the same.", fx = { align = { order = -1 } } },
+        { text = "I'll be more careful. The ancestors can wait for me.", next = "BACK", reply = "Patiently, as they always have. That's a wise answer, and I hope you remember it the next time the Bristleback outnumber you.", fx = { align = { order = 1 } } },
         { text = "Let me take this another way, elder.", next = "BACK" },
       },
     },
@@ -963,7 +963,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Noticed it? The Windfury harpies have the swoops flying crooked over the whole plain, and the winds off their ridge smell of trouble. In the wandering years we'd simply have moved on, but we have a home now, so the wind will have to get used to us." } },
       choices = {
         { text = "We have a home now, so we hold it against the harpies.", next = "BACK", reply = "So say the braves, and so say I. We've wandered long enough.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The wind can't be owned. Maybe we should still move with it.", next = "BACK", reply = "Maybe, and some nights I miss the wandering. But we have a home now, and I'd not trade it for the wind.", fx = { align = { order = -1 } } },
+        { text = "The wind can't be owned. Maybe we should still move with it.", next = "BACK", reply = "Some nights I miss the wandering. But we have a home now, and I'd not trade it for the wind.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1144,7 +1144,7 @@ P:NPC {
       },
       choices = {
         { text = "Hunting a bird for its quills is a poor sort of hunt.", next = "BACK", reply = "You never watched a swoop take a calf's eye, then. Still, I'd sooner you said it than not, because a hunter should always ask himself that question.", fx = { align = { light = 1 } } },
-        { text = "The swoops were taking calves. They had it coming.", next = "BACK", reply = "They were, and they did. You think like a herder, and on these plains that's no insult.", fx = { align = { light = -1 } } },
+        { text = "The swoops were taking calves. They had it coming.", next = "BACK", reply = "So they did. You think like a herder, and on these plains that's no insult.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Maur.", next = "BACK" },
       },
     },
@@ -1661,7 +1661,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Mind? No, only curious. Some of the young braves will want to see the Light, and some of the old ones will keep their distance, since they've heard the orcs' stories of the camps. Sit, and let them look. That's how we learn about strangers." } },
       choices = {
         { text = "Let them look. I'll answer their questions.", next = "BACK", reply = "Good, friend. They'll be shy at first, but a good answer warms them faster than my stew.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'm not here to be gawked at, Kauth.", next = "BACK", reply = "Then sit by the back wall, and I'll keep the young ones away. Your stew will come all the same.", fx = { align = { honor = -1 } } },
+        { text = "I'm not here to be gawked at, Kauth.", next = "BACK", reply = "Then sit by the back wall, and I'll keep the young ones away. Your stew will come either way.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1702,7 +1702,7 @@ P:NPC {
       },
       choices = {
         { text = "That's a good lock. I'd never rob a kind host.", next = "BACK", reply = "Welcome at my table any night, then, and I'll stop counting the ladles.", fx = { align = { honor = 1 } } },
-        { text = "A full belly never stopped a real thief.", next = "BACK", reply = "Maybe not, but it's never failed me yet. Eat your stew, friend, and we'll see.", fx = { align = { honor = -1 } } },
+        { text = "A full belly never stopped a real thief.", next = "BACK", reply = "It's never failed me yet. Eat your stew, friend, and we'll see.", fx = { align = { honor = -1 } } },
         { text = "What's in the stew today?", next = "stew" },
       },
     },
@@ -1866,7 +1866,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "A troll one in Sen'jin Village, who prayed to the loa so loudly the crabs scattered, and a Forsaken one in the Barrens, who never once raised her voice. They prayed to different things in different ways, and both of them shared my fire, and that's all I ask of anybody." } },
       choices = {
         { text = "Faith is faith, however it's spoken. I agree.", next = "BACK", reply = "I've shared my fire with every kind of faith there is. Sit, and tell me yours.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some prayers are best kept away from your fire.", next = "BACK", reply = "Some are, and I've met a few I'd rather not hear again. Still, I'd rather risk it than sit alone.", fx = { align = { light = -1 } } },
+        { text = "Some prayers are best kept away from your fire.", next = "BACK", reply = "I've met a few I'd rather not hear again. Still, I'd rather risk it than sit alone.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Kaga?", next = "BACK" },
       },
     },
@@ -1905,7 +1905,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "More every year, and that's new, because when I was a calf there were no druids among the tauren at all, only stories of the night elves in their faraway forest. Now I meet them at every other campfire, and they ask the fire's leave before they light it, which I've started doing too." } },
       choices = {
-        { text = "The old ways came back to us for a reason. Keep them close.", next = "BACK", reply = "They did, and I'm glad to see it. The night elves gave us something, and the druids keep it well.", fx = { align = { order = 1 } } },
+        { text = "The old ways came back to us for a reason. Keep them close.", next = "BACK", reply = "I'm glad to see it. The night elves gave us something, and the druids keep it well.", fx = { align = { order = 1 } } },
         { text = "A druid should learn from the open road, not just from teachers.", next = "BACK", reply = "Ha, that's what I've been saying for years! Come sit at my fire, druid, and learn something.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

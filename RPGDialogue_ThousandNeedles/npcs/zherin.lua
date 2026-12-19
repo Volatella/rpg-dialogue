@@ -14,7 +14,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and the flats are a good deal quieter for your visits. The goblins even stopped complaining for a week." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and the flats are a good deal quieter for your visits. The goblins even stopped complaining for nearly a whole moon." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Here again? Stay off the track, stay off the flats, and tell me what you want before the next heat starts." },
     { id = "g_track", text = "Stay off the track when the flags are up, friend. The racers don't brake for anything, tauren included." },
     { id = "g_active", when = { questActive = TODO_QUEST("A Bump in the Road") }, text = "Thin out the basilisks on the flats, the big ones and the crystal-hided ones, but please don't kill them on the track." },

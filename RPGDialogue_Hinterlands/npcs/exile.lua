@@ -84,7 +84,7 @@ P:NPC {
     w2_temple2 = {
       lines = {
         { id = "w2_temple2_l", text = "That Hakkar devoured those who served him as readily as those who opposed him. The old Gurubashi learned this, and they cast him out with blood. Jammal'an tore those pages from the scrolls and called the rest a prophecy, and the loa wept to see it." },
-        { id = "w2_temple2_l1", when = { race = "Troll" }, text = "That Hakkar devoured his servants as readily as his foes. The old Gurubashi, the empire your own tribe once served, cast him out with blood, troll, and Jammal'an tore those pages from the scrolls so no one would remember. The loa remember, all the same." },
+        { id = "w2_temple2_l1", when = { race = "Troll" }, text = "That Hakkar devoured his servants as readily as his foes. The old Gurubashi, the empire your own tribe once served, cast him out with blood, troll, and Jammal'an tore those pages from the scrolls so no one would remember. The loa remember, whatever the scrolls say." },
       },
       choices = {
         { text = "Then you were right to speak against him.", next = "BACK", reply = "Right, yes. It is a poor comfort among the Witherbark, but it is the only one I have, and the loa have not offered me another.", fx = { align = { light = 1 } } },

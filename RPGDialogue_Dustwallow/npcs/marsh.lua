@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "tbn_default", text = "A little, I imagine, though I've only the stories to go on, and you've the memory of your whole people behind you. The difference is that I take a cupful and the Highborne took the whole well, and I'd ask you to remember that the next time you're very thirsty." } },
       choices = {
         { text = "A cupful at a time. I'll remember.", next = "BACK", reply = "Come back for tea whenever the thirst gets bad. I've kept a good few mages honest that way.", fx = { align = { order = 1 } } },
-        { text = "My people drank once. I won't fear the water forever.", next = "BACK", reply = "No, and you shouldn't, dear, but fear and respect are different things, and the marsh only asks for the second.", fx = { align = { order = -1 } } },
+        { text = "My people drank once. I won't fear the water forever.", next = "BACK", reply = "Nor should you, dear, but fear and respect are different things, and the marsh only asks for the second.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Tabetha.", next = "BACK" },
       },
     },
@@ -370,7 +370,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I've tracked more than I let on, and a fair bit of it walks on two legs and keeps well off the road, which is never a good sign. The raptors I can live with, because at least they don't lie about being hungry. That {pet} of yours has a good nose, I'll grant it." },
       },
       choices = {
-        { text = "Whatever lurks out here, Theramore should hear about it.", next = "BACK", reply = "It should, but they'll not listen to old Jarl. Tell them yourself, and maybe they'll hear it.", fx = { align = { order = 1 } } },
+        { text = "Whatever lurks out here, Theramore should hear about it.", next = "BACK", reply = "Theramore won't listen to old Jarl. Tell them yourself, and maybe they'll hear it.", fx = { align = { order = 1 } } },
         { text = "What a man does off the road is his own business.", next = "BACK", reply = "Until he's carrying something he shouldn't. Mind your own business, then, but keep your eyes open.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -417,7 +417,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Now and then, heading for the deep swamp with books under their arms and no sense in their heads, and most of them had a creature like yours trotting behind. The black dragons don't care much for company, demon or otherwise, and I've seen more than one go in that never came back out." },
       },
       choices = {
-        { text = "Then they went looking for power they couldn't handle. Fools.", next = "BACK", reply = "They did, and the dragons don't forgive greed. I've stopped warning them.", fx = { align = { order = 1 } } },
+        { text = "Then they went looking for power they couldn't handle. Fools.", next = "BACK", reply = "The dragons don't forgive greed. I've stopped warning them.", fx = { align = { order = 1 } } },
         { text = "They knew the risk. Power is worth the risk.", next = "BACK", reply = "They paid for it. I just wish they'd not walk past my porch on the way.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -752,7 +752,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every week the tracks come a little nearer, and last night something big went round the base of the tower twice and didn't leave. The lads say it's only the fog playing tricks, but fog doesn't leave claw marks on the door. Could {pet} have a sniff round the tower before you go?" },
       },
       choices = {
-        { text = "Report it to Theramore. They need to know.", next = "BACK", reply = "I have, and they've told me to keep watching. I'll send another, for what good it does.", fx = { align = { order = 1 } } },
+        { text = "Report it to Theramore. They need to know.", next = "BACK", reply = "Twice. They've told me to keep watching. I'll send another, for what good it does.", fx = { align = { order = 1 } } },
         { text = "Forget the reports. I'll hunt the thing down tonight.", next = "BACK", reply = "Go careful, and bring a torch. I'd not want your death on my report either.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

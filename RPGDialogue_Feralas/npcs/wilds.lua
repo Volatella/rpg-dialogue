@@ -159,7 +159,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     s_1 = {
-      lines = { { id = "s_1_l", text = "Some say a dwarf who risks his neck for ale is a fool, and maybe they're right, but they drink it all the same." } },
+      lines = { { id = "s_1_l", text = "Some say a dwarf who risks his neck for ale is a fool, and maybe they're right, but they drink it, for all that." } },
       choices = { { text = "A man should chase what he loves, danger or not.", next = "BACK", reply = "Well, I love ale, so I'll keep chasin' it, ogres or no ogres, an' raise a mug tae ye while I do.", fx = { affinity = 1, align = { order = 1 } } }, { text = "No barrel of ale is worth getting eaten over.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xhcast = {
@@ -378,7 +378,7 @@ P:NPC {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Elune guide you, friend! You've come back to us, and the forest is gladder for it." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Again you walk these woods. The forest listens, and so do I, so mind your words around these trees." },
     { id = "g_main", text = "Hush, friend. The forest listens, as it has since the days of the Ancients, and so do the Grimtotem." },
-    { id = "g_back", when = { metBefore = true }, text = "Elune guide you. You've returned, and I'm glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Elune guide you. You've returned, and my heart is lighter for it." },
   },
   notice = {
     { id = "n_lock_shards", cat = "lock_shards", when = { class = "WARLOCK", carrying = { id = 6265, min = 5 } },
@@ -429,8 +429,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Perhaps not, but what you carry harms everything it touches, whether you mean it to or not. If you would help free them from the Grimtotem cages, I'll not refuse you, but stand well back while they flee." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Perhaps not, but what you carry harms everything it touches, and look how the creature at your side has already set the beasts thrashing in their cages. If you would help free them from the Grimtotem, I'll not refuse you, but send it back first, and stand well back while they flee." },
+        { id = "xlock_default", text = "I believe you mean none. What you carry harms everything it touches, though, whether you mean it to or not. If you would help free them from the Grimtotem cages, I'll not refuse you, but stand well back while they flee." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Mean it or not, what you carry harms everything it touches, and look how the creature at your side has already set the beasts thrashing in their cages. If you would help free them from the Grimtotem, I'll not refuse you, but send it back first, and stand well back while they flee." },
       },
       choices = {
         { text = "I'll stand back. Their freedom matters more.", next = "BACK", reply = "Freedom given gently is the kind the forest remembers.", fx = { affinity = 1, align = { light = 1 } } },
@@ -629,7 +629,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "So the stories say, though none of the Sentinels have gone in and come back with a clear answer. Whatever haunts that place has fed on the arcane for ten thousand years, and I would not want to meet it, even with you beside me." } },
       choices = {
-        { text = "Their knowledge should be recovered, whatever the risk.", next = "BACK", reply = "Perhaps, but whoever recovers it must be stronger than the Highborne were, and they were very strong indeed.", fx = { align = { order = -1 } } },
+        { text = "Their knowledge should be recovered, whatever the risk.", next = "BACK", reply = "Whoever recovers it must be stronger than the Highborne were, and they were very strong indeed.", fx = { align = { order = -1 } } },
         { text = "Some knowledge should stay buried in ruins.", next = "BACK", reply = "Some should, and I would bury them deeper if I could, though my sisters would argue with me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -712,7 +712,7 @@ P:NPC {
           text = "You'll know this already, hunter: the beasts avoid the Highborne ruins, and I have learned to trust their judgment over any scholar's." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "You walk like one of my scouts, and I would not mind having one more who can cross the ruins without waking what sleeps there." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman among the Sentinels. The Highborne ruins here are full of spirits that never found rest, and I wonder whether they'd speak to you." },
-        { id = "h_dd_cages", tags = { "news" }, when = { questDone = TODO_QUEST("Freedom for All Creatures") }, text = "Kindal says the Grimtotem cages are standing empty and the creatures have gone back to the forest, and that you were the one who opened the doors. Elune smiles on that kind of work, and so do I." },
+        { id = "h_dd_cages", tags = { "news" }, when = { questDone = TODO_QUEST("Freedom for All Creatures") }, text = "Kindal says the Grimtotem cages are standing empty and the creatures have gone back to the forest, and that you were the one who opened the doors. Elune smiles on that kind of work, and I am grateful you did it." },
       },
       again = { { id = "h_again", text = "The ruins have waited ten thousand years to tell their story; they can wait while you ask." }, { id = "h_again2", text = "Speak, friend." } },
       choices = {
@@ -1038,7 +1038,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "No, because every hide I work was taken fairly, by Hadoken or by hunters I trust. A druid wears the shape of a beast for a while, and I wear its skin for a while, and I think the Earth Mother sees little difference so long as we both honor it." } },
       choices = {
         { text = "You honour the beasts well. I respect that.", next = "BACK", reply = "Hadoken will be glad to hear it, because he takes the hides as carefully as I work them.", fx = { align = { light = 1 } } },
-        { text = "Wearing a shape and wearing a skin aren't the same.", next = "BACK", reply = "Perhaps not, but they are not so different as you think, and the Earth Mother sees both.", fx = { align = { light = -1 } } },
+        { text = "Wearing a shape and wearing a skin aren't the same.", next = "BACK", reply = "Maybe not the same. They are not so different as you think, and the Earth Mother sees both.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

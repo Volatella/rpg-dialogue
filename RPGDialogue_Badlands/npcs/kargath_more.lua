@@ -597,7 +597,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "They'll carry you, because I tell them to, and they'll complain the whole way to Hammerfall. Beasts know what's natural and what isn't, and you're something they haven't got a word for yet, which makes two of us." } },
       choices = {
-        { text = "They'll fly because they're told to, like any soldier.", next = "BACK", reply = "They will, and they'll grumble, like any soldier. I'll have one saddled for you.", fx = { align = { order = 1 } } },
+        { text = "They'll fly because they're told to, like any soldier.", next = "BACK", reply = "Aye, and grumble, like any soldier. I'll have one saddled for you.", fx = { align = { order = 1 } } },
         { text = "I'll coax them, not command them. Beasts aren't soldiers.", next = "BACK", reply = "Coax them? Now you're talking sense, and maybe they'll fly gentler for it. Try a bit of meat first.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -746,7 +746,7 @@ P:NPC {
     },
     routes = {
       lines = {
-        { id = "ro_default", text = "Stonard, because the riders have to cross the Burning Steppes, and the smoke off that country chokes them. They come down in the swamp gasping, and I hear about it from Breyk, the rider master there, for a week." },
+        { id = "ro_default", text = "Stonard, because the riders have to cross the Burning Steppes, and the smoke off that country chokes them. They come down in the swamp gasping, and I hear about it from Breyk, the rider master there, until the next flight comes in." },
         { id = "ro_young", when = { maxLevel = 40 },
           text = "Stonard, through the smoke of the Burning Steppes, and if you go down anywhere along that route, you won't come back up. Stay in the saddle, whatever you see below." },
       },

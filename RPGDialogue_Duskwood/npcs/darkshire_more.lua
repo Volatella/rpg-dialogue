@@ -16,7 +16,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in one piece, thank the Light. Come in from the dark, friend, for I've crossed you off my worry list, and I'm glad of it." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Back in one piece, thank the Light. Come in from the dark, friend, for I've crossed you off my worry list, and that's one weight off my shoulders." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "So, it's you again. Come in from the dark, if you must, though I'll confess I'm not sure what you'll bring in with you." },
     { id = "g_default", text = "These are bad days for Duskwood, {class}, and they don't seem to end. Is there news from the road?" },
     { id = "g_back", when = { metBefore = true }, text = "There you are, whole and walking. I'll cross you off the list of people I worry about, for today." },
@@ -336,7 +336,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll clear the road ahead of your wagons.", next = "BACK", reply = "That'll mean fewer lost crates, and Nethergarde will eat better. Thank you.", fx = { align = { honor = 1 } } },
-        { text = "I'll hunt there if it pays. Supply runs aren't my trade.", next = "BACK", reply = "It pays in gratitude, mostly, and in soldiers who live to see another month. Think on it, all the same.", fx = { align = { honor = -1 } } },
+        { text = "I'll hunt there if it pays. Supply runs aren't my trade.", next = "BACK", reply = "It pays in gratitude, mostly, and in soldiers who live to see another month. Think on it anyway.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Watchmaster.", next = "BACK" },
       },
     },
@@ -351,7 +351,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "Ah, a mage. The keep matters to your kind, and you'll understand why I lose sleep over every wagon that doesn't arrive. The Portal's dead, they say, but the Kirin Tor didn't build a keep at its feet for nothing." } },
       choices = {
-        { text = "Then I'll help keep it that way.", next = "BACK", reply = "I'll sleep easier knowing someone understands. Keep it that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll help keep it that way.", next = "BACK", reply = "I'll sleep easier knowing someone understands. Hold to that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power that strong deserves study, not just a wall.", next = "BACK", reply = "Study it from a long way off, if you must. Nethergarde's mages would have something to say about that.", fx = { align = { light = -1 } } },
         { text = "Couldn't Nethergarde get supplies some other way?", next = "why" },
       },
@@ -361,7 +361,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Comfort, mostly, since the men on that wall stare at the Dark Portal all day and the mages tell me it gets into their sleep. I send what crates I can, but you can't crate a blessing." } },
       choices = {
         { text = "Then one day I'll carry my prayers to Nethergarde myself.", next = "BACK", reply = "They'd be glad of it, believe me. Pack warm; it's colder there than you'd think.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Men who guard the Portal knew the risk they took.", next = "BACK", reply = "They did, and they stand anyway, which is more than most do. But a blessing wouldn't hurt.", fx = { align = { light = -1 } } },
+        { text = "Men who guard the Portal knew the risk they took.", next = "BACK", reply = "They stand anyway, which is more than most do. But a blessing wouldn't hurt.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Watchmaster.", next = "BACK" },
       },
     },
@@ -376,7 +376,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Remember the Horde marching up through this very forest? That's what happened the last time nobody watched the Blasted Lands. People here think the dead are the worst of it, and I'd like to keep it that way." } },
+      lines = { { id = "xdruid_default", text = "Remember the Horde marching up through this very forest? That's what happened the last time nobody watched the Blasted Lands. People here think the dead are the worst of it, and I'd sooner they never learn otherwise." } },
       choices = {
         { text = "Supply the keep first. If the Portal goes unwatched, we all pay.", next = "BACK", reply = "Right you are, and I'm glad you see it. The realm's bigger than Duskwood.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Darkshire's own dead matter more than an old fortress.", next = "BACK", reply = "They matter, and I'll not say they don't. But if the Portal opens, there won't be any Darkshire.", fx = { align = { order = -1 } } },
@@ -481,7 +481,7 @@ P:NPC {
       },
       choices = {
         { text = "Nethergarde watches the Portal. It has to come first.", next = "BACK", reply = "Always will, while I'm watchmaster. Thank you for understanding.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Darkshire's own people should come before a distant keep.", next = "BACK", reply = "They should, and they will, once Nethergarde's fed. I'll not apologise for it.", fx = { align = { order = -1 } } },
+        { text = "Darkshire's own people should come before a distant keep.", next = "BACK", reply = "They will, once Nethergarde's fed. I'll not apologise for it.", fx = { align = { order = -1 } } },
         { text = "I'd guess the town resents it.", next = "why_town" },
       },
     },
@@ -806,7 +806,7 @@ P:NPC {
       },
     },
     xlock = {
-      lines = { { id = "xlo_default", text = "They would, and I'll sell them to you, though Grandmother will turn up a card about it before you've reached the door. Fate's mostly a matter of good locks, I tell her, and so far nobody's broken mine." } },
+      lines = { { id = "xlo_default", text = "Then I'll sell them to you, though Grandmother will turn up a card about it before you've reached the door. Fate's mostly a matter of good locks, I tell her, and so far nobody's broken mine." } },
       choices = {
         { text = "Good locks keep bad things out. Keep yours.", next = "BACK", reply = "It's nice to hear someone agree with me for once. I'll keep mine.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some locks are meant to be opened.", next = "BACK", reply = "Not mine, they aren't. Gran's cards will have something to say about you.", fx = { align = { light = -1 } } },
@@ -818,7 +818,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "For prayer, for wards, for reading the cards, and for plain old lighting the room, since a candle never asks what it's for. The Night Watch buys the most, though, and they never say a word over them." } },
       choices = {
         { text = "Then I'll say a word over a few of them.", next = "BACK", reply = "That'd be lovely, and the Watch would never know. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A candle's a candle. Prayer won't make it burn longer.", next = "BACK", reply = "No, but it makes the room feel warmer. Gran would disagree with you.", fx = { align = { light = -1 } } },
+        { text = "A candle's a candle. Prayer won't make it burn longer.", next = "BACK", reply = "It makes the room feel warmer. Gran would disagree with you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Alyssa?", next = "BACK" },
       },
     },
@@ -1297,7 +1297,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I don't know, and that's what eats at me, because the last time I went the earth one row over had been turned from beneath. I planted a rowan at his head when we buried him, so if the tree's still standing, I'll take that as a sign." } },
       choices = {
         { text = "I'll look for the rowan and tell you exactly what I find.", next = "BACK", reply = "Tell me the truth, whatever it is. I'd rather know.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Better not to know. Let him and the question rest.", next = "BACK", reply = "Maybe, but I'll keep wondering. I can't help it.", fx = { align = { honor = -1 } } },
+        { text = "Better not to know. Let him and the question rest.", next = "BACK", reply = "You may be right. I'll keep wondering. I can't help it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1480,7 +1480,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "They know before I do, every time, and they go quiet in a way I don't like. The horses turn their heads toward the cemetery road at dusk, and I've learned to bar the doors when they do." } },
       choices = {
         { text = "Then let me say a blessing over your stable.", next = "BACK", reply = "That'd be welcome, and the horses might settle for it. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Beasts are skittish, Steven. Don't read omens into it.", next = "BACK", reply = "Maybe, but they're right more often than I'd like. I'll keep the doors barred.", fx = { align = { light = -1 } } },
+        { text = "Beasts are skittish, Steven. Don't read omens into it.", next = "BACK", reply = "Skittish, sure. They're right more often than I'd like. I'll keep the doors barred.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Steven.", next = "BACK" },
       },
     },
@@ -1498,7 +1498,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "They smell the worgen long before we hear them, and they go stiff at the dead in a way they never do for wolves. The worst nights are when they go stiff and nothing comes, because then I don't know what they smelled." } },
       choices = {
         { text = "Keep them drilled and calm. Fear spreads through a stable.", next = "BACK", reply = "I'll do my best, though fear spreads faster than calm. Thank you.", fx = { align = { order = 1 } } },
-        { text = "Trust their senses over your own. They know this wood.", next = "BACK", reply = "Always, and they've kept me alive. Thank you for understanding.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Trust their senses over your own. They know this wood.", next = "BACK", reply = "They've kept me alive. Thank you for understanding.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1571,7 +1571,7 @@ P:NPC {
         { id = "w_default", text = "Every night, and some of them aren't wolves. A hunter came through last month and said he'd shoot every beast in the woods if they paid him, and I didn't know whether to cheer or weep." },
       },
       choices = {
-        { text = "Some beasts must die so the town can live.", next = "BACK", reply = "Maybe, but I'll not cheer it. Some of those beasts were friends once.", fx = { align = { order = 1 } } },
+        { text = "Some beasts must die so the town can live.", next = "BACK", reply = "I'll not cheer it. Some of those beasts were friends once.", fx = { align = { order = 1 } } },
         { text = "The wolves aren't to blame. Something's twisting them.", next = "BACK", reply = "Aye, something is. It's good to hear someone else say it. Thank you.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

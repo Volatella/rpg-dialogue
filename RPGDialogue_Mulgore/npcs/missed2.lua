@@ -91,14 +91,14 @@ P:NPC {
       },
     },
     strange_help = {
-      lines = { { id = "strange_help_d", text = "He has, and I told him what I tell everyone, that I would watch. I have seen two young trolls pass through in the last moon, and I told him both times, though by then they had already gone on toward Thunder Bluff." } },
+      lines = { { id = "strange_help_d", text = "He asks often. I told him what I tell everyone, that I would watch. I have seen two young trolls pass through in the last moon, and I told him both times, though by then they had already gone on toward Thunder Bluff." } },
       choices = {
         { text = "That's kind of you.", next = "BACK", reply = "It costs me nothing but attention, and attention is all I have to give from this seat." },
         { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     kauth = {
-      lines = { { id = "kauth_d", text = "He does, and he keeps it burning even when the inn is empty, for he says an empty fire is an invitation and a cold hearth is a warning. I have sat by it for so many seasons that he has stopped asking whether I want anything." } },
+      lines = { { id = "kauth_d", text = "He keeps it burning even when the inn is empty, for he says an empty fire is an invitation and a cold hearth is a warning. I have sat by it for so many seasons that he has stopped asking whether I want anything." } },
       choices = {
         { text = "Do you ever leave this seat?", next = "kauth_leave" },
         { text = "A warm fire and a good seat. What more is there?", next = "BACK", reply = "Company, perhaps, and you have brought me some. I am grateful." },

@@ -107,7 +107,7 @@ P:NPC {
     },
     xmage = {
       lines = {
-        { id = "xma_default", text = "It would, and it'd bring the roof down on the silver and you both. Use yer fire on the kobolds and not the timbers, and mind the candles on their heads, for they're daft enough to catch alight on their own." },
+        { id = "xma_default", text = "Aye, and it'd bring the roof down on the silver and you both. Use yer fire on the kobolds and not the timbers, and mind the candles on their heads, for they're daft enough to catch alight on their own." },
         { id = "xma_gnome", when = { race = "Gnome" }, text = "I heard how Gnomeregan got cleared, an' I'll no' have my mine cleared the same way. Burn the kobolds by all means, but leave the timbers standin', for I want that silver back." },
       },
       choices = {
@@ -354,7 +354,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "They drive out anything that can't fight back, and plenty that can, so the bears have moved up toward the ridge. I've watched the boar herds shrink every season since the troggs came up out of the Badlands." } },
       choices = {
         { text = "Then thin the troggs and give the hills back to the beasts.", next = "BACK", reply = "Thin them, aye, an' the bears an' boars will come back down. That's how I'd like it, too.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "The hills have always had predators. Let them settle it.", next = "BACK", reply = "They have, but troggs arenae predators, they're a plague. I'll no' wait for them tae settle anything.", fx = { align = { order = -1 } } },
+        { text = "The hills have always had predators. Let them settle it.", next = "BACK", reply = "Aye, but troggs arenae predators, they're a plague. I'll no' wait for them tae settle anything.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -973,7 +973,7 @@ P:NPC {
     x7_ships2 = {
       lines = { { id = "x7_ships2_l", text = "Kul Tiras doesn't send timber here any more, and the Lady doesn't seem in a hurry to ask. I think she'd sooner have fishing boats than warships, and as a shipwright I can't say she's wrong; a fishing boat has never started a war." } },
       choices = {
-        { text = "A town should still be able to defend itself.", next = "BACK", reply = "It should, and the mages in the tower are our real fleet, I suppose." },
+        { text = "A town should still be able to defend itself.", next = "BACK", reply = "The mages in the tower are our real fleet, I suppose." },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
     },
@@ -1082,7 +1082,7 @@ P:NPC {
     },
     kt_jaina = {
       big = true,
-      lines = { { id = "ktj_default", text = "No, and I've had that argument with my mother more times than I can count. She marched with the Admiral, but I grew up behind these walls in a peace the Lady paid for with her grief. When her father came to burn it down, she stood in his way, and that took more courage than anything he did." } },
+      lines = { { id = "ktj_default", text = "Not me. I've had that argument with my mother more times than I can count. She marched with the Admiral, but I grew up behind these walls in a peace the Lady paid for with her grief. When her father came to burn it down, she stood in his way, and that took more courage than anything he did." } },
       choices = {
         { text = "Your mother's right. Daelin died for his people.", next = "BACK", reply = "He died for his hatred, and he took good marines with him. I'll not change my mind, friend.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "She chose her people over her father. I respect that.", next = "BACK", reply = "So do I, and so would my mother if she'd ever say it aloud. Thank you for that.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
@@ -1340,7 +1340,7 @@ P:NPC {
     },
     w7_alleys3 = {
       lines = {
-        { id = "w7_alleys3_l1", text = "Maybe, but now I steal points off the Reds instead of apples off carts, and the Captain counts it as service." },
+        { id = "w7_alleys3_l1", text = "Maybe so. These days I steal points off the Reds instead of apples off carts, and the Captain counts it as service." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1390,7 +1390,7 @@ P:NPC {
       },
     },
     xstill = {
-      lines = { { id = "xxstill_d", text = "Can't afford to. If I stop I'll stiffen, and if I stiffen Jarad will catch me, and if Jarad catches me I'll be eating soup through a straw for a week." } },
+      lines = { { id = "xxstill_d", text = "Can't afford to. If I stop I'll stiffen, and if I stiffen Jarad will catch me, and if Jarad catches me I'll be eating soup through a straw till the rains come." } },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1573,7 +1573,7 @@ P:NPC {
       big = true,
       lines = { { id = "ktj_default", text = "My brother sailed with the Admiral's fleet when it came for Durotar, and he didn't come back. The Lady could have stopped her father, they tell me, and instead she stood beside the orcs while he fell. I serve her because I swore to, and I'll keep that oath, but don't ask me to like it." } },
       choices = {
-        { text = "She chose orcs over her own blood.", next = "BACK", reply = "She did, and my brother's in the sea for it. I'm glad someone outside the Guard sees it.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
+        { text = "She chose orcs over her own blood.", next = "BACK", reply = "My brother's in the sea for it. I'm glad someone outside the Guard sees it.", fx = { align = { light = -1 }, opinion = { jaina = "traitor" } } },
         { text = "Your brother followed a man who wouldn't hear reason.", next = "BACK", reply = "Maybe he did. That doesn't bring him home, and it doesn't make me love her for it.", fx = { align = { light = 1 }, opinion = { jaina = "admire" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1771,7 +1771,7 @@ P:NPC {
     third = "{name} met Pained, the night elf who stands watch beside Lady Jaina Proudmoore in Theramore.",
   },
   greetings = {
-    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You may approach freely. The Lady trusts you, and so do I." },
+    { id = "g_disp_warm", when = { disposition = { min = 65 } }, text = "You may approach freely. The Lady trusts you, and her trust is enough for me." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "You may approach. Keep your hands in sight." },
     { id = "g_default", text = "You may approach, {class}. Keep your hands in sight, and speak to the Lady with courtesy." },
     { id = "g_back", when = { metBefore = true }, text = "I remember you. You gave me no cause for concern before, so do not begin now." },
@@ -1993,7 +1993,7 @@ P:NPC {
     },
     yhorde = {
       lines = {
-        { id = "ycaptainwymor1", text = "Grunts from Brackenwall, now and then, and a tauren trader once who bowed to the tower before he passed. The Lady's peace holds on this road because both sides want it to, and I'd like to keep it that way." },
+        { id = "ycaptainwymor1", text = "Grunts from Brackenwall, now and then, and a tauren trader once who bowed to the tower before he passed. The Lady's peace holds on this road because both sides want it to, and I'll do my part to see it holds." },
       },
       choices = {
         { text = "Keeping deserters out keeps Theramore strong.", next = "BACK", reply = "It does. One bad soldier spoils a hundred.", fx = { align = { order = 1 } } },

@@ -27,7 +27,7 @@ P:NPC {
       },
       choices = {
         { text = "A pirate? On Hallow's End?", next = "w3_pirate" },
-        { text = "Childish tricks, for a sacred night.", next = "BACK", reply = "Perhaps, but we were robbed of childish things by the plague, and if we take a few back on our night, I'll not stop us." },
+        { text = "Childish tricks, for a sacred night.", next = "BACK", reply = "Childish, yes. We were robbed of childish things by the plague, though, and if we take a few back on our night, I'll not stop us." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -688,7 +688,7 @@ P:NPC {
       lines = { { id = "yhow_x", text = "Me and Nardstrum drew the short straws at the Smokywood meeting, didn't we? The cousins got Orgrimmar and Booty Bay, and we got a cellar full of corpses. Turns out corpses tip better, so who's laughing now?" } },
       choices = {
         { text = "An honest merchant shouldn't undercut her own family.", next = "BACK", reply = "Tell that to my brother, sweetheart. He started it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Undercut your brother. Family's just another competitor.", next = "BACK", reply = "Ha! Now you're talking Smokywood. Don't tell our mother I said so.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Undercut your brother. Family's just another competitor.", next = "BACK", reply = "Ha! Now you're talking Smokywood. And if Ma asks, you never heard it from me.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "They tip better? How?", next = "ytip" },
         { text = "I had something else on my mind.", next = "BACK" },
       },

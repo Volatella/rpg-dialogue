@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The mages say it's the Portal and the old fel magic soaked into the ground, and the soldiers say it's the ogres trampling everything flat. I say it's both, and the result's the same: every grain we eat comes down the road from Darkshire in a wagon." } },
       choices = {
         { text = "The land can heal, Lungertz. Keep trying the seed corn.", next = "BACK", reply = "I will, and I'll plant another row in spring, because somebody has to. You're the first to say it might work.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "This land's dead for good. Trust the wagons and stop wasting seed.", next = "BACK", reply = "Maybe you're right, but a quartermaster who stops trying is just a man counting dust. I'll keep the seed, all the same.", fx = { align = { light = -1 } } },
+        { text = "This land's dead for good. Trust the wagons and stop wasting seed.", next = "BACK", reply = "Maybe you're right, but a quartermaster who stops trying is just a man counting dust. I'll keep the seed regardless.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -439,7 +439,7 @@ P:NPC {
       { id = "fv_2", text = "Stay off my list of letters, friend. That's the only favour I'll ever really ask of anyone, and it's the one most people can't manage." },
     },
     friendship = {
-      { id = "fr_1", text = "Strange thing for a quartermaster to admit, because we're meant to keep everyone at the length of a ledger. You've got past the ledger, friend, and I'm glad of it." },
+      { id = "fr_1", text = "Strange thing for a quartermaster to admit, because we're meant to keep everyone at the length of a ledger. You've got past the ledger, friend, and I'll not pretend I mind." },
       { id = "fr_earned", when = { fondness = { best = "earned" } }, text = "You've done more for this Keep than half the garrison and asked less than any of them. Of course you're a friend, and I've written that down where it can't be lost." },
       { id = "fr_al_light", when = { alignment = { axis = "light", min = 30 } }, text = "You've a goodness about you that this place badly needs, and I notice it every time you walk past the storeroom. Yes, you're a friend, and the best one I've made out here." },
     },
@@ -719,7 +719,7 @@ P:NPC {
         { text = "You don't sound like you've mourned him.", tag = "Persuade", next = "khadgar_hope",
           check = { pass = { any = { { disposition = { min = 65 } }, { questDone = TODO_QUEST("Mazen's Behest") }, { class = "MAGE" } } } },
           fail = { next = "khadgar_shelf", fx = { affinity = -1 } } },
-        { text = "They're gone. Best to honour them and move on.", next = "BACK", reply = "Most people say so, and maybe they're right. But I keep a candle lit on the sill facing south, all the same.", fx = { align = { order = 1 } } },
+        { text = "They're gone. Best to honour them and move on.", next = "BACK", reply = "Most people say so, and maybe they're right. But I still keep a candle lit on the sill facing south.", fx = { align = { order = 1 } } },
         { text = "Nobody's dead until someone finds the body.", next = "BACK", reply = "I tell myself the same on the long nights. They sealed it from the far side, and the far side's very large.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -771,7 +771,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "It reaches, but it's thin here, or so our clerics tell me; they say their prayers feel like shouting across a valley. I'm no priest, but I've watched their faces after a long night, and I believe them." } },
       choices = {
         { text = "The Light is never thin. Only our faith is.", next = "BACK", reply = "Perhaps you're right, and perhaps it's our faith that's thin. I'll tell the clerics to pray harder.", fx = { align = { light = 2 }, affinity = 1 } },
-        { text = "Then maybe the Light has given up on this place.", next = "BACK", reply = "I hope not, but I've wondered. The clerics keep praying, at least, and so do I.", fx = { align = { light = -1 } } },
+        { text = "Then maybe the Light has given up on this place.", next = "BACK", reply = "I hope not, but I've wondered. The clerics keep praying, at least, and I pray alongside them.", fx = { align = { light = -1 } } },
         { text = "Why would it be thin here?", next = "priest_why" },
       },
     },
@@ -798,7 +798,7 @@ P:NPC {
     warlock = {
       lines = { { id = "wa_default", text = "Wasted? It's kept out, which is the only thing to be done with it. I've read what that power did to the orcs and to their world, and I don't intend to see it do the same to ours." } },
       choices = {
-        { text = "Power is only as wicked as its master.", next = "BACK", reply = "Perhaps, but I've read too many histories of masters who thought they had it leashed. I'll keep it out, thank you.", fx = { align = { light = -1 }, affinity = -1 } },
+        { text = "Power is only as wicked as its master.", next = "BACK", reply = "I've read too many histories of masters who thought they had it leashed. I'll keep it out, thank you.", fx = { align = { light = -1 }, affinity = -1 } },
         { text = "Keep it out, then. I'll respect the wards.", next = "BACK", reply = "That's more than most will say. You'd be surprised how few people who carry it can say that without arguing first.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
@@ -901,7 +901,7 @@ P:NPC {
     },
     hopes = {
       { id = "hp_1", text = "To finish my study of the Portal's binding, and to understand properly what Khadgar did. I don't need anyone to read it; I only want to know I got it right." },
-      { id = "hp_2", text = "I'd like to see the libraries of Dalaran open again, with the lamps lit and the students arguing. I'd sit in my old corner and not say a word for a week." },
+      { id = "hp_2", text = "I'd like to see the libraries of Dalaran open again, with the lamps lit and the students arguing. I'd sit in my old corner and not say a word all season." },
     },
     favor = {
       { id = "fv_1", text = "If you come across old notes or journals in the wastes, anything at all with writing on it, bring them to me before you sell them. Even a scrap might be Khadgar's." },
@@ -1159,7 +1159,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the price it asks?", next = "medallion_price" },
-        { text = "Long life isn't worth a troll's curse.", next = "BACK", reply = "It isnae, an' I'll no' be the one tae try. But I'd like tae know how he's done it all the same.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
+        { text = "Long life isn't worth a troll's curse.", next = "BACK", reply = "It isnae, an' I'll no' be the one tae try. But I'd dearly like tae know how he's done it.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
         { text = "If you can cheat the price, more power to you.", next = "BACK", reply = "Ha! Ye've a Wildhammer's nerve, an' I like ye for it. Cheat it if ye can, but don't come cryin' tae me after.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1442,7 +1442,7 @@ P:NPC {
     },
     op_alli_magic = {
       lines = {
-        { id = "opam_default", text = "You did, and you've reminded us ever since, with the patience of people who never forgave us for being right about other things. Shall we leave old quarrels in the past, where they belong?" },
+        { id = "opam_default", text = "Yes, and reminded us ever since, with the patience of people who never forgave us for being right about other things. Shall we leave old quarrels in the past, where they belong?" },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
@@ -2128,10 +2128,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "They can, and they do, though they grumble about it the whole way to Darkshire, and I don't blame them. The Wildhammer flew riders straight into the Horde's lines in the Second War, so I tell my birds a soldier in plate is nothing their kind hasn't carried before." } },
+      lines = { { id = "xwarcl_default", text = "My gryphons carry plate-clad warriors often enough, though they grumble about it the whole way to Darkshire, and I don't blame them. The Wildhammer flew riders straight into the Horde's lines in the Second War, so I tell my birds a soldier in plate is nothing their kind hasn't carried before." } },
       choices = {
         { text = "I'll leave the heavy plate behind. Your birds deserve better.", next = "BACK", reply = "They'll thank you for it, and so will I. Greywing came back lame last month from carrying a knight in full harness, and she's only just flying again.", fx = { align = { light = 1 } } },
-        { text = "A gryphon is a beast of war. It can carry me.", next = "BACK", reply = "It can, and it will, but it'll remember every pound. Go gently with them.", fx = { align = { light = -1 } } },
+        { text = "A gryphon is a beast of war. It can carry me.", next = "BACK", reply = "Oh, it'll carry you, and it'll remember every pound. Go gently with them.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2151,7 +2151,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The black drake the soldiers talk about took three of my best out of the air in a single week, and nothing I've tried has kept it away. The keep wants letters carried and I keep sending birds out, and I hate every minute of it." } },
       choices = {
-        { text = "Duty's hard, but the letters have to fly.", next = "BACK", reply = "It must, and they do, though I hold my breath every time one leaves. The drake hasn't come back, at least not yet.", fx = { align = { order = 1 } } },
+        { text = "Duty's hard, but the letters have to fly.", next = "BACK", reply = "They fly, though I hold my breath every time one leaves. The drake hasn't come back, at least not yet.", fx = { align = { order = 1 } } },
         { text = "Keep the birds home until the drake's dealt with.", next = "BACK", reply = "I'd like to, but the keep can't wait, and neither can the letters. I'll send them high and fast.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2161,7 +2161,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "They won't fly within a mile of it, and they come back trembling if the wind turns them that way. Whatever the Portal is now, it still remembers what came through it, and so do the birds, I think." } },
       choices = {
         { text = "Creatures sense what the Light opposes. Trust them.", next = "BACK", reply = "I've learned to watch them as closely as the Watchers watch the Portal. They know more than we do.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They smell the scorched earth, that's all.", next = "BACK", reply = "Perhaps, but they've flown over scorched earth before without trembling. This is something else.", fx = { align = { light = -1 } } },
+        { text = "They smell the scorched earth, that's all.", next = "BACK", reply = "They've flown over scorched earth before without trembling. This is something else.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2170,7 +2170,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They mind the wards on the tower more, because the air hums when the Watchers are working and the birds hate a humming sky. They've all learned to land on the far side of the keep, the clever things." } },
       choices = {
         { text = "Then I'll keep my spells quiet near your birds.", next = "BACK", reply = "Bless you for that. They put up with the Watchers' humming because they have to, and they'll be grateful for one less thing.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Birds can learn to put up with a little noise.", next = "BACK", reply = "They can, but they shouldn't have to, not on top of everything else. A little consideration goes a long way.", fx = { align = { light = -1 } } },
+        { text = "Birds can learn to put up with a little noise.", next = "BACK", reply = "They shouldn't have to, not on top of everything else. A little consideration goes a long way.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

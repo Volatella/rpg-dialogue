@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've stood with the Brotherhood more than once, and I've not forgotten it. I still pray for your soul each night, whether you want me to or not." },
     { id = "g_light", text = "The Light keeps you." },
     { id = "g_lesson", when = { class = "PALADIN" }, text = "Ready for your first lesson, or your next?" },
-    { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "Not one of mine, but welcome all the same." },
+    { id = "g_other", when = { ["not"] = { class = "PALADIN" } }, text = "Not one of mine, but you're welcome here just the same." },
     { id = "g_priest", when = { class = "PRIEST" }, text = "One of Priestess Anetta's, are you? Welcome to the hall of arms, and mind the practice swords." },
   },
 
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "I wouldn't go that far, but I've seen the Light heal and I've seen druids heal, and I'm not sure the wounded can tell the difference." } },
       choices = {
         { text = "All healing comes from the same good place.", next = "BACK", reply = "That's my belief too, though I'd not say it too loud in the chapel. The wounded are grateful either way.", fx = { align = { light = 1 } } },
-        { text = "Nature needs no Light to be whole.", next = "BACK", reply = "Perhaps not, and I'll not argue with you on it. But I think it would welcome the company.", fx = { align = { light = -1 } } },
+        { text = "Nature needs no Light to be whole.", next = "BACK", reply = "I'll not argue with you on it. But I think it would welcome the company.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -187,7 +187,7 @@ P:NPC {
       },
       choices = {
         { text = "A little, I can manage.", next = "BACK", reply = "That's all it takes, and you'll find it lightens you too. Go in the Light.", fx = { affinity = 1, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "I've enough of my own to carry.", next = "BACK", reply = "You may, and I'd not ask you to forget it. But you might find it weighs less when you share it.", fx = { align = { light = -1 } } },
+        { text = "I've enough of my own to carry.", next = "BACK", reply = "I'd not ask you to forget it. But you might find it weighs less when you share it.", fx = { align = { light = -1 } } },
         { text = "And who carries mine?", next = "light_mine" },
       },
     },

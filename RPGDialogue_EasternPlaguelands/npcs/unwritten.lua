@@ -229,7 +229,7 @@ P:NPC {
       lines = { { id = "w9_orders_d", text = "Lord Maxwell Tyrosus, here at the chapel, and the Dawn's council above him, though most days the Scourge gives my orders more plainly than either. I draw the plans, Lord Tyrosus approves them, and the dead decide what's left of them by morning." } },
       choices = {
         { text = "Do you and Tyrosus agree?", next = "w9_orders2" },
-        { text = "Councils don't fight wars.", next = "BACK", reply = "No, but they pay for them, and the orders don't sign themselves." },
+        { text = "Councils don't fight wars.", next = "BACK", reply = "They pay for them, though, and the orders don't sign themselves." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1694,7 +1694,7 @@ P:NPC {
       lines = { { id = "ycomrades_x", text = "A squad from Southshore, mostly, and a Forsaken scout named Gerard who knew the Plaguewood paths. The Southshore lads didn't like him. He saved three of them when the abomination came. They like him a bit more now." } },
       choices = {
         { text = "Gerard kept his word to that squad. That makes him one of us.", next = "BACK", reply = "I told the Southshore lads so, and they'll believe it, given time.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Gerard's still Forsaken. Thank him, then never trust him again.", next = "BACK", reply = "Maybe, but he carried me out of the Plaguewood, and I'll not speak against him.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Gerard's still Forsaken. Thank him, then never trust him again.", next = "BACK", reply = "He carried me out of the Plaguewood, and I'll not speak against him.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Where is Gerard now?", next = "ygerard" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

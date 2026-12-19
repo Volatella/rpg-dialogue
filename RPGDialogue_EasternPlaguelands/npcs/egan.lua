@@ -19,7 +19,7 @@ P:NPC {
     { id = "g_tinker", text = "Don't trip on the wires, {g:lad|lass}, and don't touch anything that's humming, especially if it's humming at ye." },
     { id = "g_back", when = { metBefore = true }, text = "There ye are! Good, I've made adjustments since ye were last here, and only one of them caught fire, which is better odds than most Ironforge workshops." },
     { id = "g_blaster", when = { questActive = TODO_QUEST("The Restless Souls") }, text = "Use the blaster on the ghosts in the streets, and then again on what comes out of them. Compassion, mind, not target practice." },
-    { id = "g_away", when = { away = 14 }, text = "Gone {away}? I hadn't noticed, I've been elbow-deep in a coil, but by my beard I'm glad to see ye all the same." },
+    { id = "g_away", when = { away = 14 }, text = "Gone {away}? I hadn't noticed, I've been elbow-deep in a coil, but by my beard I'm glad to see ye, for all that." },
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You've hardened up since I first handed you that blaster. Don't harden all the way through, though; that's how you end up like the Crusade." },
   },
 
@@ -151,7 +151,7 @@ P:NPC {
       },
     },
     augustus_free = {
-      lines = { { id = "af_default", text = "Maybe, and maybe it'd just drop him dead in the street, and he didn't ask me to. So I bought a spool of wire from him instead and left him to his shop, and I still don't know if that was kindness or cowardice." } },
+      lines = { { id = "af_default", text = "Could've. Or it'd just drop him dead in the street, and he didn't ask me to. So I bought a spool of wire from him instead and left him to his shop, and I still don't know if that was kindness or cowardice." } },
       choices = {
         { text = "It was a kindness, Egan. He gets to choose.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },

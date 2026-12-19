@@ -114,7 +114,7 @@ P:NPC {
       choices = { { text = "He may be right, in ten years.", next = "BACK", reply = "In ten years he's welcome to climb whatever he likes. I only need him in one piece until then.", fx = { affinity = 1 } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     docks = {
-      lines = { { id = "dk_default", text = "No, and I've told them so until I'm hoarse. There are ropes, cranes and sailors who don't look where they're walking, and under all of it the water's cold enough to stop your breath." } },
+      lines = { { id = "dk_default", text = "I've told them so until I'm hoarse. There are ropes, cranes and sailors who don't look where they're walking, and under all of it the water's cold enough to stop your breath." } },
       choices = {
         { text = "Do the sailors look out for them?", next = "docks_sailors" },
         { text = "I have another question for you.", next = "BACK" },
@@ -287,7 +287,7 @@ P:NPC {
     eaten = {
       lines = { { id = "ea_default", text = "Haven't I? I forget to, some days. There are berries along the marsh, and the dwarves leave bread where I'll find it and pretend they haven't, so I do well enough." } },
       choices = {
-        { text = "Eat when it's offered, Comar. She'd want that.", next = "BACK", reply = "She would, and she'd say it a great deal louder than you. I'll try to remember.", fx = { affinity = 1 } },
+        { text = "Eat when it's offered, Comar. She'd want that.", next = "BACK", reply = "She'd say it a great deal louder than you. I'll try to remember.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1471,7 +1471,7 @@ P:NPC {
     },
     w8_bad2 = {
       lines = {
-        { id = "w8_bad2_a", text = "He did, and bought six of the same, 'cause he said it was the most interestin' afternoon he'd had since the Span fell. Out here, friend, a satisfied customer and a survivin' customer are about the same thing, and I'm happy with either." },
+        { id = "w8_bad2_a", text = "Came back and bought six of the same, 'cause he said it was the most interestin' afternoon he'd had since the Span fell. Out here, friend, a satisfied customer and a survivin' customer are about the same thing, and I'm happy with either." },
       },
       choices = {
         { text = "Your secret's safe, for now.", next = "BACK" },
@@ -2218,7 +2218,7 @@ P:NPC {
       choices = { { text = "A swamp at both ends of the voyage.", next = "BACK", reply = "Ha! Aye, I've wondered what I did to deserve it. At least the far one's warm.", fx = { trait = { witty = 1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     ship = {
-      lines = { { id = "sh_default", text = "She is, and thank you. She was built in Kul Tiras for the fleet, and she has more guns below than a passenger ship has any right to. I keep them oiled, because these aren't waters where a captain should count on being left alone." } },
+      lines = { { id = "sh_default", text = "That she is, and thank you. She was built in Kul Tiras for the fleet, and she has more guns below than a passenger ship has any right to. I keep them oiled, because these aren't waters where a captain should count on being left alone." } },
       choices = {
         { text = "Have you ever fired them?", next = "ship_guns" },
         { text = "I have another question for you.", next = "BACK" },
@@ -2854,7 +2854,7 @@ P:NPC {
     hargin = { { id = "tp_hargin", text = "Hargin Mundar's the cleverest fool I ken. I'd no' swap him for a sober friend, an' dinnae tell him that either." } },
     loch_modan = { { id = "tp_loch", text = "Home. Good stone, clean water an' a dam ye could stand an army on. I'll go back when this wall's done, which is tae say never." } },
     deepwater = { { id = "tp_deepwater", text = "Helbrek keeps a fair house. The ale's thin by Thelsamar standards, but the fire's honest." } },
-    background = { { id = "tp_bg", text = "A stonehauler from Loch Modan. There's nae more tae it, an' I like it that way." } },
+    background = { { id = "tp_bg", text = "A stonehauler from Loch Modan. There's nae more tae it, an' I'd no' have it otherwise." } },
     _none = { { id = "tp_none", text = "I dinnae ken. Ask Hargin, he'll no' ken either, but he'll take an hour tellin' ye." } },
   },
 }

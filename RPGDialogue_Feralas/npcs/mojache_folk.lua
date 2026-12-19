@@ -133,7 +133,7 @@ P:NPC {
     },
     dd_ogres = {
       lines = {
-        { id = "dd_ogres_1", text = "No, and Rok Orhan is right to want them gone, because Belgrom sent us both. But an ogre is a beast who wants your food, and a Grimtotem is a traitor who smiles at you in Thunder Bluff and stabs you in Stonetalon, and I know which one I'd rather see dead." },
+        { id = "dd_ogres_1", text = "Not at all. Rok Orhan is right to want them gone, because Belgrom sent us both. But an ogre is a beast who wants your food, and a Grimtotem is a traitor who smiles at you in Thunder Bluff and stabs you in Stonetalon, and I know which one I'd rather see dead." },
       },
       choices = {
         { text = "A traitor is worse than a beast. You're right.", next = "BACK", reply = "Good, then bring me horns as well as ogre ears, and we'll both be pleased.", fx = { align = { honor = 1 } } },
@@ -200,7 +200,7 @@ P:NPC {
 
   topics = {
     knows = { { id = "tp_knows", text = "The Grimtotem, the bounty, and my orders. That's all I need." } },
-    background = { { id = "tp_bg", text = "Grunt of Orgrimmar, sent west by Belgrom Rockmaul to break Grimtotem horns. That's the whole story, and I like it that way.", next = "belgrom" } },
+    background = { { id = "tp_bg", text = "Grunt of Orgrimmar, sent west by Belgrom Rockmaul to break Grimtotem horns. That's the whole story, and it suits me.", next = "belgrom" } },
     grimtotem = { { id = "tp_grim", text = "The Grimtotem are traitors to their own kind, so bring me their horns." } },
     _none = { { id = "tp_none", text = "Not my concern, so bring me horns or bring me nothing." } },
   },

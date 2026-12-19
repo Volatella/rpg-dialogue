@@ -70,7 +70,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Twenty years I've carried it, though most who come to me want the secrets without the sweat. I tell them the same thing Galvan told me: the steel doesn't care who your father was." } },
       choices = {
         { text = "A promise kept that long deserves respect.", next = "BACK", reply = "Respect's fine, but I'd sooner have six good bracers. Still, I thank you for saying it.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Twenty years is long enough. He's not coming back.", next = "BACK", reply = "Maybe not, but a promise doesn't end because the man who heard it left. That's rather the point of one.", fx = { align = { honor = -1 } } },
+        { text = "Twenty years is long enough. He's not coming back.", next = "BACK", reply = "Could be. A promise doesn't end because the man who heard it left. That's rather the point of one.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Hank.", next = "BACK" },
       },
     },
@@ -135,7 +135,7 @@ P:NPC {
     e3_fail2 = {
       lines = {
         { id = "e3_fail2_l0", text = "He did, three months later, with burns on both hands and bracers that looked like nothing at all. I sent him south to Booty Bay with my mark on his letter, and McGavan wrote back that the boy hammers like a dwarf." },
-        { id = "e3_fail2_l1", when = { race = "Dwarf" }, text = "He did, and he'd been up to Ironforge in between to watch your folk at the Great Forge, which did him more good than anything I said. McGavan wrote back that the boy hammers like a dwarf now, and from a dwarf that's no small thing." },
+        { id = "e3_fail2_l1", when = { race = "Dwarf" }, text = "Came back inside a month. He'd been up to Ironforge in between to watch your folk at the Great Forge, which did him more good than anything I said. McGavan wrote back that the boy hammers like a dwarf now, and from a dwarf that's no small thing." },
       },
       choices = {
         { text = "That's a good end to it. Something else.", next = "BACK" },
@@ -450,7 +450,7 @@ P:NPC {
       },
       choices = {
         { text = "A rat that opens drawers is worrying.", next = "q7_rat2" },
-        { text = "Does your squirrel approve of the colleague?", next = "BACK", reply = "He does not, and they have reached an arrangement involving the top shelf that I don't interfere with." },
+        { text = "Does your squirrel approve of the colleague?", next = "BACK", reply = "Not remotely. They have reached an arrangement involving the top shelf that I don't interfere with." },
       },
     },
     q7_rat2 = {
@@ -549,7 +549,7 @@ P:NPC {
     },
     d6_refugee2_g = {
       lines = {
-        { id = "d6_refugee2_pal", when = { class = "PALADIN" }, text = "It does, and the Silver Hand's brothers help where they can, carrying soup and sitting with the sick. If you've a day to spare, the priests on the Cathedral steps would be glad of a pair of hands that can lift a pot and say a blessing." },
+        { id = "d6_refugee2_pal", when = { class = "PALADIN" }, text = "Much more. The Silver Hand's brothers help where they can, carrying soup and sitting with the sick. If you've a day to spare, the priests on the Cathedral steps would be glad of a pair of hands that can lift a pot and say a blessing." },
       },
       choices = {
         { text = "I'll bring what cloth I can.", next = "BACK" },
@@ -732,7 +732,7 @@ P:NPC {
       lines = { { id = "b_default", text = "Would you burn the only map of an enemy's fortress? A book that dangerous also teaches us how to stop what's in it, so we keep it sealed and read it only when we must. That is the whole purpose of a Sanctum." } },
       choices = {
         { text = "Then keep it sealed. Knowledge has its uses.", next = "BACK", reply = "Uses and dangers alike, and we bear both. It's good that you see it.", fx = { align = { order = 1 } } },
-        { text = "Some knowledge is better burned than kept.", next = "BACK", reply = "Perhaps, and Morganth would have agreed with you before he fell. We'll keep it all the same.", fx = { align = { order = -1 } } },
+        { text = "Some knowledge is better burned than kept.", next = "BACK", reply = "Morganth would have agreed with you before he fell. We'll keep it nonetheless.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -859,7 +859,7 @@ P:NPC {
     },
     d6_readers2_g = {
       lines = {
-        { id = "d6_readers2_mage", when = { class = "MAGE" }, text = "They do, and they return our histories with notes in the margins about where the histories are wrong. I've asked them to write on a separate page, and they've asked me whether I'd prefer the history to stay wrong, and so we go on." },
+        { id = "d6_readers2_mage", when = { class = "MAGE" }, text = "Every month. They return our histories with notes in the margins about where the histories are wrong. I've asked them to write on a separate page, and they've asked me whether I'd prefer the history to stay wrong, and so we go on." },
       },
       choices = {
         { text = "Interesting reading for a court lady.", next = "BACK", fx = { learn = { "prestor" } } },
@@ -943,7 +943,7 @@ P:NPC {
     },
     e3_care2 = {
       lines = {
-        { id = "e3_care2_l0", text = "They could, and I've said as much in writing three times, but a ward wants paying for and the crown's purse is closed. I've had two replies telling me my request has been filed, which, I'll admit, amuses me." },
+        { id = "e3_care2_l0", text = "I've said as much in writing three times, but a ward wants paying for and the crown's purse is closed. I've had two replies telling me my request has been filed, which, I'll admit, amuses me." },
       },
       choices = {
         { text = "Filed, like everything else. Something else.", next = "BACK" },
@@ -952,7 +952,7 @@ P:NPC {
     },
   },
   topics = {
-    background = { { id = "tp_bg", text = "I came to the library as a copyist's boy and never left. It's the quietest room in the city, and I like it that way." } },
+    background = { { id = "tp_bg", text = "I came to the library as a copyist's boy and never left. It's the quietest room in the city, and that suits me down to the ground." } },
     seven_kingdoms = { { id = "tp_sk", text = "The library has a shelf for each of them, and the one for Lordaeron is the one people stand in front of longest now." } },
     _none = { { id = "tp_none", text = "I'd have to look that up, and I'm afraid I don't know where to start." } },
   },
@@ -1077,7 +1077,7 @@ P:NPC {
     },
     elves = {
       lines = {
-        { id = "elves_1", text = "You did, and I'd give a great deal to see one. The oldest thing on my shelves is a few centuries; your people's youngest scroll would be the senior of everything in this tower, and I'd catalogue it standing up." },
+        { id = "elves_1", text = "So I've read. I'd give a great deal to see one. The oldest thing on my shelves is a few centuries; your people's youngest scroll would be the senior of everything in this tower, and I'd catalogue it standing up." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },

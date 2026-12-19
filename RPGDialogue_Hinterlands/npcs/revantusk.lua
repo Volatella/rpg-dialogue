@@ -335,7 +335,7 @@ P:NPC {
     },
     after = {
       big = true,
-      lines = { { id = "af_default", text = "You did, and I been tryin' to find the right way to repay it since. A tribe this small don't have much gold, so take this: anywhere you hear the name Revantusk, you be family." } },
+      lines = { { id = "af_default", text = "I been tryin' to find the right way to repay it since. A tribe this small don't have much gold, so take this: anywhere you hear the name Revantusk, you be family." } },
       choices = {
         { text = "Your thanks is payment enough, Primal.", next = "BACK", reply = "You got a good heart, mon. De Revantusk don't forget.", fx = { affinity = 3, align = { honor = 1 }, standing = { revantusk = 2 } } },
         { text = "Family's fine, but gold spends better.", next = "BACK", reply = "Ha! Honest, at least. We got little gold, but we got plenty of family, and you be in it whether you like it or not.", fx = { affinity = -1, align = { honor = -1 } } },
@@ -954,7 +954,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It trouble them when it be Vilebranch magic, because that kind feed on our blood, and your demon be lookin' at my candles like it want a taste. Yayo'jin don't need to know what it feed on, so long as you pay for any candle it touch." },
       },
       choices = {
-        { text = "It feeds only on enemies. I make sure of it.", next = "BACK", reply = "Good, mon, den de loa don't mind so much. Keep it that way.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It feeds only on enemies. I make sure of it.", next = "BACK", reply = "Good, mon, den de loa don't mind so much. Keep it like dat.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It feeds on whatever I give it. That's the price.", next = "BACK", reply = "Den mind de price don't grow, mon. Yayo'jin seen a warlock come through here with a little imp once, and a year later de imp be walkin' him on a leash.", fx = { align = { light = -1 } } },
         { text = "I'll leave that there.", next = "BACK" },
       },
@@ -1646,7 +1646,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "A smith since I was young enough to burn myself every day. A gnome's hammer taught me most of it.", next = "gnome" } },
     advice = { { id = "tp_ad", text = "Mend before you need to. A belt that snaps mid-swing leaves you fighting with your trousers round your knees." } },
     gnomeregan = { { id = "tp_gnomeregan", text = "A gnome saved my life once, and gave me my best tools, and the Vilebranch stole them. I've heard the gnomes lost their city to troggs, and I'm sorry for it." } },
-    thrall = { { id = "tp_thrall", text = "The Warchief sent me here to mend the Revantusk's weapons, and I've been mending them ever since. It's good work, and honest, and I'm glad of it." } },
+    thrall = { { id = "tp_thrall", text = "The Warchief sent me here to mend the Revantusk's weapons, and I've been mending them ever since. It's good work, and honest, and I'll not complain of it." } },
     wildhammer = { { id = "tp_wildhammer", text = "The Wildhammer have good forges, I'm told, and better steel. I'd like to see one someday, if they'd stop trying to kill me long enough." } },
     _none = { { id = "tp_none", text = "I can't hammer that into shape for you, friend, however strong my arm. Ask somebody else." } },
   },

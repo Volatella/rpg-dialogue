@@ -79,7 +79,7 @@ P:NPC {
       },
       choices = {
         { text = "Every soldier at the Vigil should eat, whether they can pay or not.", next = "BACK", reply = "I tell Marshal Maxwell so, and he grumbles, but he hasn't stopped me yet.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Charge the soldiers double. Where else will they drink out here?", next = "BACK", reply = "I could, and they'd pay it, and then they'd stop coming back. I'd rather keep my customers alive.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Charge the soldiers double. Where else will they drink out here?", next = "BACK", reply = "They'd pay it, too, and then they'd stop coming back. I'd rather keep my customers alive.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let them celebrate. They've earned a night off.", next = "BACK", reply = "Just what I said, and the marshal didn't argue, which is as near as he comes to agreeing.", fx = { align = { order = -1 } } },
         { text = "One night is fine. The Blackrock orcs won't rest.", next = "BACK", reply = "No, they won't, and the watch knew it. They drank in shifts, if you can believe it.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else, Gabrielle.", next = "BACK" },

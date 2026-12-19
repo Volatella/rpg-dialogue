@@ -120,7 +120,7 @@ P:NPC {
       },
     },
     zg_many = {
-      lines = { { id = "zm_default", text = "Many, and all of dem seasoned, twenty at de least. De Gurubashi were an empire, and what is left of dem in dat city could still hold off an army, so do not go in with a handful and expect a song." } },
+      lines = { { id = "zm_default", text = "Many, mon, all of dem seasoned, twenty at de least. De Gurubashi were an empire, and what is left of dem in dat city could still hold off an army, so do not go in with a handful and expect a song." } },
       choices = {
         { text = "Twenty it is.", next = "BACK" },
       },
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "That was ten thousand years ago. Let it lie.", next = "BACK", reply = "De Zandalar do not let things lie, stranger, which is why we are on dis beach and not asleep at home. But I will not ask you to carry our grudges for us; carry your blade instead.", fx = { align = { light = 1 } } },
         { text = "Then the elves owe the trolls a reckoning.", next = "BACK", reply = "Dey do, and de Zandalar keep de account, as we keep all of dem. Hakkar first, though, and de old debts after.", fx = { align = { light = -1 }, opinion = { night_elves = "distrust" } } },
-        { text = "My people paid for that pride when the world broke.", next = "BACK", when = { race = "NightElf" }, reply = "You did, and de Zandalar do not deny it. De sea took from both our peoples dat night, and it did not ask who was to blame." },
+        { text = "My people paid for that pride when the world broke.", next = "BACK", when = { race = "NightElf" }, reply = "De Zandalar do not deny it. De sea took from both our peoples dat night, and it did not ask who was to blame." },
       },
     },
     kaldorei_balance = {
@@ -609,7 +609,7 @@ P:NPC {
           text = "Revered of de tribe, and you still come to de altar yourself instead of sending a servant. Zanza notices such things, and so do I." },
       },
       again = {
-        { id = "h_again", text = "Take your time. De altar is patient, and so am I." },
+        { id = "h_again", text = "Take your time. De altar is patient, mon, and I be no different." },
         { id = "h_again2", text = "Even with de god stirring, dere is time here for talk." },
       },
       choices = {
@@ -650,7 +650,7 @@ P:NPC {
       },
     },
     coins_tribes = {
-      lines = { { id = "ct_default", text = "Yes, and dey would kill you for asking about deir grandfathers' coins, and dey would be right to be angry. But deir grandfathers' coins lie in Zul'Gurub's vaults, and dey have no more claim to dem dan de dead do." } },
+      lines = { { id = "ct_default", text = "Dey would kill you for asking about deir grandfathers' coins, and dey would be right to be angry. But deir grandfathers' coins lie in Zul'Gurub's vaults, and dey have no more claim to dem dan de dead do." } },
       choices = {
         { text = "I'll see what I can find.", next = "BACK", fx = { affinity = 1, learn = { "yenniku" } } },
         { text = "Can we turn to something else?", next = "BACK" },

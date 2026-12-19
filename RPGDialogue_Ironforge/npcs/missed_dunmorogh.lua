@@ -220,7 +220,7 @@ P:NPC {
       },
     },
     dwarves = {
-      lines = { { id = "d_default", text = "They did, and they gave us a corner of Ironforge and a great deal of sympathy. What they have not given us is an army, because their king would sooner send his soldiers to help the humans than march them a few miles to our door." } },
+      lines = { { id = "d_default", text = "They gave us a corner of Ironforge and a great deal of sympathy. What they have not given us is an army, because their king would sooner send his soldiers to help the humans than march them a few miles to our door." } },
       choices = {
         { text = "Magni has troggs and Dark Irons of his own.", next = "magni" },
         { text = "How do they take to a gnome warlock?", next = "dwarves2" },
@@ -1236,7 +1236,7 @@ P:NPC {
         { text = "What makes a good shot?", next = "shot" },
         { text = "Shorty says you read when nobody's looking.", next = "reading" },
         { text = "What happens if the pass is attacked?", next = "plan" },
-        { text = "I squeeze, never pull.", next = "BACK", when = { class = "HUNTER" }, reply = "Then ye're a proper shot, an' I'd stand ye a pint if Wheeler werenae watchin'. Keep it that way.", fx = { affinity = 1 } },
+        { text = "I squeeze, never pull.", next = "BACK", when = { class = "HUNTER" }, reply = "Then ye're a proper shot, an' I'd stand ye a pint if Wheeler werenae watchin'. Dinnae ever lose the habit.", fx = { affinity = 1 } },
         { text = "Do you build your own rifle?", next = "rifle", when = { profession = "Engineering" } },
         { text = "Who taught you to shoot so carefully?", next = "w2_taught" },
         { text = "You clean that rifle as if you were praying.", next = "q4_clean" },

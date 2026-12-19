@@ -406,7 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "What have you learned out there?", next = "w9_front2" },
-        { text = "Your captain is right to worry.", next = "BACK", reply = "Perhaps, but the notes are worth the bruises, and the captain knows it." },
+        { text = "Your captain is right to worry.", next = "BACK", reply = "Worry all she likes. The notes are worth the bruises, and the captain knows it." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -687,7 +687,7 @@ P:NPC {
       },
     },
     race2 = {
-      lines = { { id = "rc2_default", text = "No, but it puts the crystals in the grunts' hands and keeps them walking when the heat says stop. That's what a general is for. The weight's mine, and I carry it, and the grunts carry the rest." } },
+      lines = { { id = "rc2_default", text = "Heavy or not, it puts the crystals in the grunts' hands and keeps them walking when the heat says stop. That's what a general is for. The weight's mine, and I carry it, and the grunts carry the rest." } },
       choices = {
         { text = "I'm Horde. I'll carry my share.", next = "BACK", reply = "Then stop talking to me and carry it. Lok'tar.", when = { faction = "Horde" } },
         { text = "Let me take this another way, General.", next = "BACK" },

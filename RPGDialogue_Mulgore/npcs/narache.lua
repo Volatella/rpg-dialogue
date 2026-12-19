@@ -262,7 +262,7 @@ P:NPC {
     xmother = {
       big = true,
       lines = {
-        { id = "xmo_default", text = "She did, and she never once came home without saying the words over what she'd taken, even in the lean years when the braves were too hungry to wait. Some of the young ones skip the thanks now, because the Bristleback keep them in a hurry, so tell me, do you still say them?" },
+        { id = "xmo_default", text = "I remember her well. She never once came home without saying the words over what she'd taken, even in the lean years when the braves were too hungry to wait. Some of the young ones skip the thanks now, because the Bristleback keep them in a hurry, so tell me, do you still say them?" },
       },
       choices = {
         { text = "Every time. She'd haunt me if I didn't.", next = "BACK", reply = "Ha, she would, and she'd be right to. Keep saying them, and the young ones will learn by watching you.", fx = { affinity = 3, align = { light = 1 }, trait = { pious = 1 } } },
@@ -292,7 +292,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "She did, and the elements answered her more readily than they answer most elders on the bluffs. When the Bristleback came, she called on the earth against them, and it was not enough, so learn faster than she was given time to." } },
+      lines = { { id = "xhsham_default", text = "The elements answered her more readily than they answer most elders on the bluffs. When the Bristleback came, she called on the earth against them, and it was not enough, so learn faster than she was given time to." } },
       choices = {
         { text = "I'll learn the rites properly, step by step, as she did.", next = "BACK", reply = "Good, then she'd be proud of you, and so would the elders. Step by step is slower, but it doesn't break when the boars come.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then I'll find my own way to strength, and quicker.", next = "BACK", reply = "Quicker is not always stronger, and she learned that too late. Find your way, but don't skip the steps she was never given time to finish.", fx = { align = { order = -1 } } },
@@ -304,7 +304,7 @@ P:NPC {
   persuade = {
     admire = {
       success = {
-        { id = "s1", text = "Those are good words, and I thank you for them. A chief at a small fire doesn't hear them often, and they warm him all the same." },
+        { id = "s1", text = "Those are good words, and I thank you for them. A chief at a small fire doesn't hear them often, and they warm him more for it." },
         { id = "s2", text = "You speak with respect, and it does you credit. The braves who learn that early are the ones the Earth Mother favors." },
       },
       fail = {
@@ -406,7 +406,7 @@ P:NPC {
     earth_mother = { { id = "tp_earth_mother", text = "My mother is with the Earth Mother now, and I speak to them both when I stand on the hill above Narache. Neither answers, but I feel them listening." } },
     quilboar = { { id = "tp_quilboar", text = "The Bristleback killed my mother, and they think they can take Narache next. They are wrong, and every brave I send out proves it." } },
     cairne = { { id = "tp_cairne", text = "Cairne sent word from the bluff when he heard of my mother's death, and his words carried me through the first nights. I will never forget that, and I will serve him until I die." } },
-    centaur = { { id = "tp_centaur", text = "The centaur raided us when we wandered, and they still raid the Barrens to the east. Mulgore is safe from them, and I mean to keep it that way." } },
+    centaur = { { id = "tp_centaur", text = "The centaur raided us when we wandered, and they still raid the Barrens to the east. Mulgore is safe from them, and so long as I am chief, it will stay safe." } },
     _none = { { id = "tp_none", text = "Ask in Bloodhoof Village. Baine knows the wider world better than an old chief, and may the Earth Mother walk with you there." } },
   },
 }
@@ -593,7 +593,7 @@ P:NPC {
     },
     xmesa = {
       lines = {
-        { id = "xme_default", text = "She would, and she'd bet against me, because she always did. I'll race you gladly once the battleboars are thinned, though, and the loser carries the plainstriders home and thanks the Earth Mother for every one out loud." },
+        { id = "xme_default", text = "Ha! She'd bet against me, because she always did. I'll race you gladly once the battleboars are thinned, though, and the loser carries the plainstriders home and thanks the Earth Mother for every one out loud." },
       },
       choices = {
         { text = "Agreed. Start practising your thanks, Grull.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },

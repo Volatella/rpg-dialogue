@@ -326,7 +326,7 @@ P:NPC {
       },
     },
     klannoc2 = {
-      lines = { { id = "kl2_default", text = "To the fighters, sure, and that's why they come back! A fighter who thinks he's fightin' for honour bleeds longer and the crowd drinks more, so Klannoc's honour is the best thing that ever happened to my margins. Don't tell him I said so." } },
+      lines = { { id = "kl2_default", text = "To the fighters, sure, and that's why they come back! A fighter who thinks he's fightin' for honour bleeds longer and the crowd drinks more, so Klannoc's honour is the best thing that ever happened to my margins. Not a word of that to him, pal." } },
       choices = { { text = "Your secret's safe. Something else.", next = "BACK" } },
     },
     crowd = {

@@ -700,7 +700,7 @@ P:NPC {
       },
     },
     prej = {
-      lines = { { id = "prej_default", text = "I don't care for what gnomes build, which is different, though it's hard tae tell the two apart. A gnome flew a whirlin' contraption over the Peak last summer, an' three o' my best birds broke their tethers an' I didnae see them for a week." } },
+      lines = { { id = "prej_default", text = "I don't care for what gnomes build, which is different, though it's hard tae tell the two apart. A gnome flew a whirlin' contraption over the Peak last summer, an' three o' my best birds broke their tethers an' I didnae see them for days." } },
       choices = {
         { text = "Machines and gryphons can share a sky. Learn to live with it.", next = "BACK", reply = "Learn tae live wi' it? I've been tryin' since that gnome flew over my aerie. I'll try harder, for ye.", fx = { align = { order = 1 } } },
         { text = "Then keep the sky wild. Gryphons don't need gnomish gadgets.", next = "BACK", reply = "That's it exactly! The sky's no' a workshop, an' my birds agree wi' me.", fx = { align = { order = -1 } } },
@@ -856,7 +856,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Twice, an' near as quiet as ye. A Witherbark scout got all the way up tae the nests one night before the birds woke an' took him apart, so now I sleep up here wi' them an' I trust nothin' that walks soft." } },
       choices = {
         { text = "Your distrust keeps the birds alive. I'd do the same.", next = "BACK", reply = "Aye, an' I'll keep it, thank ye. My birds are alive because I trust nobody.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Walking softly is no crime, Gryphon Master.", next = "BACK", reply = "No' a crime, but a warnin'. I'll keep my eye on ye all the same.", fx = { align = { order = -1 } } },
+        { text = "Walking softly is no crime, Gryphon Master.", next = "BACK", reply = "No' a crime, but a warnin'. I'll keep my eye on ye anyhow.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1215,7 +1215,7 @@ P:NPC {
     },
     eyes_me = {
       lines = {
-        { id = "em_default", text = "Somebody walkin' steady an' breathin' easy, who's no' lied tae me yet, so keep it that way." },
+        { id = "em_default", text = "Somebody walkin' steady an' breathin' easy, who's no' lied tae me yet, so dinnae start now." },
         { id = "em_shadow", when = { alignment = { axis = "light", max = -30 } }, text = "Somebody carryin' somethin' heavy an' dark. I'll no' ask what, though the spirits might." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
@@ -1280,7 +1280,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Home again! Yer bench by the fire's free, an' I chased a rider off it tae keep it that way." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Home again! Yer bench by the fire's free, an' I chased a rider off it tae keep it so." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "There's a bed upstairs if ye want it, but ye'll pour yer own ale an' get no smile wi' it." },
     { id = "dp_pt_any", when = { party = true }, text = "Brought the whole flight, have ye? Sit, the lot o' ye, an' I'll pour Wildhammer ale till the gryphons complain." },
     { id = "o_magni_stuffy", tags = { "news" }, when = { gossip = { topic = "magni", stance = "stuffy" } },
@@ -1468,7 +1468,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep quiet. Their grief deserves respect.", next = "BACK", reply = "Thank ye. They'll no' say it, but they'll notice.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Old grief shouldn't stop me using what works.", next = "BACK", reply = "Maybe no', but ye'll keep it out o' my inn all the same.", fx = { align = { light = -1 } } },
+        { text = "Old grief shouldn't stop me using what works.", next = "BACK", reply = "Maybe no', but it stays out o' my inn either way.", fx = { align = { light = -1 } } },
         { text = "Fair enough. Let's talk of other things.", next = "BACK" },
       },
     },

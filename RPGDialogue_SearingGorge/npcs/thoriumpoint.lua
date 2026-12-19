@@ -423,7 +423,7 @@ P:NPC {
       lines = { { id = "prejwhy_default", text = "Have ye ever stood at a forge till yer hands blistered, for a fire spirit who'd burn ye without a thought? The Firelord doesnae let ye sit down, an' I mean that true. When the Brotherhood walked out, I walked wi' them." } },
       choices = {
         { text = "That took courage. More than Ironforge credits.", next = "BACK", reply = "Thank ye, friend, though it didnae feel like courage at the time. It felt like bein' too tired tae carry one more cart.", fx = { align = { light = 1 } } },
-        { text = "You served Ragnaros once. Some will never forget it.", next = "BACK", reply = "Some won't, an' I've made my peace wi' it. I'll sit down, all the same.", fx = { align = { light = -1 } } },
+        { text = "You served Ragnaros once. Some will never forget it.", next = "BACK", reply = "Some won't, an' I've made my peace wi' it. I'll still sit down.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -680,7 +680,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Oiled steel, sweat an' a bit o' bravado, aye, that's a warrior, while a Dark Iron from the Cauldron smells o' soot an' sulfur. My eyes are long gone, but my nose has never let the Point down, an' I'll put it up against any lookout in Khaz Modan." } },
       choices = {
         { text = "Your nose has kept the Point safe. That deserves respect.", next = "BACK", reply = "Well, now, that's a kindly thing tae say tae an old lookout. Ye smell honest too, for what it's worth.", fx = { align = { light = 1 } } },
-        { text = "A blind lookout's a danger, Captain, nose or no nose.", next = "BACK", reply = "Maybe so, but a seein' one who sleeps on watch is a worse one. Ask Hansel how many Dark Irons got past me.", fx = { align = { light = -1 } } },
+        { text = "A blind lookout's a danger, Captain, nose or no nose.", next = "BACK", reply = "Mebbe, but a seein' one who sleeps on watch is a worse one. Ask Hansel how many Dark Irons got past me.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1019,7 +1019,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_brd_default", text = "Then the hand at the top is cut off, and the ones who killed my father have no master left to answer to but themselves. I've spent every waking hour on the torch and the flame, and now I find I don't know what I'll do when there's nobody left to hate." } },
       choices = {
-        { text = "Let it go now. Your father wouldn't want this for you.", next = "BACK", reply = "Perhaps not, but I'm not sure I know how to want anything else now. I'll think on it.", fx = { align = { light = 1 } } },
+        { text = "Let it go now. Your father wouldn't want this for you.", next = "BACK", reply = "He wouldn't. I'm not sure I know how to want anything else now. I'll think on it.", fx = { align = { light = 1 } } },
         { text = "Finish it. Everyone who touched him should pay.", next = "BACK", reply = "Then we're agreed, and the torch will be ready. Every one of them.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "What will you do once the torch is finished?", next = "xcl_brd2" },
       },

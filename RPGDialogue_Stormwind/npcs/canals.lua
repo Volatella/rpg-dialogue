@@ -39,7 +39,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Every tavern keeper from here to the Trade District drinks on his promises, and I keep the tally. He calls it good business, and I call it the reason I go grey." } },
       choices = {
         { text = "Keep your tally. Promises poured should be promises paid.", next = "BACK", reply = "That's what I tell him every week, and he pours anyway. You'd make a better wine merchant than my brother.", fx = { align = { honor = 1 } } },
-        { text = "Let him pour. Generous men bring custom back.", next = "BACK", reply = "Generous men go broke too, friend, and slowly. I'll keep my tally, all the same.", fx = { align = { honor = -1 } } },
+        { text = "Let him pour. Generous men bring custom back.", next = "BACK", reply = "Generous men go broke too, friend, and slowly. I'll keep my tally regardless.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -68,7 +68,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "He froze half a cask solid and the cask split, so we lost the wine and the barrel together. He offered to pay, which was decent of him, though he paid in copper and apologies, and I can only bank one of those." } },
       choices = {
-        { text = "Then he owes you, and you should hold him to it.", next = "BACK", reply = "I did, and I'm still holding him. He's paying it off in copper, one week at a time.", fx = { align = { order = 1 } } },
+        { text = "Then he owes you, and you should hold him to it.", next = "BACK", reply = "Oh, I'm still holding him. He's paying it off in copper, one week at a time.", fx = { align = { order = 1 } } },
         { text = "Let it go. Apprentices are poor, and it was only wine.", next = "BACK", reply = "Only wine? Tell that to Roberto, who nearly wept over the cask. I'll let it go, mostly.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -547,7 +547,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Dozens a month, dear, and Thurman tells me Larson's shop sees even more, being right under the tower. I've started lining the cuffs with a second layer, because fire is fire whoever lit it." } },
       choices = {
-        { text = "The apprentices should own up to their own scorch marks.", next = "BACK", reply = "They should, but they never do. I've stopped asking, and started doubling the cuffs.", fx = { align = { honor = 1 } } },
+        { text = "The apprentices should own up to their own scorch marks.", next = "BACK", reply = "Ha! They never do. I've stopped asking, and started doubling the cuffs.", fx = { align = { honor = 1 } } },
         { text = "A clever apprentice blames the next one over. That's just sense.", next = "BACK", reply = "Ha! That's a very Quarter way of thinking, dear. I'll keep doubling the cuffs.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -766,7 +766,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "You could, I suppose, and they'd taste of nothing at all, like most things made by magic. A fish you've waited for tastes of the morning you spent on the bank, and no spell can cook that in." } },
       choices = {
-        { text = "Some things should be earned the slow way.", next = "BACK", reply = "They should, and the fish taste better for it. Pick up a line.", fx = { align = { order = 1 } } },
+        { text = "Some things should be earned the slow way.", next = "BACK", reply = "The fish taste better for it. Pick up a line.", fx = { align = { order = 1 } } },
         { text = "Don't wait, when a spell gets dinner on the table faster.", next = "BACK", reply = "I'll wait, because a spell's dinner tastes of nothing, friend. Try it my way once.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -806,7 +806,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Patience, mostly, and that the biggest fish doesn't always fight the hardest. Some of the young knights come down here wound tight as a bowstring, and an hour on the bank does them more good than a week of drill." } },
       choices = {
         { text = "A calm mind serves duty better than a restless one.", next = "BACK", reply = "I tell the young knights the same, and they rarely listen. You might.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A paladin's place is in the fight, not on a canal bank.", next = "BACK", reply = "Maybe so, but the fight comes faster when you're wound tight. Sit a while.", fx = { align = { order = -1 } } },
+        { text = "A paladin's place is in the fight, not on a canal bank.", next = "BACK", reply = "Could be. Still, the fight comes faster when you're wound tight. Sit a while.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1300,7 +1300,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Always, and the ledgers are longer than the docks. I don't care who unloads a crate or what they pray to, so long as the count matches at the end." } },
+      lines = { { id = "xdsham_default", text = "By the barrel. The ledgers run longer than the docks. I don't care who unloads a crate or what they pray to, so long as the count matches at the end." } },
       choices = {
         { text = "The count matters. Keep the ledgers straight and the city fed.", next = "BACK", reply = "Exactly so. A straight ledger is a full larder, and I keep both.", fx = { align = { order = 1 } } },
         { text = "Count less and trust the hands more. The work gets done.", next = "BACK", reply = "Trust the hands, and the count goes missing. I'll keep counting.", fx = { align = { order = -1 } } },
@@ -1332,7 +1332,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Enough that I've stopped calling it an accident, though not so much that anyone above me will listen. The Defias have friends on these docks and I've a fair idea which crates they favour, but a clerk's guess isn't evidence." } },
       choices = {
-        { text = "Then give SI:7 your guesses and let them find the evidence.", next = "BACK", reply = "I have, and they said thank you very much and nothing else. I'll keep guessing.", fx = { align = { order = 1 } } },
+        { text = "Then give SI:7 your guesses and let them find the evidence.", next = "BACK", reply = "Already done. They said thank you very much and nothing else. I'll keep guessing.", fx = { align = { order = 1 } } },
         { text = "Mind your ledger, clerk, and let the crates fall where they fall.", next = "BACK", reply = "My superiors say the same. Easy for them; it's not their ledger.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1440,7 +1440,7 @@ P:NPC {
       choices = {
         { text = "You don't believe it either.", next = "gatehouse_believe" },
         { text = "A clerk shouldn't ask what he's carrying.", next = "BACK", reply = "Perhaps not, but this one does, and he signs anyway. Mostly.", fx = { align = { order = 1 } } },
-        { text = "A clerk should know what passes his ledger.", next = "BACK", reply = "He should, and I do, mostly. The Gatehouse is a special case.", fx = { align = { order = -1 } } },
+        { text = "A clerk should know what passes his ledger.", next = "BACK", reply = "I do, mostly. The Gatehouse is a special case.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll try to be more careful out there.", next = "BACK", reply = "Try harder than ye have been, then, an' take a friend. Two can drag one home.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Careful never killed a trogg, Ghak.", next = "BACK", reply = "No, but it's kept a fair few dwarves alive tae kill the next one. Off wi' ye, then.", fx = { align = { order = -1 } } },
+        { text = "Careful never killed a trogg, Ghak.", next = "BACK", reply = "It's kept a fair few dwarves alive tae kill the next one, though. Off wi' ye, then.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

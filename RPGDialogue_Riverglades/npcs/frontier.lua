@@ -794,7 +794,7 @@ P:NPC {
         { id = "ro_default", text = "Ha! Course you do, and I'll wager you've opened a few you shouldn't have. Keep your fingers off mine, friend, and we'll get along fine, because I've a soft spot for folk in the trade." },
       },
       choices = {
-        { text = "Thieves keep faith with thieves. Your crates are safe.", next = "BACK", reply = "I like to hear it, though I'll count them after you've gone all the same.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Thieves keep faith with thieves. Your crates are safe.", next = "BACK", reply = "I like to hear it, though I'll still count them after you've gone.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Safe until someone pays me more than you.", next = "BACK", reply = "Now that's honest, and I can't fault you for it. I'd only ask that you tell me the price first, so I can match it.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

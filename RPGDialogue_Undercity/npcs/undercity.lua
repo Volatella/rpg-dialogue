@@ -41,7 +41,7 @@ P:NPC {
     dd_hillsbrad = {
       lines = { { id = "dd_hillsbrad_default", text = "What I want is Lordaeron, and Hillsbrad is a corner of it the living still pretend is theirs. Every farm you burned tells them they are tenants on my land, and that the rent has come due." } },
       choices = {
-        { text = "Then I'll keep collecting, my lady, as long as you need.", next = "BACK", reply = "Good. The Forsaken remember who stands with them, and so do I.", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep collecting, my lady, as long as you need.", next = "BACK", reply = "Good. The Forsaken remember who stands with them, and I forget nothing.", fx = { align = { order = 1 } } },
         { text = "Some of those farmers had done nothing to us, my lady.", next = "BACK", reply = "Neither had we, when the Crusade came with its torches. Keep your conscience if you like, but keep it quiet in my court.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "I have another question for you, my lady.", next = "BACK" },
       },
@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "xpt_sylvanas_default", text = "Nothing about the living troubles me any longer, except how quickly they forget. The Horde took us in because we hate the Scourge, and I'm content with that arrangement so long as every one of Thrall's people remembers who stands between Lordaeron's plague and their borders." } },
       choices = {
         { text = "The Forsaken have earned their place in the Horde, my lady.", next = "BACK", reply = "They have, with blood they no longer have to spare. See that the orcs remember it as well as you do.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The Horde owes you nothing. You need it more than it needs you.", next = "BACK", reply = "Perhaps, but it is unwise to say so in Orgrimmar's hearing. Keep that thought for my court, where it belongs.", fx = { align = { honor = -1 } } },
+        { text = "The Horde owes you nothing. You need it more than it needs you.", next = "BACK", reply = "That may be. It is unwise to say so in Orgrimmar's hearing. Keep that thought for my court, where it belongs.", fx = { align = { honor = -1 } } },
         { text = "What do you want from the Horde, my lady?", next = "xpt_sylvanas2" },
         { text = "Let me ask you about something else, my lady.", next = "BACK" },
       },
@@ -163,7 +163,7 @@ P:NPC {
           reply = "Good. You understand the Forsaken better than most of the Horde does. Remember it when Thrall speaks of peace with Theramore.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { humans = "hate" } } },
         { text = "Not every human is Arthas, my lady.", next = "BACK",
-          reply = "No, most of them are smaller than he was, and more frightened. I'll keep your mercy in mind, and I'll keep the Deathguard on the walls all the same.",
+          reply = "No, most of them are smaller than he was, and more frightened. I'll keep your mercy in mind, and the Deathguard stays on the walls regardless.",
           fx = { affinity = -1, align = { light = 1 }, opinion = { humans = "mixed" } } },
         { text = "I owe them nothing. My loyalty is to you, my lady.", next = "BACK", when = { race = "Scourge" },
           reply = "Good. Grieve your old life if you must, but never mistake the people who buried you for the people who freed you.",
@@ -389,7 +389,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Their voice in the Horde, and their patience, which they have in greater supply than the orcs. They speak of healing us, and I let them, because a people who wish to heal you will rarely wish to burn you; whether I wish to be healed is a question for another day." } },
       choices = {
         { text = "Their hope is honest, my lady. Don't spend it cruelly.", next = "BACK", reply = "I will spend it carefully, because it is rarer than gold in Lordaeron. Their hope is safe with me, for now.", fx = { align = { honor = 1 } } },
-        { text = "Use their hope, then. The Forsaken need allies.", next = "BACK", reply = "We do, and the tauren are the best of them. I will be gentle with their hope, for as long as it serves us.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Use their hope, then. The Forsaken need allies.", next = "BACK", reply = "We do. The tauren are the best of them. I will be gentle with their hope, for as long as it serves us.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1735,7 +1735,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Bethor?", next = "BACK" } },
     },
     op_kirin_tor_r4 = {
-      lines = { { id = "opkt_r4", text = "They would, and they'd call it a mercy. I stopped writing to old friends in Dalaran when I noticed that none of them wrote back." } },
+      lines = { { id = "opkt_r4", text = "They'd call it a mercy. I stopped writing to old friends in Dalaran when I noticed that none of them wrote back." } },
       choices = { { text = "I had something else on my mind, Bethor.", next = "BACK" } },
     },
     xpt_bethor = {
@@ -1853,7 +1853,7 @@ P:NPC {
           text = "You were an apprentice there when the plague came, weren't you? Then you were in the same lecture halls Thule and I sat in, a few years later. I find I'm glad of the company." },
       },
       choices = {
-        { text = "Dalaran abandoned us. Let it stay behind its walls.", next = "BACK", reply = "It may, and it may keep its towers too. I've no wish to go back and be pitied.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Dalaran abandoned us. Let it stay behind its walls.", next = "BACK", reply = "Let it, and let it keep its towers too. I've no wish to go back and be pitied.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "One day the Kirin Tor may welcome us back.", next = "BACK", reply = "Perhaps, when the Kirin Tor learn humility. I'll not hold my breath, since I no longer have any.", fx = { align = { order = 1 } } },
       },
     },
@@ -1894,7 +1894,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The arcane is taken, shaman, and the elements are asked, and I've seen what happens to men who stop asking. Thule began by taking a little more than his share and ended by selling himself whole, so I'd keep asking your spirits nicely, if I were you." } },
       choices = {
-        { text = "Power should be asked for, never seized.", next = "BACK", reply = "It should, and Thule is my proof. Keep asking, shaman, and you'll stay yourself.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Power should be asked for, never seized.", next = "BACK", reply = "Thule is my proof of that. Keep asking, shaman, and you'll stay yourself.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Asking is slow, Bethor. Sometimes you must take.", next = "BACK", reply = "Sometimes, perhaps, but Thule began exactly that way. Mind where it ends.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2003,14 +2003,14 @@ P:NPC {
       choices = { { text = "Thanks, Norman.", next = "BACK" } },
     },
     op_peace_r4 = {
-      lines = { { id = "oppc_r4", text = "Maybe not, but they might stop shooting first, and I'd settle for that. You'd be surprised what a man can settle for after he's been buried." } },
+      lines = { { id = "oppc_r4", text = "Could be. They might stop shooting first, though, and I'd settle for that. You'd be surprised what a man can settle for after he's been buried." } },
       choices = { { text = "Thanks, Norman.", next = "BACK" } },
     },
     xpt_norman = {
       big = true,
       lines = { { id = "xpt_norman_default", text = "A few, and fewer than we'd like. Most of the orcs who come down here stand very close to the door, but now and again a troll sits at my counter with a Forsaken friend and tells jokes until closing, and I count those as good nights." } },
       choices = {
-        { text = "The living and the dead should stand together against the Scourge.", next = "BACK", reply = "They should, and some nights in here they nearly do. I'll pour for anyone who's willing to try.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The living and the dead should stand together against the Scourge.", next = "BACK", reply = "Some nights in here they nearly do. I'll pour for anyone who's willing to try.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The living will never trust the dead, and they shouldn't.", next = "BACK", reply = "Perhaps not, friend, but they'll drink in the same room, and that's a start. I'll take what I can get.", fx = { align = { light = -1 } } },
         { text = "Thanks, Norman.", next = "BACK" },
       },
@@ -2020,7 +2020,7 @@ P:NPC {
       lines = { { id = "xcl_sm_default", text = "I knew a few of the Crusade, back before, when I kept a different inn and everyone in it was breathing. They were decent lads at the start, most of them, and it's a strange thing to hear their halls are emptying and feel glad and sorry in the same chair." } },
       choices = {
         { text = "Feel sorry, Norman. They were decent once, and that matters.", next = "BACK", reply = "They were, and I'll feel sorry for them, quietly, the way you do for old friends gone wrong.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Don't waste your sorrow. They'd burn this inn with you inside.", next = "BACK", reply = "They would, and I'd be sorry for them even then. That's the innkeeper in me, I'm afraid.", fx = { align = { light = -1 } } },
+        { text = "Don't waste your sorrow. They'd burn this inn with you inside.", next = "BACK", reply = "Likely so. I'd be sorry for them even then. That's the innkeeper in me, I'm afraid.", fx = { align = { light = -1 } } },
         { text = "What were they like, before?", next = "xcl_sm2" },
       },
     },
@@ -2035,7 +2035,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Some do, because the last Light they saw was in the hands of men burning the plague-dead in Lordaeron's streets, and you can't blame them for remembering. Others just stare, and staring's allowed down here, so long as nobody takes your chair." } },
       choices = {
         { text = "Let them stare. I'll show them the Light isn't their enemy.", next = "BACK", reply = "Show them gently, friend, and give them time. Nobody stares forever, not even here.", fx = { align = { light = 1 } } },
-        { text = "They're right to remember. The Light was not kind to us.", next = "BACK", reply = "It wasn't, and you'll not hear me argue. Sit down, and let the dark do you some good.", fx = { align = { light = -1 } } },
+        { text = "They're right to remember. The Light was not kind to us.", next = "BACK", reply = "You'll not hear me argue. Sit down, and let the dark do you some good.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2158,7 +2158,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "I miss the idea of it more than the sun itself, friend, since it hurts our eyes now and makes the skin itch. But I've a pot of mushrooms on the shelf behind the bar that never sees daylight, and I talk to them, which I'd not admit to anyone but a druid." } },
       choices = {
-        { text = "Talk to them all you like. Growing things listen.", next = "BACK", reply = "I will, and I'll tell them you said so. They're coming along nicely, if a little pale.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Talk to them all you like. Growing things listen.", next = "BACK", reply = "I'll tell them you said so. They're coming along nicely, if a little pale.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mushrooms are for eating, Norman, not for talking to.", next = "BACK", reply = "Eating? My friends? I'll pretend I didn't hear that, and so will they.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

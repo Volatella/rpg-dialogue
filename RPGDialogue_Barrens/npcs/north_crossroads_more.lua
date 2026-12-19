@@ -167,7 +167,7 @@ P:NPC {
     fail2 = {
       lines = { { id = "fl2_default", text = "Those I send back to their trainers in Orgrimmar with a word, quietly. The warlocks of the old Horde wanted fire too much, and you can still see what they left behind in Durotar's scorched earth. I won't make another of them." } },
       choices = {
-        { text = "I'm a warlock. Not every one of us is the old Horde.", next = "BACK", reply = "Perhaps not, and I'll judge you by your deeds, {class}. But I'll watch your deeds closely.", when = { class = "WARLOCK" } },
+        { text = "I'm a warlock. Not every one of us is the old Horde.", next = "BACK", reply = "Then I'll judge you by your deeds, {class}. But I'll watch your deeds closely.", when = { class = "WARLOCK" } },
         { text = "I'd like to talk about something else, Kranal.", next = "BACK" },
       },
     },

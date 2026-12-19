@@ -693,7 +693,7 @@ P:NPC {
         { id = "ba_default", text = "Aamelia says they've lost everything and we should feed them, and I say they've taken everything and we should hang them, and we've had that argument every night since. Lying here, I've had a lot of time to wonder which of us is right." },
       },
       choices = {
-        { text = "Feed the hungry ones. Most of them only want to live.", next = "BACK", reply = "That's Aamelia's side, and I'll tell her you took it. She'll be insufferable for a week.", fx = { affinity = 1, align = { light = 1 }, trait = { generous = 1 } } },
+        { text = "Feed the hungry ones. Most of them only want to live.", next = "BACK", reply = "That's Aamelia's side, and I'll tell her you took it. She'll be insufferable for the rest of the season.", fx = { affinity = 1, align = { light = 1 }, trait = { generous = 1 } } },
         { text = "They nearly killed you. Make them answer for it.", next = "BACK", reply = "That's my side, and I'll tell Aamelia you took it. She'll pretend not to hear.", fx = { affinity = 1, align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1425,7 +1425,7 @@ P:NPC {
       },
     },
     w8_stu2 = {
-      lines = { { id = "w8_stu2_a", text = "No, and I won't, because a student who knows she's promising stops listening. I'll tell her when she comes back from the mainland one day, a veteran, and she can laugh at an old Peacekeeper who watched her from the gallery." } },
+      lines = { { id = "w8_stu2_a", text = "Never, because a student who knows she's promising stops listening. I'll tell her when she comes back from the mainland one day, a veteran, and she can laugh at an old Peacekeeper who watched her from the gallery." } },
       choices = {
         { text = "She'll be glad to hear it.", next = "BACK" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1501,8 +1501,8 @@ P:NPC {
     },
     xwatch = {
       lines = {
-        { id = "xw_default", text = "I was, and you did well enough. You drop your guard after a good strike, as though you expect applause, and out in the wilds nobody will be clapping." },
-        { id = "xw_rogue", when = { class = "ROGUE" }, text = "I was, and I saw you, which Eltheen will tell you is the trouble. You're quick, but you're quickest when you think nobody's looking, so practise as though I am." },
+        { id = "xw_default", text = "Every move. You did well enough. You drop your guard after a good strike, as though you expect applause, and out in the wilds nobody will be clapping." },
+        { id = "xw_rogue", when = { class = "ROGUE" }, text = "I saw you, which Eltheen will tell you is the trouble. You're quick, but you're quickest when you think nobody's looking, so practise as though I am." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -1571,7 +1571,7 @@ P:NPC {
       big = true,
       lines = { { id = "n2_default", text = "They're both too proud to share a table, and the rest of us pay for it. My husband sides with the High Order and I side with the Windshapers, and we've managed to stay married, so it can be done." } },
       choices = {
-        { text = "The High Order. We have to stand on our own.", next = "BACK", reply = "You and my husband would get on. Don't tell him I said so.", fx = { align = { order = 1 } } },
+        { text = "The High Order. We have to stand on our own.", next = "BACK", reply = "You and my husband would get on. Just don't repeat that to him.", fx = { align = { order = 1 } } },
         { text = "The Windshapers. We owe the spirits more respect.", next = "BACK", reply = "Oh, good! I'll quote you at supper.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1722,7 +1722,7 @@ P:NPC {
       },
     },
     jolee = {
-      lines = { { id = "jo_default", text = "She does, and she complains about my prices every time, and then she buys the lot. She's the best seamstress in Thendal, so I let her complain." } },
+      lines = { { id = "jo_default", text = "Every week. She complains about my prices every time, and then she buys the lot. She's the best seamstress in Thendal, so I let her complain." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     home = {

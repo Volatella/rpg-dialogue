@@ -36,7 +36,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Some would, and with the best intentions, because the magi have long thought of the elements as forces to be measured rather than spirits to be asked. Dalaran needs friends just now more than it needs curiosities, so if anyone in a violet robe asks to take notes, remember that I warned you kindly." } },
+      lines = { { id = "xdsham_default", text = "A few, with the best intentions, because the magi have long thought of the elements as forces to be measured rather than spirits to be asked. Dalaran needs friends just now more than it needs curiosities, so if anyone in a violet robe asks to take notes, remember that I warned you kindly." } },
       choices = {
         { text = "Knowledge shared helps everyone. Let them take their notes.", next = "BACK", reply = "A generous view, and one my masters would applaud. I only hope the elements are as patient with their notes as you are.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements aren't for measuring. Dalaran can keep its notes.", next = "BACK", reply = "I suspect you're right, though I'd not say so in the Violet Citadel. Some things are better left unmeasured.", fx = { align = { order = -1 } } },
@@ -48,7 +48,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Ask the trees around Alterac whether the Syndicate and the ogres care whom they hurt. The forests suffer as much as our walls. I know the kaldorei mistrust magic, and I don't blame them, but I'd ask you to judge us by what we do now." } },
       choices = {
         { text = "Then I'll judge Dalaran by its deeds, and nothing else.", next = "BACK", reply = "That's all Dalaran can ask, and more than most will give us. I'll try to see our deeds are worth judging.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Mages broke the world once. I won't help them again.", next = "BACK", reply = "We did, and we've paid for it more than once. I can't argue with you, only ask you to look at who's suffering now.", fx = { align = { honor = -1 } } },
+        { text = "Mages broke the world once. I won't help them again.", next = "BACK", reply = "We've paid for it more than once. I can't argue with you, only ask you to look at who's suffering now.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Emissary.", next = "BACK" },
       },
     },
@@ -289,8 +289,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I'd write that they came out of the forests to fight the Legion on Hyjal, from what the few Lordaeron men who came back from Kalimdor told me, and then went back in and shut the door. A historian hates a shut door, but I suppose your people had their reasons." } },
       choices = {
-        { text = "Some doors should stay shut. Not every history wants telling.", next = "BACK", reply = "Some don't, and I've learned that the hard way. I'll leave out what the druids would rather keep.", fx = { align = { order = 1 } } },
-        { text = "Write it all down. Secrets have cost us too much.", next = "BACK", reply = "They have, and I've watched them do it. I'll write every word I can find.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Some doors should stay shut. Not every history wants telling.", next = "BACK", reply = "I've learned that the hard way. I'll leave out what the druids would rather keep.", fx = { align = { order = 1 } } },
+        { text = "Write it all down. Secrets have cost us too much.", next = "BACK", reply = "Far too much. I've watched them do it. I'll write every word I can find.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -469,7 +469,7 @@ P:NPC {
     },
     xdwarf = {
       lines = {
-        { id = "xdw_default", text = "They did, and the Wildhammer gryphon riders are in my notes more than any king, since they came down out of the Hinterlands when nobody had asked them yet. I wrote it all down, of course, for later." },
+        { id = "xdw_default", text = "The Wildhammer gryphon riders are in my notes more than any king, since they came down out of the Hinterlands when nobody had asked them yet. I wrote it all down, of course, for later." },
         { id = "xdw_kin", when = { origin = "dwarf_wildhammer_kin" },
           text = "You'll have heard the tale from the other side, then, with Aerie Peak kin as you have. I'd dearly like to compare your family's version with mine." },
       },
@@ -551,7 +551,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every young fool with a sword and a grudge, and half of them come back with a Deathguard's arrow in the shoulder and a story twice as long as it should be. The Marshal pretends he doesn't know, and I pretend I didn't sell them the courage." } },
       choices = {
         { text = "Raids without orders get men killed. The Marshal should stop them.", next = "BACK", reply = "The Marshal knows it, and he tries, but young men don't listen. I'll tell him you agree with him.", fx = { align = { order = 1 } } },
-        { text = "Good on them. Somebody has to hit back at the Forsaken.", next = "BACK", reply = "Maybe so, but it's me who stitches them up afterwards. Mind you don't join them.", fx = { align = { order = -1 } } },
+        { text = "Good on them. Somebody has to hit back at the Forsaken.", next = "BACK", reply = "Good on them, maybe. It's me who stitches them up afterwards, though. Mind you don't join them.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Kelly?", next = "BACK" },
       },
     },
@@ -590,7 +590,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "A few each week, and they gossip worse than fishermen, though they think they're being discreet. The latest is that the Kirin Tor are arguing about whether to help the Alliance in Alterac, and half of them want to stay out of it altogether." } },
       choices = {
         { text = "The Kirin Tor should stand with the Alliance. Simple as that.", next = "BACK", reply = "Most of Southshore agrees, and so do the soldiers who drink here. The magi just smile and order another.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Dalaran has bled enough. Let them stay out of it.", next = "BACK", reply = "They have, and you'd not hear it from them, but you'd see it in their faces. I'll not argue with you.", fx = { align = { order = -1 } } },
+        { text = "Dalaran has bled enough. Let them stay out of it.", next = "BACK", reply = "You'd not hear it from them, but you'd see it in their faces. I'll not argue with you.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Kelly.", next = "BACK" },
       },
     },
@@ -601,7 +601,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He did, and the warlock let him, though that one had the sense to leave his demon outside, which you haven't. Bilger hasn't lifted a sword in years, but he's looking at yours from across the room right now, and I'd not want to be the one who tests his old oaths." },
       },
       choices = {
-        { text = "He was wise not to fight. Respect the old man.", next = "BACK", reply = "He was, and Bilger's never let anyone forget it. The fellow still buys his ale elsewhere, mind.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "He was wise not to fight. Respect the old man.", next = "BACK", reply = "Bilger's never let anyone forget it. The fellow still buys his ale elsewhere, mind.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I wouldn't have run. A broom doesn't scare me.", next = "BACK", reply = "You'd have been on the floor with a sore head, because Bilger can still swing a broom.", fx = { align = { honor = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -776,7 +776,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Watch {pet} closely up there, please, because if a beast won't drink from a stream, I'd take that as a warning, and I don't want anyone's companion lost to the Forsaken's experiments." },
       },
       choices = {
-        { text = "The Forsaken must be stopped before their plague spreads.", next = "BACK", reply = "They must, and soon, and I'd be glad of you when it happens. Every day we wait, the deer die.", fx = { align = { light = 1 } } },
+        { text = "The Forsaken must be stopped before their plague spreads.", next = "BACK", reply = "And soon, and I'd be glad of you when it happens. Every day we wait, the deer die.", fx = { align = { light = 1 } } },
         { text = "Let them poison their own hills. It's not our fight yet.", next = "BACK", reply = "It's every living thing's fight, friend, whether we choose it or not. The rivers don't stop at Tarren Mill.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -794,7 +794,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The priests stopped nothing the first time, and I don't say that as a slight, because the grain was in every bread oven before anyone knew. This time we might see it coming, and if we do, I want healers ready before the apothecaries have finished their notes." } },
       choices = {
-        { text = "The Light will hold. We must trust it this time.", next = "BACK", reply = "May it hold, and I'll pray with you. But I'll keep my eye on those cauldrons all the same.", fx = { align = { light = 1 } } },
+        { text = "The Light will hold. We must trust it this time.", next = "BACK", reply = "May it hold, and I'll pray with you. But I'll keep my eye on those cauldrons, just the same.", fx = { align = { light = 1 } } },
         { text = "Prayers failed once. Burn their brews before they're finished.", next = "BACK", reply = "That's my thinking too, though I'd like to know what's in them before I burn them.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -804,7 +804,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "What they're brewing, mostly, since the apothecaries at Tarren Mill have been very busy and very secretive lately. I'm worried it's a new plague, and I mean to find out before it's poured into Southshore's wells." } },
       choices = {
         { text = "I'll slip into Tarren Mill and find out for you.", next = "BACK", reply = "You'd do that? Then come back alive, please, because I'll need to hear what you saw.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "This is the Alliance's business. Report it to the Marshal.", next = "BACK", reply = "I have, and he's busy, and the Magistrate wants proof. So I'm asking you.", fx = { align = { order = 1 } } },
+        { text = "This is the Alliance's business. Report it to the Marshal.", next = "BACK", reply = "Three times, and he's busy, and the Magistrate wants proof. So I'm asking you.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind, Phin.", next = "BACK" },
       },
     },
@@ -1037,7 +1037,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood. My horse can sleep well clear of your stables.", next = "BACK", reply = "That's kind, an' my horses'll thank you, though they'll never say so.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Your horses will learn to share. Times are changing.", next = "BACK", reply = "Maybe they are, but horses don't change for nobody. You'll keep yours clear, all the same.", fx = { align = { order = -1 } } },
+        { text = "Your horses will learn to share. Times are changing.", next = "BACK", reply = "Maybe they are, but horses don't change for nobody. You'll keep yours clear of them either way.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -1208,7 +1208,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Meat, and plenty of it, and a good thick stew with bread to wipe the bowl. The soldiers who march to Tarren Mill on my cooking come back, and the ones who march on Innkeeper Anderson's porridge come back grumbling, if they come back at all." } },
       choices = {
-        { text = "Feed the men who fight before anyone else, Chef.", next = "BACK", reply = "Always, and I've never yet turned away a soldier with an empty bowl. Sit down, and I'll find you a ladle.", fx = { align = { honor = 1 } } },
+        { text = "Feed the men who fight before anyone else, Chef.", next = "BACK", reply = "I've never yet turned away a soldier with an empty bowl. Sit down, and I'll find you a ladle.", fx = { align = { honor = 1 } } },
         { text = "I'll pay for the best cut. The rest can have porridge.", next = "BACK", reply = "The best cut, is it? You'll pay for it, and you'll eat it next to a soldier with porridge, so mind your manners.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Chef.", next = "BACK" },
       },
@@ -1227,7 +1227,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every wake in town, aye, and there's been more of those than weddings these last few years. A good bowl of something hot doesn't mend anything, but it gets folk sitting at the same table, and that's where the mending starts." } },
       choices = {
         { text = "That's the Light's work as surely as any prayer.", next = "BACK", reply = "I've always thought so, though the priests might not agree. A full belly makes the grief easier to carry.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Soup's a kindness, Jessen, but it isn't holy work.", next = "BACK", reply = "Maybe not, but it fills the belly while the priests fill the soul, and both need doing.", fx = { align = { light = -1 } } },
+        { text = "Soup's a kindness, Jessen, but it isn't holy work.", next = "BACK", reply = "It fills the belly while the priests fill the soul, and both need doing.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1440,7 +1440,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I've seen it done, by smooth-talking men with Stormwind papers that turned out to be forged by the Syndicate. I check every buyer now, and if that makes me mad, the Silver Hand were right about me after all." } },
       choices = {
         { text = "You're right to be careful. Trust is earned.", next = "BACK", reply = "I've lost a horse or two learning that. Thank you for understanding.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A horse sold is a horse sold. You can't control the rest.", next = "BACK", reply = "Perhaps, but I'll not sell to a man I don't trust. A horse deserves a good master.", fx = { align = { order = -1 } } },
+        { text = "A horse sold is a horse sold. You can't control the rest.", next = "BACK", reply = "That's as may be. I'll not sell to a man I don't trust. A horse deserves a good master.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Merideth.", next = "BACK" },
       },
     },
@@ -1549,7 +1549,7 @@ P:NPC {
       },
       choices = {
         { text = "They were wrong. You deserve an apology.", next = "BACK", reply = "I'll not get one from them, so I'll take yours.", fx = { align = { honor = 1 }, affinity = 2 } },
-        { text = "Grudges are poison. Let this one go.", next = "BACK", reply = "Perhaps, but I've earned the right to keep this one. They called me a heretic, after all.", fx = { align = { honor = -1 }, affinity = -1 } },
+        { text = "Grudges are poison. Let this one go.", next = "BACK", reply = "Usually, yes. I've earned the right to keep this one, though. They called me a heretic, after all.", fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1638,7 +1638,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That most of the work is waiting, and that you don't get to choose what comes up on the line. The Silver Hand rode out to save every town in Lordaeron at once, and I think they'd have done better to watch the water longer before they cast." } },
       choices = {
         { text = "Wise words. Better to wait for sure orders than rush in.", next = "BACK", reply = "If I'd ever been a knight, I'd have been that sort. Lindea says I'm patient enough for three of them.", fx = { align = { order = 1 } } },
-        { text = "Waiting costs lives. A knight must act at once.", next = "BACK", reply = "Perhaps, but a fisherman who jerks the line loses the fish. I'll leave the knights to you.", fx = { align = { order = -1 } } },
+        { text = "Waiting costs lives. A knight must act at once.", next = "BACK", reply = "A knight, maybe. A fisherman who jerks the line loses the fish. I'll leave the knights to you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

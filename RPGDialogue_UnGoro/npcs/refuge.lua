@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "I would, though I'm not sure which words fit, because the crater never left us anything to bury. The raptors and the oozes and the things in the tar don't keep graves, so say them over the camps, if you would, and I'll know they've been said." } },
       choices = {
         { text = "I'll say them at each camp, so your people are remembered.", next = "BACK", reply = "That would mean a great deal to me and to the expedition. Say their names, if you can find them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The crater keeps its dead. Words won't call them back.", next = "BACK", reply = "Maybe not, but they might bring us some peace. I'd like to say goodbye properly, all the same.", fx = { align = { light = -1 } } },
+        { text = "The crater keeps its dead. Words won't call them back.", next = "BACK", reply = "They might bring us some peace. Still, I'd like to say goodbye properly.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -335,7 +335,7 @@ P:NPC {
       },
       choices = {
         { text = "It'll come back in time, Linken. Give it a chance.", next = "BACK", reply = "I hope so, friend, though patience is a hard thing with a hole in your head. Thank you all the same.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Some memories are better left buried. Trust me.", next = "BACK", reply = "Perhaps, and I've wondered that myself. But I'd still like to know what I've forgotten.", fx = { align = { light = -1 } } },
+        { text = "Some memories are better left buried. Trust me.", next = "BACK", reply = "I've wondered that myself. But I'd still like to know what I've forgotten.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -611,7 +611,7 @@ P:NPC {
       },
       choices = {
         { text = "That's fair. I'll keep my distance.", next = "BACK", reply = "The crystals and I both appreciate it, friend. One singed eyebrow is enough.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fear won't take your research far, Collie.", next = "BACK", reply = "Maybe not, but it's kept my other eyebrow. I'll take caution over glory.", fx = { align = { light = -1 } } },
+        { text = "Fear won't take your research far, Collie.", next = "BACK", reply = "It's kept my other eyebrow, though. I'll take caution over glory.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -776,7 +776,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Probably, and I've told Williden so, but he says we've come too far and spent too much to turn back now. Every time I hear a devilsaur stomping through the jungle, I think he's wrong, and I think we should cut our losses." } },
+      lines = { { id = "dq_default", text = "Strange and then some. I've told Williden so, but he says we've come too far and spent too much to turn back now. Every time I hear a devilsaur stomping through the jungle, I think he's wrong, and I think we should cut our losses." } },
       choices = {
         { text = "You came to finish the work. Stay the course.", next = "BACK", reply = "I'll try, but it's hard when the work keeps eating people. Williden says the same, though he sounds surer.", fx = { align = { order = 1 } } },
         { text = "Turn back. No crystal is worth your lives.", next = "BACK", reply = "Oh, I've told Williden that a dozen times, and he only pats my hand and goes back to his maps. Perhaps he'll hear it from you.", fx = { align = { order = -1 } } },

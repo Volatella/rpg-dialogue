@@ -83,7 +83,7 @@ P:Views { topic = "alterac", views = {
     { id = "b", text = "Hard words, though I've heard harder ones in Southshore. Folk there remember the Horde coming through those passes." },
   } },
   { id = "pity", text = "The farmers there never chose Perenolde, but they paid for him anyway.", fx = { opinion = { alterac = "pity" }, trait = { kind = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "They did, and then the ogres came down out of the mountains into whatever was left, as though one ruin weren't enough for anybody.", fx = { affinity = 1 } },
+    { id = "a", text = "Then the ogres came down out of the mountains into whatever was left, as though one ruin weren't enough for anybody.", fx = { affinity = 1 } },
     { id = "b", text = "That's the way of kingdoms, I'm afraid. The crown makes the choice and the commoners carry the bill." },
   } },
   { id = "loot", text = "Ruined castles keep old treasure, and nobody's left to mind it.", fx = { opinion = { alterac = "profit" }, trait = { greedy = 1 }, align = { honor = -1 } }, replies = {
@@ -95,7 +95,7 @@ P:Views { topic = "alterac", views = {
 P:Views { topic = "silver_hand", views = {
   { id = "forsaken", when = { race = "Scourge" }, text = "Some of them rose beside me. Their Light didn't save them either.", fx = { opinion = { silver_hand = "scorn" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "No, it didn't, and those that rose hate it worse than any of us. I once heard a former priest curse it for an hour without repeating himself." },
-    { id = "b", text = "A cold thing to say, though you've earned the right to say it. I'd keep it from the Crusade's ears, all the same." },
+    { id = "b", text = "A cold thing to say, though you've earned the right to say it. Even so, I'd keep it from the Crusade's ears." },
   } },
   { id = "horde", when = { faction = "Horde" }, text = "Their hammers broke plenty of orc skulls. I won't mourn their order.", fx = { opinion = { silver_hand = "hate" }, trait = { stern = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "Nor will I, though they were fair foes in the Second War, and fair foes are rarer than friends." },
@@ -214,7 +214,7 @@ P:Views { topic = "malfurion", views = {
     { id = "b", text = "So the druids of Moonglade say. I only hope the Dream gives him back when the world needs him." },
   } },
   { id = "horde", when = { faction = "Horde" }, text = "He stood with Thrall at Hyjal. The elf has that much to his credit.", fx = { opinion = { malfurion = "respect" }, trait = { honest = 1 }, align = { honor = 1 } }, replies = {
-    { id = "a", text = "He did, and the Warchief speaks of it with respect. Pity his people forgot that alliance so quickly.", fx = { affinity = 1 } },
+    { id = "a", text = "The Warchief speaks of it with respect. Pity his people forgot that alliance so quickly.", fx = { affinity = 1 } },
     { id = "b", text = "Fair words, and rare ones. The elves in Ashenvale won't return them, though, so don't wait for thanks." },
   } },
   { id = "admire", text = "He's turned back the Legion twice, and that deserves remembering.", fx = { opinion = { malfurion = "admire" }, trait = { kind = 1 }, align = { light = 1 } }, replies = {
@@ -222,7 +222,7 @@ P:Views { topic = "malfurion", views = {
     { id = "b", text = "Twice in ten thousand years, and he slept through most of the rest. Still, twice is more than any of us will manage." },
   } },
   { id = "absent", text = "A leader who sleeps for years isn't leading anyone.", fx = { opinion = { malfurion = "doubt" }, trait = { skeptical = 1 }, align = { order = 1 } }, replies = {
-    { id = "a", text = "Tyrande leads in his stead, and she does it well. I'd not say that to a Sentinel's face, all the same.", fx = { affinity = -1 } },
+    { id = "a", text = "Tyrande leads in his stead, and she does it well. I'd not say that to a Sentinel's face, though.", fx = { affinity = -1 } },
     { id = "b", text = "There's some truth in it, though the druids say the Dream needs him more than we do. I hope they're right." },
   } },
   { id = "pity", text = "Tyrande still waits for him. I pity her more than him.", fx = { opinion = { malfurion = "pity" }, trait = { kind = 1 } }, replies = {
@@ -242,7 +242,7 @@ P:Views { topic = "sisterhood_of_elune", views = {
   } },
   { id = "doubt", text = "Prayers to the moon won't stop a blade.", fx = { opinion = { sisterhood_of_elune = "doubt" }, trait = { skeptical = 1 }, align = { light = -1 } }, replies = {
     { id = "a", text = "The priestesses carry glaives too, {class}, and they've stopped plenty of blades with them. They don't only pray.", fx = { affinity = -1 } },
-    { id = "b", text = "Maybe not, but they'll mend the hole the blade leaves, and you'll be glad of it then." },
+    { id = "b", text = "Perhaps. Still, they'll mend the hole the blade leaves, and you'll be glad of it then." },
   } },
   { id = "fight", text = "Healers who can also fight are a sisterhood worth keeping close.", fx = { opinion = { sisterhood_of_elune = "admire" }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "It is. Tyrande rode into the War of the Ancients at the head of them, and they've never forgotten how." },
@@ -464,12 +464,12 @@ P:Views { topic = "blackrock_depths", views = {
 
 P:Views { topic = "windsor", views = {
   { id = "horde", when = { faction = "Horde" }, text = "A human marshal in Dark Iron chains is no problem of mine.", fx = { opinion = { windsor = "indifferent" }, trait = { practical = 1 } }, replies = {
-    { id = "a", text = "Maybe not, but the Dark Irons who took him are everybody's problem. They'd chain you just as gladly." },
+    { id = "a", text = "Not yours, maybe. The Dark Irons who took him are everybody's problem. They'd chain you just as gladly." },
     { id = "b", text = "As you like. Still, a man who rides into the Steppes with so few is worth hearing about, whatever his colours." },
   } },
   { id = "admire", text = "A marshal who rode into the Steppes himself has real courage.", fx = { opinion = { windsor = "admire" }, trait = { brave = 1 }, align = { honor = 1 } }, replies = {
     { id = "a", text = "It does. He didn't send men where he wouldn't go himself, and that's rarer than it should be among marshals.", fx = { affinity = 1 } },
-    { id = "b", text = "Courage, aye, and maybe a little too much of it. The Dark Irons were waiting for him all the same." },
+    { id = "b", text = "Courage, aye, and maybe a little too much of it. The Dark Irons were waiting for him either way." },
   } },
   { id = "rescue", text = "If he's still alive, somebody should go and fetch him back.", fx = { opinion = { windsor = "rescue" }, trait = { kind = 1 }, align = { honor = 1 } }, replies = {
     { id = "a", when = { faction = "Alliance" }, text = "Somebody should, and Marshal Maxwell would give his eyeteeth to be that somebody. He just hasn't the soldiers to spare.", fx = { affinity = 1 } },

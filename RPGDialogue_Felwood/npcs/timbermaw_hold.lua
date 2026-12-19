@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "It was mercy. You spared the cousin you once knew.", next = "BACK", reply = "Gorn hopes so, and Gorn is glad you think it. Some nights the hoping is all Gorn has.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "It was foolish. He's surely killed others since.", next = "BACK", reply = "Perhaps, and Gorn thinks of that too, and it weighs heavy. But Gorn could not do otherwise, not with that face.", fx = { align = { light = -1 } } },
+        { text = "It was foolish. He's surely killed others since.", next = "BACK", reply = "Gorn thinks of that too, and it weighs heavy. But Gorn could not do otherwise, not with that face.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "Then burn every totem you can find.", next = "BACK", reply = "Burning feels like the right answer, I know, but the ash still carries what was in it. Burn them if you must, {class}, but bury the ash deep.", fx = { align = { order = -1 } } },
-        { text = "Study them first. You can't unlearn what you don't understand.", next = "BACK", reply = "Yes, and that's what the elders won't hear from me. Leave them a mystery and we'll be making them again in a hundred years.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Study them first. You can't unlearn what you don't understand.", next = "BACK", reply = "That's what the elders won't hear from me. Leave them a mystery and we'll be making them again in a hundred years.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -412,7 +412,7 @@ P:NPC {
     xsham = {
       big = true,
       lines = {
-        { id = "xs_default", text = "I can, and so can you, I'd wager, like a cold draught from a door that ought to be shut. Hold one too long and it starts to feel like your own idea to keep holding it, so I wear gloves." },
+        { id = "xs_default", text = "Like a splinter. So can you, I'd wager, like a cold draught from a door that ought to be shut. Hold one too long and it starts to feel like your own idea to keep holding it, so I wear gloves." },
       },
       choices = {
         { text = "Then the Timbermaw should cleanse them as tradition demands.", next = "BACK", reply = "Tradition is slow, but it holds, and it has never once failed my clan. I'll see it done the old way.", fx = { align = { order = 1 } } },

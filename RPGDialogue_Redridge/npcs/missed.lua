@@ -180,7 +180,7 @@ P:NPC {
       choices = {
         { text = "I'm a hunter. What's your longest shot?", next = "d6_learn2_g", when = { class = "HUNTER" } },
         { text = "Does the watch train its own archers?", next = "d6_learn2" },
-        { text = "Cold water's a good teacher.", next = "BACK", reply = "It is, and I've not let an arrow fall short since, for fear of fetching it." },
+        { text = "Cold water's a good teacher.", next = "BACK", reply = "The best. I've not let an arrow fall short since, for fear of fetching it." },
       },
     },
     d6_learn2 = {

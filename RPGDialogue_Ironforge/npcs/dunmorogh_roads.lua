@@ -31,7 +31,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If it knows, it's keepin' quiet about it. My rams go uneasy before a raid, stampin' an' pressin' together, an' my granddad always said the beasts hear the mountain first. If ye can hear it too, sit up wi' me one night an' tell me what's out there." } },
       choices = {
-        { text = "I'll sit up with you and keep watch, Rudra.", next = "BACK", reply = "Would ye? I'd be glad o' the company, an' the rams might settle wi' a stranger by the fire, for they've had naught but my grumblin' for a week.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll sit up with you and keep watch, Rudra.", next = "BACK", reply = "Would ye? I'd be glad o' the company, an' the rams might settle wi' a stranger by the fire, for they've had naught but my grumblin' since the last snow.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Rams come and go. The mountain has bigger worries.", next = "BACK", reply = "Maybe it does, but the mountain's no' the one countin' heads at dawn an' comin' up one short, so ye'll forgive me if I worry about the rams.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

@@ -398,7 +398,7 @@ P:NPC {
     },
 
     horde = {
-      lines = { { id = "ho_default", text = "Wind riders from the troll village on the coast, mostly, an' the odd Forsaken poking about the ruins. They keep their distance an' so do we, but I count them all the same." } },
+      lines = { { id = "ho_default", text = "Wind riders from the troll village on the coast, mostly, an' the odd Forsaken poking about the ruins. They keep their distance an' so do we, but I count them, for all that." } },
       choices = {
         { text = "Counting them is wise.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -529,7 +529,7 @@ P:NPC {
     ck_fl_wind = {
       lines = { { id = "ck_fl_wind_l", text = "She lived a long life an' a good one, an' when she grew too old tae fly, she sat on the high ledge an' watched the young ones go. Her granddaughter's in the aviary now, a cheeky thing wi' the same grey feathers, an' I bring her scraps when Talonaxe isnae lookin'." } },
       choices = {
-        { text = "Your secret's safe from Talonaxe with me.", next = "BACK", reply = "Bless ye, dear. He'd scold me for a week.", fx = { affinity = 1 } },
+        { text = "Your secret's safe from Talonaxe with me.", next = "BACK", reply = "Bless ye, dear. He'd scold me till the snows came.", fx = { affinity = 1 } },
         { text = "I'd like to ask about something else.", next = "BACK" },
       },
     },

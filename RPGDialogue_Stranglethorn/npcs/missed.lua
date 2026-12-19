@@ -77,7 +77,7 @@ P:NPC {
       },
     },
     w8_fish2 = {
-      lines = { { id = "w8_fish2_a", text = "Maybe, and maybe one Sunday I'll enter the contest and win it, and then who buys the losers' fish? Nobody, sweetheart, and that's a whole week's margin gone, so the rod stays in the back." } },
+      lines = { { id = "w8_fish2_a", text = "Sure, and maybe one Sunday I'll enter the contest and win it, and then who buys the losers' fish? Nobody, sweetheart, and that's a whole week's margin gone, so the rod stays in the back." } },
       choices = {
         { text = "Spoken like a true goblin.", next = "BACK" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

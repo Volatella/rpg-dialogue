@@ -97,8 +97,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They would, and they'd be right to, for the Legion's creatures burned Ashenvale once and would do it again. I'm kept here among potions while they hold the line, so I fight the only way I can, by teaching you to heal rather than to burn." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They would, and they'd be right to, for creatures like the one at your heel burned Ashenvale once and would do it again. I'm kept here among potions while my sisters hold the line, and I'll still teach you to heal rather than burn, though I'd rather your servant stood where my reagents can't feel it." },
+        { id = "xlock_default", text = "Gladly, and rightly, for the Legion's creatures burned Ashenvale once and would do it again. I'm kept here among potions while they hold the line, so I fight the only way I can, by teaching you to heal rather than to burn." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Gladly, and rightly, for creatures like the one at your heel burned Ashenvale once and would do it again. I'm kept here among potions while my sisters hold the line, and I'll still teach you to heal rather than burn, though I'd rather your servant stood where my reagents can't feel it." },
       },
       choices = {
         { text = "Then teach me to heal. I'll take the lesson.", next = "BACK", reply = "Gladly. Come back tomorrow, and I will show you how a healing draught is made.", fx = { align = { light = 1 } } },
@@ -272,7 +272,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Some do, and they hold them as carefully as a priest holds a relic, while others only ask the price. I sell to both, because a gift between peoples must begin somewhere, even at a market stall." } },
       choices = {
         { text = "Sell only to those who'll treat them with respect.", next = "BACK", reply = "My hope, though I cannot always tell who will. I try.", fx = { align = { order = 1 } } },
-        { text = "Sell to anyone. Respect can be learned afterwards.", next = "BACK", reply = "Perhaps, and I sell to both for that reason. A human who buys a moonstone today may ask me what it means tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Sell to anyone. Respect can be learned afterwards.", next = "BACK", reply = "That is why I sell to both. A human who buys a moonstone today may ask me what it means tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -290,7 +290,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Perhaps, and the Sanctum's mages have offered, but a gift carried by hand means more than one sent through a door in the air. My people value the long road, because the journey is part of the gift." } },
       choices = {
         { text = "The old way has meaning. Carry your gifts by hand.", next = "BACK", reply = "Just so. Every gift I have given in this city came across the sea in my own hands, and I would not dream of sending one through a portal.", fx = { align = { order = 1 } } },
-        { text = "A faster road helps more people. Take the portal.", next = "BACK", reply = "It would, and perhaps one day I will. For now, I carry them by hand.", fx = { align = { order = -1 } } },
+        { text = "A faster road helps more people. Take the portal.", next = "BACK", reply = "Perhaps one day I will. For now, I carry them by hand.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -661,7 +661,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Every month, in black and red, down the stairs under that tavern in a covered basket, and nobody's ever offered to tell me what they make with it. Your {pet} seems awfully interested in the red, though, so perhaps I've just had my answer without asking." },
       },
       choices = {
-        { text = "You'd do well to ask what it's used for.", next = "BACK", reply = "I would, and I'm frightened of the answer. I'll keep not asking.", fx = { align = { light = 1 } } },
+        { text = "You'd do well to ask what it's used for.", next = "BACK", reply = "I'm frightened of the answer. I'll keep not asking.", fx = { align = { light = 1 } } },
         { text = "Not asking is wise. Their business is their own.", next = "BACK", reply = "That's my thinking too. It's quieter that way.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -683,7 +683,7 @@ P:NPC {
       },
       choices = {
         { text = "Good thread for good work. I'll buy the best.", next = "BACK", reply = "Good. You'll find it's worth every copper.", fx = { align = { honor = 1 } } },
-        { text = "The cheapest thread will do. It'll tear anyway.", next = "BACK", reply = "It will, and you'll be back for more. That's good for business, at least.", fx = { align = { honor = -1 } } },
+        { text = "The cheapest thread will do. It'll tear anyway.", next = "BACK", reply = "Ha! You'll be back for more, then. That's good for business, at least.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -691,8 +691,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Elwynn's flax, mostly, and some silk from the south, and the best of it used to come from Dalaran before the war. Now we make do, and the priests mend their robes until they're more patch than cloth." } },
       choices = {
-        { text = "A patched robe can serve as well as a new one.", next = "BACK", reply = "It can, and the priests somehow make their patches look holy. I respect them for it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The Cathedral should spend on new robes, not patches.", next = "BACK", reply = "Perhaps, but the Cathedral has other things to spend on. I'll keep selling them thread.", fx = { align = { light = -1 } } },
+        { text = "A patched robe can serve as well as a new one.", next = "BACK", reply = "The priests somehow make their patches look holy. I respect them for it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The Cathedral should spend on new robes, not patches.", next = "BACK", reply = "The Cathedral has other things to spend on, friend. I'll keep selling them thread.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -840,7 +840,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "It could, because both of them want patience and a steady hand, and I've never met a mage with too much of either. Master Bolero thinks I'm being fanciful, but his best students have always been mages." } },
       choices = {
         { text = "Discipline in one craft carries to another. I'll learn.", next = "BACK", reply = "I hope so too. Come and practise a stitch sometime.", fx = { align = { order = 1 } } },
-        { text = "Spells come from talent, Lawrence, not from stitching.", next = "BACK", reply = "Maybe, but every mage I've met could use a little patience. Stitching teaches it.", fx = { align = { order = -1 } } },
+        { text = "Spells come from talent, Lawrence, not from stitching.", next = "BACK", reply = "Talent, sure. Every mage I've met could use a little patience, though. Stitching teaches it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1021,7 +1021,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "A well-made wand is silent until you call on it, while a cheap one hums all the time because the enchantment's leaking out through the grain. Most of the wands sold on the canal stalls would empty themselves in a month, and the sellers know it." } },
       choices = {
         { text = "Someone should warn buyers about those stalls.", next = "BACK", reply = "Someone should, and I do, but they don't listen. I'll keep trying.", fx = { align = { honor = 1 } } },
-        { text = "Buyers should know better. That's the market.", next = "BACK", reply = "They should, but they don't. I'll keep my wands honest anyway.", fx = { align = { honor = -1 } } },
+        { text = "Buyers should know better. That's the market.", next = "BACK", reply = "Buyers never do. I'll keep my wands honest anyway.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1032,7 +1032,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Shadow pulls inward while most enchantments push outward, and the wood can't bear both at once, and I'd say your servant is pulling on every wand in my case right now. Dalaran's enchanters never cared to solve it, and standing this close to that thing, I'm starting to see their side of it." },
       },
       choices = {
-        { text = "Maybe some magic shouldn't be bottled in a wand.", next = "BACK", reply = "Perhaps not, and maybe Dalaran knew that. I'll leave it unsolved.", fx = { align = { light = 1 } } },
+        { text = "Maybe some magic shouldn't be bottled in a wand.", next = "BACK", reply = "Maybe Dalaran knew that. I'll leave it unsolved.", fx = { align = { light = 1 } } },
         { text = "Then Dalaran missed a chance. Shadow deserves good tools.", next = "BACK", reply = "Maybe it did, but I'll not be the one to try. My hands are too fond of their fingers.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1428,7 +1428,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my words to myself, Wynne. Your apprentice is safe.", next = "BACK", reply = "Much obliged. Thurman's been very jumpy since the last one.", fx = { align = { light = 1 } } },
-        { text = "Your apprentice needs a stronger stomach, frankly.", next = "BACK", reply = "He does, but he's young. Please don't test him.", fx = { align = { light = -1 } } },
+        { text = "Your apprentice needs a stronger stomach, frankly.", next = "BACK", reply = "He's young yet. Please don't test him.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1448,7 +1448,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Once in a while, for a feast or a funeral, and they always look terribly uncomfortable in them. Your {pet} has better manners than my apprentice, I'll say that. At least it hasn't forgotten its sewing kit." },
       },
       choices = {
-        { text = "Even a hunter can dress well when it matters.", next = "BACK", reply = "They can, and they look wonderful, if uncomfortable. I'll make it fit.", fx = { align = { order = 1 } } },
+        { text = "Even a hunter can dress well when it matters.", next = "BACK", reply = "They look wonderful, if uncomfortable. I'll make it fit.", fx = { align = { order = 1 } } },
         { text = "A robe? Never. Leather suits me fine.", next = "BACK", reply = "No need of me, then, and that's quite all right.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

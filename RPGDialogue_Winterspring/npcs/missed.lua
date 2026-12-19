@@ -356,7 +356,7 @@ P:NPC {
       },
       choices = {
         { text = "Do the mothers ever lose cubs on a hunt?", next = "x8_hunt2" },
-        { text = "Watching a cub learn to hunt. That sounds worth the cold.", next = "BACK", reply = "It is, and it gives back far more than the cold takes." },
+        { text = "Watching a cub learn to hunt. That sounds worth the cold.", next = "BACK", reply = "It gives back far more than the cold takes." },
         { text = "Leave the sabers to their hunting. Something else.", next = "BACK" },
       },
     },
@@ -412,7 +412,7 @@ P:NPC {
       lines = { { id = "w9_tell_d", text = "By the rings on the tail, mostly, for no two frostsabers carry the same, and by the way they walk. An old female puts her feet where the snow is hardest, while a young male bounds as if the whole world were there to admire him." } },
       choices = {
         { text = "Do you name them?", next = "w9_tell2" },
-        { text = "Young males sound like young soldiers.", next = "BACK", reply = "They are, and they learn the same way, by falling through thin ice." },
+        { text = "Young males sound like young soldiers.", next = "BACK", reply = "Just like them. They learn the same way, by falling through thin ice." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -561,7 +561,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Sar Browneye, of Thunder Bluff. I came north to see the great white cats that the night elves ride, because a hunter should know every beast the Earth Mother made, even the ones she hid in the snow." } },
       again = {
         { id = "h_again", text = "The fire has stories enough for us both, little one." },
-        { id = "h_again2", text = "Sit a while. The fire is patient, and so am I." },
+        { id = "h_again2", text = "Sit a while. The fire is patient, and an old tauren learns from it." },
       },
       choices = {
         { text = "What have you learned of the frostsabers?", next = "sabers" },
@@ -868,7 +868,7 @@ P:NPC {
     },
     x8_light2 = {
       lines = {
-        { id = "x8_light2_1", text = "Miss it? Friend, I'm from the Twisting Nether, where the closest thing to sunlight is a burning soul. The gorge is dark and foul and quiet, and I find it charming, and I'd thank you not to tell the warlocks I said so." },
+        { id = "x8_light2_1", text = "Miss it? Friend, I'm from the Twisting Nether, where the closest thing to sunlight is a burning soul. The gorge is dark and foul and quiet, and I find it charming, and if the warlocks ask, I said no such thing." },
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Excellent. That'll be one secret, paid in full." },

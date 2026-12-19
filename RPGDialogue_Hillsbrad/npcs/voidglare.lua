@@ -249,7 +249,7 @@ P:NPC {
       },
       choices = {
         { text = "Clean, or empty?", next = "d2_where3" },
-        { text = "Voidglare has a way with words.", next = "BACK", reply = "He has, and I write most of them down, whether I agree with them or not." },
+        { text = "Voidglare has a way with words.", next = "BACK", reply = "A way with too many of them. I write most of them down, whether I agree with them or not." },
       },
     },
     d2_where3 = {

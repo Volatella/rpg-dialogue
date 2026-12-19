@@ -238,7 +238,7 @@ P:NPC {
     },
     farley_quiet = {
       lines = {
-        { id = "fq_default", text = "He does, when someone's crying into their ale. Then he sits down, goes quiet and listens as long as it takes, and that's when I like him best, though don't tell him I said so." },
+        { id = "fq_default", text = "He does, when someone's crying into their ale. Then he sits down, goes quiet and listens as long as it takes, and that's when I like him best, though he's never to hear that from me." },
       },
       choices = { { text = "Your secret's safe.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } } },
     },

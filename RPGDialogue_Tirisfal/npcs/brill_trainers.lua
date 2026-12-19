@@ -237,7 +237,7 @@ P:NPC {
   start = "hello",
   nodes = {
     pupils = {
-      lines = { { id = "pu_default", text = "They have, and I point to each one with pride. That long scorch is a girl from Deathknell who had never held a flame before, and the round one is a clerk who sneezed halfway through the incantation, and both of them are in the Undercity now, doing well." } },
+      lines = { { id = "pu_default", text = "I point to each one with pride. That long scorch is a girl from Deathknell who had never held a flame before, and the round one is a clerk who sneezed halfway through the incantation, and both of them are in the Undercity now, doing well." } },
       choices = {
         { text = "A mage should never use his art to cheat the unlearned.", next = "BACK", reply = "No, that's how Dalaran's lot behaved, and look where their wisdom got Lordaeron. You're better than them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Magic is power. Use it to take what the weak can't keep.", next = "BACK", reply = "That's a Kirin Tor archmage talking, and I mean that as an insult. Get out of my sight for a while.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -329,7 +329,7 @@ P:NPC {
       },
     },
     m_nova = {
-      lines = { { id = "mn_default", text = "It did, and well it should; it's the best spell in the book for a mage caught too close, which in the Scarlet fields is every mage. Freeze them, step back three paces, and decide what they deserve while they're still deciding whether to pray." } },
+      lines = { { id = "mn_default", text = "Of course it did; it's the best spell in the book for a mage caught too close, which in the Scarlet fields is every mage. Freeze them, step back three paces, and decide what they deserve while they're still deciding whether to pray." } },
       choices = {
         { text = "I'll freeze them and let them flee, if they will.", next = "m_road", reply = "Generous. They won't flee, mostly, but it's nice to offer.", fx = { align = { light = 1 } } },
         { text = "Frozen men don't flee. I finish them.", next = "m_road", reply = "Efficient. Rupert would approve, and I'm not sure that's a compliment.", fx = { align = { light = -1 } } },
@@ -385,7 +385,7 @@ P:NPC {
     },
     dalaran_stance = {
       big = true,
-      lines = { { id = "ds_default", text = "They did, and the demons laid their city low, and I'm not cruel enough to cheer it. But they had the knowledge to see it coming and the pride not to, and pride is a sin I'm qualified to recognise." } },
+      lines = { { id = "ds_default", text = "Suffered, yes. The demons laid their city low, and I'm not cruel enough to cheer it. But they had the knowledge to see it coming and the pride not to, and pride is a sin I'm qualified to recognise." } },
       choices = {
         { text = "Dalaran's pride doomed Lordaeron. They earned it.", next = "BACK", reply = "Earned it, perhaps, though I'd not say so over their graves. Whatever they deserved, Lordaeron paid the bill for them, and we're still paying it.", fx = { align = { honor = -1 } } },
         { text = "Hindsight is cheap. They did what they could.", next = "BACK", reply = "Hindsight's all the dead have left, and I find it very cheap indeed. Still, you're more generous than I am, and perhaps that's a virtue worth keeping.", fx = { align = { honor = 1 } } },
@@ -494,7 +494,7 @@ P:NPC {
         { id = "fx_high", when = { minLevel = 20 }, text = "Very little, at this point, and I don't say that often. You still check your purse after a job, though, with a little pat, and a watchman who knows the habit can pick you out of a crowd by it." },
       },
       choices = {
-        { text = "I'll practise on Renee's patrons.", next = "BACK", reply = "Practise looking, not taking. Guests of the inn are under the magistrate's eye, and so am I." },
+        { text = "I'll practise on Renee's patrons.", next = "BACK", reply = "Practise looking, not taking. Guests of the inn are under the magistrate's eye, and under mine." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -585,7 +585,7 @@ P:NPC {
   nodes = {
     w3_florence = {
       lines = {
-        { id = "w3_florence_1", text = "She does, and she sends me her best pupils once she's taught them not to tear up the roots, so I never have to. We swap seeds by the courier cart, and she complains that my marigolds won't grow in her soil, and I tell her that's because she's too stern with them." },
+        { id = "w3_florence_1", text = "Florence sends me her best pupils once she's taught them not to tear up the roots, so I never have to. We swap seeds by the courier cart, and she complains that my marigolds won't grow in her soil, and I tell her that's because she's too stern with them." },
       },
       choices = {
         { text = "Do marigolds mind a stern gardener?", next = "w3_stern" },
@@ -683,7 +683,7 @@ P:NPC {
     },
     apoth_stance = {
       big = true,
-      lines = { { id = "as_default", text = "Perhaps, but I'm one woman with a basket, and they're the Royal Apothecary Society. I'll grow what grows, and leave the questions to someone with more to lose than I have." } },
+      lines = { { id = "as_default", text = "Maybe I should. But I'm one woman with a basket, and they're the Royal Apothecary Society. I'll grow what grows, and leave the questions to someone with more to lose than I have." } },
       choices = {
         { text = "Knowledge is never wasted. Ask them.", next = "BACK", reply = "You ask them, and do let me know what they say. I'll be here with my basket, growing whatever they'll pay for.", fx = { align = { order = -1 } } },
         { text = "Wise of you. Leave the Society to its work.", next = "BACK", reply = "It's the only sensible thing to do, if you ask me, and nobody ever does. The Society has its work and I have my garden, and we leave each other well alone.", fx = { affinity = 1, align = { order = 1 } } },

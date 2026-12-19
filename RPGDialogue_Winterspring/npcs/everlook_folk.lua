@@ -290,7 +290,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Chillwind horns, which Tinkee wants for her work in the Burning Steppes, and I don't ask what for, because the answer would only make me nervous. They have to be uncracked, mind, which means someone has to take them off live chimaeras very carefully." } },
       choices = {
         { text = "Better not to ask, when the coin is good.", next = "BACK", reply = "Exactly, and that's how I sleep at night, mostly. Ask too many questions in this trade and you start dreaming of what the answers are.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "You ought to know what your work is used for.", next = "BACK", reply = "Perhaps, but Tinkee pays on time, and knowing never made anything safer. I'll ask when the order's done, maybe.", fx = { align = { order = 1 } } },
+        { text = "You ought to know what your work is used for.", next = "BACK", reply = "Probably. Tinkee pays on time, though, and knowing never made anything safer. I'll ask when the order's done, maybe.", fx = { align = { order = 1 } } },
         { text = "I'll keep my spells away from the bench.", next = "BACK" },
       },
     },
@@ -824,7 +824,7 @@ P:NPC {
       },
       choices = {
         { text = "Your kin made a bad bargain. I'll make better ones.", next = "BACK", reply = "Every warlock says that, and every one of them is wrong, eventually. My people were proud too, before the fire swallowed them.", fx = { align = { light = -1 } } },
-        { text = "You chose rightly. No power is worth those chains.", next = "BACK", reply = "We did, and it cost us everything but the hammer. I'd sooner freeze up here with an honest anvil than sweat down there with Ragnaros breathing on my neck.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You chose rightly. No power is worth those chains.", next = "BACK", reply = "It cost us everything but the hammer. I'd sooner freeze up here with an honest anvil than sweat down there with Ragnaros breathing on my neck.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll leave you to your forge.", next = "BACK" },
       },
     },
@@ -926,7 +926,7 @@ P:NPC {
       },
     },
     brotherhood_escape = {
-      lines = { { id = "be_default", text = "It was not, and many who tried are still down there, burned or worse. We made what freed us with our own hands, and that is why our work is the best you'll find above the ground." } },
+      lines = { { id = "be_default", text = "Easy? Many who tried are still down there, burned or worse. We made what freed us with our own hands, and that is why our work is the best you'll find above the ground." } },
       choices = {
         { text = "Freedom earned by your own hands. I respect that.", next = "BACK", reply = "Respect is easy to say and hard to earn, but I'll take it from you, this once. Our freedom cost more than you can know.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Your clan served the fire willingly once.", next = "BACK", reply = "Willingly, aye, and in fear, which is a worse kind of willing. Those of us who woke to it left, and the others are still down there.", fx = { affinity = -2, align = { order = 1 } } },
@@ -1506,7 +1506,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I trust them to keep their bargains and nothing more, and the Steamwheedle Cartel sells to the Horde as gladly as to us. A quiet ear among their traders would hear more than I can, but that is the Sentinels' business, and not mine." } },
       choices = {
-        { text = "The Cartel keeps the peace. I don't need more.", next = "BACK", reply = "Perhaps not, and I'll not ask more of you. The Cartel's peace is thin, but it has held for three winters now.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Cartel keeps the peace. I don't need more.", next = "BACK", reply = "Fair enough. I'll not ask more of you. The Cartel's peace is thin, but it has held for three winters now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd happily lighten a goblin's purse for the Alliance.", next = "BACK", reply = "I didn't say that, and I'd rather not hear it said near the roost. The Bruisers have very good ears.", fx = { align = { order = -1 } } },
         { text = "I'll keep my ears open.", next = "BACK" },
       },
@@ -1525,7 +1525,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "None but the inn's hearth, where the traders mostly pray for good weather and better prices. I say my evening words to Elune out by the roost, and the hippogryphs listen better than the goblins would." } },
       choices = {
         { text = "Faith needs no walls. The open sky is shrine enough.", next = "BACK", reply = "The stars over Winterspring are as fine as any temple ceiling. Elune hears us best out here, I think.", fx = { align = { order = -1 } } },
-        { text = "Faith needs a proper home. Everlook should have a shrine.", next = "BACK", reply = "Perhaps, but the goblins would charge rent on it. Elune doesn't mind the roost, and neither do I.", fx = { align = { order = 1 } } },
+        { text = "Faith needs a proper home. Everlook should have a shrine.", next = "BACK", reply = "Perhaps, but the goblins would charge rent on it. Elune doesn't mind the roost, and I've grown fond of it myself.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1554,7 +1554,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else you wish to know? Ask; Elune has granted me patience enough for the cold." },
-        { id = "h_again2", text = "The birds are patient, and so am I." },
+        { id = "h_again2", text = "The birds are patient, and I've had years to learn it from them." },
       },
       choices = {
         { text = "Can Felwood still be saved, Maethrya?", next = "druid_q", when = { class = "DRUID" } },

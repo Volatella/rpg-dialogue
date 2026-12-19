@@ -749,7 +749,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Never, and I'd pay to see it, because dwarves sink like anvils and every sailor knows it. Still, if the sea spirits listen to you, I'd give you the wheel for a day." } },
+      lines = { { id = "xdsham_default", text = "Room for a dwarf? Ha, I'd pay to see it, because dwarves sink like anvils and every sailor knows it. Still, if the sea spirits listen to you, I'd give you the wheel for a day." } },
       choices = {
         { text = "I'd take the wheel, Fleet Master, and treat the sea fairly.", next = "BACK", reply = "Ha! A dwarf at the wheel, fair to the sea? Friend, I'd sign you on just to see the waves try to drown you. The Earth Mother loves a stubborn sailor.", fx = { align = { honor = 1 } } },
         { text = "I'd take the wheel and steer us to a fat prize.", next = "BACK", reply = "Ha, ha! That's the spirit, friend, though a fat prize sinks a little ship. Steer straight and we'll split the plunder at the pier.", fx = { align = { honor = -1 } } },
@@ -768,7 +768,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Now and then, when we run down the coast to Jaguero Isle and want fresh meat that didn't come out of a barrel. A good hunter can drop a Bloodsail lookout from his crow's nest at a hundred paces, too, and I'll not pretend I've never been glad of it." },
+        { id = "xhuntcl_default", text = "Now and then, when we run down the coast to Jaguero Isle and want fresh meat that didn't come out of a barrel. A good hunter can drop a Bloodsail lookout from his crow's nest at a hundred paces, too, and I'll not pretend it's never come in handy." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Now and then, when we run down to Jaguero Isle and want fresh meat that didn't come out of a barrel. A good hunter can drop a Bloodsail lookout from his crow's nest at a hundred paces, too. Mind, if {pet} comes aboard, it'll want to fight the ship's cat, and the ship's cat has never lost." },
       },
       choices = {
@@ -1177,7 +1177,7 @@ P:NPC {
     },
     r_code = {
       lines = {
-        { id = "rc_default", text = "We do, and it's short enough to remember drunk: share the prize fairly, follow your captain's signal, never strike a colour you've sworn to, and never harm a ship that's paid the Baron's toll. The Bloodsail have a code too, I'm told, but it's written on the back of a menu." },
+        { id = "rc_default", text = "Course we do, and it's short enough to remember drunk: share the prize fairly, follow your captain's signal, never strike a colour you've sworn to, and never harm a ship that's paid the Baron's toll. The Bloodsail have a code too, I'm told, but it's written on the back of a menu." },
       },
       choices = {
         { text = "What happens to a Raider who breaks it?", next = "r_code_break" },
@@ -1991,7 +1991,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who it is, my favourite player! Pull up a crate; you don't owe me a thing, and I'd like to keep it that way." },
+    { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Look who it is, my favourite player! Pull up a crate; you don't owe me a thing, and long may that last." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. Pull up a crate if you like, but don't expect a friendly game, because I'm not in a friendly mood." },
     { id = "g_crate", text = "Pull up a crate, then. Are you any good at knucklebones? It doesn't matter much, since I'm better." },
     { id = "g_back", when = { metBefore = true }, text = "Look who it is! You don't owe me a thing, not yet anyway." },
@@ -2043,7 +2043,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "A debt doesn't die with the man, and I've never seen a ghost pay one off, so they can trouble me all they like. If your ancestors want to collect on me, tell them to take a number like everybody else." } },
       choices = {
         { text = "Their spirits deserve rest, MacKinley. Let the dead debts go.", next = "BACK", reply = "Rest they can have, friend, once their accounts are square. I'm not unreasonable, just thorough.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A debt's a debt, living or dead. I respect that.", next = "BACK", reply = "A sensible shaman, and a rare one! Debts outlive us all, friend, and I like it that way.", fx = { align = { light = -1 } } },
+        { text = "A debt's a debt, living or dead. I respect that.", next = "BACK", reply = "A sensible shaman, and a rare one! Debts outlive us all, friend, and that's good for business.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2090,7 +2090,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I trust a paladin's word because your lot feel guilty when you break it, and guilt collects better than any Bruiser. A pirate's word is only good until the tide turns, and I've a book full of pirates to prove it, most of them sleeping on the sea floor now." } },
       choices = {
-        { text = "A debt fairly made should be paid, MacKinley.", next = "BACK", reply = "It should, and I'm glad a paladin thinks so. Guilt and coin, both collected in full.", fx = { align = { order = 1 } } },
+        { text = "A debt fairly made should be paid, MacKinley.", next = "BACK", reply = "Hear, hear. I'm glad a paladin thinks so. Guilt and coin, both collected in full.", fx = { align = { order = 1 } } },
         { text = "Debts owed to a man like you aren't worth honoring.", next = "BACK", reply = "Careful, that's a dangerous thing to say to a man with a long memory, paladin. I'll not lend to ye, then, and we'll both sleep easy.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2573,7 +2573,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Oh, everything, sooner or later, because rum loosens the tongue and nobody remembers I'm listening. I've heard of ships sunk on purpose and cargo gone missing and men who went over the side with a little help, and I keep every word to myself, which is the only reason I'm still pouring, pal." } },
       choices = {
-        { text = "Men who drowned others should answer for it.", next = "BACK", reply = "They should, and maybe one day they will. But not in my tavern, and not by my word.", fx = { align = { honor = 1 } } },
+        { text = "Men who drowned others should answer for it.", next = "BACK", reply = "Maybe one day they will. But not in my tavern, and not by my word.", fx = { align = { honor = 1 } } },
         { text = "Keep the secrets. Silence keeps an innkeeper breathing.", next = "BACK", reply = "Keeps the tavern open too, friend. Secrets are the house wine in Booty Bay.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2934,7 +2934,7 @@ P:NPC {
       lines = { { id = "pw_default", text = "Sprogger asked me that once, and I said no, because I wasn't ready. Say them now, but not too long, and I'll stand at the back where nobody can see my face." } },
       choices = {
         { text = "I'll keep it short.", next = "BACK", reply = "Short is good, priest, because I'm not sure I can stand a long one. Say it for the crews, not for me.", fx = { affinity = 3, align = { light = 2 }, trait = { kind = 1 } } },
-        { text = "Words won't help them now, Smotts.", next = "BACK", reply = "Maybe not, but they'd help me, and I'm the one still here. I'll ask Sprogger again some other day.", fx = { align = { light = -1 } } },
+        { text = "Words won't help them now, Smotts.", next = "BACK", reply = "They'd help me, though, and I'm the one still here. I'll ask Sprogger again some other day.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -3511,7 +3511,7 @@ P:NPC {
     },
     c_fin_soup = {
       lines = {
-        { id = "cfs_default", text = "Every night after watch, with whatever's left in the galley pot and the news off the piers. Don't tell him I said so, because he thinks it's the cook's idea, and I'd like to keep it that way." },
+        { id = "cfs_default", text = "Every night after watch, with whatever's left in the galley pot and the news off the piers. Don't tell him I said so, because he thinks it's the cook's idea, and I'd sooner he went on thinking it." },
       },
       choices = { { text = "Your secret's safe, Crazz.", next = "BACK", fx = { affinity = 2 } } },
     },
@@ -3556,7 +3556,7 @@ P:NPC {
     },
     c_human = {
       lines = {
-        { id = "chu_default", text = "They would, and then they'd hire us to see them round the Cape, because the Bloodsail don't care what flag you call yourself. I've met Stormwind sailors in Skindle's who swear at us all evening and buy our rum all night." },
+        { id = "chu_default", text = "Course they would. Then they'd hire us to see them round the Cape, because the Bloodsail don't care what flag you call yourself. I've met Stormwind sailors in Skindle's who swear at us all evening and buy our rum all night." },
       },
       choices = { { text = "That sounds like Stormwind sailors.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -4403,7 +4403,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He talks about it at night, after the rum, and in the morning he pretends he never said it. Now you've brought that thing right up to my galley door, smelling of sulphur and watching me like I'm on the menu, so I'll ask you plainly to take it and leave him be." },
       },
       choices = {
-        { text = "I'll leave him be. He deserves peace.", next = "BACK", reply = "He does, and so do I. I'll keep him from making a deal he'll regret.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll leave him be. He deserves peace.", next = "BACK", reply = "So do I, come to that. I'll keep him from making a deal he'll regret.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If he wants a demon, that's his choice.", next = "BACK", reply = "His choice, maybe, but I'll not let him make it without telling him what I think. Somebody has to.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -4585,7 +4585,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Not that I've found, since the mages I've asked tell me their magic is for burning and freezing, not for curing. I asked one to freeze the fever out of me, and she just laughed and handed me a cold cloth, which I'll admit helped a little, and she still billed me for the cloth." } },
       choices = {
-        { text = "She was right. A cold cloth is better than a frost bolt.", next = "BACK", reply = "She was, and I hate admitting it. A cold cloth and a lot of complaining, that's my cure for now.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "She was right. A cold cloth is better than a frost bolt.", next = "BACK", reply = "I hate admitting it, but she was. A cold cloth and a lot of complaining, that's my cure for now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let me try a frost bolt. It might just work.", next = "BACK", reply = "A frost bolt? Buddy, I'm desperate, but I'm not that desperate. Maybe a small one.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -4820,7 +4820,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I keep a close eye on anything new, and you're new, which means unpriced. The Horde captains will have opinions about a dwarf with totems, so mind how you stand near their ships." } },
       choices = {
         { text = "I'll keep the peace on your wharf, Lozgil.", next = "BACK", reply = "Glad to hear it, friend, and I'll price you as peaceful. The Horde captains can keep their grumbling to the far end of the pier.", fx = { align = { order = 1 } } },
-        { text = "The Horde captains can keep their opinions to themselves.", next = "BACK", reply = "They can, but they won't, and I have to listen to it. Do me a favor and stay on the friendly side of the wharf.", fx = { align = { order = -1 } } },
+        { text = "The Horde captains can keep their opinions to themselves.", next = "BACK", reply = "They won't, though, and I have to listen to it. Do me a favor and stay on the friendly side of the wharf.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -4938,7 +4938,7 @@ P:NPC {
           text = "The Cartel likes to know who it's investing in, friend. Show me you're worth the gold, and the gold will find you, with a little paperwork attached." },
         { id = "h_watch", when = { metBefore = true },
           text = "Saw a sailor slip a letter to a fishmonger this morning, and fishmongers don't read, and they certainly don't pay for letters. I've made a note of it." },
-        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. I've already put you on a list, friend, and it's not the bad list yet, so let's keep it that way." },
+        { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue. I've already put you on a list, friend, and it's not the bad list yet, so let's not give me a reason to move you." },
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I'll be noting your companion on the manifest, since anything that walks off a boat in Booty Bay gets counted, demon or not." },
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "With that blade, you go on the list of people I'd want beside me if the Bloodsail ever land at the docks, which is a short list and a well-paid one, so try to stay on it." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "I'll need to see whatever's on that lead before it gets on any boat, because the last hunter's beast ate a crate of bananas and bit a ship's captain, and guess who got the invoice." },

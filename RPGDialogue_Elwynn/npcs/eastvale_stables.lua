@@ -44,7 +44,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Some do, and those I don't sell to mages, because a horse that's frightened of its rider is a danger to everyone on the road. The steady ones are worth more, and they've earned it, so don't haggle." } },
+      lines = { { id = "xmage_default", text = "A few, aye. Those I don't sell to mages, because a horse that's frightened of its rider is a danger to everyone on the road. The steady ones are worth more, and they've earned it, so don't haggle." } },
       choices = {
         { text = "I'll take a steady one and treat it well.", next = "BACK", reply = "I've one in mind that'll suit you. She's slept through a thunderstorm.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A horse should get used to its rider, not the reverse.", next = "BACK", reply = "Riders get thrown that way, and horses get blamed for it. I'll pick the horse, and you'll learn to be steady.", fx = { align = { honor = -1 } } },
@@ -115,7 +115,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Fewer than they used to, since the Silver Hand broke and the knights stopped coming south for mounts. I keep the old warhorse line going anyway, because one day someone will want a horse that doesn't flinch at a charge, and I'd like to be ready." } },
       choices = {
-        { text = "Keep the old line, Katie. Some things are worth keeping faith with.", next = "BACK", reply = "I will, and gladly, for as long as I've breath. Someone will come for them one day.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Keep the old line, Katie. Some things are worth keeping faith with.", next = "BACK", reply = "Gladly, for as long as I've breath. Someone will come for them one day.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The old knights are gone. Breed for the market instead.", next = "BACK", reply = "The market doesn't need a horse that stands its ground, not yet. I'll keep the line anyway, and we'll see who's right.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -232,7 +232,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "I can teach you to ride well, which is quieter than riding badly, but a horse is a horse and it'll whinny when it pleases. If you need to slip away from someone, get off, tie it somewhere dry and walk, and come back for it after." } },
       choices = {
-        { text = "Sound advice. The horse comes first.", next = "BACK", reply = "Always, and you'll get on fine with my horses. Come for your first lesson when you're ready.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Sound advice. The horse comes first.", next = "BACK", reply = "Always. Remember that and you'll get on fine with my horses. Come for your first lesson when you're ready.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Or I'll leave it behind if I'm being chased.", next = "BACK", reply = "And walk home, I suppose, and I'll be the one who has to fetch it. Tie it up, at least.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Randal?", next = "BACK" },
       },
@@ -284,7 +284,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd rather ride an honest horse than anything out of the dark.", next = "BACK", reply = "An honest horse will serve you better than anything that bites. Come for a lesson.", fx = { align = { light = 1 } } },
-        { text = "My other mounts never tire. Your horses can't say that.", next = "BACK", reply = "Maybe not, but they don't bite either, and they don't need feeding with souls. I'll keep my horses.", fx = { align = { light = -1 } } },
+        { text = "My other mounts never tire. Your horses can't say that.", next = "BACK", reply = "True enough. Mine don't bite either, and they don't need feeding with souls. I'll keep my horses.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

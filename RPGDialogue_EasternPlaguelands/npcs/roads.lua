@@ -55,7 +55,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Whether the spirits of Darrowshire are at peace, I think, because that's what he'd want to know above everything else. He held that town to the last, and I lived, so if you ever hear anything from the earth there, I'd be grateful if you told me, even if it's hard." } },
       choices = {
         { text = "The dead deserve peace. I'll help them find it.", next = "BACK", reply = "Thank you. If you find it for them, I think I'll find a little for myself.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The dead are past helping, Carlin. Look to the living.", next = "BACK", reply = "Perhaps, but I can't stop hoping, and Joseph never could either.", fx = { align = { light = -1 } } },
+        { text = "The dead are past helping, Carlin. Look to the living.", next = "BACK", reply = "I can't stop hoping, and Joseph never could either.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Carlin.", next = "BACK" },
       },
     },
@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "It wasn't your fault, Carlin. Nobody listens to dogs.", next = "BACK", reply = "Nobody did, and that's the worst of it. Those hounds howled themselves hoarse in the barn while we told each other it was nothing. Thank you, all the same.", fx = { align = { light = 1 } } },
-        { text = "Someone should have listened. Darrowshire paid for that.", next = "BACK", reply = "It did, and I've paid my share every night since. Listen to your beast, {class}.", fx = { align = { light = -1 } } },
+        { text = "Someone should have listened. Darrowshire paid for that.", next = "BACK", reply = "I've paid my share every night since. Listen to your beast, {class}.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Carlin.", next = "BACK" },
       },
     },
@@ -100,7 +100,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "No, and I think of it more than I ought to, because the dead there still walk the lanes every night as if the battle never ended. If the Light has any mercy left for Darrowshire, I pray it reaches those who stayed with the wounded first." } },
+      lines = { { id = "xapriest_default", text = "Never. I think of it more than I ought to, because the dead there still walk the lanes every night as if the battle never ended. If the Light has any mercy left for Darrowshire, I pray it reaches those who stayed with the wounded first." } },
       choices = {
         { text = "It will. I'll take the Light to Darrowshire myself.", next = "BACK", reply = "Thank you. Take it to the lanes, and to the square, where he stood.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mercy comes after the Scourge is broken, not before.", next = "BACK", reply = "Perhaps it does, but I'd like them to have it soon. They've waited long enough.", fx = { align = { light = -1 } } },
@@ -119,7 +119,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "He was a fair man, Joseph, and he'd judge you by what you did, not what you were. He used to say the orcs in the internment camps deserved a better peace than we gave them, and I never understood him until I saw the Dawn take your people and mine under one banner." } },
       choices = {
-        { text = "Joseph sounds a wise man. I'd have liked knowing him.", next = "BACK", reply = "He was, and you'd have liked him, I think. He'd have liked you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Joseph sounds a wise man. I'd have liked knowing him.", next = "BACK", reply = "Wise and stubborn both. You'd have liked him, I think. He'd have liked you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Peace with the Horde is a soldier's daydream.", next = "BACK", reply = "Maybe it is, but Joseph dreamed it all the same. I'll not mock him for it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Carlin.", next = "BACK" },
       },
@@ -194,7 +194,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Got the children out, for a start, and sent for help before the Scourge closed the road. Joseph would have fought anyway, he always did, but an hour's warning might have saved Pamela, and I think about that more than I should." } },
       choices = {
-        { text = "It wasn't your fault. You couldn't have known.", next = "BACK", reply = "Perhaps not, but I think about it every night. Thank you, though.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "It wasn't your fault. You couldn't have known.", next = "BACK", reply = "All the same, I think about it every night. Thank you, though.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Regret won't help. Make the Scourge pay instead.", next = "BACK", reply = "I mean to, and I'd be glad of your help. Make them pay for Pamela.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
@@ -219,7 +219,7 @@ P:NPC {
         { id = "bv_default", text = "The thing that wore my brother, they call Redpath the Corrupted now. With it came Horgus the Ravager and Marduke the Black, and their relics still lie about the Plaguelands, if you've the stomach to hunt them." },
       },
       choices = {
-        { text = "Vengeance won't bring Joseph back, Carlin.", next = "BACK", reply = "No, but it'll quiet the dreams, and that's something. I'd be grateful.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Vengeance won't bring Joseph back, Carlin.", next = "BACK", reply = "It'll quiet the dreams, and that's something. I'd be grateful.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "They'll answer for it. I'll see to that.", next = "BACK", reply = "Bring me something of theirs, {class}, and I'll know it's done.", fx = { affinity = 2, align = { light = -1 } } },
       },
     },

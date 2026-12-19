@@ -213,7 +213,7 @@ P:NPC {
     },
     hr_saved2 = {
       lines = {
-        { id = "hsv2_default", text = "No, and she should have, because she knew I wasn't dead and the orc didn't. That's what loyalty looks like at the very top, hunter: a beast who'll stand in the open for you when every instinct tells her to run." },
+        { id = "hsv2_default", text = "Not an inch. She should have, because she knew I wasn't dead and the orc didn't. That's what loyalty looks like at the very top, hunter: a beast who'll stand in the open for you when every instinct tells her to run." },
       },
       choices = { { text = "I hope mine will do the same.", next = "BACK", fx = { affinity = 1 } } },
     },

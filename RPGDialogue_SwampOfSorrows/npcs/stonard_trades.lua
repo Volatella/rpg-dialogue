@@ -21,7 +21,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Your beast's been fed and grumbling. Wipe your boots and come under the roof, friend." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. Wipe your boots, say what you need, and keep your voice down, because the beasts don't like you." },
-    { id = "g_default", text = "Wipe your boots before you come under my roof, because this is the only dry straw in the whole swamp and I mean to keep it that way." },
+    { id = "g_default", text = "Wipe your boots before you come under my roof, because this is the only dry straw in the whole swamp and it will stay dry." },
     { id = "g_back", when = { metBefore = true }, text = "Back again? Your beast's been fed and grumbling, which is how I like them." },
     { id = "g_rain", when = { timeOfDay = "night" }, text = "The frogs are loud tonight, and the beasts hate it, so speak softly if you're coming in." },
   },
@@ -282,7 +282,7 @@ P:NPC {
     },
     hall_thultazor = {
       lines = {
-        { id = "ht_default", text = "We do not, and he'd say the same. He sells what goes into a spell, and I sell what goes into a bottle, and we agreed long ago that anyone who asks for both gets sent to the nearer table. It has kept the peace." },
+        { id = "ht_default", text = "Not at all, and he'd say the same. He sells what goes into a spell, and I sell what goes into a bottle, and we agreed long ago that anyone who asks for both gets sent to the nearer table. It has kept the peace." },
       },
       choices = {
         { text = "A sensible treaty.", next = "BACK", fx = { affinity = 1 } },
@@ -318,7 +318,7 @@ P:NPC {
     },
     xwar = {
       lines = {
-        { id = "xwr_default", text = "I did, and so did every orc my age. I carried the healers' satchels and kept the salves from spilling while warlocks shouted over my head. It taught me to label everything, and to stand well back from anyone who glows." },
+        { id = "xwr_default", text = "Every orc my age served. I carried the healers' satchels and kept the salves from spilling while warlocks shouted over my head. It taught me to label everything, and to stand well back from anyone who glows." },
       },
       choices = {
         { text = "Careful hands were worth as much as axes.", next = "BACK", fx = { affinity = 1 } },
@@ -371,7 +371,7 @@ P:NPC {
       lines = { { id = "ro_default", text = "Rogvar is the finest alchemist in Stonard and the messiest, and he'll tell you the mess is where the discoveries live. I sweep up after him and say nothing, mostly, though I do keep a count of the scorch marks." } },
       choices = {
         { text = "Discoveries need a little chaos. Let him work.", next = "BACK", reply = "Let him, I do, and I sweep. But I count what he's broken before it breaks someone.", fx = { align = { order = -1 } } },
-        { text = "Careful work saves lives. You're right to keep count.", next = "BACK", reply = "Someone agrees with me at last! Don't tell Rogvar, or he'll sulk in the fumes for a week.", fx = { align = { order = 1 } } },
+        { text = "Careful work saves lives. You're right to keep count.", next = "BACK", reply = "Someone agrees with me at last! Don't tell Rogvar, or he'll sulk in the fumes till the next moon.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -450,7 +450,7 @@ P:NPC {
     },
     w8_odd2_g = {
       lines = {
-        { id = "w8_odd2_tl", when = { profession = "Tailoring" }, text = "It was, and I'd have charged double if I'd known what it was for. Next time a buyer wants silk by the forty yards, I'll send them to you, and you can find out what the purple was." },
+        { id = "w8_odd2_tl", when = { profession = "Tailoring" }, text = "A fortune, and I'd have charged double if I'd known what it was for. Next time a buyer wants silk by the forty yards, I'll send them to you, and you can find out what the purple was." },
       },
       choices = {
         { text = "I'll stay out of it.", next = "BACK" },
@@ -557,7 +557,7 @@ P:NPC {
       },
       choices = {
         { text = "Goods carried this far deserve a fair price, not a gouging one.", next = "BACK", reply = "The balance I try to strike, and it's harder than it sounds out here.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Nobody else out here sells thread, so name your price.", next = "BACK", reply = "I could, and then the caravans would stop coming, and nobody would sell anything at all.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Nobody else out here sells thread, so name your price.", next = "BACK", reply = "And then the caravans would stop coming, and nobody would sell anything at all.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What have you got?", next = "BUSINESS" },
         { text = "Where did an orc learn to haggle like you do?", next = "bn_learn" },
         { text = "Where do your goods come from?", next = "goods" },
@@ -600,7 +600,7 @@ P:NPC {
       lines = { { id = "pr_default", text = "Follow that thread back with me: across the sea, down the coast, through the jungle and up the swamp road, with a toll on every leg. I could sell cheaper, I suppose, if I didn't want to eat." } },
       choices = {
         { text = "A merchant has a right to his margin. Charge what you must.", next = "BACK", reply = "Finally. You'd be amazed how many grunts think thread grows on trees in the swamp.", fx = { align = { honor = -1 } } },
-        { text = "The Horde's soldiers shouldn't pay a merchant's margin.", next = "BACK", reply = "They shouldn't, and I'd lower it if the tolls came down. Take it up with the trolls on the coast, not me.", fx = { align = { honor = 1 } } },
+        { text = "The Horde's soldiers shouldn't pay a merchant's margin.", next = "BACK", reply = "I'd lower it if the tolls came down. Take it up with the trolls on the coast, not me.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

@@ -392,7 +392,7 @@ P:NPC {
     },
     w7_song3 = {
       lines = {
-        { id = "w7_song3_l1", text = "Perhaps, but I have watched a wolf from Ghost Walker Post stop shaking at the sound of it, and I have no better use for my breath. A beast that sleeps well works well, and that is worth more than all my silence." },
+        { id = "w7_song3_l1", text = "I have watched a wolf from Ghost Walker Post stop shaking at the sound of it, and I have no better use for my breath. A beast that sleeps well works well, and that is worth more than all my silence." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -457,7 +457,7 @@ P:NPC {
     },
     sea = {
       lines = {
-        { id = "sea_d", text = "It is not, and they tell me so every morning. The salt dries their hides and the gulls steal their feed, so I rub them down with fat that Wulan saves for me from his cooking pots." },
+        { id = "sea_d", text = "The kodos tell me so every morning. The salt dries their hides and the gulls steal their feed, so I rub them down with fat that Wulan saves for me from his cooking pots." },
       },
       choices = {
         { text = "Wouldn't the kodo be happier inland?", next = "sea_inland" },
@@ -797,7 +797,7 @@ P:NPC {
     },
     hides_rest = {
       lines = {
-        { id = "hides_rest_d", text = "Dere be no such thing, mon. Hyena makes bad boots and good drumheads, and vulture skin makes a fine pouch if you can stand the smell for a week." },
+        { id = "hides_rest_d", text = "Dere be no such thing, mon. Hyena makes bad boots and good drumheads, and vulture skin makes a fine pouch if you can stand de smell for a few days." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -824,7 +824,7 @@ P:NPC {
     demon = {
       big = true,
       lines = {
-        { id = "demon_d", text = "No, and I won't, and I tell every student the same. What walks at Mannoroc Coven didn't come from dis world, and a hide dat was never born don't belong on anybody's back." },
+        { id = "demon_d", text = "Never, mon, and I won't. I tell every student the same. What walks at Mannoroc Coven didn't come from dis world, and a hide dat was never born don't belong on anybody's back." },
       },
       choices = {
         { text = "A sensible rule. Some things shouldn't be worn.", next = "BACK", reply = "Ya. The loa don't like it, and I don't like it. We agree, you and me.", fx = { align = { light = 1 } } },
@@ -1078,7 +1078,7 @@ P:NPC {
       },
       choices = {
         { text = "Captain Pentigast keeps the post in good order.", next = "BACK", reply = "He does, though don't tell him I said so. He'd get a big head.", fx = { align = { order = 1 } } },
-        { text = "This post is a waste of good soldiers.", next = "BACK", reply = "Maybe, but it's where we are. Buy your armour and stop complaining.", fx = { align = { order = -1 } } },
+        { text = "This post is a waste of good soldiers.", next = "BACK", reply = "Waste or not, it's where we are. Buy your armour and stop complaining.", fx = { align = { order = -1 } } },
         { text = "Show me your armour.", next = "BUSINESS" },
         { text = "Did someone send you to Desolace, or did you choose it?", next = "why" },
         { text = "The sand must be a nuisance.", next = "sand" },
@@ -1210,7 +1210,7 @@ P:NPC {
         { id = "profit_d", text = "You've asked a question for a merchant's conscience. The soldiers pay what I ask because there is nobody else to ask, and I could ask more." },
       },
       choices = {
-        { text = "Charge fairly. They're dying out here for the Alliance.", next = "BACK", reply = "More or less, and I sleep the better for it. Don't tell Janet I said so.", fx = { align = { honor = 1 } } },
+        { text = "Charge fairly. They're dying out here for the Alliance.", next = "BACK", reply = "More or less, and I sleep the better for it. Janet needn't hear that part.", fx = { align = { honor = 1 } } },
         { text = "Charge what the market bears. That's trade.", next = "BACK", reply = "That's Booty Bay talk. I'll think on it the next time Pentigast's quartermaster comes round short.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -2127,7 +2127,7 @@ P:NPC {
       },
       choices = {
         { text = "That was justly done.", next = "BACK", reply = "It was what the place asked of me. I took no pleasure in it.", fx = { align = { order = 1 } } },
-        { text = "A hide is a hide. You drove off a customer.", next = "BACK", reply = "I did, and I would again. There are customers this post is better without.", fx = { align = { order = -1 } } },
+        { text = "A hide is a hide. You drove off a customer.", next = "BACK", reply = "And I would again. There are customers this post is better without.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

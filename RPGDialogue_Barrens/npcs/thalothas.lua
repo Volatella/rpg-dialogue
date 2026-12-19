@@ -119,7 +119,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     eo_honor = {
-      lines = { { id = "eoh_default", text = "Some do, and I'm glad of them. Northwatch's guns make it easy to forget there were ever humans who bled for Quel'Thalas, so thank you for the reminder." } },
+      lines = { { id = "eoh_default", text = "Then I'm glad of them. Northwatch's guns make it easy to forget there were ever humans who bled for Quel'Thalas, so thank you for the reminder." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     home = {

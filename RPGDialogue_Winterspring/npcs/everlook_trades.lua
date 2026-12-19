@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Coin's the same colour in any hand, friend, and the Cartel keeps the peace better than any treaty, because nobody burns down the auction house they're selling at. Call it greed if you like, but nobody's died in Everlook this year over a banner." } },
       choices = {
-        { text = "The Cartel's rules keep the peace. I'll respect them.", next = "BACK", reply = "You've got sense, friend, and sense is good for business. Nobody's ever started a war in an auction house, and I mean to keep it that way.", fx = { align = { order = 1 } } },
+        { text = "The Cartel's rules keep the peace. I'll respect them.", next = "BACK", reply = "You've got sense, friend, and sense is good for business. Nobody's ever started a war in an auction house, and I'd hate to be the first.", fx = { align = { order = 1 } } },
         { text = "Rules bought with gold can be broken with more of it.", next = "BACK", reply = "True enough, pal, but nobody's had enough gold yet, and the Cartel's got plenty more. You're welcome to try outbidding a trade prince, and I'll take the listing fee.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -452,7 +452,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Enough to know what they want before they ask. I don't care what they're up to after they leave, since the Bruisers watch the gate, but I'd ask you not to practise your craft in the bank downstairs, because the Cartel takes that very personally." } },
       choices = {
         { text = "I'd never rob the Cartel. It's bad for everyone.", next = "BACK", reply = "Good, because the last fellow who tried is still paying it off in Booty Bay, pal. You'll find it's cheaper to be an honest customer.", fx = { align = { order = 1 } } },
-        { text = "The Cartel's vault would be a fine challenge, Qia.", next = "BACK", reply = "It would, and you'd meet the folk who guard it, and then you'd meet the folk who collect for the Cartel. Leave the vault alone and buy your thread, pal.", fx = { align = { order = -1 } } },
+        { text = "The Cartel's vault would be a fine challenge, Qia.", next = "BACK", reply = "You'd meet the folk who guard it first, and then you'd meet the folk who collect for the Cartel. Leave the vault alone and buy your thread, pal.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -619,7 +619,7 @@ P:NPC {
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Come in, friend! Shut the gate behind you, and your beast can have the warmest stall." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Come in, but shut the gate. The beasts have the only warm spot, and they won't share with you." },
-    { id = "g_default", text = "Come in, come in, but shut the gate, pal! The beasts have the only warm straw in Winterspring, and at what I paid for it, I mean to keep it that way." },
+    { id = "g_default", text = "Come in, come in, but shut the gate, pal! The beasts have the only warm straw in Winterspring, and at what I paid for it, I'm not heating the whole valley." },
   },
 
   notice = {
@@ -786,7 +786,7 @@ P:NPC {
   topics = {
     background = { { id = "tp_ba", text = "I like animals more than I like people, pal, and the Cartel was kind enough to give me a job where that counts as a skill and draws a wage." } },
     advice = { { id = "tp_ad", text = "Feed your pet before a long walk in the snow, because it burns food faster than you do." } },
-    everlook = { { id = "tp_everlook", text = "Everlook's stables are the warmest in the north, and the animals sleep better than most of their owners. I like it that way." } },
+    everlook = { { id = "tp_everlook", text = "Everlook's stables are the warmest in the north, and the animals sleep better than most of their owners. That's how I run it." } },
     timbermaw = { { id = "tp_timbermaw", text = "The Timbermaw keep no mounts that I've ever seen, and I can't say I blame them. Their tunnels are too low for a horse." } },
     thrall = { { id = "tp_thrall", text = "Orcs ride wolves, and they treat them better than most folk treat their horses. I've a soft spot for an orc and his wolf." } },
     _none = { { id = "tp_none", text = "No idea, pal. Ask me about a beast and I'll talk your ear off, free of charge." } },

@@ -146,8 +146,8 @@ P:NPC {
     },
     w7_seed2 = {
       lines = {
-        { id = "w7_seed2_l1", text = "You could, and I would be glad of them, though I cannot promise they will live. Bring something hardy, a thistle or a mountain grass, and not a flower; flowers have been spoiled by the kind places they come from." },
-        { id = "w7_seed2_l2", when = { class = "DRUID" }, text = "You could, and you would know better than most which ones to bring. Seeds from the Moonglade would be a gift, though I fear they would grieve here; bring me something from Feralas's hills instead, something that has known a dry summer." },
+        { id = "w7_seed2_l1", text = "I would be glad of them, though I cannot promise they will live. Bring something hardy, a thistle or a mountain grass, and not a flower; flowers have been spoiled by the kind places they come from." },
+        { id = "w7_seed2_l2", when = { class = "DRUID" }, text = "Gladly. You would know better than most which ones to bring. Seeds from the Moonglade would be a gift, though I fear they would grieve here; bring me something from Feralas's hills instead, something that has known a dry summer." },
       },
       choices = {
         { text = "I'll keep an eye out.", next = "BACK", reply = "If you find them, I will keep a place for them, by the stone shaped like a sleeping kodo." },
@@ -156,7 +156,7 @@ P:NPC {
     },
     w7_seed3 = {
       lines = {
-        { id = "w7_seed3_l1", text = "Perhaps, but a seed in a pouch is already a wasted seed. In the ground it has a chance, and I would rather lose a hundred that tried than keep one that never did." },
+        { id = "w7_seed3_l1", text = "A seed in a pouch is already a wasted seed. In the ground it has a chance, and I would rather lose a hundred that tried than keep one that never did." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },

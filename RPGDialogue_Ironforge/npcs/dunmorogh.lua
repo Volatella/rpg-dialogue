@@ -44,7 +44,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A good fire, a dry bedroll and a stone wall at my back, and I never sleep where the snow's drifting. You'd laugh at how much fuss it takes, but I'd rather fuss than freeze." } },
       choices = {
-        { text = "Fuss is wise. The cold forgives nobody who's careless.", next = "BACK", reply = "Aye, it doesn't, and I've the black toes to prove it from a younger, lazier winter, so I'll keep on fussing and be glad of it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Fuss is wise. The cold forgives nobody who's careless.", next = "BACK", reply = "Aye, it doesn't, and I've the black toes to prove it from a younger, lazier winter, so I'll keep on fussing, and gladly.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'd rather trust instinct than a list of rules.", next = "BACK", reply = "Instinct's grand until it's buried under a drift at three in the morning, but sleep where you like, and I'll keep a blanket warm for you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1194,7 +1194,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "My grandda thought so, an' he swore the year he skipped it the whole batch went sour, though between ye an' me, he'd left the lid off. I'll no' turn down a blessin', mind, for the patrons like the story, an' so do I." } },
+      lines = { { id = "xapriest_default", text = "My grandda thought so, an' he swore the year he skipped it the whole batch went sour, though between ye an' me, he'd left the lid off. I'll no' turn down a blessin', mind, for the patrons like the story, an' truth be told, I'm fond o' it myself." } },
       choices = {
         { text = "Then I'll say the words. Every honest craft deserves a blessing.", next = "BACK", reply = "Thank ye kindly, an' I'll tell my grandda's ghost ye said so, though I'll still keep the lid on the barrels, just in case.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Holy words for ale? Save them for the sick, Ragnar.", next = "BACK", reply = "Ach, they need it more, I suppose, but a blessed batch has never once gone sour on me, so I'll keep askin'.", fx = { align = { light = -1 } } },

@@ -129,7 +129,7 @@ P:NPC {
     },
     craft_rod2 = {
       lines = {
-        { id = "cr2_default", text = "You can, and you should, but you'll need a blacksmith to draw the copper and a bit of strange dust to wake it. Jessara sells them ready-made downstairs, if you'd rather not lose a weekend to it." },
+        { id = "cr2_default", text = "Of course you can! You'll need a blacksmith to draw the copper and a bit of strange dust to wake it. Jessara sells them ready-made downstairs, if you'd rather not lose a weekend to it." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },

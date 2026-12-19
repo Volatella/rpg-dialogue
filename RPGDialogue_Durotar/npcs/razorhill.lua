@@ -22,7 +22,7 @@ P:NPC {
     { id = "g_grown", when = { metBefore = true, levelsSince = 8 }, text = "You left here a recruit and came back looking like a warrior of the Horde. Good, because I have harder work for you now, and harder blood to spill." },
     { id = "g_word_intimidated", when = { word = "intimidated" }, text = "Word is you put the fear into somebody around here without spilling blood. Durotar respects that, and so do I." },
     { id = "g_word_helped", when = { word = "helped" }, text = "The grunts tell me you've been doing work for Razor Hill, and doing it properly. Keep that up and you'll have a name here." },
-    { id = "g_prejlock1", when = { prejudiced = true }, text = "A warlock in Razor Hill. My grunts have orders to watch you, and so do I." },
+    { id = "g_prejlock1", when = { prejudiced = true }, text = "A warlock in Razor Hill. My grunts have orders to watch you, and I'll be watching closest." },
     { id = "g_prejlock2", when = { prejudiced = true }, text = "Gul'dan's warlocks sold our people to demons once. Do your work for the Horde, but don't ask me to like you." },
     { id = "g_prejlock_over", when = { prejudiced = "overcome" }, text = "You've done honest work for Razor Hill, and I've counted every bit of it. I still don't trust what you carry, but I'll trust you a little." },
   },
@@ -55,7 +55,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "I'll take anyone's report if it's accurate. The Silver Hand guarded the camps my people were penned in, and I swore I'd never take an order from that glow again. I won't have to, since you take orders from me. Keep it that way." } },
+      lines = { { id = "xfpala_default", text = "I'll take anyone's report if it's accurate. The Silver Hand guarded the camps my people were penned in, and I swore I'd never take an order from that glow again. I won't have to, since you take orders from me, and that's how it stays." } },
       choices = {
         { text = "I take your orders, commander. For the Horde.", next = "BACK", reply = "Good. It's the only answer that keeps you in my barracks. Lok'tar, paladin.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I follow the Light first, commander, then your orders.", next = "BACK", reply = "Then make sure the Light points the same way I do, because if it ever doesn't, we'll have words. Dismissed.", fx = { align = { order = -1 } } },
@@ -159,7 +159,7 @@ P:NPC {
           text = "Quilboar out of the Barrens are pushing into Durotar. Push harder than they do." },
         { id = "h_wreckage", when = { questActive = TODO_QUEST("From The Wreckage....") },
           text = "There's a wreck on the coast with things worth salvaging. Get there before the sea or the Kul Tirans do." },
-        { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A tauren druid in Razor Hill. You're a long way from Mulgore's grass and Durotar won't feed you half so kindly, but the Horde's glad of you all the same." },
+        { id = "h_druidcl", when = { race = "Tauren", class = "DRUID" }, text = "A tauren druid in Razor Hill. You're a long way from Mulgore's grass and Durotar won't feed you half so kindly, but the Horde's glad of you for all that." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "The Warchief brought your craft back to us, shaman, so I'll expect you on the line when the Kul Tirans come, and not off somewhere talking to rocks." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage, posted to Razor Hill. Nazgrel never had much use for spellcasters, but I've seen what fire does to a Kul Tiran shield wall." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Horde" }, text = "I'll be plain, since that's my way. I know what you are, and the last orcs who called demons nearly burned our people down to the bone." },
@@ -714,7 +714,7 @@ P:NPC {
           text = "A troll warlock is a stranger thing than an orc one, and the Blade would love to recruit the first of your people. They'll come to you sweetly, and when they do, you'll come straight to me." },
       },
       choices = {
-        { text = "Fair. Watch me, then, and judge me by what I do.", next = "BACK", reply = "I will, and closely. Show me how short you keep that leash, and I'll judge accordingly.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Fair. Watch me, then, and judge me by what I do.", next = "BACK", reply = "Closely. Show me how short you keep that leash, and I'll judge accordingly.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I don't answer to you, lawman.", next = "BACK", reply = "You answer to the Horde, and I'm the Horde's eyes in Razor Hill. Don't forget that.", fx = { affinity = -2, align = { order = -1 } } },
       },
     },
@@ -781,8 +781,8 @@ P:NPC {
   nodes = {
     dd_tiragarde = {
       lines = {
-        { id = "dd_tir_default", text = "He has, and from what the patrols say, it's your doing. When the grunts came back from Tiragarde short of men, that whole barracks sat in silence and I couldn't sell a drop. Now they come in loud, and loud means coin." },
-        { id = "dd_tir_benedict", when = { killed = { name = "Benedict" } }, text = "He has, and Benedict's head is the reason. The grunts have been loud ever since you came back from Tiragarde, and loud grunts drink, which suits me better than any medal." },
+        { id = "dd_tir_default", text = "Like a warlord, and from what the patrols say, it's your doing. When the grunts came back from Tiragarde short of men, that whole barracks sat in silence and I couldn't sell a drop. Now they come in loud, and loud means coin." },
+        { id = "dd_tir_benedict", when = { killed = { name = "Benedict" } }, text = "Benedict's head is the reason. The grunts have been loud ever since you came back from Tiragarde, and loud grunts drink, which suits me better than any medal." },
       },
       choices = {
         { text = "They built a fort on our coast. They earned every arrow.", next = "BACK", reply = "The barracks sees it that way too, and I won't argue with paying customers. Durotar was empty rock when we came, and it's ours now.", fx = { align = { light = -1 } } },
@@ -791,7 +791,7 @@ P:NPC {
       },
     },
     fl = {
-      lines = { { id = "fl_default", text = "I can, but I save it, because Durotar doesn't give a man much to smile about. Then you walk in with the red dust on your boots, and I find I've spent a whole day's ration of it on you." } },
+      lines = { { id = "fl_default", text = "Rarely. I save it, because Durotar doesn't give a man much to smile about. Then you walk in with the red dust on your boots, and I find I've spent a whole day's ration of it on you." } },
       choices = {
         { text = "Razor Hill is safe because of good folk.", next = "BACK", reply = "It is. Gar'Thok sees to it.", fx = { align = { order = 1 } } },
         { text = "Razor Hill's only safe because nobody bothers with it.", next = "BACK", reply = "Go somewhere more exciting.", fx = { align = { order = -1 } } },
@@ -1046,7 +1046,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd have given it back, myself. A wanderer needs his coin.", next = "BACK", reply = "That's kind of you, and I'll write it in my book. Most I tell that story to just laugh at me.", fx = { align = { honor = 1 } } },
-        { text = "The thief earned it fairly. You should have watched your belt.", next = "BACK", reply = "She did, and I've laughed about it since. That was the dearest lesson I ever bought, and I still can't say I've learned it.", fx = { align = { honor = -1 } } },
+        { text = "The thief earned it fairly. You should have watched your belt.", next = "BACK", reply = "Fairly enough, and I've laughed about it since. That was the dearest lesson I ever bought, and I still can't say I've learned it.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

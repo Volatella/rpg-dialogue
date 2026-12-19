@@ -117,7 +117,7 @@ P:NPC {
       choices = { { text = "Then I'll go to Executor Arren.", next = "BACK", fx = { affinity = 1 } } },
     },
     remember = {
-      lines = { { id = "re_default", text = "Some do, and those ones dig the deepest when I hand them a shovel, I notice. It's quiet in your head now, isn't it? Hold on to that quiet, and don't go looking for the voice again." } },
+      lines = { { id = "re_default", text = "A few remember. Those ones dig the deepest when I hand them a shovel, I notice. It's quiet in your head now, isn't it? Hold on to that quiet, and don't go looking for the voice again." } },
       choices = {
         { text = "I'll never answer it again.", next = "BACK", reply = "Good, and I'll hold you to it every time you pass my graves. The quiet's worth more than any orders he ever gave you.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Sometimes I miss knowing what to do.", next = "BACK", reply = "Most of them do, at first, and it passes if you let it. Find something to do with your hands, and the wanting goes quieter.", fx = { affinity = -1, align = { order = -1 } } },
@@ -168,7 +168,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn what I can, as the Dark Lady wills.", next = "BACK", reply = "Isabella will like you for that. Bring her a question about Dalaran and she'll talk till dawn.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll find my own way through the arcane.", next = "BACK", reply = "Many do, and some of them I end up burying with their spellbooks. Find your way, but find it slowly, if you please.", fx = { align = { order = -1 } } },
+        { text = "I'll find my own way through the arcane.", next = "BACK", reply = "So they all say, and some of them I end up burying with their spellbooks. Find your way, but find it slowly, if you please.", fx = { align = { order = -1 } } },
         { text = "What happened to all of us, Mordo?", next = "what" },
       },
     },

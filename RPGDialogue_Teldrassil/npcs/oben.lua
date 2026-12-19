@@ -86,7 +86,7 @@ P:NPC {
     ritual_end = {
       big = true,
       lines = {
-        { id = "re_default", text = "Yes, and Athridas in Dolanaar suspects the same, so tell him what you saw here. As for the shaman, they are only fools holding a knife someone else sharpened." },
+        { id = "re_default", text = "Athridas in Dolanaar suspects the same, so tell him what you saw here. As for the shaman, they are only fools holding a knife someone else sharpened." },
       },
       choices = {
         { text = "Fools with knives still need stopping.", next = "BACK", reply = "I will not ask you to stay your hand when the knives come out. Only remember that their madness was put upon them.", fx = { align = { light = -1 } } },

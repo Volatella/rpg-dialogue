@@ -223,7 +223,7 @@ P:NPC {
     },
     after_borstan = {
       lines = {
-        { id = "ab_default", text = "He does, and I've told him so, and he told me to buy more chops, which is Borstan's idea of gratitude. Still, I'll be eating sweetglaze myself this week, out of respect." },
+        { id = "ab_default", text = "I've told him so, and he told me to buy more chops, which is Borstan's idea of gratitude. Still, I'll be eating sweetglaze myself this week, out of respect." },
       },
       choices = {
         { text = "Save me some.", next = "BACK", fx = { trait = { witty = 1 } } },

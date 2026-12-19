@@ -48,7 +48,7 @@ P:NPC {
       lines = { { id = "prejwhy_default", text = "Mud, a fence and a ladle of grey porridge, and the worst of it wasn't the guards' sticks, it was the way they talked over us like cattle. Thrall broke the fences, and I'm free, but I still hear those voices when a Forsaken speaks." } },
       choices = {
         { text = "Then let the fences stay broken, in your head as well.", next = "BACK", reply = "Broken, yes, but a fence lives longer in the head than in the ground. I still wake some nights reaching for the bars.", fx = { align = { light = 1 } } },
-        { text = "Hold on to it. That anger kept you alive in there.", next = "BACK", reply = "It did, and it still does on the bad nights. Maybe you understand more than you look.", fx = { align = { light = -1 } } },
+        { text = "Hold on to it. That anger kept you alive in there.", next = "BACK", reply = "Still does, on the bad nights. Maybe you understand more than you look.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Gor'mul.", next = "BACK" },
       },
     },
@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Hate takes strength, and I left mine in these chains. The humans who killed the Warchief prayed to that Light, and now you stand here holding it for the Horde, and I do not know what to feel." } },
       choices = {
         { text = "Then feel hope, Gor'mul. The Light fights for the Horde now.", next = "BACK", reply = "Hope is a heavy thing to lift from a chain. I'll watch your Light, paladin, and we will see.", fx = { align = { light = 1 } } },
-        { text = "Feel nothing for it. The Light betrayed you once already.", next = "BACK", reply = "It did, and you say it plainly. Maybe you understand me better than the Warchief does.", fx = { align = { light = -1 } } },
+        { text = "Feel nothing for it. The Light betrayed you once already.", next = "BACK", reply = "You say it plainly. Maybe you understand me better than the Warchief does.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -345,7 +345,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Both, I think, the same way Gor'mul be both a hero and a broken man. The spirits don't like the dead walkin', but they like a fire kept burnin' in the dark, and you be doin' that, mon, so maybe they forgive you the rest." } },
       choices = {
         { text = "Then I'll keep the fire burning, for Gor'mul too.", next = "BACK", reply = "Ya, you understand, mon. The fire burn for everybody in Hammerfall.", fx = { align = { light = 1 } } },
-        { text = "I don't need the spirits' forgiveness, Tor'gan.", next = "BACK", reply = "Maybe not, but they forgive you anyway, mon. That be the spirits for you.", fx = { align = { light = -1 } } },
+        { text = "I don't need the spirits' forgiveness, Tor'gan.", next = "BACK", reply = "Dey forgive you anyway, mon. That be the spirits for you.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -411,7 +411,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else on your mind, mon?" },
-        { id = "h_again2", text = "The spirits got patience, and so do I." },
+        { id = "h_again2", text = "The spirits got patience, and dey lend some to me, mon." },
       },
       choices = {
         { text = "The spirits here seem tired, Tor'gan?", next = "druid_q", when = { class = "DRUID" } },
@@ -823,7 +823,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" },
           text = "Sneak up on a wind rider and you'll lose a hand, {class}. They smell fear and mischief equally well, and you've a whiff of both." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Climb on, warrior, with your armour if you must, but the winds off Thoradin's Wall don't care how brave you are, and they've tipped heavier riders than you." },
-        { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A tauren druid. You could fly yourself if you wanted, I've heard, but I'll take your coin all the same." },
+        { id = "h_druidcl", when = { race = "Tauren", class = "DRUID", faction = "Horde" }, text = "A tauren druid. You could fly yourself if you wanted, I've heard, but I'll take your coin anyhow." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. The wind riders shy away from most of your people, but they let you near, and I've learned to trust their noses more than my own eyes." },
         { id = "h_dd_falling", when = { deathCause = "falling" },
           text = "You fell from somewhere high, {class}, and you've the bruised look of it. The Highland cliffs are cruel to anyone without wings, so next time let my wind riders carry you down." },

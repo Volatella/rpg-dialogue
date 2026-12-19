@@ -990,7 +990,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "The dreams hold me, child, and the ones who still dream of me. When a tauren wakes and remembers an old voice telling them to be careful, that was probably me." } },
       choices = {
         { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "You will dream well, child. The old ways are only dreams that many people agreed to keep.", fx = { align = { order = 1 } } },
-        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "Perhaps, but the living dream of us whether they mean to or not. Ask your own sleep tonight and see.", fx = { align = { order = -1 } } },
+        { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "The living dream of us whether they mean to or not. Ask your own sleep tonight and see.", fx = { align = { order = -1 } } },
       },
     },
     festival = {
@@ -1153,7 +1153,7 @@ P:NPC {
     w7_star2 = {
       lines = {
         { id = "w7_star2_l1", text = "Still there, {class}, and it rises over these needles a little later than it did over Mulgore. Look for it at dusk in the spring, and when you see it, you will know what an old seer saw, and the planters will be glad." },
-        { id = "w7_star2_l2", when = { race = "Tauren" }, text = "It is, and your grandmother would have watched for it too. When you see it next spring, look for it the way she did, and tell your herd the planting has begun." },
+        { id = "w7_star2_l2", when = { race = "Tauren" }, text = "Every spring. Your grandmother would have watched for it too. When you see it next spring, look for it the way she did, and tell your herd the planting has begun." },
       },
       choices = {
         { text = "I'll look for it.", next = "BACK", reply = "Do, and say my name when you see it. That is all an elder asks." },
@@ -1426,7 +1426,7 @@ P:NPC {
     stones = { { id = "yess_tp_stones", text = "A standing stone is a promise to the Earth Mother. My stones have kept theirs for a long time." } },
     high_places = { { id = "yess_tp_high_places", text = "The high places are where the earth comes closest to the sky. Speak softly there." } },
 
-    _none = { { id = "tp_none", text = "The stones do not know that, child, and neither do I." } },
+    _none = { { id = "tp_none", text = "The stones do not know that, child, and I know no more than they do." } },
   },
 }
 
@@ -1466,7 +1466,7 @@ P:NPC {
       },
     },
     x7_baine = {
-      lines = { { id = "x7_baine_l", text = "He is, and that is the High Chieftain's wish. Cairne sent his son to lead Bloodhoof so he would learn the village before the city, and Baine took it to heart; he knows my mother's weaving and my father's bad knee by name." } },
+      lines = { { id = "x7_baine_l", text = "That is the High Chieftain's wish. Cairne sent his son to lead Bloodhoof so he would learn the village before the city, and Baine took it to heart; he knows my mother's weaving and my father's bad knee by name." } },
       choices = {
         { text = "Will he be a good chieftain one day?", next = "x7_baine2" },
         { text = "I've worked for Baine. He's fair.", next = "x7_baine2_g", when = { race = "Tauren" } },
@@ -1544,7 +1544,7 @@ P:NPC {
     quilboar = {
       lines = { { id = "q_default", text = "The Palemane gnolls raid from the south, the Bristleback quilboar keep their own camps, and the Venture Company cuts our trees in the west. Cairne asks us to defend, not to chase, and so far we have obeyed him." } },
       choices = {
-        { text = "Sometimes you must strike first.", next = "BACK", reply = "Perhaps, but a herd that charges every shadow soon runs off a cliff. I will wait for the real enemy.", fx = { align = { order = -1 } } },
+        { text = "Sometimes you must strike first.", next = "BACK", reply = "A herd that charges every shadow soon runs off a cliff. I will wait for the real enemy.", fx = { align = { order = -1 } } },
         { text = "Cairne is wise. Defend and endure.", next = "BACK", reply = "So my mother taught me, and so I teach my sons. The land outlasts its raiders.", fx = { align = { order = 1 } } },
       },
     },
@@ -1653,7 +1653,7 @@ P:NPC {
     w7_loud2 = {
       lines = {
         { id = "w7_loud2_l1", text = "He did! The High Chieftain's son, stomping like a calf, and every brave in the village after him. I will remember it until I go to the Earth Mother, and maybe after that too." },
-        { id = "w7_loud2_l2", when = { race = "Tauren" }, text = "He did, and you should have heard it, {class}, every hoof in Bloodhoof at once! If you're ever at a gathering, stomp loud; it's what the ancestors did, and Baine says they would be glad to hear it." },
+        { id = "w7_loud2_l2", when = { race = "Tauren" }, text = "Oh, you should have heard it, {class}, every hoof in Bloodhoof at once! If you're ever at a gathering, stomp loud; it's what the ancestors did, and Baine says they would be glad to hear it." },
       },
       choices = {
         { text = "I'll stomp at the next one.", next = "BACK", reply = "Good! Make it loud. The ancestors are a little deaf." },

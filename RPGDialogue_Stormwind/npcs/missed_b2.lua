@@ -62,7 +62,7 @@ P:NPC {
       choices = { { text = "You're a patient man. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     angus = {
-      lines = { { id = "a_default", text = "He does, and I'll admit he's not altogether wrong, because the man can cook. But he'd sooner throw a plate away than send it out with the sauce crooked, and it's me who pays for the plates." } },
+      lines = { { id = "a_default", text = "He's sure of it. I'll admit he's not altogether wrong, because the man can cook. But he'd sooner throw a plate away than send it out with the sauce crooked, and it's me who pays for the plates." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     name = {
@@ -115,7 +115,7 @@ P:NPC {
     e3_tips = {
       lines = {
         { id = "e3_tips_l0", text = "Strange is the word. I keep them in a jar under the counter, because I've learned not to spend anything that might still be enchanted. There's a copper in there that's warm to the touch, a button that hums on rainy days, and a coin from Dalaran nobody in the city will take." },
-        { id = "e3_tips_l1", when = { class = "MAGE" }, text = "They do, and your colleagues are the worst for it, begging your pardon. I've a copper in a jar that's always warm, a button that hums on rainy days, and a Dalaran coin no merchant in the city will take, and I'd be glad if you'd tell me which of them is dangerous." },
+        { id = "e3_tips_l1", when = { class = "MAGE" }, text = "Your colleagues are the worst for it, begging your pardon. I've a copper in a jar that's always warm, a button that hums on rainy days, and a Dalaran coin no merchant in the city will take, and I'd be glad if you'd tell me which of them is dangerous." },
       },
       choices = {
         { text = "Nobody will take the Dalaran coin?", next = "e3_tips2" },
@@ -382,7 +382,7 @@ P:NPC {
     trainer = {
       lines = {
         { id = "t_default", text = "I was, for longer than you have been alive. The masters inside teach the blade and the shield now, and I teach the part that comes before those, to anyone with the sense to stop and learn it." },
-        { id = "t_warrior", when = { class = "WARRIOR" }, text = "I was, and I taught some of those who will teach you. Go in and learn the blade from them, warrior, and when they have finished with you, come and show me that you still know how to bow." },
+        { id = "t_warrior", when = { class = "WARRIOR" }, text = "Once. I taught some of those who will teach you. Go in and learn the blade from them, warrior, and when they have finished with you, come and show me that you still know how to bow." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -543,7 +543,7 @@ P:NPC {
       },
     },
     osric = {
-      lines = { { id = "o_default", text = "He does not, and we've had that argument at every family supper I can remember. He says plate stops what mail only slows, and I say a man in plate who falls in the canal stays there." } },
+      lines = { { id = "o_default", text = "Never has. We've had that argument at every family supper I can remember. He says plate stops what mail only slows, and I say a man in plate who falls in the canal stays there." } },
       choices = {
         { text = "Has anyone settled it?", next = "settled" },
         { text = "I'd like to talk about something else.", next = "BACK" },

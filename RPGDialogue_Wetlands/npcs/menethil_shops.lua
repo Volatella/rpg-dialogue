@@ -75,7 +75,7 @@ P:NPC {
     },
     xrogue = {
       lines = {
-        { id = "xro_default", text = "They would, and that's exactly why I keep a ledger of every rider. If the watch comes asking who flew out of Menethil in a hurry, I'll tell them true, so I'd rather you didn't give me cause." },
+        { id = "xro_default", text = "That's exactly why I keep a ledger of every rider. If the watch comes asking who flew out of Menethil in a hurry, I'll tell them true, so I'd rather you didn't give me cause." },
       },
       choices = {
         { text = "No cause from me, Shellei.", next = "BACK", reply = "Good. Your name will sit in my ledger as dull as any farmer's, and that's how I like it.", fx = { align = { honor = 1 } } },
@@ -618,7 +618,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Often enough, and they're my favourite customers, because they never complain about what's in the jar. I do insist they leave their little friends at the bottom of the stairs, though, for the last horned thing that came up here ate something from a crate and was ill for a week." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Often enough, and they're my favourite customers, because they never complain about what's in the jar. I do insist they leave the demon at the bottom of the stairs, though, and yours has come all the way up, so watch it closely, for the last one ate something from a crate and was ill for a week." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Often enough, and they're my favourite customers, because they never complain about what's in the jar. I do insist they leave the demon at the bottom of the stairs, though, and yours has come all the way up, so watch it closely, for the last one ate something from a crate and was ill until midsummer." },
       },
       choices = {
         { text = "Then our business stays quiet, Samor.", next = "BACK", reply = "Quiet is my favourite kind of business, friend. Come up the stairs whenever you like, and leave your company at the bottom.", fx = { affinity = 1, align = { order = -1 } } },

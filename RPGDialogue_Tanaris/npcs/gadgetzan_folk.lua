@@ -99,7 +99,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Give it back? Every copper in this vault came up out of somebody's mine, and every last copper is staying right here, where the earth can't reach it and the interest can. The Cartel has never lost a coin to a landslide, and I'd like to keep it that way." } },
+      lines = { { id = "xhsham_default", text = "Give it back? Every copper in this vault came up out of somebody's mine, and every last copper is staying right here, where the earth can't reach it and the interest can. The Cartel has never lost a coin to a landslide, and it never will, not on my watch." } },
       choices = {
         { text = "Walls and Bruisers. That's how you keep what's yours.", next = "BACK", reply = "Exactly so, friend, and I'd add a good ledger to that list, since walls fall down but debts never do.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The desert eats every vault eventually, banker.", next = "BACK", reply = "Eventually, friend, but it'll have to chew through three feet of stone and a very angry accounting department first.", fx = { align = { order = -1 } } },
@@ -406,7 +406,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Alliance folk who went in after the trolls, mostly, and came out with spear wounds and worse, poor souls. I fly them to Theramore as fast as a gryphon can go, but some of them don't last the crossing, and I'd dearly love a healer who'd ride along." } },
       choices = {
         { text = "No soldier should die in the saddle for want of a prayer.", next = "BACK", reply = "Aye, and I'd be grateful if ye'd fly with them next time, because I've lost a few I'd have given anything to save.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "They chose to raid Zul'Farrak. The risk was theirs to carry.", next = "BACK", reply = "They did, and I'll not argue the point, but it's hard tae watch a soldier die in my saddle all the same.", fx = { align = { light = -1 } } },
+        { text = "They chose to raid Zul'Farrak. The risk was theirs to carry.", next = "BACK", reply = "Aye, and I'll not argue the point, but it's hard tae watch a soldier die in my saddle all the same.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Often, because a portal costs reagents and a wind rider costs a few coins and a strong stomach. The beasts don't care for the smell of the arcane, though, so I'll ask you to keep your hands still while you're on one." } },
       choices = {
         { text = "I'll ride quietly. Your beasts deserve that.", next = "BACK", reply = "Good. The beasts will remember it, and so will I, and you will find your next flight smoother for it.", fx = { align = { order = 1 } } },
-        { text = "If the beast doesn't like it, it can get used to it.", next = "BACK", reply = "The beast will get used to dropping you in the sand, and the Bruisers will laugh about it for a week.", fx = { align = { order = -1 } } },
+        { text = "If the beast doesn't like it, it can get used to it.", next = "BACK", reply = "The beast will get used to dropping you in the sand, and the Bruisers will laugh about it till the next sandstorm.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -728,7 +728,7 @@ P:NPC {
       choices = {
         { text = "What do you think of dwarves?", next = "op_dwarves" },
         { text = "Peace with the Alliance is worth keeping.", next = "BACK", reply = "I did not think I would ever say so, and I am still getting used to the taste of the words.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A truce bought by goblins won't last.", next = "BACK", reply = "Maybe not, but it has held a year, and that is longer than any truce my father ever saw.", fx = { align = { order = -1 } } },
+        { text = "A truce bought by goblins won't last.", next = "BACK", reply = "It has held a year all the same, which is longer than any truce my father ever saw.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1355,7 +1355,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Talk while the iron heats; my people have never thought conversation a thing to rush." },
-        { id = "h_again2", text = "My forge is patient, and so am I." },
+        { id = "h_again2", text = "My forge is patient, and I've learned to match it." },
       },
       choices = {
         { text = "What do you need from Zul'Farrak, Trenton?", next = "xdruid", when = { class = "DRUID" } },

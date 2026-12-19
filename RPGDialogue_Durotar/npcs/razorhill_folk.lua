@@ -198,7 +198,7 @@ P:NPC {
       lines = { { id = "w2od_default", text = "A goblin caravan out of Ratchet pulled by a single kodo wearing a straw hat. The goblin said it kept the sun off the beast's head, and the kodo looked so pleased with itself that I've never had the heart to argue." } },
       choices = {
         { text = "Did the hat work?", next = "w2odd2" },
-        { text = "Goblins will try anything for a sale.", next = "BACK", reply = "They will, and this time it worked, which annoys everyone." },
+        { text = "Goblins will try anything for a sale.", next = "BACK", reply = "And this time it worked, which annoys everyone." },
         { text = "Let me ask you about something else, Takrin.", next = "BACK" },
       },
     },

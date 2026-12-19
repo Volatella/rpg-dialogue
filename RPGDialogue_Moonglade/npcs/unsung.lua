@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Not many, but the ones who come tend to stay a day longer than they meant, because the grove is quieter than any temple. I've a theory that the peace here rubs off on anyone who stays long enough, and I've watched a few stern knights leave smiling, so I'd say it holds." } },
       choices = {
         { text = "A little peace would do me good, Daeolyn.", next = "BACK", reply = "You've come to the right grove. Stay the extra day, as the others did, and I'll find you a bench with a view of the water.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Peace makes a warrior soft. I'll not linger.", next = "BACK", reply = "Soft? Perhaps, but the ones who rested here always seemed to fight better when they left. Go well, all the same.", fx = { align = { light = -1 } } },
+        { text = "Peace makes a warrior soft. I'll not linger.", next = "BACK", reply = "Soft? Perhaps, but the ones who rested here always seemed to fight better when they left. Go well, whatever you decide.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -184,7 +184,7 @@ P:NPC {
       },
       choices = {
         { text = "If peace works here, it can work anywhere.", next = "BACK", reply = "Oh, I want you to be right, with all my heart. I'd like to sell water to a tauren and an elf in Astranaar one day and have nobody stare.", fx = { align = { honor = 1 }, affinity = 1, learn = { "cenarion_circle" } } },
-        { text = "Peace only lasts where someone enforces it.", next = "BACK", reply = "Perhaps, and the Keeper does enforce it, I'll not deny that. But I like to think we'd keep it even if he didn't.", fx = { align = { honor = -1 }, learn = { "cenarion_circle" } } },
+        { text = "Peace only lasts where someone enforces it.", next = "BACK", reply = "The Keeper does enforce it, I'll not deny that. But I like to think we'd keep it even if he didn't.", fx = { align = { honor = -1 }, learn = { "cenarion_circle" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -224,7 +224,7 @@ P:NPC {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Oh, it's you. Come, step lightly, and I'll show you where the best silverleaf hides. Not everyone gets told." },
     { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Step lightly, please, and stay on the path. The herbs don't know you, and I'm not certain I do either." },
     { id = "g_default", text = "Shh, step lightly. The silverleaf by the lake is just opening." },
-    { id = "g_back", when = { metBefore = true }, text = "You've returned. The grove remembers your footsteps, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "You've returned. The grove remembers your footsteps, and I know them now as well." },
   },
 
   notice = {
@@ -243,7 +243,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "I think they dream, which is nearly the same thing, and the closer they grow to the lake, the deeper their dreams seem. A shaman might hear them better than I can, so if you ever do, I'd love to know what a mageroyal dreams about, because I suspect it's something sweet." } },
       choices = {
         { text = "I'll listen for you, Malvor, and tell you what I hear.", next = "BACK", reply = "Would you? Oh, I'd be so grateful! I've wondered for years, and the druids only smile at me when I ask. Tell me even if it's strange.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Herbs are for gathering. Spirits are a different matter.", next = "BACK", reply = "Perhaps, but I've never been able to tell them apart here, not truly. The whole grove seems half spirit and half leaf to me.", fx = { align = { order = 1 } } },
+        { text = "Herbs are for gathering. Spirits are a different matter.", next = "BACK", reply = "Elsewhere, maybe. I've never been able to tell them apart here, not truly. The whole grove seems half spirit and half leaf to me.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -252,7 +252,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Plants notice, I'd say, though I've no proof but a feeling. The silverleaf droops when the guards march past and lifts again when the druids walk by, and I've always wondered what a plant would make of the Light, which is a different sort of brightness than the moon's." } },
       choices = {
         { text = "I'll walk lightly among them, then, and not disturb them.", next = "BACK", reply = "Do. Watch the silverleaf as you pass and see if it doesn't lift a little behind you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Plants don't notice anything. They're just plants.", next = "BACK", reply = "Perhaps, but you'd be surprised what a plant can notice, if you watch it long enough. I've spent years watching.", fx = { align = { light = -1 } } },
+        { text = "Plants don't notice anything. They're just plants.", next = "BACK", reply = "You'd be surprised what a plant can notice, if you watch it long enough. I've spent years watching.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -300,7 +300,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Wake it, I suspect, and not gently. The Emerald Dream is a quiet place by all accounts and the arcane is a very loud magic, so I like to keep the two well apart, the way you'd keep a lantern away from straw." } },
       choices = {
         { text = "Then I'll keep my magic far from the herbs.", next = "BACK", reply = "The Dream thanks you, I think. The silverleaf certainly will.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Some things ought to be woken, Malvor.", next = "BACK", reply = "Perhaps, but I'd rather the druids did the waking, and gently. I've seen what a startled sleeper does, and the druids sleep very deep.", fx = { align = { order = -1 } } },
+        { text = "Some things ought to be woken, Malvor.", next = "BACK", reply = "If they ought to be, I'd rather the druids did the waking, and gently. I've seen what a startled sleeper does, and the druids sleep very deep.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -633,7 +633,7 @@ P:NPC {
       },
       choices = {
         { text = "Then watch me. I'll give you nothing to find.", next = "BACK", fx = { align = { honor = 1 } } },
-        { text = "Your war isn't my war, and never has been.", next = "BACK", reply = "Perhaps not, but your Warchief's war is in my forest, and you share his banner. I'll sell you a bow, but don't ask me to like it.", fx = { align = { honor = -1 } } },
+        { text = "Your war isn't my war, and never has been.", next = "BACK", reply = "Your Warchief's war is in my forest all the same, and you share his banner. I'll sell you a bow, but don't ask me to like it.", fx = { align = { honor = -1 } } },
         { text = "I've never set foot in Ashenvale. Judge me, not the Warsong.", tag = "Persuade", next = "xtauren_soft",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "DRUID" }, { reputation = { faction = "Cenarion Circle", min = "honored" } } } } },
           fail = { next = "xtauren_fail", fx = { affinity = -1 } } },
@@ -851,7 +851,7 @@ P:NPC {
     },
     xnelf = {
       lines = {
-        { id = "xnelf_default", text = "No, and I do not blame them. Ten thousand years is a long time to believe one is the forest's only friend. I believed it. Then a tauren twice my height thanked my soup pot, quite seriously, for its service. One cannot go on feeling superior after that." },
+        { id = "xnelf_default", text = "I do not blame them. Ten thousand years is a long time to believe one is the forest's only friend. I believed it. Then a tauren twice my height thanked my soup pot, quite seriously, for its service. One cannot go on feeling superior after that." },
       },
       choices = {
         { text = "I'll carry that tale home. Something else.", next = "BACK", fx = { affinity = 1 } },

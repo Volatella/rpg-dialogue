@@ -31,7 +31,7 @@ P:NPC {
       },
     },
     q7_nials2 = {
-      lines = { { id = "q7_nials2_l", text = "He is, and he knows it, which is the trouble. He's also the one who sentenced a sentry to feed a goat for a month after a false alarm, and that goat still follows him round the camp like a deserter looking for pardon." } },
+      lines = { { id = "q7_nials2_l", text = "Utterly, and he knows it, which is the trouble. He's also the one who sentenced a sentry to feed a goat for a month after a false alarm, and that goat still follows him round the camp like a deserter looking for pardon." } },
       choices = {
         { text = "Every camp needs a goat.", next = "BACK", reply = "So Nials says. I suspect he's grown fond of it, though he'd hang before admitting it." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -99,7 +99,7 @@ P:NPC {
       },
     },
     hello = {
-      lines = { { id = "h_default", text = "Commander Amaren, of the Stromic army. Refuge Pointe is the last hill in Arathi that still flies Stromgarde's banner without question, and I mean to keep it that way." } },
+      lines = { { id = "h_default", text = "Commander Amaren, of the Stromic army. Refuge Pointe is the last hill in Arathi that still flies Stromgarde's banner without question, and it will fly there while I draw breath." } },
       again = { { id = "h_again", text = "The map won't change while I stand here talking, more's the pity. What is it?" }, { id = "h_again2", text = "There's more? Be quick about it, then." } },
       choices = {
         { text = "Who are Quae and Kinelory?", next = "quae" },
@@ -529,7 +529,7 @@ P:NPC {
     },
     w2_drum2 = {
       lines = {
-        { id = "w2_drum2_l", text = "He does, and my father's, who died at this gate the night we broke the camps open. That is why Drum put me here. He says a guard should stand where his blood has already stood." },
+        { id = "w2_drum2_l", text = "Mine and my father's, who died at this gate the night we broke the camps open. That is why Drum put me here. He says a guard should stand where his blood has already stood." },
       },
       choices = {
         { text = "Let me ask about something else.", next = "BACK" },
@@ -563,7 +563,7 @@ P:NPC {
       lines = { { id = "camps_default", text = "I was born in one, and I remember the bars and the lethargy that ate our spirit. Thrall woke us from that sleep, and I will die before I go back." } },
       choices = {
         { text = "No one should be caged like that.", next = "BACK", reply = "You speak with honor.", fx = { align = { honor = 1 } } },
-        { text = "The humans had reason to fear you.", next = "BACK", reply = "Perhaps, but they had no right to cage us.", fx = { align = { honor = -1 } } },
+        { text = "The humans had reason to fear you.", next = "BACK", reply = "Fear, yes. They had no right to cage us.", fx = { align = { honor = -1 } } },
         { text = "Back to what we were saying.", next = "BACK" },
       },
     },
@@ -734,7 +734,7 @@ P:NPC {
       lines = { { id = "losses_default", text = "Too many to count, and some of them friends I grew up with. We bury them on the north slope, facing Stromgarde, so they can see home." } },
       choices = {
         { text = "Their sacrifice won't be forgotten.", next = "BACK", reply = "Thank you, friend. That means something.", fx = { align = { honor = 1 } } },
-        { text = "They died for a lost cause.", next = "BACK", reply = "Perhaps, but it's our cause, lost or not.", fx = { align = { honor = -1 } } },
+        { text = "They died for a lost cause.", next = "BACK", reply = "Lost or not, it's our cause.", fx = { align = { honor = -1 } } },
         { text = "Back to what we were saying.", next = "BACK" },
       },
     },
@@ -746,7 +746,7 @@ P:NPC {
     },
     xserve = {
       lines = {
-        { id = "xs1", text = "Since before the Third War, when Stromgarde was a kingdom and Thoras Trollbane sat in the keep. Now his son leads us from a hill of tents, and I serve him all the same." },
+        { id = "xs1", text = "Since before the Third War, when Stromgarde was a kingdom and Thoras Trollbane sat in the keep. Now his son leads us from a hill of tents, and I serve him no less for it." },
       },
       choices = {
         { text = "What happened to King Trollbane?", next = "xking" },
@@ -830,7 +830,7 @@ P:NPC {
     q7_east2 = {
       lines = { { id = "q7_east2_l", text = "Every morning, with a little water poured on the earth and a word for the Winterhoof far away. The old grunt from Hammerfall came once and stood beside me without speaking, and I think he was greeting something of his own." } },
       choices = {
-        { text = "May An'she find us both tomorrow, brother.", next = "BACK", when = { race = "Tauren" }, reply = "He will, and he will be glad to see two of the herd where there was one." },
+        { text = "May An'she find us both tomorrow, brother.", next = "BACK", when = { race = "Tauren" }, reply = "An'she will be glad to see two of the herd where there was one." },
         { text = "Perhaps I'll join you one morning.", next = "BACK", reply = "You would be welcome. Come before the light, and bring nothing but quiet." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -856,7 +856,7 @@ P:NPC {
     yorcs = {
       lines = {
         { id = "ybarbrumnwinterhoof1", text = "Some come for armour, and some come to sit by the fire and say nothing. An old grunt who wore chains in that camp sits with me most evenings. He does not speak of it, and I do not ask." },
-        { id = "ybarbrumnwinterhoof2", when = { race = "Orc" }, text = "Your people carry much sorrow in this place. The spirits feel it, and so do I." },
+        { id = "ybarbrumnwinterhoof2", when = { race = "Orc" }, text = "Your people carry much sorrow in this place. The spirits feel it, and it sits heavy on me as well." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1459,7 +1459,7 @@ P:NPC {
       },
     },
     stubborn = {
-      lines = { { id = "s_default", text = "It did, and Stromgarde was the first city of men because of it. We'll hold it for Thoradin's line, or what's left of it, until we can't hold anything at all." } },
+      lines = { { id = "s_default", text = "Stromgarde was the first city of men because of it. We'll hold it for Thoradin's line, or what's left of it, until we can't hold anything at all." } },
       choices = {
         { text = "Stromgarde deserves better from Stormwind.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "Hold fast. The Alliance will come.", next = "BACK", fx = { align = { order = 1 } } },
@@ -1784,7 +1784,7 @@ P:NPC {
     },
     xgot = {
       lines = {
-        { id = "xg1", text = "No, and he'll be back on that ridge tomorrow. The Syndicate fight like cowards, from cover and in the dark, and we lose good warriors to men we never see." },
+        { id = "xg1", text = "He got away, and he'll be back on that ridge tomorrow. The Syndicate fight like cowards, from cover and in the dark, and we lose good warriors to men we never see." },
       },
       choices = {
         { text = "Fight them the same way. Ambush the ambushers.", next = "BACK", reply = "Hah. You'd make a good scout. The captains won't like it.", fx = { align = { honor = -1 } } },

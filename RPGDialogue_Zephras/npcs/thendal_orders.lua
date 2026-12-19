@@ -765,7 +765,7 @@ P:NPC {
       },
       choices = {
         { text = "The High Order is right. We should master our own magic.", next = "BACK", reply = "We should, and carefully, which is the part Falorne tends to skip. Read first, then master.", fx = { affinity = 1, align = { order = 1 }, learn = { "two_orders" } } },
-        { text = "The Windshapers may be right. The spirits could yet return.", next = "BACK", reply = "They may, and I'll write it down most gladly if they do. Until then, I'll keep reading.", fx = { align = { order = -1 }, learn = { "two_orders" } } },
+        { text = "The Windshapers may be right. The spirits could yet return.", next = "BACK", reply = "If they do, I'll write it down most gladly if they do. Until then, I'll keep reading.", fx = { align = { order = -1 }, learn = { "two_orders" } } },
         { text = "Enough of the orders. Something else.", next = "BACK", fx = { learn = { "two_orders" } } },
       },
     },
@@ -937,7 +937,7 @@ P:NPC {
       },
       choices = {
         { text = "The village's. Our children come before any beast.", next = "BACK", reply = "Most would say the same, and I can't call it wrong. Only remember the beasts didn't break the isle.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "The beasts'. They never asked the isle to crumble.", next = "BACK", reply = "You've a gentle heart, and Valreaa would sigh at you. I'm glad of you all the same.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "The beasts'. They never asked the isle to crumble.", next = "BACK", reply = "You've a gentle heart, and Valreaa would sigh at you. I'm glad of you anyhow.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Neither. A druid keeps the balance, not a side.", next = "BACK", reply = "I give the same answer, and I've the claw marks to show how hard it is to keep.", fx = { affinity = 1, trait = { patient = 1 } } },
       },
     },

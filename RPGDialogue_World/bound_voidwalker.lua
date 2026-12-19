@@ -807,7 +807,7 @@ P:Pool {
         { id = "xo_default", text = "It is so, master. Gul'dan's warlocks drank the life out of Draenor to feed their spells, and the land died under them, and your people came through the Dark Portal looking for a new one. You carry their craft, but you were not there." },
       },
       choices = {
-        { text = "I'll use their power without repeating their crimes.", next = "BACK", reply = "Few of your people have tried it, master, and fewer managed. Thrall's Horde is watching you to see if it can be done, and so am I.", fx = { align = { light = 1 }, learn = { "thrall" } } },
+        { text = "I'll use their power without repeating their crimes.", next = "BACK", reply = "Few of your people have tried it, master, and fewer managed. Thrall's Horde is watching you to see if it can be done, and I watch with them.", fx = { align = { light = 1 }, learn = { "thrall" } } },
         { text = "Draenor was weak. The strong took what they needed.", next = "BACK", reply = "Pray you never meet anything stronger, master, though if you do, I will be in front of it.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

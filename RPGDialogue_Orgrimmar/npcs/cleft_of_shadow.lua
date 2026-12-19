@@ -815,7 +815,7 @@ P:NPC {
     },
     souls = {
       big = true,
-      lines = { { id = "so_default", text = "Never, and I don't care how much gold they offer. A trader has to draw the line somewhere, and I draw mine at anything that used to be alive and still might be." } },
+      lines = { { id = "so_default", text = "Not for any price. I don't care how much gold they offer. A trader has to draw the line somewhere, and I draw mine at anything that used to be alive and still might be." } },
       choices = {
         { text = "Good. Some trades shouldn't be made.", next = "BACK", reply = "They shouldn't. I've turned away a Burning Blade buyer twice this month, and I'll turn him away a third time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Gold is gold. You're leaving money on the table.", next = "BACK", reply = "Leaving it, aye, and I'll keep leaving it. Gold from the wrong hand buys you a knife in the back.", fx = { align = { light = -1 } } },

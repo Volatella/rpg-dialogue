@@ -39,7 +39,7 @@ P:NPC {
       choices = {
         { text = "A reagent seller should label every vial truthfully.", next = "BACK", reply = "Every vial, every scroll, every time. A mislabelled reagent can take a novice's hand off.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the cloudy vials to novices; they won't know the difference.", next = "BACK", reply = "They'd learn the difference rather violently. Not from my shelves, they won't.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "A proper teacher would be patient with his students.", next = "BACK", reply = "He would, and he isn't, and I've made my peace with it. The gnomes haven't, quite.", fx = { align = { order = 1 } } },
+        { text = "A proper teacher would be patient with his students.", next = "BACK", reply = "He would, aye. He isn't, though, and I've made my peace with it. The gnomes haven't, quite.", fx = { align = { order = 1 } } },
         { text = "I'll provoke him into teaching me, then.", next = "BACK", reply = "Then bring a cushion for the stairs, because you'll be thrown down them at least once before it works.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Dawn.", next = "BACK" },
       },
@@ -67,7 +67,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Silverleaf and peacebloom, mostly, which the gnomes gather by the lake and bring up in sacks. Master Theocritus says plants are only magic that hasn't learned to sit still, and I've never had the courage to tell him how that sounds." } },
       choices = {
         { text = "Gathered with care and sorted well, they serve everyone who climbs here.", next = "BACK", reply = "That's kindly put, and I'll tell the gnomes you said so. They'll be very pleased with themselves.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Plants needn't sit still for anyone. They grow as they will.", next = "BACK", reply = "Don't they just? I rather like that about them. Don't tell Master Theocritus I said so.", fx = { align = { order = -1 } } },
+        { text = "Plants needn't sit still for anyone. They grow as they will.", next = "BACK", reply = "Don't they just? I rather like that about them. If Master Theocritus asks, I never said it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Scrolls, mostly: a little strength or stamina, written into the page and spent in one breath. They're for the moment a gnoll has you pinned, not for showing off at the inn." } },
       choices = {
         { text = "I'll keep one for the hard moment and fight fair until then.", next = "BACK", reply = "Wise, and the scrolls will last longer for it. Mind the gnolls on the road.", fx = { align = { order = 1 } } },
-        { text = "I'll read every one I can afford before a fight.", next = "BACK", reply = "Very strong for a very short time, and very poor after. I'll sell them to you all the same.", fx = { align = { order = -1 } } },
+        { text = "I'll read every one I can afford before a fight.", next = "BACK", reply = "Very strong for a very short time, and very poor after. I'll sell them to you regardless.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "It would, and I'd rather teach you to put one there yourself, because a rogue who knows how an enchantment's made can spot a fake one. Most of the enchanted daggers sold in Stormwind's back alleys are plain steel with a bit of glitter, and the buyers never know until it matters." } },
+      lines = { { id = "xrogue_default", text = "Things do go missing, so I'd rather teach you to put one there yourself, because a rogue who knows how an enchantment's made can spot a fake one. Most of the enchanted daggers sold in Stormwind's back alleys are plain steel with a bit of glitter, and the buyers never know until it matters." } },
       choices = {
         { text = "Then I'll learn the craft properly.", next = "BACK", reply = "Wonderful, because the world needs fewer glitter daggers. Come back with some dust and we'll start.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Glitter daggers sound like a fine business to me.", next = "BACK", reply = "A fine business, and that's exactly why I'll not teach you to make one. Learn the real thing first.", fx = { align = { order = -1 } } },
@@ -268,7 +268,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "It can, with the right dust and a steady hand! Though I'll tell you what I tell every warrior: an enchantment can't swing the blade for you, and the gnolls won't wait while you admire the glow." } },
       choices = {
         { text = "Then I'll train the arm first and enchant the blade after.", next = "BACK", reply = "Right order, and you'll be glad of it. Come back when your arm's ready.", fx = { align = { order = 1 } } },
-        { text = "I'll take every glow I can buy, and let the arm catch up.", next = "BACK", reply = "Your arm will thank you less than your purse, I'm afraid. I'll sell you the dust all the same.", fx = { align = { order = -1 } } },
+        { text = "I'll take every glow I can buy, and let the arm catch up.", next = "BACK", reply = "Your arm will thank you less than your purse, I'm afraid. Still, the dust is yours if you want it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Kitta.", next = "BACK" },
       },
     },
@@ -319,7 +319,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "In a heartbeat, though I'd want you to tell me what it's for first, because a rune for smiting and a rune for showing off look very much alike to the dust. A noble's son once asked me for a glowing sword to wear to a wedding, and I said no, which is the proudest thing I've done all year." } },
       choices = {
         { text = "It would be for the wicked only. You have my word.", next = "BACK", reply = "Your word is enough. I'll make you the finest rune I can manage. Come back when you've the dust.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A glowing hammer cows a crowd. That's worth something too.", next = "BACK", reply = "It might, but that's what the noble's son said too. I'll not make one for show.", fx = { align = { honor = -1 } } },
+        { text = "A glowing hammer cows a crowd. That's worth something too.", next = "BACK", reply = "That's just what the noble's son said too. I'll not make one for show.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

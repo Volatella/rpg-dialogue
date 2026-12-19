@@ -356,7 +356,7 @@ P:NPC {
       },
     },
     g_after2 = {
-      lines = { { id = "ga2_default", text = "I would, and I'd tell you to keep your axe in your belt while you're there. Nesingwary doesn't care what colour your skin is so long as you can shoot, and that's more than I can say for most humans, or most orcs." } },
+      lines = { { id = "ga2_default", text = "Gladly, and I'd tell you to keep your axe in your belt while you're there. Nesingwary doesn't care what colour your skin is so long as you can shoot, and that's more than I can say for most humans, or most orcs." } },
       choices = { { text = "Fair. Back to the road.", next = "g_road" } },
     },
     g_end = {
@@ -427,7 +427,7 @@ P:NPC {
     },
     grokor_fight = {
       lines = {
-        { id = "gf_default", text = "No, and that's what annoys me most, because his beasts fight like demons and come when they're called. I've never told him so, and if you tell him I said it, I'll call you a liar to your face." },
+        { id = "gf_default", text = "No worse at all, and that's what annoys me most, because his beasts fight like demons and come when they're called. I've never told him so, and if you tell him I said it, I'll call you a liar to your face." },
       },
       choices = {
         { text = "Your secret's safe with me, Ogromm.", next = "BACK", fx = { affinity = 1 } },
@@ -499,7 +499,7 @@ P:NPC {
         { id = "h_again2", text = "Speak up, then; everything in the pens is listening along with me." },
       },
       choices = {
-        { text = "A beast's trust must be earned with patience and care.", next = "BACK", reply = "Yes, and the beast always knows when you've been patient, even when you don't.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A beast's trust must be earned with patience and care.", next = "BACK", reply = "The beast always knows when you've been patient, even when you don't.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Starve a beast a little and it learns to obey.", next = "BACK", reply = "It learns to bite, friend, and one day it bites the hand that starved it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me what you can teach my beast.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Teach me to keep a beast alive out here.", next = "k_pens", when = { class = "HUNTER" } },
@@ -560,7 +560,7 @@ P:NPC {
       },
     },
     k_wolves = {
-      lines = { { id = "kw_default", text = "I did, and I lost every one of them to the war and the camps, which you'll hear about if you catch me on a bad night. When the Warchief freed us, I swore I'd spend the rest of my days keeping beasts instead of losing them, and Stonard's hunters get the benefit." } },
+      lines = { { id = "kw_default", text = "Long ago, and I lost every one of them to the war and the camps, which you'll hear about if you catch me on a bad night. When the Warchief freed us, I swore I'd spend the rest of my days keeping beasts instead of losing them, and Stonard's hunters get the benefit." } },
       choices = {
         { text = "That's a worthy oath, Grokor.", next = "k_pens", fx = { affinity = 1 } },
         { text = "Back to the keeping.", next = "k_pens" },
@@ -752,7 +752,7 @@ P:NPC {
 
     thrall = {
       lines = {
-        { id = "th_default", text = "He did, and he said the Horde needed someone at Stonard who understood what grows here, because a war is won with potions as much as with axes. I'd have come for less than that, but I won't pretend I didn't stand a little taller afterward." },
+        { id = "th_default", text = "Himself. He said the Horde needed someone at Stonard who understood what grows here, because a war is won with potions as much as with axes. I'd have come for less than that, but I won't pretend I didn't stand a little taller afterward." },
       },
       choices = {
         { text = "Does the Warchief really care about swamp herbs?", next = "thrall_why" },
@@ -888,7 +888,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and the spirits stir to greet you. Sit by the water with me, and we will listen together." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "The spirits are uneasy when you come near, and so am I. Say what you need, and then go." },
     { id = "g_default", text = "Peace, traveler. Speak softly here; the water is listening, and it has been sad a long time." },
-    { id = "g_back", when = { metBefore = true }, text = "The spirits of this place bring you back, and they remember you, and so do I." },
+    { id = "g_back", when = { metBefore = true }, text = "The spirits of this place bring you back, and they remember you, as I do." },
     { id = "g_shaman", when = { class = "SHAMAN" }, text = "A shaman, come so far east. Sit, and let us hear what the swamp has to say to you." },
   },
 
@@ -923,7 +923,7 @@ P:NPC {
       },
     },
     hm_mine = {
-      lines = { { id = "hmmine_default", text = "No, and no honest shaman would. A totem carved by another hand speaks with another voice, and the spirits would hear me and not you. But I will sit with you while you carve your own, if you are patient." } },
+      lines = { { id = "hmmine_default", text = "Not even for you. No honest shaman would. A totem carved by another hand speaks with another voice, and the spirits would hear me and not you. But I will sit with you while you carve your own, if you are patient." } },
       choices = {
         { text = "Then I'll look for a stone worth carving.", next = "BACK", reply = "Let the stone find you. It usually does.", fx = { affinity = 1 } },
         { text = "I'll ask about something else now.", next = "BACK" },
@@ -1014,7 +1014,7 @@ P:NPC {
           text = "I teach only those the spirits have already chosen, and you are not one of them. Still, you may sit and listen, because listening harms no one." },
       },
       again = {
-        { id = "h_again", text = "Water is patient, and so am I." },
+        { id = "h_again", text = "Water is patient, and I have had long years to learn from it." },
         { id = "h_again2", text = "Together, the spirits and I will listen." },
       },
       choices = {

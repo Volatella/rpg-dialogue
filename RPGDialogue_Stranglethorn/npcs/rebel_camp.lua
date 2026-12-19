@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "xpt_doren_default", text = "Kurzen happened, or whatever got into his head out here; one day he was our commander and the next he was something else, and most of the men followed him. A company is only as good as the one leading it, so remember that before you follow anyone into this jungle." } },
       choices = {
         { text = "A soldier follows orders, Lieutenant. That's what discipline means.", next = "BACK", reply = "I believed it too, right up until the orders were to burn a village with the people still in it. Discipline is a fine thing until it marches you somewhere you can't come back from.", fx = { align = { order = 1 } } },
-        { text = "No one should follow a leader blindly. Your men chose wrong.", next = "BACK", reply = "Some did, and some just didn't know which way to run when the Colonel changed. I'll not judge the ones who stayed too harshly, because I nearly stayed myself.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "No one should follow a leader blindly. Your men chose wrong.", next = "BACK", reply = "A few chose wrong. The rest just didn't know which way to run when the Colonel changed. I'll not judge the ones who stayed too harshly, because I nearly stayed myself.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
     },
     k_hunter = {
       lines = {
-        { id = "xhu_default", text = "You could, and you'd be the first one who came back with numbers instead of rumors. Kurzen's men move by night along the river, and they leave tracks a child could follow, which makes me think he wants us to follow them." },
+        { id = "xhu_default", text = "Then you'd be the first one who came back with numbers instead of rumors. Kurzen's men move by night along the river, and they leave tracks a child could follow, which makes me think he wants us to follow them." },
       },
       choices = {
         { text = "Then I'll follow, and watch for the trap.", next = "BACK", fx = { affinity = 2, trait = { cautious = 1 } } },
@@ -645,7 +645,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_nimetz_default", text = "It might ease it, but I'm a man of glassware as well as faith, and I want to know what causes it before I start praying at it. Faith without study gave Stormwind half its quack cures, and study without faith gave us Kel'Thuzad." } },
       choices = {
-        { text = "Trust the Light, Brother. Some things can't be measured in glass.", next = "BACK", reply = "Perhaps, but the Light gave me eyes and a mind as well as faith, and I intend to use all three. I'll pray when I'm sure what I'm praying against.", fx = { align = { light = 1 } } },
+        { text = "Trust the Light, Brother. Some things can't be measured in glass.", next = "BACK", reply = "I do trust it. The Light gave me eyes and a mind as well as faith, and I intend to use all three. I'll pray when I'm sure what I'm praying against.", fx = { align = { light = 1 } } },
         { text = "Study first. Faith alone has let too many sick men die.", next = "BACK", reply = "You've the instincts of a field surgeon, friend, and I'm glad of it. Faith carries the heart, but it's the glassware that finds the poison.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -654,7 +654,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_zg_default", text = "I believe you, because I've treated men who only heard the drums from a distance and woke screaming for weeks. Whatever the Gurubashi priests served, it fed on the blood of the living, and I've spent years at this table trying to understand what such a hunger does to a mind." } },
       choices = {
-        { text = "Places like that should be burned and forgotten, Brother.", next = "BACK", reply = "They should, and maybe one day they will be. But burning what we don't understand is how men go mad in the first place.", fx = { align = { light = 1 } } },
+        { text = "Places like that should be burned and forgotten, Brother.", next = "BACK", reply = "One day, perhaps, they will be. But burning what we don't understand is how men go mad in the first place.", fx = { align = { light = 1 } } },
         { text = "Understanding it might cure the madness. Study what's left.", next = "BACK", reply = "My thinking exactly, though I'll admit I'm afraid of what I'll find. Bring me what you can, and I'll study it carefully.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Will the madness fade now that Hakkar is gone?", next = "xcl_zg2" },
       },
@@ -770,7 +770,7 @@ P:NPC {
         { text = "You must have seen terrible things in the jungle, Brother.", next = "xlock", when = { class = "WARLOCK" } },
         { text = "Could the jungle itself have poisoned Kurzen's mind, Brother?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I saw Hakkar's altar, Brother. It was worse than you imagine.", next = "xcl_zg", when = { cleared = "Zul'Gurub", faction = "Alliance" } },
-        { text = "Keep your prayers, Brother, because they won't help out here.", next = "END", reply = "Perhaps not, but I'll keep praying anyway, because someone ought to. Walk carefully, friend, and stay away from my flasks.", fx = { align = { light = -1 } } },
+        { text = "Keep your prayers, Brother, because they won't help out here.", next = "END", reply = "I'll keep praying anyway, because someone ought to. Walk carefully, friend, and stay away from my flasks.", fx = { align = { light = -1 } } },
       },
     },
 
@@ -958,7 +958,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "The Colonel told them magic was the cause of everything that went wrong, and they believed him. Was he telling the truth, or just looking for someone to blame? I never knew, and I'm still not sure now." } },
       choices = {
         { text = "Kurzen lied to them. Magic didn't do this.", next = "BACK", reply = "I've thought so myself, but saying it in that camp would have cost me my neck. Thank you for saying it aloud.", fx = { align = { order = -1 } } },
-        { text = "He may have been right. Someone should investigate.", next = "BACK", reply = "Maybe, and I'd be the last to stop anyone looking. Just be careful, because whatever's out there doesn't like being looked at.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "He may have been right. Someone should investigate.", next = "BACK", reply = "Could be. I'd be the last to stop anyone looking. Just be careful, because whatever's out there doesn't like being looked at.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else, Thorsen?", next = "BACK" },
       },
     },
@@ -987,8 +987,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They did, to clear firing lines and make the trolls keep their distance, or so they said, but I watched them do it and some of them liked it too much. The jungle's growing back already, faster than I'd believe if I hadn't seen it, though it's growing back thorny." } },
       choices = {
-        { text = "Kurzen must answer for that fire. It was done for cruelty.", next = "BACK", reply = "It must, and I'll be there when it does if I can still stand. Some of the men liked it, and that's what I can't forget.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Burning ground in a war is no worse than burning a farm.", next = "BACK", reply = "Maybe, but I watched them laugh while it burned, and nobody laughs at a burning farm. It was more than strategy, whatever the Colonel said.", fx = { align = { order = -1 } } },
+        { text = "Kurzen must answer for that fire. It was done for cruelty.", next = "BACK", reply = "Kurzen will answer, and I'll be there when it does if I can still stand. Some of the men liked it, and that's what I can't forget.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Burning ground in a war is no worse than burning a farm.", next = "BACK", reply = "Say that to me after you've watched them laugh while it burned, and nobody laughs at a burning farm. It was more than strategy, whatever the Colonel said.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

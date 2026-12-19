@@ -197,7 +197,7 @@ P:NPC {
       lines = { { id = "aa_default", text = "They approve of results, which I provide, and they borrow my circles now and then for work they don't explain. We nod to one another across the canal, and that's all the approval anyone in this city expects." } },
       choices = {
         { text = "Whatever wins the war is worth using.", next = "BACK", reply = "The Society would say so too, and I find I agree with them on very little else. Results, as I said.", fx = { align = { honor = -1 } } },
-        { text = "Some weapons cost more than they're worth.", next = "BACK", reply = "Some do, and their owners learn the cost soon enough. I keep my circles clean and my accounts paid.", fx = { align = { honor = 1 } } },
+        { text = "Some weapons cost more than they're worth.", next = "BACK", reply = "Their owners learn the cost soon enough. I keep my circles clean and my accounts paid.", fx = { align = { honor = 1 } } },
         { text = "Back to the matter at hand.", next = "BACK" },
       },
     },
@@ -215,7 +215,7 @@ P:NPC {
     learned_cult = {
       lines = { { id = "lc_default", text = "I was a fool who wanted power and thought the price would come later, and I was right about the price. It came in a plague cloud over Andorhal, and I've been paying it back to the Scourge ever since, with interest." } },
       choices = {
-        { text = "Then we've both got debts to collect.", next = "BACK", reply = "We have, and I mean to collect mine in voidwalkers.", fx = { affinity = 1, trait = { stern = 1 } } },
+        { text = "Then we've both got debts to collect.", next = "BACK", reply = "So we have. Mine I mean to collect in voidwalkers.", fx = { affinity = 1, trait = { stern = 1 } } },
         { text = "Back to the matter at hand.", next = "BACK" },
       },
     },
@@ -430,7 +430,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and still in one piece. Good. The shadows have not taken you yet, and I'm glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "You return, and still in one piece. Good. The shadows have not taken you yet, which suits me well enough." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You again. The shadows can have you, for all I care today. Ask what you need and go." },
     { id = "g_default", text = "Another seeker in the dark. Come closer, and let me see what you're made of before the shadows do." },
     { id = "g_back", when = { metBefore = true }, text = "You come back to the dark, as they all do in the end, so sit and tell me what you've burned." },
@@ -588,7 +588,7 @@ P:NPC {
     },
     xshaman = {
       big = true,
-      lines = { { id = "xs_default", text = "They did, and they turned their backs on us, and Thrall had to beg them to come home. I don't ask the spirits for anything, shaman, and I won't pretend my art is clean, but the Legion's weapons will be turned on us again, and I'd rather one of us knew how they work." } },
+      lines = { { id = "xs_default", text = "They wept and turned their backs on us, and Thrall had to beg them to come home. I don't ask the spirits for anything, shaman, and I won't pretend my art is clean, but the Legion's weapons will be turned on us again, and I'd rather one of us knew how they work." } },
       choices = {
         { text = "Then know them, and never love them.", next = "BACK", reply = "A fair charge, and I'll carry it.", fx = { align = { light = 1 } } },
         { text = "Fair enough. A weapon is a weapon.", next = "BACK", reply = "Don't let the elements hear you say it, or you'll be walking home.", fx = { align = { light = -1 } } },
@@ -703,7 +703,7 @@ P:NPC {
       lines = { { id = "mc_default", text = "Ask any orc on a long march what he thinks of conjured water. Our allies are inconveniently alive, and a Forsaken mage who keeps them fed is one they don't mutter about. In this alliance, that's worth more than any fireball." } },
       choices = {
         { text = "The alliance matters. I'll keep them fed.", next = "m_road", reply = "Sensible. Resent it privately, the way I do, and keep conjuring.", fx = { align = { order = 1 } } },
-        { text = "Let the living fend for themselves.", next = "m_road", reply = "They will, and they'll remember who didn't help. Choose your contempt more carefully than that.", fx = { align = { order = -1 } } },
+        { text = "Let the living fend for themselves.", next = "m_road", reply = "They'll fend. They'll also remember who didn't help. Choose your contempt more carefully than that.", fx = { align = { order = -1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
     },
@@ -755,7 +755,7 @@ P:NPC {
       lines = { { id = "mot_default", text = "A great deal, if you stand in front. A warrior who holds the door lets me finish a spell, and I've told you what I think of mages who don't finish their spells." } },
       choices = {
         { text = "I'll hold the door, then.", next = "BACK", reply = "Hold it, and you'll be the only thing between me and the Scarlets that I don't despise.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Hold your own doors, mage.", next = "BACK", reply = "I will, and I'll freeze whoever comes through them, you included if you're slow.", fx = { align = { honor = -1 } } },
+        { text = "Hold your own doors, mage.", next = "BACK", reply = "Gladly. I'll freeze whoever comes through them, you included if you're slow.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1166,7 +1166,7 @@ P:NPC {
     },
     w3_where = {
       lines = {
-        { id = "w3_where_1", text = "No, and I've stopped asking the couriers. If it's in a frozen grave, it's ringing for nobody, and if it's in the Scourge's hands, I would rather not know which hand." },
+        { id = "w3_where_1", text = "Not a clue. I've stopped asking the couriers. If it's in a frozen grave, it's ringing for nobody, and if it's in the Scourge's hands, I would rather not know which hand." },
       },
       choices = {
         { text = "Let it lie, then. Something else.", next = "BACK" },

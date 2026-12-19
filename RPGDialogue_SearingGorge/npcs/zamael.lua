@@ -146,7 +146,7 @@ P:NPC {
         { id = "pf_default", text = "Forgiveness is a thing earned, and I have not earned it; asking would be one more lie in a life with too many. It matters little that my faith was rekindled after all I did. The prayer must be heard, and absolution is the last thing I expect." },
       },
       choices = {
-        { text = "That honesty is worth something.", next = "BACK", reply = "Perhaps, and it is all I have left to give. Thank you for hearing it, {g:brother|sister}.", fx = { align = { honor = 1 } } },
+        { text = "That honesty is worth something.", next = "BACK", reply = "It is all I have left to give. Thank you for hearing it, {g:brother|sister}.", fx = { align = { honor = 1 } } },
         { text = "Pride, even in penance. You'd rather suffer.", next = "BACK", reply = "You may be right, and I have wondered it myself in the long nights. Even so, I will not ask for what I have not earned.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

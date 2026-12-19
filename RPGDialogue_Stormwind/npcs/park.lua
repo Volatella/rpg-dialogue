@@ -51,7 +51,7 @@ P:NPC {
       },
     },
     prej_a = {
-      lines = { { id = "prej_a_default", text = "Rules and study, yes, and the Highborne had libraries finer than anything in Stormwind. I hope your rules hold better than theirs did, but I shall keep watching all the same." } },
+      lines = { { id = "prej_a_default", text = "Rules and study, yes, and the Highborne had libraries finer than anything in Stormwind. I hope your rules hold better than theirs did, but I shall keep watching nonetheless." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {

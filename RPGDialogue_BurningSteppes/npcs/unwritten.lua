@@ -195,7 +195,7 @@ P:NPC {
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return to the ash, {class}. I will greet you as the festival asks, though the Earth Mother has shown me little of you." },
     { id = "g_default", text = "Even here, in all this smoke, the new year comes. Welcome, {class}, to an old walker's strange resting place." },
     { id = "g_festival", when = { holiday = "lunar" }, text = "The year turns, and the festival lanterns burn even in this ash. You walked through the Steppes to honor an old wanderer, {class}, and I will carry that with me on every road." },
-    { id = "g_back", when = { metBefore = true }, text = "You return to the ash and the old walker. The Earth Mother is patient, and so am I." },
+    { id = "g_back", when = { metBefore = true }, text = "You return to the ash and the old walker. The Earth Mother is patient, and I have learned to be." },
     { id = "g_done", when = { questDone = TODO_QUEST("Dawnstrider the Elder") }, text = "My coin is yours already. Carry it out of this burnt land and somewhere green." },
   },
   notice = {

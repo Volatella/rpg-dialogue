@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "There are murlocs and gnolls and too few men to face them, so I'll take any help, spirits included. You're welcome here." } },
       choices = {
         { text = "I'll hold the line with you, Deputy. Westbrook won't fall.", next = "BACK", reply = "I'll hold you to that when the gnolls come up out of the river. We could use a few more like you.", fx = { align = { order = 1 } } },
-        { text = "Ask for more men. One shaman won't save you.", next = "BACK", reply = "I've asked, and I've asked again, and the letters come back thanking me for my patience, so I'll take one shaman and be glad of it.", fx = { align = { order = -1 } } },
+        { text = "Ask for more men. One shaman won't save you.", next = "BACK", reply = "I've asked, and I've asked again, and the letters come back thanking me for my patience, so I'll take one shaman and count myself lucky.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -163,7 +163,7 @@ P:NPC {
       },
       choices = {
         { text = "Then hold.", next = "BACK", reply = "I will, as long as there's a gate to hold. Somebody's got to.", fx = { align = { order = 1 } } },
-        { text = "That's not right.", next = "BACK", reply = "It isn't, and I've said as much in every letter. Nobody's answered yet.", fx = { align = { order = -1 }, affinity = 1, opinion = { westfall = "abandoned" } } },
+        { text = "That's not right.", next = "BACK", reply = "I've said as much in every letter. Nobody's answered yet.", fx = { align = { order = -1 }, affinity = 1, opinion = { westfall = "abandoned" } } },
       },
     },
     fine = {
@@ -200,7 +200,7 @@ P:NPC {
     },
     westfall_gryan = {
       lines = {
-        { id = "wg_default", text = "He holds Sentinel Hill with farmers and pitchforks, and he's doing the army's job better than the army would. Don't tell Marshal Dughan I said so." },
+        { id = "wg_default", text = "He holds Sentinel Hill with farmers and pitchforks, and he's doing the army's job better than the army would. If Marshal Dughan asks, I never said it." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "westfall", "people_militia" } } } },
     },

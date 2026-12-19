@@ -531,7 +531,7 @@ P:Pool {
     background = {
       { id = "bg_w2_horde", when = { faction = "Horde", ["not"] = { npcRace = { "Tauren", "Scourge", "Goblin" } } }, text = "I came across the sea with the Warchief's people, crammed into the hold of a stolen human ship, and I've never been so glad to see dry land as when we sighted Kalimdor." },
       { id = "bg_w2_alliance", when = { faction = "Alliance", ["not"] = { npcRace = { "NightElf", "Dwarf", "Gnome" } } }, text = "My family came down from Lordaeron with the refugees, three wagons and a goat, and only the goat ever complained about the road." },
-      { id = "bg1", text = "There's nothing in my life anyone would bother writing down, and I'd like to keep it that way." },
+      { id = "bg1", text = "There's nothing in my life anyone would bother writing down, and I'm content to leave it so." },
       { id = "bg_warm", when = { disposition = { min = 65 } }, text = "I lost my home in the wars like half the people you'll meet, and I've made a new one here. It's smaller, but it's mine." },
     },
   },
@@ -711,7 +711,7 @@ P:Pool {
       { id = "w_faire", text = "Tents, games and folk who are a deal too cheerful, and it moves on before anyone can work out where the money went. We double the patrols whenever it's in the country." },
     },
     ravenholdt = {
-      { id = "w_ravenholdt", text = "A manor in the Alterac hills, if you believe the tavern talk, where the best cutthroats in the world keep house. I've never been asked to find it, and I'd like to keep it that way." },
+      { id = "w_ravenholdt", text = "A manor in the Alterac hills, if you believe the tavern talk, where the best cutthroats in the world keep house. I've never been asked to find it, and I pray I never am." },
     },
     magni = {
       { id = "w_magni_a", when = { faction = "Alliance" }, text = "The King under the Mountain, and he's the Alliance's oldest friend. If the dwarves ever stop sending rifles and ale south, we'll know the world has really ended." },
@@ -1390,7 +1390,7 @@ P:Pool {
       { id = "p_kaldorei_h", when = { faction = "Horde" }, text = "They shoot our woodcutters in Ashenvale and call it protecting the forest. The Warsong have buried enough grunts under those trees to know an elf's patience runs out quick." },
     },
     tauren = {
-      { id = "p_tauren_a", when = { faction = "Alliance" }, text = "Big as a barn door and gentle as a lamb until you threaten their herds, from what the Theramore patrols say. I've never fought one, and I'd like to keep it that way." },
+      { id = "p_tauren_a", when = { faction = "Alliance" }, text = "Big as a barn door and gentle as a lamb until you threaten their herds, from what the Theramore patrols say. I've never fought one, and I hope I never have to." },
       { id = "p_tauren_h", when = { faction = "Horde" }, text = "The best neighbours the Horde ever had, and the strongest shoulders in any shield wall. When a tauren guard says the road is clear, I don't bother checking." },
     },
     mages = {
@@ -1443,7 +1443,7 @@ P:Pool {
     },
     alliance = {
       { id = "p_alliance_a", when = { faction = "Alliance" }, text = "Stormwind, Ironforge and Darnassus, and whoever else will still sign the papers. It's held this long, and I'm grateful every time the dwarves send their rifles south." },
-      { id = "p_alliance_h", when = { faction = "Horde" }, text = "The humans and their allies, who'd have us back in the camps if they had their way. I don't lose any sleep over them, but I keep my door barred all the same." },
+      { id = "p_alliance_h", when = { faction = "Horde" }, text = "The humans and their allies, who'd have us back in the camps if they had their way. I don't lose any sleep over them, but I keep my door barred just in case." },
     },
   },
 }

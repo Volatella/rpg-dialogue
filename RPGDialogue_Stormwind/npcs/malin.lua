@@ -316,7 +316,7 @@ P:NPC {
       },
       choices = {
         { text = "They should open their doors to every mage.", next = "BACK", reply = "Every mage? You've not met some of the ones I've taught, then. Still, a locked library helps nobody, and Dalaran's has been locked too long.", fx = { align = { order = -1 } } },
-        { text = "Caution is right. Their secrets nearly ended the world.", next = "BACK", reply = "They did, and there's a reason I don't sign every petition to open the vaults. Caution I can respect, though I'd like it to answer its letters.", fx = { align = { order = 1 } } },
+        { text = "Caution is right. Their secrets nearly ended the world.", next = "BACK", reply = "There's a reason I don't sign every petition to open the vaults. Caution I can respect, though I'd like it to answer its letters.", fx = { align = { order = 1 } } },
       },
     },
     dalaran_back = {
@@ -398,7 +398,7 @@ P:NPC {
     },
     xtower = {
       lines = {
-        { id = "xt_default", text = "Yes, and I've been rehearsing what to say to you, which is a ridiculous thing for an old man to do. Thank you, plainly, from me and from a man who isn't here to say it himself." },
+        { id = "xt_default", text = "I know. I've been rehearsing what to say to you, which is a ridiculous thing for an old man to do. Thank you, plainly, from me and from a man who isn't here to say it himself." },
       },
       choices = {
         { text = "He'd be proud of you, Malin.", next = "BACK", fx = { affinity = 2 } },

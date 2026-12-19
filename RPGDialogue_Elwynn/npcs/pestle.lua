@@ -244,12 +244,12 @@ P:NPC {
       },
       choices = {
         { text = "Some things shouldn't be sold.", next = "BACK", reply = "No, I suppose they shouldn't, and I'm glad the Light can't be bottled. I'd only spill it.", fx = { align = { light = 1 } } },
-        { text = "You'd make a fortune.", next = "BACK", reply = "I would, and I'd buy a proper shop in the Trade District. Ah, well, a man can dream.", fx = { align = { light = -1 }, trait = { witty = 1 } } },
+        { text = "You'd make a fortune.", next = "BACK", reply = "A fortune! I'd buy a proper shop in the Trade District. Ah, well, a man can dream.", fx = { align = { light = -1 }, trait = { witty = 1 } } },
       },
     },
     mage = {
       lines = {
-        { id = "mg_default", text = "Is it? Then please don't tell Maybell; she thinks I'm terribly clever, and I'd like to keep it that way." },
+        { id = "mg_default", text = "Is it? Then please don't tell Maybell; she thinks I'm terribly clever, and I'd rather she went on thinking it." },
       },
       choices = { { text = "Your secret's safe.", next = "BACK", fx = { affinity = 1 } } },
     },

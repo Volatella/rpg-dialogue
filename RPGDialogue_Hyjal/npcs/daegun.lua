@@ -211,7 +211,7 @@ P:NPC {
       },
       choices = {
         { text = "That alliance should have lasted.", next = "BACK", reply = "It should have, and I was there to see it stand, which makes it all the harder to watch it fall apart over trees and old grudges.", fx = { align = { honor = 1 } } },
-        { text = "Alliances of need end when the need does.", next = "BACK", reply = "Perhaps, and the Horde has learned that lesson too often, but I would like to believe something on this mountain was more than a bargain.", fx = { align = { honor = -1 } } },
+        { text = "Alliances of need end when the need does.", next = "BACK", reply = "The Horde has learned that lesson too often, but I would like to believe something on this mountain was more than a bargain.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

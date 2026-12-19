@@ -236,7 +236,7 @@ P:NPC {
       narr = "She pushes her goggles up and looks at you for the first time without squinting.",
       lines = { { id = "ho_default", text = "Not much, I'm afraid, just leper gnomes and troggs and Thermaplugg's machines rattling around the workshops. But every tunnel I seal is one less door they have into our city, and one day we'll walk back in." } },
       choices = {
-        { text = "We'll take it back. Mekkatorque swore it.", next = "BACK", reply = "He did, and I'm holding him to it, preferably with a parade.", fx = { align = { order = 1 } } },
+        { text = "We'll take it back. Mekkatorque swore it.", next = "BACK", reply = "I'm holding him to it, preferably with a parade.", fx = { align = { order = 1 } } },
         { text = "Forget the High Tinker. We'll do it ourselves.", next = "BACK", reply = "Ha! That's the spirit, though maybe don't say it that loudly in Ironforge.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -248,7 +248,7 @@ P:NPC {
     troggs = {
       lines = { { id = "t_default", text = "From under the city, deep down. Thermaplugg says they came up on their own, but the timing was awfully convenient, and the radiation was his idea in the first place." } },
       choices = {
-        { text = "Thermaplugg should face judgment.", next = "BACK", reply = "He should, and Mekkatorque would agree, if he could get down here.", fx = { align = { order = 1 } } },
+        { text = "Thermaplugg should face judgment.", next = "BACK", reply = "Mekkatorque would agree, if he could get down here.", fx = { align = { order = 1 } } },
         { text = "Just kill him and be done with it.", next = "BACK", reply = "I won't argue. I'll even lend you a charge.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Gnomeregan's refugees deserve fair prices, even down here.", next = "BACK", reply = "Oh, thank you! I keep telling myself that, and it's very nice to hear someone else say it out loud.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "No other shop for miles. You could charge whatever you like.", next = "BACK", reply = "I could, and I've done the sums, but the sums don't account for having to live with myself afterwards.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "No other shop for miles. You could charge whatever you like.", next = "BACK", reply = "I've done the sums, but the sums don't account for having to live with myself afterwards.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Why stay in Gnomeregan at all?", next = "stay" },
         { text = "What's the Clean Zone?", next = "clean" },
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -471,7 +471,7 @@ P:NPC {
     x6_check = {
       lines = {
         { id = "x6_check_l0", text = "Yes, and I'm glad you asked, because most visitors don't until they start to glow. Hold still, look at the lamp, and tell me: any headaches, metallic taste, or a sense that your teeth are humming?" },
-        { id = "x6_check_l1", when = { race = "Gnome" }, text = "Yes, and you of all people should know better than to wait. Hold still, look at the lamp, and tell me honestly: any headaches, metallic taste, or a sense that your teeth are humming?" },
+        { id = "x6_check_l1", when = { race = "Gnome" }, text = "Light, yes! You of all people should know better than to wait. Hold still, look at the lamp, and tell me honestly: any headaches, metallic taste, or a sense that your teeth are humming?" },
       },
       choices = {
         { text = "A little humming, now that you mention it.", next = "x6_check2", fx = { trait = { honest = 1 } } },
@@ -639,7 +639,7 @@ P:NPC {
     },
     x6_bandage2 = {
       lines = {
-        { id = "x6_bandage2_l0", text = "Probably, and I know it, and I'll keep doing it until Gnomeregan is ours again or the scrubbers win. Tell the Medic I said thank you, though, would you? I never stay long enough to say it myself." },
+        { id = "x6_bandage2_l0", text = "I know it, and I'll keep doing it until Gnomeregan is ours again or the scrubbers win. Tell the Medic I said thank you, though, would you? I never stay long enough to say it myself." },
       },
       choices = {
         { text = "I'll tell the Medic.", next = "BACK", fx = { affinity = 1 } },
@@ -685,7 +685,7 @@ P:NPC {
     fall = {
       lines = { { id = "f_default", text = "The troggs came up from below, and High Tinker Mekkatorque flooded the city with radiation to stop them, on Thermaplugg's advice. It didn't stop them, and it killed most of us instead." } },
       choices = {
-        { text = "Mekkatorque made a terrible choice.", next = "BACK", reply = "He did, and he knows it better than anyone. That's why he wants the city back so badly.", fx = { align = { order = -1 } } },
+        { text = "Mekkatorque made a terrible choice.", next = "BACK", reply = "He knows it better than anyone. That's why he wants the city back so badly.", fx = { align = { order = -1 } } },
         { text = "He did what he had to. Thermaplugg betrayed him.", next = "BACK", reply = "Aye, that's how I see it too, though not everyone in the Zone agrees.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

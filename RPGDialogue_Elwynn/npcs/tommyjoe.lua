@@ -232,7 +232,7 @@ P:NPC {
     },
     river_murlocs = {
       lines = {
-        { id = "rm_default", text = "Not this far down, though folk say they're thick round Crystal Lake and up east. I keep an eye on the water all the same." },
+        { id = "rm_default", text = "Not this far down, though folk say they're thick round Crystal Lake and up east. I keep an eye on the water anyway." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
     },
@@ -274,7 +274,7 @@ P:NPC {
     background = { { id = "tp_bg", text = "I was born a Stonefield and I'll have the farm one day, and that's my whole story, except the part that's across the river." } },
     advice = { { id = "tp_ad", text = "If you want to be somewhere you shouldn't, carry a hammer. Nobody asks a man with a hammer what he's doing." } },
     maybell_tommy = { { id = "tp_us", text = "She's the cleverest person in Elwynn and she likes me. I don't understand it either." } },
-    murlocs_east = { { id = "tp_murlocs", text = "Murlocs? Further east, folk say, though I keep an eye on the water all the same." } },
+    murlocs_east = { { id = "tp_murlocs", text = "Murlocs? Further east, folk say, though I watch the water close, just in case." } },
     _none = { { id = "tp_none", text = "Couldn't say. I'm just a farmer who stands by rivers." } },
     darkmoon_faire = { { id = "tp_darkmoon_faire", text = "The Faire's the best week of the year, because everybody's watching the jugglers and nobody's watching the river. That's all I'll say about it." } },
     holy_light = { { id = "tp_holy_light", text = "I prayed to the Light for the first time in years the night I met Maybell properly. I'm not saying it answered, but I'm not saying it didn't, either." } },

@@ -101,8 +101,8 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Some do, and I'll fight beside one if the Warchief asks it of me. But the warlocks of the Shadow Council sold our people to demons, and every orc who fought in the old Horde gets that taste in his mouth whenever he sees an imp." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Some do, and I'll fight beside one if the Warchief asks it of me. But the Shadow Council sold our people to demons, and every orc who fought in the old Horde gets that taste in his mouth seeing one, so don't stand it so close to me when you speak." },
+        { id = "xwarlock_default", text = "A few. I'll fight beside one if the Warchief asks it of me. But the warlocks of the Shadow Council sold our people to demons, and every orc who fought in the old Horde gets that taste in his mouth whenever he sees an imp." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "A handful have it. I'll fight beside one if the Warchief asks it of me. But the Shadow Council sold our people to demons, and every orc who fought in the old Horde gets that taste in his mouth seeing one, so don't stand it so close to me when you speak." },
       },
       choices = {
         { text = "I'll earn your respect openly, in battle.", next = "BACK", reply = "I'll be watching for it. Fight well enough, and maybe the old taste of fel will fade from my mouth.", fx = { align = { honor = 1 } } },
@@ -306,7 +306,7 @@ P:NPC {
       lines = { { id = "o_default", text = "It means you face your enemy and you don't strike his back, even when he'd strike yours. The Warchief taught us that our fathers forgot it, and I won't let my students forget it twice." } },
       choices = {
         { text = "Honor is what makes us more than beasts.", next = "BACK", reply = "The Warchief built this city on it. Keep it, and you'll be more than our fathers ever were.", fx = { align = { honor = 1 } } },
-        { text = "Honor is fine until it gets you killed.", next = "BACK", reply = "It might, and it's still worth it. Our fathers lived without it, and look where that got them.", fx = { align = { honor = -1 } } },
+        { text = "Honor is fine until it gets you killed.", next = "BACK", reply = "Then I'll die with it. It's still worth it. Our fathers lived without it, and look where that got them.", fx = { align = { honor = -1 } } },
       },
     },
     valley = {
@@ -337,7 +337,7 @@ P:NPC {
   },
   greetings = {
     { id = "g_disp_warm", when = { disposition = { min = 60 } }, text = "Careful round the beasts, friend, though they like you. Most of them, anyway." },
-    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your hands where the beasts can see them. They don't trust you, and neither do I." },
+    { id = "g_disp_cold", when = { disposition = { max = 34 } }, text = "Keep your hands where the beasts can see them. They don't trust you yet, and I'm in no hurry to either." },
     { id = "g_hi", text = "Mind the beasts. Most of them bite, and the rest are thinking about it." },
     { id = "g_hunter", when = { class = "HUNTER", pet = { type = "Beast" } }, text = "Bring {pet} in where I can see it. I'll judge the beast first and you after, the same as always." },
     { id = "g_nopet", when = { class = "HUNTER", minLevel = 12, ["not"] = { pet = { type = "Beast" } } }, text = "A hunter walking in alone. Either your beast is with the stable master or you've lost it, and I'd like to know which before we talk." },
@@ -472,7 +472,7 @@ P:NPC {
     },
     o_train = {
       lines = {
-        { id = "otr_default", text = "He did, and he sent you to the right orc. You've tamed and you've let go, and now I'll teach you to train, so that every beast you bind for a day leaves something behind in the one you keep. Xao'tsu down the hall will teach it the rest, if you bring him meat." },
+        { id = "otr_default", text = "Thotar sent you to the right orc. You've tamed and you've let go, and now I'll teach you to train, so that every beast you bind for a day leaves something behind in the one you keep. Xao'tsu down the hall will teach it the rest, if you bring him meat." },
         { id = "otr_active", when = { questActive = TODO_QUEST("Training the Beast") }, text = "Thotar's word reached me before you did, and he says your hands are steady on the rod. Stand there and I'll teach you to train what you've tamed, and then you'll be a hunter and not just a child with a pet." },
         { id = "otr_done", when = { questDone = TODO_QUEST("Training the Beast") }, text = "You learned it from me already, so I'll only remind you: every beast you tame can teach yours something, so tame widely and keep one. Xao'tsu will teach the rest, and he likes hunters who bring their beasts in fed." },
       },
@@ -699,7 +699,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_mc_default", text = "You did not kill him, because nobody can kill an elemental lord, but you sent him back to the realm of fire where he belongs, and that is a great thing. The Dark Iron dwarves tore him into this world centuries ago, and fire torn from its place goes mad, which is what you faced." } },
       choices = {
-        { text = "Every element has its place, and his isn't here.", next = "BACK", reply = "It isn't, and you've done the world a great service. The fire is back in the deep places where it belongs.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Every element has its place, and his isn't here.", next = "BACK", reply = "You've done the world a great service. The fire is back in the deep places where it belongs.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Places change, Kardris. Let the strong elements take what they can.", next = "BACK", reply = "Change? Ragnaros would burn the world and you'd call it change. The spirits would not forgive you.", fx = { align = { order = -1 } } },
         { text = "Ragnaros may return one day.", next = "xcl_mc2" },
       },
@@ -731,7 +731,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The earth holds up the warrior's feet and the fire fills his blood, so yes, though most warriors never stop to listen. Before the demons came, our warriors went to the shaman before every battle to ask the spirits' blessing, and I would see that custom return." } },
       choices = {
         { text = "Then I'll seek the spirits' blessing before I fight.", next = "BACK", reply = "Then come to me before your next battle, and I'll ask the spirits to bless your axe.", fx = { align = { light = 1 } } },
-        { text = "My axe needs no spirit's blessing, Kardris.", next = "BACK", reply = "Maybe not, but it would serve you better with it. The offer stands.", fx = { align = { light = -1 } } },
+        { text = "My axe needs no spirit's blessing, Kardris.", next = "BACK", reply = "Your axe, your choice. It would serve you better with it. The offer stands.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -739,7 +739,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Every beast has a spirit, and the spirits of the wild watch over those who walk with them honestly. Our ancestors hunted Draenor with wolves at their side long before the demons taught them to hunt their own kind, and the spirits remember that better than we do." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every beast has a spirit, and the spirits of the wild watch over those who walk with them honestly. Your {pet} has a calm spirit, and that comes from you, {class}, so keep it that way." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every beast has a spirit, and the spirits of the wild watch over those who walk with them honestly. Your {pet} has a calm spirit, and that comes from you, {class}, so see that it stays calm." },
       },
       choices = {
         { text = "I'll honour my companion's spirit in all I do.", next = "BACK", reply = "The spirits of the wild will watch over you both, then. I've seen them do it.", fx = { align = { light = 1 } } },
@@ -838,7 +838,7 @@ P:NPC {
     before_return = {
       lines = { { id = "br_default", text = "They already have, in every shaman who answers the elements' call. It is slow, and some orcs still long for the fel, but the spirits are patient with us." } },
       choices = {
-        { text = "Then those who cling to the fel must be stopped.", next = "BACK", reply = "They must, and I'll help if I'm asked. The fel took too much already.", fx = { align = { order = 1 } } },
+        { text = "Then those who cling to the fel must be stopped.", next = "BACK", reply = "I'll help if I'm asked. The fel took too much already.", fx = { align = { order = 1 } } },
         { text = "Each orc must find his own way back.", next = "BACK", reply = "They must, and the spirits will wait for them. The spirits waited for all of us in the camps.", fx = { align = { order = -1 } } },
       },
     },
@@ -915,7 +915,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your beast loves you, and mine would devour me the moment I faltered, so I suppose the difference is trust. Your {pet} doesn't care for me, I see, because animals can smell the Twisting Nether on our robes." },
       },
       choices = {
-        { text = "Trust is stronger than any binding, warlock.", next = "BACK", reply = "Perhaps, but trust can be betrayed, and a binding never forgets. I'll keep my bindings.", fx = { align = { light = 1 } } },
+        { text = "Trust is stronger than any binding, warlock.", next = "BACK", reply = "Trust can be betrayed, and a binding never forgets. I'll keep my bindings.", fx = { align = { light = 1 } } },
         { text = "Binding by will sounds more reliable than trust.", next = "BACK", reply = "It's why I sleep at all, though not soundly. Come and study, if you like.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -924,7 +924,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "It burned a world and carried us through the Dark Portal, and it cost us everything else, so I suppose that depends on how you count. The Warchief keeps us on a short chain, and I teach my students to remember why, which is more than the Shadow Council ever did." } },
       choices = {
-        { text = "Nothing the demons gave was worth what it cost us.", next = "BACK", reply = "Perhaps, and I won't argue it with a shaman. But the power was real, and so were the victories.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Nothing the demons gave was worth what it cost us.", next = "BACK", reply = "I won't argue it with a shaman. But the power was real, and so were the victories.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power, and only fools refuse a weapon.", next = "BACK", reply = "One of us, then. You've understood the Cleft better than most of the Valley, so welcome, shaman.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1006,7 +1006,7 @@ P:NPC {
     },
     fear2 = {
       narr = "He smiles slowly, and steps back half a pace so the shadow of the Cleft wall falls across his face.",
-      lines = { { id = "fe2_default", text = "She does, and she's right, and she's never understood why that isn't an insult. A frightened enemy makes mistakes your arithmetic can't predict, and every one of those mistakes is a gift to you, so learn her sums and my theatre both, and you'll outlive us." } },
+      lines = { { id = "fe2_default", text = "She's right to, and she's never understood why that isn't an insult. A frightened enemy makes mistakes your arithmetic can't predict, and every one of those mistakes is a gift to you, so learn her sums and my theatre both, and you'll outlive us." } },
       choices = { { text = "Sums and theatre. I'll learn both.", next = "BACK", reply = "Good. Don't tell her I said she was right; she'd never let me forget it." } },
     },
     whisper = {
@@ -1047,7 +1047,7 @@ P:NPC {
       big = true,
       lines = { { id = "rw_default", text = "Then the warlock was weak, and the Horde is better rid of him. That's the price of the art, and every student of mine pays it willingly." } },
       choices = {
-        { text = "Power like that should be watched closely.", next = "BACK", reply = "It should, and I watch it more closely than anyone. That's the art.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Power like that should be watched closely.", next = "BACK", reply = "No one watches it more closely than I do. That's the art.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Strength takes risks. The weak can stay above.", next = "BACK", reply = "And the weak are welcome to their sunlight. Down here, we take the risk.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },

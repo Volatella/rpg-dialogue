@@ -141,7 +141,7 @@ P:NPC {
     },
     guards = {
       big = true,
-      lines = { { id = "gu_default", text = "You could, and they'd thank you for it, and I'd sit in this cell until Theramore remembers I exist, which could be years. All I ask is that you think on whether you'd want the same, if your ship had gone down on the wrong beach." } },
+      lines = { { id = "gu_default", text = "Go on, then. They'd thank you for it, and I'd sit in this cell until Theramore remembers I exist, which could be years. All I ask is that you think on whether you'd want the same, if your ship had gone down on the wrong beach." } },
       choices = {
         { text = "Northwatch has its reasons. I won't interfere.", next = "BACK", reply = "Then I'll go on counting the stones in this wall, I suppose. I can't blame you for it, though I'd hoped the sea had taught you more mercy than it taught them.", fx = { align = { order = 1 } } },
         { text = "You're no spy. I won't call anyone.", next = "BACK", reply = "You've a kinder heart than anyone I've met since that ship went down. I won't forget it, and if I ever see the docks of Ratchet again, I'll tell them a stranger kept faith.", fx = { affinity = 2, align = { order = -1 } } },
@@ -353,7 +353,7 @@ P:NPC {
       lines = { { id = "li_default", text = "I keep them out of the hands of the Twilight's Hammer and the Burning Blade, who'd use them far worse than I do. You can call that hoarding if it helps, but I notice nobody from your temple has come to collect them instead." } },
       choices = {
         { text = "Then hand them to the Church and be done with it.", next = "BACK", reply = "The Church would lock them in a vault and forget them, and in twenty years some clever acolyte would find the key. I'd rather keep my eye on them myself.", fx = { align = { order = 1 } } },
-        { text = "Fair enough. Keep them from worse hands.", next = "BACK", reply = "That's more generous than I expected from you, and I'll take it. Stand back from the circle all the same.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Fair enough. Keep them from worse hands.", next = "BACK", reply = "That's more generous than I expected from you, and I'll take it. Stand back from the circle, though.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -75,7 +75,7 @@ P:NPC {
       },
       choices = {
         { text = "He stayed out of duty to them.", next = "w3_duty" },
-        { text = "Gregor sounds a hard man.", next = "BACK", reply = "He was, and now he walks his mill with his eyes empty, and I find that I don't pity him as much as I ought to." },
+        { text = "Gregor sounds a hard man.", next = "BACK", reply = "Hard as millstones, and now he walks his mill with his eyes empty, and I find that I don't pity him as much as I ought to." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -195,7 +195,7 @@ P:NPC {
   },
 
   greetings = {
-    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and no shelf-bitten fingers this time. Come in; Rupert hasn't frightened you off, and I'm glad of it." },
+    { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ah, it's you, and no shelf-bitten fingers this time. Come in; Rupert hasn't frightened you off, which is more than I can say for most." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "At my shelf again? Hands off it, buy what you mean to buy, and let me get back to my books." },
     { id = "g_default", text = "Keep your hands off the shelf unless you mean to buy. Some of these books bite, and the rest are worse." },
     { id = "g_lock", when = { class = "WARLOCK" }, text = "A warlock, and a customer, I hope. I was beginning to think Rupert had frightened all the custom away." },
@@ -585,7 +585,7 @@ P:NPC {
     },
     d2_living = {
       lines = {
-        { id = "d2_living_1", text = "You do, and I'll not pretend I'm not one of the starers. The Dark Lady says the Horde are our allies, so you're welcome on my road, but I've spent a long time learning that warm things in Tirisfal are usually Crusaders." },
+        { id = "d2_living_1", text = "I'll not pretend I'm not one of the starers. The Dark Lady says the Horde are our allies, so you're welcome on my road, but I've spent a long time learning that warm things in Tirisfal are usually Crusaders." },
       },
       choices = {
         { text = "The Crusade would cut me down as fast as you.", next = "BACK", reply = "Faster, I'd guess, since they've had more practice on things like you. Walk on, then, friend." },
@@ -1140,7 +1140,7 @@ P:NPC {
     },
     x3_room2 = {
       lines = {
-        { id = "x3_room2_1", text = "No, because I've sat in worse places, and he isn't here; I've listened. What bothers me is that nobody remembers his name, Renee included, and that I could go the same way up here without anyone downstairs noticing for a week." },
+        { id = "x3_room2_1", text = "No, because I've sat in worse places, and he isn't here; I've listened. What bothers me is that nobody remembers his name, Renee included, and that I could go the same way up here without anyone downstairs noticing for days." },
       },
       choices = {
         { text = "I'd notice, Mort. I'll come up again.", next = "BACK", reply = "Would you? Then I'll keep the glass clean, in case.", fx = { affinity = 1 } },
@@ -1515,7 +1515,7 @@ P:NPC {
       },
       choices = {
         { text = "A fair trade, I'd say. Something else, Eliza.", next = "BACK" },
-        { text = "Boar fat and beeswax. I could make that myself.", next = "BACK", when = { profession = "Leatherworking" }, reply = "You could, and you'd do it worse than me the first five times. Come back and tell me about the sixth." },
+        { text = "Boar fat and beeswax. I could make that myself.", next = "BACK", when = { profession = "Leatherworking" }, reply = "Go on, then. You'd do it worse than me the first five times. Come back and tell me about the sixth." },
       },
     },
     x3_living = {
@@ -1880,7 +1880,7 @@ P:NPC {
     },
     x3_grow = {
       lines = {
-        { id = "x3_grow_1", text = "I would, and I don't get to ask often, since the dead mostly farm what I farm. Tell me, where you come from, what grows well in the ground?" },
+        { id = "x3_grow_1", text = "Very much. I don't get to ask often, since the dead mostly farm what I farm. Tell me, where you come from, what grows well in the ground?" },
       },
       choices = {
         { text = "In Mulgore, corn and grain, and the plains go on forever.", next = "BACK", when = { race = "Tauren" }, reply = "Forever? I'd give my good arm to see a field like that, just once, with the wind going over it." },
@@ -2088,7 +2088,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you tell them, about the names?", next = "w3_names" },
-        { text = "He sounds a good teacher.", next = "BACK", reply = "He is, and don't tell him I said so. We've an understanding, and it relies on neither of us praising the other." },
+        { text = "He sounds a good teacher.", next = "BACK", reply = "The best, and don't tell him I said so. We've an understanding, and it relies on neither of us praising the other." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -2239,7 +2239,7 @@ P:NPC {
       },
       choices = {
         { text = "That sounds like friendship, of a sort. Something else.", next = "BACK" },
-        { text = "Your wife is kinder than she lets on.", next = "BACK", reply = "She is, and she'd box my ears for telling you so, so let's keep it between us." },
+        { text = "Your wife is kinder than she lets on.", next = "BACK", reply = "Much kinder, and she'd box my ears for telling you so, so let's keep it between us." },
       },
     },
     x3_waiting = {
@@ -2283,7 +2283,7 @@ P:NPC {
       lines = { { id = "be_default", text = "A clerk, if you can credit it. I kept the tally books for the grain merchants in this very town, and I could tell you the price of a bushel in any month of the last ten years I was breathing." } },
       choices = {
         { text = "A man should keep his word to his wife, even after death.", next = "BACK", reply = "I keep mine to her every day. Death didn't change that, and I'd not let it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Death ends every vow. Nobody holds the dead to their old promises.", next = "BACK", reply = "Maybe not, but I hold myself to them, and Mrs. Winters would never let me forget otherwise.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Death ends every vow. Nobody holds the dead to their old promises.", next = "BACK", reply = "Nobody else, perhaps. I hold myself to them, though, and Mrs. Winters would never let me forget otherwise.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "That's a long way from an anvil.", next = "before2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2613,7 +2613,7 @@ P:NPC {
         { id = "h_again3", text = "Surprise me. I do enjoy a question I haven't heard this week." },
       },
       choices = {
-        { text = "A warlock owes his demon the truth about its bargain.", next = "BACK", reply = "You do, and the clever ones remember when you don't. Mine certainly did.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A warlock owes his demon the truth about its bargain.", next = "BACK", reply = "Every word of it. The clever ones remember when you don't. Mine certainly did.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Lie to your demon. It's only a tool, and tools don't need truth.", next = "BACK", reply = "Tools don't bite back, either, and demons do. You'll learn that lesson eventually.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your grimoires. I want the hungrier ones.", next = "BUSINESS", when = { class = "WARLOCK" } },
         { text = "Two demon trainers, in one small tavern.", next = "two" },
@@ -2655,7 +2655,7 @@ P:NPC {
     speak2 = {
       lines = { { id = "sp2_default", text = "That Rupert Boch's pupils are well drilled and frightened of him, which is as it should be. And that the newly risen make careless masters at first, because a person who has already died once is slow to believe that anything worse can happen." } },
       choices = {
-        { text = "Something worse can always happen.", next = "BACK", reply = "It can, and I have a shelf of books describing it. I am glad that one of us did not need to read them to know.", fx = { affinity = 1 } },
+        { text = "Something worse can always happen.", next = "BACK", reply = "I have a whole shelf of books describing it. I am glad that one of us did not need to read them to know.", fx = { affinity = 1 } },
         { text = "Can we turn to something else, Gina?", next = "BACK" },
       },
     },
@@ -2810,7 +2810,7 @@ P:NPC {
     dried = {
       lines = { { id = "dr_default", text = "Fresh, always, if you can use it the same day, and almost nobody can. A dried herb gives up a little strength and gains a year on the shelf, and Tirisfal's herbs dry better than most, since they are slow to rot even when you would like them to." } },
       choices = {
-        { text = "Every vial should be labelled plainly, cheap or leaded.", next = "BACK", reply = "Yes, and every one of mine is, in my own hand. The apothecaries could stand to learn that.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every vial should be labelled plainly, cheap or leaded.", next = "BACK", reply = "Every one of mine is, in my own hand. The apothecaries could stand to learn that.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the cheap vials as leaded. Few would ever notice the difference.", next = "BACK", reply = "The ones who'd notice are the ones who'd be poisoned. I'll keep my labels honest, thank you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Faruza would say to pick your own.", next = "dried2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -3025,7 +3025,7 @@ P:NPC {
       },
     },
     room = {
-      lines = { { id = "rm_default", text = "I did, and Innkeeper Renee was good enough to stop asking when I would be leaving. I need a table, a lamp and a door that shuts, and the Undercity's Apothecarium has too many people in it who want to know what one is doing." } },
+      lines = { { id = "rm_default", text = "For good, and Innkeeper Renee was good enough to stop asking when I would be leaving. I need a table, a lamp and a door that shuts, and the Undercity's Apothecarium has too many people in it who want to know what one is doing." } },
       choices = {
         { text = "And the tavern below doesn't trouble you?", next = "room2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -3310,7 +3310,7 @@ P:NPC {
       },
       choices = {
         { text = "Clyde doesn't want any of that?", next = "x3_plans2" },
-        { text = "You'd need a great deal of coin.", next = "BACK", reply = "I would, and I've half of it saved already in a jar behind the old boathouse posts, which you never heard me say." },
+        { text = "You'd need a great deal of coin.", next = "BACK", reply = "I've half of it saved already in a jar behind the old boathouse posts, which you never heard me say." },
       },
     },
     x3_plans2 = {
@@ -3381,7 +3381,7 @@ P:NPC {
       },
     },
     clyde = {
-      lines = { { id = "cl_default", text = "We do, and it works. He'd fish all day and never sell so much as a hook, and I'd sell hooks all day and never wet a line, so he draws the customers and I see they don't leave empty-handed." } },
+      lines = { { id = "cl_default", text = "Odd, and it works. He'd fish all day and never sell so much as a hook, and I'd sell hooks all day and never wet a line, so he draws the customers and I see they don't leave empty-handed." } },
       choices = {
         { text = "He says you'd sell his whole catch to the apothecaries.", next = "clyde2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -3389,7 +3389,7 @@ P:NPC {
     },
     clyde2 = {
       big = true,
-      lines = { { id = "cl2_default", text = "I would, and I've the buyer waiting. Apothecary Johaan pays silver for fish oil and more for the livers, and that soft-headed man catches a basket a day and tips it back in the lake. I say the Forsaken can't afford to throw away anything of use." } },
+      lines = { { id = "cl2_default", text = "In a heartbeat. I've the buyer waiting. Apothecary Johaan pays silver for fish oil and more for the livers, and that soft-headed man catches a basket a day and tips it back in the lake. I say the Forsaken can't afford to throw away anything of use." } },
       choices = {
         { text = "You're right. Sentiment won't feed the war.", next = "BACK", reply = "At last! Say it to him on your way past, and say it slowly. I've been saying it for a year.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "It's his catch. Let the man have his peace.", next = "BACK", reply = "Oh, I do, I do. I only complain about it, which is my peace, and he's never begrudged me that.", fx = { align = { honor = 1 } } },
@@ -3489,7 +3489,7 @@ P:NPC {
       },
       choices = {
         { text = "Does he pay well?", next = "d2_orders2" },
-        { text = "The Executor doesn't strike me as a pleaser.", next = "BACK", reply = "He isn't, and nor is his list. I keep a stack of plain gloves ready, so he only has to wait for the fancy ones." },
+        { text = "The Executor doesn't strike me as a pleaser.", next = "BACK", reply = "Nor is his list. I keep a stack of plain gloves ready, so he only has to wait for the fancy ones." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -3547,7 +3547,7 @@ P:NPC {
       },
     },
     rand = {
-      lines = { { id = "ra_default", key = true, text = "We did, and within a day of each other, which I'm told hardly ever happens. I woke first and I sat by him until he stirred, because I'd decided that if he was coming back, the first thing he saw was going to be someone he knew." } },
+      lines = { { id = "ra_default", key = true, text = "Within a day of each other, too, which I'm told hardly ever happens. I woke first and I sat by him until he stirred, because I'd decided that if he was coming back, the first thing he saw was going to be someone he knew." } },
       choices = {
         { text = "And if he hadn't woken?", next = "rand2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -3671,7 +3671,7 @@ P:NPC {
         { id = "d2_other2_1", text = "Not a copper. It went stiff as a board and then it went green, and the apothecaries took it off my hands because they'd never seen one. That's the trouble with Tirisfal: the only buyers for anything strange are Johaan's people in Brill." },
       },
       choices = {
-        { text = "Johaan buys everything strange, I hear.", next = "BACK", reply = "He does, and he never says what for, and I've stopped asking." },
+        { text = "Johaan buys everything strange, I hear.", next = "BACK", reply = "Everything, and he never says what for, and I've stopped asking." },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -3734,7 +3734,7 @@ P:NPC {
       },
     },
     shelene = {
-      lines = { { id = "se_default", text = "She does, and she did when we were alive, and I've never seen cause to change it. I'm the one who chats to the customers and she's the one who knows what anything costs, and a house needs both, but it needs hers more." } },
+      lines = { { id = "se_default", text = "Since long before we died, and I've never seen cause to change it. I'm the one who chats to the customers and she's the one who knows what anything costs, and a house needs both, but it needs hers more." } },
       choices = {
         { text = "She told me she sat by you until you woke.", next = "shelene2", when = { heardLine = "tir_shelene.ra_default" } },
         { text = "You're a lucky man, living or dead.", next = "BACK", reply = "Don't I know it. I tell her so once a day, and she tells me to get on with the scraping.", fx = { affinity = 1 } },
@@ -3749,7 +3749,7 @@ P:NPC {
       },
     },
     beasts = {
-      lines = { { id = "be_default", text = "Darkhounds, first and last, and the worgs if you go as far as the Silverpine road. The duskbats when you've got the hands for them. Leave the plagued bears alone, because the hide comes away in patches and the smell stays in your knife for a week." } },
+      lines = { { id = "be_default", text = "Darkhounds, first and last, and the worgs if you go as far as the Silverpine road. The duskbats when you've got the hands for them. Leave the plagued bears alone, because the hide comes away in patches and the smell stays in your knife all season." } },
       choices = {
         { text = "The sickness spoils even the skin, then.", next = "beasts2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -3843,7 +3843,7 @@ P:NPC {
     },
     x3_nervous2 = {
       lines = {
-        { id = "x3_nervous2_1", text = "Hold on to somethin' that's bolted down, and if it ain't bolted down, hold on to me, because I always know where the bolts are. Listen, listen, in all my years on this route I've lost a few crates and one very nice hat, and not a single passenger, and I mean to keep it that way." },
+        { id = "x3_nervous2_1", text = "Hold on to somethin' that's bolted down, and if it ain't bolted down, hold on to me, because I always know where the bolts are. Listen, listen, in all my years on this route I've lost a few crates and one very nice hat, and not a single passenger, and I ain't about to start now." },
       },
       choices = {
         { text = "One very nice hat. Reassuring. Something else.", next = "BACK" },
@@ -4029,7 +4029,7 @@ P:NPC {
       },
       choices = {
         { text = "The sensible goblin. I'll tell everyone. Something else?", next = "BACK" },
-        { text = "Sensible doesn't buy a ship, Hin.", next = "BACK", reply = "No, but it don't sink one either, and I'd rather be the goblin still flyin' in ten years than the one with the flashy hat." },
+        { text = "Sensible doesn't buy a ship, Hin.", next = "BACK", reply = "Sure it don't. It don't sink one either, and I'd rather be the goblin still flyin' in ten years than the one with the flashy hat." },
       },
     },
     w3_saving = {

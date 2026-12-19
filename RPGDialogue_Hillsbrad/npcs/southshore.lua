@@ -494,7 +494,7 @@ P:NPC {
     refugee = {
       big = true,
       lines = {
-        { id = "rf_default", text = "There's room; there's always room, because that's what this town is for. It was for the Stormwind folk once, so tell Innkeeper Anderson at the inn I said so." },
+        { id = "rf_default", text = "There's room; there's always room, because that's what this town is for. It was for the Stormwind folk once, so tell Innkeeper Anderson at the inn that the marshal sent you." },
       },
       choices = {
         { text = "Thank you, Marshal.", next = "BACK", fx = { affinity = 3, standing = { southshore = 2 } } },
@@ -855,7 +855,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Durnholde Keep, if I had a hundred of you, but I don't, so start with the camps along the Alterac road. Every crate they bring down from the hills passes through there, and my clerk says they've begun posting guards who know which end of a sword to hold." } },
       choices = {
         { text = "I'll do it by the book, Magistrate. Arrests where I can.", next = "BACK", reply = "Arrests are all I ask for, and I'll have the cells ready. Bring them in alive if you can; dead men don't confess.", fx = { align = { order = 1 } } },
-        { text = "The Syndicate gave up the law. I'll give them none.", next = "BACK", reply = "They gave it up, and I can't pretend I'm sorry to see them lose it. Mind you, I'll want a report all the same.", fx = { align = { order = -1 } } },
+        { text = "The Syndicate gave up the law. I'll give them none.", next = "BACK", reply = "They gave it up, and I can't pretend I'm sorry to see them lose it. Mind you, I'll still want a report.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Magistrate.", next = "BACK" },
       },
     },
@@ -1071,7 +1071,7 @@ P:NPC {
       },
       choices = {
         { text = "Small justice is the kind that holds a town together.", next = "BACK", reply = "I've always thought so. Most of my cases are nets and fences and a missing goat, and every one of them matters to somebody.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Justice that small isn't worth keeping you here, Magistrate.", next = "BACK", reply = "Perhaps not, but the nets want settling, and I'm the one with the seal. I'll stay a while longer.", fx = { align = { order = -1 } } },
+        { text = "Justice that small isn't worth keeping you here, Magistrate.", next = "BACK", reply = "Small, yes, but the nets want settling, and I'm the one with the seal. I'll stay a while longer.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1784,7 +1784,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Very little, I'm afraid, for Arathor's scholars thought the forest was a thing to be cleared. There's one fragment about sacred groves in Lordaeron's north, before the cities came, but the ogres used most of that scroll to light a cookfire." } },
       choices = {
-        { text = "Then that knowledge was lost because men chose cities.", next = "BACK", reply = "Yes, and it's one of history's quieter tragedies. I'll keep looking for that fragment.", fx = { align = { order = -1 } } },
+        { text = "Then that knowledge was lost because men chose cities.", next = "BACK", reply = "One of history's quieter tragedies, that. I'll keep looking for that fragment.", fx = { align = { order = -1 } } },
         { text = "Arathor needed cities. You can't hold a kingdom in groves.", next = "BACK", reply = "They needed cities, I'll grant you, but they could have written down what they cleared away. A loremaster always wishes for more.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let's speak of something else, Loremaster.", next = "BACK" },
       },
@@ -1793,7 +1793,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "I'd be in your debt, though I'll warn you that ogres defend their kindling as fiercely as a dwarf defends his beer. Anything bearing the Perenolde seal, please bring back even if it's half ash, because half a page is still a page." } },
       choices = {
-        { text = "Alterac's records should be kept, traitor's seal or not.", next = "BACK", reply = "They should, and I'll keep them all, Perenolde seal and all. Lies tell you as much as truth, sometimes.", fx = { align = { order = 1 } } },
+        { text = "Alterac's records should be kept, traitor's seal or not.", next = "BACK", reply = "Every page. I'll keep them all, Perenolde seal and all. Lies tell you as much as truth, sometimes.", fx = { align = { order = 1 } } },
         { text = "Let the Perenolde lies burn. Some history deserves the fire.", next = "BACK", reply = "Let them burn? A loremaster's nightmare, that! Bring them to me first, and we'll decide together.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Loremaster.", next = "BACK" },
       },
@@ -1859,7 +1859,7 @@ P:NPC {
           text = "Books still lie in the ruins of Alterac, and the ogres have been at them. Bring me whatever you can save, and handle it gently." },
         { id = "h_parchment", when = { questActive = TODO_QUEST("The Ensorcelled Parchment") },
           text = "This parchment has magic woven through it, so don't fold it and don't read it aloud... actually, don't read it at all." },
-        { id = "h_page", when = { metBefore = true }, text = "I saved three whole pages from an ogre's cookfire yesterday, and they turned out to be a treatise on beekeeping. It's not what I'd hoped, but it's knowledge all the same." },
+        { id = "h_page", when = { metBefore = true }, text = "I saved three whole pages from an ogre's cookfire yesterday, and they turned out to be a treatise on beekeeping. It's not what I'd hoped, but knowledge is knowledge." },
         { id = "h_stormpike", when = { questActive = TODO_QUEST("Letter to Stormpike") },
           text = "Prospector Stormpike in Ironforge will crow about this cipher for a month, and I'll let him, since he'll actually read it, which is more than the last cipher got." },
         { id = "h_milton_done", when = { questDone = TODO_QUEST("Return to Milton") },
@@ -2110,7 +2110,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Oh, I've tried. Every time I patch one leak the rain finds another, and the carpenters are all busy shoring up the farms against the Forsaken. I've started to think the roof's just tired, and I can't say I blame it." } },
       choices = {
-        { text = "I'll lend a hand with the roof. Magic isn't everything.", next = "BACK", reply = "Would you? I'd be grateful, and I'll find you a hammer. The rain's not stopped for a week.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll lend a hand with the roof. Magic isn't everything.", next = "BACK", reply = "Would you? I'd be grateful, and I'll find you a hammer. The rain's not stopped in days.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A leaky roof is the innkeeper's problem, not mine.", next = "BACK", reply = "True, it is my problem. I'll keep my buckets and you keep your coin.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -2148,7 +2148,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "Dripping on my floor like everyone else, warrior? Hang that mail by the fire, will you, because rust and rain are the two things Southshore has more of than fish." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "You've brought in more mud than the rain did, hunter. Wipe your boots, and tell me what's out in the hills, because nobody else will." },
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid, is it? Most night elves who come through just want a room and a quiet corner, and you look like you'd sooner sleep under a tree." },
-        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I'll rent you a bed like anyone else, but I'll ask you to keep whatever you've got on a leash off the stairs, because the last time a guest's pet got loose, Barkeep Kelly didn't sleep for a week." },
+        { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I'll rent you a bed like anyone else, but I'll ask you to keep whatever you've got on a leash off the stairs, because the last time a guest's pet got loose, Barkeep Kelly didn't sleep for three nights." },
         { id = "h_dd_crushridge", tags = { "news" }, when = { questDone = TODO_QUEST("Crushridge Bounty") },
           text = "The Marshal stood a round for the whole common room after you came back from the Crushridge hills, and that man doesn't stand rounds. Whatever you did to those ogres, it put him in a rare good mood." },
         { id = "h_dd_assassins", when = { questDone = TODO_QUEST("Syndicate Assassins") },

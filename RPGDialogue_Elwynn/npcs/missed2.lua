@@ -693,7 +693,7 @@ P:NPC {
     },
     yenough = {
       narr = "He shifts his grip on the stick he's been carrying like a spear.",
-      lines = { { id = "yen_default", text = "No, and everybody knows it. Stormwind sends its soldiers to the borders, and Elwynn gets whatever's left. Some say the King's regent should bring them home, and some say the borders matter more. I don't know which is right." } },
+      lines = { { id = "yen_default", text = "Not by half, and everybody knows it. Stormwind sends its soldiers to the borders, and Elwynn gets whatever's left. Some say the King's regent should bring them home, and some say the borders matter more. I don't know which is right." } },
       choices = {
         { text = "The kingdom's borders must come first.", next = "BACK", reply = "I suppose that's why I'm out here with a stick.", fx = { align = { order = 1 } } },
         { text = "Protect the people at home first.", next = "BACK", reply = "The loggers say so, every night, loudly.", fx = { align = { order = -1 } } },

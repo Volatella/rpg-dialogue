@@ -65,7 +65,7 @@ P:NPC {
       },
       choices = {
         { text = "Kron was brave. There's no shame in how he fell.", next = "BACK", reply = "No, there isn't, and it's kind of you to say it. He went down with his axe still swinging, and I hope the spirits saw it.", fx = { align = { honor = 1 } } },
-        { text = "Pride killed him. A hunter should know better.", next = "BACK", reply = "Maybe, but he was young, and the young are always proud. Don't tell me what he should have known, hunter.", fx = { align = { honor = -1 } } },
+        { text = "Pride killed him. A hunter should know better.", next = "BACK", reply = "He was young, and the young are always proud. Don't tell me what he should have known, hunter.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -212,7 +212,7 @@ P:NPC {
     alone = {
       lines = { { id = "a_default", text = "Razor Hill is full of young warriors shouting about glory, and I have heard enough of that for one life. Out here the hills are quiet, and quiet is what a grieving woman wants." } },
       choices = {
-        { text = "The Horde should care for its widows better.", next = "BACK", reply = "It should, and maybe one day it will. Until then, I have my hill and my quiet.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Horde should care for its widows better.", next = "BACK", reply = "Maybe one day it will. Until then, I have my hill and my quiet.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Quiet is your right. Nobody should drag you back.", next = "BACK", reply = "Most only want to drag me back to Razor Hill's shouting. You're kinder than that.", fx = { affinity = 1, align = { order = -1 } } },
       },
     },
@@ -509,7 +509,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Dey do, quiet-like, and they tell me which hunters thank them and which only take. The scorpids and raptors of this land are hard and hungry because the land made them so, and a hunter who kills only what the camp needs keeps the balance the elements ask of us." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, quietly, and they tell me which hunters thank them and which only take. Your {pet} walks easily beside you. The spirits like that, and so do I." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They do, quietly, and they tell me which hunters thank them and which only take. Your {pet} walks easily beside you. The spirits like that, and so does this old shaman." },
       },
       choices = {
         { text = "I'll give thanks for every beast I take, Swart.", next = "BACK", reply = "That be the way, mon, and the spirits will remember you. Thank them, and they thank you back.", fx = { align = { light = 1 } } },
@@ -594,7 +594,7 @@ P:NPC {
       lines = { { id = "l_default", text = "That it be hard and honest, like the people who chose it. On the Echo Isles the rain came every day; here the fire sit close to the surface and the water be scarce, so we learn to give thanks for every rain." } },
       choices = {
         { text = "A hard land makes a strong people.", next = "BACK", reply = "Strong as de rock, mon, and we be strong because of it. Still, I won't say no if the clouds ever want to visit.", fx = { align = { honor = 1 } } },
-        { text = "Strong or not, we deserved better land.", next = "BACK", reply = "Maybe, but we got what we got, mon, and we make it home. The Echo Isles be Zalazane's for now, and Swart be patient.", fx = { align = { honor = -1 } } },
+        { text = "Strong or not, we deserved better land.", next = "BACK", reply = "Deserved, mon? We got what we got, and we make it home. The Echo Isles be Zalazane's for now, and Swart be patient.", fx = { align = { honor = -1 } } },
       },
     },
     ways = {
@@ -801,7 +801,7 @@ P:NPC {
       lines = { { id = "g_default", text = "Feet first, then shield, then blade, and the head over all of them. A warrior who only knows how to swing dies young and loud." } },
       choices = {
         { text = "Discipline wins more fights than rage.", next = "BACK", reply = "You'll learn that faster than most. Rage is good, but discipline keeps you alive.", fx = { align = { order = 1 } } },
-        { text = "Rage won the orcs plenty of fights.", next = "BACK", reply = "Plenty, and lost plenty too. Ask any grunt who survived the camps what rage cost us before you make a friend of it.", fx = { align = { order = -1 } } },
+        { text = "Rage won the orcs plenty of fights.", next = "BACK", reply = "And lost plenty too. Ask any grunt who survived the camps what rage cost us before you make a friend of it.", fx = { align = { order = -1 } } },
       },
     },
   },

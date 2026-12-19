@@ -247,7 +247,7 @@ P:NPC {
     },
     k_tauren = {
       lines = {
-        { id = "kta_default", text = "No, and Cairne keeps a careful peace, I know dat. But the Horde stood with the tauren against the centaur when you needed it, and the Darkspear be part of that Horde, so now I ask the tauren to stand with the Darkspear." },
+        { id = "kta_default", text = "True, mon. Cairne keeps a careful peace, I know dat. But the Horde stood with the tauren against the centaur when you needed it, and the Darkspear be part of that Horde, so now I ask the tauren to stand with the Darkspear." },
       },
       choices = {
         { text = "That's fair. I'll stand with you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -274,7 +274,7 @@ P:NPC {
     },
     x_shaman = {
       lines = {
-        { id = "xs_default", text = "De old ones say the spirits there be angry since the mountain woke, and the water spirits most of all, after what the sea witch did. A shaman who walks those beaches gently might be able to calm them, and the Raiders would be glad of it." },
+        { id = "xs_default", text = "De old ones say the spirits there be angry since the mountain woke, and the water spirits most of all, after what the sea witch did. A shaman who walks those beaches gently might be able to calm them, and de Raiders would thank you for it." },
       },
       choices = {
         { text = "I'll listen to them when I go.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },

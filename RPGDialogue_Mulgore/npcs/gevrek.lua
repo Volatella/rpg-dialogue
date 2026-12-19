@@ -553,7 +553,7 @@ P:NPC {
     },
     mu_rohash = {
       lines = {
-        { id = "mu_ro_default", text = "I did, with others of the Ring at my side. Rohash's winds were turned against the skyborne, and we stood with them until the storm could be faced, though it cost them dearly all the same." },
+        { id = "mu_ro_default", text = "I did, with others of the Ring at my side. Rohash's winds were turned against the skyborne, and we stood with them until the storm could be faced, though it cost them dearly even then." },
       },
       choices = {
         { text = "Facing an elemental lord takes courage.", next = "mu_horde" },

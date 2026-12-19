@@ -82,7 +82,7 @@ P:Views { topic = "steamwheedle", views = {
     { id = "b", text = "Needs them, aye, and pays them for the privilege. Never forget who's counting the coin at the end." },
   } },
   { id = "crooks", text = "Polite pirates with ledgers. They'd sell my boots off my feet.", fx = { opinion = { steamwheedle = "distrust" }, trait = { skeptical = 1 } }, replies = {
-    { id = "a", text = "They would, and then sell you the socks to go with them. Still, they keep the bruisers in Gadgetzan honest enough." },
+    { id = "a", text = "Then they'd sell you the socks to go with them. Still, they keep the bruisers in Gadgetzan honest enough." },
     { id = "b", text = "Polite's the part that matters. The Venture Company would just take the boots and leave you the feet, if you were lucky." },
   } },
   { id = "profit", text = "Wherever there's coin to be had, I'd rather be on their side.", fx = { align = { honor = -1 }, opinion = { steamwheedle = "profit" }, trait = { greedy = 1 } }, replies = {
@@ -182,7 +182,7 @@ P:Views { topic = "echo_isles", views = {
     { id = "b", text = "Some day, aye. Until then, Sen'jin Village keeps its fires lit where it can see the isles." },
   } },
   { id = "zalazane", text = "A witch doctor making slaves of his own tribe. I'd see Zalazane dead.", fx = { opinion = { echo_isles = "fight" }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "Many would, and Master Gadrin in Sen'jin Village first of all. Just watch for the hexed ones; they were Darkspear once.", fx = { affinity = 1 } },
+    { id = "a", text = "Plenty would, Master Gadrin in Sen'jin Village first of all. Just watch for the hexed ones; they were Darkspear once.", fx = { affinity = 1 } },
     { id = "b", text = "Killing him's the easy part, if any of it's easy. Freeing the minds he's twisted is the long work." },
   } },
   { id = "pity", text = "The Darkspear lost their home twice, and that's hard on anyone.", fx = { align = { honor = -1 }, opinion = { echo_isles = "pity" }, trait = { kind = 1 } }, replies = {
@@ -211,7 +211,7 @@ P:Views { topic = "scarlet_crusade", views = {
     { id = "c", text = "It counts, I suppose, the way a fire counts as heating. They burn everything near them." },
   } },
   { id = "doubt", text = "Fanatics never last. They'll tear themselves apart within the year.", fx = { opinion = { scarlet_crusade = "doubt" }, trait = { skeptical = 1 } }, replies = {
-    { id = "a", text = "Maybe, but they've held Hearthglen and the Monastery this long, and that's no small thing." },
+    { id = "a", text = "Say what you like. They've held Hearthglen and the Monastery this long, and that's no small thing." },
     { id = "b", text = "From your lips to the Light's ears. I've heard their own officers whisper about Mograine and Whitemane." },
   } },
 } }
@@ -236,7 +236,7 @@ P:Views { topic = "scarlet_monastery", views = {
 P:Views { topic = "raleigh", views = {
   { id = "brave", text = "Walking away from the Crusade took more courage than staying.", fx = { opinion = { raleigh = "respect" }, trait = { honest = 1 }, align = { light = 1 } }, replies = {
     { id = "a", text = "Courage is the word for it. He saw what they did in the cellars, and he couldn't pretend after that.", fx = { affinity = 1 } },
-    { id = "b", text = "It did, and it costs him still. Plenty in Southshore call him a deserter behind his back." },
+    { id = "b", text = "It costs him still. Plenty in Southshore call him a deserter behind his back." },
   } },
   { id = "deserter", text = "He swore an oath and broke it, so he's a deserter however he dresses it.", fx = { opinion = { raleigh = "distrust" }, trait = { stern = 1 }, align = { light = -1, order = 1 } }, replies = {
     { id = "a", text = "Some oaths ought to be broken, {class}. Torturing farmers for a cough was never part of his.", fx = { affinity = -1 } },

@@ -468,7 +468,7 @@ P:NPC {
     },
     xwild = {
       lines = {
-        { id = "xwild_default", text = "Some would, and some of these could not live a day out there with a broken wing or a gnawed leg. What do you think, {class}?" },
+        { id = "xwild_default", text = "Let them say it. Some of these could not live a day out there with a broken wing or a gnawed leg. What do you think, {class}?" },
       },
       choices = {
         { text = "The strong survive. Coddling them makes them weak.", next = "BACK", reply = "So says the old way, but the weak ones make Orgrimmar smile, and that is worth something.", fx = { align = { light = -1 } } },

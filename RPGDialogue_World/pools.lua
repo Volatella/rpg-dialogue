@@ -391,7 +391,7 @@ P:Pool {
       reply = "My favourite sort of customer, then: you pay, you sit, and you never send the stew back. Stay by the fire as long as you like, because nobody cold should go without one." },
     { text = "Do the living guests mind me being here?", next = "BACK",
       when = { race = "Scourge", npcFlag = "rc_undead", ["not"] = { npcFlag = "rc_undead2" } }, fx = { npcFlag = { set = "rc_undead2" } },
-      reply = "Some do, and they sit at the far table and drink faster. The ones who stay long enough find you're quieter company than most, and quiet is all an innkeeper asks of anybody." },
+      reply = "A few, and they sit at the far table and drink faster. The ones who stay long enough find you're quieter company than most, and quiet is all an innkeeper asks of anybody." },
     { text = "I'm not used to a roof that keeps the wind out.", next = "BACK",
       when = { race = "Skyborne", ["not"] = { npcFlag = "rc_skyborne" } }, fx = { npcFlag = { set = "rc_skyborne" } },
       reply = "The first guest who ever complained my roof works too well! Leave the shutter open if you need the draught, but you'll answer to the guest next door if she catches cold." },
@@ -489,7 +489,7 @@ P:Pool {
     },
     roads = {
       lines = {
-        { id = "r_default", text = "Bad enough that every cart costs me a guard as well as a driver, and the guards eat more than the horses. Bandits on one stretch, beasts on the next, and whenever the weather turns, the whole lot sits in a ditch for a week." },
+        { id = "r_default", text = "Bad enough that every cart costs me a guard as well as a driver, and the guards eat more than the horses. Bandits on one stretch, beasts on the next, and whenever the weather turns, the whole lot sits in a ditch till the roads dry." },
         { id = "r_alliance", when = { faction = "Alliance" }, text = "The Defias have made every road west of the capital a gamble, and the caravans won't go anywhere near the Westfall roads without a dozen swords along. It all ends up in the price, I'm afraid." },
         { id = "r_horde", when = { faction = "Horde" }, text = "The Barrens roads are long and dry, and between the quilboar, the centaur and the heat, I lose a cart a season. The goblins at Ratchet charge me for the privilege of selling to me, too." },
       },
@@ -524,7 +524,7 @@ P:Pool {
     },
     haggle_kin = {
       lines = {
-        { id = "hk_default", text = "Maybe so, but the tag still says what it says. I've been talked at by better than you, and I'm still standing here, aren't I?" },
+        { id = "hk_default", text = "Could be. The tag still says what it says. I've been talked at by better than you, and I'm still standing here, aren't I?" },
         { id = "hk_canal", when = { origin = "human_canal_pickpocket" }, text = "Then you'll know the weights are honest and the strongbox is nailed down, so there's no trick left to play. Buy something, and you'll be the first canal rat who ever did." },
         { id = "hk_scav", when = { origin = "gnome_scavenger" }, text = "Gnomeregan salvage, is it? I've bought gnome bits before, and one of them ticked in the back room for a week before it set fire to a crate of candles. Sell it to the smith, friend, not to me." },
         { id = "hk_smuggler", when = { origin = "dwarf_loch_smuggler" }, text = "A cheaper road's a road the tax men don't watch, I'd guess, and I'll not be hearing about it in my own shop. Keep your voice down, and keep your roads to yourself." },

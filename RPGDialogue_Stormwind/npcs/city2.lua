@@ -193,7 +193,7 @@ P:NPC {
       lines = { { id = "hh_default", text = "Mercy, to the ones who haven't earned it. Anyone can be brave. Ask the Scarlet Crusade; they're very brave." } },
       choices = {
         { text = "That's a hard word for them.", next = "BACK", fx = { learn = { "scarlet_crusade" } } },
-        { text = "Mercy can get people killed.", next = "BACK", reply = "It can, and it has, and I've buried some of them. But a Silver Hand that forgets mercy becomes the Scarlet Crusade.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Mercy can get people killed.", next = "BACK", reply = "It has. I've buried some of them. But a Silver Hand that forgets mercy becomes the Scarlet Crusade.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Mercy is worth the risk, even for them.", next = "BACK", reply = "It's the right answer, though it will cost you one day. Hold to it when it does.", fx = { align = { light = 1 } } },
       },
     },
@@ -436,7 +436,7 @@ P:NPC {
     },
     silver_hand = {
       { id = "tp_silver_hand", text = "The Silver Hand was the finest order of knights the world has seen, and Uther made it so. It's scattered now, but I keep its oath in Stormwind, and I'll not let its standards slip while I live." },
-      { id = "tp_silver_hand2", when = { class = "PALADIN" }, text = "You wear the Light as the Silver Hand wore it, so mind how you keep your armour and your word. Uther judged a knight by both, and so do I." },
+      { id = "tp_silver_hand2", when = { class = "PALADIN" }, text = "You wear the Light as the Silver Hand wore it, so mind how you keep your armour and your word. Uther judged a knight by both, and I've never found a better measure." },
     },
     holy_light = { { id = "tp_holy_light", text = "The Light is a discipline before it's a comfort, and a paladin who forgets that is only a man with a hammer. Keep your gear clean and your prayers honest, and the rest will follow." } },
     arthas = { { id = "tp_arthas", text = "Arthas Menethil was a paladin of the Silver Hand, and he turned his hammer on his own people. I've never understood how a man trained by Uther could fall so far, and I've stopped trying." } },
@@ -541,7 +541,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "It teaches that every life has worth, which is a hard thing for a hunter to hear, I know. But I've met hunters who give thanks for each kill, and I think they understand the Light better than many priests." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} has the look of a creature that's been loved. The Light notices that sort of thing, I think, and so do I." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} has the look of a creature that's been loved. The Light notices that sort of thing, I think, and I certainly do." },
       },
       choices = {
         { text = "I give thanks for every life I take.", next = "BACK", reply = "You know more about faith than half my congregation. The Light honours that.", fx = { align = { light = 1 } } },
@@ -720,7 +720,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I'll forge ye a fine dagger wi' a good balance, an' ye can do whatever ye like wi' it after it leaves my bench. What I willnae do is hammer fel-touched iron, for I tried it once, when I was young an' stupid, an' the metal sang at me for a week." },
+        { id = "xlock_default", text = "I'll forge ye a fine dagger wi' a good balance, an' ye can do whatever ye like wi' it after it leaves my bench. What I willnae do is hammer fel-touched iron, for I tried it once, when I was young an' stupid, an' the metal sang at me till the next new moon." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I'll forge ye a fine dagger wi' good balance, but tell yer {pet} tae stop sniffin' round my quench barrel, for the water's started steamin' an' I've no' heated it. I tried hammerin' fel-touched iron once, when I was young an' stupid, an' the metal sang at me for a week, so I'll have none o' that here." },
       },
       choices = {
@@ -978,7 +978,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Only once, a man who took a book on Alterac's noble houses and nothing else, which I found far more alarming than if he'd taken the silver. Know your enemy, as I always say, and he clearly did." } },
       choices = {
-        { text = "Then SI:7 should hear about it, Milton.", next = "BACK", reply = "They did, and they thanked me, and then they asked whether I'd noticed anything else. I haven't slept well since.", fx = { align = { order = 1 } } },
+        { text = "Then SI:7 should hear about it, Milton.", next = "BACK", reply = "Oh, I told them. They thanked me, and then they asked whether I'd noticed anything else. I haven't slept well since.", fx = { align = { order = 1 } } },
         { text = "Let him read. A book should never be locked away.", next = "BACK", reply = "Oh, I agree in principle, but I'd have preferred he'd read it here, where I could see his face.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1208,7 +1208,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Now and then, when a hunter brings in something Elaine can smoke alongside the cheese. Rabbit from Elwynn goes beautifully with the Alterac Swiss, though I'd not tell my wife I said so." },
+        { id = "xhuntcl_default", text = "Now and then, when a hunter brings in something Elaine can smoke alongside the cheese. Rabbit from Elwynn goes beautifully with the Alterac Swiss, though if my wife asks, I never said it." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Now and then, when a hunter brings in something Elaine can smoke alongside the cheese. Your {pet} has been eyeing my counter for some time now. I'll ask it to remember I'm the honest one in the family." },
       },
       choices = {

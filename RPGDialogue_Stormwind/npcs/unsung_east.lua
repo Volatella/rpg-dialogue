@@ -116,7 +116,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Paladins understand promises better than anyone. Armour is a promise that the wearer will stand where others can't, and a promise is a righteous thing, so my best pieces go to them." } },
       choices = {
         { text = "A paladin's armour is a vow made in steel.", next = "BACK", reply = "That's it exactly, friend. You understand armour better than half the smiths in this square.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "It's only steel, Agustus. The vow is in the wearer.", next = "BACK", reply = "In the wearer, aye, and the steel just reminds him. I'll keep praying over it all the same.", fx = { align = { honor = -1 } } },
+        { text = "It's only steel, Agustus. The vow is in the wearer.", next = "BACK", reply = "In the wearer, aye, and the steel just reminds him. Still, I'll keep praying over it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -199,7 +199,7 @@ P:NPC {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Welcome back. The Light has kept you, and I'm glad; I've a robe in your size that I set aside." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, hello again. I'll help you if you need it, but I'll be over here, as usual." },
     { id = "g_default", text = "May the Light guide your path and aid you on your journeys. If you need help, I'll be right over here." },
-    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The Light has kept you, I see, and I'm glad of it." },
+    { id = "g_back", when = { metBefore = true }, text = "Welcome back. The Light has kept you, I see, and I'm grateful for it." },
   },
   notice = {
     { id = "n_priest", cat = "priest", when = { class = "PRIEST" }, place = "before",
@@ -304,7 +304,7 @@ P:NPC {
           text = "From the Lamb's end of town, are you? You'll want something dark, I suppose, and I've a few in black, though I keep them at the back so the clergy don't fret." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "At the robe rack, in mail? Are you buying for a priest, perhaps? Agustus has the plate on the other side, love." },
         { id = "h_huntcl", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter! I'm afraid robes aren't much use in a bramble patch, but I've a cloak or two that might suit." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You've a priestess's patience in your face, I think, and though your goddess isn't mine, I hope you'll take a blessing kindly all the same." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "You've a priestess's patience in your face, I think, and though your goddess isn't mine, I hope you'll still take a blessing kindly." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Alliance" }, text = "A quiet one, and in dark colours. I'll not try to sell you a white robe, then, though the Light might like to see you in one." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Light bless you, shaman. That's part of the sale, you see, and I don't think the Light minds who receives it." },
       },
@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "An engineering supplier should test every batch of powder.", next = "BACK", reply = "Absolutely, which is why the back wall of the shop is new.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the damp powder anyway; most of it will still go bang.", next = "BACK", reply = "Most of it, yes, and the rest goes bang somewhere unexpected, and that's when people get hurt.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Lilliam's right. Some things are best kept apart.", next = "BACK", reply = "You and Lilliam both! I'll tell her you said so, and she'll be unbearable for a week.", fx = { align = { order = 1 } } },
+        { text = "Lilliam's right. Some things are best kept apart.", next = "BACK", reply = "You and Lilliam both! I'll tell her you said so, and I'll never hear the end of it.", fx = { align = { order = 1 } } },
         { text = "Mix them! Let's see what happens.", next = "BACK", reply = "Yes! Finally, someone with vision! Stand back a bit, though, maybe behind that crate.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

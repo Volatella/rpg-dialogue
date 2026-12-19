@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "The world's worth slowing down for.", next = "BACK", reply = "You say it as if you mean it, which pleases me more than you would guess. Come back at dusk sometime, when the water turns gold.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Beauty doesn't win wars.", next = "BACK", reply = "No, and it was never meant to, which is rather the point of it. The wars end eventually, and someone ought to remember what they were fought for.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Beauty doesn't win wars.", next = "BACK", reply = "It was never meant to, which is rather the point of it. The wars end eventually, and someone ought to remember what they were fought for.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

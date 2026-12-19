@@ -112,7 +112,7 @@ P:NPC {
     morning_judge = {
       big = true,
       lines = {
-        { id = "mj_default", text = "Maybe, but anyone wasn't de one who lived. A Darkspear be supposed to stand by his crew, and I didn't, and now I pay strangers to do de standin' for me." },
+        { id = "mj_default", text = "Maybe, mon. But anyone wasn't de one who lived. A Darkspear be supposed to stand by his crew, and I didn't, and now I pay strangers to do de standin' for me." },
       },
       choices = {
         { text = "Living isn't a crime. You survived to remember them.", next = "BACK", reply = "Ya, maybe, mon, and I tell myself that every mornin', but it don't stop me hearin' dem in the waves.", fx = { align = { honor = -1 } } },
@@ -360,7 +360,7 @@ P:NPC {
       },
       choices = {
         { text = "That's what the Horde should be.", next = "BACK", reply = "So it should, and I wish more of the Horde would come to Shadowprey and see it for themselves.", fx = { align = { order = 1 } } },
-        { text = "Every people should keep to its own.", next = "BACK", reply = "Perhaps, but the naga did not keep to their own, and I would rather have a troll beside me than no one.", fx = { align = { order = -1 } } },
+        { text = "Every people should keep to its own.", next = "BACK", reply = "The naga did not keep to their own, and I would rather have a troll beside me than no one.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

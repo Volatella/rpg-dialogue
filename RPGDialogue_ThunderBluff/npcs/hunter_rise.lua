@@ -280,7 +280,7 @@ P:NPC {
       choices = { { text = "Then I'll go to Ruga. Something else.", next = "BACK" } },
     },
     fk_pain = {
-      lines = { { id = "fp_default", text = "No, but I can knock it over, and you get up slower than you think! Feeling nothing isn't the same as being unbreakable, and bones crack whether you notice it or not." } },
+      lines = { { id = "fp_default", text = "Hurt it, no. Knock it over, though, and you get up slower than you think! Feeling nothing isn't the same as being unbreakable, and bones crack whether you notice it or not." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     bluster = {
@@ -719,7 +719,7 @@ P:NPC {
       lines = { { id = "km2_default", text = "It is hunting them, and I won't dress it up. The Grimtotem move at night and the Venture Company cut where they please, and a tracker who refuses to follow people leaves her own people blind. Would you rather know who's coming, or be polite about it?" } },
       choices = {
         { text = "Know. A tracker serves the tribe, whoever it follows.", next = "k_trail", reply = "I think the same, and Cairne's guards seem grateful enough.", fx = { align = { order = 1 } } },
-        { text = "Some trails should be left alone, Kary.", next = "k_trail", reply = "Maybe, and you'll have to decide which, out there alone. I only ask you to decide on purpose.", fx = { align = { order = -1 } } },
+        { text = "Some trails should be left alone, Kary.", next = "k_trail", reply = "Could be. You'll have to decide which, out there alone. I only ask you to decide on purpose.", fx = { align = { order = -1 } } },
         { text = "Back to the trail.", next = "k_trail" },
       },
     },
@@ -858,7 +858,7 @@ P:NPC {
       choices = { { text = "Back to the bond.", next = "h_bond" } },
     },
     h_trade = {
-      lines = { { id = "htr_default", text = "You can, and many do, and the stable master will keep the old one for you if you can't bear to let it go. But a new companion starts rebellious, however strong it is, and the old one already knows your step. Strength can be taught, and trust has to be grown." } },
+      lines = { { id = "htr_default", text = "Many hunters do, and the stable master will keep the old one for you if you can't bear to let it go. But a new companion starts rebellious, however strong it is, and the old one already knows your step. Strength can be taught, and trust has to be grown." } },
       choices = {
         { text = "Then I'll keep the one that knows my step.", next = "h_bond", reply = "Good. Bring it to me when it's ready to learn, and we'll make it strong together.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hunter needs the strongest beast there is.", next = "h_bond", reply = "Needs it, maybe, for the hardest hunts. Stable the old one kindly, then, and visit it.", fx = { align = { light = -1 } } },
@@ -900,7 +900,7 @@ P:NPC {
       lines = { { id = "te_default", text = "Let it go back to the wild, with thanks. Some hunters keep a beast that's unhappy with them, and I think less of them for it." } },
       choices = {
         { text = "If it's unhappy, I'd set it free.", next = "BACK", reply = "The Earth Mother will smile on you, and so will the beast, in its way. Bring it to me the first time it refuses you, because they all do once.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A companion learns to obey, in time.", next = "BACK", reply = "Some do, and they're good beasts for it. But obedience isn't the same as trust, and a beast knows the difference better than any hunter.", fx = { align = { light = -1 } } },
+        { text = "A companion learns to obey, in time.", next = "BACK", reply = "Plenty learn it, and they're good beasts for it. But obedience isn't the same as trust, and a beast knows the difference better than any hunter.", fx = { align = { light = -1 } } },
       },
     },
     people = {
@@ -1181,7 +1181,7 @@ P:NPC {
     kodo2 = {
       lines = { { id = "ko2_default", text = "South, past the Crossroads, and the oldest of them walk on into Desolace to die among their ancestors' bones. I saw that place once, as a young bull, and I have never wanted to hunt kodo since." } },
       choices = {
-        { text = "A hunter should not grow soft over his quarry.", next = "BACK", reply = "Perhaps not, but a hunter who feels nothing for his quarry is only a butcher with a long reach.", fx = { align = { light = -1 } } },
+        { text = "A hunter should not grow soft over his quarry.", next = "BACK", reply = "Soft, no. Still, a hunter who feels nothing for his quarry is only a butcher with a long reach.", fx = { align = { light = -1 } } },
         { text = "Some things should not be hunted at all.", next = "BACK", reply = "My father would have argued with you, and my grandfather would have agreed. I find I side with my grandfather more each year.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

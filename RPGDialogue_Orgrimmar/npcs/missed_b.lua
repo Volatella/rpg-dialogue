@@ -336,7 +336,7 @@ P:NPC {
       choices = {
         { text = "Where do the goblins really find them?", next = "x4_alliance2" },
         { text = "A captured blade is a trophy. Sell it proudly.", next = "BACK", reply = "I tell the ones who spit exactly that. Most of them buy it anyway.", fx = { align = { honor = 1 } } },
-        { text = "Goblins looting the dead is not honest trade.", next = "BACK", reply = "Maybe not, but the dead dwarf has no use for it, and the living grunt does.", fx = { align = { honor = -1 } } },
+        { text = "Goblins looting the dead is not honest trade.", next = "BACK", reply = "Honest or not, the dead dwarf has no use for it, and the living grunt does.", fx = { align = { honor = -1 } } },
         { text = "I'd want to see the steel first.", next = "BACK" },
       },
     },
@@ -1223,13 +1223,13 @@ P:NPC {
       lines = { { id = "w2p_default", text = "Warchief and humans, mostly, where one child is Thrall breaking out of Durnholde and the rest are the guards. The trouble is that nobody ever wants to be a human, so I end up playing the whole garrison myself and losing every time." } },
       choices = {
         { text = "Do you ever let yourself win?", next = "w2play2" },
-        { text = "That sounds like hard work.", next = "BACK", reply = "It is, and my knees complain of it. The little ones never notice, which is the point." },
+        { text = "That sounds like hard work.", next = "BACK", reply = "My knees complain of it. The little ones never notice, which is the point." },
         { text = "I had something else on my mind, Tosamina.", next = "BACK" },
       },
     },
     w2play2 = {
       lines = {
-        { id = "w2p2_orc", when = { race = "Orc" }, text = "Never, and you would not either. These little ones lost their parents to the Horde's wars, and if a game lets them break their chains a hundred times over, I will lie in the dust for them as long as they need." },
+        { id = "w2p2_orc", when = { race = "Orc" }, text = "Not once. You would not either. These little ones lost their parents to the Horde's wars, and if a game lets them break their chains a hundred times over, I will lie in the dust for them as long as they need." },
         { id = "w2p2_default", text = "Never. These little ones lost their parents to the Horde's wars, and if a game lets them break their chains a hundred times over, then I will lie in the dust for them as long as they need it." },
       },
       choices = { { text = "They're lucky to have you.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },

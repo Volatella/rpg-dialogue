@@ -74,7 +74,7 @@ P:NPC {
     w2read = {
       lines = {
         { id = "w2rd_shaman", when = { class = "SHAMAN" }, text = "Dat you walk like one who listens, young shaman, but you lean forward too much, always in a hurry to hear de next thing. Stand back on your heels a little, an' de earth will come to you." },
-        { id = "w2rd_default", text = "Dat you walk heavy on de left foot, mon, like somebody who expects to be hit from dat side. De earth don't judge it, but it notices, an' so do I." },
+        { id = "w2rd_default", text = "Dat you walk heavy on de left foot, mon, like somebody who expects to be hit from dat side. De earth don't judge it, but it notices, an' dis old troll notices too." },
       },
       choices = {
         { text = "What else does it notice?", next = "w2read2" },

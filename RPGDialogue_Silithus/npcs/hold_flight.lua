@@ -55,7 +55,7 @@ P:NPC {
       lines = { { id = "w9_lost_d", text = "One, my second season here, a young rider named Grey-Wing who flew for Gadgetzan an hour before the wind turned. The storm came off the Scarab Wall like a stampede, and we found the saddle two days later, and nothing else." } },
       choices = {
         { text = "What do you do differently now?", next = "w9_lost2" },
-        { text = "That wasn't your fault, Runk.", next = "BACK", reply = "Perhaps not, but the sky was mine to read, and I read it wrong." },
+        { text = "That wasn't your fault, Runk.", next = "BACK", reply = "Kind words. But the sky was mine to read, and I read it wrong." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -90,7 +90,7 @@ P:NPC {
       lines = { { id = "cs_default", text = "Out here, I am not sure there is a difference. The bugs do not care whose banner we fly, and the sand gets into everyone's eyes the same." } },
       choices = {
         { text = "Then the nod is worth keeping. Keep it.", next = "BACK", reply = "I will keep it, then, for as long as he keeps his, and the winds may sort out the rest when this war is done.", fx = { align = { order = 1 } } },
-        { text = "A nod won't stop an elf's arrow later.", next = "BACK", reply = "Perhaps not, but I have lived long enough to know that a hand raised first is the one that starts the war, so I will nod and watch.", fx = { align = { order = -1 } } },
+        { text = "A nod won't stop an elf's arrow later.", next = "BACK", reply = "An arrow, no. But I have lived long enough to know that a hand raised first is the one that starts the war, so I will nod and watch.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -202,7 +202,7 @@ P:NPC {
       },
       choices = {
         { text = "Is Thistle all right now?", next = "w9_twi2" },
-        { text = "The Circle should drive them out.", next = "BACK", reply = "Perhaps, but the Circle says it is watching them, and watching is all I have seen." },
+        { text = "The Circle should drive them out.", next = "BACK", reply = "The Circle says it is watching them, and watching is all I have seen." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -286,7 +286,7 @@ P:NPC {
     advice = { { id = "tp_ad", text = "Lean into the turns, not away. Every new flier leans away, and regrets it at the first gust." } },
     silithid_hives = { { id = "tp_silithid_hives", text = "The hives look like scabs from the air, ugly and swollen, and the hippogryphs won't go near them. I don't blame them." } },
     teldrassil = { { id = "tp_teldrassil", text = "My birds came from Teldrassil, and I sing them the songs of the high branches when the sand blows. It keeps them calm, and me too." } },
-    elune = { { id = "tp_elune", text = "Elune watches over the flyers, my grandmother said, and I've never fallen, so she must. I'd like to keep it that way." } },
+    elune = { { id = "tp_elune", text = "Elune watches over the flyers, my grandmother said, and I've never fallen, so she must. I'd rather not test her." } },
     gadgetzan = { { id = "tp_gadgetzan", text = "The goblins in Gadgetzan feed my hippogryphs dried fish, and the birds come home sick. I bring my own grain now." } },
     _none = { { id = "tp_none", text = "I only know the sky and the birds, friend, and neither the sky nor the moon is talking today." } },
   },

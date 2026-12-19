@@ -157,7 +157,7 @@ P:NPC {
       choices = { { text = "I'll leave you to it.", next = "BACK" } },
     },
     waiting = {
-      lines = { { id = "w_default", text = "I have, and I've learned more about Ironforge from this stair than I would in a year of walking it. Dwarves argue very loudly, and they assume a human can't follow a word of it." } },
+      lines = { { id = "w_default", text = "Since breakfast. I've learned more about Ironforge from this stair than I would in a year of walking it. Dwarves argue very loudly, and they assume a human can't follow a word of it." } },
       choices = {
         { text = "So what have you overheard?", next = "waiting_gossip" },
         { text = "Patience suits you.", next = "BACK", fx = { affinity = 1 } },
@@ -308,7 +308,7 @@ P:NPC {
     },
     lore_reason = {
       big = true,
-      lines = { { id = "lr_default", text = "Maybe so, but ye cannae fight what ye refuse tae read about. Every dwarf who ever sealed a tunnel did it because someone first went in an' looked." } },
+      lines = { { id = "lr_default", text = "Good reason, aye, but ye cannae fight what ye refuse tae read about. Every dwarf who ever sealed a tunnel did it because someone first went in an' looked." } },
       choices = {
         { text = "Then read carefully, and burn what's too dangerous.", next = "BACK", reply = "Careful's my middle name, near enough. As for burnin', I'll be the judge o' that.", fx = { align = { light = 1 } } },
         { text = "Knowledge is knowledge. Burning books is for cowards.", next = "BACK", reply = "Heh. A customer after my own heart. Keep sayin' that, quietly.", fx = { align = { light = -1 } } },
@@ -528,7 +528,7 @@ P:NPC {
     },
     gnomer = {
       big = true,
-      lines = { { id = "gn_default", text = "Yes, and it frightens me a little, because it means the radiation made something new. I'd love to study them, but I'm not going back down there, not for all the gears in Tinker Town." } },
+      lines = { { id = "gn_default", text = "I'm fairly sure of it, and it frightens me a little, because it means the radiation made something new. I'd love to study them, but I'm not going back down there, not for all the gears in Tinker Town." } },
       choices = {
         { text = "Someday we'll take the city back and you can.", next = "BACK", reply = "Someday, yes! I'll bring extra jars. Lots of them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let the city rot. It's poisoned anyway.", next = "BACK", reply = "Oh, don't say that, please. Even poisoned, it's home.", fx = { align = { light = -1 } } },
@@ -826,7 +826,7 @@ P:NPC {
       lines = { { id = "is_default", text = "A Dark Iron can shave his beard an' wash the soot off his face like any other dwarf, an' that's what worries me. Tell me, would ye report a neighbour if ye only suspected him?" } },
       choices = {
         { text = "Yes. Better safe than sorry.", next = "BACK", reply = "Aye, that's what I'd do, though my wife says I'm too suspicious by half.", fx = { align = { order = 1 } } },
-        { text = "No. Suspicion alone isn't proof.", next = "BACK", reply = "That's fair, an' maybe kinder than me, but keep yer eyes open all the same.", fx = { align = { order = -1 } } },
+        { text = "No. Suspicion alone isn't proof.", next = "BACK", reply = "That's fair, an' maybe kinder than me, but keep yer eyes open anyway.", fx = { align = { order = -1 } } },
       },
     },
     compound = {
@@ -1049,7 +1049,7 @@ P:NPC {
       },
       choices = {
         { text = "So the gryphon wins after all.", next = "BACK", reply = "Dinnae tell Gryth, or I'll never hear the end of it." },
-        { text = "Machines don't get tired, though.", next = "BACK", reply = "No, but they get shot, an' they don't care if ye live. That's the difference, in the end." },
+        { text = "Machines don't get tired, though.", next = "BACK", reply = "Nae, but they get shot, an' they don't care if ye live. That's the difference, in the end." },
       },
     },
     q4_still = {
@@ -1130,7 +1130,7 @@ P:NPC {
       lines = { { id = "bd_default", text = "Tell them that, an' they'll no' hear it. I've tried. What would ye do, if ye were them?" } },
       choices = {
         { text = "Win clean. Let the goblins disgrace themselves.", next = "BACK", reply = "Aye, they'd say the same, an' I'm proud o' them for it, even if it costs them.", fx = { align = { honor = 1 } } },
-        { text = "Sabotage the goblins first. Fair's fair.", next = "BACK", reply = "Ha! I like ye, but don't tell the brothers I said so.", fx = { align = { honor = -1 } } },
+        { text = "Sabotage the goblins first. Fair's fair.", next = "BACK", reply = "Ha! I like ye, but if the brothers ask, I never said it.", fx = { align = { honor = -1 } } },
       },
     },
     flying = {
@@ -1548,7 +1548,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye've more on yer mind, I can see it. Out wi' it, then, for the Hall's quiet today." },
-        { id = "h_again", text = "Anythin' else? The Light is patient, an' so am I." },
+        { id = "h_again", text = "Anythin' else? I've time, an' the Light has more." },
         { id = "h_again2", text = "Take yer time; I'll answer what I can." },
       },
       choices = {
@@ -1818,7 +1818,7 @@ P:NPC {
   topics = {
     ulbrek = { { id = "tp_ulbrek", text = "Ulbrek Firehand keeps the stable next tae me. He's a soft hand wi' a frightened beast, an' I trust him wi' any o' mine." } },
     dun_morogh = { { id = "tp_dm", text = "Snow, pine an' the best bears in Khaz Modan. If ye want a companion that'll stand a winter, look there first." } },
-    regnus = { { id = "tp_regnus", text = "My cousin, an' the better shot o' the two of us, though I'll thank ye no' tae tell him I said so." } },
+    regnus = { { id = "tp_regnus", text = "My cousin, an' the better shot o' the two of us, though if he asks, ye never heard it from me." } },
     beasts = { { id = "tp_beasts", text = "Feed them before ye feed yerself, an' never raise yer hand tae one. Everythin' else is practice." } },
     background = { { id = "tp_bg", text = "Thundergranites have always kept beasts, an' trainin' them is the work I love." } },
     _none = { { id = "tp_none", text = "No idea, friend. Ask me about beasts instead." } },

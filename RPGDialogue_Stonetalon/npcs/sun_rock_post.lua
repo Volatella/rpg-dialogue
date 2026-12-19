@@ -46,7 +46,7 @@ P:NPC {
       },
     },
     hb_bx_what = {
-      lines = { { id = "hb_bx_what_l", text = "A scrap of something that fed on fear, I think, a small demon's hunger caught in steel. When the wind drops on this ledge, I can hear it scratching at the iron. It has not grown louder in twenty years, and I mean to keep it that way." } },
+      lines = { { id = "hb_bx_what_l", text = "A scrap of something that fed on fear, I think, a small demon's hunger caught in steel. When the wind drops on this ledge, I can hear it scratching at the iron. It has not grown louder in twenty years, and I mean to see that it never does." } },
       choices = {
         { text = "Then keep the box shut, Hgarth.", next = "BACK", reply = "Shut it is. It was shut before you climbed, and it will be shut after you leave." },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -154,7 +154,7 @@ P:NPC {
     learned_turn = {
       big = true,
       lines = {
-        { id = "lt_default", text = "I did, and I paid for it in the camps like everyone else, but my hands are clean of that work. Some say the knowledge itself was tainted, and I say the hand that uses it decides, and we'll never agree." },
+        { id = "lt_default", text = "I paid for it in the camps like everyone else, but my hands are clean of that work. Some say the knowledge itself was tainted, and I say the hand that uses it decides, and we'll never agree." },
       },
       choices = {
         { text = "Knowledge is only a tool. The hand decides.", next = "BACK", reply = "We agree, and you're welcome on my ledge. Sit down out of the wind and show me your rod.", fx = { align = { light = -1 } } },
@@ -163,7 +163,7 @@ P:NPC {
       },
     },
     kulwia = {
-      lines = { { id = "kw_default", text = "She does, and she overcharges for them slightly, and I let her, because she has to carry them up from Thunder Bluff and I do not. She thinks I dislike her. I dislike everyone a little, and her rather less than most." } },
+      lines = { { id = "kw_default", text = "At a price, and she overcharges for them slightly, and I let her, because she has to carry them up from Thunder Bluff and I do not. She thinks I dislike her. I dislike everyone a little, and her rather less than most." } },
       choices = {
         { text = "Have you ever told her that?", next = "kulwia2" },
         { text = "That's almost a compliment, for you.", next = "BACK", reply = "Almost, and you will not repeat it. A trainer who is liked gets visitors, and visitors bring questions that are not about enchanting." },
@@ -171,7 +171,7 @@ P:NPC {
       },
     },
     kulwia2 = {
-      lines = { { id = "kw2_default", text = "No, and you won't either. A trainer who is liked gets visitors, and visitors bring questions that are not about enchanting. The ledge is quiet because I have made it unpleasant to reach. Leave it that way." } },
+      lines = { { id = "kw2_default", text = "Never. Nor will you. A trainer who is liked gets visitors, and visitors bring questions that are not about enchanting. The ledge is quiet because I have made it unpleasant to reach. Let it stay so." } },
       choices = {
         { text = "Not a word. Something else.", next = "BACK" },
       },

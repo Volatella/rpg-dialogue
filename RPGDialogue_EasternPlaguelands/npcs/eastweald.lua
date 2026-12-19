@@ -174,7 +174,7 @@ P:NPC {
         { text = "Does a paladin of the old Hand trust a shaman, Tirion?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "My companion is a paladin. What would you tell them?", next = "xpt_pala", when = { party = { class = "PALADIN" } } },
         { text = "I'll help you, Tirion.", next = "END", reply = "Then I'm glad of you. The Light, or whatever's left of it in me, will walk with you.", fx = { affinity = 2, align = { light = 1, honor = 1 } } },
-        { text = "You chose an orc over your own people, and I can't respect that.", next = "END", reply = "We disagree, then, and I've had worse said to me by my own son. Go in peace, all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "You chose an orc over your own people, and I can't respect that.", next = "END", reply = "We disagree, then, and I've had worse said to me by my own son. Go in peace nonetheless.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
     xrogue = {
@@ -836,7 +836,7 @@ P:NPC {
       { id = "gv_enemy", when = { grudge = "enemy" }, text = "You wear the Alliance's colours at the Dark Lady's outpost. I have killed paladins for less, and the Lady thanked me for it." },
     },
     amends = {
-      { id = "am_1", text = "Do as you are told, and do it well. The Dark Lady values results, and so do I." },
+      { id = "am_1", text = "Do as you are told, and do it well. The Dark Lady values results, and I measure everyone by them." },
       { id = "am_prej", when = { grudge = "prejudice" }, text = "You may not. But bring me enough plaguehound pelts, and I will learn to look past you." },
     },
     spite = {

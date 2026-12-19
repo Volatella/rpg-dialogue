@@ -89,7 +89,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Older cellars than anyone admits to, and the Lamb's crypt is the deepest of them, which your servant seems to know already from the way it keeps looking at the floor. The Quarter's masters wouldn't let my men dig below a certain line, and having seen that thing up close, I'm beginning to understand why." },
       },
       choices = {
-        { text = "Then keep the plans closed. Some doors should stay forgotten.", next = "BACK", reply = "They should, and I'll sleep easier for it. There are doors down there that I'd rather nobody remembered, even me.", fx = { align = { order = 1 } } },
+        { text = "Then keep the plans closed. Some doors should stay forgotten.", next = "BACK", reply = "I'll sleep easier for it, believe me. There are doors down there that I'd rather nobody remembered, even me.", fx = { align = { order = 1 } } },
         { text = "Show me the old plans, Baros. I'll find those doors myself.", next = "BACK", reply = "They're not in this office, and if you go poking under the Lamb, you'll be on your own when the floor gives.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Baros.", next = "BACK" },
       },
@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Spilled reagents, mostly, and whatever the apprentices pour down the gutters when their masters aren't looking. The stone was laid for rain, not arcane runoff, though nobody on the council wants to pay for the difference." } },
       choices = {
-        { text = "The Quarter should answer to the city's rules like anyone else.", next = "BACK", reply = "They should, and I've the petitions to prove I've asked. The Sanctum sends back very polite notes that say nothing at all.", fx = { align = { order = 1 } } },
+        { text = "The Quarter should answer to the city's rules like anyone else.", next = "BACK", reply = "Tell that to the wizards. I've the petitions to prove I've asked. The Sanctum sends back very polite notes that say nothing at all.", fx = { align = { order = 1 } } },
         { text = "Mages have better things to worry about than mortar.", next = "BACK", reply = "Until their tower leans, and then it's my fault for the mortar. Mark my words, they'll be in this office within the year.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -155,7 +155,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Wages paid, and a word from the House admitting the masons were wronged, and neither will ever happen. Instead the masons took to the hills of Westfall, and now the crown calls them bandits and sends soldiers after them." } },
       choices = {
-        { text = "The law must deal with the Defias, whatever the House owes.", next = "BACK", reply = "It must, and I'll not pretend otherwise, for they've killed men who had nothing to do with the debt. But the House made them, all the same.", fx = { align = { order = 1 } } },
+        { text = "The law must deal with the Defias, whatever the House owes.", next = "BACK", reply = "It must, and I'll not pretend otherwise, for they've killed men who had nothing to do with the debt. Even so, the House made them.", fx = { align = { order = 1 } } },
         { text = "When the law cheats men, they've a right to take what's theirs.", next = "BACK", reply = "That's Edwin's own argument, word for word, and it's led to Moonbrook and blood on the road. Be careful whose words you borrow.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -461,7 +461,7 @@ P:NPC {
       big = true,
       lines = { { id = "mason_child_l", text = "Then I knew him, likely, and I'm sorry, and I'm the man who took a salary from the same House that robbed him. Say it, if you want to; your father would have." } },
       choices = {
-        { text = "You took the post. He'd have called you a traitor.", next = "BACK", reply = "He would, and he'd have said it to my face, which is more than most do. I hear it in my own head every morning, friend.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "You took the post. He'd have called you a traitor.", next = "BACK", reply = "Aye, he'd have said it to my face, which is more than most do. I hear it in my own head every morning, friend.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Someone had to keep building. He'd understand.", next = "BACK", reply = "I'd like to think so, but I knew your father, and he was a harder man than that. Still, I'm grateful you'd say it.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "Would you know his work, if I told you his name?", next = "mason_name" },
       },

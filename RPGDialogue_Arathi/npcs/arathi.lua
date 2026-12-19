@@ -29,7 +29,7 @@ P:NPC {
     { id = "g_prej1", when = { prejudiced = true }, text = "A rogue in my camp. Keep your hands out of my supplies and in plain sight, because the last one who walked in looking like you was a Syndicate scout." },
     { id = "g_prej2", when = { prejudiced = true }, text = "That walk is a cutthroat checking for the exits. Stand where my sentries can see you, and then we'll talk." },
     { id = "g_prej_over", when = { prejudiced = "overcome" }, text = "You've been in and out of Refuge Pointe and nothing's gone missing from the stores, and I can't say that of the last three sellswords Stromgarde sent me. Come in, then." },
-    { id = "g_tent", text = "Captain Nials. Make it quick; the highlands don't wait, and neither do I." },
+    { id = "g_tent", text = "Captain Nials. Make it quick; the highlands don't wait, and I've no more time than they do." },
     { id = "g_back", when = { metBefore = true }, text = "Back from the hills, are you? What did you find?" },
     { id = "g_away", when = { away = { min = 14, max = 59 } }, text = "Not a word from you in {away}, and the highlands haven't got any quieter. Tell me you're back to stay a while." },
     { id = "g_away_long", when = { away = 60 }, text = "I'd stopped expecting you after {away} away, and I'm glad I was wrong. The Pointe needs everyone it can get, so get your kit squared away." },
@@ -1534,7 +1534,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The grunts notice less than they think, for a fort on the edge of the Highlands draws those who watch and those who are watched. I give them all the same bread and ask nothing, because a hearth that asks questions soon loses its guests." } },
       choices = {
         { text = "Asking a guest nothing is the kind thing to do.", next = "BACK", reply = "The Earth Mother would agree. Whoever comes to my fire wet and tired gets a bowl first, and the questions can wait for morning.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Some guests ought to be questioned, innkeeper.", next = "BACK", reply = "Perhaps, but not by me. I keep the hearth, and let the warriors keep the questions.", fx = { align = { order = 1 } } },
+        { text = "Some guests ought to be questioned, innkeeper.", next = "BACK", reply = "Not by me, then. I keep the hearth, and let the warriors keep the questions.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, Adegwa.", next = "BACK" },
       },
     },

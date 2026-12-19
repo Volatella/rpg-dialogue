@@ -234,7 +234,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Ye've come back for me, friend, an' that warms an old dwarf's heart. The stone keep ye, for ye've been a true friend." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh, it's you again. I'm weary, an' this cell's cold, so say what ye've come tae say." },
-    { id = "dp_rep_tb_f", when = { rep = { faction = "Thorium Brotherhood", min = "Friendly" } }, text = "The Thorium Brotherhood speaks for you, I hear. They've no love for the Dark Irons in this city, and neither do I." },
+    { id = "dp_rep_tb_f", when = { rep = { faction = "Thorium Brotherhood", min = "Friendly" } }, text = "The Thorium Brotherhood speaks for you, I hear. They've no love for the Dark Irons in this city, and I've less love still." },
     { id = "g_default", text = "Another face that isn't a Dark Iron jailer. Thank the stone for small mercies, friend." },
     { id = "g_tale", when = { questActive = TODO_QUEST("Kharan's Tale") }, text = "Ye've come for the tale, then. Sit, if ye can find a dry patch, because it isn't a short one." },
     { id = "g_news", when = { questActive = TODO_QUEST("The Bearer of Bad News") }, text = "Ye're carrying my tale to Ironforge, aren't ye? Tell Magni gently, if there's any way to tell a king such a thing gently." },
@@ -392,7 +392,7 @@ P:NPC {
       },
     },
     horde = {
-      lines = { { id = "hd_default", text = "Grudges? Not in a cell, an' not wi' ye, who didnae put me in it. The orc down the row, Gor'shak, has been the best company I've had in years, an' I'll thank ye not to tell anyone in Ironforge I said so." } },
+      lines = { { id = "hd_default", text = "Grudges? Not in a cell, an' not wi' ye, who didnae put me in it. The orc down the row, Gor'shak, has been the best company I've had in years, an' Ironforge needn't hear a word o' that." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
@@ -488,7 +488,7 @@ P:NPC {
     },
     w8_str2_g = {
       lines = {
-        { id = "w8_str2_war", when = { class = "WARRIOR" }, text = "It does, and it shows on you. Stand beside me when that door opens, soldier, and we'll show the Dark Irons what a Stormwind shield wall looks like, even if it's only two shields wide." },
+        { id = "w8_str2_war", when = { class = "WARRIOR" }, text = "It shows on you. Stand beside me when that door opens, soldier, and we'll show the Dark Irons what a Stormwind shield wall looks like, even if it's only two shields wide." },
       },
       choices = {
         { text = "We'll bring them all out.", next = "BACK" },
@@ -528,7 +528,7 @@ P:NPC {
       lines = { { id = "c_default", text = "Madness is what they called it. But I've seen the documents the Dark Irons kept, and the plan to take Stormwind from within runs straight back to Blackrock Spire and the dragons that rule it." } },
       choices = {
         { text = "Then the court must be purged.", next = "BACK", reply = "Purged is a hard word, but it may come to that. Carry the truth home before the lady in question learns we know.", fx = { align = { order = 1 }, learn = { "black_dragonflight" } } },
-        { text = "Stormwind's nobles made their own mess.", next = "BACK", reply = "They did, and Westfall still pays for it. But no noble deserves a dragon at his ear, and the realm deserves it least of all.", fx = { align = { order = -1 }, learn = { "black_dragonflight" } } },
+        { text = "Stormwind's nobles made their own mess.", next = "BACK", reply = "Westfall still pays for it. But no noble deserves a dragon at his ear, and the realm deserves it least of all.", fx = { align = { order = -1 }, learn = { "black_dragonflight" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "black_dragonflight" } } },
       },
     },
@@ -907,7 +907,7 @@ P:NPC {
       },
     },
     doom = {
-      lines = { { id = "d_default", text = "He did, and I helped him build the throne he did it from. A ghost has a long time to think about such things." } },
+      lines = { { id = "d_default", text = "I helped him build the throne he did it from. A ghost has a long time to think about such things." } },
       choices = {
         { text = "You only built. The sin was his.", next = "BACK", reply = "Kind words, and I would like to believe them. But a builder who never asks what the hall is for is not innocent, only careless.", fx = { align = { light = 1 } } },
         { text = "Then you share his guilt.", next = "BACK", reply = "Yes, and so I linger. Perhaps when the key returns to the dark and my people are free, I will be allowed to sleep.", fx = { align = { light = -1 } } },
@@ -942,7 +942,7 @@ P:NPC {
     bronzebeard = {
       lines = { { id = "bz_default", text = "Nor have we, Bronzebeard, though I think we remember it differently. We lost that war and fled here to this mountain, and our grief made Thaurissan desperate enough to call up fire. Your king's grandfathers had a hand in this, whether you like to hear it or not." } },
       choices = {
-        { text = "Your Emperor started that war.", next = "BACK", reply = "He did, and I drew the siege engines for it. Stubbornness is the one thing all our clans share.", fx = { align = { light = -1 } } },
+        { text = "Your Emperor started that war.", next = "BACK", reply = "And I drew the siege engines for it. Stubbornness is the one thing all our clans share.", fx = { align = { light = -1 } } },
         { text = "Perhaps it's time the clans set it aside.", next = "BACK", reply = "From a Bronzebeard's mouth? Then perhaps there is hope for the stone after all.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1369,7 +1369,7 @@ P:NPC {
       },
     },
     w8_food2 = {
-      lines = { { id = "w8_food2_a", text = "She is, and I've told her so in my head every night for months, and someday I'll say it out loud. Bread first, you're right, then honey cakes, then I'll ask her, if my nerve holds better than the rest of me." } },
+      lines = { { id = "w8_food2_a", text = "I've told her so in my head every night for months, and someday I'll say it out loud. Bread first, you're right, then honey cakes, then I'll ask her, if my nerve holds better than the rest of me." } },
       choices = {
         { text = "I'm sure it will.", next = "BACK" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1423,7 +1423,7 @@ P:NPC {
       lines = { { id = "xpr_default", text = "He found something, and they took it off him, notes and all, and scattered it among their own people. If you can find the pieces and get them back to him, he'll know what to do with them." } },
       choices = {
         { text = "Then I'll find every page and bring them back.", next = "BACK", reply = "Every page, eh? The marshal will want to shake your hand, if they've left him one.", fx = { align = { order = 1 } } },
-        { text = "Court intrigue isn't worth dying in a cell over.", next = "BACK", reply = "Maybe not, but he's already in the cell, and so am I. Might as well make it count.", fx = { align = { order = -1 } } },
+        { text = "Court intrigue isn't worth dying in a cell over.", next = "BACK", reply = "He's already in the cell, and so am I. Might as well make it count.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1482,7 +1482,7 @@ P:NPC {
     },
     x6_hardest2 = {
       lines = {
-        { id = "x6_hardest2_l0", text = "I did, and his nephew paid me double for it, and wept at the funeral like an actor. Nobles make the best clients and the worst victims, cousin, for they never once think it'll be them." },
+        { id = "x6_hardest2_l0", text = "Through the privy, aye, and his nephew paid me double for it, and wept at the funeral like an actor. Nobles make the best clients and the worst victims, cousin, for they never once think it'll be them." },
       },
       choices = {
         { text = "And now you're the one in a cell.", next = "BACK", reply = "Aye, and it turns out I never once thought it'd be me, either." },

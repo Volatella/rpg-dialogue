@@ -50,7 +50,7 @@ P:NPC {
     },
     op_di_forgive = {
       lines = {
-        { id = "opdf_default", text = "You say they can choose better, and yet they kneel to Ragnaros still, and stoke his fires, and call it worship. Choose as you like, mortal, but bring me his lieutenants all the same." },
+        { id = "opdf_default", text = "You say they can choose better, and yet they kneel to Ragnaros still, and stoke his fires, and call it worship. Choose as you like, mortal, but bring me his lieutenants either way." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -656,7 +656,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I blame the Highborne, and I blame Queen Azshara, and I watch every mage I meet for the same hunger. Most of you are fools who light candles, but some of you are not, and those are the ones I hunt eventually." } },
       choices = {
         { text = "I'll never seek that kind of power. You have my word.", next = "BACK", reply = "Then keep it, mage, for I will be watching. Your word is the only thing standing between you and Azshara's road.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fear of knowledge is how wars are lost.", next = "BACK", reply = "And hunger for it is how worlds are lost. I'll be watching you all the same.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Fear of knowledge is how wars are lost.", next = "BACK", reply = "And hunger for it is how worlds are lost. I'll be watching you nonetheless.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll remember the warning.", next = "BACK" },
       },
     },
@@ -866,8 +866,8 @@ P:NPC {
     nelf = {
       lines = { { id = "ne_default", text = "They did, and they were right to fear us, and wrong to send us away. The kaldorei would rather close their eyes than see what still waits under this sea; I would rather lose mine." } },
       choices = {
-        { text = "Our people did what they had to.", next = "BACK", reply = "They did, and they were not entirely wrong. But they were not entirely right either.", fx = { align = { order = 1 } } },
-        { text = "They were wrong to cast you out.", next = "BACK", reply = "Perhaps, and I've waited a long time to hear a kaldorei say it. It means more than you know.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Our people did what they had to.", next = "BACK", reply = "They were not entirely wrong. But they were not entirely right either.", fx = { align = { order = 1 } } },
+        { text = "They were wrong to cast you out.", next = "BACK", reply = "I've waited a long time to hear a kaldorei say it. It means more than you know.", fx = { affinity = 2, align = { order = -1 } } },
       },
     },
   },

@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "c2_default", text = "Every craft does; the smith melts ore and the tailor cuts cloth. The difference is that what we unmake was often made by someone long dead, and I like to think we honour them by using it well." } },
       choices = {
         { text = "Old work should be preserved, not broken down.", next = "BACK", reply = "That's my feeling too, though I'm in the minority in this trade. Old work deserves respect.", fx = { align = { order = 1 } } },
-        { text = "Better used than gathering dust on a shelf.", next = "BACK", reply = "Perhaps, and I can't argue with the coin. Still, I say a word for the maker before I unmake it.", fx = { align = { order = -1 } } },
+        { text = "Better used than gathering dust on a shelf.", next = "BACK", reply = "I can't argue with the coin. Still, I say a word for the maker before I unmake it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -220,7 +220,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They're frightened of everything, which is useful. A shaman with lightning at his fingers won't help that, so be gentle with them." } },
       choices = {
-        { text = "An honest enchanter's supplier never cuts the vials with cheap glass.", next = "BACK", reply = "Never, and Lucan would have my head if I ever tried it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "An honest enchanter's supplier never cuts the vials with cheap glass.", next = "BACK", reply = "Never in this shop. Lucan would have my head if I ever tried it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell cracked rods to the apprentices; they'll blame themselves.", next = "BACK", reply = "And they'd blame Lucan next, and I'll not have his name dragged through that.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll be gentle with them, Jessara. Fear isn't respect.", next = "BACK", reply = "Good. They break things when they're frightened, and I'm the one who pays for it.", fx = { align = { order = 1 } } },
         { text = "A little fear keeps them sharp.", next = "BACK", reply = "Sharp, aye, and twitchy, and my shelves can't take it. Gentle, please.", fx = { align = { order = -1 } } },
@@ -231,7 +231,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xlock_default", text = "Ruins them. I've the spoiled rods in a box at the back to prove it, because a customer from the Lamb once leaned on the counter for half an hour. Lucan was so cross he didn't speak for a day, which for Lucan is the same as shouting, so you'll understand why I'm careful." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It does, and I've the ruined rods in a box at the back, all from one customer leaning on the counter for half an hour without a demon in sight. Yours has been here a minute and the rods on the top shelf are already dimming, so if you'd take it outside, Lucan might speak to me tonight." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Every time. I've the ruined rods in a box at the back, all from one customer leaning on the counter for half an hour without a demon in sight. Yours has been here a minute and the rods on the top shelf are already dimming, so if you'd take it outside, Lucan might speak to me tonight." },
       },
       choices = {
         { text = "I'll keep clear of the counter, Jessara.", next = "BACK", reply = "Good. I've had quite enough of that box.", fx = { align = { order = 1 } } },
@@ -262,7 +262,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The illusion dust, oddly, because the Defias pay twice its worth to hide their camps from the Westfall patrols. I won't sell it to anyone I don't know, which loses me money, but I sleep well." } },
       choices = {
         { text = "Good. Let the Defias sleep in the dirt.", next = "BACK", reply = "Exactly. They can find their own dust, or sleep in the open like honest bandits.", fx = { align = { honor = 1 } } },
-        { text = "Coin's coin. You could sleep on the money.", next = "BACK", reply = "I could, and I'd not sleep at all. No, they'll get none from me.", fx = { align = { honor = -1 } } },
+        { text = "Coin's coin. You could sleep on the money.", next = "BACK", reply = "I'd not sleep at all. No, they'll get none from me.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -418,7 +418,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Not at all, it's a fair trade, a worm for a fish, and the fish agreed to it when it bit. Arnold says that's a merchant's view of the world, and he isn't wrong, but he buys his worms from me all the same." } },
+      lines = { { id = "xdruid_default", text = "Not at all, it's a fair trade, a worm for a fish, and the fish agreed to it when it bit. Arnold says that's a merchant's view of the world, and he isn't wrong, but he still buys his worms from me." } },
       choices = {
         { text = "Fishing needs limits and seasons, or the canal empties.", next = "BACK", reply = "Arnold says exactly the same thing, which annoys me no end. I'll keep it in mind.", fx = { align = { order = 1 } } },
         { text = "Let everyone fish as they please. The canal will manage.", next = "BACK", reply = "It manages, for now, but Arnold keeps a count, and he's worried. I'd listen to him.", fx = { affinity = 1, align = { order = -1 } } },
@@ -430,7 +430,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "A good deal in common, because the best catch always goes to whoever sits stillest and strikes last. Arnold says the canal fish are cleverer than the Westfall ones, because they've watched a whole city's worth of tricks go by." } },
       choices = {
         { text = "Patience and method win. I'll learn to sit still.", next = "BACK", reply = "Sit still, strike last, and you'll catch the clever ones.", fx = { align = { order = 1 } } },
-        { text = "Strike first and ask questions later, I say.", next = "BACK", reply = "You'll catch nothing but weeds, but I'll sell you the bait all the same.", fx = { align = { order = -1 } } },
+        { text = "Strike first and ask questions later, I say.", next = "BACK", reply = "You'll catch nothing but weeds, but I'll sell you the bait anyway.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "It froze half of Arnold's lines and none of the fish, and the Watch fined him for blocking the barges. Fishing doesn't care how clever you are, which is the thing I like best about it." } },
       choices = {
-        { text = "The Watch was right to fine him. Rules are rules.", next = "BACK", reply = "They were, and I'd have fined him twice. So would Arnold, mind.", fx = { align = { order = 1 } } },
+        { text = "The Watch was right to fine him. Rules are rules.", next = "BACK", reply = "I'd have fined him twice. So would Arnold, mind.", fx = { align = { order = 1 } } },
         { text = "A fine for trying something new seems unfair.", next = "BACK", reply = "Maybe, but you didn't have to chip the barges loose. That mage had it coming.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -528,7 +528,7 @@ P:NPC {
     canals2 = {
       lines = { { id = "c2_default", text = "Sure enough that I'd still dip my feet, though I won't tell the children that. A bit of fear keeps them away from the edge, and that's no bad thing." } },
       choices = {
-        { text = "Better to tell them the truth.", next = "BACK", reply = "Maybe so, but the truth gets children drowned. I'll keep my story.", fx = { align = { honor = 1 } } },
+        { text = "Better to tell them the truth.", next = "BACK", reply = "The truth gets children drowned, love. I'll keep my story.", fx = { align = { honor = 1 } } },
         { text = "A useful story never hurt anyone.", next = "BACK", reply = "That's my view too. Every child who's frightened of the canal crocolisks is a child who doesn't fall in the canal.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

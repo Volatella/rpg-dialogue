@@ -16,7 +16,7 @@ P:NPC {
   greetings = {
     { id = "dp_qw", when = { metBefore = true, disposition = { min = 60 } }, text = "Peace to you, friend, and welcome back to the Sanctuary. Sit a while; the Earth Mother is glad of your return, and so am I." },
     { id = "dp_qc", when = { metBefore = true, disposition = { max = 34 } }, text = "Welcome, traveller. The Earth Mother is patient, and so am I, but I'd ask you to speak plainly and quickly." },
-    { id = "g_default", text = "Peace to you, traveler, and welcome to the Sanctuary. Sit a while; the Earth Mother is patient, and so am I." },
+    { id = "g_default", text = "Peace to you, traveler, and welcome to the Sanctuary. Sit a while; the Earth Mother is patient, and so are we who tend her groves." },
     { id = "g_active", when = { questActive = TODO_QUEST("Verifying the Corruption") }, text = "You walked out of Shatter Scar Vale on your own feet. Tell me what the craters showed you, and leave nothing out, even the small things." },
     { id = "g_secrets", when = { questActive = TODO_QUEST("Culling the Corrupted") }, text = "The corrupted beasts still walk, I think. I do not ask this lightly, and I will not hurry you." },
     { id = "g_done", when = { questDone = TODO_QUEST("Culling the Corrupted") }, text = "There you are, the one who gave the sick beasts their rest. I spoke their names to Mu'sha that night, as many as I knew." },
@@ -348,7 +348,7 @@ P:NPC {
       lines = { { id = "kbo_d", text = "You have more right to grieve here than I do, for I only came north when the Sentinels raised this glade. Tell me, was it the demons at Hyjal who did it, or what came after, the cults and the satyrs who stayed and fed on what the Legion left behind? I have heard it told both ways." } },
       choices = {
         { text = "The Legion broke it. The cults only keep it broken.", next = "BACK", reply = "Then we fight the keepers, since the breakers are gone. That is what Talonbranch is for.", fx = { learn = { "burning_legion" } } },
-        { text = "We let it happen. We should have cleansed it sooner.", next = "BACK", reply = "Perhaps, and that is a bitter thing to say aloud. Darnassus had its own wounds to tend, and Felwood was left to wait.", fx = { align = { order = -1 } } },
+        { text = "We let it happen. We should have cleansed it sooner.", next = "BACK", reply = "That is a bitter thing to say aloud. Darnassus had its own wounds to tend, and Felwood was left to wait.", fx = { align = { order = -1 } } },
         { text = "Darnassus made the right choice. Teldrassil first.", next = "BACK", reply = "Spoken loyally. I hope the trees here forgive the waiting.", fx = { align = { order = 1 } } },
       },
     },

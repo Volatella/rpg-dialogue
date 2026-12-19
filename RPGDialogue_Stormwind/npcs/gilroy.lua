@@ -158,7 +158,7 @@ P:NPC {
     masters = {
       lines = {
         { id = "ms_default", text = "You may not, I'm afraid. Not because I don't trust you, though I don't, but because the masters aren't sealed. Read one and it works just like any other, and then I've lost my only copy." },
-        { id = "ms_rogue", when = { class = "ROGUE" }, text = "No, and I'll be moving the box tonight, now that you know there's a box. Nothing personal; it's the profession, not the face." },
+        { id = "ms_rogue", when = { class = "ROGUE" }, text = "Absolutely not. I'll be moving the box tonight, now that you know there's a box. Nothing personal; it's the profession, not the face." },
       },
       choices = {
         { text = "Fair. I'd rather they stayed safe.", next = "BACK", fx = { affinity = 1 } },
@@ -243,7 +243,7 @@ P:NPC {
       },
       choices = {
         { text = "A good lie never hurt anyone.", next = "BACK", reply = "I wouldn't go so far as that, but a good story has sold more Intellect scrolls than any honest description ever has, and the scrolls do work.", fx = { align = { honor = -1 } } },
-        { text = "You shouldn't tell customers stories like that.", next = "BACK", reply = "Perhaps not, and my mother would agree with you. But nobody ever bought a scroll of Intellect because it was described accurately.", fx = { align = { honor = 1 } } },
+        { text = "You shouldn't tell customers stories like that.", next = "BACK", reply = "My mother would agree with you. But nobody ever bought a scroll of Intellect because it was described accurately.", fx = { align = { honor = 1 } } },
       },
     },
 

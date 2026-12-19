@@ -160,7 +160,7 @@ P:NPC {
     },
 
     xrogue = {
-      lines = { { id = "xr_default", text = "Always, but SI:7 doesn't hand out work to whoever asks nicely, {class}. Do what I ask at the Marris Stead, come back alive, and we'll see who in Stormwind wants to know your name." } },
+      lines = { { id = "xr_default", text = "There's always work, but SI:7 doesn't hand out work to whoever asks nicely, {class}. Do what I ask at the Marris Stead, come back alive, and we'll see who in Stormwind wants to know your name." } },
       choices = {
         { text = "I'll come back alive. Count on it.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "I have another question for you.", next = "BACK" },

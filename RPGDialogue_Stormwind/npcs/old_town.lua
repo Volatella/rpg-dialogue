@@ -143,7 +143,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid in the Pig and Whistle! We never had your sort in the Second War, more's the pity, because a bear on the flank would've done wonders for morale." },
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "You've the Lamb's cellar on your boots, in the Pig and Whistle. Sit down where the regulars can see you, or they'll start a fight just to find out what you are." },
         { id = "h_prejlock", when = { class = "WARLOCK", prejudiced = true }, text = "A warlock in the Pig and Whistle, bold as you like. I fought your kind's demons in the Second War, so keep yours outside and keep your voice down." },
-        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Evening. You've never once started trouble in here, so sit down, though I'll keep my eye on you all the same." },
+        { id = "h_prejlock_over", when = { class = "WARLOCK", prejudiced = "overcome" }, text = "Evening. You've never once started trouble in here, so sit down, though I'll keep my eye on you regardless." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Sit down, I've a regular here who'll test your mettle. You've never fought a shaman, have you, Bartleby? Well, there's a first time for everything." },
       },
       again = {
@@ -682,7 +682,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Only on the night before they march, love, and then it's the whole company at once, quiet as mice. I've poured a lot of last pints in this room, and I've learned to tell which ones they'll come back for." } },
       choices = {
-        { text = "Then I'll sit with them that night, Elly, if they'll have me.", next = "BACK", reply = "That's kind, love. They'd have you, I think, and they'd be glad of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll sit with them that night, Elly, if they'll have me.", next = "BACK", reply = "That's kind, love. They'd have you, I think, and they'd thank you for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A blessed pint won't stop an arrow, Elly.", next = "BACK", reply = "No, love, but it might make the walk to the gate a little lighter. That's something.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -899,7 +899,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I saw a few of them work three days without sleep, and I saw one fall in the mud and get up again without a word. I'm just a cook now, but I make sure the ones who come in here eat first." } },
       choices = {
         { text = "Then you're serving the wounded too, Stephen, in your way.", next = "BACK", reply = "I like to think so. A full belly is half of getting better.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Healers should know their limits. Fainting helps nobody.", next = "BACK", reply = "They should, but they never do. I'd rather put a bowl of stew in front of them than a lecture.", fx = { align = { light = -1 } } },
+        { text = "Healers should know their limits. Fainting helps nobody.", next = "BACK", reply = "They never do, sadly. I'd rather put a bowl of stew in front of them than a lecture.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1017,7 +1017,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Some do, and those I'm proud of. Others leave for glory, and I wish them well. I'd guess a shaman doesn't stay put either." } },
+      lines = { { id = "xdsham_default", text = "A few do. Those I'm proud of. Others leave for glory, and I wish them well. I'd guess a shaman doesn't stay put either." } },
       choices = {
         { text = "Leatherwork is learned by tanning every hide properly, start to finish.", next = "BACK", reply = "Exactly so, and it's why our jerkins last a lifetime in the field.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Skip the tanning; nobody can tell until it rots.", next = "BACK", reply = "They can tell by the smell, {class}, and long before it rots.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -1264,7 +1264,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "They need it more than they'd admit, and they never go to the Cathedral for it, because the Cathedral asks questions. If you're the sort who heals and forgets, there'll always be work for you near this door." } },
       choices = {
-        { text = "The Cathedral's rules exist for a reason. I'll follow them.", next = "BACK", reply = "A good priest and a poor friend to my lads, then. I'll respect it all the same.", fx = { align = { order = 1 } } },
+        { text = "The Cathedral's rules exist for a reason. I'll follow them.", next = "BACK", reply = "A good priest and a poor friend to my lads, then. I'll respect it anyway.", fx = { align = { order = 1 } } },
         { text = "I'll heal and forget. Questions can wait.", next = "BACK", reply = "Old Town will remember you kindly for that, and so will I.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1273,7 +1273,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "SI:7 is the law, in the places the law can't reach, and the Highlord knows it even if he doesn't like it. You'd be surprised how many of your heroes owe their lives to someone you'd arrest on sight." } },
       choices = {
-        { text = "Spy or not, a man still keeps his word, Osborne.", next = "BACK", reply = "He does, and Shaw keeps his. You'd be surprised how honest a spy can be.", fx = { align = { honor = 1 } } },
+        { text = "Spy or not, a man still keeps his word, Osborne.", next = "BACK", reply = "Shaw keeps his, I'll say that. You'd be surprised how honest a spy can be.", fx = { align = { honor = 1 } } },
         { text = "If it keeps Stormwind safe, I don't care whose throat gets cut.", next = "BACK", reply = "Careful, paladin. That's the kind of talk that gets a man recruited.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1504,7 +1504,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "SI:7 knows where everything in Old Town comes from, so I keep my books neat and my sources outside the King's lands. A man in my trade stays in business by being useful to Shaw and invisible to everyone else." } },
       choices = {
         { text = "Then you're on the right side, Jasper. Keep it that way.", next = "BACK", reply = "I intend to, friend. The right side pays better.", fx = { align = { order = 1 } } },
-        { text = "Invisible to Shaw would be better still.", next = "BACK", reply = "It would, and I'd be dead by spring. I prefer visible and alive.", fx = { align = { order = -1 } } },
+        { text = "Invisible to Shaw would be better still.", next = "BACK", reply = "Invisible and dead by spring, more like. I prefer visible and alive.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "The Light works better, but I'll not turn away fire from someone willing to stand beside us at Raven Hill. Only keep your flames off the grave markers, because the families still come to read them." } },
       choices = {
         { text = "Careful fire, then. I'll spare the markers.", next = "BACK", reply = "That's all I ask, and the families will thank you, though they won't know it. Raven Hill at dusk.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Fire doesn't choose. The dead must burn.", next = "BACK", reply = "They must, but the markers stay. You'll learn the difference, or you'll not come with us.", fx = { align = { order = -1 } } },
+        { text = "Fire doesn't choose. The dead must burn.", next = "BACK", reply = "Burn them, then, but the markers stay. You'll learn the difference, or you'll not come with us.", fx = { align = { order = -1 } } },
         { text = "You hunt the dead? Is there more to it?", next = "hunt" },
       },
     },
@@ -220,7 +220,7 @@ P:NPC {
       },
       choices = {
         { text = "And if I fail his test?", next = "priest_test" },
-        { text = "The Light doesn't need tests.", next = "BACK", reply = "Maybe not, but Calor does, and he's earned his doubts. Humour him.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "The Light doesn't need tests.", next = "BACK", reply = "Calor does, though, and he's earned his doubts. Humour him.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Let him test me, then; I've nothing to hide.", next = "BACK", reply = "Then he'll be fair, if rough. You'll know when you've passed.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
@@ -762,7 +762,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll say them.", next = "BACK", reply = "I'll write it down. He deserved that much, whatever he became.", fx = { affinity = 2, align = { light = 1 }, trait = { pious = 1 } } },
-        { text = "They were right to bury him quickly and be done with it.", next = "BACK", reply = "Perhaps, but quickly isn't the same as rightly. I'll note your opinion, all the same.", fx = { align = { light = -1 } } },
+        { text = "They were right to bury him quickly and be done with it.", next = "BACK", reply = "Quickly, yes. Quickly isn't the same as rightly. I'll note your opinion regardless.", fx = { align = { light = -1 } } },
         { text = "Did a priest send him to the graves?", next = "priest_priest" },
       },
     },
@@ -856,7 +856,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Not in words, but in patterns. Your spirits might read them differently, but we're both looking up, aren't we?" } },
       choices = {
         { text = "Keep looking up, Viktori. Someone in Darkshire ought to.", next = "BACK", reply = "Exactly, and it's good to hear someone say it. The view is worth the dark.", fx = { align = { light = 1 } } },
-        { text = "The stars don't care about us. Look down where the danger is.", next = "BACK", reply = "They don't, but they're the only thing here that hasn't changed. I'll keep looking.", fx = { align = { light = -1 } } },
+        { text = "The stars don't care about us. Look down where the danger is.", next = "BACK", reply = "I know it. They're the only thing here that hasn't changed. I'll keep looking.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -893,7 +893,7 @@ P:NPC {
       lines = { { id = "xlo_default", text = "I've read the old warnings, yes, the ones about eyes in the dark between the stars, and I don't care for them. I watch the sky to learn its patterns, not to wave at whatever might be watching back." } },
       choices = {
         { text = "Wise. Some things shouldn't be waved at.", next = "BACK", reply = "Exactly, and I'm glad someone agrees. I keep the shutters half closed on that side of the tower now.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Whatever watches back might teach you something.", next = "BACK", reply = "Perhaps, but I'd rather not find out what. Patterns, not watchers.", fx = { align = { light = -1 } } },
+        { text = "Whatever watches back might teach you something.", next = "BACK", reply = "I'd rather not find out what. Patterns, not watchers.", fx = { align = { light = -1 } } },
         { text = "Isn't this a poor place to study stars?", next = "why" },
       },
     },
@@ -1269,7 +1269,7 @@ P:NPC {
     },
     priest = {
       lines = {
-        { id = "pr_default", text = "Would you? Here, over the pot... it smells better already, and whether that's faith or the onions catching up, thank you all the same." },
+        { id = "pr_default", text = "Would you? Here, over the pot... it smells better already, and whether that's faith or the onions catching up, thank you either way." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 2, standing = { darkshire = 1 } } } },
     },
@@ -1328,7 +1328,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Unanswered letters, unpaid soldiers, and a forest full of the dead. If your spirits could carry a message to the Keep, I'd write another." } },
       choices = {
-        { text = "Keep writing, Councilman. The kingdom must be held accountable.", next = "BACK", reply = "I will, and I'll have it on record that a stranger agreed with me. That's worth something.", fx = { align = { order = 1 } } },
+        { text = "Keep writing, Councilman. The kingdom must be held accountable.", next = "BACK", reply = "Every week. I'll have it on record that a stranger agreed with me. That's worth something.", fx = { align = { order = 1 } } },
         { text = "Forget Stormwind. Darkshire must save itself.", next = "BACK", reply = "I've been tempted, believe me, but Darkshire is Stormwind's whether Stormwind likes it or not.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1373,7 +1373,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "That's a dangerous thing to say in a town hall, and I'm afraid I rather like it. But Darkshire wants soldiers, not more things in the dark, so I'll take your sympathy and leave your offer on the table." } },
       choices = {
-        { text = "Fear gets answers where letters don't.", next = "BACK", reply = "Perhaps, but I'd rather not have the answers fear gets. I'll keep writing.", fx = { align = { light = -1 } } },
+        { text = "Fear gets answers where letters don't.", next = "BACK", reply = "I'd rather not have the answers fear gets. I'll keep writing.", fx = { align = { light = -1 } } },
         { text = "Then I'll stand for Darkshire in the light.", next = "BACK", reply = "Darkshire needs exactly that, more than anything. I'll write you into my next letter.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What does the council actually do?", next = "council" },
       },
@@ -1515,7 +1515,7 @@ P:NPC {
       },
       choices = {
         { text = "Let's make sure it never comes to that.", next = "BACK", reply = "Let's, and I'll keep writing letters until it can't. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Maybe Darkshire would do better without Stormwind.", next = "BACK", reply = "Perhaps, but I'd rather not find out. Darkshire's loyal, whatever it costs.", fx = { align = { order = -1 } } },
+        { text = "Maybe Darkshire would do better without Stormwind.", next = "BACK", reply = "That's a thought I won't entertain. Darkshire's loyal, whatever it costs.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1538,9 +1538,9 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     dwarf = {
-      lines = { { id = "dw_default", text = "I have, and to Menethil, and to the Earl of somewhere I've since forgotten. Ironforge at least answered within the year, which puts it well ahead of the Stormwind House of Nobles." } },
+      lines = { { id = "dw_default", text = "Written to them already, and to Menethil, and to the Earl of somewhere I've since forgotten. Ironforge at least answered within the year, which puts it well ahead of the Stormwind House of Nobles." } },
       choices = {
-        { text = "Darkshire should look after itself.", next = "BACK", reply = "We are, and we will, but I'd still like help. Thank you.", fx = { align = { order = -1 } } },
+        { text = "Darkshire should look after itself.", next = "BACK", reply = "We do what we can, but I'd still like help. Thank you.", fx = { align = { order = -1 } } },
         { text = "The Alliance will answer. Keep writing.", next = "BACK", reply = "I will, as long as there's ink. Ironforge, at least, answers.", fx = { affinity = 1, align = { order = 1 } } },
       },
     },
@@ -1832,7 +1832,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "xhuntcl_default", text = "Broad and heavy at the tip, with a good barb, and I've made hundreds for the Watch's bowmen. A worg takes three soft arrows to drop, but one good one in the right place does the job." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It does, unless the head is broad and heavy with a good barb, and I've made hundreds of those for the Watch's bowmen. That {pet} of yours has better claws than anything I could forge, {class}, though I'd not tell Morg I said so." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It does, unless the head is broad and heavy with a good barb, and I've made hundreds of those for the Watch's bowmen. That {pet} of yours has better claws than anything I could forge, {class}, though Morg needn't hear that from either of us." },
       },
       choices = {
         { text = "One good arrow, cleanly placed. That's how I hunt.", next = "BACK", reply = "That's how it's done, and the worgs will learn to fear your quiver. Right behind the shoulder, every time.", fx = { align = { honor = 1 } } },
@@ -1867,7 +1867,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "I could, and better you learn than walk in here every week with a cracked haft. The dead are hard on a mace, harder than living bone, and a hammer that breaks out past the lamps is no use to anyone." } },
+      lines = { { id = "xapala_default", text = "Better you learn than walk in here every week with a cracked haft. The dead are hard on a mace, harder than living bone, and a hammer that breaks out past the lamps is no use to anyone." } },
       choices = {
         { text = "Teach me properly, then, the slow way.", next = "BACK", reply = "Good. Patience first, then, and we'll start with the whetstone before the steel.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll just buy a new one when it breaks.", next = "BACK", reply = "Fine by me. I'll keep selling and you'll keep buying, and only one of us will be happy about it.", fx = { align = { order = -1 } } },

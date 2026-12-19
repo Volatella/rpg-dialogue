@@ -580,7 +580,7 @@ P:NPC {
     { id = "cnf_3", text = "The Venture Company has a spy in Ratchet who poses as a fisherman, and he pays the bruisers to look the other way when he goes north." },
   },
   blurts = {
-    { id = "bl1", text = "The Venture Company's got a whole operation chewing through Stonetalon up north, and they'd like Ratchet next. Don't you dare tell 'em I said so." },
+    { id = "bl1", text = "The Venture Company's got a whole operation chewing through Stonetalon up north, and they'd like Ratchet next. And you didn't hear it from me, pal." },
     { id = "bl2", text = "The Southsea pirates camp along the Merchant Coast south of here, pal, and every ship they rob is one I'd have taxed." },
     { id = "bl3", text = "I built half of Orgrimmar, pal, and the Warchief never paid the last invoice. I still know where every drain in that city comes out, and that's worth something to somebody." },
   },
@@ -685,7 +685,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Probably not, but I'd love to try, mostly. I once built a lamp that runs on prayer, and it blew the roof off my shed, which I think means it worked a little, so you wouldn't happen to want to pray at my Samophlange, if I ever find it?" } },
+      lines = { { id = "xfpala_default", text = "Hard to say, but I'd love to try, mostly. I once built a lamp that runs on prayer, and it blew the roof off my shed, which I think means it worked a little, so you wouldn't happen to want to pray at my Samophlange, if I ever find it?" } },
       choices = {
         { text = "The Light isn't a tool for gadgets, Sputtervalve.", next = "BACK", reply = "Not a tool, sure, but it might be a fuel, and that's somethin' else entirely, right? All right, all right, I'll stop askin', mostly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If it pays, I'll pray at your contraption.", next = "BACK", reply = "You would? Oh, buddy, that's wonderful, and I'll pay in gears, if I can find any that aren't broken. We'll start the minute I find the thing.", fx = { align = { light = -1 } } },
@@ -913,7 +913,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Trade secret, my friend, though I'll admit a raptor horn or two goes into the better ones. Everything I use comes out of the Barrens, so you could say it's natural, and I'd like you to say so to all your friends." } },
       choices = {
         { text = "A seller should tell buyers what they're drinking.", next = "BACK", reply = "Tell them? Friend, I'd lose every customer I've got the minute they heard about the gizzards. Natural, that's what I say, and it's true.", fx = { align = { honor = 1 } } },
-        { text = "Secrets are fair in trade. Buyers should ask better questions.", next = "BACK", reply = "Exactly, friend, and most of them never ask at all, which saves everyone a headache. Let's keep it that way.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Secrets are fair in trade. Buyers should ask better questions.", next = "BACK", reply = "Exactly, friend, and most of them never ask at all, which saves everyone a headache. Long may it last.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1070,7 +1070,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "The orc crews do, and they tip a cup of grog overboard before they cast off, which comes out of my stores, so I log it at cost plus handling. The goblin crews call it a waste, and the goblin crews lose more cargo, and I've started to wonder whether those two things are related." } },
       choices = {
         { text = "Then log the offering as a proper cost of business.", next = "BACK", reply = "Now you're thinking like a wharfmaster, pal, and I've already filed it under maritime overhead. Cost of business, plus a small blessing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "No ledger will ever strike a bargain with the sea.", next = "BACK", reply = "No, but it's never stopped tryin', has it? I'll keep logging the grog, pal, just in case the sea's reading.", fx = { align = { order = -1 } } },
+        { text = "No ledger will ever strike a bargain with the sea.", next = "BACK", reply = "Ha! The sea's never stopped tryin', has it? I'll keep logging the grog, pal, just in case the sea's reading.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

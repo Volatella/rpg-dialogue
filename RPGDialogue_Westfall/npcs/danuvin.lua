@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "They'll fight beside anyone who stays when it gets ugly. Most of them only know shamans from tales of the Horde, so expect some muttering until the first fight's done." } },
       choices = {
         { text = "Then I'll stand in the line and let my deeds speak, Captain.", next = "BACK", reply = "Every man on this hill earned his place that way, {class}. Stand in the line and they'll forget the tales soon enough.", fx = { align = { order = 1 } } },
-        { text = "Let them mutter. I don't need their good opinion to kill gnolls.", next = "BACK", reply = "Maybe not, but you'll fight better with them than against them. Just don't expect a seat at the fire until you've earned it.", fx = { align = { order = -1 } } },
+        { text = "Let them mutter. I don't need their good opinion to kill gnolls.", next = "BACK", reply = "You'll fight better with them than against them. Just don't expect a seat at the fire until you've earned it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

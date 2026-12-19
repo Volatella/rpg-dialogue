@@ -565,7 +565,7 @@ P:NPC {
       choices = {
         { text = "Last night, at the Stoutlager. I'm well rested.", next = "x6_how_bed" },
         { text = "I can't remember. A bedroll in the hills, I think.", next = "x6_how_roll", fx = { trait = { brave = 1 } } },
-        { text = "You worry about strangers too much, Yuttha.", next = "BACK", reply = "Maybe, but somebody's got tae, an' the others are busy watchin' the tunnel.", fx = { trait = { reserved = 1 } } },
+        { text = "You worry about strangers too much, Yuttha.", next = "BACK", reply = "Aye, well, somebody's got tae, an' the others are busy watchin' the tunnel.", fx = { trait = { reserved = 1 } } },
       },
     },
     x6_how_bed = {
@@ -679,7 +679,7 @@ P:NPC {
       },
       choices = {
         { text = "Try talking. Peace is worth the risk.", next = "BACK", reply = "Aye, that's what I think! Dinnae tell Rockgar I said so, mind.", fx = { align = { light = 1 } } },
-        { text = "They're Dragonmaw. They'll only answer to steel.", next = "BACK", reply = "Maybe ye're right, an' I'm too soft for this post. I'll keep smilin' all the same.", fx = { align = { light = -1 } } },
+        { text = "They're Dragonmaw. They'll only answer to steel.", next = "BACK", reply = "Maybe ye're right, an' I'm too soft for this post. I'll keep smilin' anyhow.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1465,7 +1465,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you say to the gnome?", next = "w2_disrespect_gnome" },
-        { text = "They deserved worse than talking.", next = "BACK", reply = "Perhaps, but I'm a guard o' kings, no' a king myself. Words are what I'm given tae use.", fx = { align = { order = 1 } } },
+        { text = "They deserved worse than talking.", next = "BACK", reply = "Could be. I'm a guard o' kings, though, no' a king myself. Words are what I'm given tae use.", fx = { align = { order = 1 } } },
         { text = "A lantern harms no one. Let folk enjoy the place.", next = "BACK", reply = "The kings were lit by the sun for a thousand years before that gnome. They dinnae need his help.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

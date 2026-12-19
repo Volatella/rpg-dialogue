@@ -291,7 +291,7 @@ P:NPC {
         { id = "xo_default", text = "They were, if any of them still live down there. They came east with the Hammer after the Second War and stayed in its shadow while the Warchief freed the rest of us, so they chose their masters, and I will treat them as I treat their masters." },
       },
       choices = {
-        { text = "Any who lay down their arms should be brought home.", next = "BACK", reply = "They should, and I would welcome them. Every orc we bring back is one the Hammer loses.", fx = { align = { light = 1 } } },
+        { text = "Any who lay down their arms should be brought home.", next = "BACK", reply = "I would welcome them. Every orc we bring back is one the Hammer loses.", fx = { align = { light = 1 } } },
         { text = "They chose the Hammer. Let them die with it.", next = "BACK", reply = "Yours is the harder road, and maybe the truer one. I will not stop you.", fx = { align = { light = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -336,7 +336,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we'll show them, by healing what we can.", next = "BACK", reply = "Good. Healing is slower than burning, but it lasts. The spirits will notice.", fx = { align = { light = 1 } } },
-        { text = "The spirits will know us by the cultists we kill.", next = "BACK", reply = "They will, and they will remember who poisoned the land too. Kill the cult, and let the spirits judge.", fx = { align = { light = -1 } } },
+        { text = "The spirits will know us by the cultists we kill.", next = "BACK", reply = "They will remember who poisoned the land too. Kill the cult, and let the spirits judge.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

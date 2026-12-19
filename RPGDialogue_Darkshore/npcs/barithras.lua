@@ -97,7 +97,7 @@ P:NPC {
     cave_sent = {
       big = true,
       lines = {
-        { id = "cs_default", text = "I did, and I will not pretend otherwise. You are an adventurer, and I am a potion-maker who would be killed by the first thing that looked at him, and Auberdine needs to know what is in that cave." },
+        { id = "cs_default", text = "I sent you, and I will not pretend otherwise. You are an adventurer, and I am a potion-maker who would be killed by the first thing that looked at him, and Auberdine needs to know what is in that cave." },
       },
       choices = {
         { text = "You did right. Someone had to look.", next = "BACK", reply = "Kind words, though they do not make me feel much better about sending you. I am glad you came back to say so.", fx = { align = { honor = -1 } } },

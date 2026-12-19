@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "Let them have their stories while they're small.", next = "BACK", reply = "That's my thinking too, and the world will teach them soon enough.", fx = { align = { order = -1 } } },
-        { text = "Children need the truth, or they'll never learn to judge.", next = "BACK", reply = "Perhaps, but I'll pick a different day than this one.", fx = { align = { order = 1 } } },
+        { text = "Children need the truth, or they'll never learn to judge.", next = "BACK", reply = "Maybe so. I'll pick a different day than this one.", fx = { align = { order = 1 } } },
       },
     },
     x_mage = {
@@ -139,7 +139,7 @@ P:NPC {
     },
     q7_paige2 = {
       lines = {
-        { id = "q7_paige2_l0", text = "She waves at him every time we pass the fountain, and he salutes her as if she were a captain. I bake him a loaf at midwinter, which he pretends is against regulations and eats all the same." },
+        { id = "q7_paige2_l0", text = "She waves at him every time we pass the fountain, and he salutes her as if she were a captain. I bake him a loaf at midwinter, which he pretends is against regulations and eats to the last crumb." },
       },
       choices = {
         { text = "Jaxon sounds a good man.", next = "BACK" },

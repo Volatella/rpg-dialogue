@@ -55,7 +55,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "A few each season, mostly trolls, and the odd Forsaken who walked a long way to get here. They're quieter than the orcs and they take longer to settle, but by the time they leave the valley the grunts are asking for them by name." } },
       choices = {
         { text = "I'll earn that name, Kaltunk.", next = "BACK", reply = "You will, if you keep at it. The grunts never forget a healer who stays in the fight when it turns bad.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I don't need the grunts' approval to do my work.", next = "BACK", reply = "No, but you'll get it whether you need it or not, and it makes the work easier. Trust me on that.", fx = { align = { honor = -1 } } },
+        { text = "I don't need the grunts' approval to do my work.", next = "BACK", reply = "You'll get it whether you need it or not, and it makes the work easier. Trust me on that.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -107,7 +107,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "It was quiet, and not the good kind. We had the warlocks and their demons, and then the camps, and then nothing at all, and an orc with nothing to pray to is an orc who drinks. Thrall gave us the spirits back, and I'll not hear a word against him for it." } },
       choices = {
         { text = "The old ways are worth holding to, Kaltunk.", next = "BACK", reply = "I'm glad to hear it from a young one. Thrall gave us back something precious.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The past is gone. The Horde should find its own way.", next = "BACK", reply = "Maybe, but I'll take the spirits over the fel any day. Find your way, but don't forget where we've been.", fx = { align = { order = -1 } } },
+        { text = "The past is gone. The Horde should find its own way.", next = "BACK", reply = "I'll take the spirits over the fel any day. Find your way, but don't forget where we've been.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -147,7 +147,7 @@ P:NPC {
     },
     hu_stance = {
       lines = {
-        { id = "hum_s_default", text = "I was, and the first thing I ever owned was a human's cast-off boot. The Warchief broke the camps open when I was young, and now I stand on this road and welcome orcs who never wore a chain, which is the best work I've ever had." },
+        { id = "hum_s_default", text = "Born in one, yes, and the first thing I ever owned was a human's cast-off boot. The Warchief broke the camps open when I was young, and now I stand on this road and welcome orcs who never wore a chain, which is the best work I've ever had." },
       },
       choices = {
         { text = "Then the camps are behind us. Let them lie.", next = "BACK", reply = "Behind us, aye, as long as somebody remembers where they are. Go on, now, Gornek's waiting at the Den.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
@@ -173,7 +173,7 @@ P:NPC {
           text = "Gornek's in the Den, the cave just ahead. Tell him Kaltunk sent you, and stand up straight when you do." },
         { id = "h_dust", when = { metBefore = true }, text = "I came off a ship with nothing but my axe and Durotar's dust in my teeth, and that was enough. It's enough for you too." },
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "When I came off the ship there wasn't an orc among us who'd talk to the spirits, shaman, and now the Warchief sends your kind to me by the dozen." },
-        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "Durotar won't feel green or gentle to a druid, but the Den takes everyone, and Gornek will find work for you all the same." },
+        { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "Durotar won't feel green or gentle to a druid, but the Den takes everyone, and Gornek will find work for you anyhow." },
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "Don't try your tricks on Gornek, rogue, because he catches every one, and he'll make you carry water for it." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Horde" }, text = "A mage, fresh to the Valley. You'll want Un'Thuwa, the mage trainer in Sen'jin Village, eventually, but every recruit starts with Gornek." },
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Horde" }, text = "Every warrior fresh in the valley thinks they'll lead a warband by the end of the week, and every one of you starts with boars." },
@@ -200,7 +200,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask it quickly; there's more new blood coming up the road behind you." },
-        { id = "h_again2", text = "Gornek can wait a moment, though don't tell him I said so." },
+        { id = "h_again2", text = "Gornek can wait a moment, but that stays between us." },
       },
     },
     troll = {
@@ -210,7 +210,7 @@ P:NPC {
           text = "You were on the ships with us? Then you've earned your welcome twice over, and if any orc in the Den says otherwise, send him to me." },
       },
       choices = {
-        { text = "Then the Darkspear will earn it again.", next = "BACK", reply = "You will, and the valley will remember it. The Darkspear bled for Thrall on the Echo Isles, and no orc here forgets that.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Then the Darkspear will earn it again.", next = "BACK", reply = "The valley will remember it. The Darkspear bled for Thrall on the Echo Isles, and no orc here forgets that.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Welcomes are words. I'll trust the orcs who fight beside me.", next = "BACK", reply = "Then fight beside them, and they'll trust you back. Every grunt in this valley earned his trust the same way, troll.", fx = { align = { honor = -1 }, trait = { skeptical = 1 } } },
         { text = "You must have known some Darkspear on the crossing.", next = "troll_crossing" },
       },
@@ -498,7 +498,7 @@ P:NPC {
       },
       choices = {
         { text = "It's a tool, like an axe. I'll prove it.", next = "BACK", reply = "Prove it, then, and I'll stop thinking about the old days. Work hard, and the grunts will come around.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them test me. I'll do things my own way.", next = "BACK", reply = "They will, and you'll learn something about the Horde from it. Your own way is fine, as long as it works.", fx = { align = { order = -1 } } },
+        { text = "Let them test me. I'll do things my own way.", next = "BACK", reply = "Oh, they'll test you, and you'll learn something about the Horde from it. Your own way is fine, as long as it works.", fx = { align = { order = -1 } } },
       },
     },
     headhunter = {
@@ -545,7 +545,7 @@ P:NPC {
         { id = "s2", text = "You know how to honor those who came before you, and that tells me someone raised you right. I'll remember it, recruit." },
       },
       fail = {
-        { id = "f1", text = "Flattery won't get you out of the valley any faster, recruit. The scorpids don't care how sweetly you talk, and neither do I." },
+        { id = "f1", text = "Flattery won't get you out of the valley any faster, recruit. The scorpids don't care how sweetly you talk, and I care even less." },
         { id = "f2", text = "I've trained a hundred whelps, and the ones who licked my boots were always the first to run. Stop talking and go earn your place." },
       },
     },
@@ -583,7 +583,7 @@ P:NPC {
     regard = {
       { id = "rg_1", text = "Every time the Valley knocked you down, you got back up, and that's all I ever ask of a recruit. You've done more than that since." },
       { id = "rg_2", when = { fondness = "earned" }, text = "You came out of the Den green and made something of yourself without leaning on anyone. I've watched a lot of recruits, and you're one I'd send to the Warchief by name." },
-      { id = "rg_3", when = { fondness = "tone" }, text = "You speak plain and you don't whine, which already makes you better than half the Den. Keep it that way." },
+      { id = "rg_3", when = { fondness = "tone" }, text = "You speak plain and you don't whine, which already makes you better than half the Den. Don't lose that." },
       { id = "rg_al", when = { alignment = { axis = "order", min = 30 } }, text = "You take orders and keep your gear clean and your word cleaner. Discipline like that keeps a Horde standing when the drums stop." },
     },
     confide = {
@@ -925,7 +925,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Probably, but you not seen how deep these peons sleep, mon. I tried shouting and I tried the blackjack, and if the sky itself can't wake them I give up and let them have the lumber camp." } },
+      lines = { { id = "xhsham_default", text = "Hard, sure. But you not seen how deep these peons sleep, mon. I tried shouting and I tried the blackjack, and if the sky itself can't wake them I give up and let them have the lumber camp." } },
       choices = {
         { text = "Let them nap. Working peons to the bone helps no one.", next = "BACK", reply = "You got a soft heart, mon, and maybe that be the right way. Let them nap, then, and I'll pretend I didn't see.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll save some thunder for them. They've earned a fright.", next = "BACK", reply = "Ha! Save some for me too, mon. If thunder can't wake them, nothin' can.", fx = { align = { light = -1 } } },
@@ -1103,7 +1103,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Scorpid meat, boar ribs and whatever the recruits bring back that isn't too charred to eat. A warrior who fights on an empty belly fights badly, so every one of Gornek's grunts gets a bowl before he goes out, whether he thanks me or not." } },
       choices = {
         { text = "Thank you for the meal, Galgar. It matters.", next = "BACK", reply = "You're welcome. Come back when you're hungry.", fx = { align = { honor = 1 } } },
-        { text = "Cooks don't win battles. I'll eat what I find.", next = "BACK", reply = "They don't, but they win warriors back. Eat what you find, but my bowl's always here.", fx = { align = { honor = -1 } } },
+        { text = "Cooks don't win battles. I'll eat what I find.", next = "BACK", reply = "They win warriors back. Eat what you find, but my bowl's always here.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1134,8 +1134,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "My mother did, every night, until the camps took her pot and her fire both. I've got out of the habit, but now and then I toss a scrap of scorpid in the coals, and the fire's never once burned my stew." } },
       choices = {
-        { text = "Keep feeding the fire, Galgar. The old ways were good ones.", next = "BACK", reply = "I will, and I'm glad someone remembers. My mother would be pleased.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The fire burns for whoever cooks on it, not for offerings.", next = "BACK", reply = "Maybe, but my stew's never burned once. I'll keep feeding it.", fx = { align = { order = -1 } } },
+        { text = "Keep feeding the fire, Galgar. The old ways were good ones.", next = "BACK", reply = "Every morning. I'm glad someone remembers. My mother would be pleased.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The fire burns for whoever cooks on it, not for offerings.", next = "BACK", reply = "My stew's never burned once, all the same. I'll keep feeding it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1251,7 +1251,7 @@ P:NPC {
       choices = { { text = "I have another question for you, Galgar.", next = "BACK" } },
     },
     zlagk = {
-      lines = { { id = "zl_default", text = "He does, and good cuts too. Zlagk butchers what the recruits bring in and I stew what he can't sell, so between us nothing in this valley dies for nothing. He scowls at my scorpid, but he's never once left any in his bowl." } },
+      lines = { { id = "zl_default", text = "Good cuts, too. Zlagk butchers what the recruits bring in and I stew what he can't sell, so between us nothing in this valley dies for nothing. He scowls at my scorpid, but he's never once left any in his bowl." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     larder = {

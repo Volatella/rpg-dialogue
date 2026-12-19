@@ -288,7 +288,7 @@ P:NPC {
       choices = {
         { text = "Still pouring, still crowded, and the ale's no better.", next = "BACK", fx = { affinity = 2 } },
         { text = "The city's uneasy. The Defias have everyone on edge.", next = "BACK", fx = { affinity = 1, learn = { "defias" } } },
-        { text = "You could go and hear the bells yourself.", next = "BACK", reply = "I could, but the Ellery's Promise was posted lost with all hands, and a drowned man has a great deal of freedom. I'd hate to spoil it." },
+        { text = "You could go and hear the bells yourself.", next = "BACK", reply = "Alas, the Ellery's Promise was posted lost with all hands, and a drowned man has a great deal of freedom. I'd hate to spoil it." },
       },
     },
     k_horde = {
@@ -371,7 +371,7 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xl_default", text = "I was asked to, once, by a man in a hooded coat who wanted me to watch him sign something by candlelight down in the lower docks. The ink smelled of brimstone, so I said no and went straight to the Salty Sailor, and I didn't sleep for a week." } },
+      lines = { { id = "xl_default", text = "I was asked to, once, by a man in a hooded coat who wanted me to watch him sign something by candlelight down in the lower docks. The ink smelled of brimstone, so I said no and went straight to the Salty Sailor, and I slept with a lamp lit for a month after." } },
       choices = {
         { text = "No bargain with a demon is ever fair. You were wise.", next = "BACK", reply = "I thought so too, and I said so, and walked out before the candle burned down. I don't know what became of the man in the hooded coat, and I don't care to.", fx = { align = { light = 1 } } },
         { text = "A demon's bargain is a bargain. You just read closely.", next = "BACK", reply = "Read closely, aye, and then read it again, and then find a different witness. I'll not put my name under anything that smells of brimstone.", fx = { align = { light = -1 } } },
@@ -398,7 +398,7 @@ P:NPC {
     },
     xsham = {
       big = true,
-      lines = { { id = "xs_default", text = "I didn't, and I'm not sure I like it, because a witness I can't bribe and can't argue with sounds like very stiff competition. Still, if the sea spirits ever want a seat at a goblin bargain, I'd pay good money to watch the goblins try to haggle with them." } },
+      lines = { { id = "xs_default", text = "News to me, and I'm not sure I like it, because a witness I can't bribe and can't argue with sounds like very stiff competition. Still, if the sea spirits ever want a seat at a goblin bargain, I'd pay good money to watch the goblins try to haggle with them." } },
       choices = {
         { text = "The spirits can't be bought. Trust them over any ledger.", next = "BACK", reply = "I'd trust a spirit over half the ledgers in this town, I'll grant you that. It's the other half I'd worry about, and the Baron keeps those.", fx = { align = { honor = 1 } } },
         { text = "Even spirits can be bargained with, if you know how.", next = "BACK", reply = "Now that's a worrying thought, because it means I'd be outbid. If you ever manage it, friend, I'd like to be the one who witnesses the deal.", fx = { align = { honor = -1 } } },

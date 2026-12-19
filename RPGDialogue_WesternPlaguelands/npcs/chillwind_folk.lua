@@ -109,7 +109,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Dawn trusts what you do, and it writes that down, and I'm the one holding the pen. I'll even note that {pet} stood politely by the counter, though I'd rather it stopped reading the ledger upside down, since no knight at Light's Hope can argue with a ledger and I'd hate for a demon to start." },
       },
       choices = {
-        { text = "Then let my deeds speak, and your ledger record them.", next = "BACK", reply = "They will, and I'll write every word of it down. That's what the pen is for.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then let my deeds speak, and your ledger record them.", next = "BACK", reply = "Then I'll write every word of it down. That's what the pen is for.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I don't need the Dawn's trust. Only its goods.", next = "BACK", reply = "The goods come with the trust, and the trust comes with the tally. Bring me Scourgestones and we'll talk.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Quartermaster.", next = "BACK" },
       },
@@ -176,7 +176,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The Dawn trusts what you do, not what you are, and I keep the ledger that proves it. A rogue who stands against the Scourge earns the same standing as a paladin who does the same, and I've seen no reason to think otherwise." } },
       choices = {
-        { text = "Deeds over titles. I'll earn my place.", next = "BACK", reply = "Good. The ledger can't tell a rogue from a knight, and I like it that way.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Deeds over titles. I'll earn my place.", next = "BACK", reply = "Good. The ledger can't tell a rogue from a knight, and that suits me fine.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Order needs ranks. Paladins should lead.", next = "BACK", reply = "Some knights would agree with you, and they're welcome to lead from the front. My column doesn't care either way.", fx = { align = { order = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
@@ -186,7 +186,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Whatever the Dawn decides you've earned and not a copper more, for I don't make the rules, I only write them down. Keep fighting at Andorhal and Caer Darrow, and you'll find my shelves get more interesting." } },
       choices = {
         { text = "Fair rules, fairly kept. I respect that.", next = "BACK", reply = "Fairness is the one thing I can keep in stock no matter how thin the shelves get.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules like that keep good fighters ill-equipped.", next = "BACK", reply = "Perhaps, but the alternative is no rules at all, and then the shelves empty in a week. Fight on, and the shelves will open up.", fx = { align = { order = -1 } } },
+        { text = "Rules like that keep good fighters ill-equipped.", next = "BACK", reply = "The alternative is no rules at all, and then the shelves empty in a week. Fight on, and the shelves will open up.", fx = { align = { order = -1 } } },
         { text = "Understood. Something else.", next = "BACK" },
       },
     },
@@ -385,7 +385,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair rule. Nothing from beyond belongs on your racks.", next = "BACK", reply = "Much obliged. My racks have enough trouble as it is.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Leather from beyond the sky would be the toughest there is.", next = "BACK", reply = "It might, and it might bite you in the night as well. I'll stick to wolves.", fx = { align = { light = -1 } } },
+        { text = "Leather from beyond the sky would be the toughest there is.", next = "BACK", reply = "Tough, and it might bite you in the night as well. I'll stick to wolves.", fx = { align = { light = -1 } } },
         { text = "Let's change the subject.", next = "BACK" },
       },
     },

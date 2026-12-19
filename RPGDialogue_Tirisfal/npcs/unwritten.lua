@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "I did it myself, in a hurry.", next = "BACK", reply = "Forgiven, then, because a hurried mend is still a mend. Bring it here before it tears again and I'll show you a proper stitch.", fx = { trait = { honest = 1 } } },
-        { text = "A tailor in the city, and they charged plenty.", next = "BACK", reply = "Then they owe you an apology and part of the fee, and if it was Bowen, tell him I said so." },
+        { text = "A tailor in the city, and they charged plenty.", next = "BACK", reply = "Then they owe you an apology and part of the fee, and if it was Bowen, tell him Constance sent you." },
         { text = "Does a cuff really matter that much?", next = "x3_sleeves2" },
       },
     },
@@ -221,7 +221,7 @@ P:NPC {
     },
     w3_bowen = {
       lines = {
-        { id = "w3_bowen_1", text = "He does, and he'll have told you he dressed the court, which is very nearly true, and that I'm the apprentice, which is entirely true and he never lets me forget it. He fusses over a hem like a hen over an egg." },
+        { id = "w3_bowen_1", text = "Bowen, yes, and he'll have told you he dressed the court, which is very nearly true, and that I'm the apprentice, which is entirely true and he never lets me forget it. He fusses over a hem like a hen over an egg." },
       },
       choices = {
         { text = "Do you two see each other often?", next = "w3_see" },
@@ -512,7 +512,7 @@ P:NPC {
     },
     w3_know = {
       lines = {
-        { id = "w3_know_1", text = "No, and I'd not expect her to. I smell of the grave now, and Elise always said the flock knew my step before they saw me. I leave a handful of grain on a stone where she grazes, and it's gone by morning." },
+        { id = "w3_know_1", text = "Not any more, and I'd not expect her to. I smell of the grave now, and Elise always said the flock knew my step before they saw me. I leave a handful of grain on a stone where she grazes, and it's gone by morning." },
       },
       choices = {
         { text = "That's a kindness, Sahvan. Something else.", next = "BACK" },
@@ -777,7 +777,7 @@ P:NPC {
     },
     w3_easier = {
       lines = {
-        { id = "w3_easier_1", text = "No, but I've got quicker at it, which isn't the same. A schoolmistress learns to tell a child the answer is wrong without making them hate the sum, and that's all this is, really, with the whole of their old life for the sum." },
+        { id = "w3_easier_1", text = "Never easier. I've got quicker at it, though, which isn't the same. A schoolmistress learns to tell a child the answer is wrong without making them hate the sum, and that's all this is, really, with the whole of their old life for the sum." },
       },
       choices = {
         { text = "That's a hard lesson to teach. Something else.", next = "BACK" },
@@ -859,8 +859,8 @@ P:NPC {
         { id = "xwy1", text = "I owe a debt forward, that's all. I woke in Deathknell myself, with dirt in my mouth and no notion of what I'd become, and the first person who spoke kindly to me was a Deathguard who'd been dead a week longer. Some come up from the crypts angry and some come up weeping, and both kinds need to know where the inn is." },
       },
       choices = {
-        { text = "Kindness is wasted on the dead.", next = "BACK", reply = "Perhaps, but we have so little else to spend our time on.", fx = { align = { light = -1 } } },
-        { text = "Kindness is what keeps us from being Scourge.", next = "BACK", reply = "Yes, and I'm glad you said it aloud, because so few here will.", fx = { align = { light = 1 } } },
+        { text = "Kindness is wasted on the dead.", next = "BACK", reply = "Then let it be wasted. We have so little else to spend our time on.", fx = { align = { light = -1 } } },
+        { text = "Kindness is what keeps us from being Scourge.", next = "BACK", reply = "It is. I'm glad you said it aloud, because so few here will.", fx = { align = { light = 1 } } },
       },
     },
     xnew = {
@@ -1149,7 +1149,7 @@ P:NPC {
     },
     xlady = {
       lines = {
-        { id = "xla1", text = "She has, and she may again, if the Scourge gives her a night's peace. Even the Banshee Queen remembers that she was once set free." },
+        { id = "xla1", text = "Once or twice, and she may again, if the Scourge gives her a night's peace. Even the Banshee Queen remembers that she was once set free." },
       },
       choices = {
         { text = "The Dark Lady freed you. She deserves your loyalty.", next = "BACK", reply = "She does, and she has it, every one of us.", fx = { align = { order = 1 } } },

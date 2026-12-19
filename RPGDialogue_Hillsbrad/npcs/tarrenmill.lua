@@ -63,7 +63,7 @@ P:NPC {
     prej_why = {
       lines = { { id = "prejwhy_default", text = "A Warsong band came to Tarren Mill last spring to help us hold the ridge. Their captain spat when he saw our apothecaries at work, and when Southshore's militia came up the road, his band was already halfway to the Barrens." } },
       choices = {
-        { text = "One coward doesn't speak for the whole Horde.", next = "BACK", reply = "Perhaps not, but he spoke loudly enough that I heard nothing else that spring. Show me a better orc and I'll gladly revise my opinion.", fx = { align = { honor = 1 } } },
+        { text = "One coward doesn't speak for the whole Horde.", next = "BACK", reply = "He spoke loudly enough, though, that I heard nothing else that spring. Show me a better orc and I'll gladly revise my opinion.", fx = { align = { honor = 1 } } },
         { text = "Then trust only your own dead. It's the safer bet.", next = "BACK", reply = "It has been safe enough so far. The dead do not run when the militia comes up the road, because the dead have nowhere else to go.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, High Executor.", next = "BACK" },
       },

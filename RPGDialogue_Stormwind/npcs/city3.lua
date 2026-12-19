@@ -37,7 +37,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The House of Nobles thinks most things useful until they become inconvenient. You will find that true of more than shamans here." } },
       choices = {
-        { text = "The House should keep its word to those who serve it.", next = "BACK", reply = "It should, and on the days it remembers to, it does. I'd not hold my breath in this chamber, though.", fx = { align = { order = 1 } } },
+        { text = "The House should keep its word to those who serve it.", next = "BACK", reply = "On the days it remembers to, it does. I'd not hold my breath in this chamber, though.", fx = { align = { order = 1 } } },
         { text = "Inconvenience cuts both ways, my lord. Remember that.", next = "BACK", reply = "Oh, I always do. It's the first thing a lord learns, and the last thing most of them forget.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -765,7 +765,7 @@ P:NPC {
     xcl_stocks2 = {
       lines = { { id = "xcl_stocks2_default", text = "They go back in their cells, the Defias among them go into the deepest ones, and their sentences grow by whatever the magistrate feels like that morning. Some of them were only thieves before the riot, and now they're rioters as well, and I'm not sure the kingdom gained by it." } },
       choices = {
-        { text = "They chose to riot, Warden. Let the sentences stand.", next = "BACK", reply = "They will, and the magistrate will add more, and the Defias will hate us more. That's the Stockade.", fx = { align = { order = 1 } } },
+        { text = "They chose to riot, Warden. Let the sentences stand.", next = "BACK", reply = "Oh, they'll stand. The magistrate will add more, and the Defias will hate us more. That's the Stockade.", fx = { align = { order = 1 } } },
         { text = "A few of them deserve a second chance, Warden.", next = "BACK", reply = "A few, perhaps, the young ones who were only following. I'll put in a word, if I'm still here to put it.", fx = { align = { order = -1 } } },
       },
     },
@@ -773,7 +773,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I'll not say, and I'll thank you not to ask again. The Defias are noisy prisoners and the walls hold, mostly, and that's all you need to know." } },
       choices = {
-        { text = "Then the walls should be made to hold properly, Warden.", next = "BACK", reply = "They should, and I've asked for it, and the Keep sends me a letter saying the matter is under review.", fx = { align = { order = 1 } } },
+        { text = "Then the walls should be made to hold properly, Warden.", next = "BACK", reply = "I've asked for exactly that, and the Keep sends me a letter saying the matter is under review.", fx = { align = { order = 1 } } },
         { text = "The Defias have reasons for their anger. Hear them out.", next = "BACK", reply = "Hear them? I hear them every night, through every wall in this place. That's rather the problem.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

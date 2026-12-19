@@ -38,7 +38,7 @@ P:NPC {
     },
     w2newcomer2 = {
       lines = {
-        { id = "w2nw2_scourge", when = { race = "Scourge" }, text = "It did, and it's taller than me now, there by Grosk's inn. You might know why he did it better than I ever could. He passes through every year, and he waters it, and he never stays the night." },
+        { id = "w2nw2_scourge", when = { race = "Scourge" }, text = "It's taller than me now, there by Grosk's inn. You might know why he did it better than I ever could. He passes through every year, and he waters it, and he never stays the night." },
         { id = "w2nw2_default", text = "It did, and it's taller than me now, there by Grosk's inn. He passes through every year, waters it, and goes on without staying the night. I think it's the only thing in Durotar he talks to." },
       },
       choices = { { text = "That's a lovely thing.", next = "BACK" }, { text = "I would rather hear about something else.", next = "BACK" } },
@@ -47,7 +47,7 @@ P:NPC {
       lines = { { id = "mg_back_l", text = "Some do, older and taller and with scars they want to show me. One came back last month in armor from the Crossroads and told me I'd been the first orc to smile at him in Durotar, and I've been smiling ever since." } },
       choices = {
         { text = "And the ones who don't come back?", next = "mg_back2" },
-        { text = "A smile can matter more than people think.", next = "BACK", reply = "It can, and I learned that from him, not the other way round." },
+        { text = "A smile can matter more than people think.", next = "BACK", reply = "I learned that from him, not the other way round." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -195,7 +195,7 @@ P:NPC {
       lines = { { id = "kj_road_l", text = "Quiet is when they come. The marines learned that the hard way, because I was waiting on the hill where they thought nobody would be, and four of them didn't see the morning." } },
       choices = {
         { text = "What else comes up this road?", next = "kj_road2" },
-        { text = "You chose your position well.", next = "BACK", reply = "I did, and I'd choose it again. Nothing reaches Razor Hill from the south without passing that hill." },
+        { text = "You chose your position well.", next = "BACK", reply = "I'd choose it again. Nothing reaches Razor Hill from the south without passing that hill." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

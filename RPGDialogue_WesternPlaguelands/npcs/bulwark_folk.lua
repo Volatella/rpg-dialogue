@@ -195,7 +195,7 @@ P:NPC {
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You return. I will speak with you, for the Earth Mother asks patience of me, but I will not pretend to welcome it." },
     { id = "g_default", text = "Hello, {class}. I've set up camp here to make my preparations, so you'll hear me talk while I pack." },
     { id = "g_tauren", when = { race = "Tauren" }, text = "One of the shu'halo, here among the dead! The Earth Mother walks a long way with us, it seems." },
-    { id = "g_back", when = { metBefore = true }, text = "Still packing, yes. A tauren carries a long road's worth of things, and forgets half of them all the same." },
+    { id = "g_back", when = { metBefore = true }, text = "Still packing, yes. A tauren carries a long road's worth of things, and still forgets half of them." },
   },
 
   notice = {
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "bdr_1", text = "A dwarf at the Alliance camp to the south, so the scouts say, a woman named Ironknife who heard the same tale I did. The wind carries rumours to everyone, it seems, and it does not ask whose side they are on." } },
       choices = {
         { text = "Will you race her to Hearthglen?", next = "bd_rival2" },
-        { text = "Two hunters on one trail rarely end well.", next = "BACK", reply = "Maybe not, but either way the Scarlets lose those weapons, and that matters more to me than whose hands they end in." },
+        { text = "Two hunters on one trail rarely end well.", next = "BACK", reply = "Either way the Scarlets lose those weapons, and that matters more to me than whose hands they end in." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -502,7 +502,7 @@ P:NPC {
     camps = {
       lines = { { id = "cp_default", text = "Aye, in Lordaeron, not three days' ride from this wall. I was a whelp behind a human fence, and now I sell thread to dead humans on the same soil. The spirits have a hard sense of humour, {class}." } },
       choices = {
-        { text = "Thrall broke those fences.", next = "BACK", reply = "He did, and I'd follow him into worse than this. I'm still standing here on the strength of that alone.", fx = { affinity = 1 } },
+        { text = "Thrall broke those fences.", next = "BACK", reply = "I'd follow him into worse than this. I'm still standing here on the strength of that alone.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

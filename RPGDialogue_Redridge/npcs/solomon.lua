@@ -127,7 +127,7 @@ P:NPC {
       lines = { { id = "dt_default", text = "Lakeshire has noticed, I assure you, though Stormwind has yet to read my letters about it. The Blackrock clan cuts what it needs for its war machines and burns the rest. If you can slow them, I will put it in writing to the Keep." } },
       choices = {
         { text = "Then I'll drive them off the slopes myself.", next = "BACK", reply = "I shall write to the Keep about you, and gladly. That will make a nice change from asking.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Your letters won't save a single tree.", next = "BACK", reply = "No, but they'll remember the trees were cut, and who was asked to stop it. Records matter, even when they don't.", fx = { align = { order = -1 } } },
+        { text = "Your letters won't save a single tree.", next = "BACK", reply = "Not a single one. They'll remember the trees were cut, though, and who was asked to stop it. Records matter, even when they don't.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -588,7 +588,7 @@ P:NPC {
       lines = { { id = "cl_default", text = "That aiding an enemy of the kingdom is a hanging matter. Morganth is an enemy, and the Shadowhides aid him. Conacher will walk you through it; he enjoys procedure." } },
       choices = {
         { text = "Hanging gnolls seems excessive.", next = "court_mercy" },
-        { text = "Good. The law should have teeth.", next = "BACK", reply = "It should, and in Lakeshire it does, though I'd prefer it bite less often. Conacher will see to the details.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Good. The law should have teeth.", next = "BACK", reply = "In Lakeshire it does, though I'd prefer it bite less often. Conacher will see to the details.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Fighting gnolls is a soldier's job, not a hangman's.", next = "BACK", reply = "Granted, though once they're dead, the hangman's job is done for him. Hunt them, and let the court follow.", fx = { align = { order = -1 } } },
       },
     },

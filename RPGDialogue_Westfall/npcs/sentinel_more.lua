@@ -82,7 +82,7 @@ P:NPC {
       lines = { { id = "xlo_default", text = "The darkest I've got is a black from Duskwood that stains your hands for a week, and I'll not ask what it's for. Folk on this hill have enough to fear without me selling the cloth to make them fear it more." } },
       choices = {
         { text = "It's for robes, nothing more. Rest easy.", next = "BACK", reply = "Good, I'll rest easy, and so will the hill. Black robes are in fashion with your sort, I hear.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Fear keeps the Defias off this hill too.", next = "BACK", reply = "Maybe, but it keeps the farmers awake too. I'll sell you the dye and say no more about it.", fx = { align = { light = -1 } } },
+        { text = "Fear keeps the Defias off this hill too.", next = "BACK", reply = "It keeps the farmers awake too. I'll sell you the dye and say no more about it.", fx = { align = { light = -1 } } },
         { text = "Do the wagons still get through?", next = "wagons" },
       },
     },
@@ -273,7 +273,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "No, and don't look at me like that, because if I gave it away there'd be no stall next month for anyone. William gives enough away for the both of us, and somebody in this family has to count." } },
+      lines = { { id = "xapriest_default", text = "Not a chance, and don't look at me like that, because if I gave it away there'd be no stall next month for anyone. William gives enough away for the both of us, and somebody in this family has to count." } },
       choices = {
         { text = "Charity has its own worth, Gina. Think on it.", next = "BACK", reply = "I think on it every day, priest, while I count. Somebody in this family has to.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You're right. An empty stall helps no one.", next = "BACK", reply = "Exactly, and I'm glad someone on this hill sees it. Kindness doesn't pay for the next wagon.", fx = { align = { light = -1 } } },
@@ -567,7 +567,7 @@ P:NPC {
         { text = "Day-old bread should be sold as day-old, not as fresh.", next = "BACK", reply = "I say so, every time. Folk out here are grateful for any bread, but they deserve the truth.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Call yesterday's loaf fresh; who on this hill would know?", next = "BACK", reply = "Everyone would, friend, by the second bite. And then they'd buy from the gulls instead.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then let's help Westfall grow again, Mike.", next = "BACK", reply = "Let's, and I'll bake the first loaf from it myself. That'd be a day to remember.", fx = { align = { light = 1 } } },
-        { text = "The fields are dead. Accept it.", next = "BACK", reply = "Maybe, and I'll keep baking with Elwynn flour. But I'll not stop hoping.", fx = { align = { light = -1 } } },
+        { text = "The fields are dead. Accept it.", next = "BACK", reply = "I'll keep baking with Elwynn flour, then. But I'll not stop hoping.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -854,7 +854,7 @@ P:NPC {
     },
     e3_rations2 = {
       lines = {
-        { id = "e3_rations2_l0", text = "You could, and every Defias on that tower would watch you walk out here with a bowl. Bring me something that doesn't smell and doesn't steam, if you must, and leave it under the flat stone by the dead tree." },
+        { id = "e3_rations2_l0", text = "Kind of you. Every Defias on that tower would watch you walk out here with a bowl. Bring me something that doesn't smell and doesn't steam, if you must, and leave it under the flat stone by the dead tree." },
       },
       choices = {
         { text = "Under the flat stone. Understood. Something else.", next = "BACK" },
@@ -1414,7 +1414,7 @@ P:NPC {
     },
     e3_scythe2 = {
       lines = {
-        { id = "e3_scythe2_l0", text = "I have, and there's a halberd in the armoury nobody's claimed. I've been practising with it after dark, and the gnolls don't seem to like it at all, which I'll count as a good sign." },
+        { id = "e3_scythe2_l0", text = "Often. There's a halberd in the armoury nobody's claimed. I've been practising with it after dark, and the gnolls don't seem to like it at all, which I'll count as a good sign." },
       },
       choices = {
         { text = "Stick with the halberd. Something else.", next = "BACK" },

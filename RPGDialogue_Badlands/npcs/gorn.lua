@@ -128,7 +128,7 @@ P:NPC {
     },
     honor_debt = {
       lines = {
-        { id = "hd_default", text = "They shouldn't, but they will if we old ones sit by the fire and pretend it was someone else. I fought in that war, and I took what the dragons gave, so I'll see the drakes dead and call it settled." },
+        { id = "hd_default", text = "They will if we old ones sit by the fire and pretend it was someone else. I fought in that war, and I took what the dragons gave, so I'll see the drakes dead and call it settled." },
       },
       choices = {
         { text = "Settling old debts is a matter of honor.", next = "BACK", reply = "Mine to settle before I die. Help me, and you'll carry a share of that honor.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -178,7 +178,7 @@ P:NPC {
     xtauren = {
       big = true,
       lines = {
-        { id = "xt_default", text = "No, and be glad of it, because your people walked their plains while mine burned the world for masters who laughed at us. I'll not ask you to carry our shame, only to help me bury a piece of it." },
+        { id = "xt_default", text = "Be glad of that, because your people walked their plains while mine burned the world for masters who laughed at us. I'll not ask you to carry our shame, only to help me bury a piece of it." },
       },
       choices = {
         { text = "The Horde's shame is all of ours now.", next = "BACK", reply = "All of ours? You're kinder than the Horde deserves, tauren. Your people never chose that shame, and still you'd share it.", fx = { align = { honor = 1 }, affinity = 1 } },

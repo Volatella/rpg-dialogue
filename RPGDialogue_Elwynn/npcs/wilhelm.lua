@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Anything that helps a person stand straighter is mending of a kind, and your spirits might do that, in their way." } },
       choices = {
         { text = "Then let's both help folk stand straight, Brother.", next = "BACK", reply = "Gladly, friend, and I'll count you a fellow worker in it. The Light won't mind the company.", fx = { align = { light = 1 } } },
-        { text = "Souls are the Light's business. Spirits should keep away.", next = "BACK", reply = "Perhaps, but I've seen spirits do good that the Light was too far away to reach. I'll not judge them for it.", fx = { align = { light = -1 } } },
+        { text = "Souls are the Light's business. Spirits should keep away.", next = "BACK", reply = "I hear that often. I've seen spirits do good that the Light was too far away to reach. I'll not judge them for it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -218,7 +218,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll practise mercy.", next = "BACK", reply = "Mercy's the hard road. Walk it and you'll be a better paladin than most, and a better one than me some days.", fx = { align = { light = 2 }, trait = { kind = 1 }, affinity = 1 } },
-        { text = "Mercy gets good knights killed.", next = "BACK", reply = "Sometimes, and I've buried a few who were merciful. But I'll not trade it for anything.", fx = { align = { light = -2 } } },
+        { text = "Mercy gets good knights killed.", next = "BACK", reply = "It does, sometimes. I've buried a few who were merciful. But I'll not trade it for anything.", fx = { align = { light = -2 } } },
         { text = "Some people don't deserve it.", next = "deserve", fx = { trait = { stern = 1 } } },
       },
     },

@@ -1366,7 +1366,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's yerself again. Come an' watch the water wi' me a while, for it's better wi' company." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "You. The loch's calm an' I'd like tae keep it that way, so say yer piece an' go." },
-    { id = "g_default", text = "Mornin', or whatever it is by now. The loch's calm today, an' so am I." },
+    { id = "g_default", text = "Mornin', or whatever it is by now. The loch's calm today, an' I'm takin' my lead from it." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, it's yerself. The water's hardly changed since ye left." },
   },
   notice = {
@@ -1551,7 +1551,7 @@ P:NPC {
       choices = {
         { text = "I left to make a name. They'll understand.", next = "x6_family2", fx = { trait = { ambitious = 1 } } },
         { text = "The war took them. I keep walking.", next = "x6_family3", fx = { trait = { brave = 1 } } },
-        { text = "I'd rather not talk about it.", next = "BACK", reply = "I'll no' ask again, then. Ye're welcome on my street all the same." },
+        { text = "I'd rather not talk about it.", next = "BACK", reply = "I'll no' ask again, then. Ye're still welcome on my street." },
       },
     },
     x6_family2 = {
@@ -1669,7 +1669,7 @@ P:NPC {
     },
   },
   topics = {
-    thelsamar = { { id = "tp_ythelsamar", text = "A good town wi' good folk, an' I mean tae keep it that way." } },
+    thelsamar = { { id = "tp_ythelsamar", text = "A good town wi' good folk, an' I'll see it stays so." } },
     magistrate_bluntnose = { { id = "tp_ymagistrate_bluntnose", text = "He keeps the town's business an' wants a new tower. I'll build it for him one day." } },
     background = { { id = "tp_bg", text = "I laid stone before I took up the Mountaineer's axe, an' I'll be a mason again when the troggs are back underground." } },
     kobolds = { { id = "tp_kob", text = "More nuisance than danger, unless ye're small. I keep them out o' the cellars." } },
@@ -2595,7 +2595,7 @@ P:NPC {
       },
       choices = {
         { text = "Travellers should keep to the marked roads, for their own safety.", next = "BACK", reply = "If they did, I'd have half the rescuin' tae do that I have now.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "The best paths are the ones nobody's marked yet.", next = "BACK", reply = "Maybe, but they're also the ones where I find folk sittin' wi' a broken ankle.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "The best paths are the ones nobody's marked yet.", next = "BACK", reply = "Mebbe so. They're also the ones where I find folk sittin' wi' a broken ankle.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you ever get tired of the same road?", next = "ydro_tired" },
         { text = "Where's the best place for a hunter to camp?", next = "ydro_hunt", when = { class = "HUNTER" } },
         { text = "Do you buy from Greishan's cart?", next = "ydro_greishan" },

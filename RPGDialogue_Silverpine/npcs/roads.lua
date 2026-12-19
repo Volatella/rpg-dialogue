@@ -550,7 +550,7 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Is that {pet}? My bats will carry it if it behaves and doesn't try to eat them, and you'd be surprised how many try. Keep it calm on the flight and the bat will keep calm too." },
       },
       choices = {
-        { text = "My companion's well trained. It won't trouble them.", next = "BACK", reply = "Good. The last one that wasn't tried to eat a wing, and I had to listen to the shrieking for a week.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "My companion's well trained. It won't trouble them.", next = "BACK", reply = "Good. The last one that wasn't tried to eat a wing, and I had to listen to the shrieking for days.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If it bites a bat, the bat should have been quicker.", next = "BACK", reply = "Your beast will be walking, and so will you. Mind it.", fx = { align = { honor = -1 } } },
       },
     },
