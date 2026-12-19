@@ -2,6 +2,8 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.136.0 (2026-12-19): A Different Turn of Phrase
+
 ## 0.135.0 (2026-12-19): Words in Their Own Mouths
 
 - About 2,280 NPC answers no longer echo the player's question and hinge on "and" or "but" ("They did, and...", "Perhaps, but...", "No, and..."). Each speaker answers their own way: "Not a wink.", "Hardly, little one.", "Let them stare.", "Not one bit.", or straight to the point. Only text inside existing files changed; /reload is enough.
